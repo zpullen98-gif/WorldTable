@@ -1,0 +1,362 @@
+{
+  "entries": [
+    {
+      "target": "wine:Brennan’s Essential by Piper-Heidsieck Extra Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "$30 a glass on the Binwise list of 28 November 2026 and on the menus.",
+      "reason": "The Binwise list of 28 November 2026 prints the house Champagne at $30 a glass, as the Wines by the Glass and Birthday Bubbles menus do; the dispute over $28 is settled (u-dtedaglr), and this sentence still called the price disputed",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 5 (By the Glass, Sparkling: Brennan's Essential by Piper-Heidsieck Extra Brut Champagne FR, NV, 30); page:brennansneworleans-menus-pasted-2026-10-03.txt lines 461 and 503 ($30.00 on both menus)"
+    },
+    {
+      "target": "wine:Brennan’s Essential by Piper-Heidsieck Extra Brut NV",
+      "field": "kept.3.a",
+      "op": "replace",
+      "value": {
+        "from": "The saved menus disagree on the glass price, $28 or $30, so confirm at lineup and quote the list in hand.",
+        "to": "It is $30 a glass on the Binwise list of 28 November 2026 and on the menus."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the house Champagne at $30 a glass, as the Wines by the Glass and Birthday Bubbles menus do; the dispute over $28 is settled (u-dtedaglr), and this sentence still called the price disputed",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 5 (By the Glass, Sparkling: Brennan's Essential by Piper-Heidsieck Extra Brut Champagne FR, NV, 30); page:brennansneworleans-menus-pasted-2026-10-03.txt lines 461 and 503 ($30.00 on both menus)"
+    },
+    {
+      "target": "wine:Brennan’s Essential by Piper-Heidsieck Extra Brut NV",
+      "field": "kept.5.a",
+      "op": "replace",
+      "value": {
+        "from": "The glass price is disputed: the Binwise list read on 3 October prints $28, and the current Wines by the Glass and Birthday Bubbles pages both print $30, so confirm at lineup and quote the list in hand.",
+        "to": "It is $30 a glass on the Binwise list of 28 November 2026 and on the menus."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the house Champagne at $30 a glass, as the Wines by the Glass and Birthday Bubbles menus do; the dispute over $28 is settled (u-dtedaglr), and this sentence still called the price disputed",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 5 (By the Glass, Sparkling: Brennan's Essential by Piper-Heidsieck Extra Brut Champagne FR, NV, 30); page:brennansneworleans-menus-pasted-2026-10-03.txt lines 461 and 503 ($30.00 on both menus)"
+    },
+    {
+      "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "the glass price is disputed ($28 on Binwise, $30 on the menus).",
+        "to": "the glass is $30 on the Binwise list of 28 November 2026 and on the menus."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the house Champagne at $30 a glass, as the Wines by the Glass and Birthday Bubbles menus do; the dispute over $28 is settled (u-dtedaglr), and this sentence still called the price disputed",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 5 (By the Glass, Sparkling: Brennan's Essential by Piper-Heidsieck Extra Brut Champagne FR, NV, 30); page:brennansneworleans-menus-pasted-2026-10-03.txt lines 461 and 503 ($30.00 on both menus)"
+    },
+    {
+      "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+      "field": "kept.4.a",
+      "op": "replace",
+      "value": {
+        "from": "The glass price is in dispute, $28 on Binwise and $30 on the current menus, so quote the glass from the menu in hand.",
+        "to": "The glass is $30 on the Binwise list of 28 November 2026 and on the menus."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the house Champagne at $30 a glass, as the Wines by the Glass and Birthday Bubbles menus do; the dispute over $28 is settled (u-dtedaglr), and this sentence still called the price disputed",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 5 (By the Glass, Sparkling: Brennan's Essential by Piper-Heidsieck Extra Brut Champagne FR, NV, 30); page:brennansneworleans-menus-pasted-2026-10-03.txt lines 461 and 503 ($30.00 on both menus)"
+    },
+    {
+      "target": "wine:Damien Martin Bourgogne Pinot Noir 2023",
+      "field": "kept.0.a",
+      "op": "replace",
+      "value": {
+        "from": "$18 on the current menu at breakfast and lunch and at dinner; the Binwise list still prints $17.",
+        "to": "$18 at breakfast and lunch and at dinner, on the Binwise list of 28 November 2026 as on the menu."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the Damien Martin at $18 a glass, as the menu does; the dispute over $17 is settled (u-rerivon9), and this sentence still called the price disputed",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 76 (By the Glass, Red, PINOT NOIR: Damien Martin Burgundy FR, 2023, 18); page:brennansneworleans-menus-pasted-2026-10-03.txt line 488 ($18.00)"
+    },
+    {
+      "target": "wine:Damien Martin Bourgogne Pinot Noir 2023",
+      "field": "kept.3.a",
+      "op": "replace",
+      "value": {
+        "from": "The glass price is disputed: the current menu prints $18 and Binwise $17, so confirm at lineup and quote the list in hand.",
+        "to": "It is $18 a glass on the Binwise list of 28 November 2026, as on the menu."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the Damien Martin at $18 a glass, as the menu does; the dispute over $17 is settled (u-rerivon9), and this sentence still called the price disputed",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 76 (By the Glass, Red, PINOT NOIR: Damien Martin Burgundy FR, 2023, 18); page:brennansneworleans-menus-pasted-2026-10-03.txt line 488 ($18.00)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "New on the current Wines by the Glass page (3 October 2026) and not yet on the Binwise list. Confirm at lineup that it is poured and which vintage is open.",
+        "to": "On the Binwise list of 28 November 2026 by the glass, the 2023 at $16, printed as Barbera d'Asti. Confirm at lineup that it is poured."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the Barbera by the glass, the 2023 at $16; these words still said the list did not carry it",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 71 (By the Glass, Red, BARBERA: La Miraja \"Le Masche\" Barbera d’Asti IT, 2023, 16)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "kept.3.a",
+      "op": "replace",
+      "value": {
+        "from": "It is new on the current menu and not yet on the Binwise list, so confirm at lineup that it is poured and that the 2023 is open.",
+        "to": "The Binwise list of 28 November 2026 prints it by the glass, the 2023 at $16; confirm at lineup that it is poured."
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the Barbera by the glass, the 2023 at $16; these words still said the list did not carry it",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 71 (By the Glass, Red, BARBERA: La Miraja \"Le Masche\" Barbera d’Asti IT, 2023, 16)"
+    },
+    {
+      "target": "house",
+      "op": "answer",
+      "value": {
+        "id": "a-xjesnvfa",
+        "was": "the ask whether the La Miraja Le Masche Barbera d'Asti 2023 is poured by the glass at $16.00, how it is aged, how Le Masche is said and whether there is a bottle price, which said the wine was not on the Binwise list",
+        "tombstone": "2026-11-28T00:01:00.001Z"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints the Barbera by the glass, the 2023 at $16, so the sentence that it is not on the list no longer holds; the ask is filed again without it",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 71 (By the Glass, Red, BARBERA: La Miraja \"Le Masche\" Barbera d’Asti IT, 2023, 16)"
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "La Miraja Le Masche Barbera d'Asti 2023: is it poured by the glass tonight, how is it aged, how is Le Masche said, and is there a bottle price? The Binwise list of 28 November 2026 prints it by the glass at $16 and prints no bottle.",
+        "askWhom": "sommelier",
+        "items": [
+          "La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023"
+        ]
+      },
+      "reason": "The answered ask, filed again with what the list of 28 November prints",
+      "source": "page:binwise-wine-list-2026-11-28.txt line 71 (By the Glass, Red, BARBERA: La Miraja \"Le Masche\" Barbera d’Asti IT, 2023, 16); research/winelist-2026-11-28.json (no other entry names La Miraja)"
+    },
+    {
+      "target": "mustknow:The by-the-glass list",
+      "field": "body",
+      "op": "set",
+      "value": "Our by-the-glass list in the pack runs to twenty-four wines: seventeen glass pours as the Binwise list of 28 November 2026 prints them, from $14 up to the $75 Rare, three of them by Coravin; an $80 half-bottle of Mosel Auslese the glass page no longer prints, a lineup question; and six wines poured only as part of the tasting menus. If a guest wants one of the tasting wines on its own, ask before promising it. Check the list you are handed on shift: the Binwise list and the menu pages still differ on a few vintages.",
+      "reason": "The must-know counted fifteen glass pours, the glass list of 3 October; the Binwise list of 28 November 2026 prints seventeen (the Lemelson Pinot Gris, the Kokomo Cabernet and the two Coravin Burgundies joined; the Leflaive and the Rubicon left), and its glass prices now agree with the menus",
+      "source": "page:binwise-wine-list-2026-11-28.txt lines 3 to 94 (By the Glass: seventeen entries, $14 to $75, three marked Coravin); research/winelist-2026-11-28.json n=63 (bin 31122, Dr. Hermann \"Erdener Prälat\" Riesling Auslese Mosel, 2014, 80, Half-bottles); page:brennans-sheets-2026-11-22.txt (the Dinner Pairing Wines sheet) and page:brennansneworleans-menus-pasted-2026-10-03.txt (the Traditional Breakfast pours): six wines poured only with a tasting"
+    },
+    {
+      "target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "still on the Binwise list at $80 (bin 31122).",
+        "to": "still on the Binwise list of 28 November 2026 at $80 (bin 31122)."
+      },
+      "reason": "The note says which list still prints the half-bottle: that of 28 November 2026, at the same bin and price",
+      "source": "research/winelist-2026-11-28.json n=63 and n=1199 (page:binwise-wine-list-2026-11-28.txt: bin 31122, Dr. Hermann \"Erdener Prälat\" Riesling Auslese, 2014, 80, 375ml)"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "The list also carries the Réserve in magnum and larger.",
+        "to": "The list also carries the Réserve in a 6 liter Methuselah and a 15 liter Nebuchadnezzar."
+      },
+      "reason": "The Binwise list of 28 November 2026 no longer prints the Réserve magnum (bin 31133, $220 on 3 October 2026; a past row of the list file); it prints the 750 ml bottle, the 6 L Methuselah and the 15 L Nebuchadnezzar",
+      "source": "research/winelist-2026-11-28.json n=434 (bin 6020, 750ml, 115), n=435 (bin 29007, 6L Methuselah, 1335), n=436 (bin 29001, 15L Nebuchadnezzar, 4900); page:binwise-wine-list-2026-11-28.txt (no printing of bin 31133); research/winelist-2026-10-03.json n=439 (bin 31133, 1.5L Magnum, 220)"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "kept.0.a",
+      "op": "replace",
+      "value": {
+        "from": "The same wine comes in a magnum, a Methuselah and a 15 liter Nebuchadnezzar for a party.",
+        "to": "The same wine comes in a 6 liter Methuselah and a 15 liter Nebuchadnezzar for a party."
+      },
+      "reason": "The Binwise list of 28 November 2026 no longer prints the Réserve magnum (bin 31133, $220 on 3 October 2026; a past row of the list file); it prints the 750 ml bottle, the 6 L Methuselah and the 15 L Nebuchadnezzar",
+      "source": "research/winelist-2026-11-28.json n=434 (bin 6020, 750ml, 115), n=435 (bin 29007, 6L Methuselah, 1335), n=436 (bin 29001, 15L Nebuchadnezzar, 4900); page:binwise-wine-list-2026-11-28.txt (no printing of bin 31133); research/winelist-2026-10-03.json n=439 (bin 31133, 1.5L Magnum, 220)"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "kept.2.a",
+      "op": "replace",
+      "value": {
+        "from": "Yes, the list carries the Réserve in magnum and larger formats; the sommelier can confirm what is in the cellar tonight.",
+        "to": "Yes, the list carries the Réserve in a 6 liter Methuselah and a 15 liter Nebuchadnezzar; the sommelier can confirm what is in the cellar tonight."
+      },
+      "reason": "The Binwise list of 28 November 2026 no longer prints the Réserve magnum (bin 31133, $220 on 3 October 2026; a past row of the list file); it prints the 750 ml bottle, the 6 L Methuselah and the 15 L Nebuchadnezzar",
+      "source": "research/winelist-2026-11-28.json n=434 (bin 6020, 750ml, 115), n=435 (bin 29007, 6L Methuselah, 1335), n=436 (bin 29001, 15L Nebuchadnezzar, 4900); page:binwise-wine-list-2026-11-28.txt (no printing of bin 31133); research/winelist-2026-10-03.json n=439 (bin 31133, 1.5L Magnum, 220)"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "kept.3.a",
+      "op": "replace",
+      "value": {
+        "from": "and there is a magnum and a 15 liter Nebuchadnezzar of the same wine.",
+        "to": "and there is a 6 liter Methuselah and a 15 liter Nebuchadnezzar of the same wine."
+      },
+      "reason": "The Binwise list of 28 November 2026 no longer prints the Réserve magnum (bin 31133, $220 on 3 October 2026; a past row of the list file); it prints the 750 ml bottle, the 6 L Methuselah and the 15 L Nebuchadnezzar",
+      "source": "research/winelist-2026-11-28.json n=434 (bin 6020, 750ml, 115), n=435 (bin 29007, 6L Methuselah, 1335), n=436 (bin 29001, 15L Nebuchadnezzar, 4900); page:binwise-wine-list-2026-11-28.txt (no printing of bin 31133); research/winelist-2026-10-03.json n=439 (bin 31133, 1.5L Magnum, 220)"
+    },
+    {
+      "target": "wine:Cru Monplaisir Bordeaux Supérieur 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "Cru Monplaisir is two parcels just outside Margaux, one below Château d’Issan: mostly Merlot, ripe plum, berries and cedar, supple and juicy. For a guest enjoying our Moulin d’Issan glass it is the bottle step, and its fine tannin suits the beef and béarnaise of the Creole-Spiced Hanger Steak.",
+      "reason": "The line said one parcel lies below Château d’Issan, \"so\" it is the bottle step from the Moulin d’Issan glass, as if the parcel made the two wines one; it is the step for a guest who enjoys the glass, and the line now says that",
+      "source": "research/bottle-facts-cards-d-2026-11-28.json (Cru Monplaisir: two parcels, one below Château d’Issan and one below Château Margaux); the card’s own sale line"
+    },
+    {
+      "target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+      "field": "profile",
+      "op": "replace",
+      "value": {
+        "from": "firm tannins and fine acidity from the hot, generous 2022 vintage.",
+        "to": "firm tannins and fine acidity; 2022 was hot and generous, yet the fruit stayed fresh."
+      },
+      "reason": "The profile drew the acidity from the heat of the year, and a hot year does not give acidity; the card’s own 45 second line says 2022 was hot and generous with fruit that stayed fresh, and the profile now says the same",
+      "source": "the card’s lines.s45 (\"2022 was a hot, generous year in Burgundy with fruit that stayed fresh\"); research/bottle-facts-cards-d-2026-11-28.json"
+    },
+    {
+      "target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)",
+      "field": "lines.s45",
+      "op": "replace",
+      "value": {
+        "from": "and its Gamay is dense and stony.",
+        "to": "and its Gamay is usually dense and stony."
+      },
+      "reason": "The line called the hill’s Gamay dense and stony and then called this wine light in body; the hill usually gives dense wine and the wet 2024 is lighter, and the line now says so with no new fact",
+      "source": "the card’s own profile (\"The 2024, from a wet year of mildew and hail, is fresh and lively ... light in body and tannin\")"
+    },
+    {
+      "target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)",
+      "field": "lines.s45",
+      "op": "replace",
+      "value": {
+        "from": "and the wine is fresh and light in body:",
+        "to": "and this 2024 is lighter in body and fresh:"
+      },
+      "reason": "The line called the hill’s Gamay dense and stony and then called this wine light in body; the hill usually gives dense wine and the wet 2024 is lighter, and the line now says so with no new fact",
+      "source": "the card’s own profile (\"The 2024, from a wet year of mildew and hail, is fresh and lively ... light in body and tannin\")"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+      "field": "sayIt",
+      "op": "replace",
+      "value": {
+        "from": "the most famous sweet wine in the world, honeyed and luminous.",
+        "to": "the one Sauternes ranked above all the others in 1855, honeyed and luminous."
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+      "field": "origin",
+      "op": "replace",
+      "value": {
+        "from": "in the 1855 classification, the most famous sweet wine in the world.",
+        "to": "in the 1855 classification."
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+      "field": "parts.sauce",
+      "op": "set",
+      "value": "ranked alone above every other Sauternes in 1855",
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+      "field": "kept.0.a",
+      "op": "replace",
+      "value": {
+        "from": "Château d’Yquem 2015 is the most famous sweet wine in the world, in a half-bottle,",
+        "to": "Château d’Yquem 2015 is Sauternes in a half-bottle,"
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+      "field": "kept.1.a",
+      "op": "replace",
+      "value": {
+        "from": "the most famous sweet wine in the world, honeyed and luminous.",
+        "to": "the one Sauternes ranked above all the others in 1855, honeyed and luminous."
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2007",
+      "field": "style",
+      "op": "set",
+      "value": "Sauternes, Premier Cru Supérieur, rich, honeyed and fresh",
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2007",
+      "field": "sayIt",
+      "op": "replace",
+      "value": {
+        "from": "Château d’Yquem 2007, the world’s most famous sweet wine:",
+        "to": "Château d’Yquem 2007, the one Sauternes ranked above all the others in 1855:"
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2007",
+      "field": "parts.sauce",
+      "op": "set",
+      "value": "ranked alone above every other Sauternes in 1855",
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2007",
+      "field": "kept.0.a",
+      "op": "replace",
+      "value": {
+        "from": "is the most famous sweet wine in the world. In the 1855 classification it was the only estate ranked Premier Cru Supérieur, above every other Sauternes, and today it is owned by LVMH.",
+        "to": "stands alone in the 1855 classification: the only estate ranked Premier Cru Supérieur, above every other Sauternes. Today it is owned by LVMH."
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2007",
+      "field": "kept.1.a",
+      "op": "replace",
+      "value": {
+        "from": "or to a table that wants the most famous sweet wine there is.",
+        "to": "or to a table that wants the Sauternes ranked above all the others."
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2007",
+      "field": "kept.1.a",
+      "op": "replace",
+      "value": {
+        "from": "Château d’Yquem is the world’s most famous sweet wine:",
+        "to": "Château d’Yquem is the one Sauternes ranked above all the others in 1855:"
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "dish:Framboise French Toast",
+      "field": "bottles.splurge.sayIt",
+      "op": "replace",
+      "value": {
+        "from": "the most famous sweet wine in the world, honeyed and luminous.",
+        "to": "the one Sauternes ranked above all the others in 1855, honeyed and luminous."
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "dish:New Orleans Bread Pudding",
+      "field": "bottles.splurge.sayIt",
+      "op": "replace",
+      "value": {
+        "from": "the world’s most famous Sauternes, honeyed and luminous with bread pudding.",
+        "to": "the one Sauternes ranked above all the others in 1855, honeyed and luminous with bread pudding."
+      },
+      "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
+      "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    }
+  ]
+}
