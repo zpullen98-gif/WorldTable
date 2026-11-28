@@ -240,7 +240,22 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    _staging/nov28-* tools. The whole list beside it is static/shared/packs/brennans-new-orleans.winelist.v1.json, built
    by build-winelist.mjs on the catalogue of 28 November with its past rows; stamped at the minute of its
    build, never ahead of the clock. */
-export const EDITION_BUILT_AT = '2026-11-28T15:47:00.000Z';
+/* The 20:24 edition of 28 November 2026 is the wine list edition cut a second time. The cut of 15:47 was
+   never published: an independent reading of it found no missing or wrong glass or bottle and a handful of
+   small faults, and this cut repairs them and replaces it, so no device ever held a mark at the 15:47
+   stamp. The repairs: the house Champagne at $30 and the Damien Martin at $18 a glass said plainly wherever
+   a note still called the price disputed (both disputes stay on the record, settled); Cru Monplaisir,
+   Charleux La Fussière and the Foillard Côte du Py 2024 magnum reworded; Château d'Yquem told by its rank
+   of 1855 with no superlative; the Barbera on the list by the glass, its ask filed again (41 asks under
+   the 00:01 tombstone now); the must know on the glass list at seventeen pours; the Billecart-Salmon
+   Réserve without the magnum the list dropped; and the service notes of 223 served floor cards moved to
+   the date of the list in hand, each proved on the catalogue of 28 November by _staging/nov28-redate.mjs
+   (the 7 past bottles keep 3 October 2026, the list that last printed them). From two staged chunks
+   (nov28-cut2, nov28-redate) merged into overrides.json and the base edits of
+   _staging/nov28-cut2.base-edits.mjs. The counts stand as the 15:47 cut had them: 293 wines, 86 dishes,
+   646 asks, 12 disputes, 18 sources. Stamped at the minute of its build, never ahead of the clock and
+   later than every tombstone. */
+export const EDITION_BUILT_AT = '2026-11-28T20:24:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a

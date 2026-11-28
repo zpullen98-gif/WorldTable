@@ -34,15 +34,16 @@ const TG_ASKS = [
 	'a-d1gd4ecm', 'a-m1chwhwr', 'a-soooj19p', 'a-slrub78b', 'a-q0h51gla', 'a-epjw576x', 'a-peqco2cp',
 	'a-hjd6lkfm', 'a-nw3a38tw', 'a-5sqed13r'
 ];
-/* The 40 lineup asks the wine list of 28 November 2026 answered or left moot (overrides, op answer): the glass prices and vintages it
-   prints, the bins it moved, and the bottles and the pour it no longer prints; those that still ask something were filed again under new ids. */
+/* The 41 lineup asks the wine list of 28 November 2026 answered or left moot (overrides, op answer): the glass prices and vintages it
+   prints, the bins it moved, and the bottles and the pour it no longer prints; those that still ask something were filed again under new ids.
+   The forty first, a-xjesnvfa, went at the second cut: it said the Barbera was not on the Binwise list, and the list prints it by the glass. */
 const LIST_ASKS = [
 	'a-n16yrred', 'a-fju9quzl', 'a-cmufw20a', 'a-mx451xy8', 'a-u7sljdyh', 'a-90xn7s71', 'a-gxp2ydig',
 	'a-6i0bemab', 'a-fufbth1x', 'a-kqkzu4sg', 'a-0o7bjncn', 'a-2gw55p7r', 'a-j92pv8mw', 'a-djqe3aza',
 	'a-qyqdwgpe', 'a-btet43a5', 'a-quj77k6z', 'a-l1hnpo9z', 'a-3a4ose59', 'a-wxwfw7vm', 'a-i6fy7uts',
 	'a-fe8q3nwl', 'a-kdis6n03', 'a-sjcs33ot', 'a-x327hjp9', 'a-4takjb4p', 'a-wmuydw3o', 'a-e2edt1un',
 	'a-tqsn143t', 'a-rork8pib', 'a-k7z1i3m8', 'a-097t483s', 'a-c9e5bdw9', 'a-3x055ugp', 'a-budl2ugf',
-	'a-xt841756', 'a-v20zvibm', 'a-jx2fnu73', 'a-qnq2koz9', 'a-o9ed0ut7'
+	'a-xt841756', 'a-v20zvibm', 'a-jx2fnu73', 'a-qnq2koz9', 'a-o9ed0ut7', 'a-xjesnvfa'
 ];
 const COACH = ['How do I sell it?', 'What do guests ask?', 'What should I watch for?'];
 const POUR_Q = 'How do I pour it?';
@@ -240,7 +241,7 @@ describe("the Brennan's pack", () => {
 		// carried them.
 		const thanksgiving = Date.parse('2026-11-22T10:24:00.000Z') + 1;
 		for (const id of ['t-o18d70db', ...TG_ASKS]) later[id] = thanksgiving;
-		// The wine list edition of 28 November answered 40 asks from the Binwise list pasted that day, each tombstoned a
+		// The wine list edition of 28 November answered 41 asks from the Binwise list pasted that day, each tombstoned a
 		// millisecond after the 00:01 edition of 28 November, the last that carried them.
 		const wineList = Date.parse('2026-11-28T00:01:00.000Z') + 1;
 		for (const id of LIST_ASKS) later[id] = wineList;
