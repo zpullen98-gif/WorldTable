@@ -21,9 +21,12 @@ import { join } from 'node:path';
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 const made: string[] = [];
+/* Each scratch tree is a copy of tools/house (some 34 MB with the wine list's files), and the whole suite
+   runs beside this: the cleanup gets a minute, not the default ten seconds, so a loaded machine cannot fail
+   a file whose every case passed. */
 afterAll(() => {
 	for (const d of made) rmSync(d, { recursive: true, force: true });
-});
+}, 60_000);
 
 type Rec = Record<string, unknown>;
 
