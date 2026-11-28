@@ -86740,6 +86740,2459 @@
       },
       "reason": "A judging superlative (the most famous sweet wine in the world); the card says instead what its sources carry, that the 1855 classification ranked Yquem alone above every other Sauternes, Premier Cru Supérieur",
       "source": "the card’s own origin and lines.s45 (the 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur); components/producers.json wine-story-yquem (history: placed alone above every other estate in 1855)"
+    },
+    {
+      "target": "wine:Jansz ‘Premier Cuvée’ Brut Tasmania 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=589 (page:binwise-wine-list-2026-11-28.txt line 3037: bin 31551, 2022, 750ml, 65)"
+    },
+    {
+      "target": "wine:Ridgeview ‘Bloomsbury’ Brut Sussex NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=593 (page:binwise-wine-list-2026-11-28.txt line 3061: bin 31471, NV, 750ml, 75)"
+    },
+    {
+      "target": "wine:Domaine Huet Pétillant Vouvray 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=19 (page:binwise-wine-list-2026-11-28.txt line 104: bin 32641, 2019, 750ml, 90)"
+    },
+    {
+      "target": "wine:Ferrari Rosé Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=603 (page:binwise-wine-list-2026-11-28.txt line 3117: bin 31232, NV, 750ml, 95)"
+    },
+    {
+      "target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=373 (page:binwise-wine-list-2026-11-28.txt line 1948: bin 32252, NV, 750ml, 100)"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=434 (page:binwise-wine-list-2026-11-28.txt line 2259: bin 6020, NV, 750ml, 115)"
+    },
+    {
+      "target": "wine:Pierre Paillard Grand Cru ‘Les Parcelles XVIII’ Extra Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=383 (page:binwise-wine-list-2026-11-28.txt line 1998: bin 3161, NV, 750ml, 120)"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Collection 244’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=530 (page:binwise-wine-list-2026-11-28.txt line 2739: bin 32621, NV, 750ml, 120)"
+    },
+    {
+      "target": "wine:Chartogne-Taillet Rosé Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=338 (page:binwise-wine-list-2026-11-28.txt line 1771: bin 31718, NV, 750ml, 125)"
+    },
+    {
+      "target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=405 (page:binwise-wine-list-2026-11-28.txt line 2110: bin 31911, NV, 750ml, 135)"
+    },
+    {
+      "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=552 (page:binwise-wine-list-2026-11-28.txt line 2849: no bin, NV, 750ml, 140)"
+    },
+    {
+      "target": "wine:Veuve Clicquot ‘Yellow Label’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=584 (page:binwise-wine-list-2026-11-28.txt line 3009: bin 3226, NV, 750ml, 155)"
+    },
+    {
+      "target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=537 (page:binwise-wine-list-2026-11-28.txt line 2774: bin 32453, NV, 750ml, 180)"
+    },
+    {
+      "target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=468 (page:binwise-wine-list-2026-11-28.txt line 2429: bin 32362, NV, 750ml, 210)"
+    },
+    {
+      "target": "wine:Bollinger ‘Special Cuvée’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=452 (page:binwise-wine-list-2026-11-28.txt line 2349: bin 32331, NV, 750ml, 250)"
+    },
+    {
+      "target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=432 (page:binwise-wine-list-2026-11-28.txt line 2249: bin 32573, NV, 750ml, 325)"
+    },
+    {
+      "target": "wine:Pol Roger ‘Blanc de Blancs’ Brut 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=567 (page:binwise-wine-list-2026-11-28.txt line 2924: bin 34202, 2015, 750ml, 335)"
+    },
+    {
+      "target": "wine:Bollinger ‘PNTX20’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=462 (page:binwise-wine-list-2026-11-28.txt line 2399: bin 32222, NV, 750ml, 345)"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=443 (page:binwise-wine-list-2026-11-28.txt line 2304: bin 3223, 2009, 750ml, 450)"
+    },
+    {
+      "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=460 (page:binwise-wine-list-2026-11-28.txt line 2389: bin 29566, 2015, 750ml, 495)"
+    },
+    {
+      "target": "wine:Jacques Selosse ‘Initial’ Blanc de Blancs Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=402 (page:binwise-wine-list-2026-11-28.txt line 2095: bin 31713, NV, 750ml, 560)"
+    },
+    {
+      "target": "wine:Krug ‘Grande Cuvée 170th Edition’ Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=523 (page:binwise-wine-list-2026-11-28.txt line 2704: bin 31251, NV, 750ml, 615)"
+    },
+    {
+      "target": "wine:Rare Champagne ‘Rare’ Brut 2013",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=563 (page:binwise-wine-list-2026-11-28.txt line 2904: bin 32471, 2013, 750ml, 650)"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Cristal’ Brut 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=533 (page:binwise-wine-list-2026-11-28.txt line 2754: bin 31943, 2015, 750ml, 775)"
+    },
+    {
+      "target": "wine:Krug Rosé Brut NV",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=524 (page:binwise-wine-list-2026-11-28.txt line 2709: bin 31481, NV, 750ml, 865)"
+    },
+    {
+      "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=490 (page:binwise-wine-list-2026-11-28.txt line 2539: bin 34108, 2006, 750ml, 1260)"
+    },
+    {
+      "target": "wine:Salon ‘Le Mesnil’ Blanc de Blancs Brut 2013",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=575 (page:binwise-wine-list-2026-11-28.txt line 2964: bin 32684, 2013, 750ml, 2080)"
+    },
+    {
+      "target": "wine:Louis Jadot Beaujolais-Villages 2021 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=82 and n=2171 (page:binwise-wine-list-2026-11-28.txt line 450: bin 32721, 2021, 375ml, 25)"
+    },
+    {
+      "target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=67 and n=1299 (page:binwise-wine-list-2026-11-28.txt line 371: bin 14872, 2021, 375ml, 30)"
+    },
+    {
+      "target": "wine:Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1362 (page:binwise-wine-list-2026-11-28.txt line 7065: bin 15263, 2023, 375ml, 35)"
+    },
+    {
+      "target": "wine:Thierry et Pascale Matrot Bourgogne Blanc 2022 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=60 and n=701 (page:binwise-wine-list-2026-11-28.txt line 330: bin 32852, 2022, 375ml, 45)"
+    },
+    {
+      "target": "wine:Tribaut-Schloesser ‘Origine’ Brut NV (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=387 (page:binwise-wine-list-2026-11-28.txt line 2018: bin 32361, NV, 375ml, 50)"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=638 (page:binwise-wine-list-2026-11-28.txt line 3301: bin 32962, 2019, 375ml, 50)"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Terrassen’ Grüner Veltliner 2023 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1171 (page:binwise-wine-list-2026-11-28.txt line 6061: bin 32931, 2023, 375ml, 50)"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=81 and n=2610 (page:binwise-wine-list-2026-11-28.txt line 445: bin 32733, 2021, 375ml, 55)"
+    },
+    {
+      "target": "wine:Ferrari Brut Trento NV (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=50 and n=601 (page:binwise-wine-list-2026-11-28.txt line 276: bin 32833, NV, 375ml, 60)"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Mont’ Vouvray Demi-Sec 2023 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=57 and n=640 (page:binwise-wine-list-2026-11-28.txt line 315: bin 32952, 2023, 375ml, 60)"
+    },
+    {
+      "target": "wine:Duckhorn Merlot Napa Valley 2020 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=99 and n=3060 (page:binwise-wine-list-2026-11-28.txt line 539: bin 14072, 2020, 375ml, 60)"
+    },
+    {
+      "target": "wine:Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=53 and n=540 (page:binwise-wine-list-2026-11-28.txt line 291: bin 32753, NV, 375ml, 65)"
+    },
+    {
+      "target": "wine:Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=58 and n=743 (page:binwise-wine-list-2026-11-28.txt line 320: bin 32852, 2023, 375ml, 65)"
+    },
+    {
+      "target": "wine:Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=91 and n=2709 (page:binwise-wine-list-2026-11-28.txt line 499: bin 32863, 2022, 375ml, 65)"
+    },
+    {
+      "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=56 and n=611 (page:binwise-wine-list-2026-11-28.txt line 306: bin 3274, 2021, 375ml, 70)"
+    },
+    {
+      "target": "wine:Ridge Vineyards ‘Lytton Springs’ Dry Creek Valley 2021 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=110 and n=3084 (page:binwise-wine-list-2026-11-28.txt line 594: bin 32922, 2021, 375ml, 70)"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Heiligenstein’ Riesling 2022 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1170 (page:binwise-wine-list-2026-11-28.txt line 6056: bin 32841, 2022, 375ml, 80)"
+    },
+    {
+      "target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=52 and n=528 (page:binwise-wine-list-2026-11-28.txt line 286: bin 32732, NV, 375ml, 85)"
+    },
+    {
+      "target": "wine:Ridge Vineyards ‘Essence’ Zinfandel Sonoma 2014 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3519 (page:binwise-wine-list-2026-11-28.txt line 18157: bin 19242, 2014, 375ml, 105)"
+    },
+    {
+      "target": "wine:Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=70 and n=1969 (page:binwise-wine-list-2026-11-28.txt line 390: bin 32712, 2022, 375ml, 110)"
+    },
+    {
+      "target": "wine:Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=109 and n=3018 (page:binwise-wine-list-2026-11-28.txt line 589: bin 32942, 2020, 375ml, 110)"
+    },
+    {
+      "target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=59 and n=852 (page:binwise-wine-list-2026-11-28.txt line 325: bin 32752, 2022, 375ml, 115)"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=54 and n=422 (page:binwise-wine-list-2026-11-28.txt line 296: bin 32921, NV, 375ml, 120)"
+    },
+    {
+      "target": "wine:La Cigarrera Manzanilla Sanlúcar de Barrameda NV (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3534 (page:binwise-wine-list-2026-11-28.txt line 18243: bin 14861, NV, 375ml, 120)"
+    },
+    {
+      "target": "wine:Dow’s Vintage Port 2000 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3541 (page:binwise-wine-list-2026-11-28.txt line 18280: bin 192843, 2000, 375ml, 120)"
+    },
+    {
+      "target": "wine:Niepoort Colheita Port 1997 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3548 (page:binwise-wine-list-2026-11-28.txt line 18315: bin 192423, 1997, 375ml, 120)"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=55 and n=421 (page:binwise-wine-list-2026-11-28.txt line 301: bin 32924, NV, 375ml, 125)"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Oberhäuser Brücke’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=62 and n=1250 (page:binwise-wine-list-2026-11-28.txt line 342: bin 32821, 2023, 375ml, 135)"
+    },
+    {
+      "target": "wine:Château Suduiraut Sauternes 2016 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3505 (page:binwise-wine-list-2026-11-28.txt line 18083: bin 192321, 2016, 375ml, 135)"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=61 and n=1248 (page:binwise-wine-list-2026-11-28.txt line 337: bin 32843, 2023, 375ml, 145)"
+    },
+    {
+      "target": "wine:Grgich Hills ‘Violetta’ Late Harvest Napa Valley 2012 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3517 (page:binwise-wine-list-2026-11-28.txt line 18147: bin 19291, 2012, 375ml, 145)"
+    },
+    {
+      "target": "wine:Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=78 and n=2416 (page:binwise-wine-list-2026-11-28.txt line 430: bin 32933, 2020, 375ml, 175)"
+    },
+    {
+      "target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2011 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2895 (page:binwise-wine-list-2026-11-28.txt line 14941: bin 1568, 2011, 375ml, 240)"
+    },
+    {
+      "target": "wine:Keller ‘PIUS’ Auslese Rheinhessen 2022 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=64 and n=1242 (page:binwise-wine-list-2026-11-28.txt line 352: bin 32951, 2022, 375ml, 245)"
+    },
+    {
+      "target": "wine:Opus One Napa Valley 2015 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=106 and n=2930 (page:binwise-wine-list-2026-11-28.txt line 574: bin 32762, 2015, 375ml, 275)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3509 (page:binwise-wine-list-2026-11-28.txt line 18103: bin 1926, 2015, 375ml, 450)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2016 (375 ml)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3510 (page:binwise-wine-list-2026-11-28.txt line 18108: bin 19271, 2016, 375ml, 450)"
+    },
+    {
+      "target": "wine:Duckhorn Cabernet Sauvignon Napa Valley 2022 (1.5 L magnum)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=285 and n=2833 (page:binwise-wine-list-2026-11-28.txt line 1498: bin 108222, 2022, 1.5L, 255)"
+    },
+    {
+      "target": "wine:Château Cos d’Estournel Saint-Estèphe 2015 (1.5 L magnum)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=196 (page:binwise-wine-list-2026-11-28.txt line 1047: bin 33553, 2015, 1.5L, 600)"
+    },
+    {
+      "target": "wine:J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Auslese Goldkapsel 2015 (1.5 L magnum)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=169 (page:binwise-wine-list-2026-11-28.txt line 904: bin 12135, 2015, 1.5L, 615)"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV (15 L Nebuchadnezzar)",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=115 and n=436 (page:binwise-wine-list-2026-11-28.txt line 624: bin 29001, NV, 15L, 4900)"
+    },
+    {
+      "target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=692 (page:binwise-wine-list-2026-11-28.txt line 3580: bin 24742, 2023, 750ml, 95)"
+    },
+    {
+      "target": "wine:Les Héritiers du Comte Lafon Mâcon-Milly-Lamartine 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1037 (page:binwise-wine-list-2026-11-28.txt line 5357: bin 25761, 2023, 750ml, 100)"
+    },
+    {
+      "target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1032 (page:binwise-wine-list-2026-11-28.txt line 5332: bin 23211, 2021, 750ml, 160)"
+    },
+    {
+      "target": "wine:Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=748 (page:binwise-wine-list-2026-11-28.txt line 3864: bin 27663, 2023, 750ml, 175)"
+    },
+    {
+      "target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=855 (page:binwise-wine-list-2026-11-28.txt line 4421: bin 22143, 2022, 750ml, 175)"
+    },
+    {
+      "target": "wine:Bitouzet-Prieur ‘Les Corbins’ Meursault 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=836 (page:binwise-wine-list-2026-11-28.txt line 4326: bin 26337, 2020, 750ml, 210)"
+    },
+    {
+      "target": "wine:Domaine Paul Pillot ‘Le Charmois’ Saint-Aubin Premier Cru 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=863 (page:binwise-wine-list-2026-11-28.txt line 4463: bin 2174, 2022, 750ml, 215)"
+    },
+    {
+      "target": "wine:François Carillon Puligny-Montrachet 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=913 (page:binwise-wine-list-2026-11-28.txt line 4719: bin 34233, 2022, 750ml, 275)"
+    },
+    {
+      "target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=907 (page:binwise-wine-list-2026-11-28.txt line 4689: bin 21371, 2016, 750ml, 340)"
+    },
+    {
+      "target": "wine:Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=707 (page:binwise-wine-list-2026-11-28.txt line 3657: bin 211310, 2015, 750ml, 350)"
+    },
+    {
+      "target": "wine:Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=837 (page:binwise-wine-list-2026-11-28.txt line 4331: bin 22123, 2022, 750ml, 425)"
+    },
+    {
+      "target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=814 (page:binwise-wine-list-2026-11-28.txt line 4214: bin 22252, 2017, 750ml, 435)"
+    },
+    {
+      "target": "wine:Domaine Roulot Meursault 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=845 (page:binwise-wine-list-2026-11-28.txt line 4371: bin 271114, 2022, 750ml, 500)"
+    },
+    {
+      "target": "wine:Domaine Coche-Dury Bourgogne Blanc 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=670 (page:binwise-wine-list-2026-11-28.txt line 3470: bin 34216, 2022, 750ml, 690)"
+    },
+    {
+      "target": "wine:Domaine François Raveneau ‘Montée de Tonnerre’ Chablis Premier Cru 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=738 (page:binwise-wine-list-2026-11-28.txt line 3814: bin 223321, 2022, 750ml, 920)"
+    },
+    {
+      "target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=927 (page:binwise-wine-list-2026-11-28.txt line 4793: bin 21139, 2015, 750ml, 1850)"
+    },
+    {
+      "target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1416 (page:binwise-wine-list-2026-11-28.txt line 7354: bin 10421, 2024, 750ml, 50)"
+    },
+    {
+      "target": "wine:Loimer ‘Lois’ Grüner Veltliner 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=32 and n=1176 (page:binwise-wine-list-2026-11-28.txt line 175: bin 10312, 2022, 750ml, 55)"
+    },
+    {
+      "target": "wine:Stein ‘Weihwasser’ Riesling Feinherb 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1221 (page:binwise-wine-list-2026-11-28.txt line 6323: bin 22111, 2023, 750ml, 55)"
+    },
+    {
+      "target": "wine:Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1222 (page:binwise-wine-list-2026-11-28.txt line 6328: bin 29362, 2014, 750ml, 62)"
+    },
+    {
+      "target": "wine:Domaine de l’Écu ‘Orthogneiss’ Muscadet Sèvre-et-Maine 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=619 (page:binwise-wine-list-2026-11-28.txt line 3202: bin 34321, 2022, 750ml, 70)"
+    },
+    {
+      "target": "wine:Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1295 (page:binwise-wine-list-2026-11-28.txt line 6717: bin 1319, 2021, 750ml, 70)"
+    },
+    {
+      "target": "wine:Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=616 (page:binwise-wine-list-2026-11-28.txt line 3187: bin 22341, 2020, 750ml, 75)"
+    },
+    {
+      "target": "wine:Damien Laureau ‘L’Alliance’ Savennières 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=626 (page:binwise-wine-list-2026-11-28.txt line 3239: bin 23221, 2022, 750ml, 75)"
+    },
+    {
+      "target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1339 (page:binwise-wine-list-2026-11-28.txt line 6945: bin 13382, 2021, 750ml, 75)"
+    },
+    {
+      "target": "wine:Trimbach Riesling Réserve 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1093 (page:binwise-wine-list-2026-11-28.txt line 5644: bin 25312, 2020, 750ml, 85)"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2024",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=639 (page:binwise-wine-list-2026-11-28.txt line 3306: bin 31114, 2024, 750ml, 90)"
+    },
+    {
+      "target": "wine:Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1329 (page:binwise-wine-list-2026-11-28.txt line 6895: bin 143431, 2021, 750ml, 95)"
+    },
+    {
+      "target": "wine:Kumeu River ‘Estate’ Chardonnay Auckland 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1403 (page:binwise-wine-list-2026-11-28.txt line 7284: bin 12123, 2022, 750ml, 95)"
+    },
+    {
+      "target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1310 (page:binwise-wine-list-2026-11-28.txt line 6798: bin 134331, 2023, 750ml, 100)"
+    },
+    {
+      "target": "wine:Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1272 (page:binwise-wine-list-2026-11-28.txt line 6598: bin 1423, 2023, 750ml, 110)"
+    },
+    {
+      "target": "wine:Domaine Tempier Bandol Rosé 2024",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1419 (page:binwise-wine-list-2026-11-28.txt line 7369: bin 23152, 2024, 750ml, 120)"
+    },
+    {
+      "target": "wine:J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Kabinett 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1204 (page:binwise-wine-list-2026-11-28.txt line 6238: bin 29361, 2020, 750ml, 135)"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=635 (page:binwise-wine-list-2026-11-28.txt line 3286: bin 25423, 2015, 750ml, 145)"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1166 (page:binwise-wine-list-2026-11-28.txt line 6036: bin 23222, 2023, 750ml, 150)"
+    },
+    {
+      "target": "wine:Château Carbonnieux Pessac-Léognan Blanc 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1136 (page:binwise-wine-list-2026-11-28.txt line 5875: bin 236512, 2016, 750ml, 160)"
+    },
+    {
+      "target": "wine:Do Ferreiro ‘Cepas Vellas’ Albariño Rías Baixas 2018",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1288 (page:binwise-wine-list-2026-11-28.txt line 6682: bin 132342, 2018, 750ml, 170)"
+    },
+    {
+      "target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1313 (page:binwise-wine-list-2026-11-28.txt line 6813: bin 13692, 2023, 750ml, 175)"
+    },
+    {
+      "target": "wine:Domaine de Trévallon Blanc Alpilles 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1158 (page:binwise-wine-list-2026-11-28.txt line 5991: bin 21132, 2016, 750ml, 265)"
+    },
+    {
+      "target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1424 (page:binwise-wine-list-2026-11-28.txt line 7394: bin 28431, 2024, 750ml, 270)"
+    },
+    {
+      "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1319 (page:binwise-wine-list-2026-11-28.txt line 6843: bin 123232, 2016, 750ml, 280)"
+    },
+    {
+      "target": "wine:Franz Hirtzberger ‘Honivogl’ Grüner Veltliner Smaragd 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1185 (page:binwise-wine-list-2026-11-28.txt line 6135: bin 287232, 2022, 750ml, 320)"
+    },
+    {
+      "target": "wine:Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=655 (page:binwise-wine-list-2026-11-28.txt line 3392: bin 28224, 2022, 750ml, 350)"
+    },
+    {
+      "target": "wine:F.E. Trimbach Pinot Gris ‘Réserve Personnelle’ 2007",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1062 (page:binwise-wine-list-2026-11-28.txt line 5487: bin 22755, 2007, 750ml, 360)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1079 (page:binwise-wine-list-2026-11-28.txt line 5574: bin 22754, 2007, 750ml, 390)"
+    },
+    {
+      "target": "wine:Egon Müller ‘Scharzhofberger’ Riesling Kabinett 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1201 (page:binwise-wine-list-2026-11-28.txt line 6223: bin 21964, 2020, 750ml, 395)"
+    },
+    {
+      "target": "wine:Domaine du Pélican Vin Jaune Arbois 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1152 (page:binwise-wine-list-2026-11-28.txt line 5959: bin 32816, 2016, 750ml, 655)"
+    },
+    {
+      "target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "on the Binwise list read 3 October 2026",
+        "to": "on the Binwise list read 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1140 (page:binwise-wine-list-2026-11-28.txt line 5895: bin 29921, 2019, 750ml, 2500)"
+    },
+    {
+      "target": "wine:Domaine Coudert ‘Clos de la Roilette’ Fleurie 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2155 (page:binwise-wine-list-2026-11-28.txt line 11177: bin 34574, 2023, 750ml, 65)"
+    },
+    {
+      "target": "wine:Domaine Faiveley Bourgogne Rouge 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1478 (page:binwise-wine-list-2026-11-28.txt line 7680: bin 22651, 2022, 750ml, 90)"
+    },
+    {
+      "target": "wine:Marcel Lapierre Morgon 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2175 (page:binwise-wine-list-2026-11-28.txt line 11277: bin 289213, 2023, 750ml, 95)"
+    },
+    {
+      "target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2160 (page:binwise-wine-list-2026-11-28.txt line 11202: bin 28362, 2022, 750ml, 115)"
+    },
+    {
+      "target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1923 (page:binwise-wine-list-2026-11-28.txt line 9975: bin 23374, 2013, 750ml, 138)"
+    },
+    {
+      "target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1963 (page:binwise-wine-list-2026-11-28.txt line 10183: bin 24761, 2019, 750ml, 175)"
+    },
+    {
+      "target": "wine:Domaine Henri Gouges ‘Les Pruliers’ Nuits-Saint-Georges Premier Cru 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1898 (page:binwise-wine-list-2026-11-28.txt line 9848: bin 25571, 2016, 750ml, 245)"
+    },
+    {
+      "target": "wine:Domaine Joseph Drouhin ‘Clos des Mouches’ Beaune Premier Cru 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1976 and n=1981 (page:binwise-wine-list-2026-11-28.txt line 10252: bin 27151, 2015, 750ml, 245)"
+    },
+    {
+      "target": "wine:Domaine Georges Roumier ‘Clos de la Bussière’ Morey-Saint-Denis Premier Cru 2014",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1648 (page:binwise-wine-list-2026-11-28.txt line 8566: bin 287142, 2014, 750ml, 320)"
+    },
+    {
+      "target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2063 (page:binwise-wine-list-2026-11-28.txt line 10695: bin 34351, 2014, 750ml, 380)"
+    },
+    {
+      "target": "wine:Domaine Jean Grivot Echézeaux Grand Cru 2011",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1768 (page:binwise-wine-list-2026-11-28.txt line 9182: bin 26764, 2011, 750ml, 450)"
+    },
+    {
+      "target": "wine:Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1678 (page:binwise-wine-list-2026-11-28.txt line 8722: bin 22537, 2012, 750ml, 1560)"
+    },
+    {
+      "target": "wine:Domaine de la Romanée-Conti Echézeaux Grand Cru 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1776 (page:binwise-wine-list-2026-11-28.txt line 9222: bin 26733, 2015, 750ml, 1650)"
+    },
+    {
+      "target": "wine:Domaine Armand Rousseau ‘Clos Saint Jacques’ Gevrey-Chambertin Premier Cru 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1549 (page:binwise-wine-list-2026-11-28.txt line 8061: bin 23651, 2019, 750ml, 2300)"
+    },
+    {
+      "target": "wine:Domaine de la Romanée-Conti La Tâche Grand Cru 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1840 (page:binwise-wine-list-2026-11-28.txt line 9552: bin 28426, 2012, 750ml, 3800)"
+    },
+    {
+      "target": "wine:Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1832 (page:binwise-wine-list-2026-11-28.txt line 9510: bin 28538, 2014, 750ml, 12500)"
+    },
+    {
+      "target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2419 (page:binwise-wine-list-2026-11-28.txt line 12512: bin 28352, 2021, 750ml, 60)"
+    },
+    {
+      "target": "wine:La Chapelle de Meyney Saint-Estèphe 2018",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2202 (page:binwise-wine-list-2026-11-28.txt line 11415: bin 26311, 2018, 750ml, 80)"
+    },
+    {
+      "target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2209 (page:binwise-wine-list-2026-11-28.txt line 11452: bin 26723, 2018, 750ml, 135)"
+    },
+    {
+      "target": "wine:Château Bellegrave Pomerol 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2362 (page:binwise-wine-list-2026-11-28.txt line 12225: bin 26111, 2019, 750ml, 190)"
+    },
+    {
+      "target": "wine:Château Talbot Saint-Julien 4ème Cru Classé 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2302 (page:binwise-wine-list-2026-11-28.txt line 11919: bin 33111, 2019, 750ml, 245)"
+    },
+    {
+      "target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2205 (page:binwise-wine-list-2026-11-28.txt line 11432: bin 26123, 2008, 750ml, 295)"
+    },
+    {
+      "target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2259 (page:binwise-wine-list-2026-11-28.txt line 11702: bin 26411, 2004, 750ml, 325)"
+    },
+    {
+      "target": "wine:Clos L’Église Pomerol 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2389 (page:binwise-wine-list-2026-11-28.txt line 12360: bin 25623, 2019, 750ml, 325)"
+    },
+    {
+      "target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2346 (page:binwise-wine-list-2026-11-28.txt line 12143: bin 26732, 2002, 750ml, 700)"
+    },
+    {
+      "target": "wine:Château Mouton-Rothschild Pauillac 1er Cru Classé 2005",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2243 (page:binwise-wine-list-2026-11-28.txt line 11622: bin 27232, 2005, 750ml, 1400)"
+    },
+    {
+      "target": "wine:Château Margaux 1er Cru Classé 2007",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2319 (page:binwise-wine-list-2026-11-28.txt line 12006: bin 34334, 2007, 750ml, 1425)"
+    },
+    {
+      "target": "wine:Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2403 (page:binwise-wine-list-2026-11-28.txt line 12432: bin 288242, 2008, 750ml, 1450)"
+    },
+    {
+      "target": "wine:Château Lafite-Rothschild Pauillac 1er Cru Classé 2004",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2218 (page:binwise-wine-list-2026-11-28.txt line 11497: bin 22274, 2004, 750ml, 2100)"
+    },
+    {
+      "target": "wine:Château Latour Pauillac 1er Cru Classé 2005",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2232 (page:binwise-wine-list-2026-11-28.txt line 11567: bin 261510, 2005, 750ml, 2130)"
+    },
+    {
+      "target": "wine:Pétrus Pomerol 1980",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2390 (page:binwise-wine-list-2026-11-28.txt line 12365: bin 21131, 1980, 750ml, 7700)"
+    },
+    {
+      "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2228 and n=3498 (page:binwise-wine-list-2026-11-28.txt line 11547: bin 27340, 1946, 750ml, 4100)"
+    },
+    {
+      "target": "wine:Château Trotanoy Pomerol 1946",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2386 and n=3499 (page:binwise-wine-list-2026-11-28.txt line 12345: bin 27345, 1946, 750ml, 3700)"
+    },
+    {
+      "target": "wine:Château-Figeac Saint-Émilion Premier Grand Cru Classé 1946",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2408 and n=3501 (page:binwise-wine-list-2026-11-28.txt line 12457: bin 27362, 1946, 750ml, 3200)"
+    },
+    {
+      "target": "wine:Château Canon Saint-Émilion Premier Grand Cru Classé 1946",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2395 and n=3500 (page:binwise-wine-list-2026-11-28.txt line 12392: bin 27346, 1946, 750ml, 3100)"
+    },
+    {
+      "target": "wine:Alain Graillot Crozes-Hermitage 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2528 (page:binwise-wine-list-2026-11-28.txt line 13075: bin 223316, 2015, 750ml, 90)"
+    },
+    {
+      "target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2616 (page:binwise-wine-list-2026-11-28.txt line 13521: bin 27732, 2023, 750ml, 95)"
+    },
+    {
+      "target": "wine:André Perret Condrieu 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1105 (page:binwise-wine-list-2026-11-28.txt line 5711: bin 22331, 2019, 750ml, 165)"
+    },
+    {
+      "target": "wine:René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2493 (page:binwise-wine-list-2026-11-28.txt line 12894: bin 24753, 2012, 750ml, 170)"
+    },
+    {
+      "target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2587 (page:binwise-wine-list-2026-11-28.txt line 13374: bin 24751, 2020, 750ml, 195)"
+    },
+    {
+      "target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2560 (page:binwise-wine-list-2026-11-28.txt line 13239: bin 25252, 2007, 750ml, 275)"
+    },
+    {
+      "target": "wine:Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2593 (page:binwise-wine-list-2026-11-28.txt line 13404: bin 284217, 2014, 750ml, 295)"
+    },
+    {
+      "target": "wine:Auguste Clape Cornas 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2535 (page:binwise-wine-list-2026-11-28.txt line 13112: bin 34534, 2016, 750ml, 318)"
+    },
+    {
+      "target": "wine:Domaine Jean-Louis Chave Hermitage 2013",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2523 (page:binwise-wine-list-2026-11-28.txt line 13048: bin 24442, 2013, 750ml, 490)"
+    },
+    {
+      "target": "wine:E. Guigal ‘La Mouline’ Côte-Rôtie 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2481 (page:binwise-wine-list-2026-11-28.txt line 12834: bin 27243, 2012, 750ml, 1100)"
+    },
+    {
+      "target": "wine:Château Rayas Châteauneuf-du-Pape 2011",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2575 (page:binwise-wine-list-2026-11-28.txt line 13314: bin 22458, 2011, 750ml, 1200)"
+    },
+    {
+      "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3401 (page:binwise-wine-list-2026-11-28.txt line 17526: bin 1379, 2016, 750ml, 70)"
+    },
+    {
+      "target": "wine:Fattoria di Fèlsina Chianti Classico 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3264 (page:binwise-wine-list-2026-11-28.txt line 16820: bin 14062, 2022, 750ml, 90)"
+    },
+    {
+      "target": "wine:Produttori del Barbaresco Barbaresco 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3112 (page:binwise-wine-list-2026-11-28.txt line 16050: bin 16122, 2020, 750ml, 95)"
+    },
+    {
+      "target": "wine:CVNE ‘Imperial’ Rioja Reserva 2018",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3393 (page:binwise-wine-list-2026-11-28.txt line 17486: bin 10422, 2018, 750ml, 110)"
+    },
+    {
+      "target": "wine:Tenuta San Guido ‘Guidalberto’ Toscana 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3333 (page:binwise-wine-list-2026-11-28.txt line 17171: bin 17743, 2022, 750ml, 150)"
+    },
+    {
+      "target": "wine:Fattoria di Fèlsina ‘Rancia’ Chianti Classico Riserva 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3265 (page:binwise-wine-list-2026-11-28.txt line 16825: bin 16433, 2019, 750ml, 165)"
+    },
+    {
+      "target": "wine:Produttori del Barbaresco ‘Asili’ Barbaresco 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3130 (page:binwise-wine-list-2026-11-28.txt line 16140: bin 21742, 2019, 750ml, 185)"
+    },
+    {
+      "target": "wine:Dominio de Pingus ‘Flor de Pingus’ Ribera del Duero 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3423 (page:binwise-wine-list-2026-11-28.txt line 17642: bin 16161, 2022, 750ml, 215)"
+    },
+    {
+      "target": "wine:La Rioja Alta ‘Gran Reserva 904’ Rioja 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3400 (page:binwise-wine-list-2026-11-28.txt line 17521: bin 179221, 2015, 750ml, 250)"
+    },
+    {
+      "target": "wine:Bartolo Mascarello Barolo 2017",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3142 (page:binwise-wine-list-2026-11-28.txt line 16202: bin 184221, 2017, 750ml, 340)"
+    },
+    {
+      "target": "wine:Gaja Barbaresco 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3116 (page:binwise-wine-list-2026-11-28.txt line 16070: bin 16332, 2012, 750ml, 380)"
+    },
+    {
+      "target": "wine:Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3297 (page:binwise-wine-list-2026-11-28.txt line 16989: bin 18542, 2012, 750ml, 425)"
+    },
+    {
+      "target": "wine:Tenuta San Guido ‘Sassicaia’ Bolgheri Sassicaia 2018",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3334 (page:binwise-wine-list-2026-11-28.txt line 17176: bin 32686, 2018, 750ml, 515)"
+    },
+    {
+      "target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3317 (page:binwise-wine-list-2026-11-28.txt line 17091: bin 17913, 2010, 750ml, 720)"
+    },
+    {
+      "target": "wine:Vega Sicilia ‘Único’ Ribera del Duero 2009",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3427 (page:binwise-wine-list-2026-11-28.txt line 17662: bin 287122, 2009, 750ml, 850)"
+    },
+    {
+      "target": "wine:Ornellaia ‘Masseto’ Toscana 2011",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3318 (page:binwise-wine-list-2026-11-28.txt line 17096: bin 27143, 2011, 750ml, 1080)"
+    },
+    {
+      "target": "wine:Chappellet ‘Mountain Cuvée’ Napa Valley 2024",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=41 (page:binwise-wine-list-2026-11-28.txt line 226: bin 14342, 2024, 750ml, 90)"
+    },
+    {
+      "target": "wine:Duckhorn Napa Valley Cabernet Sauvignon 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=43 and n=2832 (page:binwise-wine-list-2026-11-28.txt line 236: bin 1876, 2022, 750ml, 90)"
+    },
+    {
+      "target": "wine:Frog’s Leap ‘Estate’ Rutherford Cabernet Sauvignon 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2847 (page:binwise-wine-list-2026-11-28.txt line 14701: bin 109222, 2021, 750ml, 165)"
+    },
+    {
+      "target": "wine:Caymus Napa Valley Cabernet Sauvignon 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2774 (page:binwise-wine-list-2026-11-28.txt line 14336: bin 1726, 2023, 750ml, 180)"
+    },
+    {
+      "target": "wine:Shafer ‘One Point Five’ Stags Leap District Cabernet Sauvignon 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2967 (page:binwise-wine-list-2026-11-28.txt line 15301: bin 183221, 2023, 750ml, 250)"
+    },
+    {
+      "target": "wine:Silver Oak Napa Valley Cabernet Sauvignon 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2968 (page:binwise-wine-list-2026-11-28.txt line 15306: bin 1588, 2020, 750ml, 360)"
+    },
+    {
+      "target": "wine:Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3028 (page:binwise-wine-list-2026-11-28.txt line 15610: bin 16131, 2012, 750ml, 410)"
+    },
+    {
+      "target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2013",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2896 (page:binwise-wine-list-2026-11-28.txt line 14946: bin 18727, 2013, 750ml, 440)"
+    },
+    {
+      "target": "wine:Caymus ‘Special Selection’ Napa Valley Cabernet Sauvignon 2018",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2776 (page:binwise-wine-list-2026-11-28.txt line 14346: bin 16171, 2018, 750ml, 480)"
+    },
+    {
+      "target": "wine:Dominus Estate Napa Valley 2014",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2831 (page:binwise-wine-list-2026-11-28.txt line 14621: bin 17733, 2014, 750ml, 495)"
+    },
+    {
+      "target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2873 (page:binwise-wine-list-2026-11-28.txt line 14831: bin 17761, 2009, 750ml, 540)"
+    },
+    {
+      "target": "wine:Opus One Napa Valley 2010",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2925 (page:binwise-wine-list-2026-11-28.txt line 15091: bin 145112, 2010, 750ml, 775)"
+    },
+    {
+      "target": "wine:Harlan Estate Oakville 2006",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2851 (page:binwise-wine-list-2026-11-28.txt line 14721: bin 16665, 2006, 750ml, 1250)"
+    },
+    {
+      "target": "wine:Screaming Eagle ‘Second Flight’ Napa Valley 2012",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3106 (page:binwise-wine-list-2026-11-28.txt line 16015: bin 181131, 2012, 750ml, 1400)"
+    },
+    {
+      "target": "wine:Ridge ‘Three Valleys’ Sonoma County 2023",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3087 (page:binwise-wine-list-2026-11-28.txt line 15914: bin 15142, 2023, 750ml, 60)"
+    },
+    {
+      "target": "wine:Piedrasassi ‘Bien Nacido Vineyard’ Santa Maria Valley Syrah 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3049 (page:binwise-wine-list-2026-11-28.txt line 15720: bin 13362, 2021, 750ml, 80)"
+    },
+    {
+      "target": "wine:Ridge ‘Lytton Springs’ Dry Creek Valley 2022",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3085 (page:binwise-wine-list-2026-11-28.txt line 15904: bin 16719, 2022, 750ml, 120)"
+    },
+    {
+      "target": "wine:Penfolds ‘Bin 389’ Cabernet Shiraz 2019",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3483 (page:binwise-wine-list-2026-11-28.txt line 17965: bin 121322, 2019, 750ml, 145)"
+    },
+    {
+      "target": "wine:Kosta Browne Sonoma Coast Pinot Noir 2021",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2674 (page:binwise-wine-list-2026-11-28.txt line 13827: bin 14612, 2021, 750ml, 230)"
+    },
+    {
+      "target": "wine:Duckhorn ‘Three Palms Vineyard’ Napa Valley Merlot 2020",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3063 (page:binwise-wine-list-2026-11-28.txt line 15792: bin 141234, 2020, 750ml, 240)"
+    },
+    {
+      "target": "wine:Château Musar Bekaa Valley 2003",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=2460 (page:binwise-wine-list-2026-11-28.txt line 12726: bin 33512, 2003, 750ml, 285)"
+    },
+    {
+      "target": "wine:Penfolds ‘Grange’ Shiraz 2004",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3484 (page:binwise-wine-list-2026-11-28.txt line 17970: bin 11723, 2004, 750ml, 650)"
+    },
+    {
+      "target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1255 (page:binwise-wine-list-2026-11-28.txt line 6499: bin 27501, 2010, 750ml, 85)"
+    },
+    {
+      "target": "wine:Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3512 (page:binwise-wine-list-2026-11-28.txt line 18118: bin 19341, 2006, 750ml, 90)"
+    },
+    {
+      "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1200 (page:binwise-wine-list-2026-11-28.txt line 6218: bin 28461, 2018, 750ml, 95)"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=645 and n=3513 (page:binwise-wine-list-2026-11-28.txt line 3336: bin 33431, 2009, 750ml, 135)"
+    },
+    {
+      "target": "wine:Kracher ‘Cuvée’ Auslese Burgenland 2017",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3527 (page:binwise-wine-list-2026-11-28.txt line 18201: bin 19234, 2017, 750ml, 190)"
+    },
+    {
+      "target": "wine:Château Climens Barsac Premier Cru Classé 2010",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3502 (page:binwise-wine-list-2026-11-28.txt line 18068: bin 192821, 2010, 750ml, 200)"
+    },
+    {
+      "target": "wine:Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3515 (page:binwise-wine-list-2026-11-28.txt line 18135: bin 192231, 2015, 750ml, 225)"
+    },
+    {
+      "target": "wine:Château Suduiraut Sauternes Premier Cru Classé 2010",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3504 (page:binwise-wine-list-2026-11-28.txt line 18078: bin 19142, 2010, 750ml, 230)"
+    },
+    {
+      "target": "wine:Trimbach Gewurztraminer Vendanges Tardives 2007",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=1045 (page:binwise-wine-list-2026-11-28.txt line 5400: bin 29958, 2007, 750ml, 295)"
+    },
+    {
+      "target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3526 (page:binwise-wine-list-2026-11-28.txt line 18194: bin 19321, 1997, 750ml, 500)"
+    },
+    {
+      "target": "wine:Château Gilette ‘Crème de Tête’ Sauternes 1989",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3503 (page:binwise-wine-list-2026-11-28.txt line 18073: bin 19112, 1989, 750ml, 515)"
+    },
+    {
+      "target": "wine:Château d’Yquem Sauternes 2007",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3508 (page:binwise-wine-list-2026-11-28.txt line 18098: bin 192842, 2007, 750ml, 850)"
+    },
+    {
+      "target": "wine:Feist Late Bottled Vintage Port 2006",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3542 (page:binwise-wine-list-2026-11-28.txt line 18285: bin 193212, 2006, 750ml, 60)"
+    },
+    {
+      "target": "wine:Sandeman Late Bottled Vintage Port 1999",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3555 (page:binwise-wine-list-2026-11-28.txt line 18350: bin 19243, 1999, 750ml, 75)"
+    },
+    {
+      "target": "wine:Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3559 (page:binwise-wine-list-2026-11-28.txt line 18370: bin 19321, 1987, 750ml, 185)"
+    },
+    {
+      "target": "wine:Riveyrac Rivesaltes 1975",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3528 (page:binwise-wine-list-2026-11-28.txt line 18209: bin 193312, 1975, 750ml, 190)"
+    },
+    {
+      "target": "wine:Graham’s Vintage Port 2000",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3546 (page:binwise-wine-list-2026-11-28.txt line 18305: bin 19111, 2000, 750ml, 200)"
+    },
+    {
+      "target": "wine:Broadbent ‘Single Cask’ Malvasia Madeira 500 ml 2009",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3529 (page:binwise-wine-list-2026-11-28.txt line 18216: bin 192331, 2009, 500ml, 240)"
+    },
+    {
+      "target": "wine:Dow’s Vintage Port 1985",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3538 (page:binwise-wine-list-2026-11-28.txt line 18265: bin 19221, 1985, 750ml, 260)"
+    },
+    {
+      "target": "wine:Graham’s Vintage Port 1983",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3545 (page:binwise-wine-list-2026-11-28.txt line 18300: bin 191212, 1983, 750ml, 265)"
+    },
+    {
+      "target": "wine:Niepoort Vintage Port 1987",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3552 (page:binwise-wine-list-2026-11-28.txt line 18335: bin 192913, 1987, 750ml, 305)"
+    },
+    {
+      "target": "wine:Taylor Fladgate Vintage Port 1977",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3557 (page:binwise-wine-list-2026-11-28.txt line 18360: bin 19222, 1977, 750ml, 580)"
+    },
+    {
+      "target": "wine:Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+      "field": "serviceNote",
+      "op": "replace",
+      "value": {
+        "from": "On the Binwise bottle list of 3 October 2026",
+        "to": "On the Binwise bottle list of 28 November 2026"
+      },
+      "reason": "The Binwise list of 28 November 2026 prints this bottle as the note quotes it, the same bin, size, vintage and price as on 3 October 2026, so the note takes the date of the list in hand (proved by _staging/nov28-redate.mjs)",
+      "source": "research/winelist-2026-11-28.json n=3531 (page:binwise-wine-list-2026-11-28.txt line 18226: bin 29088, 1894, 750ml, 3200)"
     }
   ]
 }
