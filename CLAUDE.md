@@ -31,7 +31,11 @@ build may file a menu and file it as past in one run, the menu's id minted in
 memory. `brennans-holiday-past.test.ts` covers both, the refusals included.
 The Thanksgiving Day menu was filed as past by hand, in 74 entries; the next
 day's menu takes one, written beside the menu while its facts are fresh
-(`_staging/xmas-past.overrides.json`).
+(`_staging/xmas-past.overrides.json`). A meal is added where it stands: op
+`add` with field `meals` on `house` (value `{ name, days, hours }`) or on a
+dish or a drink (value the meal's name) appends one and refuses one already
+there, so the night's chunk never restates a list another chunk of the same
+edition edits (the everyday hours), whatever order they merge in.
 
 ## The fixed price menu and the pours, 22 November 2026
 

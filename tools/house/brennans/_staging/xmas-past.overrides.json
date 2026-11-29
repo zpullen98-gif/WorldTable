@@ -1,0 +1,30 @@
+{
+ "about": "NOT PART OF THE EDITION. The one entry that files the Christmas Eve Menu as past, written on 29 November 2026 to be merged on or after 25 December 2026 as an edition of its own: set its tombstone to the builtAt of the last edition that carried the menu plus one millisecond, append it to overrides.json, move the pins the spec lists and cut. It builds only after the chunks that file the menu and its dishes.",
+ "entries": [
+  {
+   "target": "tasting:Christmas Eve Menu",
+   "op": "past",
+   "value": {
+    "tombstone": "SET-ME: the builtAt of the last edition that carried the menu, plus one millisecond (for instance 2026-12-01T15:00:00.001Z)",
+    "section": "Past Christmas Eve 2026",
+    "left": "It was one of the {course} on the Christmas Eve Menu, the three course menu served on Christmas Eve, Thursday, December 24, 2026, only. Nothing took its place: the menu was for that one night, and the night has passed. The dish is kept here to be read, not sold.",
+    "joined": [
+     {
+      "dish": "Turtle Soup",
+      "from": "What changes on Christmas Eve?",
+      "q": "What changed on Christmas Eve 2026?",
+      "a": "On Christmas Eve, Thursday, December 24, 2026, the Turtle Soup was one of the five appetizers on the Christmas Eve Menu, three courses for $85, with no price of its own there. The page printed it as “Turtle Soup: Brown Butter Spinach, Grated Egg, Aged Sherry”: the everyday line without its first words, “100% Turtle Meat”. That menu was for the one night and is past; the soup is served and described as the everyday menus print it."
+     },
+     {
+      "dish": "World Famous Bananas Foster",
+      "from": "What changes on Christmas Eve?",
+      "q": "What changed on Christmas Eve 2026?",
+      "a": "On Christmas Eve, Thursday, December 24, 2026, the Bananas Foster was one of the four desserts on the Christmas Eve Menu, three courses for $85, and the only one that cost more: the page printed “choice of (*$5 upcharge for Bananas Foster)” over the desserts, and a line without butter or “Flambéed Tableside”. That menu was for the one night and is past; the Foster is served, priced and flamed as the everyday dessert menu prints it."
+     }
+    ]
+   },
+   "reason": "Christmas Eve 2026 has passed: the menu was served on Thursday, December 24, 2026 only. One entry files the whole night as past: the menu retires under the tombstone, its twelve dishes file under Past Christmas Eve 2026 each with a note saying why, the Turtle Soup and the Bananas Foster go back to their own three meals with their Christmas Eve note put in the past tense, Christmas Eve leaves the meals of the house, and the lineup asks and the scenarios about the night alone leave as moot.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (the menu, served Thursday, December 24, 2026)"
+  }
+ ]
+}

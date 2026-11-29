@@ -192,6 +192,33 @@ describe("the Brennan's builder: a second holiday menu, and its day after in one
 		expect(e.menuProblems(b, isPast)).toEqual([]);
 	}, 300_000);
 
+	it('adds the night to the house’s meals and to a dish’s meals where they stand, so no chunk restates a list another edits', async () => {
+		/* The same edition with the two sets replaced by adds, and an everyday edit of the meals filed first, as another chunk would. */
+		const EVERYDAY: Entry = { target: 'house', field: 'meals', reason: 'test', value: MEALS.value.slice(0, 2).map((m: Entry) => Object.assign({}, m, m.name === 'Dinner' ? { hours: '5 pm to 10 pm' } : {})) };
+		const ADD_MEAL: Entry = { target: 'house', op: 'add', field: 'meals', reason: 'test', value: MEALS.value[2] };
+		const ADD_SOUP: Entry = { target: 'dish:Turtle Soup', op: 'add', field: 'meals', reason: 'test', value: MEAL };
+		const whole = WHOLE.map((e) => (e === MEALS ? ADD_MEAL : e === SOUP ? ADD_SOUP : e));
+		const dir = tree([EVERYDAY, ...whole]);
+		const r = await build(dir);
+		expect(r.status, r.stderr).toBe(0);
+		const a = built(dir);
+		expect(a.meals).toEqual([...EVERYDAY.value, MEALS.value[2]]);
+		expect(a.dishes.find((d: Entry) => d.name === 'Turtle Soup').meals).toEqual([...SOUP_MEALS, MEAL]);
+		/* The day after takes the night off both, as it does from a list set whole. */
+		append(dir, [past()]);
+		const s = await build(dir);
+		expect(s.status, s.stderr).toBe(0);
+		const b = built(dir);
+		expect(b.meals).toEqual(EVERYDAY.value);
+		expect(b.dishes.find((d: Entry) => d.name === 'Turtle Soup').meals).toEqual(SOUP_MEALS);
+		/* A meal the list already holds is refused, on the house and on a dish. */
+		const twice = await Promise.all([[...whole, ADD_MEAL], [...whole, ADD_SOUP]].map((x) => build(tree(x))));
+		expect(twice[0].status).toBe(1);
+		expect(twice[0].stderr).toMatch(/the house already lists Test Yule on One night/);
+		expect(twice[1].status).toBe(1);
+		expect(twice[1].stderr).toMatch(/dish:Turtle Soup is already served at Test Yule/);
+	}, 300_000);
+
 	it('refuses what the day after could get wrong, each with the entry named', async () => {
 		const cases: Array<[string, Entry[], RegExp]> = [
 			['past on a tasting menu of the house', [...WHOLE, past({}, 'tasting:Dinner Tasting Menu')], /past goes on a fixed price menu filed with tasting:\+/],

@@ -851,6 +851,21 @@ overrides.entries.forEach((e, n) => {
 			videoAdds.push(newVideo(v, n));
 			applied.push({ n, op, target: e.target });
 			return;
+		} else if (e.field === 'meals' && rec && ['house', 'dishes', 'cocktails'].includes(list)) {
+			/* A meal added where it stands (the Christmas Eve edition, 29 November 2026): the house gains one
+			   { name, days, hours } after its meals, a dish or a drink gains one meal name after its own, and
+			   neither list is restated, so an entry that edits the same list in another chunk of the edition
+			   (the hours of the everyday meals) is not undone by the order the chunks merge in. */
+			if (list === 'house') {
+				const str = (x) => typeof x === 'string' && x.trim() !== '';
+				if (!v || typeof v !== 'object' || Array.isArray(v) || !['name', 'days', 'hours'].every((k) => str(v[k])) || Object.keys(v).length !== 3) fail(`${REL(OVERRIDES)} entry ${n}: a meal added to the house is { name, days, hours }, each text`);
+				if (rec.meals.some((m) => m && m.name === v.name && m.days === v.days)) fail(`${REL(OVERRIDES)} entry ${n}: the house already lists ${v.name} on ${v.days}`);
+				rec.meals.push({ name: v.name, days: v.days, hours: v.hours });
+			} else {
+				if (typeof v !== 'string' || !v.trim()) fail(`${REL(OVERRIDES)} entry ${n}: a meal added to ${e.target} is the meal's name, as text`);
+				if (rec.meals.includes(v)) fail(`${REL(OVERRIDES)} entry ${n}: ${e.target} is already served at ${v}`);
+				rec.meals.push(v);
+			}
 		} else if (e.field === 'kept' && rec) {
 			rec.kept.push({ q: v.q, a: v.a });
 		} else if (list === 'house' && e.field === 'sources') {
