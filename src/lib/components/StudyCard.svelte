@@ -502,7 +502,8 @@
 					{/each}
 				</ul>
 			{/if}
-			{#if lineup.disputes.length}
+			<!-- The open case stays the first branch and the two lists sit flush against it, so a card with no settled dispute keeps the very bytes it had. -->
+			{#snippet openDisputes()}
 				<h4 class="eyebrow">{say('disagree')}</h4>
 				<ul class="plain">
 					{#each lineup.disputes as d (d.id)}
@@ -512,12 +513,18 @@
 						</li>
 					{/each}
 				</ul>
-			{/if}
-			{#if lineup.settled.length}
+			{/snippet}{#snippet settledDisputes()}
 				<h4 class="eyebrow">{say('settled')}</h4>
 				<ul class="plain">
 					{#each lineup.settled as d (d.id)}<li>{d.resolution}</li>{/each}
 				</ul>
+			{/snippet}{#if lineup.disputes.length && !lineup.settled.length}
+				{@render openDisputes()}
+			{:else if lineup.disputes.length}
+				{@render openDisputes()}
+				{@render settledDisputes()}
+			{:else if lineup.settled.length}
+				{@render settledDisputes()}
 			{/if}
 			{#if otherMixUps.length}
 				<h4 class="eyebrow">{say('mixUp')}</h4>
