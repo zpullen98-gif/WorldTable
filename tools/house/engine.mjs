@@ -346,6 +346,10 @@ export function isSidesSection(section) {
    pour (the builder's op pours writes it, from the Dinner Pairing Wines sheet of 22 November 2026). Not
    one of the fixed questions: the words are the house's, quoted, and no range holds them. */
 export const SHEET_Q = 'What does the pairing sheet say?';
+/* The question a past dish's kept note stands under when it says why it is past (the Thanksgiving Day
+   dishes of 26 November 2026 carry it, written by hand; the builder's op past writes it for every dish
+   of a fixed price menu whose day is done). Not one of the fixed questions: no range holds it. */
+export const LEFT_Q = 'Why did it leave the menu?';
 
 /* The counts the Brennan's pack must carry: the guide's 47 dishes plus the 8 children's plates, the
    7 Bubbles snacks and, from the 12:30 edition of 17 October 2026, the 8 dishes of the Fall 2026

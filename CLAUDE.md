@@ -8,6 +8,31 @@ policy, terms, pricing page, legal footer, disclaimer, paywall, subscription,
 account or permission gating, and none may be added, whatever the reason given.
 The Table's Privacy and Terms links left its footer and More page in 3ab600b.
 
+## A second holiday menu and its day after, 29 November 2026
+
+The Thanksgiving routes carry a second fixed price menu as they stand (the
+Christmas Eve Menu of 24 December 2026 beside the Thanksgiving Day menu already
+filed as past): nothing in them names a day. Two things were added before the
+edition that uses them, and the shipped house still builds to the same bytes.
+A lineup ask may say `until`, the name of the fixed price menu its question is
+about; the key is the builder's alone. And the op `past` on a fixed price menu
+filed with `tasting:+` is the whole day after in one entry, value
+`{ tombstone, section, left, sidesLeft?, joined? }`: the menu retires under the
+tombstone; every dish filed with `fixedPriceOn` naming it moves to `section`
+(a name `isPast` reads) and gains `left` under `LEFT_Q` (engine.mjs, "Why did
+it leave the menu?"), `{course}` read as "five appetizers"; its sides move to
+`section` and ` sides` with `sidesLeft`; a dish the house serves anyway loses
+the menu's meal and, when `joined` names it, has its note of the day replaced
+where it stands by the past tense one; the meal leaves `house.meals`; and each
+ask that says `until` the menu, and each ask or scenario whose items are all
+dishes moved here, is left out with its id in `house.removed` under the same
+tombstone. A mix-up stays: the engine deals none with a past side. A staged dry
+build may file a menu and file it as past in one run, the menu's id minted in
+memory. `brennans-holiday-past.test.ts` covers both, the refusals included.
+The Thanksgiving Day menu was filed as past by hand, in 74 entries; the next
+day's menu takes one, written beside the menu while its facts are fresh
+(`_staging/xmas-past.overrides.json`).
+
 ## The fixed price menu and the pours, 22 November 2026
 
 The builder's routes for the Thanksgiving edition, added before the edition

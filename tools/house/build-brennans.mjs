@@ -33,7 +33,11 @@
       tasting files with tastingPour (no price, its pours, its vintage empty where the page prints none).
       The op pours on a tasting writes every course's pour from one table, each row quoted from a page;
       the op answer on the house takes a lineup ask a newer page answers out under a tombstone; and a
-      menu filed with tasting:+ retires like a dish once its day has passed.
+      menu filed with tasting:+ retires like a dish once its day has passed. The op past on a fixed price
+      menu (the Christmas Eve Menu of 24 December 2026) is that whole day after in one entry: the menu
+      retired, its own dishes under a past section with a note saying why, the dishes the house serves
+      anyway back to their own meals, the day off the house's meals, and the asks and the scenarios
+      about the day alone out under the same tombstone (an ask:+ may say until, naming the menu).
       A term links the items its words reach;
       items on term:<term> (or on its term:+ add) names more by exact name, an unknown name failing
       the build, and notItems takes one off. An add on video:+ files one video in the
@@ -88,7 +92,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
-import { americanise, checkArgs, EDITION_TS, editionInFuture, PACK, readFragments, componentsDir, STAGING, stagingNames, stagingOverrideFiles, stagingFragmentFiles, pastProblems, menuProblems, SHEET_Q, sourceText as pageText } from './engine.mjs';
+import { americanise, checkArgs, EDITION_TS, editionInFuture, PACK, readFragments, componentsDir, STAGING, stagingNames, stagingOverrideFiles, stagingFragmentFiles, pastProblems, menuProblems, isSidesSection, SHEET_Q, LEFT_Q, sourceText as pageText } from './engine.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(HERE, 'brennans');
@@ -592,6 +596,14 @@ const tastingPourNames = [];
    so a device drops the question nobody touched. It is the way a staged chunk retires an ask without
    editing the entry that filed it; the id must be an ask this build would otherwise file. */
 const answered = [];
+/* THE DAY AFTER, IN ONE ENTRY (op past on a fixed price menu; the Christmas Eve edition, November 2026).
+   A lineup ask may say until, the name of the fixed price menu its question is about (the hours of the
+   night, the upcharge on a dessert): the builder's alone, never in the pack. When that menu is filed as
+   past the ask is moot and leaves under the menu's tombstone, as does an ask or a scenario that names
+   only dishes the menu's passing files as past. untilAsks holds each such ask's entry, checked once the
+   overrides are applied: the menu it names must be a fixed price menu of this build. */
+const untilAsks = [];
+const COUNT_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 /* The page text a quoted row is held to (the guide and every page snapshot), read once, whitespace
    folded and the quotes written straight, as the row is before it is looked for. */
 let pageHay = null;
@@ -700,6 +712,92 @@ overrides.entries.forEach((e, n) => {
 		applied.push({ n, op, target: e.target });
 		return;
 	}
+	/* THE DAY'S MENU FILED AS PAST: op past on tasting:<name>, the name of a fixed price menu an earlier
+	   entry filed with tasting:+. value { tombstone, section, left, sidesLeft?, joined? }:
+	   - tombstone: an ISO time, the last edition that carried the menu plus a millisecond (as retire);
+	   - section: where the menu's own dishes are filed, a name the engine's isPast reads ("Past Christmas
+	     Eve 2026"); its sides, the dishes of a sides section served at the menu's meal alone, file under
+	     that name and " sides";
+	   - left: the note each of its own dishes gains under LEFT_Q, with {course} where the course is said
+	     ("It was one of the {course} on the ..." reads "one of the five appetizers"); sidesLeft the same
+	     note for a side, required when the menu has sides;
+	   - joined: [{ dish, from, q, a }], one for a dish the house serves at other meals too, whose note
+	     under the question "from" is replaced where it stands by { q, a } (the same facts in the past tense).
+	   What the entry does, and nothing else: the menu retires under the tombstone; every dish filed with
+	   fixedPriceOn naming it moves to the section and gains the note; every other dish on its courses
+	   loses the menu's meal and keeps its own; the meal leaves the house's meals; and each lineup ask and
+	   each scenario about the day alone (an ask that says until this menu; an ask or a scenario whose
+	   items are all dishes moved here) is left out of the house, its id in house.removed under the
+	   tombstone. Names, ids, marks, pairings and every other note stand, and each moved dish keeps the
+	   meal it was served at, as a past record must. */
+	if (op === 'past') {
+		const at = `${REL(OVERRIDES)} entry ${n}`;
+		const v = e.value;
+		const str = (x) => typeof x === 'string' && x.trim() !== '';
+		if (!rec || list !== 'tastings' || rec.fixedPrice !== true) fail(`${at}: past goes on a fixed price menu filed with tasting:+ (tasting:<name>); a dish, a wine or a drink is filed as past by its section`);
+		if (!v || typeof v !== 'object' || Array.isArray(v)) fail(`${at}: past needs value { tombstone, section, left, sidesLeft?, joined? }`);
+		for (const k of Object.keys(v)) if (!['tombstone', 'section', 'left', 'sidesLeft', 'joined'].includes(k)) fail(`${at}: past carries ${k}; its value is { tombstone, section, left, sidesLeft?, joined? }`);
+		const stamp = typeof v.tombstone === 'string' ? Date.parse(v.tombstone) : NaN;
+		if (!Number.isFinite(stamp)) fail(`${at}: past needs value.tombstone, an ISO time (the last edition that carried the menu, plus a millisecond)`);
+		if (!str(v.section) || !lib.isPast({ section: v.section }) || isSidesSection(v.section)) fail(`${at}: past needs value.section, the section the menu's dishes are filed under, beginning "Past " and not a sides section (for instance "Past Christmas Eve 2026")`);
+		if (!str(v.left) || v.left.indexOf('{course}') < 0) fail(`${at}: past needs value.left, the note each dish gains under "${LEFT_Q}", with {course} where its course is said`);
+		if (v.sidesLeft !== undefined && !str(v.sidesLeft)) fail(`${at}: sidesLeft is the note a side gains under "${LEFT_Q}", or is left out`);
+		const joined = v.joined === undefined ? [] : v.joined;
+		if (!Array.isArray(joined) || joined.some((j) => !j || typeof j !== 'object' || !['dish', 'from', 'q', 'a'].every((k) => str(j[k])) || Object.keys(j).length !== 4)) fail(`${at}: joined is a list of { dish, from, q, a }, each text`);
+		const dishOf = (name) => model.dishes.find((d) => !d.retired && (slug(d.name) === slug(name) || (d.idName && slug(d.idName) === slug(name))));
+		const own = new Set(fixedPriceDishes.filter((f) => slug(f.menu) === slug(rec.name)).map((f) => slug(f.name)));
+		const isOwn = (d) => own.has(slug(d.name)) || (d.idName && own.has(slug(d.idName)));
+		const moved = new Set();
+		const stayed = new Set();
+		for (const c of rec.courses) for (const name of c.dishes) {
+			const d = dishOf(name);
+			if (!d) fail(`${at}: ${rec.name}, ${c.label}: names the dish ${name}, which is not a dish in the house`);
+			if (isOwn(d)) {
+				if (lib.isPast(d)) fail(`${at}: ${d.name} is already filed under ${d.section}; past files the menu's dishes itself, so drop the entry that moved it`);
+				d.section = v.section;
+				overrideAt.set(pathOf('dishes', d, 'section'), n);
+				d.kept.push({ q: LEFT_Q, a: v.left.split('{course}').join((COUNT_WORDS[c.dishes.length] || String(c.dishes.length)) + ' ' + c.label.toLowerCase()) });
+				overrideAt.set(pathOf('dishes', d, 'kept[' + (d.kept.length - 1) + ']'), n);
+				moved.add(slug(d.name));
+			} else {
+				if (!d.meals.includes(rec.meal) || d.meals.length < 2) fail(`${at}: ${d.name} is on ${rec.name}, was not filed with fixedPriceOn naming it and is served at no other meal; file it as past by its section, or give it the meals it is served at`);
+				d.meals = d.meals.filter((m) => m !== rec.meal);
+				overrideAt.set(pathOf('dishes', d, 'meals'), n);
+				stayed.add(slug(d.name));
+			}
+		}
+		/* The sides sold beside the menu: no course names them, so they are known by their sides section and by being served at the menu's meal alone. */
+		for (const d of model.dishes) {
+			if (d.retired || lib.isPast(d) || moved.has(slug(d.name)) || !(d.meals.length === 1 && d.meals[0] === rec.meal)) continue;
+			if (!isSidesSection(d.section)) fail(`${at}: ${d.name} is served at ${rec.meal} alone and is on no course of ${rec.name}; name it on the menu, or file it as past by its section before this entry`);
+			if (!str(v.sidesLeft)) fail(`${at}: ${rec.name} has sides (${d.name}); past needs value.sidesLeft, the note a side gains under "${LEFT_Q}"`);
+			d.section = v.section + ' sides';
+			overrideAt.set(pathOf('dishes', d, 'section'), n);
+			d.kept.push({ q: LEFT_Q, a: v.sidesLeft });
+			overrideAt.set(pathOf('dishes', d, 'kept[' + (d.kept.length - 1) + ']'), n);
+			moved.add(slug(d.name));
+		}
+		for (const j of joined) {
+			const d = dishOf(j.dish);
+			if (!d || !stayed.has(slug(d.name))) fail(`${at}: joined names ${j.dish}, which is not a dish ${rec.name} shares with another meal`);
+			const i = d.kept.findIndex((k) => k.q === j.from);
+			if (i < 0) fail(`${at}: joined: ${d.name} keeps no note under "${j.from}"`);
+			if (j.q !== j.from && d.kept.some((k) => k.q === j.q)) fail(`${at}: joined: ${d.name} already keeps a note under "${j.q}"`);
+			d.kept[i] = { q: j.q, a: j.a };
+			overrideAt.set(pathOf('dishes', d, 'kept[' + i + ']'), n);
+		}
+		const before = model.card.meals.length;
+		model.card.meals = model.card.meals.filter((m) => !(m && m.name === rec.meal));
+		if (model.card.meals.length === before) fail(`${at}: the house lists no meal ${rec.meal} to take off its meals`);
+		overrideAt.set(pathOf('house', model.card, 'meals'), n);
+		const onlyMoved = (items) => Array.isArray(items) && items.length > 0 && items.every((i) => moved.has(slug(i)));
+		for (const a of model.asks) if (!a.moot && ((a.until && slug(a.until) === slug(rec.name)) || onlyMoved(a.items))) a.moot = stamp;
+		for (const sc of model.scenarios) if (!sc.moot && onlyMoved(sc.items)) sc.moot = stamp;
+		rec.retired = true;
+		retired.push({ list, key: slug(rec.idName || rec.name), name: rec.name, at: stamp });
+		applied.push({ n, op, target: e.target });
+		return;
+	}
 	if (op === 'answer') {
 		const v = e.value || {};
 		const at = typeof v.tombstone === 'string' ? Date.parse(v.tombstone) : NaN;
@@ -738,7 +836,9 @@ overrides.entries.forEach((e, n) => {
 			if (model.mustKnows.some((k) => slug(k.title) === slug(v.title))) fail(`${REL(OVERRIDES)} entry ${n}: the must-know ${v.title} exists`);
 			model.mustKnows.push({ title: v.title, body: v.body });
 		} else if (list === 'asks') {
-			model.asks.push({ question: v.question, askWhom: v.askWhom || 'manager', items: v.items || [], blocksField: v.blocksField || '' });
+			if (v.until !== undefined && !(typeof v.until === 'string' && v.until.trim())) fail(`${REL(OVERRIDES)} entry ${n}: an ask's until is the name of the fixed price menu its question is about, or is left out`);
+			model.asks.push({ question: v.question, askWhom: v.askWhom || 'manager', items: v.items || [], blocksField: v.blocksField || '', until: v.until || '' });
+			if (v.until) untilAsks.push({ n, until: v.until });
 		} else if (list === 'disputes') {
 			model.disputes.push({ item: v.item || '', field: v.field, a: v.a, b: v.b, resolution: typeof v.resolution === 'string' ? v.resolution : '', idItem: v.item || '', idField: v.field });
 		} else if ((list === 'dishes' || list === 'cocktails') && !rec) {
@@ -795,6 +895,15 @@ overrides.entries.forEach((e, n) => {
 	overrideAt.set(pathOf(list, rec, e.field), n);
 	applied.push({ n, op, target: e.target, field: e.field });
 });
+
+/* An ask that says until names a fixed price menu of this build, served or already filed as past; a
+   staged chunk may hold the asks without the menu, as it may hold the dishes, so there it is a note. */
+for (const u of untilAsks) {
+	const t = model.tastings.find((x) => slug(x.name) === slug(u.until));
+	if (t && t.fixedPrice === true) continue;
+	if (!t && STAGING_NAMES.length) { console.log(`build-brennans: staging note: ${REL(OVERRIDES)} entry ${u.n}: the ask says until ${u.until}, and no menu of that name is in this build; build it with the chunk that files the menu before the merge`); continue; }
+	fail(`${REL(OVERRIDES)} entry ${u.n}: the ask says until ${u.until}, which is not a fixed price menu among the tastings (a tasting:+ add with fixedPrice true)`);
+}
 
 /* A whole item filed by an override: the guide prints it only as a price line or a must-know, or
    the house page the research read prints it. Everything a wing, a drill and Lizzy read must be
@@ -1109,7 +1218,10 @@ house.sources = clean.card.sources;
 if (clean.card.history) house.history = mark(clean.card.history);
 
 for (const r of retired) {
-	const id = ledger[r.list + ':' + r.key];
+	let id = ledger[r.list + ':' + r.key];
+	/* A staged dry build may file a menu and file it as past in one run (the day after, proved before the
+	   day): the id is the one the edition will mint for it, minted here in memory like every staged id. */
+	if (!id && STAGING_NAMES.length && r.list === 'tastings') id = idFor(r.list, r.key);
 	if (!id) fail(`${REL(LEDGER)}: the retired ${r.name} has no id, so no device can hold it and it needs no tombstone; drop the retire`);
 	house.removed[id] = r.at;
 }
@@ -1438,6 +1550,8 @@ for (const t of clean.terms) {
 for (const s of clean.scenarios) {
 	/* A scenario an override files may name its items, which then stand instead of the aliases' reading
 	   (the children's menu names a French toast and a popcorn shrimp the aliases would send elsewhere). */
+	/* A scenario about a past menu's dishes alone (op past) is left out, under the menu's tombstone. */
+	if (s.moot) { house.removed[idFor('scenarios', slug(s.title))] = s.moot; continue; }
 	const named = s.items && s.items.length ? s.items.map((n) => itemId(n, 'scenario ' + s.title)) : null;
 	house.scenarios.push({ id: idFor('scenarios', slug(s.title)), title: s.title, guest: s.guest, you: mark(s.you), principle: mark(s.principle), itemIds: named || itemsFor(s.title + ' ' + s.guest + ' ' + s.you), ts: BUILD_TS });
 }
@@ -1457,6 +1571,8 @@ for (const a of clean.asks) {
 	/* An ask a later entry answers (op answer) is left out, under its tombstone. */
 	const done = answered.find((x) => x.id === r.id);
 	if (done) { done.found = true; house.removed[r.id] = done.at; continue; }
+	/* An ask about a past menu's day alone (op past) is left out the same way, under the menu's tombstone. */
+	if (a.moot) { house.removed[r.id] = a.moot; continue; }
 	house.askAtLineup.push(r);
 }
 for (const a of answered) if (!a.found) fail(`${REL(OVERRIDES)} entry ${a.n}: the answer for ${a.was} names ${a.id}, which is not an ask this build files (an ask already gone takes a tombstone on the house instead)`);
