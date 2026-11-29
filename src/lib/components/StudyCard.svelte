@@ -485,7 +485,7 @@
 		</section>
 	{/if}
 
-	{#if notes.coaching.length || lineup.asks.length || lineup.disputes.length || otherMixUps.length || notes.more.length || notes.earlier.length}
+	{#if notes.coaching.length || lineup.asks.length || lineup.disputes.length || lineup.settled.length || otherMixUps.length || notes.more.length || notes.earlier.length}
 		<section class="block" aria-labelledby="floor-h">
 			<h3 class="blockhead" id="floor-h">{say('floor')}</h3>
 			{#each notes.coaching as c, i (c.q)}
@@ -511,6 +511,12 @@
 							<span class="sub">{d.b.text} <span class="soft">({d.b.source}{#if d.b.date}, {d.b.date}{/if})</span></span>
 						</li>
 					{/each}
+				</ul>
+			{/if}
+			{#if lineup.settled.length}
+				<h4 class="eyebrow">{say('settled')}</h4>
+				<ul class="plain">
+					{#each lineup.settled as d (d.id)}<li>{d.resolution}</li>{/each}
 				</ul>
 			{/if}
 			{#if otherMixUps.length}

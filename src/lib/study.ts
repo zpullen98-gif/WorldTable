@@ -131,6 +131,7 @@ export const STUDY_WORDS = {
 	floor: 'On the floor',
 	confirm: 'To confirm at lineup',
 	disagree: 'Two sources disagree',
+	settled: 'Settled',
 	mixUp: 'Not to be confused with',
 	more: 'More notes',
 	earlier: 'Earlier answers',
@@ -1027,20 +1028,36 @@ export function tastingHere(house: House, section: string, itemId: string): Tast
 	return { id: t.id, name: t.name, price: t.price, lines, terms: t.includesDrinks ? say('drinksIn') : t.supplement };
 }
 
+/**
+ * An item's disputes, split by whether the pack has settled them. A dispute
+ * whose resolution holds words is settled: the card draws that sentence alone,
+ * never the two old figures. One with no resolution, or one of spaces only,
+ * is still open and is drawn with both sides, as before.
+ */
+export function splitDisputes(disputes: readonly Dispute[]): { open: Dispute[]; settled: Dispute[] } {
+	const open: Dispute[] = [];
+	const settled: Dispute[] = [];
+	for (const d of disputes) (d.resolution?.trim() ? settled : open).push(d);
+	return { open, settled };
+}
+
 export function lineupFor(
 	house: House,
 	itemId: string
 ): {
 	asks: AskAtLineup[];
 	disputes: Dispute[];
+	settled: Dispute[];
 	mixUps: MixUp[];
 	terms: LexiconTerm[];
 	scenarios: Scenario[];
 	tastings: Array<{ tasting: Tasting; course: TastingCourse; as: 'dish' | 'pour' }>;
 } {
+	const { open, settled } = splitDisputes((house.disputes ?? []).filter((d) => d.itemId === itemId));
 	return {
 		asks: (house.askAtLineup ?? []).filter((a) => (a.itemIds ?? []).includes(itemId)),
-		disputes: (house.disputes ?? []).filter((d) => d.itemId === itemId),
+		disputes: open,
+		settled,
 		mixUps: (house.mixUps ?? []).filter((m) => m.aId === itemId || m.bId === itemId),
 		terms: (house.lexicon ?? []).filter((t) => (t.itemIds ?? []).includes(itemId)),
 		scenarios: (house.scenarios ?? []).filter((s) => (s.itemIds ?? []).includes(itemId)),
