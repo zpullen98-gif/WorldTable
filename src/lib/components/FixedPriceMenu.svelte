@@ -1,9 +1,12 @@
 <!--
-  A fixed price menu as the house prints it, in a tab of its own on the
-  Brennan's page (/menu?view=thanksgiving: the Thanksgiving Day menu of 26
-  November 2026). Everything drawn is the pack's, read through study.ts
-  fixedPriceMenu: the menu's name as the heading, the line printed under it
-  (the courses and the one price), when the meal is served, then every
+  Any fixed price menu as the house prints it, in a holiday tab of its own on
+  the Brennan's page (/menu?view=thanksgiving for the first the house holds,
+  ?view=holiday-2 for a second: the Thanksgiving Day menu of 26 November 2026,
+  the Christmas Eve Menu of 24 December 2026). Everything drawn is the pack's,
+  read through study.ts fixedPriceMenus: the menu's name as the heading, the
+  line printed under it (the courses and the one price), the supplement it
+  prints under that (the Christmas Eve page's '*$5 upcharge for Bananas
+  Foster'), when the meal is served, then every
   course in printed order with its dishes, and under each dish the line the
   sheet prints for it and what the house pours with it; then the sides for
   the table with their printed prices, which are no course; then the
@@ -57,6 +60,7 @@
 		<!-- tabindex="-1": a script may put the focus on the heading; it is not a tab stop. -->
 		<h2 id="fp-h" tabindex="-1">{menu.name}</h2>
 		{#if menu.line}<p class="fpline">{menu.line}</p>{/if}
+		{#if menu.supplement}<p class="fpsupp">{menu.supplement}</p>{/if}
 		{#if menu.hours}<p class="fphours">{menu.hours}</p>{/if}
 	</header>
 
@@ -133,6 +137,7 @@
 	h2:focus { outline: none; }
 	h2:focus-visible { outline: 2px solid var(--turmeric-deep); outline-offset: 4px; }
 	.fpline { margin: 8px 0 0; font-size: 1.1rem; line-height: 1.4; font-style: italic; color: var(--ink); }
+	.fpsupp { margin: 6px 0 0; font-size: 1rem; line-height: 1.4; color: var(--ink); }
 	.fphours { margin: 6px 0 0; font-size: 1rem; line-height: 1.4; color: var(--ink-soft); }
 	.fpintro { max-width: 68ch; margin: 14px 0 10px; font-size: 1rem; line-height: 1.5; color: var(--ink-soft); }
 	.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
