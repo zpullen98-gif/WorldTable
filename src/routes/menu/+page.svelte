@@ -36,7 +36,7 @@
 	import { onMount, tick } from 'svelte';
 	import { afterNavigate, goto, replaceState } from '$app/navigation';
 	import { nav } from '$lib/stores/nav.svelte';
-	import { cardsTarget } from '$lib/nav';
+	import { cardsTarget, isHolidayViewId } from '$lib/nav';
 	import { page } from '$app/state';
 	import type { Snapshot } from './$types';
 	import StudyMenu from '$lib/components/StudyMenu.svelte';
@@ -49,7 +49,7 @@
 	import FixedPriceMenu from '$lib/components/FixedPriceMenu.svelte';
 	import { readDrilled, type DrilledEntry } from '$lib/house-drilled';
 	import { isPast } from '$lib/house/house-schema';
-	import { findItem, fixedPriceMenu, HOLIDAY_MEAL, latestVerdicts, producersLine, say, studyRows, studyProgress, type StudyRow } from '$lib/study';
+	import { findItem, holidayViews, latestVerdicts, producersLine, say, studyRows, studyProgress, type StudyRow } from '$lib/study';
 	import { ITEM_ID_RE, wingInstalled } from '$lib/wing-links';
 	import { BRENNANS_HOUSE_ID } from '$lib/teaching-folios';
 	import {
@@ -362,7 +362,7 @@
 	let openGroups = $state<Record<string, boolean>>({});
 	let learnOpen = $state<Record<string, boolean>>({});
 	/** The workspace the address asks for; `workspace` below is the one drawn. */
-	let asked = $state<'menu' | 'learn' | 'rehearse' | 'reference' | 'thanksgiving'>('menu');
+	let asked = $state<string>('menu');
 	/** A card opened by a cold hash, held outside the history. */
 	let coldId = $state('');
 	let coldTried = false;
@@ -407,7 +407,7 @@
 		fallView = fallQuery.get('view') === 'fall';
 		platesView = fallQuery.get('view') === 'plates';
 		const area = fallQuery.get('view');
-		asked = area === 'learn' || area === 'rehearse' || area === 'reference' || area === 'thanksgiving' ? area : area === 'producers' ? 'reference' : 'menu';
+		asked = area === 'learn' || area === 'rehearse' || area === 'reference' || (area && isHolidayViewId(area)) ? area : area === 'producers' ? 'reference' : 'menu';
 		learningAnchor = area === 'learn' && learningGroup ? anchor : '';
 		if (learningAnchor) learnOpen = { ...learnOpen, [learningGroup]: true };
 		fallItem = fallQuery.get('item') ?? '';
@@ -473,19 +473,22 @@
 	const hasProducers = $derived(!!current && !!producersLine(current));
 	const hasStudies = $derived(!!current && current.id === BRENNANS_HOUSE_ID);
 	const menuProgress = $derived(studyProgress(current?.dishes.map((dish) => dish.id) ?? [], latest));
-	/* The house's fixed price menu for the holiday (the Thanksgiving Day sheet of
-	   22 November 2026), or null: its tab is a fifth workspace drawn only while
-	   the house holds the record, named by the record's own meal. On a house
-	   with none (and after the day, when the menu retires) no door stands in
-	   the nav, and an address that still says ?view=thanksgiving draws the Menu. */
-	const holiday = $derived(current ? fixedPriceMenu(current, HOLIDAY_MEAL) : null);
-	const workspace = $derived(asked === 'thanksgiving' && !holiday ? 'menu' : asked);
+	/* The house's fixed price menus, one holiday tab each (the Thanksgiving Day
+	   sheet of 22 November 2026, the Christmas Eve page of 29 November 2026):
+	   each a workspace after the four, drawn only while the house holds the
+	   record and named by the record's own meal. The first is always
+	   ?view=thanksgiving, a second ?view=holiday-2 (study.ts holidayViews). On a
+	   house with none (and after the day, when the menu retires) no door stands
+	   in the nav, and an address that asks for a tab the house lacks draws the Menu. */
+	const holidays = $derived(current ? holidayViews(current) : []);
+	const holiday = $derived(holidays.find((v) => v.id === asked) ?? null);
+	const workspace = $derived(isHolidayViewId(asked) && !holiday ? 'menu' : asked);
 	const workspaces = $derived([
 		{ id: 'menu', label: 'Menu', href: '/menu' },
 		{ id: 'learn', label: 'Kitchen studies', href: '/menu?view=learn' },
 		{ id: 'rehearse', label: 'Service rehearsal', href: '/menu?view=rehearse' },
 		{ id: 'reference', label: 'House reference', href: '/menu?view=reference' },
-		...(holiday ? [{ id: 'thanksgiving', label: holiday.meal, href: '/menu?view=thanksgiving' }] : [])
+		...holidays.map((v) => ({ id: v.id, label: v.label, href: v.href }))
 	]);
 
 	/* Study or edit is decided once a house is read, and again only when the
@@ -1514,7 +1517,7 @@
 	</header>
 
 	{#if !openDish && (studyOn || fallView || platesView)}
-		<nav class="house-sections" class:five={workspaces.length === 5} aria-label="{houseName} learning sections">
+		<nav class="house-sections" class:five={workspaces.length === 5} class:six={workspaces.length === 6} aria-label="{houseName} learning sections">
 			{#each workspaces as area (area.id)}
 				<a href="{base}{area.href}" aria-current={workspace === area.id ? 'page' : undefined}>{area.label}</a>
 			{/each}
@@ -1576,8 +1579,8 @@
 				<p class="next-step"><a href="{base}/menu?view=rehearse">Next: rehearse what you can explain</a></p>
 			{:else if workspace === 'rehearse'}
 				<HouseRehearsal {current} again={menuProgress.againIds.length} />
-			{:else if workspace === 'thanksgiving' && holiday}
-				<FixedPriceMenu menu={holiday} is86={(id) => house.is86(id)} onOpen={openCard} onCards={toQuiz} />
+			{:else if holiday && workspace === holiday.id}
+				{#key holiday.id}<FixedPriceMenu menu={holiday.menu} is86={(id) => house.is86(id)} onOpen={openCard} onCards={toQuiz} />{/key}
 			{:else if workspace === 'reference'}
 				<section class="house-reference" aria-labelledby="reference-h"><h2 id="reference-h">The house, at your fingertips</h2><p class="workspace-intro">Look up the house's words, service principles and common questions. Open only the reference you need.</p>
 					{#if hasProducers}<a class="reference-door" href="{base}/menu?view=producers"><b>Producers</b><span>Who makes it, where it comes from and the dishes it belongs to.</span></a>{/if}
@@ -1947,13 +1950,17 @@
 	.next-step a { display: inline-flex; align-items: center; min-height: 44px; color: var(--turmeric-deep); text-underline-offset: 3px; margin-right: 12px; }
 	.next-step { line-height: 1.5; margin: 18px 0; }
 	.house-sections.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+	.house-sections.six { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 	/* On a phone five links sit as three over two, so the fifth costs no third row and the first
-	   tasting menu stays on the first screen (tests/study.spec.ts holds that). */
+	   tasting menu stays on the first screen (tests/study.spec.ts holds that); six (two holiday
+	   tabs at once) sit as three over three. */
 	@media (max-width: 600px) {
 		.house-sections { grid-template-columns: 1fr 1fr; }
 		.house-sections.five { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 		.house-sections.five a { grid-column: span 2; padding-inline: 4px; line-height: 1.2; }
 		.house-sections.five a:nth-child(n + 4) { grid-column: span 3; }
+		.house-sections.six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+		.house-sections.six a { padding-inline: 4px; line-height: 1.2; }
 	}
 	.quiet.studyedit {
 		min-height: 44px; padding: 0 4px; background: none; border: 0; cursor: pointer;
