@@ -1,5 +1,5 @@
 {
- "about": "DRAFT for the fact checker, written by the chunk b dish writer on 30 November 2026: three Christmas Eve entrées, the Cassoulet, the Pomegranate Braised Short Ribs and the Butter Poached Halibut, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-b.json. It builds alone (a staging note for the menu), and beside xmas-menu with the other dishes or their stand-ins.",
+ "about": "Fact checked on 30 November 2026 (written by the chunk b dish writer the same day, checked line by line by the chunk b fact checker): three Christmas Eve entrées, the Cassoulet, the Pomegranate Braised Short Ribs and the Butter Poached Halibut, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-b.json. It builds alone (a staging note for the menu), and beside xmas-menu with the other dishes or their stand-ins.",
  "entries": [
   {
    "target": "dish:+",
@@ -25,7 +25,7 @@
      "s45": "Since it’s Christmas Eve and you’d like something hearty, I’d have the Cassoulet. Picture the bean dish of southwest France, named for the clay pot it was baked in, with white beans cooked slowly among the meats until creamy. Ours, as the menu puts it, has andouille, a confit duck leg and a roasted duck breast. In Louisiana, andouille is a smoked pork sausage, and confit means cured in salt and cooked slowly in duck fat. It’s rich and savory. In old New Orleans, Creole families sat down to a feast after midnight Mass, the réveillon, and a rich French dish suits the night."
     },
     "say": "Cassoulet: ka-soo-LAY. Andouille: an-DOO-ee. Confit: kohn-FEE.",
-    "guest": "A hearty Christmas Eve entrée from southwest France: creamy baked beans with a smoked pork sausage, duck leg cured and cooked slowly in its own fat, and a sliced breast of duck.",
+    "guest": "A hearty Christmas Eve entrée from southwest France: creamy white beans with a smoked pork sausage, a duck leg cured and cooked slowly in fat, and a roasted duck breast.",
     "why": "The hearty entrée on the Christmas Eve Menu: the bean and duck dish of southwest France, made here with andouille. Offer it to a hungry guest who loves duck.",
     "origin": "Cassoulet comes from the Languedoc in southwest France, around Castelnaudary, Carcassonne and Toulouse, and is named for the cassole, the clay pot it was baked in. This plate sets andouille in the place of the classic Toulouse sausage and adds a roasted duck breast beside the confit leg.",
     "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists white beans, andouille, a confit duck leg and a roasted duck breast for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
@@ -48,7 +48,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about cassoulet, andouille, confit and the duck breast rests on the research file named in the source, as the checker amended it; the Christmas Eve line rests on the New Orleans réveillon, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps, nothing living named, no allergen verdict. Changed: the guest line no longer says the beans are baked, that the leg cooks in its own fat or that the breast is sliced, since the page prints none of it (the chef ask holds them). The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about cassoulet, andouille, confit and the duck breast rests on the research file named in the source, as the checker amended it; the Christmas Eve line rests on the New Orleans réveillon, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); research/menu-2026-11-29-cassoulet.json"
   },
   {
@@ -73,7 +73,7 @@
     "zeroProof": "Oh! What It Seemed to Be",
     "zeroProofWhy": "its lemon brings the acid that cuts the duck fat, and fig and cinnamon stand up to a rich, savory plate."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research asks for acidity, enough body and moderate alcohol, and names the Grenache and Syrah blends of the Aude and the lighter reds that cut rather than match; the Barbera is the by the glass red with the most acidity and the least tannin.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the La Miraja Barbera is a served glass on the list of 28 November, the Durban second and Oh! What It Seemed to Be (lemon, fig, cinnamon) as their records print them; the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research asks for acidity, enough body and moderate alcohol, and names the Grenache and Syrah blends of the Aude and the lighter reds that cut rather than match; the Barbera is the by the glass red with the most acidity and the least tannin.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (La Miraja Barbera d’Asti Superiore 2023 and the Durban Beaumes-de-Venise Rouge 2024, both by the glass; Oh! What It Seemed to Be, spirit free); research/menu-2026-11-29-cassoulet.json (taste.hardOnWine, pairingLogic)"
   },
   {
@@ -101,7 +101,7 @@
      "sayIt": "For two of you, I’d open a half bottle of Gigondas: ripe cherry, herbs and spice, plenty for the cassoulet."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the same reasons as the glass: a cru Beaujolais that cuts, a Grenache led Châteauneuf, a mature Châteauneuf with softened tannin and a Gigondas half bottle.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the bottle list, in its price band (the Lapierre $95, La Bernardine $150, the Beaucastel 2007 $275, the Raspail-Ay half 375 ml), each why matching its record. Nothing changed. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the same reasons as the glass: a cru Beaujolais that cuts, a Grenache led Châteauneuf, a mature Châteauneuf with softened tannin and a Gigondas half bottle.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Lapierre Morgon 2023, $95; Chapoutier La Bernardine 2023, $150; Beaucastel Oenothèque 2007, $275; Raspail-Ay Gigondas 2021 375 ml, $55); research/menu-2026-11-29-cassoulet.json (pairingLogic)"
   },
   {
@@ -203,15 +203,15 @@
      "technique": "braised: classically browned, then cooked slowly, covered, in a little liquid until the connective tissue softens; learn at lineup the cut and what goes into the braise",
      "sauce": "",
      "sides": "brown butter turnip purée, Marcona almonds and roasted Brussels sprouts",
-     "taste": "rich, marbled beef with a tart and lightly sweet edge of pomegranate, a nutty turnip purée, crunchy almonds and browned sprouts"
+     "taste": "rich, marbled beef with a tart and lightly sweet edge of pomegranate, a nutty turnip purée, Marcona almonds and roasted sprouts"
     },
     "lines": {
      "s10": "For a rich Christmas Eve entrée, I’d have the Pomegranate Braised Short Ribs, with brown butter turnip purée, Marcona almonds and roasted Brussels sprouts.",
-     "s20": "If you love beef, I’d go with the Pomegranate Braised Short Ribs. Picture short rib cooked slowly, covered, with pomegranate, a tart winter fruit. It’s rich, with a nutty brown butter turnip purée and crunchy Marcona almonds, a winter plate for Christmas Eve.",
-     "s45": "Since you’re celebrating Christmas Eve and love a rich plate, I’d have the Pomegranate Braised Short Ribs. Short rib is a richly marbled cut from the lower ribs, and braising means cooking it slowly, covered, in a little liquid; here the braise is built on pomegranate, a tart winter fruit. It comes with a turnip purée made nutty with brown butter, Marcona almonds for crunch and roasted Brussels sprouts with browned edges. It’s rich and savory, with a tart edge. Pomegranates and sprouts are winter food, and in old New Orleans Creole families came home from midnight Mass to a réveillon feast."
+     "s20": "If you love beef, I’d go with the Pomegranate Braised Short Ribs. Picture short rib cooked slowly, covered, with pomegranate, a tart winter fruit. It’s rich, with a nutty brown butter turnip purée and Marcona almonds, a winter plate for Christmas Eve.",
+     "s45": "Since you’re celebrating Christmas Eve and love a rich plate, I’d have the Pomegranate Braised Short Ribs. Short rib is a richly marbled cut from the lower ribs, and braising means cooking it slowly, covered, in a little liquid; here the braise is built on pomegranate, a tart winter fruit. It comes with a turnip purée made nutty with brown butter, Marcona almonds and roasted Brussels sprouts. It’s rich and savory, with a tart edge. Pomegranates and sprouts are winter food, and in old New Orleans Creole families came home from midnight Mass to a réveillon feast."
     },
     "say": "Pomegranate Braised Short Ribs: POM-uh-gran-it BRAYZD SHORT ribs. Marcona: mar-KOH-nuh. Purée: pyoo-RAY.",
-    "guest": "A rich Christmas Eve entrée: marbled beef from the lower ribs, cooked slowly with tart pomegranate, with a nutty turnip mash, crunchy almonds of a Spanish variety and browned sprouts.",
+    "guest": "A rich Christmas Eve entrée: marbled beef from the lower ribs, cooked slowly with tart pomegranate, with a nutty turnip mash, almonds of a Spanish variety and roasted sprouts.",
     "why": "The rich beef entrée on the Christmas Eve Menu: short ribs braised with pomegranate, a fruit of the winter table. Offer it to a guest who wants beef with a bright, tart edge.",
     "origin": "Braised short ribs were on high end and casual American menus alike by 2008, by one trade column, and Korea has its own braised short rib, galbi-jjim. Short ribs braised with pomegranate appear in recent Jewish holiday cooking, and no source gives the dish a single origin. This plate sets the braise with brown butter turnip purée, Marcona almonds and roasted Brussels sprouts.",
     "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists the short ribs braised with pomegranate, a brown butter turnip purée, Marcona almonds and roasted Brussels sprouts for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
@@ -234,7 +234,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about short ribs, braising, pomegranate, brown butter, turnip and Marcona almonds rests on the research file named in the source, as the checker amended it in two passes; the Christmas Eve line rests on the season of the fruit and the sprouts and on the New Orleans réveillon, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps. Changed: the almonds are no longer called crunchy or for crunch, and the sprouts no longer browned or with browned edges (the s20, the s45, the taste and the guest line), as the research had tightened them to the printed words; how they are made is the chef ask's. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about short ribs, braising, pomegranate, brown butter, turnip and Marcona almonds rests on the research file named in the source, as the checker amended it in two passes; the Christmas Eve line rests on the season of the fruit and the sprouts and on the New Orleans réveillon, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, second line); research/menu-2026-11-29-pomegranate-braised-short-ribs.json"
   },
   {
@@ -259,7 +259,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its tart cherry and bubbles answer the tart fruit of the pomegranate and lift the fat of the beef."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names the Grenache based reds of the southern Rhône for the pomegranate’s sweetness and asks that the wine’s acid at least match the sauce’s; the Durban is that red by the glass, and its own card already names braised short rib.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the Durban is a served glass, the Barbera second and Personality (tart cherry, brown sugar, sparkling) as their records print them. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names the Grenache based reds of the southern Rhône for the pomegranate’s sweetness and asks that the wine’s acid at least match the sauce’s; the Durban is that red by the glass, and its own card already names braised short rib.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (the Durban Beaumes-de-Venise Rouge 2024 and La Miraja Barbera d’Asti Superiore 2023, both by the glass; Personality, spirit free); research/menu-2026-11-29-pomegranate-braised-short-ribs.json (taste.hardOnWine, pairingLogic)"
   },
   {
@@ -287,7 +287,7 @@
      "sayIt": "For two of you, I’d open a half bottle of Lytton Springs: Zinfandel, blackberry and pepper, lovely with the pomegranate."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: northern Rhône Syrah (Crozes-Hermitage and Cornas), Rioja Reserva and a balanced Zinfandel.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the bottle list in its price band (the Graillot 2015 $90 at eleven years, the CVNE Imperial $110, the Clape 2016 $318 at ten years, the Ridge Lytton Springs half 375 ml). Nothing changed. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: northern Rhône Syrah (Crozes-Hermitage and Cornas), Rioja Reserva and a balanced Zinfandel.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Graillot Crozes-Hermitage 2015, $90; CVNE Imperial Rioja Reserva 2018, $110; Clape Cornas 2016, $318; Ridge Lytton Springs 2021 375 ml, $70); research/menu-2026-11-29-pomegranate-braised-short-ribs.json (pairingLogic)"
   },
   {
@@ -385,7 +385,7 @@
     "fixedPriceOn": "Christmas Eve Menu",
     "description": "Wilted Greens, Caviar, Citrus Beurre Blanc",
     "parts": {
-     "main": "a fillet of halibut, a large, lean white flatfish, poached slowly in butter",
+     "main": "halibut, a large, lean white flatfish, poached in butter",
      "technique": "butter poached: cooked gently submerged in butter, usually beurre monté, so the flesh stays moist with no crust; learn at lineup how the kitchen cooks it",
      "sauce": "citrus beurre blanc, the butter sauce of the Loire made bright with citrus",
      "sides": "wilted greens, with caviar on the fish",
@@ -393,22 +393,22 @@
     },
     "lines": {
      "s10": "For fish on Christmas Eve, I’d have the Butter Poached Halibut: wilted greens, caviar and a bright citrus butter sauce.",
-     "s20": "If you’d like fish tonight, I’d steer you to the Butter Poached Halibut. Picture thick white flakes cooked gently in butter, with no crust. It’s rich and silky, with clean halibut, a salty pop of caviar and a tangy citrus butter sauce, a fish supper for Christmas Eve.",
-     "s45": "Since you’d like fish on Christmas Eve, I’d point you to the Butter Poached Halibut. Butter poached means the fish cooks slowly in butter instead of a pan, so the thick white flakes stay moist, with no crust. It’s rich and silky first, then three flavors: the clean, mild halibut, a salty pop of caviar, and a French butter sauce made tangy with citrus, with soft wilted greens. Under the old Catholic rule, Christmas Eve was a night without meat, and halibut’s old English name even reads as holy flatfish."
+     "s20": "If you’d like fish tonight, I’d steer you to the Butter Poached Halibut. Picture thick white flakes of halibut cooked gently in butter. It’s rich and silky, with clean halibut, a salty pop of caviar and a tangy citrus butter sauce, a fish supper for Christmas Eve.",
+     "s45": "Since you’d like fish on Christmas Eve, I’d point you to the Butter Poached Halibut. Butter poached means the fish cooks gently in butter instead of in a hot pan, so the thick white flakes stay moist. It’s rich and silky first, then three flavors: the clean, mild halibut, a salty pop of caviar, and a French butter sauce made tangy with citrus, with soft wilted greens. Under the old Catholic rule, Christmas Eve was a night without meat, and halibut’s old English name even reads as holy flatfish."
     },
     "say": "Butter Poached Halibut: BUT-er POHCHT HAL-ih-but. Beurre blanc: burr BLAHN. Caviar: KAV-ee-ar.",
-    "guest": "Fish for Christmas Eve: a thick fillet of lean white halibut cooked gently in butter, with soft greens, a salty pop of fish roe and a tangy French butter sauce sharpened with citrus.",
+    "guest": "Fish for Christmas Eve: lean white halibut cooked gently in butter, with soft greens, a salty pop of fish roe and a tangy French butter sauce sharpened with citrus.",
     "why": "A rich fish entrée on the Christmas Eve Menu: halibut poached in butter with caviar and a citrus beurre blanc. Offer it to a guest who wants fish on a night the old Catholic rule kept without meat.",
     "origin": "Beurre blanc is the butter sauce of the lower Loire, credited to Clémence Lefeuvre near Nantes about 1890 or at the turn of the twentieth century, as sources differ, and made there for river fish. This plate poaches halibut, a flatfish of the cold North Pacific and North Atlantic, in butter and serves it with wilted greens, caviar and a beurre blanc made with citrus.",
     "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists the halibut, butter poached, with wilted greens, caviar and a citrus beurre blanc for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "Halibut is a large flatfish of the cold North Pacific and North Atlantic, with thick, firm, lean white flesh and a clean, mild flavor. Butter poaching cooks it gently submerged in butter, usually beurre monté, butter whisked into a little simmering water so it stays a creamy emulsion rather than separating. The heat stays low, so the fish comes out moist and pearly with no browned crust, and because halibut is lean there is little room before it dries.\n\nThe page prints the fish with wilted greens, caviar and a citrus beurre blanc. Beurre blanc is the butter sauce of the Loire: cold butter whisked into a reduction of shallot with wine, vinegar or lemon, with no egg yolk, and here citrus brightens it. In US labeling caviar alone means salted sturgeon roe, and any other roe must name its fish. The page prints no species, greens, roe or citrus: learn them at lineup."
+      "a": "Halibut is a large flatfish of the cold North Pacific and North Atlantic, with thick, firm, lean white flesh and a clean, mild flavor. Butter poaching, as it is classically done, cooks fish gently submerged in butter, usually beurre monté, butter whisked into a little simmering water so it stays a creamy emulsion rather than separating. The heat stays low, so the fish comes out moist and pearly with no browned crust, and because halibut is lean there is little room before it dries.\n\nThe page prints the fish with wilted greens, caviar and a citrus beurre blanc. Beurre blanc is the butter sauce of the Loire: cold butter whisked into a reduction of shallot with wine, vinegar or lemon, with no egg yolk, and here citrus brightens it. In US labeling caviar alone means salted sturgeon roe, and any other roe must name its fish. The page prints no species, greens, roe or citrus: learn them at lineup."
      },
      {
       "q": "How do I sell it?",
-      "a": "Offer it to the guest who wants fish tonight, to anyone keeping a meatless Christmas Eve, and to a guest who loves caviar. Give the picture first: thick white flakes cooked slowly in butter, with no crust. Say: “If you’d like fish tonight, I’d have the Butter Poached Halibut: wilted greens, caviar and a citrus butter sauce.” Then offer the Famille Durand Sauvignon Blanc by the glass: a crisp, dry Loire white from the sauce’s own country, its acidity matching the citrus and cutting the butter."
+      "a": "Offer it to the guest who wants fish tonight, to anyone keeping a meatless Christmas Eve, and to a guest who loves caviar. Give the picture first: thick white flakes of halibut cooked gently in butter. Say: “If you’d like fish tonight, I’d have the Butter Poached Halibut: wilted greens, caviar and a citrus butter sauce.” Then offer the Famille Durand Sauvignon Blanc by the glass: a crisp, dry Loire white from the sauce’s own country, its acidity matching the citrus and cutting the butter."
      },
      {
       "q": "What do guests ask?",
@@ -420,7 +420,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about halibut, butter poaching, beurre blanc, caviar and the Christmas Eve abstinence rests on the research file named in the source, as the checker amended it; the Christmas Eve line rests on the old Catholic rule of a meatless vigil, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps; the halibut name, the 1917 Code's Christmas Eve abstinence, the FDA's 1914 caviar policy and the Tacoma landing of 1888 confirmed again at their sources. Changed: no spoken line promises the fish comes with no crust and nothing calls it a thick fillet, since the chef ask still asks whether it is fully poached and which cut; the Tell me note now says butter poaching as it is classically done. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about halibut, butter poaching, beurre blanc, caviar and the Christmas Eve abstinence rests on the research file named in the source, as the checker amended it; the Christmas Eve line rests on the old Catholic rule of a meatless vigil, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, third line); research/menu-2026-11-29-butter-poached-halibut.json"
   },
   {
@@ -445,7 +445,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry do the Champagne’s work, lifting the butter between bites; it carries brown sugar, so it is a softer match for the caviar than a dry wine."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names Muscadet, Blanc de Blancs Champagne, Chablis and Loire Sauvignon Blanc for beurre blanc and caviar, all dry; the Durand is the Loire Sauvignon Blanc by the glass, the house Champagne second.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the Famille Durand is a served glass, the house Champagne second, Personality as its record prints it, and the 2009 iron study as the research names it. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names Muscadet, Blanc de Blancs Champagne, Chablis and Loire Sauvignon Blanc for beurre blanc and caviar, all dry; the Durand is the Loire Sauvignon Blanc by the glass, the house Champagne second.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Famille Durand Val de Loire Sauvignon Blanc 2025 and the house Champagne, both by the glass; Personality, spirit free); research/menu-2026-11-29-butter-poached-halibut.json (taste.hardOnWine, pairingLogic)"
   },
   {
@@ -459,7 +459,7 @@
     },
     "classic": {
      "wine": "Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
-     "why": "Chablis: Chardonnay with enough body for the butter and the thick fillet, and the acidity and chalky minerality to meet the citrus.",
+     "why": "Chablis: Chardonnay with enough body for the butter and the halibut, and the acidity and chalky minerality to meet the citrus.",
      "sayIt": "I’d love the Vaillons Chablis here: Premier Cru Chardonnay, lemon and chalk, with body enough for the butter."
     },
     "splurge": {
@@ -473,7 +473,7 @@
      "sayIt": "For two of you, I’d open a half bottle of Veuve Fourny: bone dry Chardonnay Champagne for the caviar and the butter."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: Muscadet, Chablis and Blanc de Blancs Champagne, all dry.",
+   "reason": "Checked by the chunk b fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the bottle list in its price band (the Écu Orthogneiss $70, the Droin Vaillons $175, the Pol Roger 2015 $335, the Veuve Fourny half 375 ml). Changed: the Chablis why says the halibut, not the thick fillet the page never prints. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: Muscadet, Chablis and Blanc de Blancs Champagne, all dry.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Domaine de l’Écu Orthogneiss 2022, $70; Droin Vaillons 2023, $175; Pol Roger Blanc de Blancs 2015, $335; Veuve Fourny Blanc de Blancs Extra Brut 375 ml, $120); research/menu-2026-11-29-butter-poached-halibut.json (pairingLogic)"
   },
   {
@@ -553,10 +553,10 @@
    "value": {
     "a": "Butter Poached Halibut",
     "b": "Swordfish Grenobloise",
-    "difference": "Both are fish fillets with butter and citrus. The Butter Poached Halibut is a Christmas Eve entrée: halibut poached in butter, with wilted greens, caviar and a citrus beurre blanc. The Swordfish Grenobloise is on the dinner menu: swordfish with brown butter, lemon, capers, leek fondue and croutons.",
+    "difference": "Both are fish entrées with butter and citrus. The Butter Poached Halibut is a Christmas Eve entrée: halibut poached in butter, with wilted greens, caviar and a citrus beurre blanc. The Swordfish Grenobloise is on the dinner menu: swordfish with brown butter, lemon, capers, leek fondue and croutons.",
     "ask": "Are you thinking of the halibut on the Christmas Eve menu, or the swordfish from our dinner menu?"
    },
-   "reason": "A guest who asks for the fish with butter and lemon may mean either; one is served on one night, the other on the dinner menu.",
+   "reason": "A guest who asks for the fish with butter and lemon may mean either; one is served on one night, the other on the dinner menu. Checked on 30 November 2026: \"fish fillets\" became \"fish entrées\", since the page prints no cut for the halibut.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, third line); the Swordfish Grenobloise card"
   }
  ]
