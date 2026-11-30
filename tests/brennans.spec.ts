@@ -384,6 +384,12 @@ test('the Eggs Hussarde card opens on its three lines and draws Go deeper by cha
 	await expect(c.locator('#l20')).toHaveText(lines.value.s20);
 	await expect(c.locator('#l45')).toHaveText(lines.value.s45);
 	await shot(page, 'hussarde-top');
+	// Its one dispute is settled: drawn once under Settled as the pack's sentence, never as an open question.
+	const settledPour = (JSON.parse(PACK_TEXT).house.disputes as Array<{ itemId?: string; resolution?: string }>).find((d) => d.itemId === HUSSARDE)!;
+	const floor = c.locator('section[aria-labelledby="floor-h"]');
+	await expect(floor.locator('h4.eyebrow', { hasText: 'Settled' })).toHaveCount(1);
+	await expect(floor.locator('li', { hasText: settledPour.resolution! })).toHaveCount(1);
+	await expect(floor.locator('h4.eyebrow', { hasText: 'Two sources disagree' })).toHaveCount(0);
 
 	const deeper = c.locator('section[aria-labelledby="deeper-h"]');
 	await expect(deeper.locator('#deeper-h')).toHaveText('Go deeper', { timeout: 15_000 });
