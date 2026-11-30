@@ -46,6 +46,9 @@
 	const open = (id: string) => onOpen(id, menu.rows, `.fixedmenu [data-key="${keyOf(id)}"]`);
 	const scope = $derived('&meal=' + encodeURIComponent(menu.meal));
 	const when = $derived([menu.meal, menu.days].filter(Boolean).join(' · '));
+	/* The hours under the line only when the printed line does not say them already (the Christmas Eve
+	   page prints '5:30 pm to 9:00 pm' in its line; Thanksgiving's line printed none). */
+	const hours = $derived(menu.hours && !menu.line.includes(menu.hours) ? menu.hours : '');
 	/** The sheet's line without its leading name when that is the house's own name for the dish. */
 	function sheetLine(name: string, printed: string): string {
 		const cut = printed.indexOf(':');
@@ -61,7 +64,7 @@
 		<h2 id="fp-h" tabindex="-1">{menu.name}</h2>
 		{#if menu.line}<p class="fpline">{menu.line}</p>{/if}
 		{#if menu.supplement}<p class="fpsupp">{menu.supplement}</p>{/if}
-		{#if menu.hours}<p class="fphours">{menu.hours}</p>{/if}
+		{#if hours}<p class="fphours">{hours}</p>{/if}
 	</header>
 
 	<p class="fpintro">{say('fixedIntro')}</p>

@@ -160,7 +160,10 @@ test('the holiday tab stands fifth under Brennan’s and draws the menu as the p
 	if (MENU.supplement) await expect(tab(page).locator('.fpsupp')).toHaveText(MENU.supplement);
 	await expect(tab(page).locator('.fphead .eyebrow')).toContainText(MENU.meal);
 	if (MENU.days) await expect(tab(page).locator('.fphead .eyebrow')).toContainText(MENU.days);
-	if (MENU.hours) await expect(tab(page).locator('.fphours')).toHaveText(MENU.hours);
+	/* The hours are said once: under the line only when the printed line does not carry them. */
+	const hoursOwn = MENU.hours && !MENU.line.includes(MENU.hours);
+	await expect(tab(page).locator('.fphours')).toHaveCount(hoursOwn ? 1 : 0);
+	if (hoursOwn) await expect(tab(page).locator('.fphours')).toHaveText(MENU.hours);
 
 	const courses = tab(page).locator('.fpcourse:not(.sides)');
 	await expect(courses.locator('h3')).toHaveText(MENU.courses.map(c => c.label));
@@ -211,7 +214,9 @@ test('every row opens its card and Back returns to the tab with the focus on tha
 	await expect(tab(page)).toBeVisible();
 	for (const r of MENU.rows) {
 		const opener = row(page, r.id);
-		await opener.scrollIntoViewIfNeeded();
+		/* Centred, not merely brought in: the offline-ready notice can land above the page while a card is
+		   open (one block, in flow), and a row left at the screen's foot would be pushed out by it. */
+		await opener.evaluate(el => el.scrollIntoView({ block: 'center' }));
 		await opener.click();
 		await expect(page.locator('article.card #card-h')).toHaveText(r.name);
 		await expect(page).toHaveURL(url => url.searchParams.get('view') === 'thanksgiving' && url.hash === `#${r.id}`);
