@@ -1,0 +1,987 @@
+{
+  "slug": "butter-poached-halibut",
+  "name": "Butter Poached Halibut",
+  "course": "Entrée",
+  "printed": "Wilted Greens, Caviar, Citrus Beurre Blanc",
+  "say": {
+    "Butter Poached Halibut": "BUT-er POHCHT HAL-ih-but",
+    "Halibut": "HAL-ih-but",
+    "Caviar": "KAV-ee-ar",
+    "Citrus": "SIT-rus",
+    "Beurre Blanc": "burr BLAHNK (the final k is barely there: burr-BLAHN)",
+    "Beurre": "burr",
+    "Blanc": "BLAHN"
+  },
+  "whatItIs": "It is a fillet of halibut, a large white flatfish, poached slowly in warm butter, a method that keeps the flesh moist and pearly and gives no crust. It sits with wilted greens and comes with caviar, salted fish eggs, and a beurre blanc, the Loire Valley's warm butter sauce, here made bright with citrus. On the printed line that is everything we know, so which halibut, which greens, which caviar and which citrus are questions for the kitchen.",
+  "history": [
+    {
+      "claim": "The name halibut comes from Middle English halybutte, read as 'holy flatfish', from haly (holy) and butte (a flatfish, a word taken from Middle Dutch or Middle Low German). The usual explanation is that it was eaten on holy days, when the Church forbade meat. Dictionaries call this the traditional account; the sense of the 'holy' element is not documented beyond doubt.",
+      "when": "Merriam-Webster dates the first known use to the 14th century; Etymonline dates it to the early 15th century. The two disagree by up to a century.",
+      "sources": [
+        "Merriam-Webster, halibut",
+        "Etymonline, halibut",
+        "Wiktionary, halibut"
+      ]
+    },
+    {
+      "claim": "Through the Middle Ages fish took the place of meat on the Church's days of abstinence, which is how a fish came to carry a holy name; the Dutch heilbot and German Heilbutt carry the same idea.",
+      "when": "Middle Ages",
+      "sources": [
+        "Merriam-Webster, halibut",
+        "Wiktionary, halibut"
+      ]
+    },
+    {
+      "claim": "Christmas Eve was a day of fast and abstinence from meat for Latin Rite Catholics under the 1917 Code of Canon Law. A decree of 3 December 1959 let the faithful move it to 23 December. The universal obligation for the vigil ended in the changes that began with the apostolic constitution Paenitemini in 1966, and the 1983 Code (canons 1249 to 1253) names no Christmas vigil; sources disagree on whether 1966 or 1983 was the decisive change. While the rule stood, the Christmas Eve supper of an observant Catholic household was meatless.",
+      "when": "1917; 1959; 1966; 1983",
+      "sources": [
+        "Vatican, Code of Canon Law 1983, canons 1244 to 1253",
+        "USCCB, complementary norms on canons 1252 and 1253",
+        "Wikipedia, Fasting and abstinence in the Catholic Church",
+        "Rorate Caeli, Anticipation of Christmas fast to 23 December (reproduces the 1959 decree)"
+      ]
+    },
+    {
+      "claim": "In New Orleans the Christmas Eve feast of the French Catholic tradition was the réveillon (from réveiller, to wake), eaten at home after midnight Mass by families who had fasted through the day. It faded as home kitchens took up American customs, though clubs, hotels and restaurants kept it; 64 Parishes says by the 1920s, Tulane between the First World War and the 1930s, New Orleans Magazine about the 1940s. French Quarter Festivals, Inc. led the revival as a restaurant menu: 64 Parishes dates it to the 1986 holidays with fifteen restaurants, other accounts to 1988, New Orleans Magazine to the early 1990s. In 2003 the organisers dropped the rule that menus be approved, and more restaurants joined. The Brennan's page calls this a Christmas Eve menu and does not use the word réveillon.",
+      "when": "Faded by the 1920s, the 1930s or about the 1940s (sources differ); revival 1986, 1988 or the early 1990s (sources differ); widened 2003",
+      "sources": [
+        "64 Parishes, Réveillon",
+        "Tulane News, Awaken to Réveillon holiday dinners",
+        "New Orleans Magazine, The History of the Réveillon Dinner in New Orleans",
+        "Edible New Orleans, The history of réveillon"
+      ]
+    },
+    {
+      "claim": "Beurre blanc is credited to Clémence Lefeuvre (born Praud, 1860 to 1932) of Saint-Julien-de-Concelles, east of Nantes. Most accounts place it at her inn, La Buvette de la Marine, in the hamlet of La Chebuette; Wikipedia's beurre blanc article calls her head cook at the Château de Goulaine, and some say she cooked for the Marquis de Goulaine. The usual story is that she made a béarnaise for pike and left out the tarragon and the egg yolks; another version has a junior cook leave out the yolk. Neither is documented. Wikipedia also traces a sauce called beurre blanc to an anonymous cookbook of 1669, so the name is older than the credit. Nantes claims the modern sauce, and its Anjou connection runs through the writer Curnonsky, who came from Angers.",
+      "when": "Dated to about 1890 by some sources and to the turn of the twentieth century by others; one source dates the first written trace to 1908, in Paul Eudel; the name appears in 1669.",
+      "sources": [
+        "Wikipedia, Beurre blanc",
+        "Wikipedia, Clémence Lefeuvre",
+        "Génération Voyage, Le beurre blanc est-il nantais ou angevin"
+      ]
+    },
+    {
+      "claim": "The sauce is tied to Loire river fish: Génération Voyage names pike (brochet), pike-perch (sandre) and shad (alose); Wikipedia names pike and, after Curnonsky, shad and sea fish such as bass and whiting. In Nantes the reduction is made with Muscadet. A sea fish such as halibut follows the same logic of a lean white flesh that welcomes butter and acid.",
+      "when": "Late 19th or early 20th century onward",
+      "sources": [
+        "Génération Voyage, Le beurre blanc est-il nantais ou angevin",
+        "Wikipedia, Beurre blanc",
+        "Le Voyage à Nantes, beurre blanc"
+      ]
+    },
+    {
+      "claim": "Poaching in beurre monté, butter emulsified with a little water so it can be held hot without separating, is closely tied in American kitchens to The French Laundry Cookbook (1999), which gives beurre monté as a working sauce and prints the restaurant's butter-poached lobster; later recipe writers describe their versions as riffs on that dish. How far the book spread the method is a reading of those accounts, not a measured fact.",
+      "when": "1999 (publication)",
+      "sources": [
+        "Saveur, Beurre Monté: Magic Butter",
+        "Wikipedia, Beurre monté",
+        "What's Cooking America, Butter Poached Lobster Tail"
+      ]
+    },
+    {
+      "claim": "Two species are sold as halibut: Pacific (Hippoglossus stenolepis) and Atlantic (Hippoglossus hippoglossus). The North American commercial fishery for Pacific halibut dates from a landing at Tacoma in 1888; the United States and Canada have managed it together since 1923, now through the International Pacific Halibut Commission. The Atlantic stock is overfished, under a rebuilding plan, and federal waters allow one fish per vessel per trip.",
+      "when": "1888 (Pacific fishery); 1923 (joint management); Northern Pacific Halibut Act 1982",
+      "sources": [
+        "International Pacific Halibut Commission, technical report 59",
+        "Frontiers in Marine Science, 2024, Pacific halibut fishery history",
+        "NOAA Fisheries, Pacific halibut",
+        "NOAA Fisheries, Atlantic halibut"
+      ]
+    }
+  ],
+  "classicMethod": [
+    "1. Portion the halibut into even fillets, about 1.5 in thick, skin off, so every piece cooks at the same rate. Salt it lightly a little ahead. Goes wrong: thin tail pieces beside thick centre cuts overcook before the others are done.",
+    "2. Make the reduction for the beurre blanc: finely chopped shallot with white wine and white wine vinegar (for a citrus version, some citrus juice in the acid), boiled down until only a couple of tablespoons of syrupy liquid remain. Goes wrong: too little reduction gives a thin, sharp sauce; scorched shallot turns it bitter.",
+    "3. Make the beurre monté for poaching: bring a few tablespoons of water to a simmer, then whisk in cold cubed unsalted butter a piece at a time until it is a creamy, opaque liquid. Hold it warm and below about 190°F (88°C). Goes wrong: let it boil and it separates into fat and milky water.",
+    "4. Poach the fish submerged in the beurre monté at a low, steady heat, only a little above the doneness you want, turning once if not fully covered. Goes wrong: heat too high and the flesh tightens, weeps white albumin and goes dry; this is a lean fish with little margin.",
+    "5. Take the fish out at an internal 130 to 135°F (54 to 57°C), when it is opaque and just beginning to flake under a gentle press. Rest it briefly on a warm rack so it does not sit in butter. Goes wrong: halibut is lean, and a few degrees past this it turns chalky.",
+    "6. Finish the beurre blanc: over very low heat or off and on the heat, whisk cold butter into the warm reduction a piece at a time so it emulsifies into a pale, glossy sauce. Season with salt, white pepper and, for a citrus version, a little zest or juice at the end. Strain out the shallot if a smooth sauce is wanted. Goes wrong: too hot, or butter not cold enough, and it splits and looks greasy; let it cool and the butter sets. A split sauce can sometimes be rescued off the heat with a little cold butter.",
+    "7. Hold the sauce in a warm (not hot) place, such as over a pan of warm water, stirring now and then. Goes wrong: direct flame breaks it, and so does cooling to room temperature.",
+    "8. Wilt the greens at the last moment in a hot pan with a little fat and salt, only until they slump but keep their colour. Drain well. Goes wrong: overcooked greens go grey and leak water that thins the sauce on the plate.",
+    "9. Plate: greens, then the fish, then the sauce around or over it, and the caviar last, cold and straight from its tin with a non-metal spoon, on top or beside so it stays a separate bead. Goes wrong: caviar laid into hot sauce warms, softens and loses its pop."
+  ],
+  "components": [
+    {
+      "name": "Halibut",
+      "say": "HAL-ih-but",
+      "what": "Halibut is a large right-eyed flatfish of the cold North Pacific and North Atlantic, with thick, firm, lean white flesh and a clean, mild flavour. Two species are sold under the name, Pacific (Hippoglossus stenolepis) and Atlantic (Hippoglossus hippoglossus).",
+      "how": "For a dish like this it is cut into thick skinless fillets from the side of the fish and cooked gently, because its low fat leaves little room before it dries; a common finish point is 130 to 135°F inside.",
+      "onThePlate": "The neutral, lean, firm base: it carries the butter and acid without competing, and gives large moist flakes as the texture.",
+      "background": "NOAA calls Atlantic halibut the largest flatfish in the world, with a record fish of 615 pounds gutted, caught off Cape Ann, Massachusetts; its Pacific page calls Pacific halibut the largest flatfish too, at up to about 500 pounds and 8 feet. The North American commercial fishery for Pacific halibut dates from 1888, and it has been managed jointly with Canada since 1923, now through the International Pacific Halibut Commission, with NOAA regulating US waters under the Northern Pacific Halibut Act of 1982. Atlantic halibut, by contrast, is overfished and under a rebuilding plan, with a limit of one fish per vessel per trip in federal waters. The name itself is old: Middle English halybutte, read as 'holy flatfish', is traditionally explained by the fish being eaten on holy days when meat was forbidden, with the first use dated to the 14th or early 15th century depending on the dictionary.",
+      "sources": [
+        "NOAA Fisheries, Pacific halibut",
+        "NOAA Fisheries, Atlantic halibut",
+        "International Pacific Halibut Commission, technical report 59",
+        "Merriam-Webster, halibut",
+        "Etymonline, halibut"
+      ]
+    },
+    {
+      "name": "Butter poaching (beurre monté)",
+      "say": "BUT-er POHCH-ing; beurre monté: burr mohn-TAY",
+      "what": "Butter poaching is cooking food submerged in warm emulsified butter at a low temperature. The liquid is usually beurre monté, butter whisked into a little simmering water so it stays a creamy emulsion instead of separating.",
+      "how": "Cold butter is whisked piece by piece into a few tablespoons of simmering water, then held warm below about 190°F (88°C). The fish goes in and cooks slowly at a temperature only somewhat above the doneness wanted.",
+      "onThePlate": "Richness and a silky, tender texture; because the heat is gentle there is no browned crust, so the flavour stays clean and buttery rather than roasted.",
+      "background": "Plain melted butter separates into fat, water and milk solids at around 158°F (70°C); as an emulsion with water, beurre monté stays together up to about 180 to 190°F (82 to 88°C), which makes it usable as a poaching bath. Its name means 'mounted butter', from the French kitchen verb monter, to whisk butter into a liquid. The method is closely tied in American kitchens to The French Laundry Cookbook (1999), which gives beurre monté as a working sauce and prints the restaurant's butter-poached lobster. Saveur notes that oil or butter poaching suits lean fish such as halibut, because the bath sits only a little above the target temperature.",
+      "sources": [
+        "Wikipedia, Beurre monté",
+        "Saveur, Beurre Monté: Magic Butter",
+        "Saveur, In Defense of Poaching Fish"
+      ]
+    },
+    {
+      "name": "Wilted greens",
+      "say": "WIL-tid greenz",
+      "what": "Wilted greens are leaves softened by brief heat until they slump but are not stewed. The term covers both raw leaves softened by a hot dressing and sturdier greens wilted quickly in a hot pan.",
+      "how": "Classically either a hot dressing (in the Southern wilted salad, hot bacon fat with vinegar and a little sugar) is poured over raw lettuce or spinach and tossed at once, or greens such as spinach, chard, kale or collards are tossed in a hot pan with fat for a minute or two until just collapsed.",
+      "onThePlate": "A soft, slightly earthy or gently bitter green note and a bed that soaks up sauce; it lightens the butter and adds colour.",
+      "background": "The wilted salad is an old dish of the Southern hill and mountain country. Bill Neal's Southern Cooking describes it as a favourite there and notes that the bacon dressing must be poured hot, since bacon fat sets at room temperature; the heat softens the raw lettuce without cooking it. It is distinct from the long simmered pot of Southern greens, where collards, mustard or turnip greens are first wilted down and then cooked for a long time with pork. A quick pan wilt, a minute or two over high heat, sits between the two. Which method and which leaves the house uses is not printed.",
+      "sources": [
+        "CKBK, Bill Neal, Southern Cooking, Wilted salads",
+        "NPR, Southern-Style Greens",
+        "Southern Foodways Alliance, A Mess of Greens"
+      ]
+    },
+    {
+      "name": "Caviar",
+      "say": "KAV-ee-ar",
+      "what": "Caviar is fish roe, the eggs, separated from the membrane and cured with salt. In US labelling the word alone means salted sturgeon roe; roe of any other fish must carry the fish's name, such as whitefish caviar.",
+      "how": "The roe is taken from the fish, screened to free the eggs, lightly salted, drained and packed, then kept very cold until served. It is served cold, usually with a spoon of mother of pearl, horn or plastic rather than metal.",
+      "onThePlate": "Salt and a briny, oceanic savour, plus the small pop of the eggs: it seasons the fish and sharpens the butter.",
+      "background": "The FDA's compliance policy guide on caviar, reissued in 1989, traces its policy to a Service and Regulatory Announcement of March 1914 and holds that the unqualified word applies only to salted sturgeon roe; there is no standard of identity. US wildlife trade rules define sturgeon caviar as the processed roe of sturgeon or paddlefish (order Acipenseriformes). Louisiana has its own roe, from the bowfin, known locally as choupique. Local press dates the commercial bowfin roe trade to the 1980s, one account to 1986, and gives the harvest as about December through February, when the fish spawn. Which roe Brennan's uses is not printed.",
+      "sources": [
+        "FDA, CPG Sec. 540.150 Caviar, use of term in labeling",
+        "FDA, CPG 540.150 archived text",
+        "50 CFR 23.71, Cornell Legal Information Institute",
+        "New Orleans Magazine, Roe Boats",
+        "Biz New Orleans, Re-Born on the Bayou"
+      ]
+    },
+    {
+      "name": "Citrus",
+      "say": "SIT-rus",
+      "what": "Citrus is the family of lemons, limes, oranges and grapefruit, whose juice brings acid and whose zest brings scented oils. In a butter sauce it is a source of the sourness that keeps the butter from tasting heavy.",
+      "how": "In a beurre blanc citrus juice can stand in for part of the vinegar or wine in the reduction, and zest or a squeeze of juice can be added at the end to season.",
+      "onThePlate": "Acid and lift: it cuts the richness of the butter and fish and brightens the salt of the caviar; orange would also add some sweetness, lemon or lime would not.",
+      "background": "Lemon juice is listed among the standard acids for the beurre blanc reduction alongside vinegar and white wine, which is why a citrus beurre blanc reads to a cook as a variation within the classic rather than a different sauce. The Nantes form uses shallot with wine vinegar or white wine, often the local Muscadet; swapping or adding citrus changes the aroma and the tone of the acid while the method stays the same. The printed line does not say which citrus, and lemon, orange, lime and grapefruit all appear in modern versions.",
+      "sources": [
+        "Wikipedia, Beurre blanc",
+        "French Property, Pays de la Loire beurre blanc",
+        "The Splendid Table, Beurre blanc"
+      ]
+    },
+    {
+      "name": "Beurre blanc",
+      "say": "burr BLAHN (burr BLAHNK)",
+      "what": "Beurre blanc, 'white butter', is a warm sauce made by whisking cold butter into a sharp reduction of shallot with white wine, vinegar or lemon juice. Unlike hollandaise or béarnaise it uses no egg yolk; it holds together as an emulsion of butterfat in the small amount of reduced liquid.",
+      "how": "Reduce chopped shallot with wine and vinegar to a couple of tablespoons, then over very low heat whisk in cold butter piece by piece until pale and glossy; season and strain if wished. Hold it warm, never hot, and never let it cool until the butter sets.",
+      "onThePlate": "Richness with acid at once: silky body that coats the fish, with a tang that keeps the butter from feeling heavy.",
+      "background": "The sauce belongs to the lower Loire and is credited to Clémence Lefeuvre of Saint-Julien-de-Concelles, east of Nantes, at the turn of the twentieth century or about 1890; sources differ on the date and on whether she made it at her inn, La Buvette de la Marine at La Chebuette, or as cook at the Château de Goulaine. The story that she was making a béarnaise and left out the tarragon and yolks is widely told and not documented, and Wikipedia traces the name beurre blanc to a cookbook of 1669. One source dates the first written trace of the Nantes sauce to Paul Eudel in 1908. It is tied to Loire river fish, pike, pike-perch and shad, and in Nantes the reduction is made with Muscadet.",
+      "sources": [
+        "Wikipedia, Beurre blanc",
+        "Wikipedia, Clémence Lefeuvre",
+        "Génération Voyage, Le beurre blanc est-il nantais ou angevin",
+        "Le Voyage à Nantes, beurre blanc"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Poaching",
+      "say": "POHCH-ing",
+      "definition": "Cooking food gently submerged in liquid held below a boil.",
+      "guest": "Poaching means the fish cooks slowly in warm liquid instead of a hot pan. It keeps lean fish moist because the heat never gets fierce.",
+      "kitchen": "A low, steady bath with no rolling bubbles; for butter poaching, a bath only a little above the target internal temperature.",
+      "compare": "Confused with boiling and simmering; the tell is the surface, which barely trembles in poaching and bubbles steadily in a simmer."
+    },
+    {
+      "term": "Butter poaching",
+      "say": "BUT-er POHCH-ing",
+      "definition": "Poaching in warm emulsified butter, usually beurre monté, instead of water or stock.",
+      "guest": "The halibut cooks in a bath of warm butter, very gently. That gives it a silky texture and a rich, clean taste with no browned crust.",
+      "kitchen": "Fish or shellfish submerged in beurre monté held well under 190°F, pulled at the target internal temperature.",
+      "compare": "Confused with basting (arroser) in a pan, where hot foaming butter is spooned over food that is searing; the tell is a browned surface, which butter poaching never gives."
+    },
+    {
+      "term": "Beurre monté",
+      "say": "burr mohn-TAY",
+      "definition": "Butter whisked into a little simmering water to form a stable warm emulsion.",
+      "guest": "It is butter that has been whisked with a little water so it stays creamy when hot. Chefs use it as a poaching bath and to finish sauces.",
+      "kitchen": "The poaching or glazing medium: a few spoonfuls of water, cold cubed butter mounted in, held below 190°F.",
+      "compare": "Confused with clarified butter; the tell is that beurre monté is opaque and creamy, while clarified butter is clear golden fat with the water and milk solids removed."
+    },
+    {
+      "term": "Beurre blanc",
+      "say": "burr BLAHN",
+      "definition": "A warm sauce of cold butter whisked into a reduction of shallot, white wine and vinegar or citrus.",
+      "guest": "It is a French butter sauce from the Loire Valley, made sharp with wine, vinegar or citrus. It tastes rich and tangy at once, and it has no egg in it.",
+      "kitchen": "A mounted butter sauce, no yolk, held warm but never hot; a 'citrus beurre blanc' has citrus in the reduction or the finish.",
+      "compare": "Confused with hollandaise and béarnaise; the tell is egg yolk, which those have and beurre blanc does not, and béarnaise's tarragon. Beurre rouge is the same sauce made with red wine."
+    },
+    {
+      "term": "Emulsion",
+      "say": "ih-MUL-shun",
+      "definition": "A mixture of two liquids that do not normally blend, such as fat and water, held together in fine droplets.",
+      "guest": "An emulsion is fat and liquid whisked so finely they stay together. That is why the sauce looks creamy instead of oily.",
+      "kitchen": "The state a butter sauce must keep; when it 'breaks' or 'splits', the fat pools out and the sauce looks greasy and thin.",
+      "compare": "Confused with a thickened sauce; the tell is that a roux or starch sauce holds when boiled, while a butter emulsion breaks."
+    },
+    {
+      "term": "Reduction",
+      "say": "rih-DUK-shun",
+      "definition": "A liquid boiled down to concentrate its flavour and acid.",
+      "guest": "The kitchen boils down wine and vinegar or citrus with shallot until only a spoonful or two is left. That concentrated base gives the butter sauce its tang.",
+      "kitchen": "The base of the beurre blanc, taken nearly dry (often to about two tablespoons) before the butter is mounted in.",
+      "compare": "Confused with a stock or a jus; the tell is volume and purpose, a reduction being a small, intense base, a stock a large cooking liquid."
+    },
+    {
+      "term": "Monter au beurre",
+      "say": "mohn-TAY oh BURR",
+      "definition": "To finish or build a sauce by whisking in cold butter a little at a time.",
+      "guest": "It means the butter is whisked in at the end, piece by piece. That is what gives a French sauce its gloss and body.",
+      "kitchen": "Mounting with cold butter off a high heat; the step that turns the reduction into beurre blanc.",
+      "compare": "Confused with simply melting butter into a sauce; the tell is gloss and body, which mounted butter gives and melted butter, which floats as fat, does not."
+    },
+    {
+      "term": "Wilting",
+      "say": "WIL-ting",
+      "definition": "Softening leaves with brief heat until they collapse but keep their colour.",
+      "guest": "The greens are warmed just until they soften. They stay green and fresh tasting rather than stewed.",
+      "kitchen": "A fast toss in a hot pan with fat, or a hot dressing poured over raw leaves, seconds to a couple of minutes.",
+      "compare": "Confused with braised or long cooked Southern greens; the tell is colour and bite, bright and tender when wilted, dark and very soft when braised."
+    },
+    {
+      "term": "Caviar",
+      "say": "KAV-ee-ar",
+      "definition": "Salted fish roe; in US labelling, the word alone means salted sturgeon roe.",
+      "guest": "Caviar is lightly salted fish eggs. It gives a briny pop that seasons the fish.",
+      "kitchen": "Cured roe served cold, added last, never heated; the species should be on the tin.",
+      "compare": "Confused with other roe such as salmon roe (ikura), trout roe, paddlefish or bowfin; the tell is the label, which must name any fish other than sturgeon, and the egg, large and orange for salmon, small and dark grey to black for sturgeon, paddlefish and bowfin."
+    },
+    {
+      "term": "Roe",
+      "say": "ROH",
+      "definition": "The eggs of a fish, whether raw, cured or cooked.",
+      "guest": "Roe is simply the word for fish eggs. Caviar is roe that has been salted and cured.",
+      "kitchen": "The raw material; caviar is one cured product of it.",
+      "compare": "Confused with caviar; the tell is curing and, in the US, the species, since only salted sturgeon roe is caviar without a qualifier."
+    }
+  ],
+  "taste": {
+    "richness": "High: butter in the cooking and again in the sauce.",
+    "fat": "High, mostly butterfat; the fish itself is lean.",
+    "acid": "Medium to high from the reduction and the citrus.",
+    "salt": "Medium, with sharp salty points where the caviar sits.",
+    "sweetness": "Low; some sweetness if the citrus is orange or the greens are sweet leaves.",
+    "spice": "None printed; perhaps white pepper.",
+    "bitterness": "Low to medium, depending on the greens.",
+    "texture": "Silky sauce, large moist flakes, soft greens, the pop of caviar.",
+    "intensity": "Medium: rich but delicate, with a bright edge.",
+    "hardOnWine": "Two things. The caviar's salt and brine makes any sweetness in a wine taste cloying and exaggerates the salt, and can make oak or tannin taste harsh. The beurre blanc's acid makes a low acid wine taste flat and flabby beside it, while its butter would pile on top of a wine that is itself buttery and oaky. A wine for this dish needs enough acid to meet the sauce and no sugar to clash with the caviar."
+  },
+  "pairingLogic": {
+    "classicMatches": [
+      {
+        "style": "Muscadet (Muscadet Sèvre et Maine, Loire)",
+        "why": "It is the wine of the sauce's own country: in Nantes the reduction is made with Muscadet, and its high acid and lean, saline, citrus character cut through butter and stand up to the citrus in the sauce."
+      },
+      {
+        "style": "Champagne, especially blanc de blancs (Chardonnay)",
+        "why": "Caviar's classic partner: the bubbles and acid scrub salt and fat from the palate between bites, and the leaner, mineral blanc de blancs suits the delicate fish. Sources differ, some preferring a standard brut, but all agree on dry."
+      },
+      {
+        "style": "Chablis and other unoaked or lightly oaked Chardonnay",
+        "why": "Enough body for the butter and halibut's texture, with the acid and minerality to meet the citrus; named alongside Muscadet as a beurre blanc match."
+      },
+      {
+        "style": "Loire Sauvignon Blanc (Sancerre, Pouilly-Fumé) and dry Riesling",
+        "why": "Acid forward whites that mirror the citrus and refresh after the butter; dry Riesling and acid driven Sauvignon Blanc are among the still wines suggested with caviar."
+      }
+    ],
+    "stylesThatFail": [
+      {
+        "style": "Off-dry or sweet wines",
+        "why": "Sugar amplifies the caviar's salt until it overwhelms, and sweetness sits oddly with the sauce's acid."
+      },
+      {
+        "style": "Heavily oaked, buttery, low acid Chardonnay",
+        "why": "Butter on butter: with no acid to cut it, the dish and the wine both feel heavy, and the citrus sauce makes the wine taste flat. This is reasoning from the sauce's structure rather than a sourced rule."
+      },
+      {
+        "style": "Tannic red wines",
+        "why": "A 2009 study in the Journal of Agricultural and Food Chemistry tied the fishy aftertaste of wine with seafood to the wine's iron, which red wines tend to carry more of than whites; it was tested with dried scallops, not caviar or halibut. Tannin would also swamp the delicate fish."
+      }
+    ],
+    "withoutAlcohol": "Chilled sparkling water with a strip of lemon peel, or a verjus and soda spritz: both bring bubbles and acid, the two things the caviar and the butter want, with no sugar to clash with the salt.",
+    "dessertRule": "Not applicable: this is an entrée."
+  },
+  "guestQuestions": [
+    {
+      "q": "What is beurre blanc?",
+      "a": "It is a French butter sauce from the Loire Valley, made by whisking cold butter into a spoonful of reduced wine, vinegar and shallot. There is no egg or cream base in the classic version, so it tastes rich and tangy at the same time. Here it is made with citrus to keep it bright."
+    },
+    {
+      "q": "Is the caviar real sturgeon caviar?",
+      "a": "In the United States the word caviar on its own is meant to mean salted sturgeon roe, and any other fish has to be named. I will check with the kitchen tonight exactly which roe we are using so I can tell you for certain."
+    },
+    {
+      "q": "Which halibut is it, Atlantic or Pacific?",
+      "a": "There are two halibut, Pacific and Atlantic, and the Atlantic is tightly limited in the US because its stocks were depleted. Let me confirm with the kitchen which one we have tonight and where it is from."
+    },
+    {
+      "q": "What does butter poached mean? Will it be greasy?",
+      "a": "It means the fish cooks gently in warm butter, whisked with a little water so it stays creamy, instead of in a hot pan. A butter poached fish is never fried, so it has no crust, and the citrus in the sauce keeps the plate bright."
+    },
+    {
+      "q": "Why fish on Christmas Eve?",
+      "a": "Under the old Catholic rule Christmas Eve was a day without meat, so the vigil supper was meatless, and that rule stood until the 1960s. Halibut even has it in its name: the old English word is read as 'holy flatfish', traditionally because it was eaten on holy days."
+    },
+    {
+      "q": "What wine would you pour with it?",
+      "a": "I want a dry white with real acidity, because the sauce is buttery and tangy and the caviar is salty. Muscadet, from the same part of the Loire as beurre blanc, is the classic, and Champagne is the traditional partner for caviar. I would steer away from anything sweet or very oaky."
+    },
+    {
+      "q": "What greens are they?",
+      "a": "The menu says wilted greens, which means leaves warmed just until they soften. I will ask the kitchen which greens they are using tonight and come right back to you."
+    },
+    {
+      "q": "Is the beurre blanc a kind of hollandaise?",
+      "a": "They are cousins, both warm butter sauces, but hollandaise is built on egg yolks and beurre blanc is not. Beurre blanc is lighter on the tongue and sharper, from its wine and citrus base."
+    }
+  ],
+  "mixUps": [
+    {
+      "with": "Beurre blanc and hollandaise or béarnaise",
+      "tell": "Hollandaise and béarnaise are thickened with egg yolk and béarnaise carries tarragon; beurre blanc has no yolk and is butter in a reduced wine and vinegar or citrus base."
+    },
+    {
+      "with": "Beurre blanc and beurre monté",
+      "tell": "Beurre monté is butter in plain water, neutral, used to poach or glaze; beurre blanc is butter in a sharp reduction of shallot, wine and acid, seasoned as a sauce."
+    },
+    {
+      "with": "Beurre blanc and beurre rouge",
+      "tell": "Same method; beurre rouge uses red wine and is pinkish, beurre blanc uses white wine or vinegar and is pale."
+    },
+    {
+      "with": "Beurre blanc and beurre noisette (brown butter)",
+      "tell": "Brown butter is butter cooked until its milk solids toast, nutty and golden; beurre blanc is never browned and is pale cream."
+    },
+    {
+      "with": "Butter poached and pan seared or butter basted",
+      "tell": "A seared or basted fillet has a browned crust; a butter poached fillet is pale and even all over."
+    },
+    {
+      "with": "Halibut and other flatfish (flounder, sole, turbot) or Chilean sea bass",
+      "tell": "Halibut fillets are thick and lean with large, firm flakes; flounder and sole are thin and fine; turbot is gelatinous and richer; Chilean sea bass (Patagonian toothfish, not a flatfish) is far oilier and softer."
+    },
+    {
+      "with": "Sturgeon caviar and other roe (salmon, trout, paddlefish, Louisiana bowfin)",
+      "tell": "In the US any roe other than sturgeon must be labelled with its fish; salmon and trout roe are large orange beads, while paddlefish and bowfin look like small dark sturgeon caviar and need the label to tell apart."
+    },
+    {
+      "with": "Wilted greens and Southern braised greens",
+      "tell": "Wilted greens are bright and just softened in seconds or a minute or two; braised greens are dark, very soft and cooked long, often with pork."
+    }
+  ],
+  "tableside": {
+    "s10": "For your Christmas Eve, the Butter Poached Halibut: cooked gently in warm butter, so it stays silky, with caviar and a bright citrus butter sauce.",
+    "s20": "Since tonight is Christmas Eve, I'd steer you to the Butter Poached Halibut. Butter poached means cooked slowly in warm butter, which keeps the fish moist and silky. Caviar brings salt, and the citrus butter sauce keeps it bright.",
+    "s45": "Tonight is Christmas Eve, and the old Catholic custom was no meat tonight, so fish. I'd point you to the Butter Poached Halibut. Butter poached means the fish cooks slowly in warm butter instead of a hot skillet. That gentle heat keeps the thick white flakes moist, with no crust. It's rich and silky first. Then you get three flavours: the clean, mild halibut, a little salty pop of caviar, and a French butter sauce made tangy with citrus. It comes with soft wilted greens. And halibut's old name is read as holy flatfish."
+  },
+  "lineupAsks": [
+    "Which halibut is it, Pacific or Atlantic, and where is it from?",
+    "Which cut and portion: a centre fillet, a loin, a steak on the bone; skin on or off; roughly what weight?",
+    "How is it cooked: fully poached in beurre monté, butter poached sous vide, or poached then finished another way?",
+    "What doneness does the kitchen pull it at, and do we offer any change?",
+    "Which greens are they, and how are they wilted: pan wilted, or a hot dressing?",
+    "Which caviar is it: sturgeon (which species and farm) or another roe such as paddlefish or Louisiana bowfin, and how much goes on each plate?",
+    "Which citrus is in the beurre blanc, and is it in the reduction, the finish, or both? Is the shallot strained out?",
+    "Does the sauce go on the plate in the kitchen or is it poured at the table?",
+    "Is there any other garnish on the plate not printed on the menu?"
+  ],
+  "sources": [
+    {
+      "title": "Beurre blanc",
+      "url": "https://en.wikipedia.org/wiki/Beurre_blanc",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Clémence Lefeuvre",
+      "url": "https://en.wikipedia.org/wiki/Cl%C3%A9mence_Lefeuvre",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Le beurre blanc est-il nantais ou angevin ? On a creusé la question",
+      "url": "https://generationvoyage.fr/beurre-blanc/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Pays de la Loire Beurre Blanc",
+      "url": "https://www.french-property.com/regions/pays_de_la_loire/food-gastronomy/beurre-blanc",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Beurre blanc (Le Voyage à Nantes)",
+      "url": "https://www.levoyageanantes.fr/en/to-plan/to-eat/beurre-blanc/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Sandre au beurre blanc (Hachette Vins)",
+      "url": "https://www.hachette-vins.com/cuisine-vins/299/sandre-au-beurre-blanc",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "The Possible Reason Your Beurre Blanc Broke And How To Save It (Tasting Table)",
+      "url": "https://www.tastingtable.com/1343759/fix-broken-beurre-blanc-sauce/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Beurre blanc (The Splendid Table)",
+      "url": "https://www.splendidtable.org/recipes/beurre-blanc",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Beurre Blanc (James Beard Foundation archive)",
+      "url": "https://archive.jamesbeard.org/recipes/beurre-blanc",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Beurre monté",
+      "url": "https://en.wikipedia.org/wiki/Beurre_mont%C3%A9",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Beurre Monté: Magic Butter (Saveur)",
+      "url": "https://saveur.com/article/Techniques/Beurre-Monte-Magic-Butter",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "In Defense of Poaching Fish (Saveur)",
+      "url": "https://www.saveur.com/food/how-to-poach-fish",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Poached Halibut Recipe (MasterClass)",
+      "url": "https://www.masterclass.com/articles/poached-halibut-recipe",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Pan-Seared Halibut: Critical Temps (ThermoWorks)",
+      "url": "https://blog.thermoworks.com/pan-seared-halibut/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Pacific halibut (NOAA Fisheries)",
+      "url": "https://www.fisheries.noaa.gov/species/pacific-halibut",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Atlantic halibut (NOAA Fisheries)",
+      "url": "https://www.fisheries.noaa.gov/species/atlantic-halibut",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Learn about Atlantic halibut (Massachusetts)",
+      "url": "https://www.mass.gov/service-details/learn-about-atlantic-halibut",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Halibut (Merriam-Webster)",
+      "url": "https://www.merriam-webster.com/dictionary/halibut",
+      "kind": "reference",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Halibut (Etymonline)",
+      "url": "https://www.etymonline.com/tw/word/halibut",
+      "kind": "reference",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Halibut (Wiktionary)",
+      "url": "https://en.wiktionary.org/wiki/halibut",
+      "kind": "reference",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Code of Canon Law, canons 1244 to 1253 (Vatican)",
+      "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Canons 1252 and 1253, complementary norms (USCCB)",
+      "url": "https://usccb.org/beliefs-and-teachings/what-we-believe/canon-law/complementary-norms/canons-1252-and-1253-observance-of-fast-and-abstinence",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Fasting and abstinence in the Catholic Church",
+      "url": "https://en.wikipedia.org/wiki/Fasting_and_abstinence_in_the_Catholic_Church",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Réveillon (64 Parishes)",
+      "url": "https://64parishes.org/entry/reveillon",
+      "kind": "reference",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "The History of the Réveillon Dinner in New Orleans (New Orleans Magazine)",
+      "url": "https://www.myneworleans.com/the-history-of-the-reveillon-dinner-in-new-orleans/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Awaken to Réveillon holiday dinners (Tulane News)",
+      "url": "https://news.tulane.edu/news/awaken-reveillon-holiday-dinners",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "CPG Sec. 540.150 Caviar, use of term in labeling (FDA)",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-540150-caviar-use-term-labeling",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "50 CFR 23.71, trade in sturgeon caviar (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/50/23.71",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Roe Boats (New Orleans Magazine)",
+      "url": "https://www.myneworleans.com/roe-boats/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Re-Born on the Bayou (Biz New Orleans)",
+      "url": "https://bizneworleans.com/re-born-on-the-bayou/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Protecting paddlefish roe (Indiana Public Media)",
+      "url": "https://www.ipm.org/show/amomentofscience/2021-06-21/protecting-paddlefish-roe",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Wilted salads, from Bill Neal, Southern Cooking (CKBK)",
+      "url": "https://app.ckbk.com/recipe/sout42553c08s001r001/wilted-salads",
+      "kind": "reference",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Southern-Style Greens (NPR)",
+      "url": "https://www.npr.org/2011/03/16/134564515/southern-style-greens",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "A Mess of Greens (Southern Foodways Alliance)",
+      "url": "https://www.southernfoodways.org/wp-content/uploads/a-mess-of-greens.pdf",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Guide to Tasting and Pairing Muscadet (Wine Folly)",
+      "url": "https://winefolly.com/deep-dive/tasting-and-pairing-muscadet-wine/",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "What Sommeliers Actually Recommend to Drink With Caviar (Luxury Travel Magazine)",
+      "url": "https://www.luxurytravelmagazine.com/news-articles/what-to-drink-with-caviar-champagne-vodka-and-what-sommeliers-actually-say",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "What to drink with caviar (Williams Sonoma)",
+      "url": "https://www.williams-sonoma.com/recipe/tip/what-to-drink-with-caviar.html",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Christmas Eve Menu (Brennan's)",
+      "url": "https://www.brennansneworleans.com/menus/christmas-eve-menu/",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Iron Is an Essential Cause of Fishy Aftertaste Formation in Wine and Seafood Pairing (Tamura and others, J. Agric. Food Chem. 2009)",
+      "url": "https://pubs.acs.org/doi/10.1021/jf901656k",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Wine and seafood pairing: iron (ScienceDaily, 2009)",
+      "url": "https://www.sciencedaily.com/releases/2009/10/091021115013.htm",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "International Pacific Halibut Commission, technical report 59",
+      "url": "https://iphc.int/uploads/pdf/tech0059.pdf",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Pacific halibut fishery history (Frontiers in Marine Science, 2024)",
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1424002/epub",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "CPG 540.150, archived text (FDA via UNT web archive)",
+      "url": "https://webarchive.library.unt.edu/eot2008/20080924201409/http:/www.fda.gov/ora/compliance_ref/cpg/cpgfod/cpg540-150.html",
+      "kind": "primary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Anticipation of Christmas fast to 23 December (Rorate Caeli, reproduces the 1959 decree)",
+      "url": "https://rorate-caeli.blogspot.ca/2011/12/anticipation-of-christmas-fast-to.html",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "The history of réveillon (Edible New Orleans)",
+      "url": "https://edibleneworleans.ediblecommunities.com/food-thought/history-r-veillon",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "How to make beurre monté (MasterClass)",
+      "url": "https://www.masterclass.com/articles/how-to-make-beurre-monte",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Why cold butter keeps sauces from breaking (Cook's Illustrated)",
+      "url": "https://www.cooksillustrated.com/how_tos/8472-why-cold-butter-keeps-sauces-from-breaking",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    },
+    {
+      "title": "Butter Poached Lobster Tail (What's Cooking America)",
+      "url": "https://whatscookingamerica.net/lobstertailpoached.htm",
+      "kind": "secondary",
+      "read": "2026-11-29"
+    }
+  ],
+  "doubts": [
+    "Beurre blanc's date (about 1890 or the turn of the century), its place (her inn or the Château de Goulaine) and the accident story are all unsettled; the 1908 Eudel trace rests on one source; Larousse Gastronomique was not consulted directly.",
+    "The 'holy flatfish' explanation of halibut is the traditional one; the dictionaries date the word to the 14th or early 15th century and none documents the holy-day reason from a primary text.",
+    "Whether 1966 (Paenitemini) or 1983 (the new Code) ended the universal Christmas Eve abstinence is stated differently by different sources; the 1959 decree text was read only as reproduced on a blog.",
+    "Réveillon's fading is dated to the 1920s, the 1930s or the 1940s, and its revival to 1986, 1988 or the early 1990s, by different sources; the menu does not call itself a réveillon.",
+    "The bowfin trade dates (the 1980s, 1986) and the December to February season come from local press about one company.",
+    "The red wine and seafood study used dried scallops; its reach to caviar and halibut is an inference. The oaked Chardonnay failure is reasoning, not a citation.",
+    "No source read gives a temperature at which beurre blanc breaks or sets; the method keeps the warning without numbers.",
+    "The Champagne, Chablis, Sauvignon Blanc and Riesling caviar pairings, Bill Neal's wilted salad and the Saveur halibut poaching note were not re-read in this check.",
+    "Everything about the house's version (species, cut, greens, roe, citrus, finish) is unknown and is in the lineup asks."
+  ],
+  "checked": {
+    "by": "refuter",
+    "on": "2026-11-29",
+    "searches": 9,
+    "confirmed": 16,
+    "amended": [
+      {
+        "where": "history[2]",
+        "was": "Christmas Eve was a day of fast and abstinence from meat for Latin Rite Catholics under the 1917 Code of Canon Law. In 1959 the obligation could be moved to 23 December. The 1966 apostolic constitution Paenitemini removed the universal obligation for the Christmas vigil, and the 1983 Code (canons 1249 to 1253) codified the post 1966 norms; sources disagree on whether 1966 or 1983 was the decisive change. The fish supper on Christmas Eve in Catholic households grew from this rule.",
+        "is": "Christmas Eve was a day of fast and abstinence from meat for Latin Rite Catholics under the 1917 Code of Canon Law. A decree of 3 December 1959 let the faithful move it to 23 December. The universal obligation for the vigil ended in the changes that began with the apostolic constitution Paenitemini in 1966, and the 1983 Code (canons 1249 to 1253) names no Christmas vigil; sources disagree on whether 1966 or 1983 was the decisive change. While the rule stood, the Christmas Eve supper of an observant Catholic household was meatless.",
+        "why": "The decree date is confirmed and added. 'The fish supper grew from this rule' is a cause no source read states; the claim now says only what the rule itself entails.",
+        "sources": [
+          "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html",
+          "https://rorate-caeli.blogspot.ca/2011/12/anticipation-of-christmas-fast-to.html",
+          "https://en.wikipedia.org/wiki/Fasting_and_abstinence_in_the_Catholic_Church"
+        ]
+      },
+      {
+        "where": "history[3]",
+        "was": "In New Orleans the Christmas Eve feast of the French Catholic tradition was the réveillon (from réveiller, to wake), eaten at home after midnight Mass. It faded as home kitchens took up American customs; one account says by the 1920s, another by the 1930s. In 1988 French Quarter Festivals, Inc. urged restaurants to revive réveillon dinners, and participation widened in 2003 when menus no longer needed approval. The Brennan's page calls this a Christmas Eve menu and does not use the word réveillon. | when: Faded 1920s or 1930s (sources differ); revival urged 1988; widened 2003",
+        "is": "In New Orleans the Christmas Eve feast of the French Catholic tradition was the réveillon (from réveiller, to wake), eaten at home after midnight Mass by families who had fasted through the day. It faded as home kitchens took up American customs, though clubs, hotels and restaurants kept it; 64 Parishes says by the 1920s, Tulane between the First World War and the 1930s, New Orleans Magazine about the 1940s. French Quarter Festivals, Inc. led the revival as a restaurant menu: 64 Parishes dates it to the 1986 holidays with fifteen restaurants, other accounts to 1988, New Orleans Magazine to the early 1990s. In 2003 the organisers dropped the rule that menus be approved, and more restaurants joined. The Brennan's page calls this a Christmas Eve menu and does not use the word réveillon. | when: Faded by the 1920s, the 1930s or about the 1940s (sources differ); revival 1986, 1988 or the early 1990s (sources differ); widened 2003",
+        "why": "The sources read give three dates for the fading and three for the revival; 64 Parishes, the main reference, says 1986, not 1988. All are now given.",
+        "sources": [
+          "https://64parishes.org/entry/reveillon",
+          "https://news.tulane.edu/news/awaken-reveillon-holiday-dinners",
+          "https://www.myneworleans.com/the-history-of-the-reveillon-dinner-in-new-orleans/",
+          "https://edibleneworleans.ediblecommunities.com/food-thought/history-r-veillon"
+        ]
+      },
+      {
+        "where": "history[4]",
+        "was": "Beurre blanc is credited to Clémence Lefeuvre (born Praud or Prau, about 1860 to 1932), who cooked at La Buvette de la Marine at La Chebuette, in Saint-Julien-de-Concelles, about 20 km east of Nantes. The popular story is that she was making a béarnaise for fish and left out the tarragon and egg yolks. That story is widely repeated and not documented. Some sources say she had cooked for the Marquis de Goulaine; others do not mention it. Nantes and Angers both claim the sauce. | when: Dated to about 1890 by some sources and to the early 1900s by others; Paul Eudel wrote of it as a refined Nantes dish in 1908.",
+        "is": "Beurre blanc is credited to Clémence Lefeuvre (born Praud, 1860 to 1932) of Saint-Julien-de-Concelles, east of Nantes. Most accounts place it at her inn, La Buvette de la Marine, in the hamlet of La Chebuette; Wikipedia's beurre blanc article calls her head cook at the Château de Goulaine, and some say she cooked for the Marquis de Goulaine. The usual story is that she made a béarnaise for pike and left out the tarragon and the egg yolks; another version has a junior cook leave out the yolk. Neither is documented. Wikipedia also traces a sauce called beurre blanc to an anonymous cookbook of 1669, so the name is older than the credit. Nantes claims the modern sauce, and its Anjou connection runs through the writer Curnonsky, who came from Angers. | when: Dated to about 1890 by some sources and to the turn of the twentieth century by others; one source dates the first written trace to 1908, in Paul Eudel; the name appears in 1669.",
+        "why": "Birth name confirmed as Praud; the Château de Goulaine placing, the second accident version and the 1669 cookbook are in Wikipedia and were left out; 'about 20 km' has no source read; the 1908 Eudel date rests on Génération Voyage alone, so it is attributed to it.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beurre_blanc",
+          "https://en.wikipedia.org/wiki/Cl%C3%A9mence_Lefeuvre",
+          "https://generationvoyage.fr/beurre-blanc/"
+        ]
+      },
+      {
+        "where": "history[5]",
+        "was": "The sauce was made for Loire river fish: pike (brochet), pike-perch (sandre), shad and salmon. Pairing it with a sea fish such as halibut follows the same logic of a lean white flesh that welcomes butter and acid.",
+        "is": "The sauce is tied to Loire river fish: Génération Voyage names pike (brochet), pike-perch (sandre) and shad (alose); Wikipedia names pike and, after Curnonsky, shad and sea fish such as bass and whiting. In Nantes the reduction is made with Muscadet. A sea fish such as halibut follows the same logic of a lean white flesh that welcomes butter and acid.",
+        "why": "Salmon is in none of the sources read and is struck; Wikipedia shows Curnonsky already naming sea fish; the Muscadet point is confirmed by two sources.",
+        "sources": [
+          "https://generationvoyage.fr/beurre-blanc/",
+          "https://en.wikipedia.org/wiki/Beurre_blanc",
+          "https://www.levoyageanantes.fr/en/to-plan/to-eat/beurre-blanc/"
+        ]
+      },
+      {
+        "where": "history[6]",
+        "was": "Poaching in beurre monté, butter emulsified with a little water so it can be held hot without separating, entered American fine dining through The French Laundry Cookbook (1999), whose butter-poached lobster made the method widely copied for fish and shellfish.",
+        "is": "Poaching in beurre monté, butter emulsified with a little water so it can be held hot without separating, is closely tied in American kitchens to The French Laundry Cookbook (1999), which gives beurre monté as a working sauce and prints the restaurant's butter-poached lobster; later recipe writers describe their versions as riffs on that dish. How far the book spread the method is a reading of those accounts, not a measured fact.",
+        "why": "The book, its year and both recipes are confirmed; that the method 'entered American fine dining through' it is an inference no source states, so it is now worded as association.",
+        "sources": [
+          "https://saveur.com/article/Techniques/Beurre-Monte-Magic-Butter",
+          "https://en.wikipedia.org/wiki/Beurre_mont%C3%A9",
+          "https://whatscookingamerica.net/lobstertailpoached.htm"
+        ]
+      },
+      {
+        "where": "history[7]",
+        "was": "Two species are sold as halibut: Pacific (Hippoglossus stenolepis) and Atlantic (Hippoglossus hippoglossus). The US commercial fishery for Pacific halibut began in 1888 and is managed with Canada through the International Pacific Halibut Commission. Atlantic halibut stocks are depleted and US commercial take is tightly limited.",
+        "is": "Two species are sold as halibut: Pacific (Hippoglossus stenolepis) and Atlantic (Hippoglossus hippoglossus). The North American commercial fishery for Pacific halibut dates from a landing at Tacoma in 1888; the United States and Canada have managed it together since 1923, now through the International Pacific Halibut Commission. The Atlantic stock is overfished, under a rebuilding plan, and federal waters allow one fish per vessel per trip.",
+        "why": "NOAA's Pacific page does not give 1888; the IPHC report and a 2024 paper do. The 1923 start and the Atlantic limits come from NOAA.",
+        "sources": [
+          "https://iphc.int/uploads/pdf/tech0059.pdf",
+          "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1424002/epub",
+          "https://www.fisheries.noaa.gov/species/pacific-halibut",
+          "https://www.fisheries.noaa.gov/species/atlantic-halibut"
+        ]
+      },
+      {
+        "where": "classicMethod[5]",
+        "was": "6. Finish the beurre blanc: over very low heat or off and on the heat, whisk cold butter into the warm reduction a piece at a time so it emulsifies into a pale, glossy sauce. Season with salt, white pepper and, for a citrus version, a little zest or juice at the end. Strain out the shallot if a smooth sauce is wanted. Goes wrong: above about 136°F (58°C) it splits and looks greasy; below about 81°F (27°C) the butter sets. A split sauce can sometimes be rescued off the heat with an ice cube or a little cold butter.",
+        "is": "6. Finish the beurre blanc: over very low heat or off and on the heat, whisk cold butter into the warm reduction a piece at a time so it emulsifies into a pale, glossy sauce. Season with salt, white pepper and, for a citrus version, a little zest or juice at the end. Strain out the shallot if a smooth sauce is wanted. Goes wrong: too hot, or butter not cold enough, and it splits and looks greasy; let it cool and the butter sets. A split sauce can sometimes be rescued off the heat with a little cold butter.",
+        "why": "No source read gives 136°F or 81°F; Wikipedia's beurre blanc article has no temperatures. The failure is kept, the figures are struck; the ice cube rescue had no source read.",
+        "sources": [
+          "https://www.tastingtable.com/1343759/fix-broken-beurre-blanc-sauce/",
+          "https://www.cooksillustrated.com/how_tos/8472-why-cold-butter-keeps-sauces-from-breaking"
+        ]
+      },
+      {
+        "where": "components.Halibut.background",
+        "was": "NOAA describes halibut as the largest of the flatfish; Atlantic halibut can reach up to 15 feet. The US commercial fishery for Pacific halibut began in 1888 and is managed jointly with Canada through the International Pacific Halibut Commission, with NOAA regulating US waters under the Northern Pacific Halibut Act of 1982. Atlantic halibut, by contrast, was depleted by overfishing, and US commercial take is tightly restricted. The name itself is old: Middle English halybutte, read as 'holy flatfish', is traditionally explained by the fish being eaten on holy days when meat was forbidden, with the first use dated to the 14th or early 15th century depending on the dictionary.",
+        "is": "NOAA calls Atlantic halibut the largest flatfish in the world, with a record fish of 615 pounds gutted, caught off Cape Ann, Massachusetts; its Pacific page calls Pacific halibut the largest flatfish too, at up to about 500 pounds and 8 feet. The North American commercial fishery for Pacific halibut dates from 1888, and it has been managed jointly with Canada since 1923, now through the International Pacific Halibut Commission, with NOAA regulating US waters under the Northern Pacific Halibut Act of 1982. Atlantic halibut, by contrast, is overfished and under a rebuilding plan, with a limit of one fish per vessel per trip in federal waters. The name itself is old: Middle English halybutte, read as 'holy flatfish', is traditionally explained by the fish being eaten on holy days when meat was forbidden, with the first use dated to the 14th or early 15th century depending on the dictionary.",
+        "why": "NOAA's Atlantic page gives no 15 foot figure (a search snippet did, the page does not; other references give about 2.5 m), and NOAA calls each species the largest flatfish on its own page. 1888 moved to the IPHC source.",
+        "sources": [
+          "https://www.fisheries.noaa.gov/species/atlantic-halibut",
+          "https://www.fisheries.noaa.gov/species/pacific-halibut",
+          "https://iphc.int/uploads/pdf/tech0059.pdf"
+        ]
+      },
+      {
+        "where": "components.Butter poaching.background",
+        "was": "Plain melted butter separates into fat, water and milk solids at around 158°F (70°C); as an emulsion with water, beurre monté stays together up to about 180 to 190°F (82 to 88°C), which makes it usable as a poaching bath. Its name means 'mounted butter', from the French kitchen verb monter, to whisk butter into a liquid. The technique became widely known in American restaurant kitchens through The French Laundry Cookbook (1999), whose butter-poached lobster was copied for fish and shellfish. Saveur notes that oil or butter poaching suits lean fish such as halibut, because the bath sits only a little above the target temperature.",
+        "is": "Plain melted butter separates into fat, water and milk solids at around 158°F (70°C); as an emulsion with water, beurre monté stays together up to about 180 to 190°F (82 to 88°C), which makes it usable as a poaching bath. Its name means 'mounted butter', from the French kitchen verb monter, to whisk butter into a liquid. The method is closely tied in American kitchens to The French Laundry Cookbook (1999), which gives beurre monté as a working sauce and prints the restaurant's butter-poached lobster. Saveur notes that oil or butter poaching suits lean fish such as halibut, because the bath sits only a little above the target temperature.",
+        "why": "As history[6]: the spread is an inference; temperatures confirmed by Wikipedia and MasterClass.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beurre_mont%C3%A9",
+          "https://www.masterclass.com/articles/how-to-make-beurre-monte",
+          "https://saveur.com/article/Techniques/Beurre-Monte-Magic-Butter"
+        ]
+      },
+      {
+        "where": "components.Caviar.background",
+        "was": "The FDA's compliance policy guide on caviar, which rests on a 1914 policy, holds that the unqualified word applies only to salted sturgeon roe, and there is no formal standard of identity. US wildlife trade rules define sturgeon caviar as the processed roe of sturgeon or paddlefish (order Acipenseriformes). Louisiana has its own roe, from the bowfin, called choupique, a name usually said to come from a Native word for mud fish; commercial bowfin caviar is dated to the 1980s, when the decline of wild Caspian sturgeon and the US ban on imported beluga raised demand for American roe. Bowfin is harvested from about December through February. Which roe Brennan's uses is not printed.",
+        "is": "The FDA's compliance policy guide on caviar, reissued in 1989, traces its policy to a Service and Regulatory Announcement of March 1914 and holds that the unqualified word applies only to salted sturgeon roe; there is no standard of identity. US wildlife trade rules define sturgeon caviar as the processed roe of sturgeon or paddlefish (order Acipenseriformes). Louisiana has its own roe, from the bowfin, known locally as choupique. Local press dates the commercial bowfin roe trade to the 1980s, one account to 1986, and gives the harvest as about December through February, when the fish spawn. Which roe Brennan's uses is not printed.",
+        "why": "The 1914 origin is confirmed in the archived CPG. The cause given for the bowfin trade (Caspian decline and a US beluga import ban) is in neither local source, and the US beluga ban came in 2005, two decades after the trade began. The Native etymology of choupique is in no source read.",
+        "sources": [
+          "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-540150-caviar-use-term-labeling",
+          "https://webarchive.library.unt.edu/eot2008/20080924201409/http:/www.fda.gov/ora/compliance_ref/cpg/cpgfod/cpg540-150.html",
+          "https://www.myneworleans.com/roe-boats/",
+          "https://bizneworleans.com/re-born-on-the-bayou/"
+        ]
+      },
+      {
+        "where": "components.Beurre blanc.how",
+        "was": "Reduce chopped shallot with wine and vinegar to a couple of tablespoons, then over very low heat whisk in cold butter piece by piece until pale and glossy; season and strain if wished. Hold it warm, below about 136°F (58°C), and above about 81°F (27°C).",
+        "is": "Reduce chopped shallot with wine and vinegar to a couple of tablespoons, then over very low heat whisk in cold butter piece by piece until pale and glossy; season and strain if wished. Hold it warm, never hot, and never let it cool until the butter sets.",
+        "why": "The 136°F and 81°F limits have no source read.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beurre_blanc",
+          "https://www.cooksillustrated.com/how_tos/8472-why-cold-butter-keeps-sauces-from-breaking"
+        ]
+      },
+      {
+        "where": "components.Beurre blanc.background",
+        "was": "The sauce belongs to the lower Loire and is credited to Clémence Lefeuvre at La Buvette de la Marine at La Chebuette, east of Nantes, around 1890 or in the early 1900s; sources differ on the date. The story that she was making a béarnaise and left out the tarragon and yolks is widely told and not documented. Paul Eudel wrote of it in 1908 as a refined Nantes dish, and Angers also claims it. It was made for the river fish of the Loire, pike, pike-perch, shad and salmon, and in Nantes the reduction is often made with Muscadet.",
+        "is": "The sauce belongs to the lower Loire and is credited to Clémence Lefeuvre of Saint-Julien-de-Concelles, east of Nantes, at the turn of the twentieth century or about 1890; sources differ on the date and on whether she made it at her inn, La Buvette de la Marine at La Chebuette, or as cook at the Château de Goulaine. The story that she was making a béarnaise and left out the tarragon and yolks is widely told and not documented, and Wikipedia traces the name beurre blanc to a cookbook of 1669. One source dates the first written trace of the Nantes sauce to Paul Eudel in 1908. It is tied to Loire river fish, pike, pike-perch and shad, and in Nantes the reduction is made with Muscadet.",
+        "why": "As history[4] and history[5]: salmon struck, Goulaine placing and 1669 added, Eudel attributed to its one source, 'Angers also claims it' replaced by history[4]'s fuller line.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beurre_blanc",
+          "https://en.wikipedia.org/wiki/Cl%C3%A9mence_Lefeuvre",
+          "https://generationvoyage.fr/beurre-blanc/",
+          "https://www.levoyageanantes.fr/en/to-plan/to-eat/beurre-blanc/"
+        ]
+      },
+      {
+        "where": "terms.Beurre blanc.kitchen",
+        "was": "A mounted butter sauce, no yolk, held warm between about 81 and 136°F; a 'citrus beurre blanc' has citrus in the reduction or the finish.",
+        "is": "A mounted butter sauce, no yolk, held warm but never hot; a 'citrus beurre blanc' has citrus in the reduction or the finish.",
+        "why": "Temperature range unsourced.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beurre_blanc"
+        ]
+      },
+      {
+        "where": "terms.Poaching.kitchen",
+        "was": "A low, steady bath, often in the 160 to 180°F range for water based liquids, with no rolling bubbles; for butter poaching, a bath only a little above the target internal temperature.",
+        "is": "A low, steady bath with no rolling bubbles; for butter poaching, a bath only a little above the target internal temperature.",
+        "why": "The 160 to 180°F range has no source read.",
+        "sources": [
+          "https://saveur.com/article/Techniques/Beurre-Monte-Magic-Butter"
+        ]
+      },
+      {
+        "where": "taste.hardOnWine",
+        "was": "Two things. The caviar's salt and brine (caviar carries about 3 to 5 percent salt) makes any sweetness in a wine taste cloying and exaggerates the salt, and can make oak or tannin taste harsh. The beurre blanc's acid makes a low acid wine taste flat and flabby beside it, while its butter would pile on top of a wine that is itself buttery and oaky. A wine for this dish needs enough acid to meet the sauce and no sugar to clash with the caviar.",
+        "is": "Two things. The caviar's salt and brine makes any sweetness in a wine taste cloying and exaggerates the salt, and can make oak or tannin taste harsh. The beurre blanc's acid makes a low acid wine taste flat and flabby beside it, while its butter would pile on top of a wine that is itself buttery and oaky. A wine for this dish needs enough acid to meet the sauce and no sugar to clash with the caviar.",
+        "why": "The 3 to 5 percent salt figure has no source read.",
+        "sources": []
+      },
+      {
+        "where": "pairingLogic.stylesThatFail[2]",
+        "was": "The common rule is that tannin and fish oils, and especially caviar's salt, give a bitter or metallic taste; the delicate fish would also be swamped. Treat this as the general rule; it was not checked against a source here.",
+        "is": "A 2009 study in the Journal of Agricultural and Food Chemistry tied the fishy aftertaste of wine with seafood to the wine's iron, which red wines tend to carry more of than whites; it was tested with dried scallops, not caviar or halibut. Tannin would also swamp the delicate fish.",
+        "why": "Now sourced to the Tamura study, with its limits stated.",
+        "sources": [
+          "https://pubs.acs.org/doi/10.1021/jf901656k",
+          "https://www.sciencedaily.com/releases/2009/10/091021115013.htm"
+        ]
+      },
+      {
+        "where": "guestQuestions[3].a",
+        "was": "It means the fish cooks gently in warm whipped butter instead of in a hot pan. That keeps it moist and silky, and because it never fries it does not come out oily or crusted. The citrus in the sauce keeps the whole plate feeling lighter than it sounds.",
+        "is": "It means the fish cooks gently in warm butter, whisked with a little water so it stays creamy, instead of in a hot pan. A butter poached fish is never fried, so it has no crust, and the citrus in the sauce keeps the plate bright.",
+        "why": "Beurre monté is not whipped butter; 'does not come out oily' promised the house's result.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beurre_mont%C3%A9"
+        ]
+      },
+      {
+        "where": "guestQuestions[4].a",
+        "was": "For centuries Catholics did not eat meat on Christmas Eve, so the vigil supper was built around fish, and many families still keep that custom. Halibut even has it in its name: the old English word meant 'holy flatfish', traditionally because it was eaten on holy days.",
+        "is": "Under the old Catholic rule Christmas Eve was a day without meat, so the vigil supper was meatless, and that rule stood until the 1960s. Halibut even has it in its name: the old English word is read as 'holy flatfish', traditionally because it was eaten on holy days.",
+        "why": "'Many families still keep that custom' has no source read; the rule's end is dated; the etymology is now marked as traditional.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fasting_and_abstinence_in_the_Catholic_Church",
+          "https://www.etymonline.com/tw/word/halibut"
+        ]
+      },
+      {
+        "where": "tableside.s20",
+        "was": "Since tonight is Christmas Eve, I'd steer you to the Butter Poached Halibut. It cooks slowly in warm butter, never a hot pan, so it stays moist and silky. Caviar brings salt, and the citrus butter sauce keeps it bright.",
+        "is": "Since tonight is Christmas Eve, I'd steer you to the Butter Poached Halibut. Butter poached means cooked slowly in warm butter, which keeps the fish moist and silky. Caviar brings salt, and the citrus butter sauce keeps it bright.",
+        "why": "'Never a hot pan' said how the house cooks it; the printed words support only butter poaching, so the line now defines the method.",
+        "sources": [
+          "printed line"
+        ]
+      },
+      {
+        "where": "tableside.s45",
+        "was": "Tonight is Christmas Eve, and for many families here that means fish. So I'd point you to the Butter Poached Halibut. Picture the fish slipping into a pot of warm butter instead of a hot skillet. It cooks slowly, so there's no crust, just thick, moist white flakes. It's rich and silky first. Then you get three flavors: the clean, mild halibut, a little salty pop of caviar, and a French butter sauce made tangy with citrus. It comes with soft wilted greens. The old Catholic custom was no meat on Christmas Eve, and halibut's very name once meant holy flatfish.",
+        "is": "Tonight is Christmas Eve, and the old Catholic custom was no meat tonight, so fish. I'd point you to the Butter Poached Halibut. Butter poached means the fish cooks slowly in warm butter instead of a hot skillet. That gentle heat keeps the thick white flakes moist, with no crust. It's rich and silky first. Then you get three flavours: the clean, mild halibut, a little salty pop of caviar, and a French butter sauce made tangy with citrus. It comes with soft wilted greens. And halibut's old name is read as holy flatfish.",
+        "why": "'For many families here that means fish' has no source; the kitchen's method is now given as what butter poaching means; British spelling; etymology marked as a reading.",
+        "sources": [
+          "printed line",
+          "https://www.etymonline.com/tw/word/halibut"
+        ]
+      },
+      {
+        "where": "whatItIs",
+        "was": "It is a fillet of halibut, a large white flatfish, cooked slowly in warm butter instead of a hot pan, so the flesh stays moist and pearly and has no crust. It sits with wilted greens and comes with caviar, salted fish eggs, and a beurre blanc, the Loire Valley's warm butter sauce, here made bright with citrus. On the printed line that is everything we know, so which halibut, which greens, which caviar and which citrus are questions for the kitchen.",
+        "is": "It is a fillet of halibut, a large white flatfish, poached slowly in warm butter, a method that keeps the flesh moist and pearly and gives no crust. It sits with wilted greens and comes with caviar, salted fish eggs, and a beurre blanc, the Loire Valley's warm butter sauce, here made bright with citrus. On the printed line that is everything we know, so which halibut, which greens, which caviar and which citrus are questions for the kitchen.",
+        "why": "The first sentence said how the house cooks it; it now describes what butter poaching is.",
+        "sources": [
+          "printed line",
+          "https://en.wikipedia.org/wiki/Beurre_mont%C3%A9"
+        ]
+      },
+      {
+        "where": "pairingLogic.classicMatches[0]",
+        "was": "It is the wine of the sauce's own country: in Nantes the reduction is often made with Muscadet, and its high acid and lean, saline, citrus character cut through butter and stand up to the citrus in the sauce.",
+        "is": "It is the wine of the sauce's own country: in Nantes the reduction is made with Muscadet, and its high acid and lean, saline, citrus character cut through butter and stand up to the citrus in the sauce.",
+        "why": "Two sources say Muscadet is the Nantes reduction wine; 'often' undersold it.",
+        "sources": [
+          "https://generationvoyage.fr/beurre-blanc/",
+          "https://www.levoyageanantes.fr/en/to-plan/to-eat/beurre-blanc/"
+        ]
+      }
+    ],
+    "struck": [
+      {
+        "where": "components.Caviar.background",
+        "claim": "commercial bowfin caviar is dated to the 1980s, when the decline of wild Caspian sturgeon and the US ban on imported beluga raised demand for American roe",
+        "why": "Neither cited source gives this cause, and the beluga import ban postdates the 1980s by about twenty years."
+      },
+      {
+        "where": "components.Caviar.background",
+        "claim": "choupique, a name usually said to come from a Native word for mud fish",
+        "why": "No source read gives the etymology."
+      },
+      {
+        "where": "history[5], components.Beurre blanc.background",
+        "claim": "salmon among the Loire fish the sauce was made for",
+        "why": "In none of the sources read."
+      },
+      {
+        "where": "history[4]",
+        "claim": "La Chebuette is about 20 km east of Nantes",
+        "why": "No source read gives the distance."
+      },
+      {
+        "where": "taste.hardOnWine",
+        "claim": "caviar carries about 3 to 5 percent salt",
+        "why": "No source read."
+      }
+    ],
+    "doubts": [
+      "The 15 foot Atlantic halibut appeared in a search snippet of the NOAA page but not on the page fetched; struck rather than kept.",
+      "NOAA calls both Atlantic and Pacific halibut the largest flatfish on their separate pages; both are given."
+    ],
+    "confirmedList": [
+      "history[0] etymology and its dates",
+      "history[1] Dutch and German cognates",
+      "history[2] 1917 code and 1959 transfer",
+      "history[3] 2003 menu rule",
+      "history[4] Lefeuvre 1860 to 1932 and Praud",
+      "history[6] French Laundry Cookbook 1999 and its recipes",
+      "history[7] Northern Pacific Halibut Act 1982",
+      "beurre monté 158°F and 180 to 190°F",
+      "monté means mounted",
+      "FDA unqualified caviar means sturgeon roe",
+      "no standard of identity",
+      "bowfin season December to February",
+      "Muscadet in the Nantes reduction",
+      "lemon juice as a reduction acid",
+      "pike as the classic fish",
+      "Atlantic stock overfished"
+    ]
+  }
+}

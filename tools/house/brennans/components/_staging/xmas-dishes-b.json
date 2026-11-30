@@ -109,6 +109,61 @@
    "sources": [
     "research/menu-2026-11-29-pomegranate-braised-short-ribs.json (components, terms)"
    ]
+  },
+  {
+   "key": "halibut-holy-flatfish",
+   "kind": "story",
+   "name": "Halibut, the holy flatfish",
+   "say": "HAL-ih-but",
+   "explain": "Halibut is a large right eyed flatfish of the cold North Pacific and North Atlantic, with thick, lean white flesh. Two species carry the name: Pacific, Hippoglossus stenolepis, fished commercially in North America since a landing at Tacoma in 1888 and managed with Canada since 1923, and Atlantic, Hippoglossus hippoglossus, now overfished and held to one fish per vessel per trip in federal waters.\n\nThe name is Middle English halybutte, read as holy flatfish, traditionally because it was eaten on holy days when the Church forbade meat. Christmas Eve was such a day for Latin Rite Catholics under the 1917 Code of Canon Law. Which halibut the kitchen buys is for lineup.",
+   "card": {
+    "front": "Why is halibut called the holy flatfish?",
+    "back": "Its Middle English name, halybutte, reads as holy flatfish, traditionally because it was eaten on holy days when the Church forbade meat."
+   },
+   "items": [
+    "Butter Poached Halibut"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-butter-poached-halibut.json (history, components)",
+    "pages/brennansneworleans-christmas-eve-menu-2026-11-29.txt"
+   ]
+  },
+  {
+   "key": "butter-poaching-beurre-monte-bath",
+   "kind": "technique",
+   "name": "Butter poaching in beurre monté",
+   "say": "burr mohn-TAY",
+   "explain": "Butter poaching cooks food submerged in butter at a low, steady heat. The bath is usually beurre monté, mounted butter: cold butter whisked a piece at a time into a few spoonfuls of simmering water, so it stays a creamy emulsion where plain melted butter would separate into fat, water and milk solids.\n\nThe fish cooks at only a little above the doneness wanted, so lean flesh like halibut stays moist and pearly, and because the heat is gentle there is no browned crust: the flavor stays clean and buttery. Let the bath boil and the emulsion breaks. How the kitchen cooks this fillet, and to what doneness, is for lineup.",
+   "card": {
+    "front": "What is beurre monté, and why poach fish in it?",
+    "back": "Butter whisked into a little simmering water so it stays a creamy emulsion; lean fish poached in it cooks gently, stays moist and takes no crust."
+   },
+   "items": [
+    "Butter Poached Halibut"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-butter-poached-halibut.json (components, classicMethod, terms)"
+   ]
+  },
+  {
+   "key": "caviar-sturgeon-roe-label",
+   "kind": "ingredient",
+   "name": "Caviar, and what the label means",
+   "say": "KAV-ee-ar",
+   "explain": "Caviar is fish roe separated from its membrane and cured with salt, kept very cold and served with a spoon of mother of pearl, horn or plastic rather than metal. In US labeling the word alone means salted sturgeon roe: the FDA traces that policy to an announcement of March 1914, and the roe of any other fish must carry its name, such as whitefish caviar.\n\nLouisiana has its own roe, from the bowfin, known locally as choupique; local press dates the commercial trade to the 1980s, with the harvest about December through February. On the halibut it brings salt and a briny pop. Which roe it is, and how much, is for lineup.",
+   "card": {
+    "front": "What does caviar mean on a US label?",
+    "back": "Salted sturgeon roe; the roe of any other fish, such as paddlefish, whitefish or Louisiana bowfin, must carry the fish’s name."
+   },
+   "items": [
+    "Butter Poached Halibut"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-butter-poached-halibut.json (components, terms, mixUps)"
+   ]
   }
  ],
  "compare": [
@@ -133,6 +188,18 @@
      "label": "Oregon Pinot Noir Braised Short Ribs",
      "same": "The same braise of beef short ribs: browned, cooked slowly and covered in liquid for hours, then the liquid reduced to a sauce.",
      "different": "The Oregon recipe braises in Pinot Noir and stock; ours is braised with pomegranate and comes with brown butter turnip purée, Marcona almonds and roasted Brussels sprouts."
+    }
+   ]
+  },
+  {
+   "item": "Butter Poached Halibut",
+   "entries": [
+    {
+     "app": "table",
+     "ref": "beurre-monte-butter-held-liquid",
+     "label": "Beurre Monté, Butter Held Liquid",
+     "same": "The same emulsion of cold butter whisked into a little simmering water, held below a boil so it can poach.",
+     "different": "The recipe is the poaching bath alone; the dish is halibut poached in butter and served with wilted greens, caviar and a citrus beurre blanc."
     }
    ]
   }

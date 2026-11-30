@@ -372,6 +372,192 @@
    },
    "reason": "A guest who asks for the braise on Christmas Eve may mean either; one is served on one night, the other is the lamb braise of the fall menu.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, second line); the Lamb Shank en Croûte card"
+  },
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Butter Poached Halibut",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Wilted Greens, Caviar, Citrus Beurre Blanc",
+    "parts": {
+     "main": "a fillet of halibut, a large, lean white flatfish, poached slowly in butter",
+     "technique": "butter poached: cooked gently submerged in butter, usually beurre monté, so the flesh stays moist with no crust; learn at lineup how the kitchen cooks it",
+     "sauce": "citrus beurre blanc, the butter sauce of the Loire made bright with citrus",
+     "sides": "wilted greens, with caviar on the fish",
+     "taste": "rich and silky: clean, mild halibut, a salty pop of caviar and a tangy citrus butter sauce"
+    },
+    "lines": {
+     "s10": "For fish on Christmas Eve, I’d have the Butter Poached Halibut: wilted greens, caviar and a bright citrus butter sauce.",
+     "s20": "If you’d like fish tonight, I’d steer you to the Butter Poached Halibut. Picture thick white flakes cooked gently in butter, with no crust. It’s rich and silky, with clean halibut, a salty pop of caviar and a tangy citrus butter sauce, a fish supper for Christmas Eve.",
+     "s45": "Since you’d like fish on Christmas Eve, I’d point you to the Butter Poached Halibut. Butter poached means the fish cooks slowly in butter instead of a pan, so the thick white flakes stay moist, with no crust. It’s rich and silky first, then three flavors: the clean, mild halibut, a salty pop of caviar, and a French butter sauce made tangy with citrus, with soft wilted greens. Under the old Catholic rule, Christmas Eve was a night without meat, and halibut’s old English name even reads as holy flatfish."
+    },
+    "say": "Butter Poached Halibut: BUT-er POHCHT HAL-ih-but. Beurre blanc: burr BLAHN. Caviar: KAV-ee-ar.",
+    "guest": "Fish for Christmas Eve: a thick fillet of lean white halibut cooked gently in butter, with soft greens, a salty pop of fish roe and a tangy French butter sauce sharpened with citrus.",
+    "why": "A rich fish entrée on the Christmas Eve Menu: halibut poached in butter with caviar and a citrus beurre blanc. Offer it to a guest who wants fish on a night the old Catholic rule kept without meat.",
+    "origin": "Beurre blanc is the butter sauce of the lower Loire, credited to Clémence Lefeuvre near Nantes about 1890 or at the turn of the twentieth century, as sources differ, and made there for river fish. This plate poaches halibut, a flatfish of the cold North Pacific and North Atlantic, in butter and serves it with wilted greens, caviar and a beurre blanc made with citrus.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists the halibut, butter poached, with wilted greens, caviar and a citrus beurre blanc for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "Halibut is a large flatfish of the cold North Pacific and North Atlantic, with thick, firm, lean white flesh and a clean, mild flavor. Butter poaching cooks it gently submerged in butter, usually beurre monté, butter whisked into a little simmering water so it stays a creamy emulsion rather than separating. The heat stays low, so the fish comes out moist and pearly with no browned crust, and because halibut is lean there is little room before it dries.\n\nThe page prints the fish with wilted greens, caviar and a citrus beurre blanc. Beurre blanc is the butter sauce of the Loire: cold butter whisked into a reduction of shallot with wine, vinegar or lemon, with no egg yolk, and here citrus brightens it. In US labeling caviar alone means salted sturgeon roe, and any other roe must name its fish. The page prints no species, greens, roe or citrus: learn them at lineup."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who wants fish tonight, to anyone keeping a meatless Christmas Eve, and to a guest who loves caviar. Give the picture first: thick white flakes cooked slowly in butter, with no crust. Say: “If you’d like fish tonight, I’d have the Butter Poached Halibut: wilted greens, caviar and a citrus butter sauce.” Then offer the Famille Durand Sauvignon Blanc by the glass: a crisp, dry Loire white from the sauce’s own country, its acidity matching the citrus and cutting the butter."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What is beurre blanc?\n\nAnswer: A French butter sauce from the Loire Valley: cold butter whisked into a spoonful of reduced wine, vinegar and shallot, so it tastes rich and tangy at once. Here it is made with citrus.\n\nAsked: Is the caviar real sturgeon caviar?\n\nAnswer: In the United States the word caviar on its own means salted sturgeon roe, and any other fish has to be named. Let me check with the kitchen which roe we are using tonight.\n\nAsked: Why fish on Christmas Eve?\n\nAnswer: Under the old Catholic rule Christmas Eve was a day without meat, so an observant family’s supper that night was meatless. Halibut even has it in its name: the old English word is read as holy flatfish."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints wilted greens, caviar and a citrus beurre blanc, and no species, so do not say Atlantic or Pacific, which greens, which roe or which citrus until the kitchen tells you. Do not call the caviar sturgeon until lineup confirms it, and do not promise a doneness or a change to the plate without the kitchen. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about halibut, butter poaching, beurre blanc, caviar and the Christmas Eve abstinence rests on the research file named in the source, as the checker amended it; the Christmas Eve line rests on the old Catholic rule of a meatless vigil, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, third line); research/menu-2026-11-29-butter-poached-halibut.json"
+  },
+  {
+   "target": "dish:Butter Poached Halibut",
+   "field": "pairing",
+   "value": {
+    "wine": "Famille Durand Val de Loire Sauvignon Blanc 2025",
+    "why": "A crisp, dry Loire white: its acidity meets the citrus in the beurre blanc and cuts the butter, and it carries no sugar to clash with the caviar.",
+    "sayIt": "With the halibut I’d pour our Loire Sauvignon Blanc: crisp, herbal and bone dry, bright with the citrus and the caviar.",
+    "whyThisWine": "The dish asks for two things: acid to meet a tangy butter sauce, and no sweetness to clash with the caviar’s salt. Loire Sauvignon Blanc is one of the acid forward whites named for beurre blanc and for caviar, and it comes from the sauce’s own country, so it mirrors the citrus and refreshes after the butter.",
+    "palate": "The butter coats the palate twice, in the poaching and in the sauce, and the caviar adds salt and brine. The Sauvignon Blanc’s acidity lifts the butter off, its citrus and herbs echo the sauce, and with no sugar it lets the caviar taste of the sea rather than of salt alone.",
+    "principles": [
+     "acid",
+     "fat",
+     "salt"
+    ],
+    "second": "Brennan’s Essential by Piper-Heidsieck Extra Brut NV",
+    "secondWhy": "For a guest who wants bubbles: dry Champagne is caviar’s traditional partner, and its fine bubbles and acidity scrub salt and butter from the palate between bites.",
+    "stepUp": "",
+    "serve": "Pour as the entrées fire, so it is waiting when the plate lands.",
+    "avoid": "Avoid off dry or sweet wines, heavily oaked, buttery Chardonnay and tannic reds: sugar amplifies the caviar’s salt, butter on butter feels heavy, and a 2009 study tied the fishy aftertaste of wine with seafood to the iron reds tend to carry more of.",
+    "zeroProof": "Personality",
+    "zeroProofWhy": "its bubbles and tart cherry do the Champagne’s work, lifting the butter between bites; it carries brown sugar, so it is a softer match for the caviar than a dry wine."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names Muscadet, Blanc de Blancs Champagne, Chablis and Loire Sauvignon Blanc for beurre blanc and caviar, all dry; the Durand is the Loire Sauvignon Blanc by the glass, the house Champagne second.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Famille Durand Val de Loire Sauvignon Blanc 2025 and the house Champagne, both by the glass; Personality, spirit free); research/menu-2026-11-29-butter-poached-halibut.json (taste.hardOnWine, pairingLogic)"
+  },
+  {
+   "target": "dish:Butter Poached Halibut",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Domaine de l’Écu ‘Orthogneiss’ Muscadet Sèvre-et-Maine 2022",
+     "why": "The sauce’s own wine: in Nantes the beurre blanc reduction is made with Muscadet, and its lean, salty, citrus character cuts the butter.",
+     "sayIt": "For the table, I’d open the Muscadet from Domaine de l’Écu: stony and salty, from the home of beurre blanc."
+    },
+    "classic": {
+     "wine": "Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+     "why": "Chablis: Chardonnay with enough body for the butter and the thick fillet, and the acidity and chalky minerality to meet the citrus.",
+     "sayIt": "I’d love the Vaillons Chablis here: Premier Cru Chardonnay, lemon and chalk, with body enough for the butter."
+    },
+    "splurge": {
+     "wine": "Pol Roger ‘Blanc de Blancs’ Brut 2015",
+     "why": "Caviar’s traditional partner: a vintage Blanc de Blancs, lemon and chalk, its bubbles and acidity scrubbing salt and butter from the palate.",
+     "sayIt": "To celebrate, I’d pour the Pol Roger Blanc de Blancs 2015: all Chardonnay, crisp and creamy, lovely with the caviar."
+    },
+    "half": {
+     "wine": "Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+     "why": "A bone dry Blanc de Blancs in a half bottle: Extra Brut, so no sweetness meets the caviar, and fine bubbles lift the butter.",
+     "sayIt": "For two of you, I’d open a half bottle of Veuve Fourny: bone dry Chardonnay Champagne for the caviar and the butter."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: Muscadet, Chablis and Blanc de Blancs Champagne, all dry.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Domaine de l’Écu Orthogneiss 2022, $70; Droin Vaillons 2023, $175; Pol Roger Blanc de Blancs 2015, $335; Veuve Fourny Blanc de Blancs Extra Brut 375 ml, $120); research/menu-2026-11-29-butter-poached-halibut.json (pairingLogic)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How is the Butter Poached Halibut built on Christmas Eve: Pacific or Atlantic halibut, and from where; which cut and portion; is it fully poached in beurre monté or finished another way, and at what doneness; which greens, and how are they wilted; which caviar (sturgeon, and which, or another roe such as paddlefish or Louisiana bowfin) and how much; which citrus is in the beurre blanc; is the sauce poured in the kitchen or at the table; any garnish the page does not print? The page prints only Wilted Greens, Caviar, Citrus Beurre Blanc.",
+    "askWhom": "chef",
+    "items": [
+     "Butter Poached Halibut"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The page prints the garnish and the sauce and no species, roe, greens or citrus; the technique part says so and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, third line); research/menu-2026-11-29-butter-poached-halibut.json (lineupAsks)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Butter Poached Halibut (the Famille Durand Sauvignon Blanc by the glass, with the house Champagne second and Personality without alcohol, though it carries brown sugar against the caviar) and the bottles (Domaine de l’Écu Orthogneiss Muscadet, Droin Vaillons Chablis, Pol Roger Blanc de Blancs 2015, the Veuve Fourny Blanc de Blancs half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Butter Poached Halibut"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; neither spirit free drink is dry, and the research wants no sugar against caviar.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-butter-poached-halibut.json (pairingLogic.withoutAlcohol)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Beurre monté",
+    "say": "burr mohn-TAY",
+    "toGuest": "Beurre monté is butter whisked with a little water so it stays creamy as it heats. Chefs use it as a poaching bath and to finish sauces.",
+    "items": [
+     "Butter Poached Halibut"
+    ]
+   },
+   "reason": "The usual bath for butter poaching; the page prints butter poached, and no term said what the butter is.",
+   "source": "research/menu-2026-11-29-butter-poached-halibut.json (terms, components)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Caviar",
+    "say": "KAV-ee-ar",
+    "toGuest": "Caviar is lightly salted fish eggs; in the US the word on its own means sturgeon roe. It gives a briny pop that seasons the fish.",
+    "items": [
+     "Butter Poached Halibut"
+    ]
+   },
+   "reason": "The Christmas Eve Menu prints the word and no term said what it is or what the label rule means.",
+   "source": "research/menu-2026-11-29-butter-poached-halibut.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who asks whether the caviar is the real thing",
+    "guest": "Is that real caviar, like sturgeon?",
+    "you": "In the US the word caviar on its own means sturgeon roe, and any other fish has to be named. Let me check with the kitchen exactly which roe we’re using tonight so I can tell you for certain.",
+    "principle": "Give the rule the label follows, and take the species to the kitchen before you name it.",
+    "items": [
+     "Butter Poached Halibut"
+    ]
+   },
+   "reason": "The question the caviar will draw on the night: the page prints the word, and only the kitchen can say which roe it is.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, third line); research/menu-2026-11-29-butter-poached-halibut.json (guestQuestions)"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Butter Poached Halibut",
+    "b": "Swordfish Grenobloise",
+    "difference": "Both are fish fillets with butter and citrus. The Butter Poached Halibut is a Christmas Eve entrée: halibut poached in butter, with wilted greens, caviar and a citrus beurre blanc. The Swordfish Grenobloise is on the dinner menu: swordfish with brown butter, lemon, capers, leek fondue and croutons.",
+    "ask": "Are you thinking of the halibut on the Christmas Eve menu, or the swordfish from our dinner menu?"
+   },
+   "reason": "A guest who asks for the fish with butter and lemon may mean either; one is served on one night, the other on the dinner menu.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, third line); the Swordfish Grenobloise card"
   }
  ]
 }
