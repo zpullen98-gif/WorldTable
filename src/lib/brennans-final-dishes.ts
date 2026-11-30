@@ -22,12 +22,15 @@ export const FINAL_DISH_CAPTION = 'Illustrative final presentation • AI-genera
 export const brennansFinalDishes = data.items as BrennanFinalDish[];
 /**
  * The sections whose dishes have no final presentation. The Thanksgiving Day
- * menu of 26 November 2026 was filed from the printed sheet alone: nothing
- * was plated for it and nothing invents a plate, so its sixteen dishes draw
- * their cards with no picture and stay out of the gallery. The last two are
- * the same dishes once the day is over and they are filed as past.
+ * menu of 26 November 2026 and the Christmas Eve Menu of 24 December 2026
+ * were filed from the printed page alone: nothing was plated for them and
+ * nothing invents a plate, so their dishes (sixteen, then twelve) draw their
+ * cards with no picture and stay out of the gallery. The Past sections are
+ * the same dishes once the day is over and they are filed as past. The two
+ * everyday dishes the Christmas Eve Menu joins (the Turtle Soup and the
+ * Foster) keep their own sections and their plates.
  */
-export const UNPLATED_SECTIONS: readonly string[] = ['Thanksgiving Day', 'Thanksgiving Day sides', 'Past Thanksgiving Day 2026', 'Past Thanksgiving Day 2026 sides'];
+export const UNPLATED_SECTIONS: readonly string[] = ['Thanksgiving Day', 'Thanksgiving Day sides', 'Past Thanksgiving Day 2026', 'Past Thanksgiving Day 2026 sides', 'Christmas Eve', 'Past Christmas Eve 2026'];
 export const isUnplated = (dish: { section?: string }) => UNPLATED_SECTIONS.includes((dish.section ?? '').trim());
 export const finalDishKey = (art: Pick<BrennanFinalDish, 'collection' | 'itemId'>) => `${art.collection}:${art.itemId}`;
 const byKey = new Map(brennansFinalDishes.map(art => [finalDishKey(art), art]));

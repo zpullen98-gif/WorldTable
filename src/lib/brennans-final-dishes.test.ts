@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { brennansFinalDishes, finalDishKey, finalDishFor, filterFinalDishes, houseDishIdForFinal, isUnplated, UNPLATED_SECTIONS, FINAL_DISH_HOUSE_TO_FALL, FINAL_DISH_CAPTION, type BrennanFinalDish } from './brennans-final-dishes';
 import { BRENNANS_HOUSE_ID } from './teaching-folios';
@@ -7,11 +7,14 @@ import { fallMenu } from './fall-menu';
 import { plateArtworkUrl } from './plate-artwork';
 import { parentOf } from './nav';
 
-const house = JSON.parse(readFileSync(resolve('static/shared/packs/brennans-new-orleans.v1.oothouse.json'), 'utf8')).house;
+/* OOT_TG_PACK names another pack file to read in place of the shipped one (a scratch build of the staged edition). */
+const OTHER = process.env.OOT_TG_PACK ?? '';
+const house = JSON.parse(readFileSync(OTHER && existsSync(OTHER) ? OTHER : resolve('static/shared/packs/brennans-new-orleans.v1.oothouse.json'), 'utf8')).house;
 
-/* The dishes that were plated: every dish of the pack but the Thanksgiving Day menu's sixteen, which
-   were filed from the printed sheet with no plate (UNPLATED_SECTIONS). The 70 and the plate check hold
-   for every plated dish, before that menu is in the pack, while it is served and once it is past. */
+/* The dishes that were plated: every dish of the pack but the holiday menus' own, the Thanksgiving Day
+   menu's sixteen and the Christmas Eve Menu's twelve, which were filed from the printed page with no
+   plate (UNPLATED_SECTIONS). The 70 and the plate check hold for every plated dish, before either menu
+   is in the pack, while it is served and once it is past. */
 const plated: Array<{ id: string; name: string; section: string }> = house.dishes.filter((dish: { section: string }) => !isUnplated(dish));
 const unplated: Array<{ id: string; name: string; section: string }> = house.dishes.filter((dish: { section: string }) => isUnplated(dish));
 
@@ -44,9 +47,9 @@ describe('Brennan final presentations', () => {
 		}
 	});
 
-	it('draws no plate for the Thanksgiving Day menu, filed from its sheet alone: sixteen dishes, or none in the pack', () => {
-		expect(UNPLATED_SECTIONS).toEqual(['Thanksgiving Day', 'Thanksgiving Day sides', 'Past Thanksgiving Day 2026', 'Past Thanksgiving Day 2026 sides']);
-		expect([0, 16]).toContain(unplated.length);
+	it('draws no plate for the holiday menus, filed from their pages alone: Thanksgiving Day’s sixteen dishes, then Christmas Eve’s twelve', () => {
+		expect(UNPLATED_SECTIONS).toEqual(['Thanksgiving Day', 'Thanksgiving Day sides', 'Past Thanksgiving Day 2026', 'Past Thanksgiving Day 2026 sides', 'Christmas Eve', 'Past Christmas Eve 2026']);
+		expect([16, 28]).toContain(unplated.length);
 		for (const dish of unplated) {
 			expect(finalDishFor(house.id, dish.id), dish.name).toBeUndefined();
 			expect(FINAL_DISH_HOUSE_TO_FALL[dish.id], dish.name).toBeUndefined();
