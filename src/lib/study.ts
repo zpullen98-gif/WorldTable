@@ -22,6 +22,7 @@
  */
 import { isMark, isPast, DISH_PARTS, COCKTAIL_PARTS, WINE_PARTS, KEYS, BOTTLE_TIERS, PRODUCER_GROUPS, foldSize, wineListOf, videoGroups, videoMeta, videosFor, componentGroups, componentVideos, componentsFor } from './house/house-schema';
 import { compareHref, roomHref, type Room } from './wing-links';
+import { holidayViewId } from './nav';
 import type { CzIndex } from './cuisine';
 import type {
 	AskAtLineup,
@@ -678,11 +679,12 @@ function itemRef(house: House, id: string): TastingItemRef | null {
 /**
  * A fixed price menu, known by its shape alone (the pack carries no flag for
  * it): it has courses, every course is a choice of two or more dishes, and
- * no course has a pour. The house files it among the tastings (the
- * Thanksgiving Day menu of 26 November 2026: three courses for one price);
- * the Table draws it in a tab of its own (fixedPriceMenu below) and keeps it
- * out of the Tasting menus block and the Tasting courses deck, where a guest
- * who orders a tasting is served every course.
+ * no course has a pour. The house files it among the tastings (a holiday's
+ * menu, three courses for one price: Thanksgiving Day of 26 November 2026,
+ * Christmas Eve of 24 December 2026); the Table draws each one in a tab of
+ * its own (fixedPriceMenus and holidayViews below) and keeps it out of the
+ * Tasting menus block and the Tasting courses deck, where a guest who
+ * orders a tasting is served every course.
  */
 export function isFixedPrice(t: Pick<Tasting, 'courses'>): boolean {
 	const courses = t.courses ?? [];
@@ -887,10 +889,15 @@ export function sheetHere(house: House, section: string, itemId: string): Array<
 }
 
 /* -------------------------------------------------------------------------
- * A fixed price menu, as printed: the Thanksgiving Day tab
+ * A fixed price menu, as printed: the holiday tabs
  * ---------------------------------------------------------------------- */
 
-/** The meal whose fixed price menu the Brennan's page draws in a tab of its own (the sheet of 22 November 2026). */
+/**
+ * The meal of the first fixed price menu the house held (the Thanksgiving Day
+ * sheet of 22 November 2026). The page no longer asks for it by name: it draws
+ * every fixed price menu the house holds (fixedPriceMenus, holidayViews); the
+ * fixtures that graft a menu for one meal still name it.
+ */
 export const HOLIDAY_MEAL = 'Thanksgiving Day';
 
 /** One dish of a fixed price menu: its row, the sheet's own line for it, and what the house pours with it. */
@@ -909,6 +916,8 @@ export interface FixedPriceShown {
 	price: string;
 	meal: string;
 	line: string;
+	/** What the menu prints under its line about a charge on top of the one price (the Christmas Eve page's '*$5 upcharge for Bananas Foster'); '' when it prints none. */
+	supplement: string;
 	note: string;
 	/** When the meal is served, from the house's own card: its days and its hours, each '' when the card has none. */
 	days: string;
@@ -934,7 +943,52 @@ export interface FixedPriceShown {
 export function fixedPriceMenu(house: House, meal: string): FixedPriceShown | null {
 	const want = plain(meal);
 	const t = want ? (house.tastings ?? []).find((x) => plain(x.name) && plain(x.meal) === want && isFixedPrice(x)) : undefined;
-	if (!t) return null;
+	return t ? fixedPriceShown(house, t) : null;
+}
+
+/**
+ * Every fixed price menu the house holds, in the house's order, each as
+ * fixedPriceMenu draws it: a tasting with the shape, a name and a meal. A
+ * menu that serves nothing now is left out (every dish of it filed as past,
+ * or the record itself named Past), as the day after leaves it; on a house
+ * with none this is empty and no holiday tab is drawn.
+ */
+export function fixedPriceMenus(house: House): FixedPriceShown[] {
+	const out: FixedPriceShown[] = [];
+	for (const t of house.tastings ?? []) {
+		if (!plain(t.name) || !plain(t.meal) || !isFixedPrice(t) || /^Past /.test(plain(t.name))) continue;
+		if (out.some((m) => m.id === t.id)) continue;
+		const shown = fixedPriceShown(house, t);
+		if (shown.rows.length) out.push(shown);
+	}
+	return out;
+}
+
+/** One holiday tab of the Brennan's page: its view id, its label (the menu's meal), its address and the menu it draws. */
+export interface HolidayView {
+	id: string;
+	label: string;
+	href: string;
+	menu: FixedPriceShown;
+}
+
+/**
+ * The Brennan's page's holiday tabs, one for each fixed price menu the house
+ * holds, in its order. The first keeps the view id 'thanksgiving', so
+ * /menu?view=thanksgiving stays an address that works whichever holiday the
+ * house holds now (a bookmark, a card's Back, the specs); a second held at
+ * once is 'holiday-2' (nav.ts holidayViewId is the one statement of the rule).
+ */
+export function holidayViews(house: House): HolidayView[] {
+	return fixedPriceMenus(house).map((menu, i) => {
+		const id = holidayViewId(i);
+		return { id, label: menu.meal, href: '/menu?view=' + id, menu };
+	});
+}
+
+/** A fixed price menu record ready to draw (fixedPriceMenu and fixedPriceMenus). */
+function fixedPriceShown(house: House, t: Tasting): FixedPriceShown {
+	const want = plain(t.meal);
 	const sidesLabel = say('fixedSides');
 	const rows: StudyRow[] = [];
 	const seen = new Set<string>();
@@ -969,6 +1023,7 @@ export function fixedPriceMenu(house: House, meal: string): FixedPriceShown | nu
 		price: plain(t.price),
 		meal: want,
 		line: plain(t.line),
+		supplement: plain(t.supplement),
 		note: plain(t.note),
 		days: plain(card?.days),
 		hours: plain(card?.hours),

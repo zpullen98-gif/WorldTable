@@ -1,6 +1,7 @@
 /**
- * The fixed price menu in the Table (the Thanksgiving Day tab, 22 November
- * 2026) and the pairing sheet's words for a tasting's pour, through study.ts.
+ * The fixed price menus in the Table (the holiday tabs: Thanksgiving Day of
+ * 22 November 2026, Christmas Eve of 29 November 2026) and the pairing sheet's
+ * words for a tasting's pour, through study.ts.
  *
  * The readers are proved on a small house grafted onto the fixture, so they
  * hold whatever the shipped pack carries: before the edition is cut (no such
@@ -16,12 +17,14 @@ import { join } from 'node:path';
 import fixture from './house/fixtures/house-min.json';
 import type { House, HouseDish, Tasting } from './house/house-schema';
 import { DASH } from './house/house-lines';
-import { parentOf } from './nav';
+import { holidayViewId, isHolidayViewId, parentOf } from './nav';
 import {
 	HOLIDAY_MEAL,
 	SHEET_Q,
 	STUDY_WORDS,
 	fixedPriceMenu,
+	fixedPriceMenus,
+	holidayViews,
 	isFixedPrice,
 	say,
 	sheetHere,
@@ -215,6 +218,76 @@ describe('the fixed price menu as its tab draws it', () => {
 	});
 });
 
+/** The grafted house with a second fixed price menu after the first (a supplement printed), and a third whose every dish is past. */
+function twoMenus(): House {
+	const h = grafted();
+	const NIGHT = 'Winter Night';
+	const model = h.dishes.find((d) => d.id === 'd-fixchow1')!;
+	const dish = (id: string, name: string, section: string): HouseDish => ({ ...structuredClone(model), id, name, section, meals: [NIGHT], price: '', prices: [] });
+	h.meals.push({ name: NIGHT, days: 'One Thursday in December', hours: '5:30 pm to 9:00 pm' });
+	h.dishes.find((d) => d.id === 'd-fixpudd1')!.meals.push(NIGHT);
+	h.dishes.push(dish('d-winsoup1', 'Chestnut Soup', NIGHT), dish('d-winfish1', 'Seven Fishes', NIGHT), dish('d-winoldd1', 'Old Roast', 'Past Autumn Night 2025'), dish('d-winoldd2', 'Old Tart', 'Past Autumn Night 2025'));
+	const course = (n: number, label: string, dishIds: string[]) => ({ n, label, choice: true, dishIds, printed: dishIds.map((id) => id + ': printed'), pourId: '', pourText: '' });
+	h.tastings.push({
+		id: 't-fixed002',
+		name: 'The Winter Night Menu',
+		price: '85',
+		meal: NIGHT,
+		includesDrinks: false,
+		line: '2 Courses 85',
+		supplement: '*5 upcharge for the Rice Pudding',
+		note: '',
+		courses: [course(1, 'Mains', ['d-winsoup1', 'd-winfish1']), course(2, 'Desserts', ['d-fixpudd1', 'd-fixtart1'])],
+		ts: 1
+	});
+	h.tastings.push({ id: 't-fixed003', name: 'The Autumn Night Menu', price: '70', meal: 'Autumn Night', includesDrinks: false, note: '', courses: [course(1, 'Mains', ['d-winoldd1', 'd-winoldd2'])], ts: 1 });
+	return h;
+}
+
+describe('every fixed price menu the house holds, one tab each', () => {
+	const h = twoMenus();
+
+	it('is none on a house with none, so no holiday tab is drawn', () => {
+		expect(fixedPriceMenus(MIN)).toEqual([]);
+		expect(holidayViews(MIN)).toEqual([]);
+	});
+
+	it('is each menu in the house’s order, as fixedPriceMenu draws it for its meal, the past one left out', () => {
+		const menus = fixedPriceMenus(h);
+		expect(menus.map((m) => [m.id, m.meal])).toEqual([['t-fixed001', HOLIDAY_MEAL], ['t-fixed002', 'Winter Night']]);
+		expect(menus[0]).toEqual(fixedPriceMenu(h, HOLIDAY_MEAL));
+		expect(menus[1]).toEqual(fixedPriceMenu(h, 'Winter Night'));
+		expect(menus[1].courses.map((c) => c.dishes.map((d) => d.row.name))).toEqual([['Chestnut Soup', 'Seven Fishes'], ['Rice Pudding', 'Apple Tart']]);
+		expect(menus[1].served).toBe(3);
+		const reordered: House = { ...h, tastings: [h.tastings[2], h.tastings[1], h.tastings[0]] };
+		expect(fixedPriceMenus(reordered).map((m) => m.id)).toEqual(['t-fixed002', 't-fixed001']);
+	});
+
+	it('gives the first tab the address thanksgiving, whichever menu it is, and the second holiday-2', () => {
+		expect(holidayViews(h).map((v) => [v.id, v.label, v.href, v.menu.id])).toEqual([
+			['thanksgiving', HOLIDAY_MEAL, '/menu?view=thanksgiving', 't-fixed001'],
+			['holiday-2', 'Winter Night', '/menu?view=holiday-2', 't-fixed002']
+		]);
+		const second: House = { ...h, tastings: h.tastings.filter((t) => t.id !== 't-fixed001') };
+		expect(holidayViews(second).map((v) => [v.id, v.label])).toEqual([['thanksgiving', 'Winter Night']]);
+	});
+
+	it('reads the menu’s supplement, and none when it prints none', () => {
+		const [first, second] = fixedPriceMenus(h);
+		expect(first.supplement).toBe('');
+		expect(second.supplement).toBe('*5 upcharge for the Rice Pudding');
+	});
+
+	it('names the tabs by one rule the nav reads, and a card opened from either goes back to its tab', () => {
+		expect([0, 1, 2].map(holidayViewId)).toEqual(['thanksgiving', 'holiday-2', 'holiday-3']);
+		for (const id of ['thanksgiving', 'holiday-2', 'holiday-3', 'holiday-12']) expect(isHolidayViewId(id), id).toBe(true);
+		for (const id of ['holiday-1', 'holiday-', 'holiday', 'christmas', 'menu']) expect(isHolidayViewId(id), id).toBe(false);
+		expect(parentOf({ path: '/menu', search: '?view=holiday-2', hash: '#d-winsoup1' })).toBe('/menu?view=holiday-2');
+		expect(parentOf({ path: '/menu', search: '?view=holiday-2' })).toBe('/menu');
+		expect(parentOf({ path: '/menu', search: '?view=holiday-1', hash: '#d-winsoup1' })).toBe('/menu');
+	});
+});
+
 describe('the pairing sheet’s words for a tasting’s pour', () => {
 	const SUPPER = 'The Harbour Supper';
 	const h = grafted();
@@ -250,29 +323,35 @@ describe('the pairing sheet’s words for a tasting’s pour', () => {
 
 /* ---- the real pack, while it holds the records ---------------------------- */
 
-const real = fixedPriceMenu(PACK, HOLIDAY_MEAL);
+const real = fixedPriceMenus(PACK)[0] ?? null;
 
-describe.runIf(real)('the Thanksgiving Day menu of the pack, as the sheet of 22 November 2026 prints it', () => {
+describe.runIf(real)('the fixed price menu the pack holds: the Christmas Eve Menu, as the page of 29 November 2026 prints it', () => {
 	const menu = real!;
 
-	it('is three courses for one price, a choice in each, and four sides for the table', () => {
-		expect(menu.price).toBe('$80');
-		expect(menu.line).toContain('$80');
-		expect(menu.courses.map((c) => [c.label, c.dishes.length])).toEqual([['Appetizers', 6], ['Entrées', 6], ['Desserts', 3]]);
-		expect(menu.sides.map((r) => r.price)).toEqual(['$10', '$7', '$7', '$7']);
-		expect(menu.rows).toHaveLength(19);
-		expect(menu.served).toBe(19);
-		expect(menu.days).toContain('26 November 2026');
+	it('is the house’s first holiday tab, under the address the first one keeps', () => {
+		expect(menu.name).toBe('Christmas Eve Menu');
+		expect(holidayViews(PACK).map((v) => [v.id, v.label, v.href])).toEqual([['thanksgiving', 'Christmas Eve', '/menu?view=thanksgiving']]);
+		expect(fixedPriceMenu(PACK, menu.meal)).toEqual(menu);
 	});
 
-	it('prints a line for every course dish, the Foster’s with its tableside price, and pours with every one', () => {
+	it('is three courses for one price, a choice in each, and no sides', () => {
+		expect(menu.price).toBe('$85');
+		expect(menu.line).toBe('3 Courses $85 | Thursday, December 24, 2026 | 5:30 pm to 9:00 pm');
+		expect(menu.courses.map((c) => [c.label, c.dishes.length])).toEqual([['Appetizers', 5], ['Entrées', 5], ['Desserts', 4]]);
+		expect(menu.sides).toEqual([]);
+		expect(menu.rows).toHaveLength(14);
+		expect(menu.served).toBe(14);
+		expect(menu.days).toContain('December 24, 2026');
+	});
+
+	it('prints its supplement, a line for every course dish, and pours with every one', () => {
+		expect(menu.supplement).toBe('*$5 upcharge for Bananas Foster');
 		for (const c of menu.courses) {
 			for (const d of c.dishes) {
 				expect(d.printed.length, d.row.name).toBeGreaterThan(d.row.name.length);
 				expect(d.pairs[0]?.[0], d.row.name).toBe('First pick');
 			}
 		}
-		expect(menu.courses[2].dishes[0].printed).toContain('[ add $5 ]');
 	});
 
 	it('stays out of the tasting menus, and every one of its dishes is a row of the Menu list', () => {
@@ -285,7 +364,7 @@ describe.runIf(real)('the Thanksgiving Day menu of the pack, as the sheet of 22 
 
 	it('is said on a course dish’s card by the meal and the price', () => {
 		const first = menu.courses[1].dishes[0].row;
-		expect(tastingPlaces(PACK, first.id)).toEqual(['On the Thanksgiving Day menu, three courses for $80: Entrées']);
+		expect(tastingPlaces(PACK, first.id)).toEqual(['On the Christmas Eve menu, three courses for $85: Entrées']);
 	});
 });
 

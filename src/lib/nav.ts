@@ -42,6 +42,23 @@ export interface ParentAsk {
 /** The /menu drawers More opens (#plan, #tools, #maitre): their screen is More's (design 2.1). */
 export const MORE_DRAWERS = ['plan', 'tools', 'maitre'];
 
+/**
+ * The view id of the Brennan's page's holiday tab at a place (the house's
+ * fixed price menus in its order, study.ts holidayViews): the first is
+ * 'thanksgiving', the id the Thanksgiving Day tab of 22 November 2026 made an
+ * address, whichever holiday the house holds now; a second held at once is
+ * 'holiday-2', a third 'holiday-3'. Written here, with no pack read, so the
+ * nav and the page say one rule.
+ */
+export function holidayViewId(i: number): string {
+	return i <= 0 ? 'thanksgiving' : 'holiday-' + (i + 1);
+}
+
+/** True for a view id holidayViewId gives. */
+export function isHolidayViewId(id: string): boolean {
+	return id === 'thanksgiving' || /^holiday-([2-9]|[1-9][0-9]+)$/.test(id);
+}
+
 const LIBRARY_SHELVES = ['/recipes', '/family', '/lexicon', '/pantry', '/technique', '/plates', '/service', '/safety', '/palate', '/study'];
 const MORE_ITEMS = ['/repertoire', '/coverage', '/menu/costing', '/menu/preps', '/menu/prep-board', '/menu/waste', '/menu/producers', '/menu/guest'];
 const QUIZ_ITEMS = ['/menu/quiz', '/service/deck/test', '/service/deck/say', '/service/deck/lineup', '/service/drill', '/practise/firing', '/practise/calibrate'];
@@ -123,8 +140,8 @@ export function parentOf(ask: ParentAsk): string {
 		if (q.get('view') === 'fall') return q.has('item') ? `/menu?view=fall&kind=${['dish', 'cocktail', 'all'].includes(q.get('kind') ?? '') ? q.get('kind') : 'dish'}` : '/menu';
 		if (q.get('view') === 'plates') return /^(dish-)?d-/.test(hash) ? '/menu?view=plates' : '/menu';
 		const workspace = q.get('view');
-		// The Thanksgiving Day tab is a workspace like the others: a card opened from it goes back to the tab.
-		if (workspace && ['learn', 'rehearse', 'reference', 'thanksgiving'].includes(workspace)) {
+		// A holiday tab (a fixed price menu: holidayViewId below) is a workspace like the others: a card opened from it goes back to the tab.
+		if (workspace && (['learn', 'rehearse', 'reference'].includes(workspace) || isHolidayViewId(workspace))) {
 			return /^(dish-)?d-/.test(hash) || hash === 'edit' ? `/menu?view=${workspace}` : '/menu';
 		}
 		// A card opened from the Producers view goes back to the view; one open on the study view, or the editing page pushed over it, to the study view.
