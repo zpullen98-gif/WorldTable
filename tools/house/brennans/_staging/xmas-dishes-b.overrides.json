@@ -1,0 +1,191 @@
+{
+ "about": "DRAFT for the fact checker, written by the chunk b dish writer on 30 November 2026: three Christmas Eve entrées, the Cassoulet, the Pomegranate Braised Short Ribs and the Butter Poached Halibut, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-b.json. It builds alone (a staging note for the menu), and beside xmas-menu with the other dishes or their stand-ins.",
+ "entries": [
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Cassoulet",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "White Beans, Andouille, Confit Duck Leg, Roasted Duck Breast",
+    "parts": {
+     "main": "cassoulet, the white bean and meat dish of southwest France, here with andouille, a confit duck leg and a roasted duck breast",
+     "technique": "classically baked slowly in a clay pot until the beans turn creamy under a browned crust; learn at lineup how this plate is built",
+     "sauce": "",
+     "sides": "",
+     "taste": "rich, savory and hearty: creamy beans, smoked pork sausage, silky confit duck and a meatier slice of breast"
+    },
+    "lines": {
+     "s10": "For a hearty Christmas Eve dinner, I’d have the Cassoulet: white beans with andouille, a confit duck leg and roasted duck breast.",
+     "s20": "If you’re hungry and love duck, I’d go with the Cassoulet. Picture the bean dish of southwest France, white beans baked with meats until creamy. Ours brings andouille, a confit duck leg and a roasted duck breast, rich and savory, a hearty plate for Christmas Eve.",
+     "s45": "Since it’s Christmas Eve and you’d like something hearty, I’d have the Cassoulet. Picture the bean dish of southwest France, named for the clay pot it was baked in, with white beans cooked slowly among the meats until creamy. Ours, as the menu puts it, has andouille, a confit duck leg and a roasted duck breast. In Louisiana, andouille is a smoked pork sausage, and confit means cured in salt and cooked slowly in duck fat. It’s rich and savory. In old New Orleans, Creole families sat down to a feast after midnight Mass, the réveillon, and a rich French dish suits the night."
+    },
+    "say": "Cassoulet: ka-soo-LAY. Andouille: an-DOO-ee. Confit: kohn-FEE.",
+    "guest": "A hearty Christmas Eve entrée from southwest France: creamy baked beans with a smoked pork sausage, duck leg cured and cooked slowly in its own fat, and a sliced breast of duck.",
+    "why": "The hearty entrée on the Christmas Eve Menu: the bean and duck dish of southwest France, made here with andouille. Offer it to a hungry guest who loves duck.",
+    "origin": "Cassoulet comes from the Languedoc in southwest France, around Castelnaudary, Carcassonne and Toulouse, and is named for the cassole, the clay pot it was baked in. This plate sets andouille in the place of the classic Toulouse sausage and adds a roasted duck breast beside the confit leg.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists white beans, andouille, a confit duck leg and a roasted duck breast for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "Cassoulet, ka-soo-LAY, is the slow baked dish of white beans and meat from the Languedoc in southwest France. It takes its name from the cassole, the glazed clay pot it was traditionally baked in. In the classic version the beans cook with pork and aromatics, then bake for hours with preserved duck or goose and sausage until they turn creamy and a brown crust forms on top. Castelnaudary, Carcassonne and Toulouse each have a version, and Castelnaudary tells of a siege in 1355 that historians say never happened.\n\nOn our Christmas Eve Menu the page prints white beans, andouille, a confit duck leg and a roasted duck breast. In Louisiana andouille is a coarse, smoked pork sausage with garlic and pepper; in France the sausage of cassoulet is usually a fresh garlic sausage from Toulouse. Confit means the leg was cured in salt and cooked slowly in duck fat, while a breast is cooked quickly like a steak. The page prints no method: learn at lineup which bean it is, whose andouille, and whether it comes in a crock with a crust."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the hungry guest, to anyone who loves duck, and to a table that wants a hearty plate on a winter night. Give the picture first: the bean dish of southwest France, white beans baked with meats until creamy. Say: “If you’re hungry tonight, I’d have the Cassoulet: white beans with andouille, a confit duck leg and a roasted duck breast.” Then offer the La Miraja Barbera by the glass: its bright acidity cuts the duck fat, and its soft tannin stays smooth beside the sausage."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What is cassoulet?\n\nAnswer: The bean dish of southwest France: white beans baked slowly with meats until creamy, named for the clay pot it was cooked in. Ours, as the menu puts it, has andouille, a confit duck leg and a roasted duck breast.\n\nAsked: Isn’t andouille a Louisiana sausage?\n\nAnswer: It is: in Louisiana andouille is a coarse, smoked pork sausage with garlic and pepper. In France cassoulet usually has a fresh garlic sausage from Toulouse. Check at lineup whose andouille it is and how much heat it carries.\n\nAsked: What does confit mean?\n\nAnswer: The duck leg is cured in salt and cooked very slowly in duck fat, an old way of keeping meat in the southwest of France that leaves the leg tender."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints four things, white beans, andouille, a confit duck leg and a roasted duck breast, and no method, so do not say it is baked in a crock, how the breast is cooked or how spicy the sausage is until the kitchen tells you. Andouille is a pork sausage, and the beans may hold meats the page does not print: a guest who avoids pork is a question for the kitchen. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about cassoulet, andouille, confit and the duck breast rests on the research file named in the source, as the checker amended it; the Christmas Eve line rests on the New Orleans réveillon, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); research/menu-2026-11-29-cassoulet.json"
+  },
+  {
+   "target": "dish:Cassoulet",
+   "field": "pairing",
+   "value": {
+    "wine": "La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+    "why": "Bright acidity cuts the duck fat and the creamy beans, and soft tannin stays smooth beside the salt and smoke of a cured sausage.",
+    "sayIt": "With the cassoulet I’d pour our Barbera from Piemonte: dark cherry and bright acidity to cut right through the duck.",
+    "whyThisWine": "Cassoulet asks for a red with acidity to cut the fat, enough body to stand up to it and only moderate alcohol, because salt and smoke make big, oaky, high alcohol reds taste hot and heavy tannin taste bitter. The Barbera is a medium bodied red with bright acidity and soft tannin, so it cuts the confit and the beans without turning harsh beside the andouille.",
+    "palate": "The beans and the confit coat the palate with fat and salt. The Barbera’s acidity lifts that off, its dark cherry stands up to the duck, and its soft tannin stays smooth against the salt and smoke of the sausage, where a firm, tannic red would turn bitter. Each bite of beans tastes fresh again.",
+    "principles": [
+     "acid",
+     "fat",
+     "salt"
+    ],
+    "second": "Domaine de Durban Beaumes-de-Venise Rouge 2024",
+    "secondWhy": "For a guest who wants the south of France: Grenache and Syrah, two of the grapes of the Corbières and Fitou reds named for cassoulet, with ripe fruit and soft tannin for the duck.",
+    "stepUp": "",
+    "serve": "Pour as the entrées fire, so it is waiting when the plate lands.",
+    "avoid": "Avoid big, oaky, high alcohol reds and sweet or off dry wines: alcohol makes the sausage’s pepper and smoke taste hot, oak and heavy tannin turn bitter with salt, and sugar reads cloying against salt and fat.",
+    "zeroProof": "Oh! What It Seemed to Be",
+    "zeroProofWhy": "its lemon brings the acid that cuts the duck fat, and fig and cinnamon stand up to a rich, savory plate."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research asks for acidity, enough body and moderate alcohol, and names the Grenache and Syrah blends of the Aude and the lighter reds that cut rather than match; the Barbera is the by the glass red with the most acidity and the least tannin.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (La Miraja Barbera d’Asti Superiore 2023 and the Durban Beaumes-de-Venise Rouge 2024, both by the glass; Oh! What It Seemed to Be, spirit free); research/menu-2026-11-29-cassoulet.json (taste.hardOnWine, pairingLogic)"
+  },
+  {
+   "target": "dish:Cassoulet",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Marcel Lapierre Morgon 2023",
+     "why": "A red that cuts rather than matches: a juicy, silky cru Beaujolais whose acidity refreshes the palate after each rich bite of duck and beans.",
+     "sayIt": "For the table, I’d open the Morgon: juicy, silky Gamay that keeps every bite of the cassoulet fresh."
+    },
+    "classic": {
+     "wine": "M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+     "why": "Grenache led Châteauneuf, plum and black cherry kept fresh by aging in concrete, generous enough for the confit and the beans.",
+     "sayIt": "I’d love La Bernardine here: Grenache from Châteauneuf, plum and black cherry, generous with the duck and the beans."
+    },
+    "splurge": {
+     "wine": "Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+     "why": "Mature and savory: age has softened the tannin, so it meets salt and smoke without bitterness, and its depth matches the confit duck.",
+     "sayIt": "To celebrate, I’d pour the Beaucastel 2007 from the château’s own cellar: savory, silky Châteauneuf with the years to meet the duck."
+    },
+    "half": {
+     "wine": "Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+     "why": "Grenache and Syrah from the southern Rhône in a half bottle: ripe cherry, herbs and spice, with the body for beans and duck.",
+     "sayIt": "For two of you, I’d open a half bottle of Gigondas: ripe cherry, herbs and spice, plenty for the cassoulet."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the same reasons as the glass: a cru Beaujolais that cuts, a Grenache led Châteauneuf, a mature Châteauneuf with softened tannin and a Gigondas half bottle.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Lapierre Morgon 2023, $95; Chapoutier La Bernardine 2023, $150; Beaucastel Oenothèque 2007, $275; Raspail-Ay Gigondas 2021 375 ml, $55); research/menu-2026-11-29-cassoulet.json (pairingLogic)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How is the Cassoulet built on Christmas Eve: which white bean is it, dried or canned; is it baked in a crock with a crust, and with breadcrumbs or without; whose andouille is it and how much heat does it carry; is the confit leg made in house, whole or halved, and crisped; how is the breast cooked and to what doneness; are there meats or pork rind in the beans the page does not print; is there a sauce or jus? The page prints only White Beans, Andouille, Confit Duck Leg, Roasted Duck Breast.",
+    "askWhom": "chef",
+    "items": [
+     "Cassoulet"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The page prints four words of the plate and no method, bean or sausage maker; the technique part says so and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); research/menu-2026-11-29-cassoulet.json (lineupAsks)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Cassoulet (the La Miraja Barbera by the glass, with the Durban Beaumes-de-Venise Rouge second and Oh! What It Seemed to Be without alcohol) and the bottles (Lapierre Morgon, Chapoutier La Bernardine, Beaucastel Oenothèque 2007, the Raspail-Ay Gigondas half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Cassoulet"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Cassoulet",
+    "say": "ka-soo-LAY",
+    "toGuest": "Cassoulet is the bean dish of southwest France: white beans baked slowly with meats until creamy, named for the clay pot it was baked in. Ours on Christmas Eve has andouille and duck two ways.",
+    "items": [
+     "Cassoulet"
+    ]
+   },
+   "reason": "The Christmas Eve Menu prints the word and no term said what it is or how to say it.",
+   "source": "research/menu-2026-11-29-cassoulet.json (terms, history, say)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Magret",
+    "say": "mah-GRAY",
+    "toGuest": "A magret is the breast of a duck raised in the French foie gras style, cooked like a steak with a crisp skin. The menu says roasted duck breast, so I’d check with the kitchen whether ours is one.",
+    "items": [
+     "Cassoulet"
+    ]
+   },
+   "reason": "The word a guest who knows French duck will use for the breast; the page prints roasted duck breast, and whether it is a magret is the kitchen’s to say.",
+   "source": "research/menu-2026-11-29-cassoulet.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who asks whether the cassoulet is spicy",
+    "guest": "Is the cassoulet spicy? I don’t do well with a lot of heat.",
+    "you": "It’s rich and savory more than spicy, but andouille is a smoked sausage that can carry some pepper. Let me ask the kitchen how much heat tonight’s has before you decide.",
+    "principle": "Say what the page prints and what the dish is known for in plain words, and take the heat question to the kitchen before you promise anything.",
+    "items": [
+     "Cassoulet"
+    ]
+   },
+   "reason": "The question the andouille will draw on the night: the page prints the sausage, and only the kitchen can say how much pepper it carries.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); research/menu-2026-11-29-cassoulet.json (guestQuestions)"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Cassoulet",
+    "b": "Roasted Rohan Duck Breast",
+    "difference": "Both carry a roasted duck breast. The Cassoulet is a Christmas Eve entrée: white beans with andouille, a confit duck leg and a roasted duck breast. The Roasted Rohan Duck Breast is a course of the dinner tasting menu, with cane syrup glazed peaches and candied hazelnuts.",
+    "ask": "Are you thinking of the duck and white beans on the Christmas Eve menu, or the duck breast from our tasting menu?"
+   },
+   "reason": "A guest who asks for the duck on Christmas Eve may mean either; one is served on one night, the other on the dinner tasting.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); the Roasted Rohan Duck Breast card"
+  }
+ ]
+}

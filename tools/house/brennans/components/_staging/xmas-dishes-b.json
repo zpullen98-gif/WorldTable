@@ -1,0 +1,73 @@
+{
+ "components": [
+  {
+   "key": "cassoulet-languedoc-bean-bake",
+   "kind": "story",
+   "name": "Cassoulet, the bean bake of the Languedoc",
+   "say": "ka-soo-LAY",
+   "explain": "Cassoulet is the slow baked dish of white beans and meat from the Languedoc in southwest France. It takes its name from the pot: the French Academy's dictionary calls the word a diminutive of the Languedoc cassolo, a cooking pot, and Elizabeth David traced it to the clay pot made at Issel near Castelnaudary. Castelnaudary's legend dates the dish to a siege in 1355, which historians say never happened.\n\nProsper Montagné called the three classic versions a Trinity: Castelnaudary the Father, Carcassonne the Son and Toulouse the Holy Ghost. On our Christmas Eve Menu the page prints white beans, andouille, a confit duck leg and a roasted duck breast; whether it is baked in a crock under a crust is for lineup.",
+   "card": {
+    "front": "Where does cassoulet come from, and what is it named for?",
+    "back": "The Languedoc in southwest France, around Castelnaudary, Carcassonne and Toulouse; it is named for the cassole, the glazed clay pot it was traditionally baked in."
+   },
+   "items": [
+    "Cassoulet"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-cassoulet.json (history, components)",
+    "pages/brennansneworleans-christmas-eve-menu-2026-11-29.txt"
+   ]
+  },
+  {
+   "key": "duck-two-ways-confit-leg-roast-breast",
+   "kind": "technique",
+   "name": "Duck two ways: the confit leg and the roasted breast",
+   "say": "kohn-FEE",
+   "explain": "The plate carries duck cooked two opposite ways. Confit is a preserving method of Gascony and the southwest: the leg is cured in salt with garlic and thyme, rinsed, then poached slowly submerged in duck or goose fat for hours and kept under that fat. The salt draws out water and the fat shuts out air, which let cooks keep meat before refrigeration, and the long, gentle heat turns the leg's connective tissue tender.\n\nThe breast is the reverse: scored, rendered skin side down to melt the fat and crisp the skin, cooked quickly and rested before slicing. The Gascon magret served this way is credited to 1959. How the kitchen cooks both, and to what doneness, is for lineup.",
+   "card": {
+    "front": "How is a confit duck leg cooked, and how is that unlike the breast?",
+    "back": "The leg is salt cured, then poached slowly in duck fat for hours until tender; the breast is rendered skin side down and cooked quickly, then rested and sliced."
+   },
+   "items": [
+    "Cassoulet"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-cassoulet.json (components, classicMethod, history)"
+   ]
+  },
+  {
+   "key": "cassoulet-white-beans-lingot",
+   "kind": "ingredient",
+   "name": "The white beans of cassoulet",
+   "say": "lan-GOH",
+   "explain": "White beans are most of a classic cassoulet: soaked, blanched, then simmered gently in pork stock with rind and aromatics before the bake, so they hold their shape and turn creamy as they take up the fat and juices of every meat. Before the haricot bean came from the Americas, stews of this kind used broad beans; the Oxford Companion to Food and National Geographic put its arrival in the 16th century, Larousse Gastronomique in the 19th.\n\nIn Castelnaudary the bean of record is the lingot, protected as Haricot de Castelnaudary since December 2020. Which white bean the kitchen uses, and whether it is dried or canned, is for lineup.",
+   "card": {
+    "front": "Which bean does Castelnaudary use for cassoulet?",
+    "back": "The lingot, a dry white bean protected by name as Haricot de Castelnaudary since December 2020; it turns creamy as it soaks up the fat of the meats."
+   },
+   "items": [
+    "Cassoulet"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-cassoulet.json (history, components, terms)"
+   ]
+  }
+ ],
+ "compare": [
+  {
+   "item": "Cassoulet",
+   "entries": [
+    {
+     "app": "table",
+     "ref": "cassoulet-de-toulouse",
+     "label": "Cassoulet de Toulouse",
+     "same": "The same dish of white beans and meats baked slowly in a wide earthenware pot, with confit duck legs among the pork.",
+     "different": "The Toulouse recipe uses fresh Toulouse sausage, pork and ham hock; ours, as the page prints it, has andouille, a confit duck leg and a roasted duck breast."
+    }
+   ]
+  }
+ ]
+}
