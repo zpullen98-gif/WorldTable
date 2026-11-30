@@ -8,13 +8,14 @@
  * card says an item is served, and the Tasting courses flash cards.
  */
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import fixture from './house/fixtures/house-min.json';
 import type { House } from './house/house-schema';
 import { buildFlashcards } from './house/house-drills';
 import { DASH } from './house/house-lines';
 import {
 	STUDY_WORDS,
+	fixedPriceMenus,
 	pourPhrase,
 	studyRows,
 	tastingOnlyIds,
@@ -25,7 +26,9 @@ import {
 	tastingsShown
 } from './study';
 
-const PACK: House = JSON.parse(readFileSync('static/shared/packs/brennans-new-orleans.v1.oothouse.json', 'utf8')).house;
+/* OOT_TG_PACK names another pack file to read in place of the shipped one (a scratch build of the staged edition). */
+const OTHER = process.env.OOT_TG_PACK ?? '';
+const PACK: House = JSON.parse(readFileSync(OTHER && existsSync(OTHER) ? OTHER : 'static/shared/packs/brennans-new-orleans.v1.oothouse.json', 'utf8')).house;
 const MIN = fixture as unknown as House;
 const idOf = (name: string) => [...PACK.dishes, ...PACK.wines, ...PACK.cocktails].find((i) => i.name === name)!.id;
 
@@ -218,8 +221,11 @@ describe('the meal filter, the section and the rows', () => {
 
 describe('the Tasting courses deck', () => {
 	it('deals one card per course, breakfast then dinner, in printed order, fronts the short way', () => {
-		/* The engine's own deck. The Thanksgiving Day menu, which it dealt while the day was served, retired in
-		   the edition of 28 November 2026 (the Table's handling of a fixed price menu: study-fixed-price.test.ts). */
+		/* The engine's own deck. It deals a fixed price menu's courses too while the house holds the menu, after
+		   the two tastings: the Thanksgiving Day menu did while the day was served and retired in the edition of
+		   28 November 2026; the Christmas Eve Menu's three are dealt while it is served and leave with it on the
+		   day after (the Table's handling of a fixed price menu: study-fixed-price.test.ts). */
+		const xmas = fixedPriceMenus(PACK).some((m) => m.name === 'Christmas Eve Menu');
 		const cards = buildFlashcards(PACK).filter((c) => c.kind === 'tasting');
 		expect(cards.map((c) => c.front)).toEqual([
 			'Traditional Breakfast: Eye Opener Cocktail',
@@ -232,9 +238,10 @@ describe('the Tasting courses deck', () => {
 			'Dinner Tasting Menu: Second Course',
 			'Dinner Tasting Menu: Third Course',
 			'Dinner Tasting Menu: Fourth Course',
-			'Dinner Tasting Menu: Fifth Course'
+			'Dinner Tasting Menu: Fifth Course',
+			...(xmas ? ['Christmas Eve Menu: Appetizers', 'Christmas Eve Menu: Entrées', 'Christmas Eve Menu: Desserts'] : [])
 		]);
-		expect(cards.map((c) => c.course)).toEqual([1, 2, 3, 4, 5, 6, 1, 2, 3, 4, 5]);
+		expect(cards.map((c) => c.course)).toEqual([1, 2, 3, 4, 5, 6, 1, 2, 3, 4, 5, ...(xmas ? [1, 2, 3] : [])]);
 		expect(cards[0].back).toBe('Brandy Milk Punch');
 		expect(cards[1].back).toBe('Baked Apple');
 		expect(cards[2].back).toBe('Choice of Turtle Soup or Seafood Gumbo. Paired with Bloody Bull Cocktail');
