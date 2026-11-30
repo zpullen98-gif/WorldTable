@@ -1,0 +1,190 @@
+{
+ "about": "DRAFT for the fact checker, written by the chunk d dish writer on 30 November 2026: the Christmas Eve desserts Panettone Bread Pudding, Pecan Mont Blanc and Mulled Wine Poached Pears, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the self-checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-d.json. It builds with the menu chunk, the pilot and chunks a, b and c.",
+ "entries": [
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Panettone Bread Pudding",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Salted Caramel, Vanilla Bean Ice Cream",
+    "parts": {
+     "main": "a bread pudding made with panettone, the Italian Christmas bread, classically bread baked in a custard until it sets",
+     "technique": "baked as a pudding; learn at lineup how the kitchen bakes and portions it, and whether it is served warm",
+     "sauce": "salted caramel",
+     "sides": "vanilla bean ice cream",
+     "taste": "sweet, soft and creamy: buttery fruited bread, a salty edge to the caramel and cold vanilla cream"
+    },
+    "lines": {
+     "s10": "To end Christmas Eve sweetly, I’d have the Panettone Bread Pudding, with salted caramel and vanilla bean ice cream.",
+     "s20": "If you’d like something sweet to finish tonight, I’d steer you to the Panettone Bread Pudding. Picture a bread pudding built on the Italian Christmas bread, with salted caramel and vanilla bean ice cream.",
+     "s45": "Since you’d like a sweet ending for Christmas Eve, I’d point you to the Panettone Bread Pudding. Panettone is the tall, fruited Christmas bread of Milan, and a bread pudding bakes bread into a soft custard. Here the two meet, with salted caramel and vanilla bean ice cream. Expect it sweet, soft and creamy, with the salt of the caramel against the cold vanilla cream. It suits a guest who wants a gentle, festive finish."
+    },
+    "say": "Panettone: pah-neh-TOH-neh. Caramel: KAIR-uh-mel.",
+    "guest": "A bread pudding made with panettone, the Italian Christmas bread, with salted caramel and vanilla bean ice cream.",
+    "why": "A dessert on the Christmas Eve Menu that bakes panettone, the Christmas bread of Milan, into a bread pudding. Offer it to a guest who wants something sweet and soft to end the night.",
+    "origin": "Panettone is the Christmas bread of Milan; the Toni story of a court kitchen boy is a legend, and the documented mention is Pietro Verri's history of Milan in the 18th century. Bread pudding began as a way to use stale bread. Panettone bread pudding is a modern idea with no known origin; no source ties it to New Orleans or to Brennan’s.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists salted caramel and vanilla bean ice cream for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "A bread pudding made with panettone, the tall, fruited yeast bread that is Milan’s Christmas bread, in place of plain bread. A bread pudding is bread soaked in milk or cream and usually eggs, then baked until it sets soft. The page prints only salted caramel and vanilla bean ice cream with it. It prints no fruit, spirit, temperature or portion, so learn how the kitchen bakes it, and whether it comes warm, at lineup before you describe it to a guest. Panettone itself is a light, buttery bread with candied citrus and raisins, so the pudding should read as fruity and soft, though what this kitchen uses is its own.\n\nThe Toni story of panettone, a servant saving a court dinner, is a legend. The sure record is Pietro Verri naming it a Milan Christmas custom in the 18th century."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who wants a sweet, soft ending, and to anyone who loves the Christmas bread. Give the picture first: a bread pudding built on the Italian Christmas bread. Say: “To end Christmas Eve sweetly, I’d have the Panettone Bread Pudding, with salted caramel and vanilla bean ice cream.” Then offer a dessert wine by the bottle or the half: the list prints no dessert wine by the glass, so offer it for the table. The Feist Late Bottled Vintage Port is sweet with dried fruit and caramel notes."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What is panettone?\n\nAnswer: The tall, fruited Italian Christmas bread from Milan. Here it is baked into a pudding.\n\nAsked: Is that a New Orleans tradition?\n\nAnswer: Bread pudding is a New Orleans favorite, but I don’t know of a tradition of panettone in it.\n\nAsked: Is it served warm, and does it have raisins?\n\nAnswer: The page doesn’t say, so let me check with the kitchen."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night, and do not mix it up with the New Orleans Bread Pudding of the regular menu, which has whiskey caramel and buttermilk ice cream. The page prints no fruit, spirit, temperature or portion, so do not say it is warm, boozy or full of raisins until the kitchen tells you. Do not call it a New Orleans or Brennan’s tradition. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on panettone being a Christmas bread, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, second line); research/menu-2026-11-29-panettone-bread-pudding.json"
+  },
+  {
+   "target": "dish:Panettone Bread Pudding",
+   "field": "pairing",
+   "value": {
+    "wine": "Feist Late Bottled Vintage Port 2006",
+    "why": "A late bottled vintage Port: sweet, with dried fruit and a caramel note, as sweet as the pudding so it does not taste thin beside it.",
+    "sayIt": "With the bread pudding I’d open the Feist Late Bottled Vintage Port: sweet and rich, with dried fruit that sings with the caramel.",
+    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. The caramel, the fruited bread and the cream are sweet and rich, and a sweet Port echoes the dried fruit and caramel.",
+    "palate": "Sweet bread, caramel and cold cream coat the palate. The Port’s sweetness matches them, its dried fruit echoes the fruited bread, and its tannin and a little spirit clean the cream between bites.",
+    "principles": [
+     "sweet",
+     "fat"
+    ],
+    "second": "Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+    "secondWhy": "For a guest who wants bubbles: a demi sec Champagne in a half bottle, sweet enough to keep up and with fizz to lift the cream.",
+    "stepUp": "",
+    "serve": "Offer it when the plates are cleared for dessert, by the bottle for the table.",
+    "avoid": "Avoid dry wines: against the caramel and cream they taste thin and sour.",
+    "zeroProof": "Personality",
+    "zeroProofWhy": "its bubbles and tart cherry cut the cream; it carries brown sugar, so it is a sweet match."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research gives the rule that a dessert wine must be as sweet as the plate and names late bottled vintage Port, Sauternes and Coteaux du Layon; the Feist Port is the lowest priced of the Ports and the list prints no glass price, so it is a bottle.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Feist Late Bottled Vintage Port 2006, $60; Laurent-Perrier Harmony Demi Sec NV 375 ml, $85; Personality, spirit free); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic)"
+  },
+  {
+   "target": "dish:Panettone Bread Pudding",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006",
+     "why": "A sweet Chenin Blanc from the Loire: honeyed and bright, with acidity to lift the butter and cream.",
+     "sayIt": "To share, I’d open the Baumard Coteaux du Layon: sweet Loire Chenin with bright acidity for the pudding."
+    },
+    "classic": {
+     "wine": "Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+     "why": "A sweet Vouvray: ripe fruit and honey with a lifting acidity that echoes the candied fruit of the bread.",
+     "sayIt": "I’d pour the Huet Vouvray Moelleux: sweet Chenin Blanc with honey and fresh acidity, lovely with fruited bread."
+    },
+    "splurge": {
+     "wine": "Graham’s Vintage Port 1983",
+     "why": "An aged vintage Port: sweet, rich and long, with dried fruit and caramel that match the plate.",
+     "sayIt": "To celebrate, I’d open the Graham’s 1983 Vintage Port: sweet, rich and long, for the caramel."
+    },
+    "half": {
+     "wine": "Château Suduiraut Sauternes 2016 (375 ml)",
+     "why": "A Sauternes in a half bottle: sweet and rich with enough acidity to lift custard and butter.",
+     "sayIt": "For two of you, I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the pudding."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research names: Port, Sauternes and Coteaux du Layon.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Baumard Clos Sainte Catherine Coteaux du Layon 2006, $90; Huet Le Mont Vouvray Moelleux 2009, $135; Graham’s Vintage Port 1983, $265; Suduiraut Sauternes 2016 375 ml, $135); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How is the Panettone Bread Pudding built on Christmas Eve: is the panettone baked in house, and what fruit does it carry; is it baked as one pudding or individual, and is it served warm; what spirit, if any, is in it; how is the salted caramel made and is it poured at the table; and is the vanilla bean ice cream the house ice cream? The page prints only Salted Caramel, Vanilla Bean Ice Cream.",
+    "askWhom": "chef",
+    "items": [
+     "Panettone Bread Pudding"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The page prints the caramel and the ice cream and no bread detail, method or temperature; the technique part says so and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, second line); research/menu-2026-11-29-panettone-bread-pudding.json"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Panettone Bread Pudding (the Feist Late Bottled Vintage Port by the bottle, with the Laurent-Perrier Harmony Demi Sec half second and Personality without alcohol, though it carries brown sugar) and the bottles (Baumard Coteaux du Layon, Huet Vouvray Moelleux, Graham’s 1983 Vintage Port, the Suduiraut Sauternes half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Panettone Bread Pudding"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; the list prints no dessert wine by the glass.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Panettone",
+    "say": "pah-neh-TOH-neh",
+    "toGuest": "Panettone is the tall, fruited Italian sweet bread of Milan, made for Christmas.",
+    "items": [
+     "Panettone Bread Pudding"
+    ]
+   },
+   "reason": "The Christmas bread of Milan; whether the kitchen bakes its own is for lineup.",
+   "source": "research/menu-2026-11-29-panettone-bread-pudding.json (terms, components)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Bread pudding",
+    "say": "bred POOD-ing",
+    "toGuest": "A bread pudding is bread baked in a sweet custard until it sets soft.",
+    "items": [
+     "Panettone Bread Pudding"
+    ]
+   },
+   "reason": "A custard baked with bread; the page prints no method.",
+   "source": "research/menu-2026-11-29-panettone-bread-pudding.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who asks what panettone is",
+    "guest": "What is panettone?",
+    "you": "It’s the tall, fruited Italian bread made for Christmas in Milan. Here it’s baked into a bread pudding.",
+    "principle": "Say what it is in a line and never give the Toni story as fact; it is a legend.",
+    "items": [
+     "Panettone Bread Pudding"
+    ]
+   },
+   "reason": "The question the name draws; the research gives the bread, the legend and the later record.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, second line); research/menu-2026-11-29-panettone-bread-pudding.json"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Panettone Bread Pudding",
+    "b": "New Orleans Bread Pudding",
+    "difference": "Both are bread puddings. The Panettone Bread Pudding is a Christmas Eve dessert with salted caramel and vanilla bean ice cream. The New Orleans Bread Pudding is on the dessert menu with whiskey caramel, buttermilk ice cream and pralines.",
+    "ask": "Are you thinking of the panettone pudding on the Christmas Eve menu, or the New Orleans Bread Pudding from our dessert menu?"
+   },
+   "reason": "A guest who asks for the bread pudding may mean either; one is served on one night, the other on the dessert menu.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, second line); research/menu-2026-11-29-panettone-bread-pudding.json"
+  }
+ ]
+}

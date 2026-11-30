@@ -1,0 +1,90 @@
+{
+ "components": [
+  {
+   "key": "panettone-milan-christmas-bread",
+   "kind": "story",
+   "name": "Panettone, the Christmas bread of Milan",
+   "say": "pah-neh-TOH-neh",
+   "explain": "Panettone is the tall, domed, fruited yeast bread of Milan, made for Christmas. The famous story says a servant named Toni saved a Christmas Eve dinner at the court of Ludovico il Moro in the 15th century by baking a loaf with raisins, sugar and nuts. It is a legend, and tellers give it other heroes, a baker’s daughter among them.\n\nThe documented record is later: the 18th century writer Pietro Verri names panettone as a typical Milan Christmas custom. Our Christmas Eve Menu bakes it into a bread pudding; the page prints only the salted caramel and the vanilla bean ice cream with it.",
+   "card": {
+    "front": "Where does panettone come from?",
+    "back": "Milan, as its Christmas bread. The Toni story is a legend; the sure record is Verri’s mention in the 18th century."
+   },
+   "items": [
+    "Panettone Bread Pudding"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-panettone-bread-pudding.json (history, doubts)"
+   ]
+  },
+  {
+   "key": "bread-pudding-stale-bread-custard",
+   "kind": "ingredient",
+   "name": "Bread pudding, bread baked in custard",
+   "say": "bred POOD-ing",
+   "explain": "A bread pudding is bread soaked in milk or cream, usually with eggs and sugar, then baked until it sets as a soft custard. Sources root it in medieval England, where it saved stale bread, and New Orleans cookbooks have recipes since at least 1885, made with the city’s French bread.\n\nHere the bread is panettone, a richer loaf than plain bread, so the pudding starts with butter, fruit and citrus already in it. How the kitchen soaks, bakes and portions it, and whether it is warm, is for lineup.",
+   "card": {
+    "front": "What is a bread pudding?",
+    "back": "Bread soaked in milk or cream and eggs, then baked until it sets as a soft custard; it began as a way to use stale bread."
+   },
+   "items": [
+    "Panettone Bread Pudding"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-panettone-bread-pudding.json (history, classicMethod)"
+   ]
+  },
+  {
+   "key": "salted-caramel-brittany",
+   "kind": "ingredient",
+   "name": "Salted caramel, from Brittany",
+   "say": "SALT-ed KAIR-uh-mel",
+   "explain": "Caramel is sugar cooked to amber; salted caramel finishes it with butter, cream and salt. The modern salted butter caramel is credited to the chocolatier Henri Le Roux of Quiberon in Brittany, who began making caramels there in 1976 and had his salted butter caramel about 1977. The tale that salt fell in by accident is unproven, and Brittany has long made salted butter.\n\nHow the kitchen makes ours, and whether it is poured at the table, is for lineup.",
+   "card": {
+    "front": "Who made salted caramel?",
+    "back": "The chocolatier Henri Le Roux of Quiberon in Brittany, about 1977, though the tale that salt fell in by accident is unproven."
+   },
+   "items": [
+    "Panettone Bread Pudding"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-panettone-bread-pudding.json (history, components)"
+   ]
+  },
+  {
+   "key": "vanilla-bean-ice-cream",
+   "kind": "ingredient",
+   "name": "Vanilla bean ice cream",
+   "say": "vuh-NIL-uh BEEN ice cream",
+   "explain": "Vanilla bean ice cream is a cream and sugar base flavored with the seeds of a vanilla pod, so it is flecked. Thomas Jefferson’s handwritten recipe, cream, egg yolks, sugar and a vanilla bean, is the first known recorded by an American; Monticello says he did not bring ice cream to America. Most of the world’s vanilla now grows in Madagascar and Réunion, after Edmond Albius found in 1841 how to pollinate the orchid by hand.\n\nWhether ours is made in house is for lineup.",
+   "card": {
+    "front": "What makes it vanilla bean?",
+    "back": "The seeds of a vanilla pod are in the cream base, so the ice cream is flecked with small dark specks of real vanilla."
+   },
+   "items": [
+    "Panettone Bread Pudding"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-panettone-bread-pudding.json (history, components)"
+   ]
+  }
+ ],
+ "compare": [
+  {
+   "item": "Panettone Bread Pudding",
+   "entries": [
+    {
+     "app": "table",
+     "ref": "peach-and-bourbon-bread-pudding",
+     "label": "Peach and Bourbon Bread Pudding",
+     "same": "Both are bread puddings: bread baked in a sweet custard.",
+     "different": "The Table’s uses peaches and bourbon; ours uses panettone, the Italian Christmas bread, with salted caramel and vanilla bean ice cream, and the kitchen confirms what is in it."
+    }
+   ]
+  }
+ ]
+}
