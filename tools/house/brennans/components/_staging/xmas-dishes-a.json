@@ -1,0 +1,91 @@
+{
+ "components": [
+  {
+   "key": "sauce-gribiche-cooked-yolk",
+   "kind": "technique",
+   "name": "Sauce gribiche, built on cooked yolk",
+   "say": "gree-BEESH",
+   "explain": "Sauce gribiche is a French cold sauce built on hard-cooked egg yolks. The yolks are crushed to a paste with mustard, oil is whisked in slowly until the sauce holds together, and vinegar sharpens it; chopped pickles, capers, herbs such as parsley, chervil and tarragon, and slivers of the cooked whites are folded through. It is a relative of mayonnaise, which starts from raw yolk.\n\nEscoffier printed it in the 1907 English edition of his Guide and said it was chiefly used with cold fish. How much older it is remains uncertain, and the name may come from a Norman word for a wicked woman, though the French dictionaries mark that as uncertain too.\n\nOn our Christmas Eve Menu it comes with the Crab and Avocado Salad. How the kitchen makes it is for lineup.",
+   "card": {
+    "front": "What is sauce gribiche, and how does it differ from mayonnaise?",
+    "back": "A French cold sauce of hard-cooked egg yolks, mustard, oil and vinegar with chopped pickles, capers, herbs and egg white; mayonnaise starts from raw yolk."
+   },
+   "items": [
+    "Crab and Avocado Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-crab-avocado-salad.json (history, components, classicMethod)",
+    "pages/brennansneworleans-christmas-eve-menu-2026-11-29.txt"
+   ]
+  },
+  {
+   "key": "avocado-alligator-pear",
+   "kind": "ingredient",
+   "name": "Avocado, once the alligator pear",
+   "say": "ah-vuh-KAH-doh",
+   "explain": "The avocado is the fruit of a tree native to Mesoamerica, eaten for its soft green flesh, mild, green and nutty in taste. Its fat gives it a texture close to butter, which is why it reads as the rich part of a plate.\n\nThe name runs from the Nahuatl āhuacatl through the Spanish aguacate, which Spanish speakers bent toward abogado, lawyer; English speakers heard alligator in it, and alligator pear was the old American name. California growers turned to commercial planting around 1910, and a Philadelphia salad book of 1912 printed an Avocada Salad (Alligator Pear).\n\nOn the Crab and Avocado Salad the page prints the avocado with the crab. How it is cut and plated is for lineup.",
+   "card": {
+    "front": "Where does the word avocado come from?",
+    "back": "From the Nahuatl āhuacatl through the Spanish aguacate, which Spanish speakers bent toward abogado; English speakers turned it into alligator pear, the old American name."
+   },
+   "items": [
+    "Crab and Avocado Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-crab-avocado-salad.json (history, components)"
+   ]
+  },
+  {
+   "key": "frisee-curly-endive",
+   "kind": "ingredient",
+   "name": "Frisée, the curly endive",
+   "say": "free-ZAY",
+   "explain": "Frisée is the curly form of endive, Cichorium endivia, cut young, with frizzy, finely cut leaves; the name is French for curled. Growers blanch the heart, tying the outer leaves over it or covering the plant to shut out light for several weeks before harvest, so the center stays pale, tender and only mildly bitter, while the darker outer leaves are tougher and more bitter.\n\nEscarole is the same species, with broad, smooth leaves and less bite. Belgian endive and radicchio are a different species of the same genus, Cichorium intybus, which is why cooks call them all chicories.\n\nOn the Crab and Avocado Salad its gentle bitterness lifts the avocado and the egg sauce. Whether it is dressed, and with what, is for lineup.",
+   "card": {
+    "front": "What is frisée, and why is its heart pale?",
+    "back": "The curly form of endive; growers shut the light out of the heart for weeks before harvest, so it grows pale, tender and only mildly bitter."
+   },
+   "items": [
+    "Crab and Avocado Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-crab-avocado-salad.json (components, terms)"
+   ]
+  },
+  {
+   "key": "fingerling-chips-saratoga",
+   "kind": "story",
+   "name": "Fingerling chips and the Saratoga story",
+   "say": "FING-ger-ling",
+   "explain": "A fingerling is not one variety but a shape: any small, long, finger-shaped potato, many of them heritage cultivars such as Russian Banana or French Fingerling, harvested mature, unlike new potatoes, which are simply young. Potato chips are very thin raw slices fried until the water has gone out of them and they are crisp.\n\nFried potato slices are in William Kitchiner’s The Cook’s Oracle, first published in 1817. The story that George Crum invented the chip at Saratoga Springs in 1853 does not hold up: in 1849 a New York paper was already praising a Saratoga cook named Eliza for her fried potatoes. Saratoga did make them popular, and they were long sold as Saratoga chips.\n\nWhich fingerling the kitchen uses, and whether the chips are made in house, are for lineup.",
+   "card": {
+    "front": "Who invented the potato chip?",
+    "back": "No one for certain: fried slices are in The Cook’s Oracle of 1817, and the Saratoga Springs story of 1853 does not hold up, though Saratoga made chips popular."
+   },
+   "items": [
+    "Crab and Avocado Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-crab-avocado-salad.json (history, components)"
+   ]
+  }
+ ],
+ "compare": [
+  {
+   "item": "Crab and Avocado Salad",
+   "entries": [
+    {
+     "app": "table",
+     "ref": "mayonnaise-by-hand-and-the-rescue",
+     "label": "Mayonnaise by hand",
+     "same": "Both are cold sauces of egg yolk with oil whisked in slowly, sharpened with acid; add the oil too fast at the start and either one breaks.",
+     "different": "Gribiche starts from hard-cooked yolks, not raw, and is finished with chopped pickles, capers, herbs and strips of egg white; ours comes with crab, avocado, frisée and fingerling potato chips."
+    }
+   ]
+  }
+ ]
+}

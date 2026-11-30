@@ -1,0 +1,191 @@
+{
+ "about": "DRAFT for the fact checker, written by the chunk a dish writer on 30 November 2026: three Christmas Eve appetizers, the Crab and Avocado Salad, the Endive Waldorf Salad and the Sunchoke Risotto, each in the pilot’s shape (the dish, its pairing, its bottles, a chef ask and a sommelier ask until the menu, two lexicon terms, a scenario and a mix-up). Its components are components/_staging/xmas-dishes-a.json; every fact rests on the checked research copied to research/menu-2026-11-29-<slug>.json. Merged before the pilot in the page’s order: the Crab and Avocado Salad first, the other two after the gougères.",
+ "entries": [
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Crab and Avocado Salad",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Sauce Gribiche, Frisée, Fingerling Potato Chips",
+    "parts": {
+     "main": "crab and avocado, served as a salad",
+     "technique": "a composed salad; the page prints no method, so learn at lineup which crab it is and how the plate is built",
+     "sauce": "sauce gribiche, the French egg sauce with pickles, capers and herbs",
+     "sides": "frisée and fingerling potato chips",
+     "taste": "sweet crab and creamy avocado with a tangy egg sauce, gently bitter greens and crisp chips"
+    },
+    "lines": {
+     "s10": "If you love seafood, I’d start Christmas Eve with the Crab and Avocado Salad: sweet crab, creamy avocado, a tangy egg sauce and crisp chips.",
+     "s20": "If you’d like seafood to start tonight, I’d have the Crab and Avocado Salad. The sauce is gribiche: picture a deviled egg filling with pickles, capers and herbs. It’s creamy and rich, with sweet crab, crisp potato chips and a curly, slightly bitter green.",
+     "s45": "Since you’re celebrating Christmas Eve with us, I’d start you with the Crab and Avocado Salad. The sauce is gribiche, a French sauce made from hard-cooked eggs, so picture a deviled egg filling with pickles, capers and herbs folded in. It’s creamy and rich from the avocado and the sauce, with crunch from thin fingerling potato chips and frisée, a curly, gently bitter green. You taste sweet crab and a tangy edge. Creole families in New Orleans once ended the Christmas Eve fast after Midnight Mass with a feast called the réveillon, and seafood was on that table."
+    },
+    "say": "Crab and Avocado Salad: KRAB and ah-vuh-KAH-doh SAL-ud. Gribiche: gree-BEESH. Frisée: free-ZAY.",
+    "guest": "A seafood first course for Christmas Eve: sweet crab and buttery avocado with a tangy French sauce of hard-cooked egg, a curly, gently bitter green and crisp, thin chips of small potatoes.",
+    "why": "The seafood first course among the Christmas Eve appetizers: crab and avocado with a French egg sauce. Offer it to a guest who wants something rich but bright before a big main course.",
+    "origin": "Crab salad dressed with mayonnaise was in American print by 1912, the same year a Philadelphia salad book printed an avocado salad under the old name alligator pear. Sauce gribiche, the French cold sauce of hard-cooked egg yolk, pickles, capers and herbs, is in Escoffier’s Guide of 1907, chiefly for cold fish. This plate brings crab and avocado together with that sauce, frisée and fingerling potato chips.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists crab, avocado, sauce gribiche, frisée and fingerling potato chips for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "The Crab and Avocado Salad is the seafood first course of the Christmas Eve Menu. The crab is the sweet, lean center of the plate; the avocado, the fruit of a tree native to Mesoamerica, brings soft, buttery richness. Its name runs from the Nahuatl āhuacatl through the Spanish aguacate, and the old American name for it was alligator pear.\n\nThe sauce is gribiche, gree-BEESH, a French cold sauce of hard-cooked egg yolks worked with mustard and oil, sharpened with vinegar and finished with chopped pickles, capers, herbs and strips of the cooked white. Escoffier printed it in his Guide and said it was chiefly used with cold fish. Frisée, free-ZAY, is the curly form of endive, gently bitter, and fingerling potato chips are thin fried slices of small, finger-shaped potatoes.\n\nThe page prints no method: learn at lineup which crab and which grade the kitchen uses, how the gribiche is made and how the plate is built."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who loves seafood and wants a first course that is rich but bright, or who is saving room for the Cassoulet or the Beef Wellington. Give the picture first: the sauce is like a deviled egg filling with pickles, capers and herbs. Say: “If you love crab, I’d start with the Crab and Avocado Salad: creamy avocado, a tangy egg sauce and crisp potato chips.” Then offer the Famille Durand Sauvignon Blanc: its crisp, herbal acidity matches the tangy sauce and cuts the avocado."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What is gribiche?\n\nAnswer: A French cold sauce of hard-cooked egg yolks, mustard, oil and vinegar, with chopped pickles, capers, herbs and strips of egg white. Think of a tangy deviled egg filling with a little texture.\n\nAsked: Is it like a rémoulade?\n\nAnswer: A cousin. Gribiche is built on cooked egg yolk; a French rémoulade starts from mayonnaise, and the New Orleans rémoulade is usually red, with Creole mustard and paprika, and spicier.\n\nAsked: What kind of crab is it?\n\nAnswer: In Louisiana crabmeat usually means blue crab, but check at lineup which crab and which grade the kitchen is using that night."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints crab, avocado, sauce gribiche, frisée and fingerling potato chips and no method, so do not say which crab it is, how the sauce is made or whether the chips are made in house until the kitchen tells you. Do not call the sauce a rémoulade or a mayonnaise: gribiche is built on cooked yolk. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about the crab, the avocado, gribiche, frisée, fingerlings and chips rests on the research file named in the source; what the page does not print is asked of the kitchen. The night’s reason is the réveillon as the research tells it, a Creole custom with seafood on its table, never a house tradition.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, second line); research/menu-2026-11-29-crab-avocado-salad.json"
+  },
+  {
+   "target": "dish:Crab and Avocado Salad",
+   "field": "pairing",
+   "value": {
+    "wine": "Famille Durand Val de Loire Sauvignon Blanc 2025",
+    "why": "Crisp, herbal acidity at least equal to the tangy sauce, and no oak to turn bitter against the frisée or heavy beside the avocado.",
+    "sayIt": "With the crab salad I’d pour the Durand Sauvignon Blanc from the Loire: crisp and herbal, with the tang to match that sauce.",
+    "whyThisWine": "The gribiche sets the floor: its vinegar, pickles and capers make a low acid wine taste flat, so the wine needs acid at least equal to the sauce. A dry Loire Sauvignon Blanc brings that acidity with an herbal edge that meets the capers, the herbs and the bitter greens, and it carries no oak to turn bitter against the frisée.",
+    "palate": "The avocado and the cooked yolk coat the palate. The Sauvignon Blanc’s acidity matches the tang of the sauce and lifts that richness off, its herbal, citrus side meets the herbs and capers, and the sweet crab tastes sweeter beside it. The salt and crunch of the chips keep each sip fresh.",
+    "principles": [
+     "acid",
+     "fat",
+     "salt"
+    ],
+    "second": "Brennan’s Essential by Piper-Heidsieck Extra Brut NV",
+    "secondWhy": "For a guest who wants bubbles: a very dry Champagne whose acid and fine bubbles scrub the avocado and the egg sauce from the palate. Dry matters here, because some sparkling wines turn bitter beside crab salad.",
+    "stepUp": "",
+    "serve": "Pour when the appetizer order goes in, so it is on the table before the salad.",
+    "avoid": "Avoid heavily oaked Chardonnay and soft, low acid whites: oak turns bitter against frisée, and the vinegar in the sauce makes a soft wine taste flat. Many reds leave a metallic, fishy aftertaste beside seafood, so keep to white or sparkling.",
+    "zeroProof": "Personality",
+    "zeroProofWhy": "its bubbles and tart cherry give the lift a crisp wine gives, cutting the avocado and the egg sauce."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. A crisp Loire Sauvignon Blanc for the vinegar and herbs of the gribiche, the house Champagne second, as the research’s classic styles name them.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Famille Durand Val de Loire Sauvignon Blanc 2025, $14 glass; the house Champagne, $30.00 the glass; Personality, $16.00); research/menu-2026-11-29-crab-avocado-salad.json (pairingLogic)"
+  },
+  {
+   "target": "dish:Crab and Avocado Salad",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+     "why": "Light, salty and high in acid: Muscadet is the long standing Loire partner for seafood, and its crispness meets the tang of the sauce.",
+     "sayIt": "For the table, I’d open the Pépière Muscadet: bone dry, salty and crisp, and lovely with crab."
+    },
+    "classic": {
+     "wine": "Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+     "why": "Chablis: Chardonnay from northern Burgundy, high in acid with a mineral, saline edge for the vinegar of the sauce and the sweet crab.",
+     "sayIt": "I’d love the Droin Chablis Vaillons here: lemon and chalk, crisp enough for that tangy sauce and lovely with the crab."
+    },
+    "splurge": {
+     "wine": "Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022",
+     "why": "Sancerre is Loire Sauvignon Blanc, the herbal, high acid style named for a crab salad; this single vineyard wine from Chavignol is chalk and citrus.",
+     "sayIt": "To celebrate, I’d pour the Cotat Sancerre Les Monts Damnés: rare, mineral Sauvignon Blanc, chalk and citrus, wonderful with crab and herbs."
+    },
+    "half": {
+     "wine": "Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+     "why": "Unoaked Chablis Premier Cru in a half bottle: crisp and mineral, lemon and chalk, with acid enough for the gribiche.",
+     "sayIt": "For two of you, I’d open a half bottle of Louis Michel Chablis Montmains: crisp, mineral and great with crab."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the same reasons as the glass: Muscadet and Chablis for acid and salt with crab, and Sancerre for the herbs of the sauce.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Pépière Muscadet 2020, $75; Droin Vaillons Chablis Premier Cru 2023, $175; Cotat Les Monts Damnés Sancerre 2022, $350; Louis Michel Montmains Chablis Premier Cru 2023 375 ml, $65)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How is the Crab and Avocado Salad built on Christmas Eve: which crab and which grade, is the crab dressed and mixed with the avocado or set beside it, is the gribiche a cooked yolk sauce or built on mayonnaise and where does it sit, are the fingerling chips fried in house and how are they kept crisp, and is the frisée dressed? The page prints only Sauce Gribiche, Frisée, Fingerling Potato Chips.",
+    "askWhom": "chef",
+    "items": [
+     "Crab and Avocado Salad"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "DRAFT for the fact checker. The page prints the line and no method, portion or source; the technique part says so, and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, second line); research/menu-2026-11-29-crab-avocado-salad.json (lineupAsks)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Crab and Avocado Salad (the Famille Durand Sauvignon Blanc by the glass, with the house Champagne second and Personality without alcohol) and the bottles (Pépière Muscadet, Droin Vaillons Chablis, Cotat Les Monts Damnés Sancerre, the Louis Michel Montmains Chablis half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Crab and Avocado Salad"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "DRAFT for the fact checker. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Gribiche",
+    "say": "gree-BEESH",
+    "toGuest": "Gribiche is a French sauce made from hard-cooked eggs, with chopped pickles, capers and herbs: creamy like mayonnaise, with a little texture and a tangy edge. It comes with our Christmas Eve crab salad.",
+    "items": [
+     "Crab and Avocado Salad"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve Menu prints the word and no term said what it is or how to say it.",
+   "source": "research/menu-2026-11-29-crab-avocado-salad.json (terms, history)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Frisée",
+    "say": "free-ZAY",
+    "toGuest": "Frisée is a curly, frilly salad green from the chicory family. It’s a little bitter, which I like against a rich plate like our Christmas Eve crab salad.",
+    "items": [
+     "Crab and Avocado Salad"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The green of the crab salad, French for curled; the menu prints it and no term said it.",
+   "source": "research/menu-2026-11-29-crab-avocado-salad.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who asks if crab salad is a holiday tradition",
+    "guest": "Is crab salad a Christmas tradition in New Orleans?",
+    "you": "Not this salad on its own, as far as I know. But Creole families here kept the réveillon, a feast after Midnight Mass on Christmas Eve, and seafood was on that table. Tonight it’s our seafood start, with a French egg sauce.",
+    "principle": "Tell the history the sources give, and never turn a menu dish into a family or house tradition.",
+    "items": [
+     "Crab and Avocado Salad"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The question the dish will draw on the night: the research ties no crab salad to Christmas, and the réveillon is the custom it does vouch for.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, second line); research/menu-2026-11-29-crab-avocado-salad.json (guestQuestions)"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Crab and Avocado Salad",
+    "b": "Louisiana Crab Claws",
+    "difference": "Both are crab first courses. The Crab and Avocado Salad is a Christmas Eve appetizer: crab and avocado with sauce gribiche, frisée and fingerling potato chips. The Louisiana Crab Claws are on the dinner menu, served with a warm brown butter vinaigrette and fines herbes.",
+    "ask": "Are you thinking of the crab salad on the Christmas Eve menu, or the crab claws from our dinner menu?"
+   },
+   "reason": "DRAFT for the fact checker. A guest who asks for the crab starter may mean either; one is served on one night, the other on the dinner menu.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, second line); the Louisiana Crab Claws card"
+  }
+ ]
+}
