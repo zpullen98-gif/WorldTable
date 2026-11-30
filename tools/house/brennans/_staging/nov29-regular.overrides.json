@@ -5934,6 +5934,685 @@
 			],
 			"reason": "The drinks in the order the pages of 29 November 2026 print them: the renamed drinks under their new names, the new drinks of the edition in their sections, and the past drinks together at the end",
 			"source": "page:brennansneworleans-breakfast-and-lunch-2026-11-29.txt; page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-11-29.txt; page:brennansneworleans-bubbles-at-brennans-2026-11-29.txt; page:brennansneworleans-dessert-2026-11-29.txt"
+		},
+		{
+			"target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the Petite Filet Mignon, the Chateau Espagnole and the Lamb Shank en Croûte",
+				"to": "the Lamb Shank en Croûte"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the Petite Filet Mignon, the Chateau Espagnole and the Lamb Shank en Croûte",
+				"to": "the Lamb Shank en Croûte"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "the Lamb Shank en Croûte, the Creole Hanger Steak and the Eggs Owen, and the second choice with the Creole-Spiced Hanger Steak and the Chateau Espagnole",
+				"to": "the Lamb Shank en Croûte and the Creole Hanger Steak, and the second choice with the Creole-Spiced Hanger Steak and the Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "the Eggs Owen, the Creole Hanger Steak and the Lamb Shank en Croûte",
+				"to": "the Creole Hanger Steak and the Lamb Shank en Croûte"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "the Eggs Owen and the Creole Hanger Steak",
+				"to": "the Creole Hanger Steak"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the first pick with the Eggs Owen, whose short rib is braised in red wine under a red wine sauce, and with the Creole Hanger Steak",
+				"to": "the first pick with the Creole Hanger Steak"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "with the Eggs Owen, the dinner hanger steak",
+				"to": "with the dinner hanger steak"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "the Eggs Owen and the Creole hanger steak",
+				"to": "the Creole hanger steak"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "first pick with the Chateau Espagnole and the Creole-Spiced Hanger Steak, and the second choice with the Petite Filet Mignon, the Creole Hanger Steak",
+				"to": "first pick with the Roasted Chateaubriand and the Creole-Spiced Hanger Steak, and the second choice with the Creole Hanger Steak"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "the Creole-Spiced Hanger Steak and the Chateau Espagnole",
+				"to": "the Creole-Spiced Hanger Steak and the Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the second choice with the Petite Filet Mignon and the dinner Creole Hanger Steak",
+				"to": "the second choice with the dinner Creole Hanger Steak"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Rare Brut 2012 (Coravin)",
+			"field": "profile",
+			"op": "replace",
+			"value": {
+				"from": "(The Binwise list and the Birthday Bubbles page print the 2012; the current Wines by the Glass page prints a 2013 Millésime at the same price: read the label.)",
+				"to": "(The Binwise list, the Birthday Bubbles page and the Wines by the Glass page all print the 2012.)"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Rare Brut 2012 (Coravin)",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "The Binwise list and the Birthday Bubbles page print 2012, and the current Wines by the Glass page a 2013 Millésime, so the open vintage is read at lineup.",
+				"to": "The Binwise list, the Birthday Bubbles page and the Wines by the Glass page all print 2012, so the glass is the 2012; the label is still read at lineup."
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Rare Brut 2012 (Coravin)",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "Our wine list and the Birthday Bubbles menu print 2012, and the glass list a 2013, so I read the label before naming it.",
+				"to": "Our wine list, the Birthday Bubbles menu and the glass list all print 2012, so the glass is the 2012; I still read the label before naming it."
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "wine:Rare Brut 2012 (Coravin)",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Check with the bar whether the 2012 or the 2013 is open before naming the vintage.",
+				"to": "The glass is the 2012; read the label before naming the vintage."
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "dish:Café Brûlot Coffee Cake",
+			"field": "pairing.zeroProofWhy",
+			"op": "replace",
+			"value": {
+				"fromRe": "\\s\\u2014 or the Café Glacé de la Maison if the guest wants it cold",
+				"to": ""
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "dish:Café Brûlot Coffee Cake",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": ", or the Café Glacé de la Maison when they want it cold",
+				"to": ""
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "dish:Turtle Soup",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": ", and the Café Glacé de la Maison is the zero-proof match",
+				"to": ""
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "dish:Duck Confit Waffle",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "; without alcohol, the Café Glacé de la Maison",
+				"to": ""
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Personality",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": ", or the Café Glacé de la Maison at $11.00 with dessert",
+				"to": ""
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Oh! What It Seemed to Be",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": ", or the Café Glacé de la Maison at $11.00 with dessert",
+				"to": ""
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:New Orleans Style Coffee",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "the Café Glacé de la Maison if they want it cold, or the Congregation single origin",
+				"to": "the single origin at $13.00"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Single Origin ~ Peru",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": ", or the Café Glacé de la Maison cold",
+				"to": ""
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Brennan’s Bloody Mary",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the Revive cold-pressed juice at $10.00",
+				"to": "the Morning Glow cold-pressed juice at $12.00"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Brennan’s Bloody Mary",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "the Revive cold-pressed juice takes its place",
+				"to": "a cold-pressed juice, the Morning Glow or the Sunrise at $12.00, takes its place"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Brennan’s Irish Coffee",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "the Revive Cold-Pressed Juice",
+				"to": "the Morning Glow or the Sunrise cold-pressed juice"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Riviera",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "the OBX at $12.00 for gin and peach",
+				"to": "the Everything’s Peachy at $12.00 for Pimm’s and peach"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "cocktail:Everything’s Peachy",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "Creole Spiced Nuts",
+				"to": "Creole Spiced Mixed Nuts"
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "dish:The Roost Burger",
+			"field": "say",
+			"op": "replace",
+			"value": {
+				"from": "As it reads: Roost Burger.",
+				"to": "As it reads: The Roost Burger."
+			},
+			"reason": "The sweep of 29 November 2026: a record that named a dish or drink by the name it left, or offered one the pages no longer print, follows the pages",
+			"source": "the pages brennansneworleans-*-2026-11-29.txt (the dinner, breakfast and lunch, dessert, cocktails and wine by the glass and Bubbles pages); the Binwise list of 28 November 2026 for the wines"
+		},
+		{
+			"target": "dish:Brûléed Grapefruit",
+			"field": "pairing.zeroProof",
+			"op": "set",
+			"value": "New Orleans Style Coffee",
+			"reason": "The spirit-free pick names the drink as the page of 29 November 2026 prints it",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-11-29.txt (\"New Orleans Style Coffee\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+			"field": "lines.s10",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+			"field": "lines.s10",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "lines.s10",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "Chateau Espagnole",
+				"to": "Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is no longer named by the name it left",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand ... Sauce Espagnole [Serves 2] $120.00\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+			"field": "lines.s10",
+			"op": "replace",
+			"value": {
+				"from": "the Roasted Chateaubriand or the Roasted Chateaubriand",
+				"to": "the Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is named once in a line, as the page prints it",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "for the Roasted Chateaubriand, and it suits the Roasted Chateaubriand",
+				"to": "for the Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is named once in a line, as the page prints it",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "for the Roasted Chateaubriand and the Roasted Chateaubriand",
+				"to": "for the Roasted Chateaubriand"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is named once in a line, as the page prints it",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "its sauce Espagnole, the Roasted Chateaubriand, the Agnolotti",
+				"to": "its sauce Espagnole, the Agnolotti"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is named once in a line, as the page prints it",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+		},
+		{
+			"target": "wine:Altesino Brunello di Montalcino 2020",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "the Roasted Chateaubriand, the Roasted Chateaubriand or the Agnolotti",
+				"to": "the Roasted Chateaubriand or the Agnolotti"
+			},
+			"reason": "The sweep of 29 November 2026: the plate the pages print as the Roasted Chateaubriand is named once in a line, as the page prints it",
+			"source": "page:brennansneworleans-dinner-2026-11-29.txt (line 12, \"Roasted Chateaubriand\"); the audit of 29 November 2026 (menus/audit/changes.json)"
 		}
 	]
 }
