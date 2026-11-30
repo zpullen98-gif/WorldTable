@@ -1,0 +1,903 @@
+{
+ "slug": "endive-waldorf-salad",
+ "name": "Endive Waldorf Salad",
+ "course": "Appetizer",
+ "printed": "Apple, Celery, Walnuts, Grapes",
+ "say": {
+  "Endive Waldorf Salad": "EN-dyve WALL-dorf SAL-ud",
+  "endive (American, as most guests say it)": "EN-dyve",
+  "endive (French)": "ahn-DEEV",
+  "witloof (the Flemish name for Belgian endive)": "WIT-lofe",
+  "Tschirky (the man credited with the salad)": "CHUR-kee"
+ },
+ "whatItIs": [
+  "A Waldorf salad is the New York hotel salad of the 1890s: diced raw apple and celery, first bound with mayonnaise, with walnuts and grapes added by later cooks.",
+  "This one adds endive, a crisp, faintly bitter leaf of the chicory family. If it is Belgian endive, it is the pale head forced in the dark from chicory roots; the menu does not say which endive.",
+  "The restaurant prints only apple, celery, walnuts and grapes, so the dressing, the cut and how it is plated are questions for the kitchen."
+ ],
+ "history": [
+  {
+   "claim": "The Waldorf Hotel in New York opened on 13 March 1893. Oscar Tschirky, a Swiss maître d'hôtel from La Chaux-de-Fonds, joined it in January 1893, before it opened, and stayed about fifty years.",
+   "when": "1893 to about 1943",
+   "sources": [
+    "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/",
+    "https://en.wikipedia.org/wiki/Waldorf%E2%80%93Astoria_(1893%E2%80%931929)"
+   ]
+  },
+  {
+   "claim": "The salad is credited to Tschirky, who was front of house and never a chef. Sources disagree on when it was first served. Coquinaria says 1893. Wikipedia and The Star say it was made for a charity ball for St. Mary's Hospital for Children on 13 March 1896. The hotel's documented benefit for St. Mary's Hospital for Children was a concert held the day after its opening in March 1893, and a Hartford paper already linked the salad to the Waldorf in October 1894, so the 1896 date may confuse the two events.",
+   "when": "1893 to 1896",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Waldorf_salad",
+    "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today",
+    "https://coquinaria.nl/en/waldorf-salad",
+    "https://en.wikipedia.org/wiki/Waldorf%E2%80%93Astoria_(1893%E2%80%931929)",
+    "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/",
+    "https://barrypopik.com/blog/waldorf_salad"
+   ]
+  },
+  {
+   "claim": "The name 'Waldorf salad' was in print before Tschirky's book: a Hartford Daily Courant cooking column of 11 October 1894 describes celery and sour apples with a boiled dressing as a Waldorf salad, popular through its name and its use at the Waldorf in New York.",
+   "when": "11 October 1894",
+   "sources": [
+    "https://barrypopik.com/blog/waldorf_salad"
+   ]
+  },
+  {
+   "claim": "Tschirky's 'The Cook Book by \"Oscar\" of the Waldorf' (1896, page 433) prints the recipe: two raw apples, peeled and cut into pieces about half an inch square, celery cut the same way, no apple seeds, dressed with a good mayonnaise. There are no nuts and no grapes, and the apple variety is not named.",
+   "when": "1896",
+   "sources": [
+    "https://archive.org/details/cookbookbyoscaro00tsch",
+    "https://barrypopik.com/blog/waldorf_salad",
+    "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/"
+   ]
+  },
+  {
+   "claim": "Nuts arrived early but sources date them differently. A Lima, Ohio newspaper recipe of 17 April 1897 offers filberts, hickory nuts or English walnuts with a cooked dressing. Escoffier's Guide Culinaire adds peeled walnut halves: Coquinaria places this in a first edition of 1902, while most references date the first edition 1903, and the 1907 English edition certainly prints it. Wikipedia and The Star say nuts were standard by The Rector Cook Book of 1928.",
+   "when": "1897, 1902 or 1903, 1907, 1928",
+   "sources": [
+    "https://barrypopik.com/blog/waldorf_salad",
+    "https://coquinaria.nl/en/waldorf-salad",
+    "https://archive.org/details/cu31924000610117",
+    "https://en.wikipedia.org/wiki/Le_guide_culinaire",
+    "https://www.britannica.com/topic/Le-Guide-culinaire",
+    "https://en.wikipedia.org/wiki/Waldorf_salad",
+    "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today"
+   ]
+  },
+  {
+   "claim": "Escoffier's Salade Waldorf uses equal parts diced apple and celeriac (celery root) rather than celery stalk, with halved, peeled walnuts and a thin, clear mayonnaise. The 1907 English edition (no. 2027) asks for russet apples and walnuts soaked a quarter of an hour in fresh water; a later translation (no. 3880) asks for pippin apples and walnuts in season.",
+   "when": "1903 onward (English edition 1907)",
+   "sources": [
+    "https://archive.org/details/cu31924000610117",
+    "https://app.ckbk.com/recipe/esco04831c11s008ss003r067/salade-waldorf",
+    "https://coquinaria.nl/en/waldorf-salad"
+   ]
+  },
+  {
+   "claim": "Grapes appear by 29 November 1900, when a Muskegon, Michigan newspaper adds nut meats and Malaga grapes cut in half under a cream dressing. Later variations add chicken, turkey or dried fruit.",
+   "when": "1900 onward",
+   "sources": [
+    "https://barrypopik.com/blog/waldorf_salad",
+    "https://en.wikipedia.org/wiki/Waldorf_salad"
+   ]
+  },
+  {
+   "claim": "Belgian endive (witloof) is a Brussels vegetable of the nineteenth century, and its origin is told several ways. Legend credits a farmer, placed in 1830 at Kortenberg by VRT and named as Jan Lammers in the mid 1800s by Wikipedia, who found pale shoots on stored chicory roots. Other accounts credit Franciscus Bresiers, head gardener at the Brussels Botanical Garden, who forced chicory in dark cellars in the winter of 1834 to 1835 (Brussels Times) or around 1835 (VRT); Wikipedia dates its development to the 1850s. The Brussels Times has it sold in Brussels markets by 1846, while VRT puts commercial growing after the 1860s.",
+   "when": "1830 to 1860s",
+   "sources": [
+    "https://www.vrt.be/vrtnws/nl/2023/01/12/jouw-vraag-hoe-brussels-is-witloof/",
+    "https://www.brusselstimes.com/1894898/hidden-belgium-witlof",
+    "https://en.wikipedia.org/wiki/Belgian_endive"
+   ]
+  },
+  {
+   "claim": "No historical source found ties the Waldorf salad to Christmas Eve or to the New Orleans Réveillon. Popular food writing places it at both seasons: a December 2025 newspaper piece says its ingredients suit the run up to Christmas, and American recipe writers present it as a Thanksgiving side. Its case on a December menu is seasonal rather than traditional.",
+   "when": "twentieth century to now",
+   "sources": [
+    "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today",
+    "https://www.williams-sonoma.com/recipe/waldorf-salad.html",
+    "https://reluctantgourmet.com/waldorf-salad-recipe/"
+   ]
+  }
+ ],
+ "classicMethod": [
+  "1. Mise en place: chill the bowl and the endive. Make or ready the dressing; the 1896 original is a plain mayonnaise. Goes wrong: warm leaves go limp and the dressing slides off.",
+  "2. Toast the walnut halves in a moderate oven until fragrant, then cool fully. Escoffier instead used peeled walnuts soaked briefly in fresh water. Goes wrong: over toasting turns the oil bitter, and warm nuts thin a mayonnaise.",
+  "3. Prepare the celery: trim, peel the outer ribs to remove the strings, cut into dice or thin slices. Goes wrong: stringy celery is a fault a guest notices at once.",
+  "4. Halve the grapes and seed them if needed. Goes wrong: whole grapes roll off the fork and leave the salad unbalanced.",
+  "5. Cut the apple last, skin on for colour or peeled as Tschirky did, into half inch dice, and toss at once in lemon juice or acidulated water. Goes wrong: cut apple browns within minutes once its cells meet air.",
+  "6. Prepare the endive: trim the root end, separate whole leaves for a cup or slice across for a salad, and keep it cold and out of the light. Goes wrong: light turns endive green and harsher, and cut edges brown if held.",
+  "7. Bind the apple, celery and grapes with just enough dressing to coat, and season with salt and a little lemon. Goes wrong: too much dressing makes a heavy, wet salad.",
+  "8. Assemble to order: spoon the mixture into or onto the endive and finish with the walnuts so they stay crisp. Goes wrong: nuts folded in early soften, and their skins can tint the dressing."
+ ],
+ "components": [
+  {
+   "name": "Endive",
+   "say": "EN-dyve (French: ahn-DEEV)",
+   "what": "Belgian endive, or witloof, is the tight, pale, bullet shaped head forced from chicory roots in darkness. In American usage plain 'endive' can also mean curly endive, Cichorium endivia, sold as frisée, so which leaf is meant is a lineup question.",
+   "how": "The chicory root is grown in a field, lifted, given cold, then forced in a dark, humid room to grow a blanched head. In the kitchen it is trimmed at the root, used as whole leaves or sliced across, and kept cold and dark until served.",
+   "onThePlate": "Crunch, water and a clean bitterness that holds the sweetness of the apple and grapes in check.",
+   "background": "Witloof means 'white leaf' in Flemish. Brussels tells its origin several ways: a farmer around 1830 who found pale shoots on chicory roots he had stored, and Franciscus Bresiers, head gardener at the Brussels Botanical Garden, who forced chicory in dark cellars around 1835. Wikipedia dates its development to the 1850s. One account has it in Brussels markets by 1846; another puts commercial growing after the 1860s. Its bitterness comes from sesquiterpene lactones. Under display lights at 10 to 15 C the heads can turn green within a few hours, and warmth speeds greening as much as light, which is why it is sold boxed and kept cold.",
+   "sources": [
+    "https://www.vrt.be/vrtnws/nl/2023/01/12/jouw-vraag-hoe-brussels-is-witloof/",
+    "https://www.brusselstimes.com/1894898/hidden-belgium-witlof",
+    "https://en.wikipedia.org/wiki/Belgian_endive",
+    "https://postharvest.ucdavis.edu/node/8021",
+    "https://app.ckbk.com/reference/food00011c06s001e004se001se002/chicories-and-endives-bitterness-under-control",
+    "https://www.frontiersin.org/articles/10.3389/fpls.2022.843004/pdf",
+    "https://www.merriam-webster.com/dictionary/belgian%20endive",
+    "https://www.dictionary.com/browse/endive"
+   ]
+  },
+  {
+   "name": "Apple",
+   "say": "AP-ul",
+   "what": "Raw dessert or cooking apple, the first of the two original ingredients. Tschirky did not say which variety; Escoffier's 1907 English edition asks for russets and a later translation for pippins.",
+   "how": "Peeled or not, cut into even half inch dice, and held in lemon juice or an ascorbic acid solution so the flesh stays white.",
+   "onThePlate": "Sweetness, juice, acid and the main crunch.",
+   "background": "The 1896 recipe begins 'Peel two raw apples and cut them into small pieces, say about half an inch square,' and names no variety, so sweet or tart is the cook's call. Escoffier's Salade Waldorf asks for russet apples in the 1907 English edition and pippins in a later translation. Cut apple browns because cutting lets the enzyme polyphenol oxidase meet the fruit's phenolic compounds and oxygen. Extension guidance finds ascorbic acid more effective at stopping this than lemon juice or citric acid, though lemon juice remains the kitchen's usual answer.",
+   "sources": [
+    "https://archive.org/details/cookbookbyoscaro00tsch",
+    "https://barrypopik.com/blog/waldorf_salad",
+    "https://archive.org/details/cu31924000610117",
+    "https://app.ckbk.com/recipe/esco04831c11s008ss003r067/salade-waldorf",
+    "https://extension.psu.edu/preserving-color-and-preventing-browning-of-foods",
+    "https://www.scientificamerican.com/article/experts-why-cut-apples-turn-brown/"
+   ]
+  },
+  {
+   "name": "Celery",
+   "say": "SELL-uh-ree",
+   "what": "Blanched stalk celery, the second original ingredient, cut to match the apple. Escoffier used celeriac, the root of a related celery, instead.",
+   "how": "Outer ribs are peeled to remove the strings, then diced or sliced thin on the bias and kept in iced water or chilled to stay crisp.",
+   "onThePlate": "Crunch, a green, slightly salty savour and lift against the fruit.",
+   "background": "In the nineteenth century celery was a luxury, hard to grow, and wealthier Victorian households showed it raw and upright in glass celery vases, often as a centrepiece. In the United States, Kalamazoo, Michigan built a celery industry and became known as Celery City, with immense fields by 1880. George Taylor, a Scottish market gardener who settled there in 1855, is reputed to have started commercial growing; Joseph Dunkley, an English grower, had fields north of the town by 1866, and Dutch immigrant families did much of the work. Mass production later made celery an everyday vegetable.",
+   "sources": [
+    "https://www.thehenryford.org/collections/explore/articles/celery-in-western-michigan",
+    "https://en.wikipedia.org/wiki/Celery_vase"
+   ]
+  },
+  {
+   "name": "Walnuts",
+   "say": "WALL-nuts",
+   "what": "Kernels of the English or Persian walnut, Juglans regia. Not in the 1896 recipe; added by cooks from 1897 onward.",
+   "how": "Shelled halves or pieces, often toasted to deepen flavour; Escoffier asked for halved, peeled walnuts soaked a quarter of an hour in fresh water.",
+   "onThePlate": "Richness, fat, a second crunch and a light tannic bitterness.",
+   "background": "Walnuts came into the Waldorf salad early. A Lima, Ohio newspaper recipe of April 1897 offers filberts, hickory nuts or English walnuts; Escoffier's Guide Culinaire (first edition dated 1902 or 1903 by source, English edition 1907) adds peeled walnut halves; nuts were standard by The Rector Cook Book of 1928. The walnut's astringency comes from tannins and catechin in the papery skin around the kernel, the pellicle, and its oil turns rancid if the nuts are stored badly. Blanching removes most of the tannins, which is why a peeled walnut tastes less astringent.",
+   "sources": [
+    "https://barrypopik.com/blog/waldorf_salad",
+    "https://coquinaria.nl/en/waldorf-salad",
+    "https://archive.org/details/cu31924000610117",
+    "https://en.wikipedia.org/wiki/Le_guide_culinaire",
+    "https://en.wikipedia.org/wiki/Waldorf_salad",
+    "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today",
+    "https://pubmed.ncbi.nlm.nih.gov/26882685/",
+    "https://walnuts.org/news/to-understand-walnut-flavor-get-under-the-skin-california-walnuts/"
+   ]
+  },
+  {
+   "name": "Grapes",
+   "say": "GRAYPS",
+   "what": "Fresh table grapes, halved. A later addition, in print by 1900.",
+   "how": "Washed, dried, halved lengthwise and seeded if they carry seeds.",
+   "onThePlate": "Sweetness, juice and a burst of soft texture between the crisp pieces.",
+   "background": "The earliest dated mention found is a Muskegon, Michigan newspaper of 29 November 1900, in which a cook adds nut meats and Malaga grapes cut in half to the Waldorf salad. Grapes and raisins became common additions, and today's American Waldorf usually carries apple, celery, walnuts and grapes together, the same four words this menu prints. Of those four, the 1896 Oscar original had only the apple and the celery.",
+   "sources": [
+    "https://barrypopik.com/blog/waldorf_salad",
+    "https://en.wikipedia.org/wiki/Waldorf_salad",
+    "https://archive.org/details/cookbookbyoscaro00tsch"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Waldorf salad",
+   "say": "WALL-dorf SAL-ud",
+   "definition": "A salad of diced raw apple and celery bound with mayonnaise, usually with walnuts and often grapes, named for the Waldorf Hotel in New York.",
+   "guest": "It started at the Waldorf Hotel in New York in the 1890s as just apples, celery and mayonnaise. Walnuts and grapes were added by later cooks.",
+   "kitchen": "Apple and celery cut to the same size, bound lightly, nuts on at the end.",
+   "compare": "A fruit salad has no celery and no binding dressing; the tell of a Waldorf is celery and apple together."
+  },
+  {
+   "term": "Belgian endive (witloof)",
+   "say": "BEL-jun EN-dyve, WIT-lofe",
+   "definition": "The blanched, tightly closed head forced from a chicory root in the dark.",
+   "guest": "It is grown in the dark, which is why it is so pale. That keeps it crisp and gives it just a little bitterness.",
+   "kitchen": "Whole heads or leaves, kept cold and boxed from light, root trimmed at service.",
+   "compare": "Curly endive (frisée) is a loose green and yellow head of a different species; the tell is the shape: a closed white torpedo against open, curly leaves."
+  },
+  {
+   "term": "Forcing (blanching)",
+   "say": "FOR-sing",
+   "definition": "Growing a plant in darkness so it makes pale, tender, less bitter shoots.",
+   "guest": "The roots are grown outdoors, then brought into a dark room to sprout. No light means no green.",
+   "kitchen": "Why the heads are white; light after harvest undoes it and turns them green and harsh.",
+   "compare": "Blanching a vegetable in boiling water is a cooking step; the tell is that forcing happens on the farm, not in the pot."
+  },
+  {
+   "term": "Mayonnaise",
+   "say": "MAY-uh-nayz",
+   "definition": "A cold emulsion of oil in egg yolk, seasoned and sharpened with vinegar or lemon.",
+   "guest": "It is the dressing the original Waldorf used. I would ask the kitchen how ours is dressed tonight.",
+   "kitchen": "A stable emulsion; for a bound salad it is often thinned with lemon or cream.",
+   "compare": "A boiled dressing, the 1894 alternative, is a cooked dressing of vinegar thickened with egg yolk and often flour; the tell is that it is cooked, where mayonnaise is a raw emulsion."
+  },
+  {
+   "term": "Bound salad",
+   "say": "BOWND SAL-ud",
+   "definition": "A salad whose pieces are held together by a thick dressing such as mayonnaise.",
+   "guest": "The pieces are coated in a creamy dressing rather than tossed in a vinaigrette. It is the same family as a chicken or potato salad.",
+   "kitchen": "Dress to coat, not to pool; bind cold, close to service.",
+   "compare": "A tossed green salad is dressed with vinaigrette at the last moment; the tell is a thick coating against a light sheen."
+  },
+  {
+   "term": "Acidulated water",
+   "say": "uh-SID-yoo-lay-tid WAW-ter",
+   "definition": "Cold water sharpened with lemon juice or another acid to keep cut fruit and vegetables from browning.",
+   "guest": "The apple is kept in a little lemon water so it stays white. It is why the apple looks freshly cut.",
+   "kitchen": "Holding liquid for cut apple, pear or artichoke.",
+   "compare": "A brine is salted water for seasoning; the tell is acid against salt."
+  },
+  {
+   "term": "Enzymatic browning",
+   "say": "en-zy-MAT-ik BROW-ning",
+   "definition": "The browning of cut fruit when the enzyme polyphenol oxidase meets the fruit's phenolic compounds and oxygen.",
+   "guest": "It is why a sliced apple turns brown on the counter. Acid and cold slow it down.",
+   "kitchen": "Cut late, acidulate at once, keep cold.",
+   "compare": "Caramelising and the Maillard reaction are browning by heat; the tell is that this happens raw, at room temperature."
+  },
+  {
+   "term": "Pellicle (of a walnut)",
+   "say": "PEL-ih-kul",
+   "definition": "The thin papery skin around a walnut kernel, which carries much of its tannin.",
+   "guest": "The thin skin on a walnut is where its slight dryness comes from. Fresh, peeled walnuts taste softer.",
+   "kitchen": "Rub off after toasting, or blanch and peel fresh nuts, for a milder nut.",
+   "compare": "The pellicle on cured fish or meat is a tacky dried surface that takes smoke; the tell is the context, nut or protein."
+  },
+  {
+   "term": "Celeriac",
+   "say": "suh-LAIR-ee-ak",
+   "definition": "The knobbly root of a celery bred for its root, used raw or cooked.",
+   "guest": "Escoffier's Waldorf used this celery root instead of the stalk. Our menu prints celery, so I would ask the kitchen which.",
+   "kitchen": "Peel thickly, cut, acidulate; it browns like apple.",
+   "compare": "Stalk celery is the ribbed green stem; the tell is root against stalk."
+  }
+ ],
+ "taste": {
+  "richness": "Light to moderate, set by the dressing, which is not printed.",
+  "fat": "From the walnuts, and from mayonnaise if it is used.",
+  "acid": "Bright, from apple, grapes and any lemon in the dressing.",
+  "salt": "Low; a green savour from the celery.",
+  "sweetness": "Clear fruit sweetness from apple and grapes.",
+  "spice": "None printed.",
+  "bitterness": "Clean bitter edge from the endive, a touch of tannin from walnut skin.",
+  "texture": "Crisp and crunchy throughout, juicy grape bursts, a creamy coat if bound.",
+  "intensity": "Gentle to moderate.",
+  "hardOnWine": "Three things. The fruit sugar of apple and grapes makes a bone dry wine taste thin and sour. The endive's bitterness and the walnut skin's tannin add to any tannin or oak in the glass and turn it harsh. A creamy binding coats the palate and needs acid to cut it."
+ },
+ "pairingLogic": {
+  "classic": [
+   {
+    "style": "Loire whites: off dry Cour-Cheverny (Romorantin) or dry Vouvray (Chenin Blanc)",
+    "why": "High acid cuts the creamy binding and the orchard fruit echoes the apple. A sommelier quoted in a syndicated salad pairing piece names an off dry Cour-Cheverny with a classic Waldorf and a dry Vouvray as the fallback.",
+    "sources": [
+     "https://aol.com/lifestyle/asked-8-sommeliers-pick-wines-143000558.html"
+    ]
+   },
+   {
+    "style": "Riesling, Kabinett or off dry",
+    "why": "Published advice says a dressing with a touch of sweetness wants a wine with a touch of residual sugar, naming Riesling and Gewürztraminer; Riesling's acid keeps it fresh against the dressing.",
+    "sources": [
+     "https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142"
+    ]
+   },
+   {
+    "style": "Crisp, high acid, light bodied whites (Sauvignon Blanc, Chardonnay, Pinot Grigio)",
+    "why": "Published advice names any high acid, light bodied wine for this kind of salad; acid matches the apple and refreshes after the dressing. Choosing an unoaked Chardonnay is reasoning, from the oak rule below.",
+    "sources": [
+     "https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142"
+    ]
+   },
+   {
+    "style": "Traditional method sparkling wine, brut",
+    "why": "Sparkling wine is in the same published list of high acid wines; acid and bubbles scrub a creamy binding and suit a first course. Choose one with some fruit so the grapes do not make it taste lean.",
+    "sources": [
+     "https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142"
+    ]
+   }
+  ],
+  "fails": [
+   {
+    "style": "Tannic reds",
+    "why": "Endive bitterness and walnut tannin stack on the wine's tannin and the fruit sugar makes it taste sour."
+   },
+   {
+    "style": "Heavily oaked whites",
+    "why": "Oak adds bitterness and weight against bitter leaves and dulls the fresh fruit."
+   },
+   {
+    "style": "Very dry, lean whites with little fruit",
+    "why": "The sweetness of apple and grapes strips them and they read as sour."
+   }
+  ],
+  "noAlcohol": "A dry sparkling apple drink or a verjus and soda echoes the apple and gives the acid and bubbles a creamy salad wants (reasoning, not from the literature).",
+  "sweetnessRule": "Not a dessert, but the fruit is sweet: the wine should carry at least as much fruit as the salad, so an off dry wine is safer than a bone dry one."
+ },
+ "guestQuestions": [
+  {
+   "q": "What is a Waldorf salad, exactly?",
+   "a": "It is a New York hotel salad from the 1890s, first made with apples, celery and mayonnaise. Cooks added walnuts and grapes within a few years, and that is the version most Americans know today."
+  },
+  {
+   "q": "Was it invented by a chef?",
+   "a": "It is credited to Oscar Tschirky, the Waldorf's maître d'hôtel, who was not a cook at all. He published it in his 1896 cookbook, though the name was already in a newspaper in 1894."
+  },
+  {
+   "q": "What is endive, and why is it so pale?",
+   "a": "Belgian endive is grown from chicory roots in the dark, so the leaves never turn green. That keeps them crisp and only gently bitter."
+  },
+  {
+   "q": "Is it bitter?",
+   "a": "A little, and that is the point: the endive's bitterness balances the sweet apple and grapes. I can ask the kitchen how much endive is on tonight's plate."
+  },
+  {
+   "q": "Is the dressing mayonnaise?",
+   "a": "The original Waldorf was dressed with mayonnaise. I will check with the kitchen how ours is dressed tonight and come right back to you."
+  },
+  {
+   "q": "Is it a Christmas dish?",
+   "a": "Not by any old tradition. American cooks often serve it at Thanksgiving, and its apples and walnuts are autumn harvests. On a Christmas Eve menu it is a light, crisp start before richer courses like the cassoulet or the Wellington."
+  },
+  {
+   "q": "What should I drink with it?",
+   "a": "I like a white with good acid and a little fruit, like a Loire Chenin Blanc from Vouvray or an off dry Riesling. The acid handles the dressing and the fruit keeps up with the apple and grapes."
+  },
+  {
+   "q": "Why walnuts, and not pecans?",
+   "a": "Walnuts are the classic nut, in print with this salad from 1897 and in Escoffier's version by the 1900s. They bring a second crunch and a gentle dryness from their skins."
+  }
+ ],
+ "mixUps": [
+  {
+   "with": "Fruit salad or ambrosia",
+   "tell": "A Waldorf has celery with the apple and a binding dressing; a fruit salad has neither."
+  },
+  {
+   "with": "Escoffier's Salade Waldorf",
+   "tell": "Escoffier's uses celeriac, the root; the American original and this menu print celery, the stalk."
+  },
+  {
+   "with": "Frisée (curly endive), the leaf in the Crab and Avocado Salad on the same menu",
+   "tell": "Frisée is open, curly and green at the edges; Belgian endive is a closed, pale, torpedo shaped head. Both are called endive in some American usage."
+  },
+  {
+   "with": "Radicchio and escarole",
+   "tell": "Radicchio is red and white and more bitter; escarole is broad, flat and green. Belgian endive is white tipped with pale yellow."
+  },
+  {
+   "with": "Chicken Waldorf salad",
+   "tell": "A later variation adds cooked chicken or turkey; the printed line here has no meat."
+  }
+ ],
+ "tableside": {
+  "s10": "If you’d like something light, I’d start with the Endive Waldorf Salad: crisp apple and celery, walnuts, grapes and gently bitter endive.",
+  "s20": "For a light start to a big holiday dinner, I’d have the Endive Waldorf Salad. Picture the old New York hotel salad of apple and celery, with walnuts and grapes. It’s crisp and juicy, and the endive adds a gentle bitter edge.",
+  "s45": "If you’d like to begin Christmas Eve with something light, I’d point you to the Endive Waldorf Salad. Picture the salad the Waldorf Hotel in New York made famous in the 1890s: apple and celery, with the walnuts and grapes cooks soon added. It’s crisp and juicy, with a second crunch from the walnuts, and the endive, from the chicory family, brings a gentle bitterness against the sweet fruit. Apples and walnuts are fall harvests, and it’s a light, crisp start before a rich holiday dinner."
+ },
+ "lineupAsks": [
+  "Which endive: Belgian endive (witloof), red endive, or curly endive?",
+  "Is the endive served as whole leaves, as cups holding the salad, or sliced through it?",
+  "What is the dressing: mayonnaise, a lighter creamy dressing, or a vinaigrette?",
+  "Which apple variety, and is it peeled or skin on?",
+  "Is the celery stalk or celeriac, diced or sliced?",
+  "Are the walnuts toasted, candied or raw, and whole or chopped?",
+  "Which grapes, red or green, and are they halved?",
+  "What is the finishing garnish, if any, and is the salad plated in the kitchen or finished at the table?"
+ ],
+ "sources": [
+  {
+   "title": "Brennan's, Christmas Eve Menu",
+   "url": "https://www.brennansneworleans.com/menus/christmas-eve-menu/",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Big Apple (New York etymology site): Waldorf Salad (dated newspaper and cookbook citations, 1889 to 1928)",
+   "url": "https://barrypopik.com/blog/waldorf_salad",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Coquinaria, Waldorf salad (with Tschirky 1896 and Escoffier 1902 texts)",
+   "url": "https://coquinaria.nl/en/waldorf-salad",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Waldorf salad",
+   "url": "https://en.wikipedia.org/wiki/Waldorf_salad",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Smithsonian Magazine, What Made Oscar Tschirky the King of Gilded Age New York",
+   "url": "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Escoffier, Le Guide Culinaire, 3880 Salade Waldorf (ckbk listing of a later English translation; page refused the checker, text seen in search)",
+   "url": "https://app.ckbk.com/recipe/esco04831c11s008ss003r067/salade-waldorf",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "VRT NWS, hoe Brussels is witloof",
+   "url": "https://www.vrt.be/vrtnws/nl/2023/01/12/jouw-vraag-hoe-brussels-is-witloof/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Brussels Times, Hidden Belgium: Witlof",
+   "url": "https://www.brusselstimes.com/1894898/hidden-belgium-witlof",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Belgian endive",
+   "url": "https://en.wikipedia.org/wiki/Belgian_endive",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Merriam-Webster, Belgian endive",
+   "url": "https://www.merriam-webster.com/dictionary/belgian%20endive",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Dictionary.com, endive",
+   "url": "https://www.dictionary.com/browse/endive",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "UC Davis Postharvest Center, Witloof chicory (Belgian endive): maturity and quality (page refused the checker, text seen in search)",
+   "url": "https://postharvest.ucdavis.edu/node/8021",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Frontiers in Plant Science 13 (2022), article 843004, witloof chicory (KU Leuven; PDF not readable by the checker)",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.843004/pdf",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Penn State Extension, Preserving Color and Preventing Browning of Foods",
+   "url": "https://extension.psu.edu/preserving-color-and-preventing-browning-of-foods",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Scientific American, Why do cut apples turn brown",
+   "url": "https://www.scientificamerican.com/article/experts-why-cut-apples-turn-brown/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Tannins and Antioxidant Activities of the Walnut (Juglans regia) Pellicle (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26882685/",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "California Walnuts, To Understand Walnut Flavor, Get Under the Skin",
+   "url": "https://walnuts.org/news/to-understand-walnut-flavor-get-under-the-skin-california-walnuts/",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Henry Ford, Celery in Western Michigan",
+   "url": "https://www.thehenryford.org/collections/explore/articles/celery-in-western-michigan",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Celery vase",
+   "url": "https://en.wikipedia.org/wiki/Celery_vase",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Arkansas Democrat-Gazette, Pairing to bring out the flavor of salads, dressings (2020; page refused the checker, text seen in search)",
+   "url": "https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "We Asked 8 Sommeliers How to Pick Wines That Work With Salads (syndicated on AOL; page returned 404 to the checker, text seen in search)",
+   "url": "https://aol.com/lifestyle/asked-8-sommeliers-pick-wines-143000558.html",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Star, Century-old classic salad recipe still fresh today (December 2025)",
+   "url": "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Oscar Tschirky, The Cook Book by \"Oscar\" of the Waldorf (1896), scan, Waldorf Salad, page 433",
+   "url": "https://archive.org/details/cookbookbyoscaro00tsch",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "A. Escoffier, A Guide to Modern Cookery (London: Heinemann, 1907), scan, no. 2027 Salade Waldorf",
+   "url": "https://archive.org/details/cu31924000610117",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Waldorf-Astoria (1893 to 1929)",
+   "url": "https://en.wikipedia.org/wiki/Waldorf%E2%80%93Astoria_(1893%E2%80%931929)",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Le guide culinaire",
+   "url": "https://en.wikipedia.org/wiki/Le_guide_culinaire",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Encyclopaedia Britannica, Le Guide culinaire",
+   "url": "https://www.britannica.com/topic/Le-Guide-culinaire",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "On Food and Cooking: Chicories and Endives, Bitterness Under Control (ckbk; page refused the checker, text seen in search)",
+   "url": "https://app.ckbk.com/reference/food00011c06s001e004se001se002/chicories-and-endives-bitterness-under-control",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Williams-Sonoma, Waldorf Salad (recipe note on Thanksgiving; text seen in search)",
+   "url": "https://www.williams-sonoma.com/recipe/waldorf-salad.html",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Reluctant Gourmet, Waldorf Salad Recipe, Perfect for Thanksgiving",
+   "url": "https://reluctantgourmet.com/waldorf-salad-recipe/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  }
+ ],
+ "doubts": [
+  "The creation date: 1893 (Coquinaria) against the 13 March 1896 charity ball (Wikipedia, The Star). The hotel's St. Mary's Hospital benefit is documented in March 1893 and the name is in print in October 1894, so the 1896 date may confuse two events; no primary account of the salad's first service was found.",
+  "The 1894 Hartford, 1897 Lima and 1900 Muskegon newspaper citations rest on The Big Apple's compilation, which quotes the papers; the scans were not read.",
+  "Escoffier's first edition: Coquinaria says 1902 and places the salad in it; Wikipedia and Britannica date the first edition 1903. The salad is certainly in the 1907 English edition. Russet (1907) and pippin (later translation) are two renderings; the French original was not read.",
+  "Belgian endive's origin: the 1830 farmer legend against the Bresiers account, with dates from 1830 to the 1850s and first sale given as 1846 or after the 1860s.",
+  "No historical tie of the Waldorf salad to Christmas or the Réveillon was found; popular writing places it at Thanksgiving and in the Christmas season, and the December case is seasonal only.",
+  "Which plant the menu's 'endive' means is not printed; Belgian endive and curly endive are both possible and must be confirmed at lineup. The tableside lines now say only what fits either.",
+  "Pairing sources are popular press, not a standard reference, and three pairing pages could only be read through search excerpts. The Arkansas piece also allows a light bodied red, which the fails list does not rule out."
+ ],
+ "checked": {
+  "by": "refuter",
+  "on": "2026-11-29",
+  "searches": 9,
+  "confirmed": 38,
+  "amended": [
+   {
+    "where": "history[0]",
+    "was": "The Waldorf Hotel in New York opened on 13 March 1893, and Oscar Tschirky, a Swiss-born maître d'hôtel from La Chaux-de-Fonds, worked there from its opening for about fifty years.",
+    "is": "The Waldorf Hotel in New York opened on 13 March 1893. Oscar Tschirky, a Swiss maître d'hôtel from La Chaux-de-Fonds, joined it in January 1893, before it opened, and stayed about fifty years.",
+    "why": "The Smithsonian has him starting in January 1893, before the doors opened; the Waldorf salad article cited does not give the opening date, so the hotel's own article replaces it.",
+    "sources": [
+     "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/",
+     "https://en.wikipedia.org/wiki/Waldorf%E2%80%93Astoria_(1893%E2%80%931929)"
+    ]
+   },
+   {
+    "where": "history[1]",
+    "was": "The salad is credited to Tschirky, who was front of house and never a chef. Sources disagree on the date: some say it was created between 1893 and 1896, others tie its debut to a charity ball for St. Mary's Hospital for Children on 13 March 1896.",
+    "is": "The salad is credited to Tschirky, who was front of house and never a chef. Sources disagree on when it was first served. Coquinaria says 1893. Wikipedia and The Star say it was made for a charity ball for St. Mary's Hospital for Children on 13 March 1896. The hotel's documented benefit for St. Mary's Hospital for Children was a concert held the day after its opening in March 1893, and a Hartford paper already linked the salad to the Waldorf in October 1894, so the 1896 date may confuse the two events.",
+    "why": "The only St. Mary's Hospital for Children benefit documented at the hotel is the concert of March 1893, the day after opening, and the name was in print in 1894, so the 1896 ball date is given as reported, with its likely confusion stated. Coquinaria's 1893 named.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Waldorf_salad",
+     "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today",
+     "https://coquinaria.nl/en/waldorf-salad",
+     "https://en.wikipedia.org/wiki/Waldorf%E2%80%93Astoria_(1893%E2%80%931929)",
+     "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/",
+     "https://barrypopik.com/blog/waldorf_salad"
+    ]
+   },
+   {
+    "where": "history[4]",
+    "was": "Nuts arrived early but sources date them differently. A Lima, Ohio newspaper recipe of 17 April 1897 adds filberts, hickory nuts or English walnuts; Escoffier's Guide Culinaire (first edition 1902) adds fresh peeled walnut halves in season; several accounts credit The Rector Cook Book of 1928 with making walnuts standard.",
+    "is": "Nuts arrived early but sources date them differently. A Lima, Ohio newspaper recipe of 17 April 1897 offers filberts, hickory nuts or English walnuts with a cooked dressing. Escoffier's Guide Culinaire adds peeled walnut halves: Coquinaria places this in a first edition of 1902, while most references date the first edition 1903, and the 1907 English edition certainly prints it. Wikipedia and The Star say nuts were standard by The Rector Cook Book of 1928.",
+    "why": "Most references date the first edition of the Guide Culinaire 1903, not 1902; the 1907 English scan proves the walnuts; Rector 1928 is what Wikipedia and The Star say, not 'several accounts'.",
+    "sources": [
+     "https://coquinaria.nl/en/waldorf-salad",
+     "https://archive.org/details/cu31924000610117",
+     "https://en.wikipedia.org/wiki/Le_guide_culinaire",
+     "https://www.britannica.com/topic/Le-Guide-culinaire",
+     "https://en.wikipedia.org/wiki/Waldorf_salad",
+     "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today"
+    ]
+   },
+   {
+    "where": "history[5]",
+    "was": "Escoffier's version, Salade Waldorf, uses equal parts diced pippin apple and celeriac (celery root) rather than celery stalk, with walnuts in season and a thin dressing.",
+    "is": "Escoffier's Salade Waldorf uses equal parts diced apple and celeriac (celery root) rather than celery stalk, with halved, peeled walnuts and a thin, clear mayonnaise. The 1907 English edition (no. 2027) asks for russet apples and walnuts soaked a quarter of an hour in fresh water; a later translation (no. 3880) asks for pippin apples and walnuts in season.",
+    "why": "Read in the 1907 English scan: russet apples, celeriac, halved peeled walnuts soaked a quarter hour, 'clear mayonnaise sauce'. The dressing is a mayonnaise, not a vague thin dressing; pippin is a later translation's word.",
+    "sources": [
+     "https://archive.org/details/cu31924000610117",
+     "https://app.ckbk.com/recipe/esco04831c11s008ss003r067/salade-waldorf"
+    ]
+   },
+   {
+    "where": "history[6]",
+    "was": "Grapes appear by 29 November 1900, when a Muskegon, Michigan newspaper menu adds Malaga grapes cut in half. Later variations add chicken or turkey, dried fruit, yogurt dressings or citrus zest.",
+    "is": "Grapes appear by 29 November 1900, when a Muskegon, Michigan newspaper adds nut meats and Malaga grapes cut in half under a cream dressing. Later variations add chicken, turkey or dried fruit.",
+    "why": "The Big Apple's 1900 quote is one cook's recipe with nut meats and a cream dressing, not a 'menu'; yogurt dressings and citrus zest are in neither cited source.",
+    "sources": [
+     "https://barrypopik.com/blog/waldorf_salad",
+     "https://en.wikipedia.org/wiki/Waldorf_salad"
+    ]
+   },
+   {
+    "where": "history[7]",
+    "was": "Belgian endive (witloof) is a Brussels vegetable of the 1830s to 1850s. Legend credits a farmer who returned around 1830 to chicory roots that had sprouted pale leaves in his cellar; historians credit François Bresiers, head gardener at the Brussels Botanical Garden, with forcing chicory in dark cellars from the 1830s. It was sold in Brussels markets by 1846.",
+    "is": "Belgian endive (witloof) is a Brussels vegetable of the nineteenth century, and its origin is told several ways. Legend credits a farmer, placed in 1830 at Kortenberg by VRT and named as Jan Lammers in the mid 1800s by Wikipedia, who found pale shoots on stored chicory roots. Other accounts credit Franciscus Bresiers, head gardener at the Brussels Botanical Garden, who forced chicory in dark cellars in the winter of 1834 to 1835 (Brussels Times) or around 1835 (VRT); Wikipedia dates its development to the 1850s. The Brussels Times has it sold in Brussels markets by 1846, while VRT puts commercial growing after the 1860s.",
+    "why": "The sources give different places, names and dates: VRT a Kortenberg farmer in 1830 and Bresiers around 1835; Brussels Times the winter of 1834 to 1835 and markets by 1846; Wikipedia a farmer named Jan Lammers and the 1850s; VRT commercial growing after the 1860s. All now given.",
+    "sources": [
+     "https://www.vrt.be/vrtnws/nl/2023/01/12/jouw-vraag-hoe-brussels-is-witloof/",
+     "https://www.brusselstimes.com/1894898/hidden-belgium-witlof",
+     "https://en.wikipedia.org/wiki/Belgian_endive"
+    ]
+   },
+   {
+    "where": "history[8]",
+    "was": "No source found ties the Waldorf salad to Christmas or to the New Orleans Réveillon. American sources place it at holiday tables, chiefly Thanksgiving; its claim on a December menu is seasonal (apples, nuts and forced endive are cold weather produce) rather than traditional.",
+    "is": "No historical source found ties the Waldorf salad to Christmas Eve or to the New Orleans Réveillon. Popular food writing places it at both seasons: a December 2025 newspaper piece says its ingredients suit the run up to Christmas, and American recipe writers present it as a Thanksgiving side. Its case on a December menu is seasonal rather than traditional.",
+    "why": "The Star, cited for Thanksgiving, says nothing of Thanksgiving and in fact ties the ingredients to the Christmas season; the Frontiers paper has nothing on holidays. Thanksgiving is now sourced to recipe writers, and both are framed as popular writing, not tradition.",
+    "sources": [
+     "https://www.thestar.com.my/metro/metro-news/2025/12/06/century-old-classic-salad-recipe-still-fresh-today",
+     "https://www.williams-sonoma.com/recipe/waldorf-salad.html",
+     "https://reluctantgourmet.com/waldorf-salad-recipe/"
+    ]
+   },
+   {
+    "where": "whatItIs[1]",
+    "was": "This one adds endive, the pale, crisp, faintly bitter leaf forced in the dark from chicory roots, which brings a clean bitter edge against the sweet fruit.",
+    "is": "This one adds endive, a crisp, faintly bitter leaf of the chicory family. If it is Belgian endive, it is the pale head forced in the dark from chicory roots; the menu does not say which endive.",
+    "why": "The menu prints 'Endive' only; the record itself makes the leaf a lineup question, so the summary may not assume Belgian endive.",
+    "sources": [
+     "https://www.dictionary.com/browse/endive",
+     "https://en.wikipedia.org/wiki/Belgian_endive"
+    ]
+   },
+   {
+    "where": "components.Endive.what",
+    "was": "Belgian endive, or witloof, is the tight, pale, bullet shaped head forced from chicory roots in darkness. In American usage plain 'endive' can also mean the curly leafed plant, frisée, so which leaf is meant is a lineup question.",
+    "is": "Belgian endive, or witloof, is the tight, pale, bullet shaped head forced from chicory roots in darkness. In American usage plain 'endive' can also mean curly endive, Cichorium endivia, sold as frisée, so which leaf is meant is a lineup question.",
+    "why": "Curly endive is Cichorium endivia (Dictionary.com); frisée is the trade name for it.",
+    "sources": [
+     "https://www.dictionary.com/browse/endive",
+     "https://en.wikipedia.org/wiki/Belgian_endive"
+    ]
+   },
+   {
+    "where": "components.Endive.background",
+    "was": "Witloof means 'white leaf' in Flemish. Brussels tells two stories: a farmer around 1830 who found pale shoots on chicory roots left in his cellar, and the documented work of François Bresiers, head gardener at the Brussels Botanical Garden, who forced chicory in dark cellars in the 1830s, with dates in the sources running from 1833 to 1850. It was on sale in Brussels markets by 1846. Its bitterness comes from sesquiterpene lactones, and light turns the heads green and harsher within hours, which is why it is sold wrapped and boxed.",
+    "is": "Witloof means 'white leaf' in Flemish. Brussels tells its origin several ways: a farmer around 1830 who found pale shoots on chicory roots he had stored, and Franciscus Bresiers, head gardener at the Brussels Botanical Garden, who forced chicory in dark cellars around 1835. Wikipedia dates its development to the 1850s. One account has it in Brussels markets by 1846; another puts commercial growing after the 1860s. Its bitterness comes from sesquiterpene lactones. Under display lights at 10 to 15 C the heads can turn green within a few hours, and warmth speeds greening as much as light, which is why it is sold boxed and kept cold.",
+    "why": "Origin dates as the sources give them; 'within hours' holds only under display lights at 10 to 15 C, and warmth matters as much as light (UC Davis, USDA via search; On Food and Cooking on greening and bitterness).",
+    "sources": [
+     "https://www.vrt.be/vrtnws/nl/2023/01/12/jouw-vraag-hoe-brussels-is-witloof/",
+     "https://www.brusselstimes.com/1894898/hidden-belgium-witlof",
+     "https://en.wikipedia.org/wiki/Belgian_endive",
+     "https://postharvest.ucdavis.edu/node/8021",
+     "https://app.ckbk.com/reference/food00011c06s001e004se001se002/chicories-and-endives-bitterness-under-control"
+    ]
+   },
+   {
+    "where": "components.Apple.what and background",
+    "was": "The 1896 recipe begins 'Peel two raw apples and cut them into small pieces, say about half an inch square,' and names no variety, so sweet or tart is the cook's call. Escoffier's Salade Waldorf asks for pippin apples. Cut apple browns because breaking the cells lets the enzyme polyphenol oxidase meet the fruit's phenolic compounds and oxygen. Extension guidance finds ascorbic acid more effective at stopping this than lemon juice or citric acid alone, though lemon juice remains the kitchen's usual answer.",
+    "is": "The 1896 recipe begins 'Peel two raw apples and cut them into small pieces, say about half an inch square,' and names no variety, so sweet or tart is the cook's call. Escoffier's Salade Waldorf asks for russet apples in the 1907 English edition and pippins in a later translation. Cut apple browns because cutting lets the enzyme polyphenol oxidase meet the fruit's phenolic compounds and oxygen. Extension guidance finds ascorbic acid more effective at stopping this than lemon juice or citric acid, though lemon juice remains the kitchen's usual answer.",
+    "why": "Escoffier's 1907 English text says russet apples, not pippins. Penn State does not name the enzyme; Scientific American does, and is kept for it.",
+    "sources": [
+     "https://archive.org/details/cookbookbyoscaro00tsch",
+     "https://archive.org/details/cu31924000610117",
+     "https://app.ckbk.com/recipe/esco04831c11s008ss003r067/salade-waldorf"
+    ]
+   },
+   {
+    "where": "components.Celery.background",
+    "was": "In the nineteenth century celery was a prestige vegetable, fussy to grow and hard to get, and Victorian tables showed it upright in glass, silver or ceramic celery vases as a centrepiece. In the United States, Kalamazoo, Michigan built a celery industry from the 1850s and 1860s and was called Celery City by 1880. Accounts differ on who started it: a Scottish market gardener who settled there in 1855, or a Dutch grower who arrived in 1866. A salad of raw celery in a New York hotel of the 1890s was a fashionable thing.",
+    "is": "In the nineteenth century celery was a luxury, hard to grow, and wealthier Victorian households showed it raw and upright in glass celery vases, often as a centrepiece. In the United States, Kalamazoo, Michigan built a celery industry and became known as Celery City, with immense fields by 1880. George Taylor, a Scottish market gardener who settled there in 1855, is reputed to have started commercial growing; Joseph Dunkley, an English grower, had fields north of the town by 1866, and Dutch immigrant families did much of the work. Mass production later made celery an everyday vegetable.",
+    "why": "The Henry Ford names George Taylor, Scottish, 1855, and Joseph Dunkley, English, by 1866; there was no 'Dutch grower who arrived in 1866' (Dutch families supplied the labour). It says immense fields by 1880, not the nickname by 1880. The closing line on fashion in 1890s hotels had no source and is struck.",
+    "sources": [
+     "https://www.thehenryford.org/collections/explore/articles/celery-in-western-michigan",
+     "https://en.wikipedia.org/wiki/Celery_vase"
+    ]
+   },
+   {
+    "where": "components.Walnuts.how and background",
+    "was": "Walnuts came into the Waldorf salad early. A Lima, Ohio newspaper recipe of April 1897 offers filberts, hickory nuts or English walnuts; Escoffier's Guide Culinaire of 1902 adds fresh peeled walnut halves in season; The Rector Cook Book of 1928 is credited with fixing them in American practice. The walnut's astringency comes from tannins in the papery skin around the kernel, the pellicle, which is unusually rich in phenolic compounds, and its oil turns rancid if the nuts are stored badly. That is why Escoffier's peeled fresh walnut tastes softer than a dried one.",
+    "is": "Walnuts came into the Waldorf salad early. A Lima, Ohio newspaper recipe of April 1897 offers filberts, hickory nuts or English walnuts; Escoffier's Guide Culinaire (first edition dated 1902 or 1903 by source, English edition 1907) adds peeled walnut halves; nuts were standard by The Rector Cook Book of 1928. The walnut's astringency comes from tannins and catechin in the papery skin around the kernel, the pellicle, and its oil turns rancid if the nuts are stored badly. Blanching removes most of the tannins, which is why a peeled walnut tastes less astringent.",
+    "why": "Escoffier's date as above, and his walnuts are soaked, not 'fresh, in season' in the 1907 text; the California Walnut Board says blanching removes most tannin, so 'less astringent' is what the source supports, not 'softer than a dried one'.",
+    "sources": [
+     "https://archive.org/details/cu31924000610117",
+     "https://en.wikipedia.org/wiki/Le_guide_culinaire",
+     "https://walnuts.org/news/to-understand-walnut-flavor-get-under-the-skin-california-walnuts/"
+    ]
+   },
+   {
+    "where": "components.Grapes.background",
+    "was": "The earliest dated mention found is a Muskegon, Michigan newspaper of 29 November 1900, in which local cooks' menus add Malaga grapes cut in half to the Waldorf salad. From there grapes became one of the common additions alongside walnuts, raisins and dates, and today's American Waldorf usually carries apple, celery, walnuts and grapes together, the same four words this menu prints. The Oscar original of 1896 had none of them beyond the apple and celery.",
+    "is": "The earliest dated mention found is a Muskegon, Michigan newspaper of 29 November 1900, in which a cook adds nut meats and Malaga grapes cut in half to the Waldorf salad. Grapes and raisins became common additions, and today's American Waldorf usually carries apple, celery, walnuts and grapes together, the same four words this menu prints. Of those four, the 1896 Oscar original had only the apple and the celery.",
+    "why": "The Big Apple names grapes and raisins as common additions, not dates; the 1900 item is one cook's recipe; last sentence made exact.",
+    "sources": [
+     "https://barrypopik.com/blog/waldorf_salad",
+     "https://archive.org/details/cookbookbyoscaro00tsch"
+    ]
+   },
+   {
+    "where": "terms.Mayonnaise.compare",
+    "was": "A boiled dressing, the 1894 alternative, is a cooked flour or egg custard with vinegar; the tell is that it has no raw emulsified oil.",
+    "is": "A boiled dressing, the 1894 alternative, is a cooked dressing of vinegar thickened with egg yolk and often flour; the tell is that it is cooked, where mayonnaise is a raw emulsion.",
+    "why": "The rule 'no raw emulsified oil' fails on the record's own 1897 cooked dressing, which carries olive oil; the true tell is cooked against raw.",
+    "sources": [
+     "https://barrypopik.com/blog/waldorf_salad"
+    ]
+   },
+   {
+    "where": "classicMethod[1]",
+    "was": "2. Toast the walnut halves in a moderate oven until fragrant, then cool fully. Goes wrong: over toasting turns the oil bitter, and warm nuts melt a mayonnaise.",
+    "is": "2. Toast the walnut halves in a moderate oven until fragrant, then cool fully. Escoffier instead used peeled walnuts soaked briefly in fresh water. Goes wrong: over toasting turns the oil bitter, and warm nuts thin a mayonnaise.",
+    "why": "Warm nuts thin or split a mayonnaise rather than melt it; Escoffier's soaked walnut is the classic alternative to toasting.",
+    "sources": [
+     "https://archive.org/details/cu31924000610117"
+    ]
+   },
+   {
+    "where": "classicMethod[7]",
+    "was": "8. Assemble to order: spoon the mixture into or onto the endive and finish with the walnuts so they stay crisp. Goes wrong: nuts folded in early soften and stain the dressing grey.",
+    "is": "8. Assemble to order: spoon the mixture into or onto the endive and finish with the walnuts so they stay crisp. Goes wrong: nuts folded in early soften, and their skins can tint the dressing.",
+    "why": "'Stain the dressing grey' had no source; softened to what walnut skin tannin can do.",
+    "sources": [
+     "https://walnuts.org/news/to-understand-walnut-flavor-get-under-the-skin-california-walnuts/"
+    ]
+   },
+   {
+    "where": "pairingLogic.classic[0]",
+    "was": "{\"style\": \"Loire Chenin Blanc, dry to off dry (Vouvray, Savennières style)\", \"why\": \"High acid cuts the creamy binding; apple and quince notes echo the fruit; a touch of sweetness in demi sec meets the grapes. Recommended in published sommelier pairing advice for a classic Waldorf.\", \"sources\": [\"https://aol.com/lifestyle/asked-8-sommeliers-pick-wines-143000558.html\", \"https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142\"]}",
+    "is": "{\"style\": \"Loire whites: off dry Cour-Cheverny (Romorantin) or dry Vouvray (Chenin Blanc)\", \"why\": \"High acid cuts the creamy binding and the orchard fruit echoes the apple. A sommelier quoted in a syndicated salad pairing piece names an off dry Cour-Cheverny with a classic Waldorf and a dry Vouvray as the fallback.\", \"sources\": [\"https://aol.com/lifestyle/asked-8-sommeliers-pick-wines-143000558.html\"]}",
+    "why": "The quoted sommelier names an off dry Cour-Cheverny (Romorantin, not Chenin) with a dry Vouvray as the fallback; Savennières is in no source; the Arkansas piece does not name Chenin.",
+    "sources": [
+     "https://aol.com/lifestyle/asked-8-sommeliers-pick-wines-143000558.html"
+    ]
+   },
+   {
+    "where": "pairingLogic.classic[1..3]",
+    "was": "[{\"style\": \"Riesling, Kabinett or off dry\", \"why\": \"A sweeter, fruit led salad calls for a wine with some residual sugar, and Riesling's acid keeps it fresh against the dressing.\", \"sources\": [\"https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142\"]}, {\"style\": \"Crisp, unoaked high acid whites (Sauvignon Blanc, unoaked Chardonnay)\", \"why\": \"Published advice names any high acid, light bodied white for a Waldorf style salad; acid matches the apple and refreshes after the dressing.\", \"sources\": [\"https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142\"]}, {\"style\": \"Traditional method sparkling wine, brut (reasoning, not from the literature)\", \"why\": \"Acid and bubbles scrub a creamy binding and suit a first course; choose one with some fruit so the grapes do not make it taste lean.\", \"sources\": []}]",
+    "is": "[{\"style\": \"Riesling, Kabinett or off dry\", \"why\": \"Published advice says a dressing with a touch of sweetness wants a wine with a touch of residual sugar, naming Riesling and Gewürztraminer; Riesling's acid keeps it fresh against the dressing.\", \"sources\": [\"https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142\"]}, {\"style\": \"Crisp, high acid, light bodied whites (Sauvignon Blanc, Chardonnay, Pinot Grigio)\", \"why\": \"Published advice names any high acid, light bodied wine for this kind of salad; acid matches the apple and refreshes after the dressing. Choosing an unoaked Chardonnay is reasoning, from the oak rule below.\", \"sources\": [\"https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142\"]}, {\"style\": \"Traditional method sparkling wine, brut\", \"why\": \"Sparkling wine is in the same published list of high acid wines; acid and bubbles scrub a creamy binding and suit a first course. Choose one with some fruit so the grapes do not make it taste lean.\", \"sources\": [\"https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142\"]}]",
+    "why": "The Arkansas piece names Riesling and Gewürztraminer for residual sugar and lists Riesling, sparkling, Chardonnay, Sauvignon Blanc and Pinot Grigio as high acid choices; 'unoaked' is reasoning and now says so; sparkling is in the literature after all.",
+    "sources": [
+     "https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142"
+    ]
+   },
+   {
+    "where": "guestQuestions: Is it a Christmas dish?",
+    "was": "Not by tradition; it is more often a Thanksgiving salad in American homes. On a Christmas Eve menu it is a light, crisp start of winter produce before richer courses like the cassoulet or the Wellington.",
+    "is": "Not by any old tradition. American cooks often serve it at Thanksgiving, and its apples and walnuts are autumn harvests. On a Christmas Eve menu it is a light, crisp start before richer courses like the cassoulet or the Wellington.",
+    "why": "'More often a Thanksgiving salad' was unsourced as a measure; 'winter produce' was loose for grapes. Now limited to what the sources support.",
+    "sources": [
+     "https://www.williams-sonoma.com/recipe/waldorf-salad.html",
+     "https://reluctantgourmet.com/waldorf-salad-recipe/",
+     "https://coquinaria.nl/en/waldorf-salad"
+    ]
+   },
+   {
+    "where": "guestQuestions: Why walnuts?",
+    "was": "Walnuts are the classic nut, in print with this salad from 1897 and in Escoffier's version from 1902. They bring a second crunch and a gentle dryness from their skins.",
+    "is": "Walnuts are the classic nut, in print with this salad from 1897 and in Escoffier's version by the 1900s. They bring a second crunch and a gentle dryness from their skins.",
+    "why": "Escoffier's 1902 is disputed (1903); 'by the 1900s' holds for either.",
+    "sources": [
+     "https://coquinaria.nl/en/waldorf-salad",
+     "https://en.wikipedia.org/wiki/Le_guide_culinaire",
+     "https://archive.org/details/cu31924000610117"
+    ]
+   },
+   {
+    "where": "guestQuestions: What should I drink?",
+    "was": "I like a white with good acid and a little fruit, like a Loire Chenin Blanc or an off dry Riesling. The acid handles the dressing and the fruit keeps up with the apple and grapes.",
+    "is": "I like a white with good acid and a little fruit, like a Loire Chenin Blanc from Vouvray or an off dry Riesling. The acid handles the dressing and the fruit keeps up with the apple and grapes.",
+    "why": "Tied to the Vouvray the source names.",
+    "sources": [
+     "https://aol.com/lifestyle/asked-8-sommeliers-pick-wines-143000558.html",
+     "https://www.pressreader.com/usa/arkansas-democrat-gazette/20200729/282849373312142"
+    ]
+   },
+   {
+    "where": "tableside.s10",
+    "was": "For your Christmas Eve, the Endive Waldorf Salad: pale endive grown in the dark, with crisp apple, celery, walnuts and sweet grapes.",
+    "is": "For Christmas Eve, the Endive Waldorf Salad: the old Waldorf pairing of apple and celery, with walnuts, grapes and crisp, gently bitter endive.",
+    "why": "'Pale endive grown in the dark' tells the guest which endive the kitchen uses, which the printed line does not say.",
+    "sources": [
+     "https://www.dictionary.com/browse/endive"
+    ]
+   },
+   {
+    "where": "tableside.s20",
+    "was": "Since you are starting Christmas Eve light, try the Endive Waldorf Salad. The endive is grown in the dark, so it stays pale and crisp. It is crunchy and fresh, with sweet apple, juicy grapes and walnuts.",
+    "is": "If you would like to start light, try the Endive Waldorf Salad. The Waldorf began at a New York hotel in the 1890s as apple and celery. Here it has walnuts and grapes, and endive adds a gentle bitter edge.",
+    "why": "Same fault: 'grown in the dark, so it stays pale' assumes Belgian endive. Replaced with history the sources support and a bitterness true of either endive.",
+    "sources": [
+     "https://archive.org/details/cookbookbyoscaro00tsch",
+     "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/",
+     "https://www.dictionary.com/browse/endive"
+    ]
+   },
+   {
+    "where": "tableside.s45",
+    "was": "Since you are starting your Christmas Eve with something light, I would point you to the Endive Waldorf Salad. The Waldorf began at a New York hotel in the 1890s. Belgian endive is grown from chicory roots in the dark, which is why the leaves are so pale. That keeps them crisp, with just a little bitterness. The salad is cool, light and crunchy all the way through. You taste sweet apple, juicy grapes and nutty walnuts, with celery for snap. It is a fresh start of winter produce before the richer courses that come later tonight.",
+    "is": "If you would like to begin Christmas Eve with something light, I would point you to the Endive Waldorf Salad. The salad is named for the Waldorf Hotel in New York and dates from the 1890s. Its first printed recipe, in 1896, was just apple, celery and mayonnaise. Cooks soon added walnuts, and grapes were in print by 1900. Tonight the menu lists apple, celery, walnuts and grapes, with endive. Endive belongs to the chicory family, so it brings a gentle bitterness against the sweet fruit. The walnuts add richness and a second crunch. I can ask the kitchen how it is dressed tonight.",
+    "why": "Same assumption about the endive, plus 'cool, light and crunchy all the way through', a claim about the kitchen's plate. Rewritten from the printed words and checked history; offers to ask about the dressing.",
+    "sources": [
+     "https://archive.org/details/cookbookbyoscaro00tsch",
+     "https://barrypopik.com/blog/waldorf_salad",
+     "https://www.smithsonianmag.com/history/what-made-oscar-tschirky-king-gilded-age-new-york-180968885/",
+     "https://en.wikipedia.org/wiki/Belgian_endive",
+     "https://www.dictionary.com/browse/endive"
+    ]
+   }
+  ],
+  "struck": [
+   {
+    "where": "history[6]",
+    "claim": "Later variations add ... yogurt dressings or citrus zest.",
+    "why": "In neither cited source (Wikipedia names chicken, turkey and dried fruit)."
+   },
+   {
+    "where": "components.Celery.background",
+    "claim": "A salad of raw celery in a New York hotel of the 1890s was a fashionable thing.",
+    "why": "No source says it; the celery vase article has celery's vogue declining by 1900 as mass production cheapened it."
+   },
+   {
+    "where": "components.Grapes.background",
+    "claim": "Dates as one of the common additions.",
+    "why": "The Big Apple names grapes and raisins; no source for dates."
+   },
+   {
+    "where": "pairingLogic.classic[0]",
+    "claim": "Savennières style.",
+    "why": "No pairing source names it."
+   },
+   {
+    "where": "tableside.s10, s20, s45",
+    "claim": "The endive on this plate is pale and grown in the dark; the salad is cool, light and crunchy all the way through.",
+    "why": "Claims about how Brennan's makes the dish beyond the printed words; the record itself says which endive is a lineup question."
+   },
+   {
+    "where": "history[8].sources",
+    "claim": "Frontiers in Plant Science paper cited for the Christmas and Thanksgiving claim.",
+    "why": "A witloof plant science paper says nothing about holiday tables."
+   }
+  ],
+  "doubts": [
+   "The creation date: 1893 (Coquinaria) against the 13 March 1896 charity ball (Wikipedia, The Star). The hotel's St. Mary's Hospital benefit is documented in March 1893 and the name is in print in October 1894, so the 1896 date may confuse two events; no primary account of the salad's first service was found.",
+   "The 1894 Hartford, 1897 Lima and 1900 Muskegon newspaper citations rest on The Big Apple's compilation, which quotes the papers; the scans were not read.",
+   "Escoffier's first edition: Coquinaria says 1902 and places the salad in it; Wikipedia and Britannica date the first edition 1903. The salad is certainly in the 1907 English edition. Russet (1907) and pippin (later translation) are two renderings; the French original was not read.",
+   "Belgian endive's origin: the 1830 farmer legend against the Bresiers account, with dates from 1830 to the 1850s and first sale given as 1846 or after the 1860s.",
+   "No historical tie of the Waldorf salad to Christmas or the Réveillon was found; popular writing places it at Thanksgiving and in the Christmas season, and the December case is seasonal only.",
+   "Which plant the menu's 'endive' means is not printed; Belgian endive and curly endive are both possible and must be confirmed at lineup. The tableside lines now say only what fits either.",
+   "Pairing sources are popular press, not a standard reference, and three pairing pages could only be read through search excerpts. The Arkansas piece also allows a light bodied red, which the fails list does not rule out."
+  ]
+ }
+}

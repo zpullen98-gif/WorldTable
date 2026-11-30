@@ -186,6 +186,192 @@
    },
    "reason": "DRAFT for the fact checker. A guest who asks for the crab starter may mean either; one is served on one night, the other on the dinner menu.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, second line); the Louisiana Crab Claws card"
+  },
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Endive Waldorf Salad",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Apple, Celery, Walnuts, Grapes",
+    "parts": {
+     "main": "endive with apple and celery, the two ingredients of the first Waldorf salad",
+     "technique": "a composed salad; the page prints no dressing or method, so learn at lineup which endive it is and how it is dressed",
+     "sauce": "",
+     "sides": "walnuts and grapes",
+     "taste": "crisp apple and celery, sweet grapes and rich walnuts against the gentle bitterness of endive"
+    },
+    "lines": {
+     "s10": "If you’d like something light, I’d start with the Endive Waldorf Salad: crisp apple and celery, walnuts, grapes and gently bitter endive.",
+     "s20": "For a light start to a big holiday dinner, I’d have the Endive Waldorf Salad. Picture the old New York hotel salad of apple and celery, with walnuts and grapes. It’s crisp and juicy, and the endive adds a gentle bitter edge.",
+     "s45": "If you’d like to begin Christmas Eve with something light, I’d point you to the Endive Waldorf Salad. Picture the salad the Waldorf Hotel in New York made famous in the 1890s: apple and celery, with the walnuts and grapes cooks soon added. It’s crisp and juicy, with a second crunch from the walnuts, and the endive, from the chicory family, brings a gentle bitterness against the sweet fruit. Apples and walnuts are fall harvests, and it’s a light, crisp start before a rich holiday dinner."
+    },
+    "say": "Endive Waldorf Salad: EN-dyve WALL-dorf SAL-ud. Endive in French: ahn-DEEV.",
+    "guest": "A light, crisp start for Christmas Eve: the New York hotel salad of the 1890s, with endive, a gently bitter leaf of the chicory family, against sweet fruit and a crunch of nuts.",
+    "why": "The light, crisp salad among the Christmas Eve appetizers: a Waldorf with endive. Offer it to a guest saving room for a rich main course.",
+    "origin": "The Waldorf salad is credited to Oscar Tschirky, maître d’hôtel of the Waldorf Hotel in New York, which opened in 1893; his cook book of 1896 printed it as apple, celery and mayonnaise. Cooks added walnuts by 1897 and grapes by 1900. This plate adds endive to apple, celery, walnuts and grapes; its dressing is not printed.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists endive, apple, celery, walnuts and grapes for this one and no dressing; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "A Waldorf salad began at the Waldorf Hotel in New York in the 1890s. It is credited to Oscar Tschirky, the hotel’s maître d’hôtel, who ran the front of the house and never cooked; his cook book of 1896 printed it as diced raw apple and celery dressed with a good mayonnaise, nothing more. When it was first served is disputed, 1893 or 1896, and the name was already in a Hartford paper in 1894. Cooks soon added walnuts, by 1897, and grapes, by 1900, the same four this menu prints.\n\nEndive belongs to the chicory family and brings a clean, gentle bitterness against the sweet fruit. Belgian endive, or witloof, is the pale, tight head forced from chicory roots in the dark; plain endive can also mean the curly kind. The page does not say which, nor how the salad is dressed: learn both at lineup."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who wants a light, crisp start on Christmas Eve, or who is saving room for a rich main course like the Cassoulet. Give the picture first: the old New York hotel salad of apple and celery, with walnuts and grapes. Say: “If you’d like something light first, I’d have the Endive Waldorf Salad: crisp apple, celery, walnuts, grapes and gently bitter endive.” Then offer the C.H. Berres Riesling by the glass: its touch of sweetness keeps up with the fruit, and its acidity stays fresh against the bitter leaf."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: Was it invented by a chef?\n\nAnswer: It is credited to Oscar Tschirky, the Waldorf’s maître d’hôtel, who was not a cook. His 1896 cook book printed it as apple, celery and mayonnaise; walnuts and grapes came a few years later.\n\nAsked: What is endive, and is it bitter?\n\nAnswer: A crisp leaf of the chicory family, with a gentle bitterness that balances the sweet apple and grapes. Which endive the kitchen uses is a question for lineup.\n\nAsked: Is the dressing mayonnaise?\n\nAnswer: The original was. Ours is not printed on the menu, so check at lineup before you say how it is dressed."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints apple, celery, walnuts and grapes with the endive and no dressing, so do not call it a mayonnaise salad, say which endive it is or how the walnuts are prepared until the kitchen tells you. Escoffier’s Waldorf used celery root; this menu prints celery. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about the Waldorf, endive, walnuts and grapes rests on the research file named in the source; which endive and the dressing are asked of the kitchen. No source ties the salad to Christmas, so its case for the night is seasonal: fall apples and walnuts, and a light start before a rich dinner.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fourth line); research/menu-2026-11-29-endive-waldorf-salad.json"
+  },
+  {
+   "target": "dish:Endive Waldorf Salad",
+   "field": "pairing",
+   "value": {
+    "wine": "C.H. Berres ‘Old Vines’ Riesling 2022",
+    "why": "A touch of sweetness keeps up with the apple and grapes, and bright acidity cuts any creamy dressing and stays fresh against the bitter endive.",
+    "sayIt": "With this salad I’d pour the Berres Riesling from the Mosel: lightly sweet like the apple and grapes, with bright, crisp acidity.",
+    "whyThisWine": "Apple and grapes make a bone dry wine taste thin and sour, so the wine should carry at least as much fruit as the salad, and published advice names Riesling with a touch of sweetness for a dressing that has some. The Berres is a light, off dry Mosel Riesling with bright acidity and ripe stone fruit, and no oak or tannin to stack on the bitterness of the endive.",
+    "palate": "The fruit sugar of the apple and grapes meets the Riesling’s touch of sweetness, so neither tastes sour. Its acidity lifts any creamy dressing, its stone fruit sits beside the apple, and with no tannin or oak, the endive and the walnut skins stay gently bitter rather than harsh.",
+    "principles": [
+     "sweet",
+     "acid",
+     "bridge"
+    ],
+    "second": "Argyle Brut Willamette Valley 2022",
+    "secondWhy": "For a guest who wants bubbles: a dry Oregon sparkling wine whose acid and bubbles scrub a creamy dressing and suit a first course.",
+    "stepUp": "",
+    "serve": "Pour when the appetizer order goes in, so it is waiting when the salad lands.",
+    "avoid": "Avoid tannic reds and heavily oaked whites: the bitterness of the endive and the tannin of the walnut skins stack on tannin and oak and turn harsh. Avoid very dry, lean whites too, because the sweet fruit makes them taste sour.",
+    "zeroProof": "Personality",
+    "zeroProofWhy": "fizzy and tart, with cherry and a little brown sugar, it keeps up with the sweet fruit and lifts the crunch of the salad."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. An off dry Riesling for the sweet fruit and the bitter leaf, a dry sparkling wine second, as the research’s classic styles name them.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (C.H. Berres ‘Old Vines’ Riesling 2022, $14 glass; Argyle Brut Willamette Valley 2022, $15.00; Personality, $16.00); research/menu-2026-11-29-endive-waldorf-salad.json (pairingLogic)"
+  },
+  {
+   "target": "dish:Endive Waldorf Salad",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2024",
+     "why": "Dry Vouvray, Loire Chenin Blanc, is the fallback a sommelier names for a classic Waldorf: high acid, with orchard fruit that echoes the apple.",
+     "sayIt": "For the table, I’d open the Huet Le Haut-Lieu: dry Chenin Blanc from Vouvray, textured and bright, with apple to match the salad."
+    },
+    "classic": {
+     "wine": "J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Kabinett 2020",
+     "why": "A lightly sweet Mosel Kabinett: its sweetness meets the apple and grapes, and its racy acidity keeps the salad fresh against the bitter leaf.",
+     "sayIt": "I’d love the Prüm Kabinett with this: a delicate, lightly sweet Mosel Riesling that keeps up with the apple and grapes."
+    },
+    "splurge": {
+     "wine": "Egon Müller ‘Scharzhofberger’ Riesling Kabinett 2020",
+     "why": "A lightly sweet Saar Kabinett, light and pure, with the fruit and acid the sweet apple and the bitter endive both want.",
+     "sayIt": "To celebrate, I’d pour the Egon Müller Scharzhofberger: light, pure Riesling, lightly sweet, with all the bright acidity this salad loves."
+    },
+    "half": {
+     "wine": "Domaine Huet ‘Le Mont’ Vouvray Demi-Sec 2023 (375 ml)",
+     "why": "Gently sweet Chenin Blanc in a half bottle, apple and honey: the off dry Loire style named for a classic Waldorf.",
+     "sayIt": "For two of you, I’d open a half bottle of Huet Le Mont: gently sweet Vouvray, apple and honey, just right with this salad."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the same reasons as the glass: Loire Chenin Blanc dry and off dry, and two lightly sweet Kabinetts.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Huet Le Haut-Lieu Vouvray Sec 2024, $90; Prüm Wehlener Sonnenuhr Kabinett 2020, $135; Egon Müller Scharzhofberger Kabinett 2020, $395; Huet Le Mont Vouvray Demi-Sec 2023 375 ml, $60)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How is the Endive Waldorf Salad built on Christmas Eve: which endive (Belgian, red or curly), served as whole leaves, as cups or sliced through, what dressing (mayonnaise, a lighter creamy dressing or a vinaigrette), which apple and is it peeled, are the walnuts raw, toasted or candied, and which grapes? The page prints only Apple, Celery, Walnuts, Grapes.",
+    "askWhom": "chef",
+    "items": [
+     "Endive Waldorf Salad"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "DRAFT for the fact checker. The page prints the line and no method, portion or source; the technique part says so, and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fourth line); research/menu-2026-11-29-endive-waldorf-salad.json (lineupAsks)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Endive Waldorf Salad (the C.H. Berres Riesling by the glass, with the Argyle Brut second and Personality without alcohol) and the bottles (Huet Le Haut-Lieu Vouvray Sec, Prüm Wehlener Sonnenuhr Kabinett, Egon Müller Scharzhofberger Kabinett, the Huet Le Mont Demi-Sec half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Endive Waldorf Salad"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "DRAFT for the fact checker. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Waldorf salad",
+    "say": "WALL-dorf SAL-ud",
+    "toGuest": "A Waldorf salad started at the Waldorf Hotel in New York in the 1890s as apples, celery and mayonnaise; walnuts and grapes came a few years later. Ours on Christmas Eve adds endive.",
+    "items": [
+     "Endive Waldorf Salad"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve Menu prints the name and no term said where it comes from.",
+   "source": "research/menu-2026-11-29-endive-waldorf-salad.json (terms, history)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Endive",
+    "say": "EN-dyve (French: ahn-DEEV)",
+    "toGuest": "Endive is a crisp, gently bitter leaf of the chicory family. Belgian endive is the pale, tight head grown in the dark; I can check which one our kitchen uses tonight.",
+    "items": [
+     "Endive Waldorf Salad"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The leaf the menu prints in the dish’s name; plain endive can mean Belgian or curly, so the term says both.",
+   "source": "research/menu-2026-11-29-endive-waldorf-salad.json (components, terms)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who wants a light start before the Wellington",
+    "guest": "We’re having the Wellington. What’s a lighter way to start?",
+    "you": "I’d have the Endive Waldorf Salad: apple, celery, walnuts and grapes with crisp, gently bitter endive. It’s light and fresh, so you’ll still have room for the Wellington.",
+    "principle": "Read the whole meal: a light first course leaves room for a rich main.",
+    "items": [
+     "Endive Waldorf Salad"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The guest the dish suits on the night: one planning a rich main course who still wants a first course.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fourth line); research/menu-2026-11-29-endive-waldorf-salad.json (guestQuestions)"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Endive Waldorf Salad",
+    "b": "Creole Caesar",
+    "difference": "Both are salads. The Endive Waldorf Salad is a Christmas Eve appetizer: apple, celery, walnuts and grapes with endive. The Creole Caesar is on the everyday menu: gem lettuce with a smoked oyster dressing, Grana Padano cheese and Leidenheimer crisps.",
+    "ask": "Would you like the apple and walnut salad from the Christmas Eve menu, or our Creole Caesar?"
+   },
+   "reason": "DRAFT for the fact checker. A guest who asks for the salad may mean either; one is served on one night, the other every day.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fourth line); the Creole Caesar card"
   }
  ]
 }

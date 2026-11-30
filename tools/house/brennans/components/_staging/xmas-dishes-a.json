@@ -72,6 +72,79 @@
    "sources": [
     "research/menu-2026-11-29-crab-avocado-salad.json (history, components)"
    ]
+  },
+  {
+   "key": "waldorf-salad-of-1896",
+   "kind": "story",
+   "name": "The Waldorf salad, from the hotel’s front of house",
+   "say": "WALL-dorf",
+   "explain": "The Waldorf Hotel in New York opened on 13 March 1893, and its maître d’hôtel, Oscar Tschirky, is credited with the salad. He ran the front of the house and never cooked. When it was first served is disputed: some say 1893, others a charity ball of 1896. A Hartford paper already called celery and sour apple a Waldorf salad in October 1894.\n\nTschirky’s cook book of 1896 printed the recipe: two raw apples and celery, cut in half inch pieces, with a good mayonnaise, and no nuts or grapes. A Lima, Ohio, paper offered walnuts among other nuts in 1897, and a Muskegon, Michigan, paper added grapes in 1900. Escoffier’s version used celery root and peeled walnuts.\n\nOn our Christmas Eve Menu the Endive Waldorf Salad prints all four with endive. Its dressing is for lineup.",
+   "card": {
+    "front": "Who is credited with the Waldorf salad, and what was in it first?",
+    "back": "Oscar Tschirky, the Waldorf Hotel’s maître d’hôtel; his 1896 cook book printed raw apple and celery with mayonnaise, with no nuts or grapes."
+   },
+   "items": [
+    "Endive Waldorf Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-endive-waldorf-salad.json (history, components)",
+    "pages/brennansneworleans-christmas-eve-menu-2026-11-29.txt"
+   ]
+  },
+  {
+   "key": "endive-which-leaf",
+   "kind": "ingredient",
+   "name": "Endive, Belgian or curly",
+   "say": "EN-dyve",
+   "explain": "Endive is a crisp, faintly bitter leaf of the chicory family, and in American usage the word covers two plants. Belgian endive, or witloof, Flemish for white leaf, is the tight, pale, bullet shaped head forced from chicory roots in darkness. Curly endive, sold as frisée, is an open, frizzy head.\n\nBrussels tells the Belgian endive’s origin several ways: a farmer around 1830 who found pale shoots on stored chicory roots, or Franciscus Bresiers, head gardener at the Brussels Botanical Garden, who forced chicory in dark cellars around 1835. Its bitterness comes from compounds called sesquiterpene lactones, and under display lights the heads can turn green within hours, which is why it is sold boxed and kept cold.\n\nThe page prints only endive, so which leaf the kitchen uses is for lineup.",
+   "card": {
+    "front": "What two leaves can endive mean on an American menu?",
+    "back": "Belgian endive (witloof), the pale, tight head forced from chicory roots in the dark, or curly endive, the open, frizzy head sold as frisée."
+   },
+   "items": [
+    "Endive Waldorf Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-endive-waldorf-salad.json (history, components, terms)"
+   ]
+  },
+  {
+   "key": "walnuts-in-the-waldorf",
+   "kind": "ingredient",
+   "name": "Walnuts, the Waldorf’s later crunch",
+   "say": "WALL-nuts",
+   "explain": "The walnut of the Waldorf is the English or Persian walnut, Juglans regia. It was not in the 1896 recipe: a Lima, Ohio, newspaper recipe of April 1897 offered filberts, hickory nuts or English walnuts, Escoffier’s Guide added peeled walnut halves, and nuts were standard by The Rector Cook Book of 1928.\n\nA walnut’s slight dryness comes from tannins in the papery skin around the kernel, the pellicle. Blanching removes most of them, which is why a peeled walnut tastes less astringent, and the oil in the kernel turns rancid if the nuts are stored badly.\n\nOn the Endive Waldorf Salad the walnuts give a second crunch beside the apple and celery, and a little richness against the fruit. Whether they are raw, toasted or candied is for lineup.",
+   "card": {
+    "front": "Where does a walnut’s dryness come from?",
+    "back": "Tannins in the papery skin around the kernel, the pellicle; blanching removes most of them, so a peeled walnut tastes less astringent."
+   },
+   "items": [
+    "Endive Waldorf Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-endive-waldorf-salad.json (history, components, terms)"
+   ]
+  },
+  {
+   "key": "apple-and-browning",
+   "kind": "ingredient",
+   "name": "Apple, and why cut apple browns",
+   "say": "",
+   "explain": "The apple is the first of the Waldorf salad’s two original ingredients. The 1896 recipe begins with two raw apples, peeled and cut about half an inch square, and names no variety, so sweet or tart is the cook’s call; Escoffier’s 1907 English edition asks for russets, a later translation for pippins.\n\nCut apple browns because cutting lets an enzyme, polyphenol oxidase, meet the fruit’s phenolic compounds and the air. Acid and cold slow it, and lemon water is the kitchen’s usual answer, though extension guidance finds ascorbic acid works better than lemon juice.\n\nOn the Endive Waldorf Salad the apple brings sweetness and crunch, and its sugar is why the wine wants some fruit of its own. Which apple it is, and whether it is peeled, are for lineup.",
+   "card": {
+    "front": "Why does a cut apple turn brown, and what slows it?",
+    "back": "Cutting lets the enzyme polyphenol oxidase meet the fruit’s phenolic compounds and the air, and the flesh browns; acid and cold both slow it down."
+   },
+   "items": [
+    "Endive Waldorf Salad"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-endive-waldorf-salad.json (history, components, terms)"
+   ]
   }
  ],
  "compare": [
@@ -84,6 +157,18 @@
      "label": "Mayonnaise by hand",
      "same": "Both are cold sauces of egg yolk with oil whisked in slowly, sharpened with acid; add the oil too fast at the start and either one breaks.",
      "different": "Gribiche starts from hard-cooked yolks, not raw, and is finished with chopped pickles, capers, herbs and strips of egg white; ours comes with crab, avocado, frisée and fingerling potato chips."
+    }
+   ]
+  },
+  {
+   "item": "Endive Waldorf Salad",
+   "entries": [
+    {
+     "app": "classic",
+     "ref": "",
+     "label": "The Waldorf salad of 1896",
+     "same": "Diced raw apple and celery, the two ingredients of the first printed Waldorf salad.",
+     "different": "The 1896 recipe had only apple, celery and mayonnaise; ours adds walnuts, grapes and endive, and its dressing is not printed."
     }
    ]
   }
