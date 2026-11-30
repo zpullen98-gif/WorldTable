@@ -11,6 +11,10 @@
    that give one entry sources do not, as the union of both is taken. The merged file is held to the whole file's rules before anything is written, so the
    run is all or none. It prints what it did, entry by entry.
 
+   Only the files directly in the staging folder are read. A chunk that has been merged moves to
+   staging/merged/ (Thanksgiving's t1 to t12 went there on 30 November 2026), so a later edition's
+   chunk may deepen an entry an earlier chunk deepened without the two being read as rivals.
+
    Runs from any directory. Exits 1 naming the chunk, the entry and the rule on failure.
    No dash of any spelling in this file. */
 

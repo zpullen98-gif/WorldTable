@@ -1,0 +1,1150 @@
+{
+  "comment": "The Christmas Eve 2026 plan and record of the Fieldbook lane, from the spec's roster of 125 terms (SPEC section 6), trimmed. Nothing reads this file at build time. Dish ids are null where the dish is minted with the edition. Every fact comes from the checked research files of 29 November 2026 or the restaurant's own Christmas Eve page.",
+  "terms": [
+    {
+      "term": "Sauce Gribiche",
+      "status": "new",
+      "id": "sauces-saucegribiche",
+      "category": "sauces",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Crab and Avocado Salad"
+        }
+      ],
+      "why": "Met at the sauce gribiche of the Crab and Avocado Salad."
+    },
+    {
+      "term": "Fingerling Potato",
+      "status": "new",
+      "id": "vegetables-fingerlingpotato",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Crab and Avocado Salad"
+        }
+      ],
+      "why": "Met at the fingerling potato chips of the Crab and Avocado Salad."
+    },
+    {
+      "term": "Saratoga Chips",
+      "status": "new",
+      "id": "vegetables-saratogachips",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Crab and Avocado Salad"
+        }
+      ],
+      "why": "Met at the fingerling potato chips of the Crab and Avocado Salad."
+    },
+    {
+      "term": "Avocado",
+      "status": "new",
+      "id": "vegetables-avocado",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Crab and Avocado Salad"
+        }
+      ],
+      "why": "Met at Crab and Avocado Salad."
+    },
+    {
+      "term": "Lump Crabmeat",
+      "status": "new",
+      "id": "fish-lumpcrabmeat",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Crab and Avocado Salad"
+        },
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        }
+      ],
+      "why": "Met at the crab of the Crab and Avocado Salad and of the Seven Fishes."
+    },
+    {
+      "term": "Waldorf Salad",
+      "status": "new",
+      "id": "vegetables-waldorfsalad",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Endive Waldorf Salad"
+        }
+      ],
+      "why": "Met at Endive Waldorf Salad."
+    },
+    {
+      "term": "Walnut",
+      "status": "new",
+      "id": "vegetables-walnut",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Endive Waldorf Salad"
+        }
+      ],
+      "why": "Met at the walnuts of the Endive Waldorf Salad."
+    },
+    {
+      "term": "Celery",
+      "status": "new",
+      "id": "vegetables-celery",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Endive Waldorf Salad"
+        }
+      ],
+      "why": "Met at the celery of the Endive Waldorf Salad."
+    },
+    {
+      "term": "Risotto",
+      "status": "new",
+      "id": "grains-risotto",
+      "category": "grains",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Sunchoke Risotto"
+        }
+      ],
+      "why": "Met at Sunchoke Risotto."
+    },
+    {
+      "term": "Persillade",
+      "status": "new",
+      "id": "sauces-persillade",
+      "category": "sauces",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Sunchoke Risotto"
+        }
+      ],
+      "why": "Met at the persillade of the Sunchoke Risotto."
+    },
+    {
+      "term": "Frisee",
+      "status": "deepen",
+      "id": "vegetables-frisee",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Crab and Avocado Salad"
+        }
+      ],
+      "why": "Met at the frisée of the Crab and Avocado Salad."
+    },
+    {
+      "term": "Endive",
+      "status": "deepen",
+      "id": "vegetables-endive",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Endive Waldorf Salad"
+        }
+      ],
+      "why": "Met at Endive Waldorf Salad."
+    },
+    {
+      "term": "Sunchoke",
+      "status": "deepen",
+      "id": "vegetables-sunchokes",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Sunchoke Risotto"
+        }
+      ],
+      "why": "Met at Sunchoke Risotto."
+    },
+    {
+      "term": "King Trumpet",
+      "status": "deepen",
+      "id": "mushrooms-kingtrumpet",
+      "category": "mushrooms",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Sunchoke Risotto"
+        }
+      ],
+      "why": "Met at the roasted king trumpet mushrooms of the Sunchoke Risotto."
+    },
+    {
+      "term": "Roasted",
+      "status": "deepen",
+      "id": "methods-roasted",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Sunchoke Risotto"
+        },
+        {
+          "id": null,
+          "name": "Cassoulet"
+        },
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at the roasted king trumpet mushrooms of the Sunchoke Risotto, the roasted duck breast of the Cassoulet and the roasted Brussels sprouts of the Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Blue Crab",
+      "status": "deepen",
+      "id": "fish-bluecrab",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Crab and Avocado Salad"
+        },
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        }
+      ],
+      "why": "Met at Crab and Avocado Salad, and the crab of the Seven Fishes."
+    },
+    {
+      "term": "Cassoulet",
+      "status": "new",
+      "id": "meats-cassoulet",
+      "category": "meats",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Cassoulet"
+        }
+      ],
+      "why": "Met at Cassoulet."
+    },
+    {
+      "term": "Lingot Bean",
+      "status": "new",
+      "id": "vegetables-lingotbean",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Cassoulet"
+        }
+      ],
+      "why": "Met at the white beans of the Cassoulet."
+    },
+    {
+      "term": "Magret",
+      "status": "new",
+      "id": "meats-magret",
+      "category": "meats",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Cassoulet"
+        }
+      ],
+      "why": "Met at the roasted duck breast of the Cassoulet."
+    },
+    {
+      "term": "Pomegranate",
+      "status": "new",
+      "id": "vegetables-pomegranate",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Turnip",
+      "status": "new",
+      "id": "vegetables-turnip",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at the brown butter turnip purée of the Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Marcona Almond",
+      "status": "new",
+      "id": "vegetables-marconaalmond",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at the Marcona almonds of the Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Maillard Reaction",
+      "status": "new",
+      "id": "methods-maillardreaction",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Sunchoke Risotto"
+        },
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at the roasted Brussels sprouts of the Pomegranate Braised Short Ribs and the roasted king trumpet mushrooms of the Sunchoke Risotto."
+    },
+    {
+      "term": "Beurre Blanc",
+      "status": "new",
+      "id": "sauces-beurreblanc",
+      "category": "sauces",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Butter Poached Halibut"
+        }
+      ],
+      "why": "Met at the citrus beurre blanc of the Butter Poached Halibut."
+    },
+    {
+      "term": "Butter Poaching",
+      "status": "new",
+      "id": "methods-butterpoaching",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Butter Poached Halibut"
+        }
+      ],
+      "why": "Met at Butter Poached Halibut."
+    },
+    {
+      "term": "Confit",
+      "status": "deepen",
+      "id": "methods-confit",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Cassoulet"
+        }
+      ],
+      "why": "Met at the confit duck leg of the Cassoulet."
+    },
+    {
+      "term": "Andouille",
+      "status": "deepen",
+      "id": "cured-andouille",
+      "category": "cured",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Cassoulet"
+        }
+      ],
+      "why": "Met at the andouille of the Cassoulet."
+    },
+    {
+      "term": "Braised",
+      "status": "deepen",
+      "id": "methods-braised",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Short Rib",
+      "status": "deepen",
+      "id": "cuts-shortrib",
+      "category": "cuts",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Brown Butter",
+      "status": "deepen",
+      "id": "sauces-brownbutter",
+      "category": "sauces",
+      "dishes": [
+        {
+          "id": "d-ecy8tdsb",
+          "name": "Turtle Soup"
+        },
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at the brown butter spinach of the Turtle Soup and the brown butter turnip purée of the Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Puréed",
+      "status": "deepen",
+      "id": "methods-pureed",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at the brown butter turnip purée of the Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Brussels Sprouts",
+      "status": "deepen",
+      "id": "vegetables-brusselssprouts",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pomegranate Braised Short Ribs"
+        }
+      ],
+      "why": "Met at the roasted Brussels sprouts of the Pomegranate Braised Short Ribs."
+    },
+    {
+      "term": "Halibut",
+      "status": "deepen",
+      "id": "fish-halibut",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Butter Poached Halibut"
+        }
+      ],
+      "why": "Met at Butter Poached Halibut."
+    },
+    {
+      "term": "Roe",
+      "status": "deepen",
+      "id": "fish-roe",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Butter Poached Halibut"
+        }
+      ],
+      "why": "Met at the caviar of the Butter Poached Halibut."
+    },
+    {
+      "term": "Wilted",
+      "status": "deepen",
+      "id": "methods-wilted",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Butter Poached Halibut"
+        }
+      ],
+      "why": "Met at the wilted greens of the Butter Poached Halibut."
+    },
+    {
+      "term": "Poached",
+      "status": "deepen",
+      "id": "methods-poached",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Butter Poached Halibut"
+        },
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        },
+        {
+          "id": null,
+          "name": "Mulled Wine Poached Pears"
+        }
+      ],
+      "why": "Met at Butter Poached Halibut, the poached fish of the Seven Fishes and Mulled Wine Poached Pears."
+    },
+    {
+      "term": "Feast of the Seven Fishes",
+      "status": "new",
+      "id": "fish-feastofthesevenfishes",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        }
+      ],
+      "why": "Met at Seven Fishes."
+    },
+    {
+      "term": "Nage",
+      "status": "new",
+      "id": "sauces-nage",
+      "category": "sauces",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        }
+      ],
+      "why": "Met at the tomato nage of the Seven Fishes."
+    },
+    {
+      "term": "En Croûte",
+      "status": "new",
+      "id": "methods-encroute",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Beef Wellington"
+        }
+      ],
+      "why": "Met at Beef Wellington."
+    },
+    {
+      "term": "Puff Pastry",
+      "status": "new",
+      "id": "grains-puffpastry",
+      "category": "grains",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Beef Wellington"
+        }
+      ],
+      "why": "Met at the pastry of the Beef Wellington."
+    },
+    {
+      "term": "Ragout",
+      "status": "new",
+      "id": "methods-ragout",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Beef Wellington"
+        }
+      ],
+      "why": "Met at the winter vegetable ragout of the Beef Wellington."
+    },
+    {
+      "term": "Marchand de Vin",
+      "status": "new",
+      "id": "sauces-marchanddevin",
+      "category": "sauces",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Beef Wellington"
+        }
+      ],
+      "why": "Met at the red wine sauce of the Beef Wellington."
+    },
+    {
+      "term": "Oysters",
+      "status": "deepen",
+      "id": "fish-oysters",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        }
+      ],
+      "why": "Met at the oysters of the Seven Fishes."
+    },
+    {
+      "term": "Scallops",
+      "status": "deepen",
+      "id": "fish-scallops",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        }
+      ],
+      "why": "Met at the scallops of the Seven Fishes."
+    },
+    {
+      "term": "Gulf Shrimp",
+      "status": "deepen",
+      "id": "fish-gulfshrimp",
+      "category": "fish",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Seven Fishes"
+        }
+      ],
+      "why": "Met at the shrimp of the Seven Fishes."
+    },
+    {
+      "term": "Tenderloin",
+      "status": "deepen",
+      "id": "cuts-tenderloin",
+      "category": "cuts",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Beef Wellington"
+        }
+      ],
+      "why": "Met at Beef Wellington."
+    },
+    {
+      "term": "Réveillon",
+      "status": "new",
+      "id": "southern-reveillon",
+      "category": "southern",
+      "dishes": [],
+      "why": "Met at the Christmas Eve Menu."
+    },
+    {
+      "term": "Panettone",
+      "status": "new",
+      "id": "sweets-panettone",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Panettone Bread Pudding"
+        }
+      ],
+      "why": "Met at Panettone Bread Pudding."
+    },
+    {
+      "term": "Bread Pudding",
+      "status": "new",
+      "id": "sweets-breadpudding",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Panettone Bread Pudding"
+        }
+      ],
+      "why": "Met at Panettone Bread Pudding."
+    },
+    {
+      "term": "Salted Caramel",
+      "status": "new",
+      "id": "sweets-saltedcaramel",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Panettone Bread Pudding"
+        }
+      ],
+      "why": "Met at the salted caramel of the Panettone Bread Pudding."
+    },
+    {
+      "term": "Vanilla Bean",
+      "status": "new",
+      "id": "sweets-vanillabean",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": "d-w6h1p19m",
+          "name": "World Famous Bananas Foster"
+        },
+        {
+          "id": null,
+          "name": "Panettone Bread Pudding"
+        }
+      ],
+      "why": "Met at the vanilla bean ice cream of the Panettone Bread Pudding and of World Famous Bananas Foster."
+    },
+    {
+      "term": "Mont Blanc",
+      "status": "new",
+      "id": "sweets-montblanc",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pecan Mont Blanc"
+        }
+      ],
+      "why": "Met at Pecan Mont Blanc."
+    },
+    {
+      "term": "Crémeux",
+      "status": "new",
+      "id": "sweets-cremeux",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pecan Mont Blanc"
+        }
+      ],
+      "why": "Met at the French crémeux of the Pecan Mont Blanc."
+    },
+    {
+      "term": "Shortbread",
+      "status": "new",
+      "id": "sweets-shortbread",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pecan Mont Blanc"
+        }
+      ],
+      "why": "Met at the shortbread of the Pecan Mont Blanc."
+    },
+    {
+      "term": "Mulled Wine",
+      "status": "new",
+      "id": "sweets-mulledwine",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Mulled Wine Poached Pears"
+        }
+      ],
+      "why": "Met at Mulled Wine Poached Pears."
+    },
+    {
+      "term": "Eggnog",
+      "status": "new",
+      "id": "sweets-eggnog",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Mulled Wine Poached Pears"
+        }
+      ],
+      "why": "Met at the eggnog anglaise of the Mulled Wine Poached Pears."
+    },
+    {
+      "term": "Candying",
+      "status": "new",
+      "id": "sweets-candying",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Mulled Wine Poached Pears"
+        }
+      ],
+      "why": "Met at the candied orange of the Mulled Wine Poached Pears."
+    },
+    {
+      "term": "Custard",
+      "status": "deepen",
+      "id": "sweets-custard",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Panettone Bread Pudding"
+        },
+        {
+          "id": null,
+          "name": "Pecan Mont Blanc"
+        },
+        {
+          "id": null,
+          "name": "Mulled Wine Poached Pears"
+        }
+      ],
+      "why": "Met at the eggnog anglaise of the Mulled Wine Poached Pears, the French crémeux of the Pecan Mont Blanc and the Panettone Bread Pudding."
+    },
+    {
+      "term": "Ice Cream",
+      "status": "deepen",
+      "id": "sweets-icecream",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": "d-w6h1p19m",
+          "name": "World Famous Bananas Foster"
+        },
+        {
+          "id": null,
+          "name": "Panettone Bread Pudding"
+        }
+      ],
+      "why": "Met at the housemade vanilla bean ice cream of World Famous Bananas Foster, and the vanilla bean ice cream of the Panettone Bread Pudding."
+    },
+    {
+      "term": "Pecan",
+      "status": "deepen",
+      "id": "southern-pecan",
+      "category": "southern",
+      "dishes": [
+        {
+          "id": null,
+          "name": "Pecan Mont Blanc"
+        }
+      ],
+      "why": "Met at Pecan Mont Blanc, with its pecan cream."
+    },
+    {
+      "term": "Turtle Soup",
+      "status": "deepen",
+      "id": "southern-turtlesoup",
+      "category": "southern",
+      "dishes": [
+        {
+          "id": "d-ecy8tdsb",
+          "name": "Turtle Soup"
+        }
+      ],
+      "why": "Met at Turtle Soup, a first course choice."
+    },
+    {
+      "term": "Sherry",
+      "status": "deepen",
+      "id": "sauces-sherry",
+      "category": "sauces",
+      "dishes": [
+        {
+          "id": "d-ecy8tdsb",
+          "name": "Turtle Soup"
+        }
+      ],
+      "why": "Met at Turtle Soup, with aged Sherry."
+    },
+    {
+      "term": "Spinach",
+      "status": "deepen",
+      "id": "vegetables-spinach",
+      "category": "vegetables",
+      "dishes": [
+        {
+          "id": "d-ecy8tdsb",
+          "name": "Turtle Soup"
+        }
+      ],
+      "why": "Met at Turtle Soup (brown butter spinach)."
+    },
+    {
+      "term": "Bananas Foster",
+      "status": "deepen",
+      "id": "sweets-bananasfoster",
+      "category": "sweets",
+      "dishes": [
+        {
+          "id": "d-w6h1p19m",
+          "name": "World Famous Bananas Foster"
+        }
+      ],
+      "why": "Met at World Famous Bananas Foster, a dessert choice with an upcharge."
+    },
+    {
+      "term": "Pickled",
+      "status": "deepen",
+      "id": "methods-pickled",
+      "category": "methods",
+      "dishes": [
+        {
+          "id": null,
+          "name": "White Cheddar Gougères"
+        }
+      ],
+      "why": "Met at the pickled pear of the White Cheddar Gougères."
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "x1",
+      "terms": [
+        "Sauce Gribiche",
+        "Fingerling Potato",
+        "Saratoga Chips",
+        "Avocado",
+        "Lump Crabmeat",
+        "Waldorf Salad",
+        "Walnut",
+        "Celery",
+        "Risotto",
+        "Persillade",
+        "Frisee",
+        "Endive",
+        "Sunchoke",
+        "King Trumpet",
+        "Roasted",
+        "Blue Crab"
+      ]
+    },
+    {
+      "chunk": "x2",
+      "terms": [
+        "Cassoulet",
+        "Lingot Bean",
+        "Magret",
+        "Pomegranate",
+        "Turnip",
+        "Marcona Almond",
+        "Maillard Reaction",
+        "Beurre Blanc",
+        "Butter Poaching",
+        "Confit",
+        "Andouille",
+        "Braised",
+        "Short Rib",
+        "Brown Butter",
+        "Puréed",
+        "Brussels Sprouts",
+        "Halibut",
+        "Roe",
+        "Wilted",
+        "Poached"
+      ]
+    },
+    {
+      "chunk": "x3",
+      "terms": [
+        "Feast of the Seven Fishes",
+        "Nage",
+        "En Croûte",
+        "Puff Pastry",
+        "Ragout",
+        "Marchand de Vin",
+        "Oysters",
+        "Scallops",
+        "Gulf Shrimp",
+        "Tenderloin"
+      ]
+    },
+    {
+      "chunk": "x4",
+      "terms": [
+        "Réveillon",
+        "Panettone",
+        "Bread Pudding",
+        "Salted Caramel",
+        "Vanilla Bean",
+        "Mont Blanc",
+        "Crémeux",
+        "Shortbread",
+        "Mulled Wine",
+        "Eggnog",
+        "Candying",
+        "Custard",
+        "Ice Cream",
+        "Pecan",
+        "Turtle Soup",
+        "Sherry",
+        "Spinach",
+        "Bananas Foster",
+        "Pickled"
+      ]
+    }
+  ],
+  "leftOut": [
+    {
+      "terms": "Gougère, Choux pastry, Panade, Foie gras, Mousse, Gavage, Annatto, Quick pickle",
+      "dishes": "White Cheddar Gougères",
+      "why": "The pilot's research file carries no checked block; the fact checker has not passed it, so no fact from it ships. The printed pickled pear deepens methods-pickled from the page alone."
+    },
+    {
+      "terms": "Emulsion, Reduction",
+      "dishes": "Crab and Avocado Salad, Butter Poached Halibut",
+      "why": "Taught inside Sauce Gribiche, Beurre Blanc and Butter Poaching; no sourced history of its own in the research."
+    },
+    {
+      "terms": "Julienne, Cornichon",
+      "dishes": "Crab and Avocado Salad",
+      "why": "Kitchen words inside Sauce Gribiche; the research marks their definitions as standard knowledge not separately sourced."
+    },
+    {
+      "terms": "Blanching (of greens in the field)",
+      "dishes": "Crab and Avocado Salad",
+      "why": "Folded into the deepened Frisée."
+    },
+    {
+      "terms": "Belgian endive (witloof), Forcing",
+      "dishes": "Endive Waldorf Salad",
+      "why": "The Fieldbook's Endive is deepened instead; which endive the menu means is a lineup ask."
+    },
+    {
+      "terms": "Mayonnaise, Bound salad",
+      "dishes": "Endive Waldorf Salad",
+      "why": "Folded into Waldorf Salad (alias Bound salad); the research holds no history of mayonnaise beyond the Waldorf's."
+    },
+    {
+      "terms": "Acidulated water, Enzymatic browning",
+      "dishes": "Endive Waldorf Salad",
+      "why": "Kitchen holding steps no guest needs; the browning is named in the Maillard Reaction compare."
+    },
+    {
+      "terms": "Pellicle (of a walnut)",
+      "dishes": "Endive Waldorf Salad",
+      "why": "Folded into the new Walnut entry, which the printed line names."
+    },
+    {
+      "terms": "Celeriac",
+      "dishes": "Endive Waldorf Salad",
+      "why": "The menu prints celery; the new Celery entry carries it and names celeriac in its compare. The research gives celeriac no history of its own."
+    },
+    {
+      "terms": "Soffritto, Tostatura, Mantecatura, All'onda",
+      "dishes": "Sunchoke Risotto",
+      "why": "Mantecatura and all'onda are aliases and lines of the new Risotto; soffritto and tostatura are kitchen steps with no sourced history."
+    },
+    {
+      "terms": "Cassole",
+      "dishes": "Cassoulet",
+      "why": "An alias of the new Cassoulet, whose background tells the pot."
+    },
+    {
+      "terms": "Toulouse sausage",
+      "dishes": "Cassoulet",
+      "why": "Not on the printed line (it prints andouille); named in the Andouille deepening. Too little sourced history for an entry."
+    },
+    {
+      "terms": "Bouquet garni, Render",
+      "dishes": "Cassoulet",
+      "why": "Kitchen steps with no sourced history in the research."
+    },
+    {
+      "terms": "Gratin crust",
+      "dishes": "Cassoulet",
+      "why": "The printed line names no crust; whether the house's cassoulet is crusted is a lineup ask, so methods-gratin is not given the night."
+    },
+    {
+      "terms": "Fond, Deglaze, Mirepoix",
+      "dishes": "Pomegranate Braised Short Ribs",
+      "why": "Kitchen words with no sourced history in the research; the braise is told in the deepened Braised."
+    },
+    {
+      "terms": "English cut, Flanken",
+      "dishes": "Pomegranate Braised Short Ribs",
+      "why": "Folded into the deepened Short Rib (Flanken is already its alias)."
+    },
+    {
+      "terms": "Beurre monté, Monter au beurre",
+      "dishes": "Butter Poached Halibut",
+      "why": "Aliases of the new Butter Poaching, which the printed name uses."
+    },
+    {
+      "terms": "Caviar",
+      "dishes": "Butter Poached Halibut",
+      "why": "The Fieldbook's Roe is deepened with the caviar background instead."
+    },
+    {
+      "terms": "Court-bouillon",
+      "dishes": "Seven Fishes",
+      "why": "An alias of the new Nage; its compare tells the difference."
+    },
+    {
+      "terms": "La Vigilia",
+      "dishes": "Seven Fishes",
+      "why": "An alias of the new Feast of the Seven Fishes."
+    },
+    {
+      "terms": "Cioppino, Bouillabaisse, Baccalà",
+      "dishes": "Seven Fishes",
+      "why": "Told in the Nage and Feast of the Seven Fishes entries; the research holds too little sourced history for each alone."
+    },
+    {
+      "terms": "Dry scallops, Jumbo lump crab",
+      "dishes": "Seven Fishes",
+      "why": "Folded into the deepened Scallops and the new Lump Crabmeat."
+    },
+    {
+      "terms": "Duxelles, Demi-glace",
+      "dishes": "Beef Wellington",
+      "why": "Kitchen words with only search summary sources; named inside En Croûte and Marchand de Vin."
+    },
+    {
+      "terms": "Chateaubriand",
+      "dishes": "Beef Wellington",
+      "why": "Named in the deepened Tenderloin."
+    },
+    {
+      "terms": "Bordelaise",
+      "dishes": "Beef Wellington",
+      "why": "An alias of the new Marchand de Vin; the printed line says red wine sauce."
+    },
+    {
+      "terms": "Baked custard, Bain-marie, Caramel (dry and wet), Caramel au beurre salé, Sourdough starter",
+      "dishes": "Panettone Bread Pudding",
+      "why": "Folded into Custard, Bread Pudding, Salted Caramel and Panettone."
+    },
+    {
+      "terms": "Crème anglaise, Nappe, À la nappe",
+      "dishes": "Pecan Mont Blanc, Mulled Wine Poached Pears",
+      "why": "Crème anglaise deepens Custard (already its alias); nappe is a kitchen test."
+    },
+    {
+      "terms": "Crème Chantilly, Vermicelli (piping), Crème de marrons",
+      "dishes": "Pecan Mont Blanc",
+      "why": "Told inside Mont Blanc (Crème de marrons is its alias); no sourced history of their own."
+    },
+    {
+      "terms": "Praline (New Orleans)",
+      "dishes": "Pecan Mont Blanc",
+      "why": "Not printed; the research says the menu does not say the cream is praline based. Named in the deepened Pecan."
+    },
+    {
+      "terms": "Cartouche",
+      "dishes": "Mulled Wine Poached Pears",
+      "why": "A kitchen tool."
+    },
+    {
+      "terms": "Hippocras",
+      "dishes": "Mulled Wine Poached Pears",
+      "why": "An alias of the new Mulled Wine, whose background tells it."
+    },
+    {
+      "terms": "Flambé, Guéridon (methods-flambe, methods-gueridon)",
+      "dishes": "World Famous Bananas Foster",
+      "why": "Whether the Foster is flamed at the table on Christmas Eve is an open lineup ask (xmas-menu entry 8); their metAt is left at Thanksgiving."
+    }
+  ],
+  "addedBeyondRoster": [
+    "Avocado",
+    "Walnut",
+    "Celery",
+    "Turnip",
+    "Marcona Almond",
+    "Lump Crabmeat (for the crab of two dishes)"
+  ]
+}
