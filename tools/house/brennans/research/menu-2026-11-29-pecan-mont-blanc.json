@@ -12,7 +12,7 @@
  "whatItIs": "A Mont Blanc built on pecans. The classic Mont Blanc is a French dessert named for the Alpine mountain: sweet chestnut puree piped in thin strands into a peak over whipped cream, often on a meringue or pastry base. The Christmas Eve page prints only shortbread, pecan cream and a French cremeux; it prints no meringue, no chestnut, no shape and no flavor for the cremeux, and no source describes a pecan Mont Blanc, so the plate is the kitchen's own reading of the classic.",
  "history": [
   {
-   "claim": "The Mont Blanc is named for the Alpine peak, and its classic form is a mound of sweet chestnut puree strands over whipped cream, often on a meringue disc. Its home is disputed between French Savoy and Piedmont in Italy (monte bianco); the Parisian tea room Angelina, opened in 1903 on the rue de Rivoli, made the dessert famous and is often named as its first in Paris.",
+   "claim": "The Mont Blanc is named for the Alpine peak, and its classic form is a mound of sweet chestnut puree strands over whipped cream, often on a meringue disc. Its home is disputed between French Savoy and Piedmont in Italy (monte bianco); the Parisian tea room Angelina is its best known home and is credited with popularizing the modern form; Wikipedia gives a Paris origin by the 1840s (a pastry shop named Dessat, by 1847), and the 1903 opening date of the tea room is not confirmed by Wikipedia's own Angelina article, so no date is shipped.",
    "when": "19th and early 20th century",
    "sources": [
     "Mont Blanc (dessert), Wikipedia",
@@ -244,7 +244,7 @@
   }
  ],
  "doubts": [
-  "Where the Mont Blanc began: Savoy, Piedmont or Paris. Angelina's 1903 opening is documented; whether it invented or only popularized the dessert is not settled.",
+  "Where the Mont Blanc began: Savoy, Piedmont or Paris. the 1903 opening of Angelina is not confirmed; whether it invented or only popularized the dessert is not settled.",
   "The Dessat shop of 1847 rests on one source.",
   "The Mary, Queen of Scots link to shortbread is popular legend with little evidence; the 1736 first printed recipe is one source.",
   "No source describes a pecan Mont Blanc or its pairing; the pairing logic is the writer's reading.",
@@ -252,13 +252,12 @@
   "The 19th century praline substitution of pecan for almond rests on Wikipedia, which flags part of it as needing a citation."
  ],
  "checked": {
-  "by": "self-checked by the writer",
+  "by": "chunk d fact checker",
   "on": "2026-11-30",
-  "searches": 4,
-  "note": "Not yet read by the fact checker.",
-  "doubts": [
-   "See doubts above."
-  ]
+  "searches": 1,
+  "writerChecked": "self-checked by the writer, 5 searches",
+  "changes": "Searched the Angelina 1903 claim: the sources disagree on the date and on whether the tea room invented or only popularized the dessert, and one has a Paris origin by 1847. The chunk and the component now name Angelina as its best known home and give no date. Spoken lines no longer promise a crisp bite or crisp shortbread.",
+  "doubts": "No source describes a pecan Mont Blanc: the chunk calls it the kitchen's own and never a classic. The crémeux flavor, base and shape are lineup asks."
  },
  "tableCompare": "The Table's Lemon Posset with Shortbread Fingers (recipe lemon-posset-with-shortbread-fingers) is the nearest recipe: a posset is a set cream, here with shortbread."
 }

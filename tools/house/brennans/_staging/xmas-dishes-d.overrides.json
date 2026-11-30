@@ -1,5 +1,5 @@
 {
- "about": "DRAFT for the fact checker, written by the chunk d dish writer on 30 November 2026: the Christmas Eve desserts Panettone Bread Pudding, Pecan Mont Blanc and Mulled Wine Poached Pears, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the self-checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-d.json. It builds with the menu chunk, the pilot and chunks a, b and c.",
+ "about": "Fact checked on 30 November 2026 (written by the chunk d dish writer on 30 November 2026, checked line by line by the chunk d fact checker: the Christmas Eve desserts Panettone Bread Pudding, Pecan Mont Blanc and Mulled Wine Poached Pears, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the self-checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-d.json. It builds with the menu chunk, the pilot and chunks a, b and c.",
  "entries": [
   {
    "target": "dish:+",
@@ -17,12 +17,12 @@
      "technique": "baked as a pudding; learn at lineup how the kitchen bakes and portions it, and whether it is served warm",
      "sauce": "salted caramel",
      "sides": "vanilla bean ice cream",
-     "taste": "sweet, soft and creamy: buttery fruited bread, a salty edge to the caramel and cold vanilla cream"
+     "taste": "sweet, soft and creamy: buttery fruited bread, a salty edge to the caramel and vanilla ice cream"
     },
     "lines": {
      "s10": "To end Christmas Eve sweetly, I’d have the Panettone Bread Pudding, with salted caramel and vanilla bean ice cream.",
      "s20": "If you’d like something sweet to finish tonight, I’d steer you to the Panettone Bread Pudding. Picture a bread pudding built on the Italian Christmas bread, with salted caramel and vanilla bean ice cream.",
-     "s45": "Since you’d like a sweet ending for Christmas Eve, I’d point you to the Panettone Bread Pudding. Panettone is the tall, fruited Christmas bread of Milan, and a bread pudding bakes bread into a soft custard. Here the two meet, with salted caramel and vanilla bean ice cream. Expect it sweet, soft and creamy, with the salt of the caramel against the cold vanilla cream. It suits a guest who wants a gentle, festive finish."
+     "s45": "Since you’d like a sweet ending for Christmas Eve, I’d point you to the Panettone Bread Pudding. Panettone is the tall, fruited Christmas bread of Milan, and a bread pudding bakes bread into a soft custard. Here the two meet, with salted caramel and vanilla bean ice cream. Expect it sweet, soft and creamy, with the salt of the caramel against the vanilla ice cream. It suits a guest who wants a gentle, festive finish."
     },
     "say": "Panettone: pah-neh-TOH-neh. Caramel: KAIR-uh-mel.",
     "guest": "A bread pudding made with panettone, the Italian Christmas bread, with salted caramel and vanilla bean ice cream.",
@@ -48,7 +48,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on panettone being a Christmas bread, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps; Pietro Verri's 18th century record and the Toni legend confirmed again. Changed: the spoken line no longer says cold (a temperature) and says vanilla ice cream, the page's words. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on panettone being a Christmas bread, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, second line); research/menu-2026-11-29-panettone-bread-pudding.json"
   },
   {
@@ -72,7 +72,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry cut the cream; it carries brown sugar, so it is a sweet match."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research gives the rule that a dessert wine must be as sweet as the plate and names late bottled vintage Port, Sauternes and Coteaux du Layon; the Feist Port is the lowest priced of the Ports and the list prints no glass price, so it is a bottle.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research gives the rule that a dessert wine must be as sweet as the plate and names late bottled vintage Port, Sauternes and Coteaux du Layon; the Feist Port is the lowest priced of the Ports and the list prints no glass price, so it is a bottle.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Feist Late Bottled Vintage Port 2006, $60; Laurent-Perrier Harmony Demi Sec NV 375 ml, $85; Personality, spirit free); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic)"
   },
   {
@@ -100,7 +100,7 @@
      "sayIt": "For two of you, I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the pudding."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research names: Port, Sauternes and Coteaux du Layon.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the list of 28 November in its price band at its printed price, each why matching its record. Nothing changed. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research names: Port, Sauternes and Coteaux du Layon.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Baumard Clos Sainte Catherine Coteaux du Layon 2006, $90; Huet Le Mont Vouvray Moelleux 2009, $135; Graham’s Vintage Port 1983, $265; Suduiraut Sauternes 2016 375 ml, $135); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic)"
   },
   {
@@ -202,17 +202,17 @@
      "technique": "built as a plated dessert; learn at lineup how the kitchen builds it, its shape and whether the pecan cream is piped",
      "sauce": "none printed",
      "sides": "shortbread, pecan cream and a French crémeux, a smooth rich cream",
-     "taste": "rich, nutty and creamy: buttery crisp shortbread, toasted pecan and a smooth French cream"
+     "taste": "rich, nutty and creamy: buttery shortbread, pecan and a smooth French cream"
     },
     "lines": {
      "s10": "For a nutty ending tonight, I’d have the Pecan Mont Blanc, with shortbread, pecan cream and a French crémeux.",
      "s20": "If you’d like something nutty and creamy to finish tonight, I’d steer you to the Pecan Mont Blanc. Picture the French mountain dessert made with pecan, with buttery shortbread and a smooth French crémeux.",
-     "s45": "Since you’d like a nutty, creamy finish for Christmas Eve, I’d point you to the Pecan Mont Blanc. A Mont Blanc is a French dessert named for the Alpine peak, classically piled with chestnut cream, and ours is made with pecan. It comes with shortbread, the buttery Scottish biscuit, and a crémeux, a smooth French cream. Expect it rich, nutty and creamy, with a crisp bite from the shortbread."
+     "s45": "Since you’d like a nutty, creamy finish for Christmas Eve, I’d point you to the Pecan Mont Blanc. A Mont Blanc is a French dessert named for the Alpine peak, classically piled with chestnut cream, and ours is made with pecan. It comes with shortbread, the buttery Scottish biscuit, and a crémeux, a smooth French cream. Expect it rich, nutty and creamy, with the buttery shortbread."
     },
     "say": "Mont Blanc: mohn BLAHN. Crémeux: kray-MUH. Pecan: pih-KAHN.",
     "guest": "A French Mont Blanc made with pecan: shortbread, pecan cream and a smooth French cream.",
     "why": "A nutty dessert on the Christmas Eve Menu: the French Mont Blanc made with pecan, with shortbread and a French crémeux. Offer it to a guest who wants something rich and nutty to end the night.",
-    "origin": "The Mont Blanc is named for the Alpine peak, with its home disputed between Savoy, Piedmont and Paris, where the tea room Angelina made it famous after 1903; its classic filling is chestnut. Shortbread is a Scottish Christmas and Hogmanay biscuit. No source describes a pecan Mont Blanc: this plate is the kitchen’s own, and nothing ties it to a Brennan’s tradition.",
+    "origin": "The Mont Blanc is named for the Alpine peak, with its home disputed between Savoy, Piedmont and Paris, where the tea room Angelina is its best known home; its classic filling is chestnut. Shortbread is a Scottish Christmas and Hogmanay biscuit. No source describes a pecan Mont Blanc: this plate is the kitchen’s own, and nothing ties it to a Brennan’s tradition.",
     "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists shortbread, pecan cream and a French crémeux for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
     "kept": [
      {
@@ -225,7 +225,7 @@
      },
      {
       "q": "What do guests ask?",
-      "a": "Asked: Where is a Mont Blanc from?\n\nAnswer: France and Italy both claim it; Paris made it famous around 1903.\n\nAsked: What is a crémeux?\n\nAnswer: A smooth, rich French cream, softer than a mousse. The page doesn’t say its flavor, so let me check with the kitchen.\n\nAsked: Is there chestnut in it?\n\nAnswer: The classic has chestnut, and ours is made with pecan; the page prints no chestnut."
+      "a": "Asked: Where is a Mont Blanc from?\n\nAnswer: France and Italy both claim it; the Paris tea room Angelina is its best known home.\n\nAsked: What is a crémeux?\n\nAnswer: A smooth, rich French cream, softer than a mousse. The page doesn’t say its flavor, so let me check with the kitchen.\n\nAsked: Is there chestnut in it?\n\nAnswer: The classic has chestnut, and ours is made with pecan; the page prints no chestnut."
      },
      {
       "q": "What should I watch for?",
@@ -233,7 +233,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; no source describes a pecan Mont Blanc, so the dish is said to be the kitchen’s own and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps. Changed: no spoken line promises a crisp bite or crisp shortbread, and the Angelina 1903 date is dropped (the tea room is named as its best known home), as the sources do not confirm the date. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; no source describes a pecan Mont Blanc, so the dish is said to be the kitchen’s own and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, third line); research/menu-2026-11-29-pecan-mont-blanc.json"
   },
   {
@@ -257,7 +257,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry cut the cream; it carries brown sugar, so it is a sweet match."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs a pecan Mont Blanc; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of nutty fortified wines, so the pairing is marked as that reading. The list prints no glass price for either wine, so each is a bottle.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs a pecan Mont Blanc; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of nutty fortified wines, so the pairing is marked as that reading. The list prints no glass price for either wine, so each is a bottle.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Barbadillo Pale Cream Sherry NV, $50; Niepoort Colheita Port 1997 375 ml, $120; Personality, spirit free); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic, doubts)"
   },
   {
@@ -285,7 +285,7 @@
      "sayIt": "For two of you, I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the Mont Blanc."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research reads as matches: nutty fortified wines and Sauternes.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the list of 28 November in its price band at its printed price, each why matching its record. Nothing changed. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research reads as matches: nutty fortified wines and Sauternes.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Sandeman Late Bottled Vintage Port 1999, $75; Broadbent Single Cask Malvasia Madeira 500 ml 2009, $240; Dow’s Vintage Port 1985, $260; Suduiraut Sauternes 2016 375 ml, $135); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic)"
   },
   {
@@ -383,7 +383,7 @@
     "fixedPriceOn": "Christmas Eve Menu",
     "description": "Eggnog Anglaise, Candied Orange",
     "parts": {
-     "main": "pears poached in mulled wine, which is wine warmed with sugar and spices, cooked gently until soft",
+     "main": "pears poached in mulled wine, which is wine sweetened and spiced, cooked gently until soft",
      "technique": "poached in mulled wine; learn at lineup which wine and spices, which pear, and whether it is served warm",
      "sauce": "eggnog anglaise, a pouring custard flavored like eggnog",
      "sides": "candied orange, orange peel cooked in sugar",
@@ -392,7 +392,7 @@
     "lines": {
      "s10": "For a festive ending tonight, I’d have the Mulled Wine Poached Pears, with eggnog anglaise and candied orange.",
      "s20": "If you’d like something festive and fruity to finish tonight, I’d steer you to the Mulled Wine Poached Pears. Picture soft pears cooked in spiced holiday wine, with an eggnog custard and candied orange.",
-     "s45": "Since you’d like a festive finish for Christmas Eve, I’d point you to the Mulled Wine Poached Pears. Mulled wine is wine warmed with sugar and spices, a winter holiday drink, and here pears are poached in it until soft. They come with an eggnog anglaise, a smooth custard flavored like the holiday drink, and candied orange. Expect it sweet, spiced and fruity, with a smooth custard."
+     "s45": "Since you’d like a festive finish for Christmas Eve, I’d point you to the Mulled Wine Poached Pears. Mulled wine is wine sweetened and spiced, a winter holiday drink, and here pears are poached in it until soft. They come with an eggnog anglaise, a smooth custard flavored like the holiday drink, and candied orange. Expect it sweet, spiced and fruity, with a smooth custard."
     },
     "say": "Mulled: MULD. Anglaise: ahn-GLAYZ. Eggnog: EG-nog.",
     "guest": "Pears poached in spiced holiday wine, with an eggnog custard and candied orange.",
@@ -410,7 +410,7 @@
      },
      {
       "q": "What do guests ask?",
-      "a": "Asked: What is mulled wine?\n\nAnswer: Wine warmed with sugar and spices like cinnamon and clove, a winter holiday drink. Here the pears are poached in it.\n\nAsked: Is the custard boozy?\n\nAnswer: The page doesn’t say, so let me check with the kitchen. Eggnog the drink often holds spirit, but I won’t promise it here.\n\nAsked: Is it like Pears Belle Hélène?\n\nAnswer: Not quite: Belle Hélène is pears in vanilla syrup. These are cooked in spiced wine."
+      "a": "Asked: What is mulled wine?\n\nAnswer: Wine sweetened and spiced with cinnamon and clove, a winter holiday drink. Here the pears are poached in it.\n\nAsked: Is the custard boozy?\n\nAnswer: The page doesn’t say, so let me check with the kitchen. Eggnog the drink often holds spirit, but I won’t promise it here.\n\nAsked: Is it like Pears Belle Hélène?\n\nAnswer: Not quite: Belle Hélène is pears in vanilla syrup. These are cooked in spiced wine."
      },
      {
       "q": "What should I watch for?",
@@ -418,7 +418,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on mulled wine and eggnog being holiday drinks, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps. Changed: no spoken line says warmed (a temperature the page does not print); mulled wine is sweetened and spiced wine. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on mulled wine and eggnog being holiday drinks, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, fourth line); research/menu-2026-11-29-mulled-wine-poached-pears.json"
   },
   {
@@ -442,7 +442,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry lift the custard; it carries brown sugar, so it is a sweet match."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs this plate; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of sweet Riesling and Chenin with pears. The list prints no glass price for either wine, so each is a bottle.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs this plate; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of sweet Riesling and Chenin with pears. The list prints no glass price for either wine, so each is a bottle.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010, $85; Château Climens Barsac 2010, $200; Personality, spirit free); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic, doubts)"
   },
   {
@@ -470,7 +470,7 @@
      "sayIt": "For two of you, I’d open a half bottle of the Dönnhoff Auslese: sweet Nahe Riesling, ripe pear, for the pears."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research reads as matches: sweet Riesling and Chenin, and a spiced Gewurztraminer.",
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the list of 28 November in its price band at its printed price, each why matching its record. Nothing changed. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research reads as matches: sweet Riesling and Chenin, and a spiced Gewurztraminer.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Dr. Hermann Ürziger Würzgarten Spätlese Goldkapsel 2018, $95; Huet Le Mont Vouvray Moelleux 2009, $135; Trimbach Gewurztraminer Vendanges Tardives 2007, $295; Dönnhoff Oberhäuser Brücke Auslese Goldkapsel 2023 375 ml, $135); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic)"
   },
   {
@@ -521,7 +521,7 @@
    "value": {
     "term": "Mulled wine",
     "say": "MULD wine",
-    "toGuest": "Mulled wine is wine warmed with sugar and spices, a winter holiday drink.",
+    "toGuest": "Mulled wine is wine sweetened and spiced, a winter holiday drink.",
     "items": [
      "Mulled Wine Poached Pears"
     ]
@@ -535,7 +535,7 @@
    "value": {
     "title": "Christmas Eve: a guest who asks what mulled wine is",
     "guest": "What is mulled wine?",
-    "you": "It’s wine warmed with sugar and spices like cinnamon and clove, a winter holiday drink. Here the pears are poached in it.",
+    "you": "It’s wine sweetened and spiced with cinnamon and clove, a winter holiday drink. Here the pears are poached in it.",
     "principle": "Say what it is in a line and never say the wine is red or warm; the page does not print either.",
     "items": [
      "Mulled Wine Poached Pears"

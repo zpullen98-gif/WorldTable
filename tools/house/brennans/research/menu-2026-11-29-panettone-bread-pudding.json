@@ -255,12 +255,11 @@
   "The page prints no fruit, serving temperature or method; all are lineup asks."
  ],
  "checked": {
-  "by": "self-checked by the writer",
+  "by": "chunk d fact checker",
   "on": "2026-11-30",
-  "searches": 5,
-  "note": "Not yet read by the fact checker.",
-  "doubts": [
-   "See doubts above; Edmond Albius's age and the Jefferson vanilla pod order of 1791 are cut or left out as single sourced."
-  ]
+  "searches": 1,
+  "writerChecked": "self-checked by the writer, 5 searches",
+  "changes": "Searched Pietro Verri: the 18th century Milan writings as the first recorded link of panettone with Christmas, and the Toni story as an undocumented legend, hold across several sources (Wikipedia, others); the primary passage was not read, so the chunk says only that Verri names it a Milan Christmas custom. Spoken line no longer says cold: it names the vanilla ice cream the page prints.",
+  "doubts": "No source ties a panettone pudding to New Orleans or Brennan's. Whether it is served warm, and its fruit, are lineup asks. The dessert menu prints by the glass dessert pairings (Royal Tokaji, Chateau Roumieu, Domaine de Durban) but the wine list prints none; the chunk offers bottles. A glass pairing from that menu is the owner's to add."
  }
 }
