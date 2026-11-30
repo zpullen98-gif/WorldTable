@@ -1,0 +1,273 @@
+{
+ "slug": "mulled-wine-poached-pears",
+ "name": "Mulled Wine Poached Pears",
+ "course": "Dessert",
+ "printed": "Eggnog Anglaise, Candied Orange",
+ "say": {
+  "Mulled": "MULD",
+  "Anglaise": "ahn-GLAYZ",
+  "Eggnog": "EG-nog",
+  "Poached": "POHCHT"
+ },
+ "whatItIs": "Pears poached in mulled wine, which is wine heated with sugar and warm spices, served with an eggnog anglaise and candied orange. An anglaise is a pouring custard of cream or milk, egg yolks and sugar; an eggnog anglaise is one flavored like the holiday drink. Candied orange is orange peel cooked in sugar syrup. The Christmas Eve page prints only the two partners; it prints no pear variety, no wine color, no spices and no serving temperature.",
+ "history": [
+  {
+   "claim": "Spiced wine is ancient. The Roman cookbook credited to Apicius gives conditum paradoxum, wine with honey, pepper, bay, saffron and dates; its date is contested, compiled in the fifth century but credited to a first century name. In the Middle Ages spiced sweet wine was called hippocras and was taken as a tonic and as the last course of a feast.",
+   "when": "Roman to medieval",
+   "sources": [
+    "Mulled wine: how Christmas in a cup went from ancient medicine to an Aussie winter warmer, Britannica",
+    "A brief history of mulled wine, Loughborough University",
+    "The long, storied history of mulled wine, VinePair"
+   ]
+  },
+  {
+   "claim": "The word mulled for heated, spiced wine came later than hippocras; one source dates it in English to 1618, which rests on a single source here. Mulled wine grew tied to Christmas through the medieval and Victorian periods, and it has local names: Gluhwein in Germany, vin chaud in France, glogg in Sweden.",
+   "when": "17th to 19th century",
+   "sources": [
+    "Mulled wine, Britannica",
+    "A brief history of mulled wine, Loughborough University"
+   ]
+  },
+  {
+   "claim": "Pears cooked in red wine are a French dessert, poire au vin rouge, also called poire a la Beaujolaise for the wine region some sources think it comes from; Italy, Spain and Portugal have versions. Poaching itself is ancient, and Apicius has poaching recipes. Poire Belle Helene, credited to Escoffier about 1864, is a different dish: pears in vanilla syrup, not wine.",
+   "when": "French tradition; Belle Helene about 1864",
+   "sources": [
+    "Poire a la Beaujolaise, Wikipedia",
+    "Poire belle Helene, Wikipedia",
+    "Poires pochees au vin rouge, ckbk"
+   ]
+  },
+  {
+   "claim": "Eggnog descends from posset, a hot drink of curdled milk with wine or ale known in medieval Britain, with eggs added later; Britannica places its first record in 14th century England. Eggs, milk and rum were cheap in colonial America, where it became a holiday drink. The word eggnog is dated to 1775 by Britannica and to Isaac Weld's account of 1799 by PBS, and its name is disputed: a noggin, a small cup, or egg and grog.",
+   "when": "14th century to 1799",
+   "sources": [
+    "Eggnog, Britannica",
+    "What is the history of eggnog, PBS",
+    "Eggnog, Wikipedia"
+   ]
+  },
+  {
+   "claim": "Anglaise, from the French for English, is a pouring custard of cream, milk, egg yolks and sugar, often flavored with vanilla; Valrhona and Tasting Table both give it as the base of a cremeux. An eggnog anglaise is therefore a custard flavored like the drink, with the spices; the page prints no more, so the flavoring and any spirit are lineup asks.",
+   "when": "modern French pastry",
+   "sources": [
+    "Chocolate cremeux, Valrhona",
+    "Cremeux vs mousse, Tasting Table"
+   ]
+  },
+  {
+   "claim": "Candied orange peel is peel simmered in sugar syrup until the syrup replaces its moisture; candied fruit is in Wikipedia's account since the 14th century, and sources have the Egyptians, Greeks and Romans soaking peel in honey. Its Christmas link was not found in any source.",
+   "when": "ancient to 14th century",
+   "sources": [
+    "Candied fruit, Wikipedia",
+    "Candied peel, Cooks Info"
+   ]
+  },
+  {
+   "claim": "The Christmas link: mulled wine and eggnog are both Christmas season drinks, and this plate puts both into a dessert, which is why it is offered tonight. No source ties the dessert to a Brennan's or New Orleans custom.",
+   "when": "today",
+   "sources": [
+    "Mulled wine, Britannica",
+    "What is the history of eggnog, PBS"
+   ]
+  }
+ ],
+ "classicMethod": [
+  "1. Simmer red or white wine with sugar, a cinnamon stick, cloves, orange peel and often a star anise or a vanilla pod. Goes wrong: boiling drives off the wine and turns the spices bitter.",
+  "2. Peel the pears, leaving the stem, and poach them in the wine just below a simmer until a knife slides in. Goes wrong: unripe pears stay hard, overripe pears collapse.",
+  "3. Cool them in their liquid so they take on color and flavor; reduce the liquid to a syrup.",
+  "The page prints none of this: how Brennan's makes the pears is a lineup ask."
+ ],
+ "components": [
+  {
+   "name": "Mulled wine",
+   "say": "MULD wine",
+   "what": "Wine heated with sugar and warm spices such as cinnamon and clove, a drink of the winter holidays.",
+   "how": "Wine and spices are warmed gently, never boiled.",
+   "onThePlate": "The poaching liquid and the flavor of the pears; the color of ours is not printed."
+  },
+  {
+   "name": "Poached pears",
+   "say": "POHCHT pairs",
+   "what": "Peeled pears cooked gently in a flavored liquid until tender.",
+   "how": "Pears are simmered just below a boil in syrup or wine, and cooled in the liquid.",
+   "onThePlate": "The base of the plate, soft pears tinted and spiced by the wine."
+  },
+  {
+   "name": "Eggnog anglaise",
+   "say": "EG-nog ahn-GLAYZ",
+   "what": "A pouring custard of cream or milk, egg yolks and sugar, flavored like the eggnog of the holidays.",
+   "how": "Stirred over gentle heat until it coats a spoon; the page prints no flavoring.",
+   "onThePlate": "The cool, creamy sauce against the spiced pears."
+  },
+  {
+   "name": "Candied orange",
+   "say": "KAN-deed OR-inj",
+   "what": "Orange peel cooked in sugar syrup until translucent and sweet, with a little bitterness left.",
+   "how": "Peel is simmered in water, then in sugar syrup, and dried.",
+   "onThePlate": "The sweet, bright, slightly bitter garnish."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Anglaise",
+   "say": "ahn-GLAYZ",
+   "definition": "A pouring custard of cream or milk, egg yolks and sugar.",
+   "guest": "It's a smooth, pourable custard sauce.",
+   "kitchen": "Here flavored like eggnog; the flavoring is for lineup.",
+   "compare": "Confused with whipped cream or eggnog the drink; an anglaise is cooked and thick enough to coat a spoon."
+  },
+  {
+   "term": "Mulled wine",
+   "say": "MULD wine",
+   "definition": "Wine heated with sugar and spices, a winter holiday drink.",
+   "guest": "It's warm spiced wine, a holiday classic; here the pears are cooked in it.",
+   "kitchen": "What wine and spices are in ours is for lineup.",
+   "compare": "Confused with sangria; mulled wine is warmed and winter spiced, sangria is chilled with fruit."
+  }
+ ],
+ "taste": {
+  "richness": "Medium: the custard is rich, the pears are light.",
+  "fat": "Medium, from the anglaise.",
+  "acid": "Moderate: pears and wine bring some acidity.",
+  "salt": "Low.",
+  "sweetness": "High: syrup, wine, custard and candied peel.",
+  "spice": "Warm spice from the mulling, none of it printed.",
+  "bitterness": "A little, from the orange peel.",
+  "texture": "Soft pears, smooth custard and chewy peel.",
+  "intensity": "Medium.",
+  "hardOnWine": "A dry wine tastes thin and sour; the wine must be as sweet as the plate."
+ },
+ "pairingLogic": {
+  "classic": [
+   {
+    "match": "Sweet Riesling or Chenin Blanc: Spatlese, Auslese, Vouvray moelleux, Coteaux du Layon",
+    "why": "The writer's reading, no source names a pairing for this plate: pear is a classic flavor of these wines, their acidity lifts the custard and their sweetness holds against the syrup."
+   },
+   {
+    "match": "Sauternes or Barsac, and spiced aromatic sweet wines such as Gewurztraminer vendanges tardives",
+    "why": "The writer's reading: sweet and rich enough for the plate, and the spice of a Gewurztraminer echoes the mulling spices."
+   }
+  ],
+  "fails": [
+   {
+    "style": "Dry wines and big tannic reds",
+    "why": "Dry wines taste thin and sour against the syrup, and tannin turns bitter beside the custard."
+   }
+  ],
+  "withoutAlcohol": "Personality, the house spirit free drink; it carries brown sugar so it is itself sweet.",
+  "dessertRule": "The wine must be as sweet as the dessert or sweeter."
+ },
+ "guestQuestions": [
+  {
+   "q": "What is mulled wine?",
+   "a": "Wine warmed with sugar and spices like cinnamon and clove, a winter holiday drink. Here the pears are poached in it."
+  },
+  {
+   "q": "Is there alcohol in it?",
+   "a": "Pears poached in wine may keep some. The page doesn't say, so let me check with the kitchen."
+  }
+ ],
+ "mixUps": [
+  {
+   "thing": "Mulled Wine Poached Pears and Pears Belle Helene",
+   "tell": "Belle Helene is pears in vanilla syrup with chocolate sauce; these pears are cooked in mulled wine and come with an eggnog anglaise and candied orange."
+  }
+ ],
+ "tableside": {
+  "s10": "For a festive ending tonight, I'd have the Mulled Wine Poached Pears, with eggnog anglaise and candied orange.",
+  "s20": "If you'd like something festive and fruity to finish tonight, I'd steer you to the Mulled Wine Poached Pears. Picture soft pears cooked in spiced holiday wine, with an eggnog custard and candied orange.",
+  "s45": "Since you'd like a festive finish for Christmas Eve, I'd point you to the Mulled Wine Poached Pears. Mulled wine is wine warmed with sugar and spices, a winter holiday drink, and here pears are poached in it until soft. They come with an eggnog anglaise, a smooth custard flavored like the holiday drink, and candied orange. Expect it sweet, spiced and fruity, with a smooth custard."
+ },
+ "lineupAsks": [
+  "What wine is the mulled wine (red or white), and which spices and sweetener does the kitchen use?",
+  "Which pear is it, and is the dish served warm or cold?",
+  "What flavors the eggnog anglaise (nutmeg, spirit), and is it cooked custard or a drink style sauce?",
+  "Is the candied orange peel house made, and is anything else on the plate?"
+ ],
+ "sources": [
+  {
+   "title": "Mulled wine: how Christmas in a cup went from ancient medicine to an Aussie winter warmer, Britannica",
+   "url": "https://www.britannica.com/story/mulled-wine-how-christmas-in-a-cup-went-from-ancient-medicine-to-an-aussie-winterwarmer",
+   "kind": "tertiary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "A brief history of mulled wine, Loughborough University",
+   "url": "https://www.lboro.ac.uk/news-events/news/2025/december/the-history-of-mulled-wine/",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "The long, storied history of mulled wine, VinePair",
+   "url": "https://vinepair.com/articles/history-of-mulled-wine/",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "Poire a la Beaujolaise, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Poire_%C3%A0_la_Beaujolaise",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "Poire belle Helene, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Poire_belle_H%C3%A9l%C3%A8ne",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "Eggnog, Britannica",
+   "url": "https://www.britannica.com/topic/eggnog",
+   "kind": "tertiary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "What is the history of eggnog, PBS",
+   "url": "https://www.pbs.org/food/stories/history-eggnog",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "Chocolate cremeux, Valrhona",
+   "url": "https://www.valrhona.com/en/l-ecole-valrhona/discover-l-ecole-valrhona/chocolate-terminology/chocolate-cremeux",
+   "kind": "primary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "Cremeux vs mousse, Tasting Table",
+   "url": "https://www.tastingtable.com/1213777/cremeux-vs-mousse-what-makes-them-different",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "Candied fruit, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Candied_fruit",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  },
+  {
+   "title": "Candied peel, Cooks Info",
+   "url": "https://www.cooksinfo.com/candied-peel",
+   "kind": "secondary",
+   "read": "2026-11-30"
+  }
+ ],
+ "doubts": [
+  "The Apicius text is dated to the fifth century and credited to a first century name; the date is contested.",
+  "The English word mulled dated to 1618 rests on one source.",
+  "Eggnog's first word: 1775 (Britannica) or 1799 (PBS, Weld); the name's origin (noggin or egg and grog) is disputed.",
+  "Whether the red wine pear dessert began in Beaujolais is a consideration in one Wikipedia based source, not settled.",
+  "No source links candied orange to Christmas, or this dessert to Brennan's or New Orleans.",
+  "No source pairs this plate; the pairing logic is the writer's reading.",
+  "The page prints no wine color, pear, spice or temperature, and it does not say the eggnog anglaise holds spirit."
+ ],
+ "checked": {
+  "by": "self-checked by the writer",
+  "on": "2026-11-30",
+  "searches": 4,
+  "note": "Not yet read by the fact checker.",
+  "doubts": [
+   "See doubts above."
+  ]
+ }
+}
