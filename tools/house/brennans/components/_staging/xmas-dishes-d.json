@@ -71,6 +71,78 @@
    "sources": [
     "research/menu-2026-11-29-panettone-bread-pudding.json (history, components)"
    ]
+  },
+  {
+   "key": "mont-blanc-the-snowy-peak",
+   "kind": "story",
+   "name": "The Mont Blanc, the snowy peak",
+   "say": "mohn BLAHN",
+   "explain": "The Mont Blanc is a French dessert named for the Alpine peak. The classic is sweet chestnut puree pressed into thin strands and piled in a peak over whipped cream, often on a meringue disc. Its home is disputed: France and Italy both claim it, the Piedmont name being monte bianco, and the Paris tea room Angelina, opened in 1903, made it famous.\n\nOurs is made with pecan: the page prints shortbread, pecan cream and a French crémeux. No source describes a pecan Mont Blanc, so how the kitchen builds it is for lineup.",
+   "card": {
+    "front": "Where is the Mont Blanc from?",
+    "back": "Named for the Alpine peak; France and Italy both claim it, and Paris made it famous at Angelina after 1903."
+   },
+   "items": [
+    "Pecan Mont Blanc"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-pecan-mont-blanc.json (history, doubts)"
+   ]
+  },
+  {
+   "key": "shortbread-scottish-biscuit",
+   "kind": "ingredient",
+   "name": "Shortbread, the Scottish biscuit",
+   "say": "SHORT-bred",
+   "explain": "Shortbread is a Scottish biscuit of butter, sugar and flour, rich and crumbly, which grew from a medieval twice baked biscuit bread. In Scotland it belongs to Christmas and Hogmanay, the New Year. The story that Mary, Queen of Scots, and her French cooks refined it has little evidence behind it.\n\nThe page prints no shape for ours: whether it is a disc, a crumble or a biscuit is for lineup, and so is whether the kitchen bakes it in house.",
+   "card": {
+    "front": "What is shortbread?",
+    "back": "A Scottish biscuit of butter, sugar and flour, rich and crumbly, and a Christmas and Hogmanay treat; the Mary, Queen of Scots, story is legend."
+   },
+   "items": [
+    "Pecan Mont Blanc"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-pecan-mont-blanc.json (history)"
+   ]
+  },
+  {
+   "key": "pecan-native-nut",
+   "kind": "ingredient",
+   "name": "Pecan, the native nut",
+   "say": "pih-KAHN",
+   "explain": "The pecan is native to the lower Mississippi valley, where it grew wild in Louisiana and east Texas and was traded by Native Americans long before Europeans arrived. In 19th century New Orleans cooks used pecans in the praline in place of the almonds of the French original.\n\nHere the pecan stands where the chestnut would in a classic Mont Blanc; the page prints only pecan cream, so how it is made, whether it is whipped, piped or a smooth paste, is for lineup.",
+   "card": {
+    "front": "Where is the pecan from?",
+    "back": "It is native to the lower Mississippi valley and was traded long before Europeans came; New Orleans cooks put it in the praline."
+   },
+   "items": [
+    "Pecan Mont Blanc"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-pecan-mont-blanc.json (history)"
+   ]
+  },
+  {
+   "key": "cremeux-creamy-french-cream",
+   "kind": "ingredient",
+   "name": "Crémeux, the creamy French cream",
+   "say": "kray-MUH",
+   "explain": "Crémeux is a French pastry term from the word for creamy. Classically it is a crème anglaise, cream, milk, egg yolks and sugar, emulsified with chocolate, set by the fat rather than by starch or whipped air; many professional recipes add gelatin. That makes it denser and glossier than a mousse.\n\nThe page prints a French crémeux and no flavor, so do not say it is chocolate; what ours is made with, and whether it is poured, piped or spooned, is for lineup.",
+   "card": {
+    "front": "What is a crémeux?",
+    "back": "A smooth French cream set by egg yolk and fat, classically a crème anglaise with chocolate, denser than a mousse; ours has no printed flavor."
+   },
+   "items": [
+    "Pecan Mont Blanc"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-pecan-mont-blanc.json (history, components)"
+   ]
   }
  ],
  "compare": [
@@ -83,6 +155,18 @@
      "label": "Peach and Bourbon Bread Pudding",
      "same": "Both are bread puddings: bread baked in a sweet custard.",
      "different": "The Table’s uses peaches and bourbon; ours uses panettone, the Italian Christmas bread, with salted caramel and vanilla bean ice cream, and the kitchen confirms what is in it."
+    }
+   ]
+  },
+  {
+   "item": "Pecan Mont Blanc",
+   "entries": [
+    {
+     "app": "table",
+     "ref": "lemon-posset-with-shortbread-fingers",
+     "label": "Lemon Posset with Shortbread Fingers",
+     "same": "Both pair a smooth cream with shortbread.",
+     "different": "The Table’s is a set lemon cream with shortbread fingers; ours is a pecan Mont Blanc with a French crémeux; the kitchen confirms the build."
     }
    ]
   }

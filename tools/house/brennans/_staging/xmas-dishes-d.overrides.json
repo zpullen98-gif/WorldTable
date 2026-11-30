@@ -185,6 +185,191 @@
    },
    "reason": "A guest who asks for the bread pudding may mean either; one is served on one night, the other on the dessert menu.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, second line); research/menu-2026-11-29-panettone-bread-pudding.json"
+  },
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Pecan Mont Blanc",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Shortbread, Pecan Cream, French Crémeux",
+    "parts": {
+     "main": "a Mont Blanc made with pecan, classically a peak of sweet chestnut strands over cream, here with pecan cream",
+     "technique": "built as a plated dessert; learn at lineup how the kitchen builds it, its shape and whether the pecan cream is piped",
+     "sauce": "none printed",
+     "sides": "shortbread, pecan cream and a French crémeux, a smooth rich cream",
+     "taste": "rich, nutty and creamy: buttery crisp shortbread, toasted pecan and a smooth French cream"
+    },
+    "lines": {
+     "s10": "For a nutty ending tonight, I’d have the Pecan Mont Blanc, with shortbread, pecan cream and a French crémeux.",
+     "s20": "If you’d like something nutty and creamy to finish tonight, I’d steer you to the Pecan Mont Blanc. Picture the French mountain dessert made with pecan, with buttery shortbread and a smooth French crémeux.",
+     "s45": "Since you’d like a nutty, creamy finish for Christmas Eve, I’d point you to the Pecan Mont Blanc. A Mont Blanc is a French dessert named for the Alpine peak, classically piled with chestnut cream, and ours is made with pecan. It comes with shortbread, the buttery Scottish biscuit, and a crémeux, a smooth French cream. Expect it rich, nutty and creamy, with a crisp bite from the shortbread."
+    },
+    "say": "Mont Blanc: mohn BLAHN. Crémeux: kray-MUH. Pecan: pih-KAHN.",
+    "guest": "A French Mont Blanc made with pecan: shortbread, pecan cream and a smooth French cream.",
+    "why": "A nutty dessert on the Christmas Eve Menu: the French Mont Blanc made with pecan, with shortbread and a French crémeux. Offer it to a guest who wants something rich and nutty to end the night.",
+    "origin": "The Mont Blanc is named for the Alpine peak, with its home disputed between Savoy, Piedmont and Paris, where the tea room Angelina made it famous after 1903; its classic filling is chestnut. Shortbread is a Scottish Christmas and Hogmanay biscuit. No source describes a pecan Mont Blanc: this plate is the kitchen’s own, and nothing ties it to a Brennan’s tradition.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists shortbread, pecan cream and a French crémeux for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "A Mont Blanc is a French dessert named for the Alpine mountain. Classically it is sweet chestnut puree pressed into strands and piled in a peak over whipped cream, often on a meringue. Ours is made with pecan: the page prints shortbread, pecan cream and a French crémeux. Shortbread is the buttery Scottish biscuit, and a crémeux is a smooth, rich French cream, set by egg yolk and fat.\n\nThe page prints no base, no meringue, no shape and no flavor for the crémeux, so learn how the kitchen builds it, and what the crémeux is flavored with, at lineup before you describe it to a guest. No source describes a pecan Mont Blanc, so do not call it a classic."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who wants something nutty, rich and creamy, and to anyone who likes a French pastry. Give the picture first: the snowy mountain dessert, made with pecan. Say: “For a nutty ending tonight, I’d have the Pecan Mont Blanc, with shortbread, pecan cream and a French crémeux.” Then offer a dessert wine by the bottle or the half, since the list prints no dessert wine by the glass: the Barbadillo Pale Cream Sherry is nutty and sweet."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: Where is a Mont Blanc from?\n\nAnswer: France and Italy both claim it; Paris made it famous around 1903.\n\nAsked: What is a crémeux?\n\nAnswer: A smooth, rich French cream, softer than a mousse. The page doesn’t say its flavor, so let me check with the kitchen.\n\nAsked: Is there chestnut in it?\n\nAnswer: The classic has chestnut, and ours is made with pecan; the page prints no chestnut."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints no chestnut, meringue, whipped cream, shape or crémeux flavor, so do not say the crémeux is chocolate, that there is meringue, or that the pecan is piped in strands until the kitchen tells you. Do not call it a classic Mont Blanc or a Brennan’s tradition. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; no source describes a pecan Mont Blanc, so the dish is said to be the kitchen’s own and what the page does not print is asked of the kitchen.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, third line); research/menu-2026-11-29-pecan-mont-blanc.json"
+  },
+  {
+   "target": "dish:Pecan Mont Blanc",
+   "field": "pairing",
+   "value": {
+    "wine": "Barbadillo ‘Pale Cream’ Sherry NV",
+    "why": "A cream Sherry: sweet and nutty, with the toasted nut note that echoes the pecan and the shortbread, and sweet enough for the plate.",
+    "sayIt": "With the Mont Blanc I’d pour the Barbadillo Pale Cream Sherry: sweet and nutty, lovely with pecan and shortbread.",
+    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. The pecan and the browned butter of the shortbread are nutty, and an aged Sherry has the same toasted nut note.",
+    "palate": "Rich cream and buttery shortbread coat the palate. The Sherry’s sweetness holds against them, its nutty flavor echoes the pecan, and its light acidity and a little spirit refresh the palate between bites.",
+    "principles": [
+     "sweet",
+     "fat"
+    ],
+    "second": "Niepoort Colheita Port 1997 (375 ml)",
+    "secondWhy": "For a guest who wants a fortified wine with more depth: a tawny style Port in a half bottle, sweet and nutty, with caramel and toasted nut notes.",
+    "stepUp": "",
+    "serve": "Offer it when the plates are cleared for dessert, by the bottle for the table.",
+    "avoid": "Avoid dry wines: against the cream and the pecan they taste thin and sour.",
+    "zeroProof": "Personality",
+    "zeroProofWhy": "its bubbles and tart cherry cut the cream; it carries brown sugar, so it is a sweet match."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs a pecan Mont Blanc; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of nutty fortified wines, so the pairing is marked as that reading. The list prints no glass price for either wine, so each is a bottle.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Barbadillo Pale Cream Sherry NV, $50; Niepoort Colheita Port 1997 375 ml, $120; Personality, spirit free); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic, doubts)"
+  },
+  {
+   "target": "dish:Pecan Mont Blanc",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Sandeman Late Bottled Vintage Port 1999",
+     "why": "A late bottled vintage Port: sweet, with dried fruit, chocolate and nut notes, rich enough for cream and shortbread.",
+     "sayIt": "To share, I’d open the Sandeman Late Bottled Vintage Port: sweet and rich, a good match for pecan."
+    },
+    "classic": {
+     "wine": "Broadbent ‘Single Cask’ Malvasia Madeira 500 ml 2009",
+     "why": "A sweet Malvasia Madeira: caramel, toasted nut and a bright acidity that lifts the cream.",
+     "sayIt": "I’d pour the Broadbent Malvasia Madeira: sweet, with toasted nut and bright acidity, lovely with pecan."
+    },
+    "splurge": {
+     "wine": "Dow’s Vintage Port 1985",
+     "why": "An aged vintage Port: sweet, rich and long, with dried fruit and a nutty depth.",
+     "sayIt": "To celebrate, I’d open the Dow’s 1985 Vintage Port: sweet, rich and long, for the pecan and cream."
+    },
+    "half": {
+     "wine": "Château Suduiraut Sauternes 2016 (375 ml)",
+     "why": "A Sauternes in a half bottle: sweet and rich with enough acidity to lift the cream.",
+     "sayIt": "For two of you, I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the Mont Blanc."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research reads as matches: nutty fortified wines and Sauternes.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Sandeman Late Bottled Vintage Port 1999, $75; Broadbent Single Cask Malvasia Madeira 500 ml 2009, $240; Dow’s Vintage Port 1985, $260; Suduiraut Sauternes 2016 375 ml, $135); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How is the Pecan Mont Blanc built on Christmas Eve: what is the base, is there meringue, and is the pecan cream piped in strands as a classic Mont Blanc is; what flavor is the French crémeux; is the shortbread a disc, a crumble or a biscuit; is there whipped cream or a garnish the page does not print? The page prints only Shortbread, Pecan Cream, French Crémeux.",
+    "askWhom": "chef",
+    "items": [
+     "Pecan Mont Blanc"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The page prints three parts and no base, shape or crémeux flavor; the technique part says so and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, third line); research/menu-2026-11-29-pecan-mont-blanc.json"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Pecan Mont Blanc (the Barbadillo Pale Cream Sherry by the bottle, with the Niepoort Colheita Port half second and Personality without alcohol, though it carries brown sugar) and the bottles (Sandeman Late Bottled Vintage Port 1999, Broadbent Malvasia Madeira, Dow’s 1985 Vintage Port, the Suduiraut Sauternes half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Pecan Mont Blanc"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; no source pairs this plate.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Mont Blanc",
+    "say": "mohn BLAHN",
+    "toGuest": "A Mont Blanc is a French dessert named for the Alpine peak, classically chestnut strands piled over cream.",
+    "items": [
+     "Pecan Mont Blanc"
+    ]
+   },
+   "reason": "The classic is chestnut; ours is made with pecan, and the build is for lineup.",
+   "source": "research/menu-2026-11-29-pecan-mont-blanc.json (terms, components)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Crémeux",
+    "say": "kray-MUH",
+    "toGuest": "A crémeux is a smooth, rich French cream, softer than a mousse.",
+    "items": [
+     "Pecan Mont Blanc"
+    ]
+   },
+   "reason": "A French pastry cream set by egg yolk and fat; the page prints no flavor.",
+   "source": "research/menu-2026-11-29-pecan-mont-blanc.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who asks what a Mont Blanc is",
+    "guest": "What is a Mont Blanc?",
+    "you": "It’s a French dessert named for the Alpine mountain, classically a peak of chestnut over cream. Ours is made with pecan.",
+    "principle": "Say the classic first and that ours uses pecan; never call it a classic.",
+    "items": [
+     "Pecan Mont Blanc"
+    ]
+   },
+   "reason": "The question the name draws; the research gives the classic and the page prints the pecan.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, third line); research/menu-2026-11-29-pecan-mont-blanc.json"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Pecan Mont Blanc",
+    "b": "New Orleans Bread Pudding",
+    "difference": "Both carry pecans. The Pecan Mont Blanc is a Christmas Eve dessert of shortbread, pecan cream and a French crémeux. The New Orleans Bread Pudding is on the dessert menu with whiskey caramel, buttermilk ice cream and pralines.",
+    "ask": "Are you thinking of the Mont Blanc on the Christmas Eve menu, or the pecan pralines on the bread pudding from our dessert menu?"
+   },
+   "reason": "A guest who asks for the pecan dessert may mean either; one is served on one night, the other on the dessert menu.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, third line); research/menu-2026-11-29-pecan-mont-blanc.json"
   }
  ]
 }
