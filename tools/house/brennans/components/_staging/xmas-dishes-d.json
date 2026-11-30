@@ -143,6 +143,78 @@
    "sources": [
     "research/menu-2026-11-29-pecan-mont-blanc.json (history, components)"
    ]
+  },
+  {
+   "key": "mulled-wine-from-rome-to-christmas",
+   "kind": "story",
+   "name": "Mulled wine, from Rome to Christmas",
+   "say": "MULD wine",
+   "explain": "Mulled wine is wine warmed with sugar and spices such as cinnamon and clove. Spiced wine is ancient: the Roman cookbook credited to Apicius has conditum paradoxum, wine with honey, pepper and saffron, and in the Middle Ages the sweet spiced wine called hippocras was taken as a tonic and at the end of a feast. Over the centuries it became a Christmas season drink, Gluhwein in Germany and vin chaud in France.\n\nHere pears are poached in it; the page prints no wine color or spice, so those are for lineup.",
+   "card": {
+    "front": "What is mulled wine?",
+    "back": "Wine warmed with sugar and spices, an ancient drink that grew tied to Christmas; the medieval version was called hippocras."
+   },
+   "items": [
+    "Mulled Wine Poached Pears"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-mulled-wine-poached-pears.json (history, doubts)"
+   ]
+  },
+  {
+   "key": "pears-in-wine-not-belle-helene",
+   "kind": "story",
+   "name": "Pears in wine, not Belle Hélène",
+   "say": "PAIRS in wine",
+   "explain": "Pears cooked in red wine are an old French dessert, poire au vin rouge, also called poire à la Beaujolaise for the wine region some sources think it comes from. Poaching itself is ancient, and Apicius has recipes for it. Poire Belle Hélène, credited to Escoffier about 1864, is a different dish: pears in vanilla syrup with chocolate sauce, not wine.\n\nOurs is poached in mulled wine, and the page prints neither the color of the wine nor the pear, so say only what it prints and ask the kitchen for the rest.",
+   "card": {
+    "front": "Are poached pears Belle Hélène?",
+    "back": "No. Belle Hélène is pears in vanilla syrup with chocolate sauce, credited to Escoffier; pears in wine are an older French dessert."
+   },
+   "items": [
+    "Mulled Wine Poached Pears"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-mulled-wine-poached-pears.json (history, mixUps)"
+   ]
+  },
+  {
+   "key": "eggnog-anglaise-posset-to-custard",
+   "kind": "ingredient",
+   "name": "Eggnog anglaise, from posset to custard",
+   "say": "EG-nog ahn-GLAYZ",
+   "explain": "An anglaise is a pouring custard of cream or milk, egg yolks and sugar. Eggnog the drink descends from posset, a hot medieval British drink of curdled milk with wine or ale, with eggs added later; colonial America made it with rum. Sources disagree on the word: Britannica dates eggnog to 1775 and PBS to 1799.\n\nAn eggnog anglaise is a custard flavored like the drink. What flavors ours, whether it is cooked as a custard, and whether it holds spirit, is for lineup, so ask the kitchen before you tell a guest.",
+   "card": {
+    "front": "What is an eggnog anglaise?",
+    "back": "A pouring custard of cream, egg yolks and sugar flavored like eggnog, a drink that descends from the medieval posset."
+   },
+   "items": [
+    "Mulled Wine Poached Pears"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-mulled-wine-poached-pears.json (history, terms)"
+   ]
+  },
+  {
+   "key": "candied-orange-peel-in-syrup",
+   "kind": "ingredient",
+   "name": "Candied orange, peel in sugar syrup",
+   "say": "KAN-deed OR-inj",
+   "explain": "Candied orange is orange peel simmered in sugar syrup until the syrup replaces its moisture, leaving it sweet, glossy and chewy, with a little bitterness left from the peel. Candying fruit is old: one encyclopedia entry has candied fruit since the 14th century, and sources have the Egyptians, Greeks and Romans soaking peel in honey. No source we found ties candied orange to Christmas.\n\nWhether ours is made in house, how it is cut and how sweet it is, is for lineup.",
+   "card": {
+    "front": "What is candied orange?",
+    "back": "Orange peel simmered in sugar syrup until sweet and glossy with a little bitterness left; candying fruit goes back to the 14th century."
+   },
+   "items": [
+    "Mulled Wine Poached Pears"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-mulled-wine-poached-pears.json (history, components)"
+   ]
   }
  ],
  "compare": [
@@ -167,6 +239,18 @@
      "label": "Lemon Posset with Shortbread Fingers",
      "same": "Both pair a smooth cream with shortbread.",
      "different": "The Table’s is a set lemon cream with shortbread fingers; ours is a pecan Mont Blanc with a French crémeux; the kitchen confirms the build."
+    }
+   ]
+  },
+  {
+   "item": "Mulled Wine Poached Pears",
+   "entries": [
+    {
+     "app": "table",
+     "ref": "creme-anglaise-stirred-to-the-nappe",
+     "label": "Creme Anglaise, Stirred to the Nappe",
+     "same": "Both are pouring custards of cream, egg yolks and sugar.",
+     "different": "The Table’s is stirred to coat a spoon; ours is flavored like eggnog, and the kitchen confirms how it is made."
     }
    ]
   }

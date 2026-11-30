@@ -370,6 +370,191 @@
    },
    "reason": "A guest who asks for the pecan dessert may mean either; one is served on one night, the other on the dessert menu.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, third line); research/menu-2026-11-29-pecan-mont-blanc.json"
+  },
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Mulled Wine Poached Pears",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Eggnog Anglaise, Candied Orange",
+    "parts": {
+     "main": "pears poached in mulled wine, which is wine warmed with sugar and spices, cooked gently until soft",
+     "technique": "poached in mulled wine; learn at lineup which wine and spices, which pear, and whether it is served warm",
+     "sauce": "eggnog anglaise, a pouring custard flavored like eggnog",
+     "sides": "candied orange, orange peel cooked in sugar",
+     "taste": "sweet, spiced and fruity: soft pears, warm spice, a smooth custard and a bright, slightly bitter orange"
+    },
+    "lines": {
+     "s10": "For a festive ending tonight, I’d have the Mulled Wine Poached Pears, with eggnog anglaise and candied orange.",
+     "s20": "If you’d like something festive and fruity to finish tonight, I’d steer you to the Mulled Wine Poached Pears. Picture soft pears cooked in spiced holiday wine, with an eggnog custard and candied orange.",
+     "s45": "Since you’d like a festive finish for Christmas Eve, I’d point you to the Mulled Wine Poached Pears. Mulled wine is wine warmed with sugar and spices, a winter holiday drink, and here pears are poached in it until soft. They come with an eggnog anglaise, a smooth custard flavored like the holiday drink, and candied orange. Expect it sweet, spiced and fruity, with a smooth custard."
+    },
+    "say": "Mulled: MULD. Anglaise: ahn-GLAYZ. Eggnog: EG-nog.",
+    "guest": "Pears poached in spiced holiday wine, with an eggnog custard and candied orange.",
+    "why": "A fruit dessert on the Christmas Eve Menu that puts two holiday drinks on one plate: pears poached in mulled wine and an eggnog anglaise. Offer it to a guest who wants something fruity and lighter than cream or pastry to end the night.",
+    "origin": "Spiced wine goes back to Rome and, as hippocras, to the Middle Ages, and mulled wine is a Christmas season drink. Pears in wine are an old French dessert; Belle Hélène, credited to Escoffier, is pears in vanilla syrup, not wine. Eggnog descends from the medieval posset. Candied orange is peel cooked in sugar. No source ties this plate to Brennan’s or New Orleans.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists eggnog anglaise and candied orange for this one, and the pears are poached in wine; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "Mulled wine is wine warmed with sugar and warm spices such as cinnamon and clove, a winter holiday drink that goes back to Rome and the medieval hippocras. Here pears are poached in it, simmered gently until soft. The page prints an eggnog anglaise and candied orange with them. An anglaise is a pouring custard of cream or milk, egg yolks and sugar, and this one is flavored like eggnog; candied orange is peel cooked in sugar syrup.\n\nThe page prints no wine color, pear, spice or temperature, and no spirit in the custard, so learn those at lineup before you describe the plate to a guest. Pears in wine are an old French dessert, not a Brennan’s one, and the page says nothing of a tradition at the restaurant."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who wants something fruity and festive, and to anyone who loves holiday flavors, since two holiday drinks share the plate. Give the picture first: soft pears in spiced holiday wine. Say: “For a festive ending tonight, I’d have the Mulled Wine Poached Pears, with eggnog anglaise and candied orange.” Then offer a dessert wine by the bottle or the half, since the list prints no dessert wine by the glass: the Hexamer Riesling Spätlese, sweet with pear and apple fruit."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What is mulled wine?\n\nAnswer: Wine warmed with sugar and spices like cinnamon and clove, a winter holiday drink. Here the pears are poached in it.\n\nAsked: Is the custard boozy?\n\nAnswer: The page doesn’t say, so let me check with the kitchen. Eggnog the drink often holds spirit, but I won’t promise it here.\n\nAsked: Is it like Pears Belle Hélène?\n\nAnswer: Not quite: Belle Hélène is pears in vanilla syrup. These are cooked in spiced wine."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints no wine color, pear, spice, temperature or spirit, so do not say the wine is red, that the dish is warm, or that the custard or pears contain spirit until the kitchen tells you; the pears are poached in wine, so do not call it alcohol free. Do not call it a Brennan’s tradition. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on mulled wine and eggnog being holiday drinks, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, fourth line); research/menu-2026-11-29-mulled-wine-poached-pears.json"
+  },
+  {
+   "target": "dish:Mulled Wine Poached Pears",
+   "field": "pairing",
+   "value": {
+    "wine": "Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+    "why": "A sweet German Riesling: pear and apple fruit that echoes the pears, with the acidity to lift the custard.",
+    "sayIt": "With the poached pears I’d open the Hexamer Riesling Spätlese: sweet, with pear and apple fruit, and bright acidity for the custard.",
+    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. Pear is a flavor of a sweet Riesling, so the wine echoes the fruit, and its acidity cuts the custard and the syrup.",
+    "palate": "Spiced wine syrup and a smooth custard coat the palate. The Riesling’s sweetness holds against them, its pear fruit echoes the pears, and its acidity refreshes the palate between bites.",
+    "principles": [
+     "sweet",
+     "acid"
+    ],
+    "second": "Château Climens Barsac Premier Cru Classé 2010",
+    "secondWhy": "For a guest who wants a richer wine: a Barsac, sweet and honeyed with enough acidity to lift the custard.",
+    "stepUp": "",
+    "serve": "Offer it when the plates are cleared for dessert, by the bottle for the table.",
+    "avoid": "Avoid dry wines and tannic reds: dry wines taste thin and sour against the syrup, and tannin turns bitter beside the custard.",
+    "zeroProof": "Personality",
+    "zeroProofWhy": "its bubbles and tart cherry lift the custard; it carries brown sugar, so it is a sweet match."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs this plate; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of sweet Riesling and Chenin with pears. The list prints no glass price for either wine, so each is a bottle.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010, $85; Château Climens Barsac 2010, $200; Personality, spirit free); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic, doubts)"
+  },
+  {
+   "target": "dish:Mulled Wine Poached Pears",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+     "why": "A sweet Mosel Riesling: peach and pear fruit with bright acidity, for the pears and the custard.",
+     "sayIt": "To share, I’d open the Dr. Hermann Spätlese: sweet Mosel Riesling with pear fruit and bright acidity."
+    },
+    "classic": {
+     "wine": "Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+     "why": "A sweet Vouvray: ripe pear, quince and honey with a lifting acidity.",
+     "sayIt": "I’d pour the Huet Vouvray Moelleux: sweet Chenin Blanc with ripe pear and honey, lovely with poached pears."
+    },
+    "splurge": {
+     "wine": "Trimbach Gewurztraminer Vendanges Tardives 2007",
+     "why": "A late harvest Gewurztraminer from Alsace: sweet and rich, with spice that echoes the mulling spices.",
+     "sayIt": "To celebrate, I’d open the Trimbach Vendanges Tardives: sweet, rich Alsace Gewurztraminer with spice for the pears."
+    },
+    "half": {
+     "wine": "Dönnhoff ‘Oberhäuser Brücke’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+     "why": "A sweet Nahe Riesling Auslese in a half bottle: ripe pear and honey, with bright acidity.",
+     "sayIt": "For two of you, I’d open a half bottle of the Dönnhoff Auslese: sweet Nahe Riesling, ripe pear, for the pears."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present list for the styles the research reads as matches: sweet Riesling and Chenin, and a spiced Gewurztraminer.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Dr. Hermann Ürziger Würzgarten Spätlese Goldkapsel 2018, $95; Huet Le Mont Vouvray Moelleux 2009, $135; Trimbach Gewurztraminer Vendanges Tardives 2007, $295; Dönnhoff Oberhäuser Brücke Auslese Goldkapsel 2023 375 ml, $135); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How are the Mulled Wine Poached Pears built on Christmas Eve: what wine and spices is the mulled wine, which pear, whole or halved, and is it served warm or cold; what flavors the eggnog anglaise and does it hold spirit; is the candied orange house made; is anything else on the plate? The page prints only Eggnog Anglaise, Candied Orange.",
+    "askWhom": "chef",
+    "items": [
+     "Mulled Wine Poached Pears"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The page prints the anglaise and the orange and no wine color, pear, spice, temperature or spirit; the technique part says so and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, fourth line); research/menu-2026-11-29-mulled-wine-poached-pears.json"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Mulled Wine Poached Pears (the Hexamer Riesling Spätlese by the bottle, with the Climens Barsac second and Personality without alcohol, though it carries brown sugar) and the bottles (Dr. Hermann Spätlese, Huet Vouvray Moelleux, Trimbach Vendanges Tardives, the Dönnhoff Auslese half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Mulled Wine Poached Pears"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; no source pairs this plate.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Eggnog anglaise",
+    "say": "EG-nog ahn-GLAYZ",
+    "toGuest": "An eggnog anglaise is a smooth pouring custard of cream or milk, egg yolks and sugar, flavored like eggnog.",
+    "items": [
+     "Mulled Wine Poached Pears"
+    ]
+   },
+   "reason": "A pouring custard flavored like the holiday drink; the flavoring is for lineup.",
+   "source": "research/menu-2026-11-29-mulled-wine-poached-pears.json (terms, components)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Mulled wine",
+    "say": "MULD wine",
+    "toGuest": "Mulled wine is wine warmed with sugar and spices, a winter holiday drink.",
+    "items": [
+     "Mulled Wine Poached Pears"
+    ]
+   },
+   "reason": "Warmed spiced wine; what wine and spices ours uses is for lineup.",
+   "source": "research/menu-2026-11-29-mulled-wine-poached-pears.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who asks what mulled wine is",
+    "guest": "What is mulled wine?",
+    "you": "It’s wine warmed with sugar and spices like cinnamon and clove, a winter holiday drink. Here the pears are poached in it.",
+    "principle": "Say what it is in a line and never say the wine is red or warm; the page does not print either.",
+    "items": [
+     "Mulled Wine Poached Pears"
+    ]
+   },
+   "reason": "The question the name draws; the research gives the drink and the page prints no color or temperature.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, fourth line); research/menu-2026-11-29-mulled-wine-poached-pears.json"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Mulled Wine Poached Pears",
+    "b": "Pineapple Tarte Tatin",
+    "difference": "Both are fruit desserts cooked in sugar. The Mulled Wine Poached Pears are a Christmas Eve dessert of pears poached in spiced wine, with an eggnog anglaise and candied orange. The Pineapple Tarte Tatin is on the dessert menu: charred pineapple on puff pastry with anglaise and vanilla mousse.",
+    "ask": "Are you thinking of the pears in mulled wine on the Christmas Eve menu, or the Pineapple Tarte Tatin from our dessert menu?"
+   },
+   "reason": "A guest who asks for the fruit dessert may mean either; the one fruit dessert on the regular menu is the Pineapple Tarte Tatin, which is cooked in sugar, not wine.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (DESSERTS, fourth line); research/menu-2026-11-29-mulled-wine-poached-pears.json"
   }
  ]
 }
