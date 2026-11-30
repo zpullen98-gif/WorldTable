@@ -36,7 +36,7 @@
      },
      {
       "q": "How do I sell it?",
-      "a": "Offer it to the guest who wants a sweet, soft ending, and to anyone who loves the Christmas bread. Give the picture first: a bread pudding built on the Italian Christmas bread. Say: “To end Christmas Eve sweetly, I’d have the Panettone Bread Pudding, with salted caramel and vanilla bean ice cream.” Then offer a dessert wine by the bottle or the half: the list prints no dessert wine by the glass, so offer it for the table. The Feist Late Bottled Vintage Port is sweet with dried fruit and caramel notes."
+      "a": "Offer it to the guest who wants a sweet, soft ending, and to anyone who loves the Christmas bread. Give the picture first: a bread pudding built on the Italian Christmas bread. Say: “To end Christmas Eve sweetly, I’d have the Panettone Bread Pudding, with salted caramel and vanilla bean ice cream.” Then offer a dessert wine by the glass, or by the bottle or the half for the table. The Roumieu Sauternes is sweet, with honey and apricot."
      },
      {
       "q": "What do guests ask?",
@@ -55,25 +55,26 @@
    "target": "dish:Panettone Bread Pudding",
    "field": "pairing",
    "value": {
-    "wine": "Feist Late Bottled Vintage Port 2006",
-    "why": "A late bottled vintage Port: sweet, with dried fruit and a caramel note, as sweet as the pudding so it does not taste thin beside it.",
-    "sayIt": "With the bread pudding I’d open the Feist Late Bottled Vintage Port: sweet and rich, with dried fruit that sings with the caramel.",
-    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. The caramel, the fruited bread and the cream are sweet and rich, and a sweet Port echoes the dried fruit and caramel.",
-    "palate": "Sweet bread, caramel and cold cream coat the palate. The Port’s sweetness matches them, its dried fruit echoes the fruited bread, and its tannin and a little spirit clean the cream between bites.",
+    "wine": "Château Roumieu Sauternes 2024",
+    "why": "Honeyed young Sauternes with apricot and candied citrus: sweet enough for the caramel, with the acidity to lift the cream.",
+    "sayIt": "With the bread pudding I’d pour the Roumieu Sauternes: honey and apricot for the caramel, and bright enough for the cream.",
+    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. The Roumieu is a young Sauternes from Barsac, made sweet by noble rot, with honey, apricot and candied citrus, and our dessert menu pours it with the New Orleans Bread Pudding. Its acidity lifts the cream and the caramel, so the pudding does not taste heavy.",
+    "palate": "Sweet fruited bread, salted caramel and cold cream coat the palate. The Sauternes holds its own against them, its honey and apricot echo the caramel and the fruited bread, and its acidity cuts the cream between bites, so each spoonful tastes fresh.",
     "principles": [
      "sweet",
+     "acid",
      "fat"
     ],
-    "second": "Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
-    "secondWhy": "For a guest who wants bubbles: a demi sec Champagne in a half bottle, sweet enough to keep up and with fizz to lift the cream.",
+    "second": "Royal Tokaji ‘Late Harvest’ Tokaji 2019",
+    "secondWhy": "For a guest who wants another sweet glass: late harvest Tokaji, with apricot, honey and orange blossom and the fresh acidity of Furmint, for the caramel and the fruited bread.",
     "stepUp": "",
-    "serve": "Offer it when the plates are cleared for dessert, by the bottle for the table.",
+    "serve": "Offer it when the plates are cleared for dessert, by the glass, or by the bottle or the half for the table.",
     "avoid": "Avoid dry wines: against the caramel and cream they taste thin and sour.",
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry cut the cream; it carries brown sugar, so it is a sweet match."
    },
-   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research gives the rule that a dessert wine must be as sweet as the plate and names late bottled vintage Port, Sauternes and Coteaux du Layon; the Feist Port is the lowest priced of the Ports and the list prints no glass price, so it is a bottle.",
-   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Feist Late Bottled Vintage Port 2006, $60; Laurent-Perrier Harmony Demi Sec NV 375 ml, $85; Personality, spirit free); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic)"
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word.  Edited in place by the sommelier pass of 30 November 2026: the dessert menu of 29 November prints dessert wines by the glass, so the glass is now a served glass (the draft read the list as bottle only) and the earlier pick moves out of the pairing. Both glasses are poured on the dessert menu at the prices it prints; the Feist Port and the Laurent-Perrier Harmony half leave the pairing.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Feist Late Bottled Vintage Port 2006, $60; Laurent-Perrier Harmony Demi Sec NV 375 ml, $85; Personality, spirit free); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic); page:brennansneworleans-dessert-2026-11-29.txt (the dessert pours with their glass prices)"
   },
   {
    "target": "dish:Panettone Bread Pudding",
@@ -121,15 +122,15 @@
    "target": "ask:+",
    "op": "add",
    "value": {
-    "question": "Confirm the first pick for the Panettone Bread Pudding (the Feist Late Bottled Vintage Port by the bottle, with the Laurent-Perrier Harmony Demi Sec half second and Personality without alcohol, though it carries brown sugar) and the bottles (Baumard Coteaux du Layon, Huet Vouvray Moelleux, Graham’s 1983 Vintage Port, the Suduiraut Sauternes half) before Christmas Eve service.",
+    "question": "Confirm the first pick for the Panettone Bread Pudding (the Roumieu Sauternes by the glass, with the Royal Tokaji Late Harvest second and Personality without alcohol, though it carries brown sugar) and the bottles (Baumard Coteaux du Layon, Huet Vouvray Moelleux, Graham’s 1983 Vintage Port, the Suduiraut Sauternes half) before Christmas Eve service.",
     "askWhom": "sommelier",
     "items": [
      "Panettone Bread Pudding"
     ],
     "until": "Christmas Eve Menu"
    },
-   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; the list prints no dessert wine by the glass.",
-   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic)"
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; the dessert menu of 29 November prints dessert wines by the glass, and the glass named here is one of them.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-panettone-bread-pudding.json (pairingLogic); page:brennansneworleans-dessert-2026-11-29.txt (the dessert pours with their glass prices)"
   },
   {
    "target": "term:+",
@@ -221,7 +222,7 @@
      },
      {
       "q": "How do I sell it?",
-      "a": "Offer it to the guest who wants something nutty, rich and creamy, and to anyone who likes a French pastry. Give the picture first: the snowy mountain dessert, made with pecan. Say: “For a nutty ending tonight, I’d have the Pecan Mont Blanc, with shortbread, pecan cream and a French crémeux.” Then offer a dessert wine by the bottle or the half, since the list prints no dessert wine by the glass: the Barbadillo Pale Cream Sherry is nutty and sweet."
+      "a": "Offer it to the guest who wants something nutty, rich and creamy, and to anyone who likes a French pastry. Give the picture first: the snowy mountain dessert, made with pecan. Say: “For a nutty ending tonight, I’d have the Pecan Mont Blanc, with shortbread, pecan cream and a French crémeux.” Then offer a dessert wine by the glass, or by the bottle or the half for the table: the Chapoutier Banyuls is sweet, with fig and cocoa."
      },
      {
       "q": "What do guests ask?",
@@ -240,11 +241,11 @@
    "target": "dish:Pecan Mont Blanc",
    "field": "pairing",
    "value": {
-    "wine": "Barbadillo ‘Pale Cream’ Sherry NV",
-    "why": "A cream Sherry: sweet and nutty, with the toasted nut note that echoes the pecan and the shortbread, and sweet enough for the plate.",
-    "sayIt": "With the Mont Blanc I’d pour the Barbadillo Pale Cream Sherry: sweet and nutty, lovely with pecan and shortbread.",
-    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. The pecan and the browned butter of the shortbread are nutty, and an aged Sherry has the same toasted nut note.",
-    "palate": "Rich cream and buttery shortbread coat the palate. The Sherry’s sweetness holds against them, its nutty flavor echoes the pecan, and its light acidity and a little spirit refresh the palate between bites.",
+    "wine": "M. Chapoutier Banyuls 2012",
+    "why": "A sweet fortified Grenache: fig, cocoa and spice with fine tannins, rich enough for pecan cream and shortbread.",
+    "sayIt": "With the Mont Blanc I’d pour the Chapoutier Banyuls: sweet, with fig and cocoa, lovely beside pecan and cream.",
+    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. Banyuls is Grenache whose fermentation is stopped with grape spirit, so the grape’s own sugar stays; the Chapoutier is sweet and long, with black fruit, cocoa, fig and spice, and our dessert menu pours it with the Snickers. Its fig and cocoa sit beside the toasted pecan and the browned butter of the shortbread.",
+    "palate": "Rich cream and buttery shortbread coat the palate. The Banyuls’ sweetness holds against them, its fig and cocoa echo the toasted pecan, and its fine tannins and a little spirit refresh the palate between bites.",
     "principles": [
      "sweet",
      "fat"
@@ -252,13 +253,13 @@
     "second": "Niepoort Colheita Port 1997 (375 ml)",
     "secondWhy": "For a guest who wants a fortified wine with more depth: a tawny style Port in a half bottle, sweet and nutty, with caramel and toasted nut notes.",
     "stepUp": "",
-    "serve": "Offer it when the plates are cleared for dessert, by the bottle for the table.",
+    "serve": "Offer it when the plates are cleared for dessert, by the glass, or by the bottle or the half for the table.",
     "avoid": "Avoid dry wines: against the cream and the pecan they taste thin and sour.",
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry cut the cream; it carries brown sugar, so it is a sweet match."
    },
-   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs a pecan Mont Blanc; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of nutty fortified wines, so the pairing is marked as that reading. The list prints no glass price for either wine, so each is a bottle.",
-   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Barbadillo Pale Cream Sherry NV, $50; Niepoort Colheita Port 1997 375 ml, $120; Personality, spirit free); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic, doubts)"
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word.  Edited in place by the sommelier pass of 30 November 2026: the dessert menu of 29 November prints dessert wines by the glass, so the glass is now a served glass (the draft read the list as bottle only) and the earlier pick moves out of the pairing. The Niepoort Colheita half stays the second, a bottle for a guest who wants a nuttier fortified wine; the Barbadillo Pale Cream is a bottle only and leaves the pairing.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Barbadillo Pale Cream Sherry NV, $50; Niepoort Colheita Port 1997 375 ml, $120; Personality, spirit free); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic, doubts); page:brennansneworleans-dessert-2026-11-29.txt (the dessert pours with their glass prices)"
   },
   {
    "target": "dish:Pecan Mont Blanc",
@@ -306,15 +307,15 @@
    "target": "ask:+",
    "op": "add",
    "value": {
-    "question": "Confirm the first pick for the Pecan Mont Blanc (the Barbadillo Pale Cream Sherry by the bottle, with the Niepoort Colheita Port half second and Personality without alcohol, though it carries brown sugar) and the bottles (Sandeman Late Bottled Vintage Port 1999, Broadbent Malvasia Madeira, Dow’s 1985 Vintage Port, the Suduiraut Sauternes half) before Christmas Eve service.",
+    "question": "Confirm the first pick for the Pecan Mont Blanc (the Chapoutier Banyuls by the glass, with the Niepoort Colheita Port half second and Personality without alcohol, though it carries brown sugar) and the bottles (Sandeman Late Bottled Vintage Port 1999, Broadbent Malvasia Madeira, Dow’s 1985 Vintage Port, the Suduiraut Sauternes half) before Christmas Eve service.",
     "askWhom": "sommelier",
     "items": [
      "Pecan Mont Blanc"
     ],
     "until": "Christmas Eve Menu"
    },
-   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; no source pairs this plate.",
-   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic)"
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; the dessert menu of 29 November prints dessert wines by the glass, and the glass named here is one of them.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-pecan-mont-blanc.json (pairingLogic); page:brennansneworleans-dessert-2026-11-29.txt (the dessert pours with their glass prices)"
   },
   {
    "target": "term:+",
@@ -406,7 +407,7 @@
      },
      {
       "q": "How do I sell it?",
-      "a": "Offer it to the guest who wants something fruity and festive, and to anyone who loves holiday flavors, since two holiday drinks share the plate. Give the picture first: soft pears in spiced holiday wine. Say: “For a festive ending tonight, I’d have the Mulled Wine Poached Pears, with eggnog anglaise and candied orange.” Then offer a dessert wine by the bottle or the half, since the list prints no dessert wine by the glass: the Hexamer Riesling Spätlese, sweet with pear and apple fruit."
+      "a": "Offer it to the guest who wants something fruity and festive, and to anyone who loves holiday flavors, since two holiday drinks share the plate. Give the picture first: soft pears in spiced holiday wine. Say: “For a festive ending tonight, I’d have the Mulled Wine Poached Pears, with eggnog anglaise and candied orange.” Then offer a dessert wine by the glass, or by the bottle or the half for the table: the Durban Muscat is sweet, with orange blossom and apricot."
      },
      {
       "q": "What do guests ask?",
@@ -425,25 +426,25 @@
    "target": "dish:Mulled Wine Poached Pears",
    "field": "pairing",
    "value": {
-    "wine": "Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
-    "why": "A sweet German Riesling: pear and apple fruit that echoes the pears, with the acidity to lift the custard.",
-    "sayIt": "With the poached pears I’d open the Hexamer Riesling Spätlese: sweet, with pear and apple fruit, and bright acidity for the custard.",
-    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. Pear is a flavor of a sweet Riesling, so the wine echoes the fruit, and its acidity cuts the custard and the syrup.",
-    "palate": "Spiced wine syrup and a smooth custard coat the palate. The Riesling’s sweetness holds against them, its pear fruit echoes the pears, and its acidity refreshes the palate between bites.",
+    "wine": "Domaine de Durban Muscat de Beaumes-de-Venise 2021",
+    "why": "A sweet Muscat with orange blossom, apricot and ripe citrus: it meets the candied orange and holds against the syrup and the custard.",
+    "sayIt": "With the poached pears I’d pour the Durban Muscat: sweet, with orange blossom and apricot, lovely with candied orange.",
+    "whyThisWine": "The rule for dessert is a wine at least as sweet as the plate. The Durban is a Muscat de Beaumes-de-Venise: Muscat à petits grains with its fermentation stopped with grape spirit, so the sugar stays, with honeysuckle, orange blossom, apricot and ripe citrus. The citrus meets the candied orange, and the sweetness holds against the spiced syrup and the eggnog anglaise.",
+    "palate": "Spiced wine syrup and a smooth custard coat the palate. The Muscat’s sweetness holds against them, its orange blossom and ripe citrus meet the candied orange, its apricot sits beside the pears, and a little spirit keeps the finish clean.",
     "principles": [
      "sweet",
-     "acid"
+     "bridge"
     ],
-    "second": "Château Climens Barsac Premier Cru Classé 2010",
-    "secondWhy": "For a guest who wants a richer wine: a Barsac, sweet and honeyed with enough acidity to lift the custard.",
+    "second": "Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+    "secondWhy": "For a guest who wants a Riesling: a sweet Spätlese with pear and apple fruit that echoes the pears, and the acidity to lift the custard.",
     "stepUp": "",
-    "serve": "Offer it when the plates are cleared for dessert, by the bottle for the table.",
+    "serve": "Offer it when the plates are cleared for dessert, by the glass, or by the bottle or the half for the table.",
     "avoid": "Avoid dry wines and tannic reds: dry wines taste thin and sour against the syrup, and tannin turns bitter beside the custard.",
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry lift the custard; it carries brown sugar, so it is a sweet match."
    },
-   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. No source pairs this plate; the research gives the rule that a dessert wine must be as sweet as the plate and the writer's reading of sweet Riesling and Chenin with pears. The list prints no glass price for either wine, so each is a bottle.",
-   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010, $85; Château Climens Barsac 2010, $200; Personality, spirit free); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic, doubts)"
+   "reason": "Checked by the chunk d fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word.  Edited in place by the sommelier pass of 30 November 2026: the dessert menu of 29 November prints dessert wines by the glass, so the glass is now a served glass (the draft read the list as bottle only) and the earlier pick moves out of the pairing. The Hexamer Spätlese moves to the second, a bottle for the table; the Climens Barsac leaves the pairing.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010, $85; Château Climens Barsac 2010, $200; Personality, spirit free); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic, doubts); page:brennansneworleans-dessert-2026-11-29.txt (the dessert pours with their glass prices)"
   },
   {
    "target": "dish:Mulled Wine Poached Pears",
@@ -491,15 +492,15 @@
    "target": "ask:+",
    "op": "add",
    "value": {
-    "question": "Confirm the first pick for the Mulled Wine Poached Pears (the Hexamer Riesling Spätlese by the bottle, with the Climens Barsac second and Personality without alcohol, though it carries brown sugar) and the bottles (Dr. Hermann Spätlese, Huet Vouvray Moelleux, Trimbach Vendanges Tardives, the Dönnhoff Auslese half) before Christmas Eve service.",
+    "question": "Confirm the first pick for the Mulled Wine Poached Pears (the Durban Muscat de Beaumes-de-Venise by the glass, with the Hexamer Riesling Spätlese second and Personality without alcohol, though it carries brown sugar) and the bottles (Dr. Hermann Spätlese, Huet Vouvray Moelleux, Trimbach Vendanges Tardives, the Dönnhoff Auslese half) before Christmas Eve service.",
     "askWhom": "sommelier",
     "items": [
      "Mulled Wine Poached Pears"
     ],
     "until": "Christmas Eve Menu"
    },
-   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; no source pairs this plate.",
-   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic)"
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table; the dessert menu of 29 November prints dessert wines by the glass, and the glass named here is one of them.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026); research/menu-2026-11-29-mulled-wine-poached-pears.json (pairingLogic); page:brennansneworleans-dessert-2026-11-29.txt (the dessert pours with their glass prices)"
   },
   {
    "target": "term:+",
