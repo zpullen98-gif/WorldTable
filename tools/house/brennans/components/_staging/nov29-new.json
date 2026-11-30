@@ -5,10 +5,10 @@
    "kind": "technique",
    "name": "Brûlée, a crust of burnt sugar",
    "say": "broo-LAY",
-   "explain": "Brûlée is French for burnt. A thin, even layer of sugar is laid on a dry surface and melted with a moving flame or under a very hot broiler until it caramelizes and sets into a glassy crust that cracks under a spoon. The earliest printed crème brûlée is in Massialot, 1691; the English called it burnt cream.\n\nOn fruit the surface must be blotted dry, or the sugar turns to syrup, and the flame kept moving, or it scorches bitter. On the Brûléed Grapefruit the crust sits on the cut face of the fruit. Torch or broiler is a lineup question.",
+   "explain": "Brûlée is French for burnt. A thin, even layer of sugar is laid on a dry surface and melted with a moving flame or under a very hot broiler until it caramelizes and sets into a glassy crust that cracks under a spoon. The earliest printed crème brûlée is in Massialot, 1691; the English called it burnt cream.\n\nOn fruit the surface must be blotted dry, or the sugar turns to syrup, and the flame kept moving, or it scorches bitter. On the Brûléed Grapefruit the crust sits on the fruit; how the fruit is cut, and torch or broiler, are lineup questions.",
    "card": {
     "front": "What does brûléed mean on the grapefruit?",
-    "back": "Burnt, in French: sugar melted on the cut fruit until it sets into a thin, glassy caramel crust, the top of a crème brûlée."
+    "back": "Burnt, in French: sugar melted on the fruit until it sets into a thin, glassy caramel crust, the top of a crème brûlée."
    },
    "items": [
     "Brûléed Grapefruit"
@@ -168,7 +168,7 @@
    "kind": "ingredient",
    "name": "Speckled grits",
    "say": "",
-   "explain": "Speckled grits are whole kernel grits, ground from the dried corn kernel with its germ left in, usually between millstones, so dark flecks of germ show in the bowl. The germ holds oil, so they taste fuller of corn and keep less long than degerminated grits, whose germ and hull are taken out.\n\nOn the breakfast tasting’s Gulf Shrimp & Grits they are cooked with cheddar into a soft bowl under the shrimp, unlike the fried pimento cheese grit cake of the New Orleans Shrimp & Grits. Which grits the kitchen buys is for lineup.",
+   "explain": "Speckled grits are whole kernel grits, ground from the dried corn kernel with its germ left in, usually between millstones, so dark flecks of germ show in the bowl. The germ holds oil, so they taste fuller of corn and keep less long than degerminated grits, whose germ and hull are taken out.\n\nOn the breakfast tasting’s Gulf Shrimp & Grits the page prints them as speckled cheddar grits, unlike the fried pimento cheese grit cake of the New Orleans Shrimp & Grits. Which grits the kitchen buys is for lineup.",
    "card": {
     "front": "Why are speckled grits speckled?",
     "back": "They are ground from the whole kernel with the germ left in, so dark flecks of germ show and the corn tastes fuller."
@@ -185,11 +185,11 @@
    "key": "wine-story-pierre-sparr",
    "kind": "story",
    "name": "Pierre Sparr of Sigolsheim",
-   "say": "SPAR; SEE-gol-shime",
-   "explain": "Maison Pierre Sparr is a family wine house of Sigolsheim, in the heart of Alsace, whose history goes back to 1680, when the family winery was founded in the village; nine generations followed. Sigolsheim and its vineyards were destroyed in the Second World War, and the house was rebuilt after 1945. It now works from Sigolsheim and Beblenheim.\n\nTwo of its wines are ours: the Pierre Sparr Brut Rosé Crémant d’Alsace by the glass, all Pinot Noir made the Champagne way, and the Pinot Gris poured with the fourth course of the breakfast tasting. Both say Sparr, so name the right one.",
+   "say": "SHPAR; SEE-gol-shime",
+   "explain": "Pierre Sparr is an Alsace house whose family story begins at Sigolsheim, in the heart of Alsace, in 1680, when the family winery was founded in the village. Sigolsheim and its vineyards were destroyed in the Second World War, and the house was rebuilt after 1945. Since 2009 the name has belonged to the Cave de Beblenheim, a growers’ cooperative.\n\nTwo of its wines are ours: the Pierre Sparr Brut Rosé Crémant d’Alsace by the glass, all Pinot Noir made the Champagne way, and the Pinot Gris poured with the fourth course of the breakfast tasting. Both say Sparr, so name the right one.",
    "card": {
     "front": "Where is Pierre Sparr, and how old is the house?",
-    "back": "At Sigolsheim in Alsace, a family house whose history goes back to 1680; the village was rebuilt after the Second World War."
+    "back": "At Sigolsheim in Alsace, a house whose family story goes back to 1680; since 2009 it has belonged to the Cave de Beblenheim cooperative."
    },
    "items": [
     "Pierre Sparr Pinot Gris Alsace 2023",
@@ -205,7 +205,7 @@
    "kind": "story",
    "name": "Tokaj and Royal Tokaji",
    "say": "TOH-kai",
-   "explain": "Tokaj is a wine region of northeast Hungary, famous for sweet wine for centuries and the first in Europe to classify its vineyards, around 1700. Its grapes are chiefly Furmint, with Hárslevelű and Yellow Muscat; Furmint keeps a bright acidity even when the berries shrivel and take noble rot.\n\nRoyal Tokaji was founded at Mád in 1990, after the fall of Communism, with some sixty local growers. Its Late Harvest is picked by partial bunch selection, ripe, overripe and nobly rotten berries together, and aged in Hungarian oak. It is not an Aszú, the wine of berries picked one by one.",
+   "explain": "Tokaj is a wine region of northeast Hungary, famous for sweet wine for centuries and one of the first in Europe to rank its vineyards and fix its borders, in the eighteenth century. Its grapes are chiefly Furmint, with Hárslevelű and Yellow Muscat; Furmint keeps a bright acidity even when the berries shrivel and take noble rot.\n\nRoyal Tokaji was founded at Mád in 1990, after the fall of Communism, with some sixty local growers. Its Late Harvest is picked by partial bunch selection, ripe, overripe and nobly rotten berries together, with a few months in Hungarian oak. It is not an Aszú, the wine of berries picked one by one.",
    "card": {
     "front": "What is the difference between a late harvest Tokaji and an Aszú?",
     "back": "Late harvest is picked by the bunch, ripe and nobly rotten berries together; Aszú is made from rotten berries picked one by one."
@@ -260,7 +260,7 @@
    "kind": "story",
    "name": "Pimm’s and the Pimm’s Cup",
    "say": "PIMZ",
-   "explain": "Pimm’s No. 1 Cup is a gin based English fruit cup, bottled at about 25 percent alcohol, first made at James Pimm’s oyster bar in London sometime between 1823 and 1840 and sold as the house cup. Long with lemonade, fruit and cucumber, it became the Pimm’s Cup, the English summer drink.\n\nNew Orleans claims it too: the Napoleon House in the French Quarter made a Pimm’s Cup with a cucumber its house drink in the 1940s. Our Everything’s Peachy at Bubbles adds peach liqueur and tops it with sparkling wine.",
+   "explain": "Pimm’s No. 1 Cup is a gin based English fruit cup, bottled at about 25 percent alcohol, first made at James Pimm’s oyster bar in London sometime between 1823 and 1840 and sold as the house cup. Long with lemonade, fruit and cucumber, it became the Pimm’s Cup, the English summer drink.\n\nNew Orleans claims it too: the Napoleon House in the French Quarter has long made a Pimm’s Cup with a cucumber its house drink. Our Everything’s Peachy at Bubbles adds peach liqueur and tops it with sparkling wine.",
    "card": {
     "front": "What is Pimm’s, and where does New Orleans come in?",
     "back": "A gin based English fruit cup from James Pimm’s London oyster bar; the Napoleon House made the Pimm’s Cup a French Quarter drink."
@@ -319,7 +319,7 @@
      "ref": "",
      "label": "Charleston shrimp and grits",
      "same": "Shrimp over a bowl of soft grits, a coastal breakfast dish of the South.",
-     "different": "Ours is Creole: a tomato Creole sauce with tasso over speckled cheddar grits, as a tasting course."
+     "different": "Ours is Creole: Louisiana shrimp, tasso and a tomato Creole sauce with speckled cheddar grits, as a tasting course."
     }
    ]
   }

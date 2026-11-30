@@ -1,5 +1,5 @@
 {
- "about": "DRAFT for the fact checker, written by the new regular records writer on 30 November 2026: the regular menu’s new records from the pages of 29 November 2026 (changes.json newItems and newWines), each filed whole. Three dishes (Brûléed Grapefruit, Satsuma Pancakes, Shrimp à la Plancha), each with its pairing, bottles, asks, terms, scenario and mix-up; the breakfast tasting’s new fourth course (Gulf Shrimp & Grits, its printed line and its pour, the Pierre Sparr Pinot Gris tasting pour); the four dessert pours at their glass prices; the cocktail Everything’s Peachy and the two cold pressed juices. Components: components/_staging/nov29-new.json. Research: research/menu-2026-11-29-bruleed-grapefruit.json, -satsuma-pancakes.json, -shrimp-a-la-plancha.json and -new-regular-items.json. It builds alone; the regular lane’s chunk files the Petite Filet Mignon, the Châteaumar and the Revive as past.",
+ "about": "Fact checked on 30 November 2026 (every record against its research and its page line; the wines' producers, grapes and ageing, the satsuma, Pimm's and Tokaj dates opened at their sources), written by the new regular records writer on 30 November 2026: the regular menu’s new records from the pages of 29 November 2026 (changes.json newItems and newWines), each filed whole. Three dishes (Brûléed Grapefruit, Satsuma Pancakes, Shrimp à la Plancha), each with its pairing, bottles, asks, terms, scenario and mix-up; the breakfast tasting’s new fourth course (Gulf Shrimp & Grits, its printed line and its pour, the Pierre Sparr Pinot Gris tasting pour); the four dessert pours at their glass prices; the cocktail Everything’s Peachy and the two cold pressed juices. Components: components/_staging/nov29-new.json. Research: research/menu-2026-11-29-bruleed-grapefruit.json, -satsuma-pancakes.json, -shrimp-a-la-plancha.json and -new-regular-items.json. It builds alone; the regular lane’s chunk files the Petite Filet Mignon, the Châteaumar and the Revive as past. The checker's corrections: Pierre Sparr has belonged to the Cave de Beblenheim cooperative since 2009, so it is never called a family house, and Sparr is said SHPAR as the pack's Sparr card says; Tokaj is one of the first regions to rank its vineyards, in the eighteenth century, not the first around 1700; the Royal Tokaji Late Harvest has a few months in oak; Chapoutier makes wine in Roussillon (where it farms is not sourced); the Napoleon House date is dropped; the Sunrise is our pick, not the house's; and every word on how a plate is built that the page does not print (a halved grapefruit, a stack, syrup poured over, a soft bowl, tasso in the sauce, shrimp over the polenta) is cut.",
  "entries": [
   {
    "target": "dish:+",
@@ -19,7 +19,7 @@
     ],
     "description": "Vanilla anglaise, almond sponge, candied almonds",
     "parts": {
-     "main": "a halved grapefruit, its cut face sugared and burnt to a thin caramel crust",
+     "main": "grapefruit under a thin crust of burnt sugar",
      "technique": "brûléed: sugar burnt into a glassy crust, the finish of a crème brûlée; learn at lineup whether by torch or broiler",
      "sauce": "vanilla anglaise, a pourable stirred vanilla custard",
      "sides": "a soft almond sponge and crunchy candied almonds",
@@ -33,12 +33,12 @@
     "say": "Brûléed Grapefruit: broo-LAYD GRAYP-froot. Anglaise: ahn-GLEZ.",
     "guest": "A bright first course: grapefruit under a crackly burnt sugar crust, with a silky vanilla custard sauce, a soft almond cake and crunchy candied almonds.",
     "why": "The bright, sweet and tart opener among the breakfast and lunch starters; offer it to a guest who wants something light before the eggs.",
-    "origin": "Brûlée is French for burnt: the crust is the one on a crème brûlée, which Massialot printed in 1691, here burnt onto a halved grapefruit, a fruit first written down in Barbados in 1750. Ours comes with a vanilla anglaise, an almond sponge and candied almonds.",
+    "origin": "Brûlée is French for burnt: the crust is the one on a crème brûlée, which Massialot printed in 1691, here burnt onto grapefruit, a fruit first written down in Barbados in 1750. Ours comes with a vanilla anglaise, an almond sponge and candied almonds.",
     "serviceNote": "The breakfast and lunch page prints no allergen marks for any dish. It lists the grapefruit with vanilla anglaise, almond sponge and candied almonds; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "The Brûléed Grapefruit opens breakfast and lunch at $14.00: a grapefruit finished the way a crème brûlée is. The cut face is covered in sugar and burnt until it sets into a thin, glassy caramel crust, so the spoon cracks through sweet crust into sharp, juicy fruit. Brûlée is French for burnt; the earliest printed crème brûlée is in Massialot, 1691.\n\nBeside it the page prints three things. Vanilla anglaise, ahn-GLEZ, is crème anglaise, English cream: milk, yolks and sugar stirred until the custard coats a spoon, pourable rather than set. Almond sponge is a light cake made with ground almonds, and candied almonds bring crunch and more sweetness.\n\nThe plate tastes sweet and tart at once, with a little of the grapefruit’s bitterness, which lives in the pith. Which grapefruit, how the crust is burnt and how the plate is built are for lineup."
+      "a": "The Brûléed Grapefruit opens breakfast and lunch at $14.00: a grapefruit finished the way a crème brûlée is. Brûléed means sugar burnt until it sets into a thin, glassy caramel crust, so the spoon cracks through sweet crust into sharp, juicy fruit. Brûlée is French for burnt; the earliest printed crème brûlée is in Massialot, 1691.\n\nBeside it the page prints three things. Vanilla anglaise, ahn-GLEZ, is crème anglaise, English cream: milk, yolks and sugar stirred until the custard coats a spoon, pourable rather than set. Almond sponge is a light cake made with ground almonds, and candied almonds bring crunch and more sweetness.\n\nThe plate tastes sweet and tart at once, with a little of the grapefruit’s bitterness, which lives in the pith. Which grapefruit, how the crust is burnt and how the plate is built are for lineup."
      },
      {
       "q": "How do I sell it?",
@@ -54,7 +54,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. A new starter on the breakfast and lunch page of 29 November 2026 at $14.00, filed whole: the menu line as the change list writes it, the lines under the owner’s rulings, every fact from the research copy.",
+   "reason": "Fact checked 30 November 2026. A new starter on the breakfast and lunch page of 29 November 2026 at $14.00, filed whole: the menu line as the change list writes it, the lines under the owner’s rulings, every fact from the research copy.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Appetizers: Brûléed Grapefruit / Vanilla Anglaise, Almond Sponge, Candied Almonds $14.00), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-bruleed-grapefruit.json"
   },
   {
@@ -79,7 +79,7 @@
     "zeroProof": "New Orleans-Style Coffee with Chicory",
     "zeroProofWhy": "its dark roast meets the burnt sugar and resets the palate between spoonfuls."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a starter the page prints with no wine: off dry Mosel Riesling, the style the research names for a sweet and sharp plate, from the glasses on the present list; a sommelier ask confirms it.",
+   "reason": "Fact checked 30 November 2026. The pairing for a starter the page prints with no wine: off dry Mosel Riesling, the style the research names for a sweet and sharp plate, from the glasses on the present list; a sommelier ask confirms it.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (C.H. Berres ‘Old Vines’ Riesling 2022, $14 the glass; New Orleans-Style Coffee with Chicory, $11); research/menu-2026-11-29-bruleed-grapefruit.json (pairingLogic)"
   },
   {
@@ -107,7 +107,7 @@
      "sayIt": "For two of you, I’d open a half bottle of Laurent-Perrier Harmony: Champagne with sweetness to match the sugar."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles by price for a sweet and sharp starter: an off dry Riesling, a demi-sec rosé Champagne (the style the research names for citrus and sugar), a Saar Kabinett and a demi-sec half, all on the present bottle list.",
+   "reason": "Fact checked 30 November 2026. The bottles by price for a sweet and sharp starter: an off dry Riesling, a demi-sec rosé Champagne (the style the research names for citrus and sugar), a Saar Kabinett and a demi-sec half, all on the present bottle list.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Stein Weihwasser Feinherb 2023, $55; Moët Nectar Imperial Rosé Demi Sec, $180; Egon Müller Scharzhofberger Kabinett 2020, $395; Laurent-Perrier Harmony Demi Sec 375 ml, $85)"
   },
   {
@@ -121,7 +121,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The page prints three garnishes and no method; the technique part says so and the server describes the plate from what the kitchen confirms.",
+   "reason": "Fact checked 30 November 2026. The page prints three garnishes and no method; the technique part says so and the server describes the plate from what the kitchen confirms.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Appetizers), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-bruleed-grapefruit.json (lineupAsks)"
   },
   {
@@ -135,7 +135,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "reason": "Fact checked 30 November 2026. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
   },
   {
@@ -149,7 +149,7 @@
      "Brûléed Grapefruit"
     ]
    },
-   "reason": "DRAFT for the fact checker. The page prints the word and no term said what it is or how to say it.",
+   "reason": "Fact checked 30 November 2026. The page prints the word and no term said what it is or how to say it.",
    "source": "research/menu-2026-11-29-bruleed-grapefruit.json (terms)"
   },
   {
@@ -164,7 +164,7 @@
      "Brûléed Grapefruit"
     ]
    },
-   "reason": "DRAFT for the fact checker. The question the dish will draw at a brunch table: the research’s pairing logic says dry bubbles turn sour against sugar.",
+   "reason": "Fact checked 30 November 2026. The question the dish will draw at a brunch table: the research’s pairing logic says dry bubbles turn sour against sugar.",
    "source": "research/menu-2026-11-29-bruleed-grapefruit.json (pairingLogic.fails)"
   },
   {
@@ -176,7 +176,7 @@
     "difference": "Both are fruit with burnt sugar and an anglaise. The Brûléed Grapefruit is a breakfast and lunch starter, sugar burnt onto a grapefruit with vanilla anglaise. The Pineapple Tarte Tatin is a dessert, charred pineapple on puff pastry with a sweetened condensed anglaise.",
     "ask": "Would you like the grapefruit to start, or the pineapple tart for dessert?"
    },
-   "reason": "DRAFT for the fact checker. Two caramelized fruits with an anglaise on the same pages; a guest who asks for the burnt sugar fruit may mean either.",
+   "reason": "Fact checked 30 November 2026. Two caramelized fruits with an anglaise on the same pages; a guest who asks for the burnt sugar fruit may mean either.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Appetizers), transcribed in research/menu-2026-11-29-new-regular-items.json; the Pineapple Tarte Tatin card"
   },
   {
@@ -205,18 +205,18 @@
     },
     "lines": {
      "s10": "If you’d like something sweet this morning, I’d go with the Satsuma Pancakes: citrus curd, satsuma syrup and honeycomb, Louisiana’s mandarin in season.",
-     "s20": "For a sweet breakfast, I’d have the Satsuma Pancakes. Picture a stack with a tart citrus curd and a satsuma syrup, our Louisiana mandarin, with a brown butter powder that melts like butter, and honeycomb. It’s sweet, but bright.",
-     "s45": "Since you’re celebrating this morning, I’d point you to something sweet for the table: the Satsuma Pancakes. Picture a stack of pancakes with a bright citrus curd, sharp like lemon curd, a satsuma syrup poured over, a powder of brown butter that melts on your tongue, and honeycomb to finish. I’ll be honest, it’s a sweet plate, but the curd keeps it fresh. Satsumas are the little mandarins Louisiana grows, and they come in from October into December, so right now is the time to have it."
+     "s20": "For a sweet breakfast, I’d have the Satsuma Pancakes. Picture pancakes with a tart citrus curd and a satsuma syrup, our Louisiana mandarin, with a brown butter powder that melts like butter, and honeycomb. It’s sweet, but bright.",
+     "s45": "Since you’re celebrating this morning, I’d point you to something sweet for the table: the Satsuma Pancakes. Picture pancakes with a bright citrus curd, sharp like lemon curd, a satsuma syrup, a powder of brown butter that melts on your tongue, and honeycomb to finish. I’ll be honest, it’s a sweet plate, but the curd keeps it fresh. Satsumas are the little mandarins Louisiana grows, and they come in from October into December, so right now is the time to have it."
     },
     "say": "Satsuma Pancakes: sat-SOO-muh PAN-kayks. Honeycomb: HUN-ee-kohm.",
     "guest": "A sweet breakfast entrée built on Louisiana’s fall mandarin: pancakes with a tart curd and a perfumed satsuma syrup, nutty brown butter that melts on the tongue and honeycomb.",
     "why": "The sweet entrée of breakfast and lunch in satsuma season; offer it to a guest celebrating, or to a table that wants something sweet to share.",
-    "origin": "The satsuma takes its English name from the old Satsuma province of Japan; it reached Florida in 1876 and became the main citrus of Louisiana, ripening in the fall. Curd began in the English kitchen as lemon cheese or lemon cream. Ours puts both on a stack of pancakes with brown butter powder and honeycomb.",
+    "origin": "The satsuma takes its English name from the old Satsuma province of Japan; it reached Florida in 1876 and became the main citrus of Louisiana, ripening in the fall. Curd began in the English kitchen as lemon cheese or lemon cream. Ours puts both on pancakes with brown butter powder and honeycomb.",
     "serviceNote": "The breakfast and lunch page prints no allergen marks for any dish. It lists the pancakes with citrus curd, satsuma syrup, brown butter powder and honeycomb; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "Satsuma Pancakes are a sweet breakfast and lunch entrée at $21.00, built on the satsuma, sat-SOO-muh, the easy peeling mandarin that is Louisiana’s main citrus. It takes its English name from the old Satsuma province of Japan, reached Florida in 1876, and ripens here from about October into December, so the dish belongs to the fall.\n\nThe page prints four things with the pancakes. Citrus curd is juice, sugar, egg and butter stirred until it thickens, tart and silky like lemon curd; which citrus is in it is for lineup. Satsuma syrup is the juice cooked with sugar. Brown butter powder is butter browned until it smells of hazelnuts, held as a powder that melts on the tongue. Honeycomb may be comb honey in its wax or a crunchy honeycomb toffee: the page does not say which.\n\nIt tastes sweet and bright together, the curd keeping the syrup and the butter fresh."
+      "a": "Satsuma Pancakes are a sweet breakfast and lunch entrée at $21.00, built on the satsuma, sat-SOO-muh, the easy peeling mandarin that is Louisiana’s main citrus. It takes its English name from the old Satsuma province of Japan, reached Florida in 1876, and ripens here from about October into December, so the dish belongs to the fall.\n\nThe page prints four things with the pancakes. Citrus curd is juice, sugar, egg and butter stirred until it thickens, tart and silky like lemon curd; which citrus is in it is for lineup. Satsuma syrup is a syrup of the fruit; how it is made is for lineup. Brown butter powder is butter browned until it smells of hazelnuts, held as a powder that melts on the tongue. Honeycomb may be comb honey in its wax or a crunchy honeycomb toffee: the page does not say which.\n\nIt tastes sweet and bright together, the curd keeping the syrup and the butter fresh."
      },
      {
       "q": "How do I sell it?",
@@ -232,7 +232,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. A new entrée on the breakfast and lunch page of 29 November 2026 at $21.00, filed whole: the menu line as the change list writes it, the lines under the owner’s rulings, every fact from the research copy.",
+   "reason": "Fact checked 30 November 2026. A new entrée on the breakfast and lunch page of 29 November 2026 at $21.00, filed whole: the menu line as the change list writes it, the lines under the owner’s rulings, every fact from the research copy.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Entrées: Satsuma Pancakes / Citrus Curd, Satsuma Syrup, Brown Butter Powder, Honeycomb $21.00), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-satsuma-pancakes.json"
   },
   {
@@ -257,7 +257,7 @@
     "zeroProof": "Sunrise",
     "zeroProofWhy": "mango, turmeric and orange carry the citrus of the satsuma without alcohol."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a sweet entrée the page prints with no wine: a sweet Mosel Riesling as the Framboise French Toast takes, the Berres for a lighter glass, the new Sunrise juice without alcohol; a sommelier ask confirms it.",
+   "reason": "Fact checked 30 November 2026. The pairing for a sweet entrée the page prints with no wine: a sweet Mosel Riesling as the Framboise French Toast takes, the Berres for a lighter glass, the new Sunrise juice without alcohol; a sommelier ask confirms it.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Dr. Hermann Erdener Prälat Auslese 2014 375 ml; C.H. Berres ‘Old Vines’ Riesling 2022, $14 the glass); the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Cold Pressed Juices: Sunrise $12.00), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-satsuma-pancakes.json (pairingLogic)"
   },
   {
@@ -285,7 +285,7 @@
      "sayIt": "For two of you, I’d open a half bottle of Huet Vouvray: honey and quince, sweet enough for the pancakes."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles by price for a sweet breakfast plate: a Nahe Spätlese, the Prüm Kabinett and the Huet demi-sec half the research names, and a late harvest Gewurztraminer for a celebration, all on the present bottle list.",
+   "reason": "Fact checked 30 November 2026. The bottles by price for a sweet breakfast plate: a Nahe Spätlese, the Prüm Kabinett and the Huet demi-sec half the research names, and a late harvest Gewurztraminer for a celebration, all on the present bottle list.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Hexamer Spätlese 2010, $85; Prüm Wehlener Sonnenuhr Kabinett 2020, $135; Trimbach Gewurztraminer Vendanges Tardives 2007, $295; Huet Le Mont Demi-Sec 2023 375 ml, $60)"
   },
   {
@@ -299,7 +299,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The page prints four parts and no method; what the server says about each waits on the kitchen.",
+   "reason": "Fact checked 30 November 2026. The page prints four parts and no method; what the server says about each waits on the kitchen.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Entrées), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-satsuma-pancakes.json (lineupAsks)"
   },
   {
@@ -313,7 +313,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "reason": "Fact checked 30 November 2026. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
   },
   {
@@ -327,7 +327,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The satsuma season runs October into December; the page prints no season, so the floor asks rather than promising one.",
+   "reason": "Fact checked 30 November 2026. The satsuma season runs October into December; the page prints no season, so the floor asks rather than promising one.",
    "source": "research/menu-2026-11-29-satsuma-pancakes.json (lineupAsks, components)"
   },
   {
@@ -341,7 +341,7 @@
      "Satsuma Pancakes"
     ]
    },
-   "reason": "DRAFT for the fact checker. The page prints the word on a dish and no term said it.",
+   "reason": "Fact checked 30 November 2026. The page prints the word on a dish and no term said it.",
    "source": "research/menu-2026-11-29-satsuma-pancakes.json (terms, components)"
   },
   {
@@ -355,7 +355,7 @@
      "Satsuma Pancakes"
     ]
    },
-   "reason": "DRAFT for the fact checker. The page prints Citrus Curd and no term said what a curd is.",
+   "reason": "Fact checked 30 November 2026. The page prints Citrus Curd and no term said what a curd is.",
    "source": "research/menu-2026-11-29-satsuma-pancakes.json (terms, components)"
   },
   {
@@ -370,7 +370,7 @@
      "Satsuma Pancakes"
     ]
    },
-   "reason": "DRAFT for the fact checker. The research finds two meanings for the printed word and no source for which the kitchen means.",
+   "reason": "Fact checked 30 November 2026. The research finds two meanings for the printed word and no source for which the kitchen means.",
    "source": "research/menu-2026-11-29-satsuma-pancakes.json (components: Honeycomb; doubts)"
   },
   {
@@ -382,7 +382,7 @@
     "difference": "Both are sweet plates at breakfast and lunch. The Satsuma Pancakes are an entrée of pancakes with citrus curd, satsuma syrup, brown butter powder and honeycomb. The Framboise French Toast is a starter of brioche with raspberry.",
     "ask": "Would you like the pancakes with the satsuma, or the raspberry French toast?"
    },
-   "reason": "DRAFT for the fact checker. Two sweet breakfast plates a guest asking for the sweet one may mean either.",
+   "reason": "Fact checked 30 November 2026. Two sweet breakfast plates a guest asking for the sweet one may mean either.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Entrées), transcribed in research/menu-2026-11-29-new-regular-items.json; the Framboise French Toast card"
   },
   {
@@ -411,7 +411,7 @@
     },
     "lines": {
      "s10": "If you’d like Louisiana seafood tonight, I’d have the Shrimp à la Plancha: seared shrimp, crisp fried polenta and a peppery tomato sauce.",
-     "s20": "For a taste of Louisiana at dinner, I’d go with the Shrimp à la Plancha. Picture shrimp seared fast on a flat steel griddle, Spanish style, over crisp fried polenta, in sauce piquante, a peppery Cajun tomato sauce.",
+     "s20": "For a taste of Louisiana at dinner, I’d go with the Shrimp à la Plancha. Picture shrimp seared fast on a flat steel griddle, Spanish style, with crisp fried polenta and sauce piquante, a peppery Cajun tomato sauce.",
      "s45": "Since you’d like something from our waters tonight, I’d point you to the Shrimp à la Plancha. Picture Louisiana shrimp seared fast on a flat steel griddle, the way Spanish tapas bars do it, so they snap and taste a little smoky. With them comes polenta frita, cornmeal set, cut and fried, crisp outside and soft inside, and sauce piquante, the peppery Cajun tomato sauce built on a roux. It has some heat, and I’ll tell you how much the kitchen gives it. It’s Louisiana on a plate, and lighter than our steaks."
     },
     "say": "Shrimp à la Plancha: shrimp ah lah PLAHN-chah. Polenta frita: poh-LEN-tah FREE-tah. Sauce piquante: sohs pee-KAHNT.",
@@ -438,7 +438,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. A new entrée on the dinner page of 29 November 2026 at $32.00, filed whole: the menu line as the change list writes it, the lines under the owner’s rulings, every fact from the research copy.",
+   "reason": "Fact checked 30 November 2026. A new entrée on the dinner page of 29 November 2026 at $32.00, filed whole: the menu line as the change list writes it, the lines under the owner’s rulings, every fact from the research copy.",
    "source": "the live page https://www.brennansneworleans.com/menus/dinner/ fetched 29 November 2026 (Entrées: Shrimp à la Plancha / Louisiana Shrimp, Polenta Frita, And Sauce Piquante $32.00), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-shrimp-a-la-plancha.json"
   },
   {
@@ -463,7 +463,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry cool the pepper and cut the fried polenta."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dinner entrée the page prints with no wine: dry Provence rosé for tomato and spice, off dry Riesling for heat, as the research and the house’s own shrimp dishes name them; a sommelier ask confirms it.",
+   "reason": "Fact checked 30 November 2026. The pairing for a dinner entrée the page prints with no wine: dry Provence rosé for tomato and spice, off dry Riesling for heat, as the research and the house’s own shrimp dishes name them; a sommelier ask confirms it.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Minuty ‘Prestige’ Rosé 2025, $17 the glass; C.H. Berres Riesling 2022, $14 the glass; Personality, $16.00); research/menu-2026-11-29-shrimp-a-la-plancha.json (pairingLogic)"
   },
   {
@@ -491,7 +491,7 @@
      "sayIt": "For one or two, I’d open a half bottle of Bründlmayer Grüner Veltliner: crisp and peppery, bright with the sauce."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles by price for spiced shrimp in a tomato roux sauce: dry rosé at three prices, as the research names, and a crisp Grüner half, all on the present bottle list.",
+   "reason": "Fact checked 30 November 2026. The bottles by price for spiced shrimp in a tomato roux sauce: dry rosé at three prices, as the research names, and a crisp Grüner half, all on the present bottle list.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Whispering Angel 2024, $50; Tempier Bandol Rosé 2024, $120; Pascal Cotat Chavignol Rosé, $270; Bründlmayer Terrassen Grüner Veltliner 2023 375 ml, $50)"
   },
   {
@@ -505,7 +505,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The page prints three parts and no method, portion or heat; the server describes the plate from what the kitchen confirms.",
+   "reason": "Fact checked 30 November 2026. The page prints three parts and no method, portion or heat; the server describes the plate from what the kitchen confirms.",
    "source": "the live page https://www.brennansneworleans.com/menus/dinner/ fetched 29 November 2026 (Entrées), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-shrimp-a-la-plancha.json (lineupAsks)"
   },
   {
@@ -519,7 +519,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "reason": "Fact checked 30 November 2026. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
   },
   {
@@ -533,7 +533,7 @@
      "Shrimp à la Plancha"
     ]
    },
-   "reason": "DRAFT for the fact checker. The page prints the words and no term said what they mean or how to say them.",
+   "reason": "Fact checked 30 November 2026. The page prints the words and no term said what they mean or how to say them.",
    "source": "research/menu-2026-11-29-shrimp-a-la-plancha.json (terms, history)"
   },
   {
@@ -547,7 +547,7 @@
      "Shrimp à la Plancha"
     ]
    },
-   "reason": "DRAFT for the fact checker. The page prints the words in their Portuguese and Spanish spelling; the term says what they mean.",
+   "reason": "Fact checked 30 November 2026. The page prints the words in their Portuguese and Spanish spelling; the term says what they mean.",
    "source": "research/menu-2026-11-29-shrimp-a-la-plancha.json (terms, components)"
   },
   {
@@ -562,7 +562,7 @@
      "Shrimp à la Plancha"
     ]
    },
-   "reason": "DRAFT for the fact checker. The question the dish will draw most: sauce piquante is a peppery dish, and only the kitchen can say how hot or what changes.",
+   "reason": "Fact checked 30 November 2026. The question the dish will draw most: sauce piquante is a peppery dish, and only the kitchen can say how hot or what changes.",
    "source": "research/menu-2026-11-29-shrimp-a-la-plancha.json (guestQuestions, lineupAsks)"
   },
   {
@@ -571,10 +571,10 @@
    "value": {
     "a": "Shrimp à la Plancha",
     "b": "New Orleans Shrimp & Grits",
-    "difference": "Both are Louisiana shrimp in a tomato sauce over corn. The Shrimp à la Plancha is a dinner entrée: seared shrimp with fried polenta and sauce piquante. The New Orleans Shrimp & Grits is at breakfast and lunch: shrimp in Creole sauce with tasso over a fried pimento cheese grit cake, with okra chips.",
+    "difference": "Both are Louisiana shrimp with a tomato sauce and corn. The Shrimp à la Plancha is a dinner entrée: seared shrimp with fried polenta and sauce piquante. The New Orleans Shrimp & Grits is at breakfast and lunch: shrimp in Creole sauce with tasso over a fried pimento cheese grit cake, with okra chips.",
     "ask": "Are you thinking of the seared shrimp with polenta on our dinner menu, or the shrimp and grits from breakfast?"
    },
-   "reason": "DRAFT for the fact checker. A guest asking for the shrimp in tomato sauce over corn may mean either; one is dinner, the other breakfast and lunch.",
+   "reason": "Fact checked 30 November 2026. A guest asking for the shrimp in tomato sauce over corn may mean either; one is dinner, the other breakfast and lunch.",
    "source": "the live page https://www.brennansneworleans.com/menus/dinner/ fetched 29 November 2026 (Entrées), transcribed in research/menu-2026-11-29-new-regular-items.json; the New Orleans Shrimp & Grits card"
   },
   {
@@ -591,42 +591,42 @@
     "prices": [],
     "description": "Speckled cheddar grits, Louisiana shrimp, tasso, Creole sauce",
     "parts": {
-     "main": "Louisiana shrimp over speckled cheddar grits",
-     "technique": "grits cooked soft with cheddar, the shrimp in a Creole sauce with tasso; learn the build at lineup",
-     "sauce": "Creole sauce with tasso, the spiced, smoked Cajun pork",
+     "main": "Louisiana shrimp with speckled cheddar grits",
+     "technique": "the page prints the parts and not the build; learn at lineup how the grits, shrimp, tasso and sauce come together",
+     "sauce": "Creole sauce, a tomato sauce on the holy trinity, and tasso, the spiced, smoked Cajun pork",
      "sides": "speckled cheddar grits, whole kernel grits flecked with the corn germ",
      "taste": "creamy, cheesy grits, sweet shrimp and a smoky, tangy tomato sauce with mild spice"
     },
     "lines": {
-     "s10": "For your fourth course, I’m bringing the Gulf Shrimp & Grits: Louisiana shrimp in Creole sauce with tasso over creamy speckled cheddar grits.",
-     "s20": "For the fourth course this morning, we’re serving the Gulf Shrimp & Grits. Picture creamy speckled grits with cheddar, Louisiana shrimp on top in a tomato Creole sauce with tasso, our smoky Cajun pork. Savory and comforting, with mild spice.",
-     "s45": "Since you’re having the full Traditional Breakfast, the fourth course is the Gulf Shrimp & Grits, the savory heart of the morning. Picture a bowl of creamy grits made with cheddar, speckled because they’re ground from the whole corn kernel, with Louisiana shrimp on top in a tomato Creole sauce seasoned with tasso, TAH-so, a spiced, smoked Cajun pork. It’s creamy and smoky, tangy and gently spiced. With it we pour a Pierre Sparr Pinot Gris from Alsace, ripe and round enough for the tasso and the cheese."
+     "s10": "For your fourth course, I’m bringing the Gulf Shrimp & Grits: Louisiana shrimp, tasso and Creole sauce with speckled cheddar grits.",
+     "s20": "For the fourth course this morning, we’re serving the Gulf Shrimp & Grits. Picture speckled grits with cheddar, Louisiana shrimp, a tomato Creole sauce and tasso, a smoky Cajun pork. Savory and comforting, with mild spice.",
+     "s45": "Since you’re having the full Traditional Breakfast, the fourth course is the Gulf Shrimp & Grits, the savory heart of the morning. Picture cheddar grits, speckled because whole kernel grits keep the corn’s germ, with Louisiana shrimp, a tomato Creole sauce and tasso, TAH-so, a spiced, smoked Cajun pork. It’s creamy and smoky, tangy and gently spiced. With it we pour a Pierre Sparr Pinot Gris from Alsace, ripe and round enough for the tasso and the cheese."
     },
     "say": "Gulf Shrimp & Grits: as it reads. Tasso: TAH-so.",
-    "guest": "The breakfast tasting’s fourth course: a bowl of creamy speckled grits with cheddar, Louisiana shrimp in a tomato Creole sauce seasoned with smoky tasso, and a 4 oz pour of Alsace Pinot Gris.",
+    "guest": "The breakfast tasting’s fourth course: speckled cheddar grits, Louisiana shrimp, smoky tasso and a tomato Creole sauce, and a 4 oz pour of Alsace Pinot Gris.",
     "why": "The savory course of the Traditional Breakfast, in place of the petite filet; the Pierre Sparr Pinot Gris is poured with it.",
-    "origin": "Shrimp and grits is a Lowcountry breakfast of the Carolina coast; ours is Creole, Louisiana shrimp in a tomato Creole sauce with tasso, over cheddar grits ground from the whole kernel, which is why they are speckled.",
+    "origin": "Shrimp and grits is a Lowcountry breakfast of the Carolina coast; ours is Creole: Louisiana shrimp, tasso and a tomato Creole sauce with speckled cheddar grits, grits ground from the whole kernel, which is why they are speckled.",
     "serviceNote": "The breakfast tasting page prints no allergen marks for any course. It lists speckled cheddar grits, Louisiana shrimp, tasso and Creole sauce for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet, and take it with the tasting order.",
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "Gulf Shrimp & Grits is the fourth course of the Traditional Breakfast at Brennan’s, the $80 tasting, in the place the petite filet held. It has no price of its own: the tasting covers it, with a 4 oz pour of Pierre Sparr Pinot Gris.\n\nThe page prints speckled cheddar grits, Louisiana shrimp, tasso and Creole sauce. Speckled grits are ground from the whole corn kernel, germ and all, so dark flecks show in the bowl and the corn tastes fuller; here they are made with cheddar. Tasso, TAH-so, is the spiced, smoked Cajun pork that seasons the Creole sauce, a tomato sauce built on the holy trinity.\n\nIt is a cousin of our New Orleans Shrimp & Grits at breakfast and lunch, which sets its grits into a fried pimento cheese cake with okra chips; this one is a soft bowl. How it is built is for lineup."
+      "a": "Gulf Shrimp & Grits is the fourth course of the Traditional Breakfast at Brennan’s, the $80 tasting, in the place the petite filet held. It has no price of its own: the tasting covers it, with a 4 oz pour of Pierre Sparr Pinot Gris.\n\nThe page prints speckled cheddar grits, Louisiana shrimp, tasso and Creole sauce. Speckled grits are ground from the whole corn kernel, germ and all, so dark flecks show and the corn tastes fuller; the page prints them with cheddar. Tasso, TAH-so, is a spiced, smoked Cajun pork, and Creole sauce is a tomato sauce built on the holy trinity.\n\nIt is a cousin of our New Orleans Shrimp & Grits at breakfast and lunch, which sets its grits into a fried pimento cheese cake with okra chips; the page prints this one with speckled cheddar grits. How it is built is for lineup."
      },
      {
       "q": "How do I sell it?",
-      "a": "It comes with the tasting, so the sale is the moment: the savory course before the Bananas Foster. Say what it is as it lands and name the pour. Say: “I’m bringing your fourth course, the Gulf Shrimp & Grits: Louisiana shrimp in Creole sauce with tasso over creamy cheddar grits.” For a guest who wants more wine than the included pour, the Lemelson Pinot Gris by the glass is the same grape from Oregon, and the Personality is the spirit-free glass."
+      "a": "It comes with the tasting, so the sale is the moment: the savory course before the Bananas Foster. Say what it is as it lands and name the pour. Say: “I’m bringing your fourth course, the Gulf Shrimp & Grits: Louisiana shrimp, tasso and Creole sauce with speckled cheddar grits.” For a guest who wants more wine than the included pour, the Lemelson Pinot Gris by the glass is the same grape from Oregon, and the Personality is the spirit-free glass."
      },
      {
       "q": "What do guests ask?",
-      "a": "Asked: Why are the grits speckled?\n\nAnswer: They are ground from the whole corn kernel, germ and all, so you see little dark flecks and taste more corn.\n\nAsked: What is tasso?\n\nAnswer: TAH-so: a spiced, smoked Cajun pork that seasons the Creole sauce.\n\nAsked: Is it the same as the shrimp and grits on the breakfast menu?\n\nAnswer: A cousin. That one sets the grits into a fried pimento cheese cake with okra chips; this one is a soft bowl of cheddar grits."
+      "a": "Asked: Why are the grits speckled?\n\nAnswer: They are ground from the whole corn kernel, germ and all, so you see little dark flecks and taste more corn.\n\nAsked: What is tasso?\n\nAnswer: TAH-so: a spiced, smoked Cajun pork.\n\nAsked: Is it the same as the shrimp and grits on the breakfast menu?\n\nAnswer: A cousin. That one sets the grits into a fried pimento cheese cake with okra chips; this one comes with speckled cheddar grits."
      },
      {
       "q": "What should I watch for?",
-      "a": "Ask about shellfish when you take the tasting order, not when the course fires, and take any change to the kitchen then. The Pinot Gris is an included 4 oz pour: never double pour, and confirm the bottle at lineup, since the wine list does not carry it. By this course the table has had a milk punch, a Bloody Bull and Champagne, so offer the Personality in place of the wine without being asked. Allergens: read the service note and confirm at lineup."
+      "a": "Ask about any change when you take the tasting order, not when the course fires, and take any change to the kitchen then. The Pinot Gris is an included 4 oz pour: never double pour, and confirm the bottle at lineup, since the wine list does not carry it. By this course the table has had a milk punch, a Bloody Bull and Champagne, so offer the Personality in place of the wine without being asked. Allergens: read the service note and confirm at lineup."
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The breakfast tasting page of 29 November 2026 prints Gulf Shrimp & Grits as its Fourth Course in place of the Petite Filet Mignon (changes.json tastings). It has no price of its own: the $80 tasting covers it; the builder’s priceUnknown route carries an ask that says so, since the course entry below names it on the tasting and the fixedPriceOn route serves only a fixed price menu.",
+   "reason": "Fact checked 30 November 2026. The breakfast tasting page of 29 November 2026 prints Gulf Shrimp & Grits as its Fourth Course in place of the Petite Filet Mignon (changes.json tastings). It has no price of its own: the $80 tasting covers it; the builder’s priceUnknown route carries an ask that says so, since the course entry below names it on the tasting and the fixedPriceOn route serves only a fixed price menu.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Fourth Course / Gulf Shrimp & Grits / Speckled Cheddar Grits, Louisiana Shrimp, Tasso, Creole Sauce / Paired with Pierre Sparr Pinot Gris Alsace FR 2023 [4oz]), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (gulfShrimpGrits)"
   },
   {
@@ -640,7 +640,7 @@
     ],
     "blocksField": "price"
    },
-   "reason": "DRAFT for the fact checker. A dish with an empty price is named by an ask that blocks the price, so the floor never quotes a figure no menu printed; the tasting prints $80 for the whole.",
+   "reason": "Fact checked 30 November 2026. A dish with an empty price is named by an ask that blocks the price, so the floor never quotes a figure no menu printed; the tasting prints $80 for the whole.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Traditional Breakfast at Brennan's $80), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -654,7 +654,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The page prints four parts and no build; the server describes the bowl from what the kitchen confirms.",
+   "reason": "Fact checked 30 November 2026. The page prints four parts and no build; the server describes the plate from what the kitchen confirms.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Fourth Course), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -663,7 +663,7 @@
    "value": [
     "Gulf Shrimp & Grits"
    ],
-   "reason": "DRAFT for the fact checker. The breakfast tasting page of 29 November 2026 prints Gulf Shrimp & Grits as the Fourth Course, in place of the Petite Filet Mignon (changes.json tastings, n 5 dishIds). The filet’s own record is the regular lane’s to file as past.",
+   "reason": "Fact checked 30 November 2026. The breakfast tasting page of 29 November 2026 prints Gulf Shrimp & Grits as the Fourth Course, in place of the Petite Filet Mignon (changes.json tastings, n 5 dishIds). The filet’s own record is the regular lane’s to file as past.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Fourth Course / Gulf Shrimp & Grits), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -672,7 +672,7 @@
    "value": [
     "Speckled Cheddar Grits, Louisiana Shrimp, Tasso, Creole Sauce"
    ],
-   "reason": "DRAFT for the fact checker. The fourth course’s printed line as the page prints it (changes.json tastings, n 5 printed).",
+   "reason": "Fact checked 30 November 2026. The fourth course’s printed line as the page prints it (changes.json tastings, n 5 printed).",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Speckled Cheddar Grits, Louisiana Shrimp, Tasso, Creole Sauce), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -681,10 +681,10 @@
    "value": {
     "a": "Gulf Shrimp & Grits",
     "b": "New Orleans Shrimp & Grits",
-    "difference": "Both are Louisiana shrimp in Creole sauce with tasso over grits. The Gulf Shrimp & Grits is the fourth course of the breakfast tasting, over a soft bowl of speckled cheddar grits. The New Orleans Shrimp & Grits is a breakfast and lunch entrée at $25, over a fried pimento cheese grit cake with fried okra chips.",
+    "difference": "Both are Louisiana shrimp, tasso and Creole sauce with grits. The Gulf Shrimp & Grits is the fourth course of the breakfast tasting, with speckled cheddar grits. The New Orleans Shrimp & Grits is a breakfast and lunch entrée at $25, over a fried pimento cheese grit cake with fried okra chips.",
     "ask": "Are you having the tasting, or would you like the shrimp and grits from our breakfast menu?"
    },
-   "reason": "DRAFT for the fact checker. The change list asks for this mix-up: the two names differ by one word.",
+   "reason": "Fact checked 30 November 2026. The change list asks for this mix-up: the two names differ by one word.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Fourth Course), transcribed in research/menu-2026-11-29-new-regular-items.json; the New Orleans Shrimp & Grits card"
   },
   {
@@ -711,11 +711,11 @@
      "Pinot Gris"
     ],
     "style": "Alsace Pinot Gris, ripe and round, the breakfast tasting’s fourth course pour",
-    "profile": "Pinot Gris from Maison Pierre Sparr, a family house of Sigolsheim in Alsace whose history goes back to 1680. Alsace Pinot Gris is rich, full and spicy, with ripe pear, peach, honey and a smoky note; growers often pick it very ripe, so some bottles keep a touch of sweetness. The page prints the 2023; whether the bottle is the Grande Réserve and how sweet it is are lineup questions.",
+    "profile": "Pinot Gris from Pierre Sparr, an Alsace house whose family story begins at Sigolsheim in 1680 and which has belonged to the Cave de Beblenheim, a growers’ cooperative, since 2009. Alsace Pinot Gris is rich, full and spicy, with ripe pear, peach, honey and a smoky note; growers often pick it very ripe, so some bottles keep a touch of sweetness. The page prints the 2023; whether the bottle is the Grande Réserve and how sweet it is are lineup questions.",
     "guest": "With your fourth course, a Pinot Gris from Pierre Sparr in Alsace: ripe pear and peach, round and gently smoky, for the tasso and the cheddar grits.",
     "goesWith": "The Gulf Shrimp & Grits on the breakfast tasting: shrimp, smoky tasso, a tomato Creole sauce and cheddar grits.",
     "serve": "A 4 oz pour as the fourth course lands, chilled, in a white wine glass; never double pour. Confirm the bottle and its label at lineup.",
-    "say": "Sparr: SPAR. Pinot Gris: PEE-noh GREE. Sigolsheim: SEE-gol-shime.",
+    "say": "Sparr: SHPAR. Pinot Gris: PEE-noh GREE. Sigolsheim: SEE-gol-shime.",
     "why": "Poured with the fourth course of the Traditional Breakfast, the Gulf Shrimp & Grits, as the page of 29 November 2026 prints it; not on the Binwise list of 28 November.",
     "parts": {
      "main": "Pinot Gris from Pierre Sparr, Alsace",
@@ -726,19 +726,19 @@
     },
     "lines": {
      "s10": "With this course we pour a Pierre Sparr Pinot Gris from Alsace: ripe pear and peach, round and gently smoky, for the tasso.",
-     "s20": "With your fourth course we pour a Pierre Sparr Pinot Gris from Alsace, a family house since 1680. It’s ripe and round, pear and peach with a gently smoky note, so it stands up to the tasso and the cheddar grits.",
-     "s45": "With the shrimp and grits we pour a Pinot Gris from Pierre Sparr, a family wine house in the village of Sigolsheim in Alsace, with a history that goes back to 1680. In Alsace, Pinot Gris is the rich one: ripe pear and peach, a little honey and a smoky, spicy edge, and often a touch of sweetness. That roundness is what I want here, because the tasso brings smoke and spice and the grits bring cheese, and a lean wine would taste thin beside them.",
+     "s20": "With your fourth course we pour a Pierre Sparr Pinot Gris from Alsace, a house whose story goes back to 1680. It’s ripe and round, pear and peach with a gently smoky note, so it stands up to the tasso and the cheddar grits.",
+     "s45": "With the shrimp and grits we pour a Pinot Gris from Pierre Sparr, an Alsace house whose story begins in the village of Sigolsheim in 1680. In Alsace, Pinot Gris is the rich one: ripe pear and peach, a little honey and a smoky, spicy edge, and often a touch of sweetness. That roundness is what I want here, because the tasso brings smoke and spice and the grits bring cheese, and a lean wine would taste thin beside them.",
      "sale": "A ripe, round Alsace Pinot Gris from a Sigolsheim house of 1680, pear and peach with a smoky edge. It has the weight for the tasso, the Creole sauce and the cheddar grits."
     },
     "serviceNote": "Printed on the breakfast tasting page of 29 November 2026 as Pierre Sparr Pinot Gris Alsace FR 2023 [4oz], with the fourth course. The Binwise list of 28 November 2026 does not carry it: confirm the bottle, the cuvée and the year at lineup. It is a pairing pour: ask before offering a glass on its own.",
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "Pierre Sparr’s Pinot Gris is the fourth course pour of the Traditional Breakfast, a 4 oz glass with the Gulf Shrimp & Grits; the page prints it as the 2023. It is not on the by-the-glass list.\n\nMaison Pierre Sparr is a family house of Sigolsheim, in the heart of Alsace, whose history goes back to 1680. Sigolsheim and its vineyards were destroyed in the Second World War, and the family rebuilt; the house now works from Sigolsheim and Beblenheim. Its Pierre Sparr Brut Rosé Crémant is already on our glass list.\n\nPinot Gris, a pink skinned mutation of Pinot Noir, is in Alsace a rich, full white: ripe pear, peach, honey and a smoky, spicy note. Growers often pick it very ripe, so some bottles keep a touch of sweetness. How sweet this one is, and whether it is the Grande Réserve, are for lineup."
+      "a": "Pierre Sparr’s Pinot Gris is the fourth course pour of the Traditional Breakfast, a 4 oz glass with the Gulf Shrimp & Grits; the page prints it as the 2023. It is not on the by-the-glass list.\n\nPierre Sparr is an Alsace house whose family story begins at Sigolsheim, in the heart of Alsace, in 1680. Sigolsheim and its vineyards were destroyed in the Second World War, and the family rebuilt. Since 2009 the name has belonged to the Cave de Beblenheim, a growers’ cooperative. Its Pierre Sparr Brut Rosé Crémant is already on our glass list.\n\nPinot Gris, a pink skinned mutation of Pinot Noir, is in Alsace a rich, full white: ripe pear, peach, honey and a smoky, spicy note. Growers often pick it very ripe, so some bottles keep a touch of sweetness. How sweet this one is, and whether it is the Grande Réserve, are for lineup."
      },
      {
       "q": "How do I sell it?",
-      "a": "Sell it inside the tasting as the wine that changes gear: after the Champagne, a round white with real weight for the smoke and the cheese. Lead with Alsace and the family. Say: “With the shrimp and grits, we pour a Pinot Gris from Pierre Sparr in Alsace: ripe pear, peach and a little smoke for the tasso.” A guest who loves it can have the Lemelson Pinot Gris from Oregon by the glass at $15."
+      "a": "Sell it inside the tasting as the wine that changes gear: after the Champagne, a round white with real weight for the smoke and the cheese. Lead with Alsace and the grape. Say: “With the shrimp and grits, we pour a Pinot Gris from Pierre Sparr in Alsace: ripe pear, peach and a little smoke for the tasso.” A guest who loves it can have the Lemelson Pinot Gris from Oregon by the glass at $15."
      },
      {
       "q": "What do guests ask?",
@@ -754,21 +754,21 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The breakfast tasting page of 29 November 2026 prints it as the fourth course’s pour, with the Gulf Shrimp & Grits, and the Binwise list of 28 November does not carry it (ruling b), so it files with tastingPour: a 4 oz pour, the page’s name and year, and a lineup ask for the bottle.",
+   "reason": "Fact checked 30 November 2026. The breakfast tasting page of 29 November 2026 prints it as the fourth course’s pour, with the Gulf Shrimp & Grits, and the Binwise list of 28 November does not carry it (ruling b), so it files with tastingPour: a 4 oz pour, the page’s name and year, and a lineup ask for the bottle.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Fourth Course: Paired with Pierre Sparr Pinot Gris Alsace FR 2023 [4oz]), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (wines.pierreSparrPinotGris)"
   },
   {
    "target": "tasting:Traditional Breakfast at Brennan’s",
    "field": "courses.4.pour",
    "value": "Pierre Sparr Pinot Gris Alsace 2023",
-   "reason": "DRAFT for the fact checker. The fourth course’s pour, as the page of 29 November 2026 prints it (changes.json tastings, n 5 pourId).",
+   "reason": "Fact checked 30 November 2026. The fourth course’s pour, as the page of 29 November 2026 prints it (changes.json tastings, n 5 pourId).",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Paired with Pierre Sparr Pinot Gris Alsace FR 2023 [4oz]), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
    "target": "tasting:Traditional Breakfast at Brennan’s",
    "field": "courses.4.pourText",
    "value": "Pierre Sparr Pinot Gris Alsace FR 2023 [4oz]",
-   "reason": "DRAFT for the fact checker. The fourth course’s pour as printed (changes.json tastings, n 5 pourText).",
+   "reason": "Fact checked 30 November 2026. The fourth course’s pour as printed (changes.json tastings, n 5 pourText).",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Pierre Sparr Pinot Gris Alsace FR 2023 [4oz]), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -782,7 +782,7 @@
      "Gulf Shrimp & Grits"
     ]
    },
-   "reason": "DRAFT for the fact checker. A pour the wine list does not carry: the bottle, the year and its sweetness are asked, never guessed.",
+   "reason": "Fact checked 30 November 2026. A pour the wine list does not carry: the bottle, the year and its sweetness are asked, never guessed.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Fourth Course), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -792,7 +792,7 @@
     "wine": "Pierre Sparr Pinot Gris Alsace 2023",
     "why": "The pour the tasting prints: a ripe, round Alsace Pinot Gris with the weight for the tasso’s smoke and the cheddar grits.",
     "sayIt": "With the shrimp and grits we pour the Pierre Sparr Pinot Gris: ripe pear and a little smoke, round enough for the tasso.",
-    "whyThisWine": "The bowl is creamy, cheesy and smoky, with a tomato sauce and mild spice. Alsace Pinot Gris has the body and the ripe fruit to meet cheese and smoked pork, enough acidity for the tomato, and often a touch of sweetness that soothes the spice.",
+    "whyThisWine": "The course is creamy, cheesy and smoky, with a tomato sauce and mild spice. Alsace Pinot Gris has the body and the ripe fruit to meet cheese and smoked pork, enough acidity for the tomato, and often a touch of sweetness that soothes the spice.",
     "palate": "The cheddar grits coat the palate and the tasso brings smoke and salt; the Pinot Gris’s weight matches the grits and its smoky note meets the tasso. Its ripe pear and peach soften the spice, and its acidity lifts the tomato sauce, so the next bite of shrimp tastes sweet.",
     "principles": [
      "weight",
@@ -807,7 +807,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry cut the cheese grits and cool the spice, for a guest who has had enough wine by the fourth course."
    },
-   "reason": "DRAFT for the fact checker. The tasting prints the pour; the pairing block says why it works, with Personality for a guest who skips the wine.",
+   "reason": "Fact checked 30 November 2026. The tasting prints the pour; the pairing block says why it works, with Personality for a guest who skips the wine.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfasttastingmenu/ fetched 29 November 2026 (Fourth Course), transcribed in research/menu-2026-11-29-new-regular-items.json; the house wine list in the shipped pack (the catalogue of 28 November 2026) (Personality, $16.00)"
   },
   {
@@ -840,7 +840,7 @@
      "Yellow Muscat"
     ],
     "style": "Sweet Tokaji, late harvest, the dessert menu’s pour with the Bananas Foster and the Tarte Tatin",
-    "profile": "A sweet late harvest wine from Royal Tokaji, founded in 1990 at Mád in Tokaj, mostly Furmint with Hárslevelű and Yellow Muscat, picked by partial bunch selection so ripe, overripe and nobly rotten berries go in together, and aged in Hungarian oak. Apricot, honey, pear and orange blossom, with the fresh acidity Furmint keeps. The dessert menu prints it with the Bananas Foster and the Pineapple Tarte Tatin.",
+    "profile": "A sweet late harvest wine from Royal Tokaji, founded in 1990 at Mád in Tokaj, mostly Furmint with Hárslevelű and Yellow Muscat, picked by partial bunch selection so ripe, overripe and nobly rotten berries go in together, with a few months in Hungarian oak. Apricot, honey, pear and orange blossom, with the fresh acidity Furmint keeps. The dessert menu prints it with the Bananas Foster and the Pineapple Tarte Tatin.",
     "guest": "A sweet Hungarian wine from Tokaj: honey, apricot and orange blossom with bright acidity, lovely with the Bananas Foster or the Pineapple Tarte Tatin.",
     "goesWith": "The Bananas Foster and the Pineapple Tarte Tatin, as the dessert menu prints it; caramel, cooked fruit and vanilla.",
     "serve": "A small pour of about 3 oz, chilled, in a dessert wine glass, as the dessert arrives. Keep the opened bottle stoppered and cold.",
@@ -848,7 +848,7 @@
     "why": "The dessert menu of 29 November 2026 prints it as the pair for the Bananas Foster and the Pineapple Tarte Tatin, $16 the glass; not on the Binwise list of 28 November.",
     "parts": {
      "main": "late harvest Tokaji from Royal Tokaji, Mád",
-     "technique": "picked late by partial bunch selection, aged in Hungarian oak",
+     "technique": "picked late by partial bunch selection, a few months in Hungarian oak",
      "sauce": "sweet, with fresh acidity that keeps it bright",
      "sides": "caramel, cooked fruit and vanilla desserts",
      "taste": "apricot, honey, pear and orange blossom"
@@ -863,7 +863,7 @@
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "Royal Tokaji’s Late Harvest 2019 is the sweet wine our dessert menu pairs with the Bananas Foster and the Pineapple Tarte Tatin, $16 the glass.\n\nTokaj is a wine region of northeast Hungary, famous for sweet wine since long before Sauternes, and the first in Europe to classify its vineyards, around 1700. Royal Tokaji was founded at Mád in 1990, just after the fall of Communism, the first company in the region with foreign partners, together with some sixty local growers; its vineyards are mostly first growths around Mád.\n\nThe Late Harvest is mostly Furmint, with Hárslevelű and Yellow Muscat. The grapes are picked late by partial bunch selection, so ripe, overripe and nobly rotten berries go in together, and the wine ages in Hungarian oak. It tastes of honey, apricot, pear and orange blossom, with the bright acidity Furmint is known for."
+      "a": "Royal Tokaji’s Late Harvest 2019 is the sweet wine our dessert menu pairs with the Bananas Foster and the Pineapple Tarte Tatin, $16 the glass.\n\nTokaj is a wine region of northeast Hungary, famous for sweet wine since long before Sauternes, and one of the first in Europe to rank its vineyards and fix its borders, in the eighteenth century. Royal Tokaji was founded at Mád in 1990, just after the fall of Communism, the first company in the region with foreign partners, together with some sixty local growers; its vineyards are mostly first growths around Mád.\n\nThe Late Harvest is mostly Furmint, with Hárslevelű and Yellow Muscat. The grapes are picked late by partial bunch selection, so ripe, overripe and nobly rotten berries go in together, and most of the wine spends a few months in Hungarian oak. It tastes of honey, apricot, pear and orange blossom, with the bright acidity Furmint is known for."
      },
      {
       "q": "How do I sell it?",
@@ -883,7 +883,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The dessert menu of 29 November 2026 prints it as the pair for two desserts, $16 the glass (ruling d), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
+   "reason": "Fact checked 30 November 2026. The dessert menu of 29 November 2026 prints it as the pair for two desserts, $16 the glass (ruling d), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
    "source": "the live page https://www.brennansneworleans.com/menus/dessert/ fetched 29 November 2026 (World Famous Bananas Foster and Pineapple Tarte Tatin: Pair, Royal Tokaji \"Late Harvest\" Tokaji, Hungary 2019 $16), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (wines.royalTokajiLateHarvest)"
   },
   {
@@ -959,7 +959,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The dessert menu of 29 November 2026 prints it as the pair for the New Orleans Bread Pudding, $18 the glass (ruling d), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
+   "reason": "Fact checked 30 November 2026. The dessert menu of 29 November 2026 prints it as the pair for the New Orleans Bread Pudding, $18 the glass (ruling d), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
    "source": "the live page https://www.brennansneworleans.com/menus/dessert/ fetched 29 November 2026 (New Orleans Bread Pudding: Pair, Château Roumieu Sauternes, FR 2024 $18), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (wines.chateauRoumieu)"
   },
   {
@@ -990,7 +990,7 @@
      "Grenache"
     ],
     "style": "Sweet fortified Grenache, vin doux naturel, the dessert menu’s pour with The Snickers",
-    "profile": "Banyuls from M. Chapoutier, the northern Rhône house of Tain-l’Hermitage that also farms in Roussillon. Banyuls is a vin doux naturel: Grenache from steep schist terraces above the sea, its fermentation stopped with grape spirit so the grape’s own sugar stays. Black fruit and red berries with cocoa, fig and spice, fine tannins and a long, sweet finish. The dessert menu prints it with The Snickers.",
+    "profile": "Banyuls from M. Chapoutier, the northern Rhône house of Tain-l’Hermitage that also makes wine in Roussillon. Banyuls is a vin doux naturel: Grenache from steep schist terraces above the sea, its fermentation stopped with grape spirit so the grape’s own sugar stays. Black fruit and red berries with cocoa, fig and spice, fine tannins and a long, sweet finish. The dessert menu prints it with The Snickers.",
     "guest": "A sweet red from Banyuls, by the Mediterranean: black cherry, fig and cocoa, made for chocolate and caramel, so it loves The Snickers.",
     "goesWith": "The Snickers, as the dessert menu prints it: milk chocolate, caramel custard, nougat ice cream and roasted peanuts.",
     "serve": "A small pour of about 3 oz, slightly cool, in a dessert wine glass, as the dessert arrives. An opened bottle keeps for days, stoppered.",
@@ -1013,7 +1013,7 @@
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "M. Chapoutier’s Banyuls 2012 is the sweet red our dessert menu pairs with The Snickers, $18 the glass.\n\nChapoutier is the house of Tain-l’Hermitage in the northern Rhône, with a history back to 1808 and a Braille line on every label; it also farms in Roussillon, between Latour de France and Banyuls-sur-Mer. Its La Bernardine Châteauneuf is on our bottle list.\n\nBanyuls is a vin doux naturel from steep schist terraces above the Mediterranean, near the Spanish border. Grape spirit is added partway through fermentation, a step called mutage, so the yeast stops and the grape’s own sugar stays, as in Port; Grenache noir must make up at least half. This one tastes of black fruit and red berries, cocoa, dried fig and baking spice, with fine tannins and a long, sweet finish. The 2012 has had time to soften."
+      "a": "M. Chapoutier’s Banyuls 2012 is the sweet red our dessert menu pairs with The Snickers, $18 the glass.\n\nChapoutier is the house of Tain-l’Hermitage in the northern Rhône, with a history back to 1808 and a Braille line on every label; it also makes wine in Roussillon. Its La Bernardine Châteauneuf is on our bottle list.\n\nBanyuls is a vin doux naturel from steep schist terraces above the Mediterranean, near the Spanish border. Grape spirit is added partway through fermentation, a step called mutage, so the yeast stops and the grape’s own sugar stays, as in Port; Grenache noir must make up at least half. This one tastes of black fruit and red berries, cocoa, dried fig and baking spice, with fine tannins and a long, sweet finish. The 2012 has had time to soften."
      },
      {
       "q": "How do I sell it?",
@@ -1033,7 +1033,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The dessert menu of 29 November 2026 prints it as the pair for The Snickers, $18 the glass (ruling d; the owner rules The Snickers served), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
+   "reason": "Fact checked 30 November 2026. The dessert menu of 29 November 2026 prints it as the pair for The Snickers, $18 the glass (ruling d; the owner rules The Snickers served), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
    "source": "the live page https://www.brennansneworleans.com/menus/dessert/ fetched 29 November 2026 (The Snickers: Pair, M. Chapoutier Banyuls, FR 2012 $18), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (wines.chapoutierBanyuls)"
   },
   {
@@ -1107,7 +1107,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The dessert menu of 29 November 2026 prints it as the pair for the Lemon Tart, $13 the glass (ruling d), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
+   "reason": "Fact checked 30 November 2026. The dessert menu of 29 November 2026 prints it as the pair for the Lemon Tart, $13 the glass (ruling d), and the Binwise list of 28 November does not carry it, so it files as a glass wine at the page’s price with a lineup ask for the bottle.",
    "source": "the live page https://www.brennansneworleans.com/menus/dessert/ fetched 29 November 2026 (Lemon Tart: Pair, Domaine De Durban Muscat De Beaumes-de-Venise 2021 $13), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (wines.durbanMuscat)"
   },
   {
@@ -1123,7 +1123,7 @@
      "Domaine de Durban Muscat de Beaumes-de-Venise 2021"
     ]
    },
-   "reason": "DRAFT for the fact checker. Four glass wines printed on the dessert page only: the bottle, the year, the sittings and the pour are asked, never guessed.",
+   "reason": "Fact checked 30 November 2026. Four glass wines printed on the dessert page only: the bottle, the year, the sittings and the pour are asked, never guessed.",
    "source": "the live page https://www.brennansneworleans.com/menus/dessert/ fetched 29 November 2026 (the four Pair lines), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -1135,7 +1135,7 @@
     "difference": "Both are Banyuls, sweet fortified Grenache from Roussillon. The M. Chapoutier Banyuls 2012 is poured by the glass with The Snickers, as the dessert menu prints. The Domaine La Tour Vieille Banyuls Reserva is the fifth pour of the dinner tasting, aged the oxidative way.",
     "ask": "Are you having the tasting, or would you like the Banyuls the dessert menu pairs with The Snickers?"
    },
-   "reason": "DRAFT for the fact checker. The change list asks to set the two Banyuls apart.",
+   "reason": "Fact checked 30 November 2026. The change list asks to set the two Banyuls apart.",
    "source": "the live page https://www.brennansneworleans.com/menus/dessert/ fetched 29 November 2026 (The Snickers), transcribed in research/menu-2026-11-29-new-regular-items.json; the La Tour Vieille card"
   },
   {
@@ -1147,7 +1147,7 @@
     "difference": "Both are from Domaine de Durban at Beaumes-de-Venise. The Muscat is a sweet fortified white poured with the Lemon Tart. The Rouge is a dry Grenache red on the glass list.",
     "ask": "Would you like the sweet Muscat for dessert, or the dry red?"
    },
-   "reason": "DRAFT for the fact checker. The change list asks for this mix-up: one estate, a sweet white and a dry red.",
+   "reason": "Fact checked 30 November 2026. The change list asks for this mix-up: one estate, a sweet white and a dry red.",
    "source": "the live page https://www.brennansneworleans.com/menus/dessert/ fetched 29 November 2026 (Lemon Tart), transcribed in research/menu-2026-11-29-new-regular-items.json; the Durban Rouge card"
   },
   {
@@ -1192,7 +1192,7 @@
     "say": "Pimm’s: PIMZ.",
     "guest": "A Pimm’s Cup made for Bubbles: the gin based English fruit cup with peach liqueur, cucumber and lemon, topped with sparkling wine, fruity, crisp and gentle.",
     "why": "The gentle, fruity round at Bubbles at $12.00; offer it to a guest who wants something light and not too sweet in the afternoon.",
-    "origin": "Pimm’s No. 1 Cup goes back to James Pimm’s oyster bar in London between 1823 and 1840; the Napoleon House made the Pimm’s Cup, with cucumber, a French Quarter drink in the 1940s. Ours adds peach liqueur and tops it with sparkling wine.",
+    "origin": "Pimm’s No. 1 Cup goes back to James Pimm’s oyster bar in London between 1823 and 1840; the Napoleon House has long served the Pimm’s Cup, with cucumber, as its house drink. Ours adds peach liqueur and tops it with sparkling wine.",
     "upsells": [
      "Riviera",
      "Chandon Garden Spritz",
@@ -1202,7 +1202,7 @@
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "Everything’s Peachy is one of the bubbly cocktails at Bubbles at Brennan’s, at $12.00: a Pimm’s Cup with peach, topped with sparkling wine.\n\nPimm’s No. 1 is a gin based fruit cup, bottled at about 25 percent alcohol, created at James Pimm’s oyster bar in London sometime between 1823 and 1840 and sold as the house cup. It is the base of the Pimm’s Cup, the long English summer drink, and New Orleans claims it too: the Napoleon House in the French Quarter made a Pimm’s Cup with a cucumber its house drink in the 1940s.\n\nThe page prints Pimm’s, peach liqueur, cucumber, lemon and sparkling wine. It tastes fruity and gently bittersweet, ripe peach in front, cucumber and lemon keeping it crisp, the bubbles lifting it. Which sparkling wine and peach liqueur, the measures, the glass and the garnish are for the bar to confirm."
+      "a": "Everything’s Peachy is one of the bubbly cocktails at Bubbles at Brennan’s, at $12.00: a Pimm’s Cup with peach, topped with sparkling wine.\n\nPimm’s No. 1 is a gin based fruit cup, bottled at about 25 percent alcohol, created at James Pimm’s oyster bar in London sometime between 1823 and 1840 and sold as the house cup. It is the base of the Pimm’s Cup, the long English summer drink, and New Orleans claims it too: the Napoleon House in the French Quarter has long made a Pimm’s Cup with a cucumber its house drink.\n\nThe page prints Pimm’s, peach liqueur, cucumber, lemon and sparkling wine. It tastes fruity and gently bittersweet, ripe peach in front, cucumber and lemon keeping it crisp, the bubbles lifting it. Which sparkling wine and peach liqueur, the measures, the glass and the garnish are for the bar to confirm."
      },
      {
       "q": "How do I sell it?",
@@ -1218,7 +1218,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. A bubbly cocktail new on the Bubbles at Brennan’s page of 29 November 2026, at $12.00, filed whole: the spec as printed, the family and spirit the change list asks for (the builder’s COCKTAIL_META serves only the guide’s drinks; a cocktail:+ carries its own), upsells all poured at the bar sitting.",
+   "reason": "Fact checked 30 November 2026. A bubbly cocktail new on the Bubbles at Brennan’s page of 29 November 2026, at $12.00, filed whole: the spec as printed, the family and spirit the change list asks for (the builder’s COCKTAIL_META serves only the guide’s drinks; a cocktail:+ carries its own), upsells all poured at the bar sitting.",
    "source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ fetched 29 November 2026 (Bubbly Cocktails: Everything's Peachy / Pimm's, Peach Liqueur, Cucumber, Lemon, Sparkling Wine $12.00), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (everythingsPeachy)"
   },
   {
@@ -1232,7 +1232,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. A drink new on the page: confirm on shift what the page does not print before selling it.",
+   "reason": "Fact checked 30 November 2026. A drink new on the page: confirm on shift what the page does not print before selling it.",
    "source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ fetched 29 November 2026 (Bubbly Cocktails), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -1246,7 +1246,7 @@
      "Everything’s Peachy"
     ]
    },
-   "reason": "DRAFT for the fact checker. The page prints the word and no term said it.",
+   "reason": "Fact checked 30 November 2026. The page prints the word and no term said it.",
    "source": "research/menu-2026-11-29-new-regular-items.json (everythingsPeachy)"
   },
   {
@@ -1313,7 +1313,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. A cold pressed juice new on the breakfast and lunch page of 29 November 2026 at $12.00, filed whole as a zero proof drink with spirit-free upsells.",
+   "reason": "Fact checked 30 November 2026. A cold pressed juice new on the breakfast and lunch page of 29 November 2026 at $12.00, filed whole as a zero proof drink with spirit-free upsells.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Cold Pressed Juices / Locally Made / Fresh Squeezed: Morning Glow / Strawberry, Pineapple, Basil, Apple $12.00), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (juices)"
   },
   {
@@ -1363,7 +1363,7 @@
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "The Sunrise is the second of the two cold pressed juices at breakfast and lunch, at $12.00, under the heading the page prints as Locally Made / Fresh Squeezed.\n\nThe page prints mango, turmeric and orange. Cold pressing crushes and presses the fruit without heat, so the juice keeps a fresh, raw taste. Mango makes it round and tropical and orange keeps it tangy. Turmeric is a root of the ginger family, golden yellow, with an earthy, slightly peppery taste; it gives the juice its deep color.\n\nIt has no alcohol and no caffeine. Tart and fruity, it sits well beside a sweet plate, and the house pairs it with the Satsuma Pancakes for a guest who wants no wine. The page does not name the maker: who presses it and how long it keeps are questions for the bar."
+      "a": "The Sunrise is the second of the two cold pressed juices at breakfast and lunch, at $12.00, under the heading the page prints as Locally Made / Fresh Squeezed.\n\nThe page prints mango, turmeric and orange. Cold pressing crushes and presses the fruit without heat, so the juice keeps a fresh, raw taste. Mango makes it round and tropical and orange keeps it tangy. Turmeric is a root of the ginger family, golden yellow, with an earthy, slightly peppery taste; it gives the juice its deep color.\n\nIt has no alcohol and no caffeine. Tart and fruity, it sits well beside a sweet plate, and it is our spirit-free pick for the Satsuma Pancakes. The page does not name the maker: who presses it and how long it keeps are questions for the bar."
      },
      {
       "q": "How do I sell it?",
@@ -1379,7 +1379,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. A cold pressed juice new on the breakfast and lunch page of 29 November 2026 at $12.00, filed whole as a zero proof drink with spirit-free upsells.",
+   "reason": "Fact checked 30 November 2026. A cold pressed juice new on the breakfast and lunch page of 29 November 2026 at $12.00, filed whole as a zero proof drink with spirit-free upsells.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Cold Pressed Juices: Sunrise / Mango, Turmeric, Orange $12.00), transcribed in research/menu-2026-11-29-new-regular-items.json; research/menu-2026-11-29-new-regular-items.json (juices)"
   },
   {
@@ -1394,7 +1394,7 @@
     ],
     "blocksField": ""
    },
-   "reason": "DRAFT for the fact checker. The page prints the fruit and the price and not the maker; the change list asks both questions.",
+   "reason": "Fact checked 30 November 2026. The page prints the fruit and the price and not the maker; the change list asks both questions.",
    "source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Cold Pressed Juices), transcribed in research/menu-2026-11-29-new-regular-items.json"
   },
   {
@@ -1438,7 +1438,7 @@
     "Birdcage",
     "Spoonbill"
    ],
-   "reason": "DRAFT for the fact checker. The house order of the drinks (entry 5223 of overrides.json) restated with the three new drinks: the two cold pressed juices after the Revive, as the breakfast and lunch page prints them, and Everything’s Peachy after the bubbly cocktails of 18 October, its own section kept together. The page of 29 November prints it second, after the Riviera: once the regular lane files the Riviera, the Champagne Cocktail and the Garden Spritz under Bubbly Cocktails, the integrator moves it there.",
+   "reason": "Fact checked 30 November 2026. The house order of the drinks (entry 5223 of overrides.json) restated with the three new drinks: the two cold pressed juices after the Revive, as the breakfast and lunch page prints them, and Everything’s Peachy after the bubbly cocktails of 18 October, its own section kept together. The page of 29 November prints it second, after the Riviera: once the regular lane files the Riviera, the Champagne Cocktail and the Garden Spritz under Bubbly Cocktails, the integrator moves it there.",
    "source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ fetched 29 November 2026 (Bubbly Cocktails), transcribed in research/menu-2026-11-29-new-regular-items.json; the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ fetched 29 November 2026 (Cold Pressed Juices), transcribed in research/menu-2026-11-29-new-regular-items.json; overrides.json entry 5223"
   }
  ]
