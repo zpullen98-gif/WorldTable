@@ -1,0 +1,251 @@
+{
+ "slug": "shrimp-a-la-plancha",
+ "name": "Shrimp à la Plancha",
+ "menu": "Dinner, Entrées",
+ "printed": "Louisiana Shrimp, Polenta Frita, And Sauce Piquante",
+ "say": {
+  "Shrimp à la Plancha": "shrimp ah lah PLAHN-chah",
+  "Plancha": "PLAHN-chah",
+  "Polenta Frita": "poh-LEN-tah FREE-tah",
+  "Sauce Piquante": "sohs pee-KAHNT"
+ },
+ "whatItIs": "Louisiana shrimp seared on a plancha, the flat, very hot metal griddle of Spanish cooking, served with polenta frita, cornmeal polenta set firm, cut and fried, and sauce piquante, the peppery tomato and roux sauce of south Louisiana. The page prints those three things and the price, $32.00, among the dinner entrées; how the shrimp are cleaned, seasoned and plated, how the polenta is cut and how hot the sauce runs are the kitchen's to say.",
+ "history": [
+  {
+   "claim": "A la plancha is Spanish for on the plate or on the griddle: food cooked on a flat metal surface over high heat. The word plancha names both the griddle and the way of cooking. Spanish planchas are traditionally round.",
+   "when": "",
+   "sources": [
+    "Michelin Guide: What is a la plancha",
+    "Dictionary.com: a la plancha",
+    "Barbecue Bible: Sizzling plancha grilling",
+    "Wikipedia: Flattop grill"
+   ]
+  },
+  {
+   "claim": "Gambas a la plancha, shrimp seared on the griddle, usually whole and in the shell with salt, is a Spanish tapas classic; recipes agree on a very hot, dry surface and a short cook, and the dish is traditionally served with heads and shells on.",
+   "when": "",
+   "sources": [
+    "Michelin Guide: What is a la plancha",
+    "Williams Sonoma: Gambas a la plancha",
+    "Campo Viejo: Gambas a la plancha"
+   ]
+  },
+  {
+   "claim": "Polenta comes from the grain mushes of Roman times (puls, pulmentum); maize reached northern Italy after the Columbian exchange and became the polenta of the Veneto and Lombardy in the seventeenth century. Set polenta, cooled firm, is sliced and fried or grilled, a way of using what was left from the pot.",
+   "when": "seventeenth century",
+   "sources": [
+    "Wikipedia: Polenta",
+    "Gourmet Traveller: The history of polenta",
+    "Fine Dining Lovers: Fried polenta"
+   ]
+  },
+  {
+   "claim": "Polenta frita, the spelling the menu prints, is the Portuguese and Spanish form; in Brazil polenta came with Italian immigrants to the south in the late nineteenth century, and fried polenta is now a common bar snack across the country. The Italian is polenta fritta.",
+   "when": "late nineteenth century",
+   "sources": [
+    "Wikipedia: Funche (polenta in Brazil)",
+    "Italianismo: Polenta, de comida de pobre a restaurantes badalados",
+    "Guia da Semana: Onde comer polenta em São Paulo"
+   ]
+  },
+  {
+   "claim": "Sauce piquante is a hot, tomato based Louisiana dish, started on a roux with onion, celery and bell pepper and served over rice, made with whatever is at hand: chicken, catfish, turtle, rabbit, alligator or shrimp. It is one of the few Cajun dishes built on tomato. Piquant is French for sharp or pungent. No documented origin or date was found.",
+   "when": "",
+   "sources": [
+    "Wikipedia: Cajun cuisine",
+    "Atlas Obscura: Turtle sauce picante",
+    "Chili Pepper Madness: Sauce piquante",
+    "Rouses Markets: The sauce for whatever you caught (in the pack's research of 22 November 2026)"
+   ]
+  },
+  {
+   "claim": "Louisiana's shrimp are chiefly brown shrimp, predominant inshore in spring and summer (the spring season generally May to July), and white shrimp, whose fall inshore season generally runs mid August to mid December; the Louisiana Wildlife and Fisheries Commission sets the seasons by area.",
+   "when": "",
+   "sources": [
+    "Louisiana Department of Wildlife and Fisheries: Shrimp Season",
+    "Louisiana Department of Wildlife and Fisheries: shrimp brochure"
+   ]
+  }
+ ],
+ "classicMethod": [
+  "1. Heat the plancha very hot and dry. Where it goes wrong: a cool griddle steams the shrimp grey instead of searing them.",
+  "2. Dry the shrimp, oil lightly, salt. Wet shrimp spit and stew.",
+  "3. Sear a minute or two a side until just opaque and browned at the edges. A minute too long and they turn tight and rubbery.",
+  "4. Polenta: cook cornmeal in water or stock to a thick porridge, spread it in a pan, cool until firm, cut, then fry until crisp outside and soft inside. Polenta not set firm falls apart in the fat.",
+  "5. Sauce piquante: a roux cooked to a peanut butter or darker brown, the onion, celery and bell pepper sweated in it, tomato and stock, cayenne or hot pepper, simmered. Too dark a roux for seafood tastes burnt; too little simmer leaves it raw and floury.",
+  "6. Plate the sauce, the polenta and the shrimp last, so the crust on the polenta and the sear on the shrimp keep."
+ ],
+ "classicMethodSources": [
+  "Michelin Guide: What is a la plancha",
+  "Williams Sonoma: Gambas a la plancha",
+  "Fine Dining Lovers: Fried polenta",
+  "Chili Pepper Madness: Sauce piquante",
+  "Wikipedia: Cajun cuisine"
+ ],
+ "components": [
+  {
+   "name": "Louisiana Shrimp",
+   "say": "",
+   "what": "Wild shrimp from Louisiana waters, chiefly brown shrimp in spring and summer and white shrimp in the fall.",
+   "how": "Seared on the plancha; whether peeled, with tails or heads, and how many, is a lineup question.",
+   "onThePlate": "The main of the dish.",
+   "background": "Louisiana's shrimp fishery runs on two species: brown shrimp, predominant inshore in spring and summer, with a spring inshore season generally May to July, and white shrimp, whose fall inshore season generally runs mid August to mid December, some waters open into January. The Louisiana Wildlife and Fisheries Commission sets each season by area, on the department's reading of the size and number of shrimp. Which shrimp the kitchen buys this week, and from whom, is a lineup question.",
+   "sources": [
+    "Louisiana Department of Wildlife and Fisheries: Shrimp Season",
+    "Louisiana Department of Wildlife and Fisheries: shrimp brochure"
+   ],
+   "fieldbook": "has an entry (Gulf shrimp)"
+  },
+  {
+   "name": "A la plancha",
+   "say": "ah lah PLAHN-chah",
+   "what": "Cooked on a plancha, a flat metal griddle heated very hot.",
+   "how": "High, dry heat and a short cook: a seared crust with a little smoke, the inside just cooked.",
+   "onThePlate": "How the shrimp are cooked.",
+   "background": "Plancha is Spanish for a plate or a sheet of metal, and a la plancha means cooked on one. It is the everyday griddle of Spanish bars and kitchens, traditionally round, and the word names both the tool and the way of cooking. Gambas a la plancha, whole shrimp seared with salt, is one of the classic tapas. A flat top keeps the juices on the surface rather than dropping them through a grate, so food sears in its own fat.",
+   "sources": [
+    "Michelin Guide: What is a la plancha",
+    "Barbecue Bible: Sizzling plancha grilling",
+    "Wikipedia: Flattop grill",
+    "Dictionary.com: a la plancha"
+   ],
+   "fieldbook": "new"
+  },
+  {
+   "name": "Polenta Frita",
+   "say": "poh-LEN-tah FREE-tah",
+   "what": "Polenta cooked thick, cooled until firm, cut and fried.",
+   "how": "Crisp outside, soft and creamy inside.",
+   "onThePlate": "The starch under or beside the shrimp; shape and size are a lineup question.",
+   "background": "Polenta is cornmeal cooked in water or stock to a thick porridge, the descendant of the grain mushes of Roman times and, once maize came from the Americas, the staple of the Veneto and Lombardy. Cooled, it sets firm enough to slice, and slices were fried or grilled to use what was left from the pot. The menu's spelling, frita with one t, is Portuguese and Spanish; the Italian is fritta. In Brazil, where polenta came with Italian immigrants in the late nineteenth century, fried polenta is a common bar snack.",
+   "sources": [
+    "Wikipedia: Polenta",
+    "Gourmet Traveller: The history of polenta",
+    "Fine Dining Lovers: Fried polenta",
+    "Wikipedia: Funche (polenta in Brazil)"
+   ],
+   "fieldbook": "has an entry (Polenta)"
+  },
+  {
+   "name": "Sauce Piquante",
+   "say": "sohs pee-KAHNT",
+   "what": "A peppery tomato sauce of south Louisiana, built on a roux and the holy trinity.",
+   "how": "Roux, onion, celery and bell pepper, tomato and stock, cayenne, simmered.",
+   "onThePlate": "The sauce; how hot it runs is a lineup question.",
+   "background": "Sauce piquante is less a sauce than a whole dish in Cajun country: a hot tomato stew started on a roux, with onion, celery and bell pepper, that smothers whatever the cook has and goes over rice. It is one of the few Cajun dishes built on tomato. Piquant is French for sharp or pungent, and the heat is meant to nip rather than burn. Seafood versions stop the roux at a lighter brown. No date or inventor is on record.",
+   "sources": [
+    "Wikipedia: Cajun cuisine",
+    "Atlas Obscura: Turtle sauce picante",
+    "Chili Pepper Madness: Sauce piquante",
+    "Cooking Louisiana: Sauce piquant"
+   ],
+   "fieldbook": "has an entry (Sauce piquante)"
+  }
+ ],
+ "terms": [
+  {
+   "term": "A la plancha",
+   "say": "ah lah PLAHN-chah",
+   "definition": "Cooked on a plancha, a flat metal griddle heated very hot; Spanish.",
+   "guest": "It means cooked on a very hot flat griddle, the Spanish way, so the shrimp get a quick, smoky sear.",
+   "kitchen": "A hot, dry surface, dry shrimp, a short cook.",
+   "compare": "Grilled food sits on a grate over the flame; a plancha is a solid plate, so the food sears in its own juices."
+  },
+  {
+   "term": "Polenta frita",
+   "say": "poh-LEN-tah FREE-tah",
+   "definition": "Set polenta cut and fried; the Portuguese and Spanish spelling of the Italian polenta fritta.",
+   "guest": "It's cornmeal polenta that's been set, cut and fried, crisp outside and soft inside.",
+   "kitchen": "The polenta must be set firm and dry on the cut face before it meets the fat.",
+   "compare": "Grits are ground hominy or dried corn cooked soft; polenta is Italian cornmeal, and here it is set and fried."
+  }
+ ],
+ "taste": {
+  "richness": "medium: the fried polenta and the roux",
+  "fat": "medium: frying fat, roux",
+  "acid": "medium: tomato",
+  "salt": "medium",
+  "sweetness": "low to medium: sweet shrimp, tomato",
+  "spice": "medium, how hot is the kitchen's to say: sauce piquante is a peppery dish",
+  "bitterness": "low: the sear",
+  "texture": "seared, snapping shrimp, a crisp crust on soft polenta, a thick sauce",
+  "intensity": "medium high"
+ },
+ "hardOnWine": "Somewhat. Tomato acid makes a soft, low acid wine taste flat; chili heat makes high alcohol burn and turns tannin bitter and metallic with shrimp. The wine wants acidity, fruit, low tannin and moderate alcohol; a touch of sweetness soothes the heat.",
+ "pairingLogic": {
+  "styles": [
+   "Dry Provence rosé: acidity for the tomato, red berry fruit for the pepper, no tannin for the shrimp. The Minuty by the glass is the house's dry rosé.",
+   "Off dry Riesling: its sweetness counters the heat and its acidity matches the tomato. The Berres Old Vines by the glass.",
+   "Fuller rosé from Bandol or a Grenache rosé for a bottle at the table.",
+   "An off dry Loire Chenin, demi-sec, for a guest who finds the sauce hot."
+  ],
+  "fails": [
+   "Tannic reds: tannin with chili and shrimp turns bitter and metallic.",
+   "Oaky, high alcohol Chardonnay: oak and alcohol amplify the heat.",
+   "Bone dry, light whites with little fruit taste thin and sharp against the tomato and the spice."
+  ],
+  "noAlcohol": "Personality, the spirit-free sparkling rosé with tart cherry: bubbles and fruit cool the pepper.",
+  "eyeOpeners": "",
+  "coffee": "",
+  "sources": [
+   "Imbibe: A guide to pairing wine with spicy food",
+   "Wine Enthusiast via Yahoo: The ultimate guide to pairing wine with spicy food",
+   "The house pack: the New Orleans Shrimp & Grits and the Thanksgiving Shrimp Sauce Piquante pairings (the Minuty rosé, the Berres Riesling)"
+  ]
+ },
+ "guestQuestions": [
+  { "q": "What does a la plancha mean?", "a": "Cooked on a very hot flat griddle, the Spanish way: a quick sear with a little smoke." },
+  { "q": "What is polenta frita?", "a": "Cornmeal polenta set firm, cut and fried: crisp outside, soft inside." },
+  { "q": "Is it spicy?", "a": "Sauce piquante is a peppery Louisiana tomato sauce; how hot ours is the kitchen tells us at lineup." },
+  { "q": "Is it like shrimp and grits?", "a": "A cousin on the plate: both are Louisiana shrimp in a tomato sauce over corn. This one is dinner, seared shrimp with fried polenta and sauce piquante." }
+ ],
+ "mixUps": [
+  { "mixUp": "New Orleans Shrimp & Grits", "tell": "Breakfast and lunch: shrimp in Creole sauce with tasso over a fried pimento cheese grit cake, with okra chips. The plancha is dinner, with polenta and sauce piquante." },
+  { "mixUp": "Shrimp Sauce Piquante (Thanksgiving Day 2026)", "tell": "The Thanksgiving dish, now past: shrimp in the sauce over popcorn rice pilaf with pickled peppers." },
+  { "mixUp": "Grits and polenta", "tell": "Both corn; grits are Southern, polenta Italian cornmeal; here it is set and fried." }
+ ],
+ "tableside": {
+  "s10": "If you'd like Louisiana seafood tonight, I'd have the Shrimp à la Plancha: seared shrimp, crisp fried polenta and a peppery tomato sauce.",
+  "s20": "For a taste of Louisiana at dinner, I'd go with the Shrimp à la Plancha. Picture shrimp seared on a hot flat griddle, Spanish style, over crisp fried polenta, in sauce piquante, our peppery tomato sauce.",
+  "s45": "Since you'd like something from the Gulf, I'd point you to the Shrimp à la Plancha. Picture Louisiana shrimp seared fast on a very hot flat griddle, the way Spanish tapas bars do it, so they snap and taste a little smoky. With them comes polenta frita, cornmeal set, cut and fried, crisp outside and soft inside, and sauce piquante, the peppery Cajun tomato sauce built on a roux. It has some heat, and I'll tell you how much the kitchen gives it."
+ },
+ "lineupAsks": [
+  "Which shrimp this week, brown or white, from where, and what count? Peeled, tails on or heads on, and how many on the plate?",
+  "How are the shrimp seasoned before the plancha, and is the plancha a flat top on the line?",
+  "Polenta frita: how is it made and cut (cakes, sticks, squares), fried in what, and is cheese or butter in the polenta?",
+  "Sauce piquante: how dark is the roux, what is in it (stock, wine, peppers), and how hot does it run? Can it come on the side or milder?",
+  "How is the plate built: sauce under, polenta and shrimp on top?",
+  "The page prints no allergen marks: what does the kitchen want said about shellfish, the roux's flour and the polenta?"
+ ],
+ "sources": [
+  { "title": "Brennan's, Dinner menu (fetched 29 November 2026)", "url": "https://www.brennansneworleans.com/menus/dinner/", "kind": "primary: the restaurant's own menu", "read": "2026-11-29" },
+  { "title": "Michelin Guide: What is a la plancha", "url": "https://guide.michelin.com/en/article/dining-out/what-is-a-la-plancha", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Dictionary.com: a la plancha", "url": "https://dictionary.com/browse/a-la-plancha", "kind": "reference", "read": "2026-11-30 (search summary)" },
+  { "title": "Barbecue Bible: Sizzling plancha grilling", "url": "https://barbecuebible.com/2017/08/02/sizzling-plancha-grilling/", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Wikipedia: Flattop grill", "url": "https://en.wikipedia.org/wiki/Flattop_grill", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Williams Sonoma: Gambas a la plancha", "url": "https://www.williams-sonoma.com/recipe/gambas-a-la-plancha.html", "kind": "recipe", "read": "2026-11-30 (search summary)" },
+  { "title": "Campo Viejo: Gambas a la plancha", "url": "https://www.campoviejo.com/recipes/gambas-a-la-plancha-pan-grilled-shrimp", "kind": "recipe", "read": "2026-11-30 (search summary)" },
+  { "title": "Wikipedia: Polenta", "url": "https://en.wikipedia.org/wiki/Polenta", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Gourmet Traveller: The history of polenta", "url": "https://www.gourmettraveller.com.au/dining-out/food-news/the-history-of-polenta-2642/", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Fine Dining Lovers: Fried polenta", "url": "https://www.finedininglovers.com/explore/recipes/fried-polenta", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Wikipedia: Funche (polenta in Brazil)", "url": "https://en.wikipedia.org/wiki/Funche", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Italianismo: Polenta, de comida de pobre a restaurantes badalados", "url": "https://italianismo.com.br/polenta-de-comida-de-pobre-a-restaurantes-badalados/", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Guia da Semana: Onde comer polenta em São Paulo", "url": "https://www.guiadasemana.com.br/restaurantes/galeria/onde-comer-polenta-em-sao-paulo", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Wikipedia: Cajun cuisine", "url": "https://en.wikipedia.org/wiki/Cajun_cuisine", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Atlas Obscura: Turtle sauce picante", "url": "https://www.atlasobscura.com/foods/turtle-sauce-picante", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Chili Pepper Madness: Sauce piquante", "url": "https://www.chilipeppermadness.com/recipes/sauce-piquante/", "kind": "recipe", "read": "2026-11-30 (search summary)" },
+  { "title": "Cooking Louisiana: Sauce piquant", "url": "https://cookinglouisiana.com/Articles2/Sauce_Piquant.html", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Louisiana Department of Wildlife and Fisheries: Shrimp Season", "url": "https://www.wlf.louisiana.gov/page/shrimp-season", "kind": "primary: the state agency", "read": "2026-11-30 (search summary)" },
+  { "title": "Louisiana Department of Wildlife and Fisheries: shrimp brochure", "url": "https://www.wlf.louisiana.gov/assets/Resources/Publications/Shrimp/shrimp_brochure.pdf", "kind": "primary: the state agency", "read": "2026-11-30 (search summary)" },
+  { "title": "Imbibe: A guide to pairing wine with spicy food", "url": "https://imbibemagazine.com/a-guide-to-pairing-wine-with-spicy-food/", "kind": "secondary", "read": "2026-11-30 (search summary)" },
+  { "title": "Wine Enthusiast via Yahoo: The ultimate guide to pairing wine with spicy food", "url": "https://www.yahoo.com/lifestyle/ultimate-guide-pairing-wine-spicy-210000610.html", "kind": "secondary", "read": "2026-11-30 (search summary)" }
+ ],
+ "doubts": [
+  "Every source but the menu was read through search summaries (8 WebSearch uses); the fact checker opens the pages behind every line that reaches a card.",
+  "The menu's spelling, Polenta Frita, is Portuguese and Spanish; whether the kitchen means the Brazilian bar snack or simply fried polenta is a lineup question. The cards say fried polenta and the menu's words.",
+  "No documented origin or date for sauce piquante; none is given.",
+  "The claim that the industrial plancha changed Spanish bar cooking in the nineteenth century rests on one blog and is not used.",
+  "Whether Brennan's shrimp are brown or white, peeled or whole, is not printed: asked.",
+  "The heat of the sauce is not printed: every line says the kitchen tells us how hot."
+ ]
+}

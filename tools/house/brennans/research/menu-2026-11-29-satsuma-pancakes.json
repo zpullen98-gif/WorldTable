@@ -1,0 +1,660 @@
+{
+ "slug": "satsuma-pancakes",
+ "name": "Satsuma Pancakes",
+ "menu": "Breakfast and Lunch, Entrées",
+ "printed": "Citrus Curd, Satsuma Syrup, Brown Butter Powder, Honeycomb",
+ "say": "Satsuma: sat-SOO-muh. Curd: KURD. Brown butter: brown BUH-ter (in French, beurre noisette: burr nwah-ZET). Honeycomb: HUN-ee-kohm. Brennan's: BREN-unz.",
+ "whatItIs": "Satsuma Pancakes is a sweet entrée on the Breakfast and Lunch menu: a plate of pancakes with a citrus curd, a satsuma syrup, a brown butter powder and honeycomb. The satsuma is the loose skinned mandarin that is the main citrus of south Louisiana and ripens in the fall, so the dish reads as a seasonal plate. The menu prints those four words and no more, so the citrus in the curd, the kind of honeycomb, the size of the stack and the build are questions for the kitchen.",
+ "history": [
+  {
+   "claim": "Brennan's opened in 1946, when Owen Brennan, a New Orleans native, opened his restaurant on Bourbon Street across from the Old Absinthe House; it has served from 417 Royal Street since 1956. Sources differ on the move: some say Owen bought or leased the Royal Street building in 1954 or 1955, and he died in November 1955, before it opened.",
+   "when": "1946; 1954 to 1956",
+   "sources": [
+    "Brennan's: A New Orleans Tradition Since 1946 (history page)",
+    "New Orleans Historical: Brennan's Restaurant",
+    "Wikipedia: Brennan's",
+    "Wikipedia: Owen Brennan (restaurateur)",
+    "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)"
+   ]
+  },
+  {
+   "claim": "The breakfast tradition: Owen Brennan took his cue from the 1948 novel Dinner at Antoine's and asked why breakfast at Brennan's could not become as well known. The pack records the long morning meal it grew into: an eye opener, a soup, an egg dish and a flamed dessert.",
+   "when": "late 1940s",
+   "sources": [
+    "The Daily Meal: The Food Almanac, 5 April 2013",
+    "The Gulf Coast Food Project: History of Brennan's",
+    "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)"
+   ]
+  },
+  {
+   "claim": "Bananas Foster was created at Brennan's in 1951 and named for Richard Foster, chairman of the New Orleans Crime Commission and a friend of Owen Brennan. The sources disagree on who made it: the restaurant's page says Owen challenged his chef Paul Blangé to create it; New Orleans Historical says Ella Brennan created it; the house pack says Ella and Paul Blangé adapted a dish their family made at home. All three are given here.",
+   "when": "1951",
+   "sources": [
+    "Brennan's, Bananas Foster recipe and history",
+    "New Orleans Historical: Brennan's Restaurant",
+    "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)"
+   ]
+  },
+  {
+   "claim": "Pancakes are far older than the word. Ancient Greek writers describe flat griddle cakes, and the physician Galen gives a recipe eaten with honey; millet pancakes have been excavated in Xinjiang. The English word pancake is medieval, and a fifteenth century English cookery text tells the cook to pour batter into a pan and so make a pancake.",
+   "when": "about 500 BCE onward; the word, fifteenth century",
+   "sources": [
+    "Smithsonian Magazine: A Brief History of Pancakes",
+    "National Geographic: Hot off the griddle, here's the history of pancakes"
+   ]
+  },
+  {
+   "claim": "American Cookery, published in Hartford in 1796 and credited to Amelia Simmons, is usually called the first American cookbook; it gives griddle cakes of Indian (corn) meal, among them johnny cake and Indian slapjack, and appears to coin the word slapjack. Little is known of Amelia Simmons beyond the book.",
+   "when": "1796",
+   "sources": [
+    "Connecticut History: Amelia Simmons Adds a Uniquely American Flavor to Cooking",
+    "Smithsonian Magazine: What America's First Cookbook Says About Our Country and Its Cuisine"
+   ]
+  },
+  {
+   "claim": "Fruit curd began as lemon cheese or lemon cream. Foods of England lists a lemon cream in Hannah Glasse's book of 1747; the first use of the name lemon curd that British Food History finds is in Lady Charlotte Campbell Bury's cookery book of 1844, and that recipe curdles cream with lemon juice and drains it like a soft cheese. The egg, sugar and butter curd known today took shape later, and became popular toward the end of the nineteenth century. Sources do not agree on which early recipe counts as the first curd.",
+   "when": "1747; 1844; late nineteenth century",
+   "sources": [
+    "Foods of England: Lemon Curd, or Lemon Cheese",
+    "British Food History: Fruit curd",
+    "Wikipedia: Fruit curd"
+   ]
+  },
+  {
+   "claim": "Satsuma in Louisiana: the satsuma, Citrus unshiu, was first reported in Japan and named in English for the old Satsuma province. Its first recorded introduction to the United States was in Florida in 1876; between 1908 and 1911 about a million Owari trees were planted along the Gulf Coast. It is south Louisiana's main citrus, centred on Plaquemines Parish, and ripens from about October into December.",
+   "when": "1876; 1908 to 1911; the harvest each fall",
+   "sources": [
+    "UF/IFAS Extension: The Satsuma Mandarin (CH116)",
+    "Florida Memory: the Satsuma, introduced in 1876 and again in 1878",
+    "LSU AgCenter: It's satsuma time in Louisiana",
+    "64 Parishes: Citrus Industry",
+    "Kitchen Fieldbook (culinary-foundations.json): Satsuma, Brown Butter, Custard, Cane Syrup"
+   ]
+  },
+  {
+   "claim": "Brown butter, beurre noisette, takes its French name from the hazelnut colour and smell of the browned milk solids. The flavour comes from browning of sugars and amino acids, the reaction Louis Camille Maillard described in 1912.",
+   "when": "classical French kitchen; the chemistry, 1912",
+   "sources": [
+    "Wikipedia: Beurre noisette",
+    "Office québécois de la langue française: beurre noisette",
+    "Kitchen Fieldbook (culinary-foundations.json): Satsuma, Brown Butter, Custard, Cane Syrup"
+   ]
+  },
+  {
+   "claim": "A fat powder is a modern kitchen technique: tapioca maltodextrin, a starch, absorbs a fat such as browned butter and turns it into a fine, dry powder that melts back to fat in the mouth. Cooks also make brown butter flavour from toasted milk solids or toasted milk powder. Which of these Brennan's uses is not printed.",
+   "when": "late twentieth and twenty-first century restaurant kitchens",
+   "sources": [
+    "Marx Foods: How to Use Tapioca Maltodextrin",
+    "Paris Gourmet: Tapioca Maltodextrin, Dust Never Sleeps",
+    "ChefSteps community: Recipe, Brown Butter Powder",
+    "King Arthur Baking: Toasted milk powder, better brown butter"
+   ]
+  },
+  {
+   "claim": "Honeycomb on a menu can mean two things. Comb honey is honey still sealed in the bees' hexagonal wax cells, and before the honey extractor nearly all honey was sold that way. Honeycomb toffee, also cinder toffee in Britain, sponge toffee in Canada and hokey pokey in New Zealand, is boiled sugar foamed with baking soda and set into a crisp, airy candy; its origin and date are not known with certainty, and the New Zealand name is on record by the 1920s.",
+   "when": "comb honey, ancient; the toffee, uncertain, nineteenth or early twentieth century",
+   "sources": [
+    "Wikipedia: Comb honey",
+    "Bee Culture: Are honeycombs safe to eat, and what do they taste like?",
+    "Wikipedia: Honeycomb toffee",
+    "What's Cooking America: Honeycomb Candy",
+    "Wikipedia: Hokey pokey (ice cream)"
+   ]
+  }
+ ],
+ "classicMethod": [
+  "1. Mise en place. Zest and juice the citrus, weigh the dry and wet batter ingredients separately, and set the plates warm. Goes wrong when the zest is taken down to the white pith, which tastes bitter.",
+  "2. The curd. Warm citrus juice, zest, sugar and butter over a pan of simmering water, strain in beaten eggs and stir without stopping until it thickens to coat a spoon, then strain and chill. Goes wrong with too much heat, which scrambles the egg into grains; keep stirring a minute off the heat because the egg keeps cooking.",
+  "3. The satsuma syrup. Simmer satsuma juice with sugar until it thickens to a pouring syrup, adding zest at the end for perfume. Goes wrong when it boils hard and long: the fresh citrus smell cooks off and the sugar can begin to colour and taste of caramel instead of fruit.",
+  "4. The brown butter. Melt butter, let it foam and sputter while the water cooks off, then watch the solids turn hazelnut brown and pull it from the heat the moment it smells nutty. Goes wrong in seconds: past hazelnut it burns bitter.",
+  "5. The powder. Cool the brown butter, then whisk it slowly into tapioca maltodextrin, or blend it in a food processor, until it becomes a dry, fine powder; sieve and keep it airtight. Goes wrong with warm fat or too little starch, which give a greasy paste, and with damp air, which clumps it.",
+  "6. The honeycomb, if it is the toffee. Boil sugar with a syrup to a deep amber, take it off the heat, whisk in baking soda briefly so it foams, and pour it out without spreading; break it when set and store it dry. Goes wrong with overmixing, which knocks out the bubbles, and with humidity, which turns it sticky. If it is comb honey, it is cut from the comb, not cooked.",
+  "7. The batter. Whisk the dry ingredients and the wet ingredients separately, fold them together only until the dry streaks vanish, leave the lumps and rest the batter about ten minutes. Goes wrong with overmixing, which flattens the pancakes; sources disagree on why, one blaming the flour's stretchy proteins, the other the loss of the lumps that keep the batter thick and full of air.",
+  "8. The griddle. Heat to medium, test with a spoonful of batter, ladle evenly and turn once when bubbles break on the surface and the edges look set; never press with the spatula. Goes wrong when the heat is high, browning the outside before the middle is cooked, or low, giving pale, tough cakes. Sources disagree on the exact cue: some turn when bubbles cover the surface, others wait until the holes stay open.",
+  "9. The plate. Stack the pancakes hot, add the curd and syrup, and finish with the powder and the honeycomb at the pass. Goes wrong when the powder sits on a hot, wet cake too long and melts into a greasy patch, or when the honeycomb toffee sits in syrup and goes soft."
+ ],
+ "components": [
+  {
+   "name": "Pancakes",
+   "say": "PAN-kayks",
+   "what": "Flat cakes of batter cooked on a hot griddle or pan, the base of the plate.",
+   "how": "A batter of flour, a raising agent, eggs, milk or buttermilk and fat, mixed briefly, rested and cooked on a medium griddle, turned once.",
+   "onThePlate": "The warm, soft base that carries the curd, the syrup and the powder. The menu does not say how many, how thick, or whether the batter holds satsuma; ask.",
+   "background": "Pancakes are older than the word. Greek writers praised flat cakes from the griddle, and the physician Galen gave one fried in olive oil and eaten with honey. The English word pancake is medieval, and a fifteenth century cookery text tells the cook to pour batter into a pan over the fire to make one. In the American colonies griddle cakes were made of corn meal or buckwheat; American Cookery, printed in Hartford in 1796, gives johnny cake and Indian slapjack, both of corn meal. The tall, light American pancake of today depends on a chemical raising agent rather than yeast or eggs alone.",
+   "sources": [
+    "Smithsonian Magazine: A Brief History of Pancakes",
+    "National Geographic: Hot off the griddle, here's the history of pancakes",
+    "Connecticut History: Amelia Simmons Adds a Uniquely American Flavor to Cooking",
+    "Smithsonian Magazine: What America's First Cookbook Says About Our Country and Its Cuisine"
+   ],
+   "fieldbook": "new",
+   "fieldbookNote": "The Fieldbook has Hoe cakes/Johnny cakes, a corn meal neighbour, but no entry for the wheat pancake."
+  },
+  {
+   "name": "Satsuma",
+   "say": "sat-SOO-muh",
+   "what": "A loose skinned mandarin, Citrus unshiu, sweet, mild and usually seedless, the main citrus of south Louisiana.",
+   "how": "Peeled by hand and segmented, or juiced and zested for a syrup or curd.",
+   "onThePlate": "Named in the dish and in the syrup. Whether the fruit is Louisiana grown, and whether it is also in the curd or the batter, is not printed.",
+   "background": "The satsuma may have come from China but was first reported in Japan, and its English name comes from the old Satsuma province, now Kagoshima. The first recorded introduction to the United States was in Florida in 1876. Between 1908 and 1911 about a million Owari satsuma trees were brought from Japan and planted along the Gulf Coast. Hardier in a freeze than other citrus, the satsuma became the main citrus of Louisiana, and southern Plaquemines Parish, below New Orleans, is the centre of the crop. The fruit ripens in the fall, from late September or October into December, which is why it reaches menus as the weather turns.",
+   "sources": [
+    "UF/IFAS Extension: The Satsuma Mandarin (CH116)",
+    "Florida Memory: the Satsuma, introduced in 1876 and again in 1878",
+    "LSU AgCenter: It's satsuma time in Louisiana",
+    "64 Parishes: Citrus Industry",
+    "Kitchen Fieldbook (culinary-foundations.json): Satsuma, Brown Butter, Custard, Cane Syrup",
+    "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)"
+   ],
+   "fieldbook": "has an entry",
+   "fieldbookNote": "Fieldbook entry Satsuma (vegetables-satsuma) and pack component Satsuma (c-47e1nur4), both met at the Thanksgiving Endive Satsuma Salad."
+  },
+  {
+   "name": "Citrus Curd",
+   "say": "SIT-rus KURD",
+   "what": "A cooked, set spread of citrus juice and zest, sugar, egg and butter, sharper than jam and silkier than a custard.",
+   "how": "Stirred over gentle heat until it thickens to coat a spoon, strained and chilled until set.",
+   "onThePlate": "The tart, rich layer against the sweet syrup. The menu says citrus, not which: satsuma, lemon or a blend is a lineup question, and so is whether it is served cold or warm.",
+   "background": "Curd began in the English kitchen as lemon cheese or lemon cream. Foods of England lists a lemon cream in Hannah Glasse's book of 1747 and a yellow lemon cream in Elizabeth Moxon's of 1764. The name lemon curd is found in 1844, in Lady Charlotte Campbell Bury's cookery book, where cream is curdled with lemon juice and drained like a soft cheese, which explains the old name. The egg, sugar and butter spread made today became popular toward the end of the nineteenth century and was spread on bread and filled tarts. Sources differ on which of the early recipes is the true ancestor, so both lines are given.",
+   "sources": [
+    "Foods of England: Lemon Curd, or Lemon Cheese",
+    "British Food History: Fruit curd",
+    "Wikipedia: Fruit curd",
+    "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)"
+   ],
+   "fieldbook": "new",
+   "fieldbookNote": "No Fieldbook curd entry; its neighbour Custard has one. The pack teaches curd under Blackberry and lemon curds (c-jh754w29), from the Blackberry Trifle."
+  },
+  {
+   "name": "Satsuma Syrup",
+   "say": "sat-SOO-muh SIR-up",
+   "what": "A pouring syrup flavoured with satsuma.",
+   "how": "Classically, juice simmered with sugar until it thickens, with zest added late for aroma.",
+   "onThePlate": "The sweet pour over the stack, in place of maple. Whether it is made in house, from juice, zest or both, and whether cane syrup is in it, are questions for the kitchen.",
+   "background": "A fruit syrup is sugar dissolved in fruit juice and cooked until it pours thickly. The satsuma brings a gentle, sweet mandarin juice with less acid than a lemon, and its zest holds the perfume, which fades with long boiling, so the zest goes in at the end. In Louisiana the fruit ripens from about October into December, so a satsuma syrup belongs to the fall and early winter. The app already teaches two Louisiana pours that neighbour it: Louisiana cane syrup, the whole cane juice boiled down, and the mustard maple syrup on the Duck Confit Waffle. The menu does not say what sweetens this one.",
+   "sources": [
+    "UF/IFAS Extension: The Satsuma Mandarin (CH116)",
+    "LSU AgCenter: It's satsuma time in Louisiana",
+    "Kitchen Fieldbook (culinary-foundations.json): Satsuma, Brown Butter, Custard, Cane Syrup",
+    "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)"
+   ],
+   "fieldbook": "new",
+   "fieldbookNote": "The fruit has a Fieldbook entry (Satsuma); the syrup does not. Cane Syrup has an entry as a neighbour."
+  },
+  {
+   "name": "Brown Butter Powder",
+   "say": "brown BUH-ter POW-der",
+   "what": "Brown butter turned into a dry powder that melts back to butter in the mouth.",
+   "how": "Commonly, cooled brown butter whisked or blended into tapioca maltodextrin, a starch that absorbs fat; other cooks get the flavour from toasted milk solids or toasted milk powder.",
+   "onThePlate": "A nutty, buttery dusting in place of a pat of butter. The method and what it is made with are the kitchen's to say.",
+   "background": "Brown butter, beurre noisette in French, is butter cooked until its milk solids toast to the colour and smell of hazelnuts; its flavour comes from the browning of sugars and amino acids that Louis Camille Maillard described in 1912. A powder is a modern restaurant form. Tapioca maltodextrin, a light starch made from tapioca, absorbs liquid fat and turns it into a fluffy powder, and suppliers advise whisking chilled fat in slowly. Cooks report that the powder keeps cooking from the heat of the butter, so the solids are pulled early. Another route gives brown butter flavour from toasted milk powder, with no added starch.",
+   "sources": [
+    "Wikipedia: Beurre noisette",
+    "Office québécois de la langue française: beurre noisette",
+    "America's Test Kitchen: How to Make Browned Butter",
+    "Marx Foods: How to Use Tapioca Maltodextrin",
+    "Paris Gourmet: Tapioca Maltodextrin, Dust Never Sleeps",
+    "ChefSteps community: Recipe, Brown Butter Powder",
+    "King Arthur Baking: Toasted milk powder, better brown butter",
+    "Kitchen Fieldbook (culinary-foundations.json): Satsuma, Brown Butter, Custard, Cane Syrup",
+    "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)"
+   ],
+   "fieldbook": "has an entry",
+   "fieldbookNote": "Fieldbook entry Brown Butter (sauces-brownbutter) and pack technique Brown butter (c-32trm709) cover the butter; the powder form is new to both."
+  },
+  {
+   "name": "Honeycomb",
+   "say": "HUN-ee-kohm",
+   "what": "On a menu, either comb honey, honey still in the bees' wax cells, or honeycomb toffee, a crisp, airy sugar candy.",
+   "how": "Comb honey is cut from the comb. Honeycomb toffee is sugar boiled with a syrup and foamed with baking soda, then set and broken.",
+   "onThePlate": "Either a waxy, honey filled chew or a glassy, bubbly crunch. The menu does not say which; ask before describing it.",
+   "background": "Comb honey is honey eaten in the hexagonal beeswax cells the bees built, unfiltered; before the honey extractor nearly all honey was sold this way, and beekeepers cut the capped comb whole. The wax is chewed with the honey and can be swallowed. Honeycomb toffee shares only the look: sugar, with golden syrup, corn syrup or molasses, is boiled and baking soda is whisked in, so carbon dioxide foams and is trapped as the sugar sets hard. It is cinder toffee in Britain, sponge toffee in Canada and hokey pokey in New Zealand, a name on record there by the 1920s. Food historians do not agree on when it was first made.",
+   "sources": [
+    "Wikipedia: Comb honey",
+    "Bee Culture: Are honeycombs safe to eat, and what do they taste like?",
+    "Carolina Honeybees: How to Eat Honeycomb",
+    "Wikipedia: Honeycomb toffee",
+    "What's Cooking America: Honeycomb Candy",
+    "Wikipedia: Hokey pokey (ice cream)"
+   ],
+   "fieldbook": "new",
+   "fieldbookNote": "No Fieldbook entry. The pack mentions Brennan's honey only on the Roost cheese board (c-hckmqkcz)."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Satsuma",
+   "say": "sat-SOO-muh",
+   "definition": "Citrus unshiu, a loose skinned, usually seedless mandarin; south Louisiana's main citrus, ripe from about October into December.",
+   "guest": "It is the easy peeling mandarin that Louisiana grows in the fall, sweet and gentle.",
+   "kitchen": "Peel slips off by hand; zest holds the perfume; color is no sure sign of sweetness.",
+   "compare": "A navel orange is larger with a tight, thick peel; a clementine is another small mandarin, often sold in winter, but a different type."
+  },
+  {
+   "term": "Curd (fruit curd)",
+   "say": "KURD",
+   "definition": "Citrus or fruit juice cooked with sugar, egg and butter until it thickens, then chilled until set.",
+   "guest": "Think of lemon curd: tart, silky and spoonable, brighter than a custard.",
+   "kitchen": "Gentle heat and constant stirring; it is done when it coats a spoon; strain it.",
+   "compare": "A custard is milk or cream set with egg, milder and creamier; a jam is fruit and sugar with no egg or butter."
+  },
+  {
+   "term": "Beurre noisette",
+   "say": "burr nwah-ZET",
+   "definition": "Brown butter: butter cooked until its milk solids turn hazelnut brown and smell nutty.",
+   "guest": "Butter cooked until it smells of toasted hazelnuts.",
+   "kitchen": "Pull it at hazelnut; seconds later it is burnt.",
+   "compare": "Beurre noir is darker and sharpened with acid; clarified butter has the solids removed, so nothing browns."
+  },
+  {
+   "term": "Tapioca maltodextrin",
+   "say": "tap-ee-OH-kuh mawl-toh-DEK-strin",
+   "definition": "A light starch made from tapioca that absorbs liquid fat and turns it into a dry powder.",
+   "guest": "If asked: a little starch that holds the brown butter as a powder, so it melts on your tongue.",
+   "kitchen": "Chilled fat, added slowly; keep the powder airtight; a lineup question whether this is the house method.",
+   "compare": "Powdered sugar is sweet and dissolves; a fat powder tastes of the fat and melts to butter."
+  },
+  {
+   "term": "Comb honey",
+   "say": "KOHM HUN-ee",
+   "definition": "Honey still sealed in the bees' hexagonal wax cells, cut from the frame whole.",
+   "guest": "Honey straight from the hive, still in the wax; you chew it and the honey runs out.",
+   "kitchen": "Cut cold and clean; warm food softens the wax.",
+   "compare": "Honeycomb toffee is a cooked sugar candy with no wax and no honey necessarily in it."
+  },
+  {
+   "term": "Honeycomb toffee",
+   "say": "HUN-ee-kohm TOF-ee",
+   "definition": "Boiled sugar foamed with baking soda and set into a crisp, porous candy; also cinder toffee, sponge toffee, hokey pokey.",
+   "guest": "A golden, crunchy candy full of air bubbles that melts as you eat it.",
+   "kitchen": "Whisk the soda in briefly, pour without spreading, store it dry; humidity makes it sticky.",
+   "compare": "Comb honey looks alike in a photo but is waxy and soft; brittle is a cooked sugar with nuts and no soda foam."
+  },
+  {
+   "term": "Griddle cake, flapjack, slapjack",
+   "say": "GRID-ul kayk; FLAP-jak; SLAP-jak",
+   "definition": "American names for a pancake cooked on a griddle; American Cookery of 1796 has corn meal slapjacks.",
+   "guest": "Just older American words for pancakes.",
+   "kitchen": "Same craft: a medium griddle, one turn.",
+   "compare": "A crêpe is thin and unleavened; a hoe cake or johnny cake is made of corn meal."
+  }
+ ],
+ "taste": {
+  "richness": "medium high: butter in the batter, the curd and the powder",
+  "fat": "medium high, mostly butter",
+  "acid": "medium high from the citrus curd, gentler from the satsuma",
+  "salt": "low, unless the kitchen salts the powder; ask",
+  "sweetness": "high: syrup, honeycomb and curd together",
+  "spice": "none printed",
+  "bitterness": "low: a toasty edge from the brown butter, and a caramel edge if the honeycomb is toffee",
+  "texture": "soft, warm cake; silky curd; a sandy powder that melts; then either a crisp, airy crunch or a waxy chew",
+  "intensity": "medium high: bright citrus over sweetness"
+ },
+ "hardOnWine": "Sugar and citrus acid together. The sweetness makes any dry wine taste thin and sour, and the curd's acid strips a soft, low acid wine; brown butter and honeycomb add caramel that clashes with oak and tannin.",
+ "pairingLogic": {
+  "rule": "The wine should be at least as sweet as the plate, or it tastes sharp; and it needs acid at least equal to the curd, or it tastes flat. That points to sweet wines with high acid.",
+  "styles": [
+   {
+    "style": "Mosel Riesling Kabinett, lightly sweet",
+    "why": "Low alcohol for a morning, apricot and citrus fruit, and acid high enough for the curd; the sweetness matches the syrup without weighing on it.",
+    "onTheList": "J.J. Prüm Wehlener Sonnenuhr Riesling Kabinett 2020 (bottle)."
+   },
+   {
+    "style": "Vouvray demi-sec, Loire Chenin Blanc",
+    "why": "Honey, quince and baked apple meet the honeycomb and brown butter, and Chenin's acid is as sharp as the curd.",
+    "onTheList": "Domaine Huet Le Mont Vouvray Demi-Sec 2023, half bottle."
+   },
+   {
+    "style": "Demi-sec Champagne",
+    "why": "Bubbles lift the butter and the cake, and the sugar meets the syrup; the brisk acid meets the citrus. A breakfast celebration glass.",
+    "onTheList": "Laurent-Perrier Harmony Demi Sec, half bottle; Moët & Chandon Nectar Imperial Rosé Demi Sec."
+   },
+   {
+    "style": "By the glass, off dry Mosel Riesling",
+    "why": "The house pack lists the C.H. Berres Old Vines Riesling as light bodied and off dry; confirm its sweetness at lineup before pairing it with a sweet plate.",
+    "onTheList": "C.H. Berres Old Vines Riesling, by the glass."
+   },
+   {
+    "style": "Sauternes, for a guest who wants dessert in a glass",
+    "why": "Botrytis honey and marmalade echo the honeycomb and the citrus, but it is heavy for a morning; a half bottle shared.",
+    "onTheList": "Château Suduiraut Sauternes 2016, half bottle."
+   }
+  ],
+  "fails": [
+   "Brut and Extra Brut sparkling, including the house Extra Brut: against the syrup it tastes sour and thin.",
+   "Oaked Chardonnay: the oak turns bitter beside the citrus and the caramel.",
+   "Tannic or oaky reds: tannin with citrus acid and sugar tastes metallic and astringent.",
+   "Dry rosé: pleasant alone, flattened by the sugar."
+  ],
+  "eyeOpeners": [
+   "Brandy Milk Punch: brandy, cream, vanilla bean and nutmeg read like a pouring cream for the pancakes; it is rich and sweet, so suggest it before the plate rather than with it.",
+   "Brennan's Irish Coffee: the coffee's roast and the brown sugar meet the brown butter; the whipped cream is a second dessert, so it suits a guest who wants a sweet morning.",
+   "A Bloody Mary or Bloody Bull does not suit this plate: savoury, salty and spicy against citrus and syrup."
+  ],
+  "coffee": "The New Orleans style coffee, chicory with dark roast, is the reset: its roast and gentle bitterness cut the syrup and meet the brown butter. The single origin Peru is lighter for a guest who takes it black.",
+  "withoutAlcohol": "The Sunrise cold pressed juice, mango, turmeric and orange, carries citrus with the satsuma; or Personality from the spirit-free list, a zero proof sparkling rosé with tart cherry and brown sugar syrup, for a guest who wants bubbles. Read its label wording from the house pack: zero proof is not a promise of 0.0."
+ },
+ "guestQuestions": [
+  {
+   "q": "What is a satsuma?",
+   "a": "It's a mandarin, sweet and easy to peel, and it's the citrus Louisiana grows in the fall. It comes in right about now, October into December."
+  },
+  {
+   "q": "Is the honeycomb real honeycomb?",
+   "a": "Good question, and I'd rather be exact than guess. Honeycomb can mean the bees' wax comb full of honey, or a crunchy sugar candy that looks like it. Let me check with the kitchen which one is on your plate today."
+  },
+  {
+   "q": "What is brown butter powder?",
+   "a": "It's butter cooked until it smells of toasted hazelnuts, then turned into a fine powder that melts back to butter on your tongue. It takes the place of a pat of butter."
+  },
+  {
+   "q": "Is it very sweet?",
+   "a": "It's a sweet plate, with syrup and honeycomb, but the citrus curd is tart, so it tastes bright rather than heavy. If you like it less sweet, I can ask the kitchen to put the syrup on the side."
+  },
+  {
+   "q": "What is in the curd?",
+   "a": "The menu says citrus curd, which is juice, sugar, egg and butter cooked until it sets, like lemon curd. Which citrus they use I'll confirm with the kitchen for you."
+  },
+  {
+   "q": "What should I drink with it?",
+   "a": "Something with a little sweetness and a lot of freshness. A lightly sweet German Riesling or a demi-sec Champagne both keep up with the syrup. If you'd like coffee, our chicory coffee cuts the sweetness nicely."
+  },
+  {
+   "q": "Is this a Brennan's classic?",
+   "a": "No, it's a newer plate built on the season's satsuma. Our morning classics are the egg dishes and the Bananas Foster, which was created here in 1951. This one is a sweet, local answer for the fall."
+  },
+  {
+   "q": "Can I have it as dessert after an egg dish?",
+   "a": "Absolutely, many people share a sweet plate for the table. It works the way the old Brennan's breakfast did, something savoury first and something sweet to finish."
+  }
+ ],
+ "mixUps": [
+  {
+   "mix": "Comb honey and honeycomb toffee",
+   "tell": "Comb honey is pale, waxy, with honey in hexagon cells; the toffee is golden, glassy and full of round bubbles, and snaps."
+  },
+  {
+   "mix": "Citrus curd and the vanilla anglaise on the Brûléed Grapefruit",
+   "tell": "Curd is tart and set from juice; anglaise is a pourable vanilla custard of milk or cream."
+  },
+  {
+   "mix": "Satsuma Pancakes and the Framboise French Toast",
+   "tell": "The pancakes are griddle cakes with citrus; the French toast is citrus brioche with mascarpone and raspberries."
+  },
+  {
+   "mix": "Brown butter powder and powdered sugar",
+   "tell": "The powder tastes nutty and buttery and melts to fat; powdered sugar is plain sweetness."
+  },
+  {
+   "mix": "Satsuma and clementine or tangerine",
+   "tell": "The satsuma's skin is loose and slips off; it is Louisiana's fall citrus. Say satsuma, as the menu does."
+  },
+  {
+   "mix": "Satsuma syrup and cane syrup",
+   "tell": "Satsuma syrup is citrus; cane syrup is boiled sugarcane juice, darker and caramel. Do not promise either is in the other."
+  }
+ ],
+ "tableside": {
+  "s10": "For a sweet start this fall, the Satsuma Pancakes: warm pancakes, citrus curd and satsuma syrup, Louisiana's mandarin right in season.",
+  "s20": "If you'd like something sweet this morning, try the Satsuma Pancakes. Picture a warm stack with a tart citrus curd, satsuma syrup, a brown butter powder that melts like butter, and honeycomb. The satsuma is our fall mandarin, in season right now.",
+  "s45": "Since you're celebrating, I'd point you to something sweet for the table: the Satsuma Pancakes. Picture a warm stack of pancakes with a bright citrus curd, sharp like lemon curd, a satsuma syrup poured over, a powder of brown butter that melts on your tongue, and honeycomb to finish. I'll be honest, it's a sweet plate, but the curd keeps it fresh, and the kitchen can tell us whether the honeycomb is the real comb or the crunchy candy. Satsumas are the little mandarins Louisiana grows, and they come in from October to December, so this is the moment to have it."
+ },
+ "lineupAsks": [
+  "Which citrus is in the curd: satsuma, lemon, or a blend? Is it served cold or warm?",
+  "Are the satsumas Louisiana grown, and from where? Can I say Plaquemines Parish?",
+  "Is the syrup made in house, from juice, zest or both, and is cane syrup or anything else in it?",
+  "How is the brown butter powder made: tapioca maltodextrin, toasted milk solids, or another method? Is it salted?",
+  "Is the honeycomb comb honey or honeycomb toffee? House made, or whose? Is it the Brennan's honey from the cheese board?",
+  "What is the batter: buttermilk, satsuma zest, anything printed nowhere? How many pancakes, and how is the plate built?",
+  "Can the syrup or the honeycomb go on the side?",
+  "Is it a fall dish that leaves when the satsumas end, and is it on the breakfast tasting?",
+  "Is the plate built to share, and how does the kitchen want it described: entrée or a sweet for the table?"
+ ],
+ "sources": [
+  {
+   "title": "Brennan's, Breakfast and Lunch menu (fetched 29 November 2026)",
+   "url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
+   "kind": "primary, the restaurant's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Brennan's: A New Orleans Tradition Since 1946 (history page)",
+   "url": "https://www.brennansneworleans.com/history/",
+   "kind": "primary, the restaurant's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Brennan's, Bananas Foster recipe and history",
+   "url": "https://www.brennansneworleans.com/recipes/bananas-foster/",
+   "kind": "primary, the restaurant's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "New Orleans Historical: Brennan's Restaurant",
+   "url": "https://neworleanshistorical.org/items/show/1502",
+   "kind": "secondary, university-run local history",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Gulf Coast Food Project: History of Brennan's",
+   "url": "https://uh.edu/gcfp/history-of-brennan-s.html",
+   "kind": "secondary, university food history",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Brennan's",
+   "url": "https://en.wikipedia.org/wiki/Brennan%27s",
+   "kind": "secondary, encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Owen Brennan (restaurateur)",
+   "url": "https://en.wikipedia.org/wiki/Owen_Brennan_(restaurateur)",
+   "kind": "secondary, encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Daily Meal: The Food Almanac, 5 April 2013",
+   "url": "https://www.thedailymeal.com/food-almanac-friday-april-5-2013/",
+   "kind": "secondary, food press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Smithsonian Magazine: A Brief History of Pancakes",
+   "url": "https://www.smithsonianmag.com/history/a-brief-history-of-pancakes-180981667/",
+   "kind": "secondary, magazine history citing the OED and period texts",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "National Geographic: Hot off the griddle, here's the history of pancakes",
+   "url": "https://www.nationalgeographic.com/culture/article/hot-off-the-griddle-heres-the-history-of-pancakes",
+   "kind": "secondary, magazine history",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Smithsonian Magazine: What America's First Cookbook Says About Our Country and Its Cuisine",
+   "url": "https://www.smithsonianmag.com/history/what-americas-first-cookbook-says-about-our-country-its-cuisine-180967809/",
+   "kind": "secondary, magazine history",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Connecticut History: Amelia Simmons Adds a Uniquely American Flavor to Cooking",
+   "url": "https://connecticuthistory.org/?p=19161",
+   "kind": "secondary, state humanities history",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "America's Test Kitchen: Leave Your Batter Lumpy for Tall and Fluffy Pancakes",
+   "url": "https://www.americastestkitchen.com/articles/3397-leave-your-batter-lumpy-for-tall-and-fluffy-pancakes",
+   "kind": "test kitchen method",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "King Arthur Baking: Don't make this pancake mistake",
+   "url": "https://www.kingarthurbaking.com/blog/2017/04/20/dont-make-this-pancake-mistake",
+   "kind": "producer and test kitchen method",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "British Food History: Fruit curd",
+   "url": "https://britishfoodhistory.com/2012/05/04/fruit-curd/",
+   "kind": "secondary, food historian's published work",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Foods of England: Lemon Curd, or Lemon Cheese",
+   "url": "https://foodsofengland.info/lemoncurdorlemoncheese.html",
+   "kind": "secondary, period recipe index",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Fruit curd",
+   "url": "https://en.wikipedia.org/wiki/Fruit_curd",
+   "kind": "secondary, encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "UF/IFAS Extension: The Satsuma Mandarin (CH116)",
+   "url": "https://ask.ifas.ufl.edu/publication/ch116",
+   "kind": "primary, university extension",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "LSU AgCenter: It's satsuma time in Louisiana",
+   "url": "https://www.lsuagcenter.com/profiles/rbogren/articles/page1572623571287",
+   "kind": "primary, university extension",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "64 Parishes: Citrus Industry",
+   "url": "https://64parishes.org/entry/citrus-industry",
+   "kind": "secondary, Louisiana encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Florida Memory: the Satsuma, introduced in 1876 and again in 1878",
+   "url": "https://floridamemory.com/items/show/181524?id=8",
+   "kind": "primary, state archive",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Beurre noisette",
+   "url": "https://en.wikipedia.org/wiki/Brown_butter",
+   "kind": "secondary, encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Office québécois de la langue française: beurre noisette",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26557043/beurre-noisette",
+   "kind": "primary, official terminology",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "America's Test Kitchen: How to Make Browned Butter",
+   "url": "https://www.americastestkitchen.com/articles/how-to-make-browned-butter",
+   "kind": "test kitchen method",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Marx Foods: How to Use Tapioca Maltodextrin",
+   "url": "https://marxfood.com/how-to-use-tapioca-maltodextrin/",
+   "kind": "supplier's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Paris Gourmet: Tapioca Maltodextrin, Dust Never Sleeps",
+   "url": "https://www.parisgourmet.com/blog/bid/292074/tapioca-maltodextrin-dust-never-sleeps",
+   "kind": "supplier's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "ChefSteps community: Recipe, Brown Butter Powder",
+   "url": "https://community.chefsteps.com/discussion/90100/recipe-brown-butter-powder",
+   "kind": "cooks' forum, method only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "King Arthur Baking: Toasted milk powder, better brown butter",
+   "url": "https://www.kingarthurbaking.com/blog/2023/05/24/toasted-milk-powder-better-brown-butter",
+   "kind": "producer and test kitchen method",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Honeycomb toffee",
+   "url": "https://en.wikipedia.org/wiki/Honeycomb_toffee",
+   "kind": "secondary, encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "What's Cooking America: Honeycomb Candy",
+   "url": "https://whatscookingamerica.net/q-a/honeycomb.htm",
+   "kind": "secondary, food history site",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Hokey pokey (ice cream)",
+   "url": "https://en.wikipedia.org/wiki/Hokey_pokey_(ice_cream)",
+   "kind": "secondary, encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Comb honey",
+   "url": "https://en.wikipedia.org/wiki/Comb_honey",
+   "kind": "secondary, encyclopedia",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Bee Culture: Are honeycombs safe to eat, and what do they taste like?",
+   "url": "https://beeculture.com/honey-comb-safe-to-eat",
+   "kind": "beekeeping trade journal",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Carolina Honeybees: How to Eat Honeycomb",
+   "url": "https://carolinahoneybees.com/how-to-eat-honeycomb/",
+   "kind": "beekeeper's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Falstaff: How to pair wine with dessert",
+   "url": "https://www.falstaff.com/en/news/how-to-pair-wine-with-dessert",
+   "kind": "wine press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Chowhound: Next time you drink wine with dessert, avoid this mistake",
+   "url": "https://www.chowhound.com/2004499/worst-dessert-wine-mistake/",
+   "kind": "food press quoting a sommelier",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Outside Of Time house pack: Brennan's New Orleans (stories: The 1946 founding, Breakfast at Brennan's, Bananas Foster and Owen Brennan, The eye opener, New Orleans a coffee city; components: Satsuma, Brown butter, Blackberry and lemon curds, Custard)",
+   "url": "",
+   "kind": "the app's own sourced notes, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Kitchen Fieldbook (culinary-foundations.json): Satsuma, Brown Butter, Custard, Cane Syrup",
+   "url": "",
+   "kind": "the app's own sourced notes, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Brennan's wine list and Cocktails and Wine by the Glass page, as held in the house pack",
+   "url": "https://www.brennansneworleans.com/menus/cocktails/",
+   "kind": "primary, the restaurant's own list",
+   "read": "2026-11-29"
+  }
+ ],
+ "doubts": [
+  "Who made Bananas Foster in 1951: the restaurant's page credits a challenge from Owen Brennan to his chef Paul Blangé; New Orleans Historical credits Ella Brennan; the pack credits Ella and Paul Blangé together. All three are given.",
+  "The move to 417 Royal Street: 1954, 1955 or 1956 depending on whether a source means the lease, the purchase or the opening. The opening in 1956 is held by New Orleans Historical and the pack.",
+  "The rival in the founding legend: the pack says a rival teased Owen Brennan; one secondary source names the proprietor of Arnaud's. Not used at the table.",
+  "The first curd: Foods of England starts the line at a lemon cream of 1747; British Food History finds the name lemon curd in 1844, for a curdled cream rather than today's egg curd. Neither is called the first.",
+  "Honeycomb on this plate is unknown: comb honey or toffee. Every description waits on the kitchen.",
+  "Brown butter powder: the maltodextrin method is a common restaurant technique, sourced to suppliers and a cooks' forum, not a standard reference. The house method is unknown.",
+  "Pancake method: sources disagree on why overmixing toughens a pancake and on the exact moment to turn it; both views are given.",
+  "Honeycomb toffee's origin is undated in the sources; only the New Zealand name hokey pokey has a record from the 1920s.",
+  "The Berres Riesling's sweetness is from the house pack's style line, not the label; confirm before pairing.",
+  "Oxford Companion to Food and Larousse were not opened for this note; the pancake and curd history rests on magazine histories citing the OED and period cookery books, and on period recipe indexes."
+ ]
+}

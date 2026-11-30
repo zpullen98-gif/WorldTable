@@ -1,0 +1,312 @@
+{
+ "about": "The research behind the regular menu’s new drinks, wines and the breakfast tasting’s new course, from the restaurant’s pages of 29 November 2026 (fetched about 03:50 UTC; the page lines below are copied from them as printed) and the sources named. Written 30 November 2026 by the new regular records writer, DRAFT for the fact checker: every source but the restaurant’s own pages was read through search summaries; the checker opens the pages behind each line that reaches a card. Nobody living is named here or on the cards.",
+ "pages": {
+  "breakfast-and-lunch": [
+   "Brûléed Grapefruit",
+   "Vanilla Anglaise, Almond Sponge, Candied Almonds $14.00",
+   "Satsuma Pancakes",
+   "Citrus Curd, Satsuma Syrup, Brown Butter Powder, Honeycomb $21.00",
+   "Cold Pressed Juices",
+   "Locally Made / Fresh Squeezed",
+   "Morning Glow",
+   "Strawberry, Pineapple, Basil, Apple $12.00",
+   "Sunrise",
+   "Mango, Turmeric, Orange $12.00"
+  ],
+  "dinner": [
+   "Shrimp à la Plancha",
+   "Louisiana Shrimp, Polenta Frita, And Sauce Piquante $32.00"
+  ],
+  "bubbles-at-brennans": [
+   "Bubbly Cocktails",
+   "Everything's Peachy",
+   "Pimm's, Peach Liqueur, Cucumber, Lemon, Sparkling Wine $12.00"
+  ],
+  "breakfasttastingmenu": [
+   "Traditional Breakfast at Brennan's $80",
+   "Fourth Course",
+   "Gulf Shrimp & Grits",
+   "Speckled Cheddar Grits, Louisiana Shrimp, Tasso, Creole Sauce",
+   "Paired with",
+   "Pierre Sparr Pinot Gris Alsace FR 2023 [4oz]"
+  ],
+  "dessert": [
+   "World Famous Bananas Foster ... Pair, Royal Tokaji \"Late Harvest\" Tokaji, Hungary 2019 $16 $14.00",
+   "New Orleans Bread Pudding / Whiskey Caramel, Buttermilk Ice Cream, Pralines / Pair, Château Roumieu Sauternes, FR 2024 $18 $14.00",
+   "The Snickers / Bavarian Milk Chocolate, Caramel Custard, Nougat Ice Cream, Roasted Peanuts / Pair, M. Chapoutier Banyuls, FR 2012 $18 $15.00",
+   "Lemon Tart / Yuzu Mousse, Lemon Jelly, Sweet Pastry Crumb, Toasted Meringue / Pair, Domaine De Durban Muscat De Beaumes-de-Venise 2021 $13 $14.00",
+   "Pineapple Tarte Tatin / Charred Pineapple, Sweetened Condensed Anglaise, Puff Pastry, Whipped Vanilla Mousse / Pair, Royal Tokaji \"Late Harvest\" Tokaji, Hungary 2019 $16 $14.00"
+  ]
+ },
+ "gulfShrimpGrits": {
+  "facts": [
+   "Speckled grits are whole kernel grits, ground with the germ left in, usually stone ground, so dark flecks of germ show; the germ holds oil, so they taste fuller and keep less long than degerminated grits, whose hull and germ are removed (Wikipedia: Grits; Saveur: stone ground grits; Marsh Hen Mill: Speckled Grits; Tasting Table).",
+   "Shrimp and grits is a Lowcountry breakfast of the Carolina coast, Charleston’s breakfast shrimp; the pack’s New Orleans Shrimp & Grits card already says so (house pack, d-bqznncn6 origin and the shrimp-grits-story component).",
+   "Tasso, TAH-so, the spiced, smoked Cajun pork, and Creole sauce, a tomato sauce built on the holy trinity, are the pack’s own components (tasso, creole-sauce, holy-trinity).",
+   "The course replaces the Petite Filet Mignon as the Fourth Course of the Traditional Breakfast at Brennan’s ($80), with Pierre Sparr Pinot Gris Alsace FR 2023 [4oz] (the page above; changes.json tastings)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Grits",
+    "url": "https://en.wikipedia.org/wiki/Grits",
+    "kind": "secondary",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "Saveur: Southern Comfort, Truly Old School Stone-Ground Grits",
+    "url": "https://www.saveur.com/article/Kitchen/stone-ground-grits/",
+    "kind": "secondary",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "Marsh Hen Mill: Speckled Grits",
+    "url": "https://marshhenmill.com/collections/pantry/products/speckled-grits",
+    "kind": "maker",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "Tasting Table: the type of grits most often used in Southern cooking",
+    "url": "https://www.tastingtable.com/2073561/most-common-type-of-grits-used-southern-cooking",
+    "kind": "secondary",
+    "read": "2026-11-30 (search summary unless primary)"
+   }
+  ]
+ },
+ "everythingsPeachy": {
+  "facts": [
+   "Pimm’s No. 1 Cup is a gin based liqueur, the base of the Pimm’s Cup; James Pimm, owner of a London oyster bar, created it sometime between 1823 and 1840 and sold it as the house cup, hence No. 1 Cup (Britannica: Pimm’s Cup; Wikipedia: Pimm’s; Wikipedia: James Pimm).",
+   "It is bottled at 25 percent alcohol by volume (Wikipedia: Pimm’s); the label is the check.",
+   "The Napoleon House in the French Quarter made the Pimm’s Cup its house drink: Pimm’s No. 1 with lemonade, a splash of soda and a cucumber, dated by accounts to 1940 or the late 1940s; its own site credits the family that has owned the bar since 1914 (Napoleon House: About; Explore Louisiana: Pimm’s Cup recipe; HuffPost: The real history of the Pimm’s Cup; AOL: How a classic British cocktail became a New Orleans icon).",
+   "The page prints Pimm’s, peach liqueur, cucumber, lemon and sparkling wine at $12.00, and nothing more."
+  ],
+  "sources": [
+   {
+    "title": "Britannica: Pimm’s Cup",
+    "url": "https://www.britannica.com/topic/Pimms-Cup",
+    "kind": "reference",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "Wikipedia: Pimm’s",
+    "url": "https://en.wikipedia.org/wiki/Pimm%27s",
+    "kind": "secondary",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "Wikipedia: James Pimm",
+    "url": "https://en.wikipedia.org/wiki/James_Pimm",
+    "kind": "secondary",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "Napoleon House: About",
+    "url": "https://www.napoleonhouse.com/about/",
+    "kind": "primary: the bar’s own page",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "Explore Louisiana: Pimm’s Cup cocktail recipe",
+    "url": "https://www.explorelouisiana.com/culinary/recipes/pimms-cup-cocktail-recipe",
+    "kind": "secondary",
+    "read": "2026-11-30 (search summary unless primary)"
+   },
+   {
+    "title": "HuffPost: The real history of summer’s favorite drink, Pimm’s Cup",
+    "url": "https://www.huffpost.com/entry/the-real-history-of-summe_b_5628575",
+    "kind": "secondary",
+    "read": "2026-11-30 (search summary unless primary)"
+   }
+  ]
+ },
+ "juices": {
+  "facts": [
+   "The page prints both under Cold Pressed Juices, Locally Made / Fresh Squeezed, at $12.00 each, with no maker; the change list asks whether the Morning Glow is the Revive juice renamed (changes.json newItems).",
+   "Cold pressing crushes and presses fruit without heat; the pack’s bar-cold-pressing component already teaches it.",
+   "Turmeric is a root of the ginger family, golden yellow and earthy, with a peppery note; it stains (common kitchen knowledge; to be sourced by the checker or cut)."
+  ]
+ },
+ "wines": {
+  "pierreSparrPinotGris": {
+   "facts": [
+    "The Sparr family winery was founded in 1680 in the Alsace village of Sigolsheim; nine generations followed (Wilson Daniels: Pierre Sparr Story; Hachette: Maison Pierre Sparr Successeurs; Profile Wine Group).",
+    "Sigolsheim and its vineyards were destroyed in the Second World War and the estate was rebuilt after 1945 (Wilson Daniels: Pierre Sparr Story; Hachette).",
+    "The house, Maison Pierre Sparr Successeurs, works from Sigolsheim and Beblenheim (Hachette; wine.com caption places the winery in Beblenheim).",
+    "The current Pinot Gris label is Grande Réserve; the importer’s 2023 fact sheet gives white flower, peach and grilled bread with smoke and spice; the 2021 sheet gives 13.0 g/L residual sugar, medium dry (Wilson Daniels fact sheets, SP 2023 Pinot Gris and SP 2021 Grande Réserve). Whether the page’s bottle is the Grande Réserve is asked at lineup.",
+    "Alsace Pinot Gris is rich, full and spicy, ripe pear, quince, honey and smoke, often picked very ripe so some bottles keep sweetness (the pack’s wine-grape-pinot-gris component)."
+   ],
+   "sources": [
+    {
+     "title": "Wilson Daniels: Pierre Sparr Story",
+     "url": "https://wilsondaniels.com/winery/pierre-sparr/story/",
+     "kind": "primary: the importer",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Hachette: Maison Pierre Sparr Successeurs",
+     "url": "https://www.hachette-vins.com/guide-vins/producteurs/443/maison-pierre-sparr-successeurs",
+     "kind": "reference",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Wilson Daniels: SP 2023 Pinot Gris fact sheet",
+     "url": "https://images.salsify.com/images/lkqreppobwajredznnnr/SP_2023_Pinot_Gris_FactSheet.pdf",
+     "kind": "primary: the importer",
+     "read": "2026-11-30 (search summary unless primary)"
+    }
+   ]
+  },
+  "royalTokajiLateHarvest": {
+   "facts": [
+    "Royal Tokaji was founded in 1990 at Mád, after the fall of Communism, the first company in the region with foreign partners, with some sixty local growers (Vinous: A Mád idea, Royal Tokaji 1990 to 2013; Wilson Daniels: Royal Tokaji Story; Jancis Robinson: Royal Tokaji’s first decade). Its founder is living and is not named.",
+    "Most of its vineyards are in Mád, first growths Szt. Tamás, Nyulászó and Betsek, with Mézes Mály in Tarcal (Royal Tokaji: our vineyards; Wine Folly).",
+    "Tokaj’s vineyards were classified around 1700, the first in Europe (Royal Tokaji; Michelin Guide: Tokaj).",
+    "The Late Harvest is mostly Furmint with Hárslevelű and Yellow Muscat; partial bunch selection takes ripe, overripe and botrytized berries together; aged in Hungarian Zemplén oak; residual sugar about 107 to 108 g/L, alcohol about 11 to 12 percent (Wilson Daniels: Late Harvest fact sheets 2016 to 2018; Jancis Robinson reviews; International Wine Challenge).",
+    "Tokaji Aszú, by contrast, is made from botrytized aszú berries picked one by one and added to a base wine; the Late Harvest is lighter and picked by the bunch (Wikipedia: Tokaji; Royal Tokaji). To be confirmed by the checker.",
+    "Tasting notes across vintages: pear, acacia, apricot, honey, orange blossom, quince, with lemon sharp acidity (Wine Enthusiast via wine.com; International Wine Challenge; Jancis Robinson). The 2019 itself was not read."
+   ],
+   "sources": [
+    {
+     "title": "Wilson Daniels: Royal Tokaji Story",
+     "url": "https://wilsondaniels.com/winery/royal-tokaji/story/",
+     "kind": "primary: the importer",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Royal Tokaji: our vineyards",
+     "url": "https://royal-tokaji.com/our-vineyards/",
+     "kind": "primary: the producer",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Vinous: A Mád idea, Royal Tokaji 1990 to 2013",
+     "url": "https://v1.vinous.com/articles/mad-idea-royal-tokaji-1990-2013-jul-2019",
+     "kind": "secondary",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Jancis Robinson: Royal Tokaji, Late Harvest 2018",
+     "url": "https://www.jancisrobinson.com/tastings/256873",
+     "kind": "secondary",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Wilson Daniels: Late Harvest 2018",
+     "url": "https://wilsondaniels.com/?p=62644",
+     "kind": "primary: the importer",
+     "read": "2026-11-30 (search summary unless primary)"
+    }
+   ]
+  },
+  "chateauRoumieu": {
+   "facts": [
+    "Château Roumieu is an estate in Barsac, appellation Sauternes, on red sands over limestone rich in fossil starfish (asteriae); a family estate whose present owners are living and are not named (Hachette: Château Roumieu; Comptoir des Millésimes: Roumieu).",
+    "Its Sauternes is mostly Sémillon with Sauvignon Blanc and a little Muscadelle, for instance 89, 10 and a touch in 2011 (Hachette: Château Roumieu 2011).",
+    "Hachette lists a Château Roumieu 2024, 40,000 bottles (Hachette: Château Roumieu 2024, guide 2027).",
+    "Château Roûmieu-Lacoste is a different Barsac property (Hachette: Château Roûmieu-Lacoste; Kermit Lynch).",
+    "Sauternes and Barsac, noble rot, the Ciron and the Garonne: the pack’s wine-region-sauternes and wine-noble-rot components."
+   ],
+   "sources": [
+    {
+     "title": "Hachette: Château Roumieu",
+     "url": "https://www.hachette-vins.com/guide-vins/producteurs/17916/ch-roumieu",
+     "kind": "reference",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Hachette: Château Roumieu 2024",
+     "url": "https://www.hachette-vins.com/guide-vins/les-vins/ch-roumieu-2024-2027/202799384/",
+     "kind": "reference",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Hachette: Château Roûmieu-Lacoste",
+     "url": "https://www.hachette-vins.com/guide-vins/producteurs/14298/ch-roumieu-lacoste",
+     "kind": "reference",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Comptoir des Millésimes: Roumieu",
+     "url": "https://www.comptoirdesmillesimes.com/en/roumieu",
+     "kind": "merchant",
+     "read": "2026-11-30 (search summary unless primary)"
+    }
+   ]
+  },
+  "chapoutierBanyuls": {
+   "facts": [
+    "M. Chapoutier’s Banyuls: the producer describes a color from garnet red to mahogany with age, black fruit and red berries with a hint of cocoa, fine tannins and a long, sweet finish; suggested with chocolate desserts and blue cheeses (M. Chapoutier winemaker notes via wine.com).",
+    "Reviewers note dried fig, sour cherry and baking spice (Delectable; wine.com). The 2012 itself was not read.",
+    "Chapoutier farms in Roussillon at Bila-Haut, between Latour de France and Banyuls-sur-Mer, since about 1999 (Chapoutier: Bila-Haut, a solar land; Wine Anorak; iDealwine).",
+    "Banyuls is a vin doux naturel: grape spirit added partway through fermentation, mutage, at least 15 percent alcohol; Grenache noir at least half (three quarters for the Grand Cru); terraces of schist above the sea in four communes, Banyuls, Cerbère, Collioure and Port-Vendres (INAO: Banyuls; Wikipedia: Banyuls AOC).",
+    "Chapoutier at Tain-l’Hermitage, history to 1808, Braille labels: the pack’s wine-story-chapoutier component."
+   ],
+   "sources": [
+    {
+     "title": "wine.com: M. Chapoutier Banyuls (winemaker notes)",
+     "url": "https://www.wine.com/product/M-Chapoutier-Banyuls-2014/486733",
+     "kind": "primary: the producer’s notes",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Chapoutier: Bila-Haut, a solar land",
+     "url": "https://www.chapoutier.com/en/journal/in-the-vineyard/bila-haut-vineyard-roussillon",
+     "kind": "primary: the producer",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "INAO: Banyuls",
+     "url": "https://www.inao.gouv.fr/node/1899/printable/pdf",
+     "kind": "primary: the appellation authority",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Wikipedia: Banyuls AOC",
+     "url": "https://en.wikipedia.org/wiki/Banyuls_AOC",
+     "kind": "secondary",
+     "read": "2026-11-30 (search summary unless primary)"
+    }
+   ]
+  },
+  "durbanMuscat": {
+   "facts": [
+    "Domaine de Durban is the Leydier family’s estate in the hills east of Beaumes-de-Venise; its Muscat is made in the traditional style, all Muscat à petits grains blanc, about 15 percent alcohol, from 35 year old vines on clay and limestone (Kermit Lynch: Domaine de Durban listings; Berry Bros. and Rudd: Domaine de Durban).",
+    "The 2023 listing gives fresh honeysuckle and ripe citrus (Kermit Lynch). The 2021 itself was not read.",
+    "Muscat de Beaumes-de-Venise: appellation by decree of 1 June 1945, retroactive to 1943; Muscat à petits grains only; Beaumes-de-Venise and Aubignan, on the southern slopes of the Dentelles de Montmirail; a vin doux naturel (INAO: Muscat de Beaumes-de-Venise; Rhône Valley Vineyards).",
+    "The same estate’s dry red, the Durban Beaumes-de-Venise Rouge, is on the glass list (the pack’s wine-story-durban-chateaumar component)."
+   ],
+   "sources": [
+    {
+     "title": "Kermit Lynch: Domaine de Durban, Muscat de Beaumes-de-Venise",
+     "url": "https://shop.kermitlynch.com/product/detail/21FLE01/",
+     "kind": "primary: the importer",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Berry Bros. and Rudd: Domaine de Durban",
+     "url": "https://www.bbr.com/producer-2412-domaine-de-durban",
+     "kind": "merchant",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "INAO: Muscat de Beaumes-de-Venise",
+     "url": "https://www.inao.gouv.fr/node/5898/printable/pdf",
+     "kind": "primary: the appellation authority",
+     "read": "2026-11-30 (search summary unless primary)"
+    },
+    {
+     "title": "Rhône Valley Vineyards: AOC Muscat de Beaumes-de-Venise",
+     "url": "https://vins-rhone.com/en/aoc-natural-sweet-wines-muscat-de-beaumes-de-venise",
+     "kind": "primary: the trade body",
+     "read": "2026-11-30 (search summary unless primary)"
+    }
+   ]
+  }
+ },
+ "doubts": [
+  "Every source but the restaurant’s pages and the appellation and trade bodies was read through search summaries; no producer page for a specific vintage on the menu (Sparr 2023 aside, a fact sheet title) was opened.",
+  "The Pierre Sparr bottle: the page prints Pinot Gris Alsace 2023; the importer’s current label is Grande Réserve. Asked.",
+  "The four dessert pours and the Sparr are not on the Binwise list of 28 November 2026; their sittings (dinner only, or breakfast and lunch too) are asked; the cards file them under Dinner as the change list does.",
+  "Turmeric’s family and staining are common knowledge, not sourced here: the checker sources them or cuts them.",
+  "The Napoleon House date is 1940 in one account and the late 1940s in others; the cards say the 1940s."
+ ]
+}

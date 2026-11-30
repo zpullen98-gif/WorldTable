@@ -1,0 +1,785 @@
+{
+ "slug": "bruleed-grapefruit",
+ "name": "Brûléed Grapefruit",
+ "menu": "Breakfast and Lunch, Appetizers",
+ "printed": "Vanilla Anglaise, Almond Sponge, Candied Almonds",
+ "say": {
+  "Brûléed Grapefruit": "broo-LAYD GRAYP-froot",
+  "Brûlée": "broo-LAY",
+  "Anglaise": "ahn-GLEZ",
+  "Crème anglaise": "krem ahn-GLEZ"
+ },
+ "whatItIs": "A halved grapefruit whose cut face is covered in sugar and burnt until it sets into a thin caramel crust, the same finish as the top of a crème brûlée. Brennan's prints it with three companions: a vanilla anglaise, which is a pourable stirred custard, an almond sponge cake, and candied almonds. It sits among the Appetizers on the Breakfast and Lunch menu, so it reads as a bright, sweet and tart first course rather than a dessert, and every detail of how the kitchen cuts, burns and plates it is a question for lineup.",
+ "history": [
+  {
+   "claim": "The grapefruit was first described in Barbados by the Reverend Griffith Hughes in The Natural History of Barbados, who called it the forbidden fruit. Sources disagree on what he saw: a 1987 study in Economic Botany argued that his golden orange was the grapefruit and his forbidden fruit a related plant, while other accounts take his forbidden fruit to be the grapefruit itself.",
+   "when": "1750",
+   "sources": [
+    "Wikipedia: Griffith Hughes",
+    "Wikipedia: Forbidden fruit (citrus)",
+    "University of Kansas, Foods Indigenous to the Western Hemisphere: Grapefruit",
+    "Kumamoto and others, Economic Botany (1987): on the forbidden fruit and the grapefruit"
+   ]
+  },
+  {
+   "claim": "The grapefruit is taken to be a natural cross in the West Indies between the pomelo and the sweet orange, both brought from Asia; the story that a Captain Shaddock carried it there is treated as legend.",
+   "when": "eighteenth century",
+   "sources": [
+    "University of Kansas, Foods Indigenous to the Western Hemisphere: Grapefruit",
+    "Wikipedia: Forbidden fruit (citrus)",
+    "University of Florida IFAS Extension: Fact sheet, Grapefruit"
+   ]
+  },
+  {
+   "claim": "Grapefruit reached the United States, through Florida, in the 1820s, but became an everyday breakfast fruit only in the twentieth century; canned grapefruit was a breakfast staple of the 1930s.",
+   "when": "1820s to 1930s",
+   "sources": [
+    "Chowhound: The Canned Fruit Everyone Started Eating For Breakfast In The 1930s",
+    "Quartz: Grapefruit, Born in the USA"
+   ]
+  },
+  {
+   "claim": "The American breakfast habit was a chilled half sprinkled with sugar. NPR reports that grapefruit sales fell during the sugar shortages of the First World War, as if buyers would not eat it without sugar. This rests on one press report.",
+   "when": "1910s",
+   "sources": [
+    "NPR, The Salt: Grapefruit and Salt, the Science Behind This Unlikely Power Couple"
+   ]
+  },
+  {
+   "claim": "Grapefruit sugared and set under the broiler was an American home cooking habit by the middle of the twentieth century; recipe writers recall it from home economics classes, and one places a broiled or baked grapefruit with brown sugar in a 1941 edition of the Boston Cooking School cookbook. No source found names a first restaurant or a first cook for the brûléed version.",
+   "when": "1940s to 1960s",
+   "sources": [
+    "Lana's Cooking: Broiled Grapefruit",
+    "Homesick Texan: An epiphany about grapefruit"
+   ]
+  },
+  {
+   "claim": "The earliest printed recipe for crème brûlée, burnt cream, is in François Massialot's Cuisinier royal et bourgeois; the English translation of 1702, The Court and Country Cook, gives it as Burnt Cream. The Oxford Companion to Sugar and Sweets holds that unless an earlier source turns up, Massialot was first in English as well as in French.",
+   "when": "1691",
+   "sources": [
+    "Wikipedia: Crème brûlée",
+    "Saveur: Crème de la Crème (crème brûlée origins)",
+    "The Oxford Companion to Sugar and Sweets, via ckbk: crème brûlée",
+    "Wikipedia: François Massialot"
+   ]
+  },
+  {
+   "claim": "Trinity College, Cambridge says burnt cream has been linked with the college since the later nineteenth century and that the story of its invention there almost certainly has no basis; Wikipedia dates its introduction at Trinity to 1879. The two give the link differently and neither claims the invention.",
+   "when": "later nineteenth century (1879 in Wikipedia)",
+   "sources": [
+    "Trinity College, Cambridge: Trinity burnt cream",
+    "Wikipedia: Crème brûlée"
+   ]
+  },
+  {
+   "claim": "Crème anglaise means English cream. Why it is called English is not settled: a Guide Michelin article calls it English in origin and of the seventeenth century, while other references call the link unclear. Merriam-Webster dates the term in English to 1877.",
+   "when": "seventeenth century (disputed); 1877 in English",
+   "sources": [
+    "Guide Michelin: La crème anglaise (citing the Grand Larousse Gastronomique)",
+    "Wikipedia: Crème anglaise",
+    "Merriam-Webster: crème anglaise",
+    "Office québécois de la langue française, Grand dictionnaire terminologique: crème anglaise"
+   ]
+  },
+  {
+   "claim": "The word custard began as the name of a pie, Middle English crustade, a dish baked in a crust; the Forme of Cury of about 1390 has crustardes of meat and fish set with strained egg.",
+   "when": "about 1390",
+   "sources": [
+    "Kitchen Fieldbook: Custard (alias Crème anglaise)"
+   ]
+  },
+  {
+   "claim": "Vanilla was first cultivated by the Totonac people of the Veracruz coast of Mexico. On Réunion in 1841 Edmond Albius, an enslaved boy of twelve, worked out the quick hand pollination that let vanilla be grown outside Mexico. A Belgian botanist, Charles Morren, had published a slower method in 1837, and a 2024 review argues the later discoveries trace back to him, while other scholars treat them as unconnected.",
+   "when": "1841 (Morren 1837)",
+   "sources": [
+    "Wikipedia: Vanilla",
+    "Wikipedia: Edmond Albius",
+    "National Geographic: The little boy who should have vanished, but didn't",
+    "Plants (MDPI), 2024: review of the history of vanilla hand pollination"
+   ]
+  },
+  {
+   "claim": "The French almond sponges belong to the whisked sponge family of the génoise. Pain de Gênes, a dense almond cake, is said to commemorate the siege of Genoa in 1800 and to have been made first in the 1840s by a pastry cook named Fauvel at the Chiboust shop in Paris; the sources hedge both points. Biscuit joconde is a thin whisked sponge with ground almonds used for layered cakes.",
+   "when": "1800 (the siege); 1840s (the cake)",
+   "sources": [
+    "Wikipedia: Pain de Gênes",
+    "The Good Life France: French almond cake, pain de Gênes",
+    "ckbk: Biscuit Joconde (a professional pastry text)",
+    "Baking Like a Chef: Biscuit Joconde sponge cake",
+    "Wikipedia: Genoise"
+   ]
+  },
+  {
+   "claim": "Sugar coated almonds have two lines of story. Verdun in Lorraine is credited with dragées from the thirteenth century, first made by apothecaries coating medicines in sugar. The praline, a whole almond in caramelized sugar, is credited by tradition to the cook of the duc du Plessis-Praslin in the seventeenth century, a story told often and never proven. In Spain they are garrapiñadas. A claim of a Roman origin was found in one source only and is not used.",
+   "when": "thirteenth and seventeenth centuries",
+   "sources": [
+    "Wikipedia: Dragée",
+    "The Connexion: Eat like a local in France, Dragées de Verdun",
+    "Anecdotrip: The dragée from Verdun, from spicy medicine to candy",
+    "Wikipedia: Candied almonds",
+    "Kitchen Fieldbook: Candied Nuts"
+   ]
+  },
+  {
+   "claim": "Owen Brennan opened Owen Brennan's Vieux Carré Restaurant on Bourbon Street in 1946. The restaurant moved to 417 Royal Street, a building of 1795 that once housed the Louisiana State Bank, after his death in November 1955. Wikipedia and New Orleans Historical date the opening on Royal Street to 1956; the Gulf Coast Food Project dates the purchase and opening to 1955.",
+   "when": "1946; 1955 or 1956",
+   "sources": [
+    "Brennan's New Orleans: Traditions",
+    "Wikipedia: Brennan's",
+    "New Orleans Historical: Brennan's Restaurant",
+    "University of Houston, Gulf Coast Food Project: History of Brennan's",
+    "Outside Of Time house pack: Brennan's New Orleans (history, lexicon: Anglaise, Financier, Marcona, Pralines, Eye opener, Café brûlot, Off-dry, Demi-Sec)"
+   ]
+  },
+  {
+   "claim": "Bananas Foster was created in 1951 at the Bourbon Street restaurant; Brennan's own page says the early 1950s. Brennan's calls itself the French Quarter's institution of morning meals for over seventy years, and the Traditional Breakfast at Brennan's still opens with an eye opener.",
+   "when": "1951; breakfast from the restaurant's first decades",
+   "sources": [
+    "Brennan's New Orleans: Traditions",
+    "Kitchen Fieldbook: Bananas Foster",
+    "Wikipedia: Brennan's",
+    "Outside Of Time house pack: Brennan's New Orleans (history, lexicon: Anglaise, Financier, Marcona, Pralines, Eye opener, Café brûlot, Off-dry, Demi-Sec)"
+   ]
+  }
+ ],
+ "classicMethod": [
+  "1. Make the anglaise first so it can chill. Heat milk and cream with a split vanilla pod and let it steep; whisk yolks with sugar, pour on a little of the hot milk to temper, return everything to the pan and stir over low heat until it coats the back of a spoon, about 79 to 83 C (175 to 185 F). Strain at once into a bowl set over ice. Where it goes wrong: a few degrees too many and the yolks curdle into grains.",
+  "2. Bake the almond sponge. Whisk whole eggs with equal weights of ground almonds and icing sugar until pale and thick, fold in a little flour, then fold in a meringue and melted butter, spread thin and bake briefly. Where it goes wrong: heavy folding knocks out the air and the sponge bakes flat and tight; a minute too long in the oven dries it.",
+  "3. Candy the almonds. Toss the nuts in a sugar syrup, or in sugar taken to caramel, until each is coated, then spread them apart on a tray to cool. Where it goes wrong: cooled in a heap they set in one clump; a moment too long and the caramel turns bitter.",
+  "4. Halve the grapefruit across its equator and run a small knife around each segment, inside the membranes and around the inside of the pith, so a spoon lifts the fruit cleanly. Where it goes wrong: skip this and the guest saws through membrane under a sugar crust.",
+  "5. Blot the cut face with a paper towel. Where it goes wrong: a wet face dissolves the sugar into syrup and it never forms a crust.",
+  "6. Cover the face with a thin, even layer of sugar, about a tablespoon a half; white or raw sugar both work. Where it goes wrong: thick patches stay grainy while thin ones burn.",
+  "7. Caramelize with a blowtorch kept moving slowly over the surface, or set the halves close under a hot broiler for about two minutes and watch them. Table sugar browns at about 160 to 170 C (320 to 338 F). Where it goes wrong: a still flame scorches black and bitter; a long time under the broiler warms the fruit through and it weeps juice under the crust.",
+  "8. Let the crust set for a minute so it turns glassy, then plate the sauce, sponge and nuts beside the fruit and send it straight away. Where it goes wrong: sauce spooned on the crust or a plate left at the pass, and the juice softens the caramel within minutes."
+ ],
+ "classicMethodSources": [
+  "Kitchen Fieldbook: Custard (alias Crème anglaise)",
+  "ckbk: Biscuit Joconde (a professional pastry text)",
+  "Baking Like a Chef: Biscuit Joconde sponge cake",
+  "Kitchen Fieldbook: Candied Nuts",
+  "Magnolia: Bruléed Grapefruit recipe",
+  "PBS Food: Grapefruit Brulée",
+  "Williams Sonoma: Broiled Grapefruit",
+  "Food Network Kitchen: Grapefruit Brulee",
+  "Kitchen Fieldbook: Caramelized"
+ ],
+ "components": [
+  {
+   "name": "Grapefruit",
+   "say": "GRAYP-froot",
+   "what": "A large, sharp, slightly bitter citrus fruit, a natural cross of the pomelo and the sweet orange.",
+   "how": "Classically halved, the segments loosened from the membranes with a small knife, and served from the skin with a spoon.",
+   "onThePlate": "The base of the dish and its acid; whether it is pink, red or white, halved or segmented, is a lineup question.",
+   "background": "The grapefruit was first written down in Barbados in 1750, when the Reverend Griffith Hughes described a forbidden fruit; a 1987 study argued that his forbidden fruit was a related plant and his golden orange the true grapefruit, so the two readings stand side by side. It is taken to be a West Indian cross of the pomelo and the sweet orange. Its bitterness comes chiefly from naringin, a compound held in the white pith and the membranes between the segments, with limonin adding more in juice that has stood. That is why the classic method cuts inside the membranes, and why sugar is the old American answer to it.",
+   "sources": [
+    "Wikipedia: Griffith Hughes",
+    "Kumamoto and others, Economic Botany (1987): on the forbidden fruit and the grapefruit",
+    "University of Kansas, Foods Indigenous to the Western Hemisphere: Grapefruit",
+    "Wikipedia: Forbidden fruit (citrus)",
+    "Wikipedia: Naringin",
+    "Proceedings of the Florida State Horticultural Society: grapefruit bitterness",
+    "J-STAGE journal article: limonin and naringin in fresh grapefruit juice"
+   ],
+   "fieldbook": "new"
+  },
+  {
+   "name": "Brûlée (the burnt sugar crust)",
+   "say": "broo-LAY",
+   "what": "Sugar spread on a surface and burnt with a torch or under a hot grill until it melts and sets into a thin, glassy caramel crust. Brûlée is French for burnt.",
+   "how": "A thin, even layer of sugar on a dry surface, a flame kept moving, a minute to set.",
+   "onThePlate": "The word in the dish's name: the grapefruit's cut face wears the crust. Torch or salamander, and which sugar, are the kitchen's to say.",
+   "background": "The finish takes its name from crème brûlée, burnt cream, whose earliest printed recipe is in François Massialot's Cuisinier royal et bourgeois of 1691; the English translation of 1702 calls it Burnt Cream. Trinity College, Cambridge has been linked with burnt cream since the later nineteenth century, though the college itself says the story that it was invented there almost certainly has no basis. The chemistry is caramelization: table sugar starts to brown at about 160 to 170 C, turning plain sweetness toasty, nutty and slightly bitter. The Fieldbook has no brûlée entry; its Caramelized entry covers the chemistry and its Flambé entry sets brûlée beside flambé.",
+   "sources": [
+    "Wikipedia: Crème brûlée",
+    "Saveur: Crème de la Crème (crème brûlée origins)",
+    "The Oxford Companion to Sugar and Sweets, via ckbk: crème brûlée",
+    "Trinity College, Cambridge: Trinity burnt cream",
+    "Kitchen Fieldbook: Caramelized",
+    "Kitchen Fieldbook: Flambé"
+   ],
+   "fieldbook": "new"
+  },
+  {
+   "name": "Vanilla Anglaise",
+   "say": "vuh-NIL-uh ahn-GLEZ",
+   "what": "Crème anglaise: a pourable custard sauce of milk or cream, egg yolks and sugar, stirred over low heat and flavoured with vanilla.",
+   "how": "Infused milk tempered onto yolks and sugar, stirred until it coats a spoon, strained and chilled.",
+   "onThePlate": "The cool, creamy sauce against the hot, sharp fruit. Whether this anglaise is the same as the sweetened condensed milk anglaise on the dessert menu, and whether the vanilla is pod or extract, are lineup questions.",
+   "background": "Anglaise means English: crème anglaise is English cream, and the French also say crème à l'anglaise. Why the name points to England is not settled; a Guide Michelin article calls it English and of the seventeenth century, other references call the link unclear, and Merriam-Webster dates the term in English to 1877. Vanilla came from the Totonac people of Mexico and spread across the tropics after 1841, when Edmond Albius, a boy of twelve enslaved on Réunion, found a quick way to pollinate it by hand; a Belgian botanist, Charles Morren, had published a slower method in 1837, and historians disagree on whether the two are connected.",
+   "sources": [
+    "Merriam-Webster: crème anglaise",
+    "Office québécois de la langue française, Grand dictionnaire terminologique: crème anglaise",
+    "Wikipedia: Crème anglaise",
+    "Guide Michelin: La crème anglaise (citing the Grand Larousse Gastronomique)",
+    "Wikipedia: Vanilla",
+    "Wikipedia: Edmond Albius",
+    "Plants (MDPI), 2024: review of the history of vanilla hand pollination",
+    "Kitchen Fieldbook: Custard (alias Crème anglaise)",
+    "Outside Of Time house pack: Brennan's New Orleans (history, lexicon: Anglaise, Financier, Marcona, Pralines, Eye opener, Café brûlot, Off-dry, Demi-Sec)"
+   ],
+   "fieldbook": "has an entry"
+  },
+  {
+   "name": "Almond Sponge",
+   "say": "AH-mund SPUNJ",
+   "what": "A light cake whose batter carries ground almonds, which give a moister, richer crumb than a plain sponge.",
+   "how": "Classically eggs whisked with ground almonds and sugar, lightened with meringue, baked thin.",
+   "onThePlate": "The soft, cakey part that soaks up the anglaise and the grapefruit juice. Its recipe, shape and whether it is soaked are the kitchen's to say.",
+   "background": "French pastry has two almond cakes that a sponge like this descends from. Biscuit joconde is a thin whisked sponge made with equal weights of ground almonds and icing sugar, used for layered cakes such as the opéra; its name is the French for the Mona Lisa, and why it carries that name is only guessed at. Pain de Gênes, a denser almond cake, is said to commemorate the siege of Genoa in 1800, when the city lived largely on almonds, and to have been first made in the 1840s by a pastry cook named Fauvel at the Chiboust shop in Paris; the sources hedge both. The house pack's Financier entry is the house's other almond cake.",
+   "sources": [
+    "ckbk: Biscuit Joconde (a professional pastry text)",
+    "Baking Like a Chef: Biscuit Joconde sponge cake",
+    "Meilleur du Chef: Joconde biscuit",
+    "Wikipedia: Genoise",
+    "Wikipedia: Pain de Gênes",
+    "The Good Life France: French almond cake, pain de Gênes",
+    "Outside Of Time house pack: Brennan's New Orleans (history, lexicon: Anglaise, Financier, Marcona, Pralines, Eye opener, Café brûlot, Off-dry, Demi-Sec)"
+   ],
+   "fieldbook": "new"
+  },
+  {
+   "name": "Candied Almonds",
+   "say": "KAN-deed AH-mundz",
+   "what": "Almonds cooked in sugar until each wears a crisp, sweet coat, sandy or glassy depending on how far the sugar is taken.",
+   "how": "Tossed in syrup or caramel, then cooled spread apart so they set separate.",
+   "onThePlate": "The crunch and the toasted note. Whole, sliced or Marcona, and whether they are sugar crusted or caramel glazed, are lineup questions.",
+   "background": "Sugar coated almonds run back along two lines. Verdun, in Lorraine, is credited with dragées from the thirteenth century, when its apothecaries coated medicines and then almonds in sugar, and its dragée makers still work there. The praline began as a whole almond in caramelized sugar, which tradition credits to the cook of the duc du Plessis-Praslin in the seventeenth century, a story never proven. In Spain they are garrapiñadas. New Orleans took the praline further: cooks put pecans in place of almonds and added cream, and the soft pecan patty the city knows was the result. A single candied almond stays close to the French original.",
+   "sources": [
+    "Wikipedia: Dragée",
+    "The Connexion: Eat like a local in France, Dragées de Verdun",
+    "Anecdotrip: The dragée from Verdun, from spicy medicine to candy",
+    "Wikipedia: Candied almonds",
+    "Kitchen Fieldbook: Candied Nuts"
+   ],
+   "fieldbook": "has an entry"
+  }
+ ],
+ "terms": [
+  {
+   "term": "Brûléed",
+   "say": "broo-LAYD",
+   "definition": "Finished with sugar burnt into a thin caramel crust. From French brûlé, burnt.",
+   "guest": "Brûléed means the sugar on top has been burnt into a thin caramel crust, like the top of a crème brûlée.",
+   "kitchen": "A dry surface, a thin even sugar layer and a moving flame; the crust is set before it goes out.",
+   "compare": "Flambé is a spirit set alight; brûlée is sugar scorched with no spirit at all (the Fieldbook's Flambé entry)."
+  },
+  {
+   "term": "Crème anglaise",
+   "say": "krem ahn-GLEZ",
+   "definition": "A stirred custard sauce of milk or cream, yolks and sugar, usually with vanilla. The house lexicon has Anglaise.",
+   "guest": "A pourable vanilla custard, the same mix as a crème brûlée but stirred into a sauce instead of baked.",
+   "kitchen": "Cooked only to coating consistency, about 79 to 83 C, strained and chilled fast.",
+   "compare": "Hollandaise, on the eggs nearby, is also a yolk sauce, but warm, made with butter and lemon and not sweet."
+  },
+  {
+   "term": "Joconde",
+   "say": "zhoh-KOHND",
+   "definition": "A thin French whisked sponge made with ground almonds.",
+   "guest": "A light French almond sponge.",
+   "kitchen": "Equal weights of ground almonds and icing sugar whisked with eggs and lightened with meringue.",
+   "compare": "A génoise is the plain whisked sponge with no almonds; a financier (house lexicon) is a small, dense brown butter and almond cake."
+  },
+  {
+   "term": "Pain de Gênes",
+   "say": "pan duh ZHEN",
+   "definition": "A dense French almond cake said to commemorate the siege of Genoa in 1800.",
+   "guest": "An old French almond cake named for Genoa.",
+   "kitchen": "Far more almond and less air than a joconde.",
+   "compare": "Joconde is thin and springy; pain de Gênes is moist and close textured."
+  },
+  {
+   "term": "Dragée",
+   "say": "drah-ZHAY",
+   "definition": "An almond or other centre panned in a hard sugar shell; the sugared almonds of Verdun.",
+   "guest": "Hard, smooth sugared almonds, the kind Verdun is known for.",
+   "kitchen": "Built up in thin layers in a rotating pan, unlike candied nuts tossed once in syrup or caramel.",
+   "compare": "A candied almond has a thin sandy or glassy coat; a dragée a thick, smooth shell."
+  },
+  {
+   "term": "Praline",
+   "say": "PRAH-leen, never PRAY-leen (house lexicon)",
+   "definition": "In France, an almond in caramelized sugar; in New Orleans, a soft patty of pecans in brown sugar, butter and cream.",
+   "guest": "Ours in New Orleans is the creamy pecan candy; the French original was an almond in caramel, which is close to the candied almonds on this plate.",
+   "kitchen": "Not on this dish by name; do not call the candied almonds pralines.",
+   "compare": "Candied almonds are single nuts, each in its own coat (Fieldbook: Candied Nuts)."
+  },
+  {
+   "term": "Naringin",
+   "say": "nuh-RIN-jin",
+   "definition": "The bitter compound of grapefruit, held in the pith and the membranes.",
+   "guest": "The grapefruit's natural bitterness sits mostly in the white pith and the skins between the segments.",
+   "kitchen": "Cutting inside the membranes leaves much of it behind.",
+   "compare": "Caramel adds its own toasty bitterness on top."
+  }
+ ],
+ "taste": {
+  "richness": "medium: the anglaise and the sponge carry it, the fruit does not",
+  "fat": "low to medium: egg yolk and cream in the sauce, almonds",
+  "acid": "high: grapefruit",
+  "salt": "low",
+  "sweetness": "medium high: burnt sugar crust, anglaise, candied almonds",
+  "spice": "none printed",
+  "bitterness": "medium: grapefruit pith and membrane, burnt sugar",
+  "texture": "a glassy crust that cracks, juicy fruit, soft sponge, silky cool sauce, crunchy nuts",
+  "intensity": "medium high: loud acid and sweetness, light body"
+ },
+ "hardOnWine": "Yes. It is at once sweet, sharply acid and bitter. Sweetness makes a dry wine taste sour and thin, the grapefruit's acid strips a soft wine, and bitterness doubles with oak or tannin. The wine has to be at least as sweet as the plate and carry real acidity.",
+ "pairingLogic": {
+  "styles": [
+   "Off-dry to sweet Mosel Riesling, Kabinett or Spätlese: acid to meet the grapefruit, sweetness to meet the sugar, low alcohol for the morning. The Berres Old Vines on the glass list is the house's off-dry Riesling.",
+   "Demi-sec Champagne or another sparkling wine with clear sweetness: bubbles and acid for the fruit, sugar for the crust and the sauce; demi-sec is the style named for citrus and fruit desserts. The house lexicon lists the Moët Nectar Impérial Rosé as its demi-sec.",
+   "Moscato d'Asti: gently sparkling, low in alcohol and sweet; its acidity is modest, so the grapefruit may make it taste flat. A choice for a guest who wants it light and sweet.",
+   "A late harvest Tokaji: a sweet wine for a guest who wants one in the glass; the dessert menu already pairs the Royal Tokaji Late Harvest with the Pineapple Tarte Tatin and its sweetened condensed anglaise, so the bottle is open."
+  ],
+  "fails": [
+   "Brut and Extra Brut Champagne, including the house's Essential Extra Brut: drier than the dish, so the sugar makes it taste sour and the grapefruit makes it sharp. A guest who insists on dry sparkling should drink it before or after, not with.",
+   "Oaked Chardonnay: oak and grapefruit bitterness stack, and the sweetness flattens the fruit.",
+   "Red wine: tannin and bitterness clash and the acid makes it taste thin.",
+   "Sauternes and other rich sweet wines: sweet enough, but their weight can bury a light, sharp plate; better saved for a custard dessert."
+  ],
+  "noAlcohol": "New Orleans style coffee, chicory and dark roast, black: its roast meets the burnt sugar and it resets the palate between spoonfuls. For something cold, sparkling water with a twist, or ask whether the bar will pour the Wölffer Estate zero proof sparkling rosé from the cocktail list on its own.",
+  "eyeOpeners": "The Brandy Milk Punch is the natural match: brandy, cream, vanilla bean and nutmeg echo the vanilla anglaise. The Bloody Mary and Bloody Bull are savoury and tomato sharp, a contrast rather than a match, better with the eggs that follow. Irish Coffee works as a finish, its brown sugar and cream sitting with the caramel.",
+  "coffee": "Chicory coffee black, or with milk to match the anglaise; the Peruvian single origin is the cup without chicory, for a guest who wants it plainer.",
+  "sources": [
+   "Wine Folly: Pairing sweet wines with food",
+   "Tasting Table: The classic wine and dessert pairings you need to try",
+   "Fine Dining Lovers: How to pair Moscato d'Asti",
+   "Brennan's, Cocktails and Wine by the Glass",
+   "Brennan's, Breakfast and Lunch menu (fetched 29 November 2026)",
+   "Outside Of Time house pack: Brennan's New Orleans (history, lexicon: Anglaise, Financier, Marcona, Pralines, Eye opener, Café brûlot, Off-dry, Demi-Sec)"
+  ]
+ },
+ "guestQuestions": [
+  {
+   "q": "What does brûléed mean?",
+   "a": "It means burnt in French. The sugar on top of the grapefruit is burnt until it turns into a thin caramel crust, like the top of a crème brûlée."
+  },
+  {
+   "q": "Is it a dessert?",
+   "a": "It sits with our appetizers at breakfast and lunch. It's sweet, from the caramel, the vanilla sauce and the candied almonds, but the grapefruit keeps it tart, so I think of it as a bright first course."
+  },
+  {
+   "q": "Is it very sour or bitter?",
+   "a": "The sugar takes the edge off, but it's still grapefruit: tart, with a little bitterness. If you like grapefruit, you'll like it; if you find it too sharp, the vanilla sauce softens every bite."
+  },
+  {
+   "q": "What's the anglaise?",
+   "a": "Anglaise is a pourable vanilla custard, eggs, milk and sugar stirred gently into a sauce. The name is French for English cream."
+  },
+  {
+   "q": "What's the almond sponge?",
+   "a": "A light cake made with ground almonds, so it's moist and soaks up the sauce and the juice. I'll ask the kitchen exactly how ours is made if you'd like more."
+  },
+  {
+   "q": "Is it warm or cold?",
+   "a": "The sugar crust is burnt just before it comes out, so the top is crisp. I'll check with the kitchen how warm the fruit itself is today."
+  },
+  {
+   "q": "What should I drink with it?",
+   "a": "Something with a little sweetness and plenty of freshness. The off-dry Riesling by the glass works, or our Brandy Milk Punch, whose cream and vanilla match the sauce. A dry Champagne will taste sharp against it, so I'd have that with the eggs."
+  },
+  {
+   "q": "Can we share it?",
+   "a": "I'll ask the kitchen whether they'll split it; it's one grapefruit with its sauce, sponge and almonds."
+  }
+ ],
+ "mixUps": [
+  {
+   "mixUp": "Crème brûlée",
+   "tell": "A baked custard under the burnt sugar. Here the burnt sugar sits on grapefruit and the custard is beside it, as a pourable sauce."
+  },
+  {
+   "mixUp": "Broiled grapefruit",
+   "tell": "The home breakfast: sugar or brown sugar melted under the broiler, nothing else. Brennan's adds a sauce, a sponge and candied almonds."
+  },
+  {
+   "mixUp": "Bananas Foster and other flambé dishes",
+   "tell": "A spirit lit in the pan at the table. A brûlée crust is sugar scorched with no spirit and no flame at the table."
+  },
+  {
+   "mixUp": "Café brûlot",
+   "tell": "The house's flamed, spiced coffee, and the Café Brûlot Coffee Cake beside it on the menu. Brûlot and brûlée share the idea of burning, nothing else."
+  },
+  {
+   "mixUp": "Pralines",
+   "tell": "In New Orleans a soft pecan and brown sugar patty. These are single almonds, each in its own crisp coat."
+  },
+  {
+   "mixUp": "Jordan almonds and dragées",
+   "tell": "A thick, smooth, hard shell, often pastel. Candied almonds have a thin sandy or glassy coat."
+  },
+  {
+   "mixUp": "Financier",
+   "tell": "A small, dense brown butter and almond cake, the house's almond cake in the Blackberry Trifle. A sponge is lighter and springier."
+  },
+  {
+   "mixUp": "Hollandaise",
+   "tell": "A warm yolk sauce with butter and lemon, not sweet, on the eggs. Anglaise is a sweet vanilla yolk sauce made with milk or cream."
+  },
+  {
+   "mixUp": "Pomelo",
+   "tell": "One of the grapefruit's two parents and a fruit of its own; the menu says grapefruit."
+  }
+ ],
+ "tableside": {
+  "s10": "For a bright start, the Brûléed Grapefruit: crackly burnt sugar on tart grapefruit, with vanilla custard sauce, almond sponge and candied almonds.",
+  "s20": "Since you're easing into the morning, I'd start with the Brûléed Grapefruit. Picture the crackly top of a crème brûlée on tart grapefruit, with a vanilla custard sauce, almond sponge cake and candied almonds. It's bright and wakes you up before the eggs.",
+  "s45": "Since you're making a long, slow breakfast of it, I'd begin with the Brûléed Grapefruit. Think of tapping through the crackly burnt sugar top of a crème brûlée, except underneath it's juicy, tart grapefruit instead of custard. The custard is still there, as a cool vanilla sauce on the plate, with an almond sponge cake and candied almonds for crunch. I'll be honest: it's sweet and tart at once, closer to a light dessert than a fruit cup, and the grapefruit keeps a little bitterness. That's why I like it first: it wakes up your appetite before the richer eggs and hollandaise arrive."
+ },
+ "lineupAsks": [
+  "Which grapefruit: pink, red or white, and from where this week?",
+  "Is it served as a half in its skin or as segments, and are the segments loosened from the membranes?",
+  "Which sugar for the crust, and is it burnt with a torch or under the salamander? How long before it goes out?",
+  "Is the fruit warm, room temperature or cold under the crust?",
+  "Is this vanilla anglaise the same as the sweetened condensed milk anglaise on the dessert menu? Vanilla pod or extract?",
+  "What is the almond sponge: a joconde, a financier style cake, something else? Is it soaked?",
+  "The candied almonds: whole, sliced or Marcona, sugar crusted or caramel glazed?",
+  "How is it laid out on the plate, and where does the sauce go?",
+  "Will the kitchen split it for two, and can it be sent after the eggs as a sweet course?",
+  "For pairing: is the Moët Nectar Impérial Rosé still on the list, which glass of Riesling is open, and will the bar pour the Wölffer zero proof sparkling rosé on its own?"
+ ],
+ "sources": [
+  {
+   "title": "Brennan's, Breakfast and Lunch menu (fetched 29 November 2026)",
+   "url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
+   "kind": "primary: the restaurant's own menu",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Brennan's, Cocktails and Wine by the Glass",
+   "url": "https://www.brennansneworleans.com/menus/cocktails/",
+   "kind": "primary: the restaurant's own menu",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Brennan's New Orleans: Traditions",
+   "url": "https://www.brennansneworleans.com/traditions/",
+   "kind": "primary: the restaurant's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Brennan's",
+   "url": "https://en.wikipedia.org/wiki/Brennan%27s",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "New Orleans Historical: Brennan's Restaurant",
+   "url": "https://neworleanshistorical.org/items/show/1502",
+   "kind": "history site",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "University of Houston, Gulf Coast Food Project: History of Brennan's",
+   "url": "https://uh.edu/gcfp/history-of-brennan-s.html",
+   "kind": "history site",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Outside Of Time house pack: Brennan's New Orleans (history, lexicon: Anglaise, Financier, Marcona, Pralines, Eye opener, Café brûlot, Off-dry, Demi-Sec)",
+   "url": "",
+   "kind": "app record, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Kitchen Fieldbook: Custard (alias Crème anglaise)",
+   "url": "",
+   "kind": "app record, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Kitchen Fieldbook: Candied Nuts",
+   "url": "",
+   "kind": "app record, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Kitchen Fieldbook: Caramelized",
+   "url": "",
+   "kind": "app record, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Kitchen Fieldbook: Flambé",
+   "url": "",
+   "kind": "app record, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Kitchen Fieldbook: Bananas Foster",
+   "url": "",
+   "kind": "app record, read only",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Griffith Hughes",
+   "url": "https://en.wikipedia.org/wiki/Griffith_Hughes",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Forbidden fruit (citrus)",
+   "url": "https://en.wikipedia.org/wiki/Forbidden_fruit_(citrus)",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "University of Kansas, Foods Indigenous to the Western Hemisphere: Grapefruit",
+   "url": "https://aihd.ku.edu/foods/grapefruit.html",
+   "kind": "university reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "University of Florida IFAS Extension: Fact sheet, Grapefruit",
+   "url": "https://blogs.ifas.ufl.edu/nassauco/2017/05/27/fact-sheet-grapefruit",
+   "kind": "university extension",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Kumamoto and others, Economic Botany (1987): on the forbidden fruit and the grapefruit",
+   "url": "https://doi.org/10.1007/BF02859356",
+   "kind": "journal article, title only read",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Chowhound: The Canned Fruit Everyone Started Eating For Breakfast In The 1930s",
+   "url": "https://www.chowhound.com/2196294/canned-fruit-breakfast-1930s-grapefruit/",
+   "kind": "food press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Quartz: Grapefruit, Born in the USA",
+   "url": "https://qz.com/quartzy/1314705/grapefruit-and-stuff",
+   "kind": "press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "NPR, The Salt: Grapefruit and Salt, the Science Behind This Unlikely Power Couple",
+   "url": "https://www.npr.org/sections/thesalt/2016/11/14/491376510/grapefruit-and-salt-the-science-behind-this-unlikely-power-couple",
+   "kind": "press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Lana's Cooking: Broiled Grapefruit",
+   "url": "https://www.lanascooking.com/broiled-grapefruit/",
+   "kind": "recipe writer",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Homesick Texan: An epiphany about grapefruit",
+   "url": "https://www.homesicktexan.com/epiphany-about-grapefruit/",
+   "kind": "recipe writer",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Naringin",
+   "url": "https://en.wikipedia.org/wiki/Naringin",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Proceedings of the Florida State Horticultural Society: grapefruit bitterness",
+   "url": "https://journals.flvc.org/fshs/article/download/86242/83158",
+   "kind": "journal article",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "J-STAGE journal article: limonin and naringin in fresh grapefruit juice",
+   "url": "https://www.jstage.jst.go.jp/article/jisdh/28/1/28_41/_article/-char/en",
+   "kind": "journal article",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Crème brûlée",
+   "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Saveur: Crème de la Crème (crème brûlée origins)",
+   "url": "https://www.saveur.com/article/Kitchen/Creme-Brulee-Origins",
+   "kind": "food press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Oxford Companion to Sugar and Sweets, via ckbk: crème brûlée",
+   "url": "https://app.ckbk.com/reference/swee13396c03s001e092",
+   "kind": "standard reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Trinity College, Cambridge: Trinity burnt cream",
+   "url": "https://www.trin.cam.ac.uk/about/historical-overview/trinity-burnt-cream/",
+   "kind": "primary: the college's own page",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: François Massialot",
+   "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Massialot",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Merriam-Webster: crème anglaise",
+   "url": "https://www.merriam-webster.com/dictionary/cr%C3%A8me%20anglaise",
+   "kind": "dictionary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Office québécois de la langue française, Grand dictionnaire terminologique: crème anglaise",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26544640/creme-anglaise",
+   "kind": "standard reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Crème anglaise",
+   "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_anglaise",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Guide Michelin: La crème anglaise (citing the Grand Larousse Gastronomique)",
+   "url": "https://guide.michelin.com/fr/fr/article/dining-in/la-creme-anglaise-de-benoit-charvet-chef-patissier-du-restaurant-paul-bocuse",
+   "kind": "guide",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Vanilla",
+   "url": "https://en.wikipedia.org/wiki/Vanilla",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Edmond Albius",
+   "url": "https://en.wikipedia.org/wiki/Edmond_Albius",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "National Geographic: The little boy who should have vanished, but didn't",
+   "url": "https://www.nationalgeographic.com/science/article/the-little-boy-who-shouldve-vanished-but-didnt",
+   "kind": "press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Plants (MDPI), 2024: review of the history of vanilla hand pollination",
+   "url": "https://mdpi.com/2223-7747/13/22/3203",
+   "kind": "journal article",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "ckbk: Biscuit Joconde (a professional pastry text)",
+   "url": "https://app.ckbk.com/recipe/fund22716c08s001ss002r005",
+   "kind": "pastry text",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Baking Like a Chef: Biscuit Joconde sponge cake",
+   "url": "https://www.bakinglikeachef.com/biscuit-joconde-sponge-cake/",
+   "kind": "pastry teacher",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Meilleur du Chef: Joconde biscuit",
+   "url": "https://meilleurduchef.com/en/recipe/joconde-biscuit.html",
+   "kind": "pastry school",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Genoise",
+   "url": "https://en.wikipedia.org/wiki/Genoise",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Pain de Gênes",
+   "url": "https://en.wikipedia.org/wiki/Pain_de_G%C3%AAnes",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Good Life France: French almond cake, pain de Gênes",
+   "url": "https://thegoodlifefrance.com/french-almond-cake-pain-de-genes/",
+   "kind": "food press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Candied almonds",
+   "url": "https://en.wikipedia.org/wiki/Candied_almonds",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia: Dragée",
+   "url": "https://en.wikipedia.org/wiki/Drag%C3%A9e",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Connexion: Eat like a local in France, Dragées de Verdun",
+   "url": "https://www.connexionfrance.com/magazine/eat-like-a-local-in-france-dragees-de-verdun/744198",
+   "kind": "press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Anecdotrip: The dragée from Verdun, from spicy medicine to candy",
+   "url": "https://en.anecdotrip.com/the-dragee-from-verdun-from-the-spicy-medicine-to-the-candy-by-vinaigrette",
+   "kind": "history site",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Magnolia: Bruléed Grapefruit recipe",
+   "url": "https://magnolia.com/blogs/recipe/brled-grapefruit",
+   "kind": "recipe",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "PBS Food: Grapefruit Brulée",
+   "url": "https://dipsy.pbs.org/food/recipes/grapefruit-brulee",
+   "kind": "recipe",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Williams Sonoma: Broiled Grapefruit",
+   "url": "https://www.williams-sonoma.com/recipe/broiled-grapefruit.html",
+   "kind": "recipe",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Food Network Kitchen: Grapefruit Brulee",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/grapefruit-brulee-recipe0-2105813",
+   "kind": "recipe",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wine Folly: Pairing sweet wines with food",
+   "url": "https://winefolly.com/wine-pairing/pairing-sweet-wine-wines-with-food/",
+   "kind": "wine education",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Tasting Table: The classic wine and dessert pairings you need to try",
+   "url": "https://www.tastingtable.com/1527488/classic-wine-dessert-pairings/",
+   "kind": "food press",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Fine Dining Lovers: How to pair Moscato d'Asti",
+   "url": "https://www.finedininglovers.com/explore/articles/how-pair-moscato-dasti-wine",
+   "kind": "food press",
+   "read": "2026-11-29"
+  }
+ ],
+ "doubts": [
+  "No source found names who first brûléed a grapefruit or when; the history covers sugared and broiled grapefruit in American homes, and the 1941 Boston Cooking School cookbook reference rests on a recipe writer's report, not on the book itself.",
+  "The First World War fall in grapefruit sales rests on one NPR report.",
+  "The Economic Botany study of 1987 was read by title and summary only; whether Hughes's forbidden fruit was the grapefruit remains in dispute.",
+  "The origin of the name crème anglaise is disputed; the Merriam-Webster date of 1877 is for English usage only.",
+  "Pain de Gênes: the 1800 siege story and the 1840s date for Fauvel are hedged in every source; a date of 1855 seen elsewhere was not confirmed.",
+  "Brennan's move to Royal Street: 1956 in Wikipedia and New Orleans Historical, 1955 in the Gulf Coast Food Project.",
+  "Bananas Foster: 1951 in Wikipedia and the Fieldbook, the early 1950s on Brennan's own page.",
+  "The pairing styles are reasoned from the general rule that the wine should be at least as sweet as the dish; no source was found that pairs wine with grapefruit itself.",
+  "Plancha, sauce piquante, polenta and satsuma were named in the brief as possible history items; none is printed on this dish, so none is taught here.",
+  "Everything about how Brennan's makes and plates this dish beyond the printed words is unknown; see the lineup asks."
+ ]
+}
