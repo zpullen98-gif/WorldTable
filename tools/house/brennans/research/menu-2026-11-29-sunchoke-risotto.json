@@ -1,0 +1,963 @@
+{
+ "slug": "sunchoke-risotto",
+ "name": "Sunchoke Risotto",
+ "course": "Appetizer",
+ "printed": "Roasted King Trumpet Mushrooms, Persillade",
+ "say": {
+  "Sunchoke Risotto": "SUN-choke rih-ZOT-oh",
+  "risotto (Italian)": "ree-ZOHT-toh",
+  "persillade": "pair-see-YAHD",
+  "king trumpet (Pleurotus eryngii)": "PLOO-roh-tus eh-RIN-jee-eye",
+  "cardoncello (its name in southern Italy)": "kar-don-CHEL-loh",
+  "topinambour (French for sunchoke)": "toh-pee-nahm-BOOR",
+  "girasole (Italian for sunflower)": "jee-rah-SOH-leh",
+  "mantecatura": "mahn-teh-kah-TOO-rah",
+  "all’onda": "ahl-LOHN-dah"
+ },
+ "whatItIs": [
+  "It is a risotto, Italian short grain rice stirred with hot broth until the starch turns it creamy, flavoured with sunchoke, the knobbly tuber of a North American sunflower also called Jerusalem artichoke.",
+  "On top go roasted king trumpet mushrooms, a thick stemmed, meaty mushroom, and persillade, the French mix of chopped parsley and garlic.",
+  "How the kitchen works the sunchoke into the rice, and what the broth and finishing cheese are, is not printed, so ask at lineup."
+ ],
+ "history": [
+  {
+   "claim": "Risotto is believed to have begun in Lombardy, in the rice growing Po Valley. The first recipe identifiable as risotto dates from 1809: \"yellow rice in a pan\" in the anonymous Cuoco moderno printed in Milan, rice fried in butter with cervellata sausage, marrow and onion, with saffron broth added gradually.",
+   "when": "1809",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Risotto",
+    "https://www.italyheritage.com/cuisine/food/risotto-milanese.htm",
+    "https://blog.thenibble.com/?p=119560"
+   ]
+  },
+  {
+   "claim": "Felice Luraschi printed \"risotto alla milanese giallo\" in his Nuovo cuoco milanese economico, the first use of the name risotto alla milanese.",
+   "when": "1829",
+   "sources": [
+    "https://italymagazine.com/news/history-risotto-alla-milanese",
+    "https://blog.thenibble.com/?p=119560",
+    "https://www.italyheritage.com/cuisine/food/risotto-milanese.htm"
+   ]
+  },
+  {
+   "claim": "A legend, told by the Veneranda Fabbrica del Duomo di Milano, credits a Flemish glass painter at the cathedral, Valerio Profondavalle, with putting saffron into rice at a wedding in 1574. It is a legend, not a record; other writers put the roots of saffron rice in the Middle Ages and in Arab and Jewish cooking.",
+   "when": "1574 (legend)",
+   "sources": [
+    "https://artsandculture.google.com/story/vAUxhRe9GVJFKA",
+    "https://en.wikipedia.org/wiki/Risotto",
+    "https://italymagazine.com/news/history-risotto-alla-milanese",
+    "https://www.italyheritage.com/cuisine/food/risotto-milanese.htm"
+   ]
+  },
+  {
+   "claim": "Giovanni Vialardi printed a dish named as a risotto in his Trattato di cucina, and Pellegrino Artusi gave several risotto recipes in La scienza in cucina e l’arte di mangiar bene.",
+   "when": "1854; 1891",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Risotto",
+    "https://gutenberg.org/ebooks/59047"
+   ]
+  },
+  {
+   "claim": "The rice varieties now tied to risotto are twentieth century breeds, beginning with Maratelli in 1914; Carnaroli, Vialone Nano and Arborio followed.",
+   "when": "1914 onward",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Risotto",
+    "https://www.pv.camcom.gov.it/files/ProdottiTipici/BUONO_A_SAPERSI_riso.pdf"
+   ]
+  },
+  {
+   "claim": "Samuel de Champlain saw the people of Nauset Harbor on Cape Cod growing a root that tasted like artichoke, and sent the first samples of the plant to France. Wikipedia gives no year; other sources date the visit to 1605, with some giving 1603 or 1607.",
+   "when": "1605 (sources vary)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+    "https://www.smithsonianmag.com/arts-culture/discovering-sunchokes-69008701/",
+    "https://weedguide.cfaes.osu.edu/singlerecord.asp?id=1"
+   ]
+  },
+  {
+   "claim": "The tuber spread quickly in Europe: the French name toupinambeaux is recorded by 1618, after Tupinamba people from Brazil were brought to France in 1613, and John Parkinson called it common and cheap in London in 1629.",
+   "when": "1613 to 1629",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+    "https://encyclopedia.com/plants-and-animals/plants/plants/jerusalem-artichoke"
+   ]
+  },
+  {
+   "claim": "The name Jerusalem is usually explained as an English corruption of Italian girasole, sunflower; it is a theory, and other origins are offered. Brewer’s Dictionary of Phrase and Fable gives \"Palestine soup\", a soup of the tubers, as a mistake built on that mistake.",
+   "when": "name in English by the 17th century; Brewer 19th century",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+    "https://words.fromoldbooks.org/Brewer-DictionaryOfPhraseAndFable/p/palestine-soup.html",
+    "https://www.worldatlas.com/articles/are-jerusalem-artichokes-really-from-jerusalem.html"
+   ]
+  },
+  {
+   "claim": "\"Palestine soup\", a soup of the tubers, was printed by 1845, as \"Jerusalem Artichoke, or Palestine Soup\" in Eliza Acton's Modern Cookery, and again in The Jewish Manual of 1846. That book was published as \"edited by a Lady\"; it is attributed to Lady Judith Montefiore, but the attribution is unproven. Tablet calls the 1846 recipe the first, and the Acton recipe contradicts that.",
+   "when": "1845; 1846",
+   "sources": [
+    "https://app.ckbk.com/recipe/moco09596c01s001r028/jerusalem-artichoke-or-palestine-soup",
+    "https://blog.nli.org.il/en/judith-montefiore",
+    "https://www.gutenberg.org/ebooks/12327",
+    "https://tabletmag.com/sections/food/articles/jerusalem-artichoke-soup-video"
+   ]
+  },
+  {
+   "claim": "The name sunchoke was a marketing name from the Los Angeles produce company of Frieda Caplan in the 1960s. Sources disagree on the trademark date: Tablet gives 1966, the company’s own page gives 1980.",
+   "when": "1960s; trademark 1966 or 1980",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+    "https://tabletmag.com/sections/food/articles/jerusalem-artichoke-soup-video",
+    "https://www.friedas.com/sunchokes-have-a-rich-history/",
+    "https://www.mofga.org/?p=21983"
+   ]
+  },
+  {
+   "claim": "Christmas: no source found ties sunchoke risotto, or sunchokes, to Christmas or Christmas Eve. What is true is seasonal: the tubers are dug from mid autumn, after the first frost, into winter, and growers and extension services report that tubers left in the ground past the first frost taste sweeter. Ohio State notes that inulin falls after repeated frost and in cold storage as it breaks down; no taste study was found.",
+   "when": "harvest from mid October through winter",
+   "sources": [
+    "https://www.almanac.com/plant/jerusalem-artichokes",
+    "https://nwdistrict.ifas.ufl.edu/phag/2021/11/19/jerusalem-artichoke-sunchoke-a-crop-for-the-back-forty",
+    "https://ohioline.osu.edu/factsheet/anr-0167",
+    "https://harvesttotable.com/harvest-store-jerusalem-artichokes/"
+   ]
+  },
+  {
+   "claim": "The pairing of sunchoke and risotto has no documented origin in the sources found; it reads as a modern restaurant variation on a vegetable risotto.",
+   "when": "undated",
+   "sources": []
+  }
+ ],
+ "classicMethod": [
+  "1. Mise en place: bring the broth to a simmer and keep it there beside the risotto pan; scrub the sunchokes, then cut some small for the rice and cook others soft for a puree if the recipe uses one. Goes wrong: cold broth stalls the rice and turns it gluey.",
+  "2. Do not rinse the rice. A risotto rice (Carnaroli, Vialone Nano or Arborio) needs its surface starch for the creamy body. Goes wrong: washed rice gives a loose, thin risotto.",
+  "3. Soffritto: sweat finely chopped onion or shallot in butter or olive oil until soft and clear, without colour. Goes wrong: browned onion turns the dish bitter and dark.",
+  "4. Tostatura: add the rice and stir until every grain is coated in fat and hot, a minute or two, until the edges turn translucent. Goes wrong: scorched grains.",
+  "5. Add dry white wine and let the grains take it up before the first broth. Goes wrong: broth added onto raw wine leaves a sharp edge.",
+  "6. Add hot broth a ladle at a time, stirring, and add the next as each is absorbed; put the diced sunchoke in early enough to soften, or the puree near the end. Goes wrong: flooding the pan boils the rice instead of rubbing out its starch.",
+  "7. While it cooks, roast the king trumpet mushrooms in a hot oven or pan in one layer until browned. Goes wrong: a crowded pan steams them grey and rubbery.",
+  "8. Stop when the grain is tender with a slight bite at the centre, about 16 to 18 minutes. Goes wrong: past this the grains split and it turns to porridge.",
+  "9. Mantecatura: off the heat, beat in cold butter and grated Parmesan, add a splash of broth, cover and rest a minute; it should flow in a wave, all’onda. Goes wrong: a stiff mound on the plate.",
+  "10. Chop the persillade at the last minute and scatter it with the mushrooms. Goes wrong: chopped early, the parsley darkens; cooked hard, the garlic burns bitter."
+ ],
+ "components": [
+  {
+   "name": "Sunchoke (Jerusalem artichoke)",
+   "say": "SUN-choke",
+   "what": "The knobbly underground tuber of Helianthus tuberosus, a perennial sunflower native to North America. It is neither from Jerusalem nor an artichoke; raw it is crisp and sweet, cooked it turns soft, sweet and nutty.",
+   "how": "Scrubbed or peeled, then roasted, sauteed, boiled for puree or soup, or sliced thin and fried as chips. In a risotto it is commonly diced and cooked in the rice, pureed and stirred in at the end, or both.",
+   "onThePlate": "Sweetness and a nutty, earthy depth; as a puree it adds body and creaminess to the rice.",
+   "background": "Samuel de Champlain met the plant on Cape Cod, where the people of Nauset Harbor grew it, and the sources date his visit to 1605 with some variation. It reached France soon after; the name toupinambeaux is recorded by 1618, and by 1629 John Parkinson called it common and cheap in London. The usual explanation for \"Jerusalem\" is a garbling of Italian girasole, sunflower, and it remains a theory. The tuber stores its carbohydrate as inulin, 8 to 13 per cent, which breaks down towards fructose in storage; growers report that tubers left in the ground past the first frost taste sweeter. \"Sunchoke\" was a 1960s marketing name from the produce company of Frieda Caplan; the trademark date is given as 1966 (Tablet) or 1980 (the company).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+    "https://www.smithsonianmag.com/arts-culture/discovering-sunchokes-69008701/",
+    "https://tabletmag.com/sections/food/articles/jerusalem-artichoke-soup-video",
+    "https://www.friedas.com/sunchokes-have-a-rich-history/",
+    "https://www.almanac.com/plant/jerusalem-artichokes",
+    "https://harvesttotable.com/harvest-store-jerusalem-artichokes/",
+    "https://nwdistrict.ifas.ufl.edu/phag/2021/11/19/jerusalem-artichoke-sunchoke-a-crop-for-the-back-forty",
+    "https://ohioline.osu.edu/factsheet/anr-0167"
+   ]
+  },
+  {
+   "name": "Risotto",
+   "say": "rih-ZOT-oh (Italian ree-ZOHT-toh)",
+   "what": "A northern Italian dish of short grain rice toasted in fat, then cooked by adding hot broth a little at a time while stirring. The rubbing releases starch, so the finished rice is creamy without cream.",
+   "how": "Soffritto, tostatura, a splash of wine, broth by the ladle with stirring, then mantecatura off the heat with cold butter and Parmesan. It should flow slightly on the plate.",
+   "onThePlate": "The base and the richness: creamy starch, butter and cheese carrying the sunchoke.",
+   "background": "Rice moved north through Italy to the marshy Po Valley, and risotto is believed to have begun in Lombardy. The first recipe identifiable as risotto dates from 1809, and Felice Luraschi printed the name risotto alla milanese in 1829. Giovanni Vialardi gave a risotto in 1854 and Pellegrino Artusi several in 1891. A Milanese legend credits a Flemish glass painter with adding saffron to rice in 1574; it is told as legend. The rices now used, Carnaroli, Vialone Nano and Arborio among them, were bred in the twentieth century, starting with Maratelli in 1914.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Risotto",
+    "https://italymagazine.com/news/history-risotto-alla-milanese",
+    "https://blog.thenibble.com/?p=119560",
+    "https://artsandculture.google.com/story/vAUxhRe9GVJFKA",
+    "https://gutenberg.org/ebooks/59047"
+   ]
+  },
+  {
+   "name": "Roasted",
+   "say": "ROHST-ed",
+   "what": "Roasting is cooking by dry heat, with hot air around the food, at about 150 C (300 F) or above (Wikipedia gives 151 C). For vegetables and mushrooms it means browning the surface while the inside cooks through.",
+   "how": "Cut to an even size, tossed lightly with fat and salt, spread in one layer in a hot oven or pan and turned once, until browned at the edges.",
+   "onThePlate": "Browned, savoury notes and a firmer, chewier texture against the soft rice.",
+   "background": "Roasting first meant cooking meat or a bird on a spit or in front of an open fire; until the late nineteenth century, cooking by dry heat in an oven was called baking. Le Viandier, around 1300, already carries 29 roast recipes. Low priced stoves came within reach of working families by the 1860s, and soon after, oven baking came to be called roasting. The flavour comes from browning: caramelisation of sugars and the Maillard reaction between sugars and proteins at the surface, which needs dry heat well above boiling, which is why a crowded, steaming pan does not roast.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roasting",
+    "https://en.wikipedia.org/wiki/Maillard_reaction"
+   ]
+  },
+  {
+   "name": "King trumpet mushroom (Pleurotus eryngii)",
+   "say": "king TRUM-pet; PLOO-roh-tus eh-RIN-jee-eye",
+   "what": "A member of the oyster mushroom genus, with a thick, white, dense stem and a small brown cap. Raw it has little flavour; cooked it is meaty, firm and savoury.",
+   "how": "Usually cut lengthwise into planks or across into thick coins, often scored, then roasted, seared or grilled until browned. The stem is the prized part.",
+   "onThePlate": "Meaty chew and savoury depth; the umami that rounds out the sweet sunchoke.",
+   "background": "Pleurotus eryngii grows wild from the Atlantic through the Mediterranean and into Central Europe, western Asia and India, living with the roots of eryngo plants, Eryngium, which gives it its species name. In southern Italy it is the cardoncello, much used in the cooking of Puglia and grown commercially in Basilicata. Its names include king oyster, French horn and eryngi. Bottle cultivation began in Japan around 1993, and Korea's crop dates from 1995; earlier European growing trials are reported, but their dates are not settled.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pleurotus_eryngii",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9818939",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/PP23210",
+    "https://mycelia.be/blog/how-to-grow-pleurotus-eryngii-cardoncello/",
+    "https://koreascience.or.kr/article/JAKO201610236161878.pdf"
+   ]
+  },
+  {
+   "name": "Persillade",
+   "say": "pair-see-YAHD",
+   "what": "A French mix of parsley chopped together with garlic, in proportions that vary by cook. It is a seasoning and a garnish, sometimes loosened with olive oil.",
+   "how": "Flat or curly parsley leaves and peeled garlic chopped fine together with a knife, just before use. Scattered raw at the end it stays sharp and garlicky; added early in the cooking it mellows.",
+   "onThePlate": "Freshness, green herb and a bite of raw garlic that cuts through the butter and cheese.",
+   "background": "The name comes from persil, French for parsley. Persillade is a staple of French home and bistro cooking, as in pommes persillade, cubed potatoes fried and tossed with it at the end, and cooks add breadcrumbs to make a crust for lamb or veal. With lemon zest it becomes, near enough, the Italian gremolata. Parsley and garlic finish many dishes in Louisiana too: the New Orleans chef Austin Leslie (1934 to 2005) of Chez Helene was known for fried chicken garnished with chopped dill pickle, garlic and parsley, and Wikipedia says he later served it with persillade at Jacques-Imo's.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Persillade",
+    "https://www.cooksinfo.com/persillade",
+    "https://www.cookipedia.co.uk/recipes_wiki/Persillade",
+    "https://www.croq-kilos.com/actus/quels-sont-les-ingredients-de-la-persillade",
+    "https://en.wikipedia.org/wiki/Austin_Leslie",
+    "https://nomenu.com/posts/austin-leslie-s-fried-chicken"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Risotto",
+   "say": "rih-ZOT-oh",
+   "definition": "Short grain rice toasted in fat and cooked by adding hot broth gradually while stirring, finished with butter and cheese.",
+   "guest": "It is Italian rice cooked slowly with broth and stirred, so the rice makes its own creamy sauce. There is no cream in a classic risotto.",
+   "kitchen": "A grain with a little bite in the centre, a loose, flowing body, beaten off the heat.",
+   "compare": "A pilaf is not stirred and its grains stay separate; the tell of risotto is the creamy, flowing starch."
+  },
+  {
+   "term": "Sunchoke",
+   "say": "SUN-choke",
+   "definition": "The tuber of Helianthus tuberosus, a North American sunflower, also sold as Jerusalem artichoke.",
+   "guest": "It is the root of a kind of sunflower that grows wild in North America. It tastes sweet and nutty, a little like an artichoke heart.",
+   "kitchen": "A knobbly tuber to scrub or peel, roast, puree or fry as chips.",
+   "compare": "A globe artichoke is a thistle flower bud; the tell is that a sunchoke is dug from the ground."
+  },
+  {
+   "term": "Persillade",
+   "say": "pair-see-YAHD",
+   "definition": "Parsley and garlic chopped together, used to season or garnish at the end of cooking.",
+   "guest": "It is just parsley and garlic chopped together very fine, the French way. It gives a fresh, garlicky lift on top.",
+   "kitchen": "Knife chopped, made close to service; ratio by the house.",
+   "compare": "Gremolata adds lemon zest; chimichurri is built on oil and vinegar; pistou is basil based."
+  },
+  {
+   "term": "King trumpet mushroom",
+   "say": "king TRUM-pet",
+   "definition": "Pleurotus eryngii, a thick stemmed member of the oyster mushroom family with a firm, meaty texture when cooked.",
+   "guest": "It is a mushroom with a fat, white stem and a tiny cap. Roasted, it has a firm, almost meaty bite.",
+   "kitchen": "King oyster or eryngi on the invoice; cut in planks or coins and browned hard.",
+   "compare": "A common oyster mushroom is a thin, fan shaped cap with little stem; a porcini has a thick stem too but a brown, spongy underside instead of gills."
+  },
+  {
+   "term": "Soffritto",
+   "say": "sof-FREE-toh",
+   "definition": "Aromatics, for risotto usually onion or shallot, cooked gently in fat as the flavour base.",
+   "guest": "It is the onion cooked softly in butter at the start. It gives the rice its savoury base.",
+   "kitchen": "Sweat, no colour.",
+   "compare": "A mirepoix is the French cut mix of onion, carrot and celery; risotto soffritto is often onion alone."
+  },
+  {
+   "term": "Tostatura",
+   "say": "toh-stah-TOO-rah",
+   "definition": "The toasting of the dry rice in hot fat before any liquid goes in.",
+   "guest": "Before any broth goes in, the rice is warmed in the butter. It helps the grains cook evenly and hold their shape.",
+   "kitchen": "Coat every grain, edges turn translucent, then wine.",
+   "compare": "It is not browning; a toasted rice in risotto stays pale."
+  },
+  {
+   "term": "Mantecatura",
+   "say": "mahn-teh-kah-TOO-rah",
+   "definition": "The final beating of cold butter and grated cheese into risotto off the heat.",
+   "guest": "At the end the rice is taken off the heat and beaten with butter and cheese. That is what makes it glossy and creamy.",
+   "kitchen": "Off the flame, cold butter, Parmesan, a splash of stock, rest a minute.",
+   "compare": "Adding cream is a shortcut, not mantecatura; the tell is a sheen without a taste of cream."
+  },
+  {
+   "term": "All’onda",
+   "say": "ahl-LOHN-dah",
+   "definition": "The Italian description of a finished risotto loose enough to move in a wave when the plate is tipped.",
+   "guest": "It means the risotto should move like a little wave on the plate. A stiff risotto has been cooked too long or left too dry.",
+   "kitchen": "The target texture; slack enough to spread on the plate.",
+   "compare": "A firm, moulded rice is closer to a rice cake or to the base for arancini."
+  },
+  {
+   "term": "Roasting",
+   "say": "ROHST-ing",
+   "definition": "Cooking by dry, hot air at about 150 C (300 F) or above, browning the surface.",
+   "guest": "The mushrooms are cooked with high, dry heat so they brown. That browning is where the deep, savoury flavour comes from.",
+   "kitchen": "One layer, hot pan or oven, room to breathe.",
+   "compare": "Sauteing is on the stove in a little fat with tossing; braising adds liquid and covers."
+  }
+ ],
+ "taste": {
+  "richness": "Moderate to rich, from starch, butter and cheese in the classic form; the house finish is not printed.",
+  "fat": "Butter and cheese in a classic risotto; oil on the roasted mushrooms.",
+  "acid": "Low; a trace from the white wine of the classic method.",
+  "salt": "Moderate, from broth and grated cheese.",
+  "sweetness": "Gentle, nutty sweetness from the sunchoke, more so in winter.",
+  "spice": "None; a raw garlic bite from the persillade.",
+  "bitterness": "Little; a green edge from parsley.",
+  "texture": "Creamy, flowing rice with a slight bite, against firm, chewy roasted mushroom.",
+  "intensity": "Moderate: earthy and savoury rather than loud.",
+  "hardOnWine": "Three things. Butter, cheese and starch coat the palate, so a thin wine disappears. Mushroom and Parmesan bring umami, which makes tannin and oak taste harder and more bitter. The sunchoke’s sweetness makes a bone dry, lean wine taste sour, and the raw garlic of the persillade can make delicate wines seem thin."
+ },
+ "pairingLogic": {
+  "classic": [
+   {
+    "style": "White Burgundy or other Chardonnay, lightly oaked or with some age",
+    "why": "Weight to meet the butter and cheese, and nutty, earthy notes from age that echo sunchoke and mushroom; recommended for mushroom risotto in published advice.",
+    "sources": [
+     "https://www.decanter.com/learn/risotto-wine-pairing-ask-decanter-411860/",
+     "https://www.winetraveler.com/?p=24274",
+     "https://www.matchingfoodandwine.com/blogs/pairings/tag/mushroom%20risotto",
+     "https://www.decanter.com/learn/food/food-and-wine-wisdom-464198/"
+    ]
+   },
+   {
+    "style": "Aged or textured whites with an earthy edge, such as Friuli's Verduzzo or Vitovska",
+    "why": "Body and savoury character without heavy oak; Decanter points to aged whites with earthy flavours, and to Friuli, for mushroom or earthy risotto.",
+    "sources": [
+     "https://www.decanter.com/learn/risotto-wine-pairing-ask-decanter-411860/",
+     "https://www.matchingfoodandwine.com/blogs/pairings/tag/mushroom%20risotto"
+    ]
+   },
+   {
+    "style": "Pinot Noir",
+    "why": "Low tannin and an earthy, savoury side that meets the mushrooms without fighting the umami; Decanter's food and wine column says mature red Burgundy can suit mushroom risotto.",
+    "sources": [
+     "https://www.winetraveler.com/?p=24274",
+     "https://www.wine.com/content/landing/pinot-noir-pairings-recipes",
+     "https://www.decanter.com/learn/food/food-and-wine-wisdom-464198/"
+    ]
+   },
+   {
+    "style": "Nebbiolo (Barolo, Barbaresco) or Barbera, when the mushrooms dominate",
+    "why": "Recommended for rich, earthy mushroom risotto; Barbera for its acidity. Tannic young Nebbiolo is a risk with a creamy, sweet version.",
+    "sources": [
+     "https://www.winetraveler.com/?p=24274",
+     "https://www.matchingfoodandwine.com/blogs/pairings/tag/mushroom%20risotto"
+    ]
+   },
+   {
+    "style": "Traditional method sparkling wine",
+    "why": "Acid and bubbles scrub the butter and cheese; recommended for mushroom risotto in one published pairing column, so thin evidence.",
+    "sources": [
+     "https://www.pressdemocrat.com/lifestyle/7797367-181/pairings-mushroom-risotto-shines-with"
+    ]
+   }
+  ],
+  "fails": [
+   {
+    "style": "Young, tannic reds (young Cabernet Sauvignon, young Nebbiolo)",
+    "why": "Umami from mushroom and cheese makes tannin read as bitter and harsh, and the sweetness of the sunchoke strips the fruit."
+   },
+   {
+    "style": "Heavily oaked, buttery whites",
+    "why": "Oak plus butter plus cheese becomes heavy and the sunchoke’s delicacy is lost."
+   },
+   {
+    "style": "Very light, neutral, bone dry whites",
+    "why": "The creamy body swamps them and the sunchoke’s sweetness makes them taste sour."
+   }
+  ],
+  "noAlcohol": "A dry sparkling cider style apple drink, or a nonalcoholic sparkling wine with good acid, gives bubbles to cut the cream and a light sweetness to meet the sunchoke (reasoning, not from the literature).",
+  "sweetnessRule": "Not a dessert. The sunchoke is gently sweet, so a wine with ripe fruit or a touch of age is safer than a lean, bone dry one."
+ },
+ "guestQuestions": [
+  {
+   "q": "What is a sunchoke?",
+   "a": "It is the root of a kind of sunflower that grows wild in North America. You may know it as a Jerusalem artichoke. It tastes sweet and nutty, a bit like an artichoke heart."
+  },
+  {
+   "q": "Is it from Jerusalem, and is it an artichoke?",
+   "a": "Neither, which is partly why it got a new name. The usual story, and it is only a theory, is that the Italian word for sunflower, girasole, was heard by English speakers as Jerusalem. The explorer Champlain wrote that the root tasted like artichoke."
+  },
+  {
+   "q": "Is there cream in it?",
+   "a": "A classic risotto has none. The creaminess comes from the rice itself, stirred with broth, then finished with butter and cheese. I will check with the kitchen exactly how ours is finished tonight."
+  },
+  {
+   "q": "What are king trumpet mushrooms?",
+   "a": "They are a cousin of the oyster mushroom with a thick, white stem and a small cap. Raw they taste of very little, but roasted they turn firm and meaty. In southern Italy they are the cardoncello, much used in Puglia."
+  },
+  {
+   "q": "What is persillade?",
+   "a": "It is French: parsley and garlic chopped together very fine. It goes on at the end, so it stays fresh and a little sharp. Parsley and garlic finish plenty of New Orleans dishes too."
+  },
+  {
+   "q": "Why is it on a Christmas Eve menu?",
+   "a": "Sunchokes are a winter vegetable, dug from autumn on, and growers say frost makes them sweeter. I know of no Christmas tradition behind the dish itself; it reads as a seasonal choice."
+  },
+  {
+   "q": "What wine would you pour with it?",
+   "a": "I like a white with some weight and some age, a white Burgundy or another gently oaked Chardonnay, to match the butter and the nutty sunchoke. If you prefer red, a Pinot Noir keeps tannin low against the mushrooms. A glass of dry sparkling wine also works well with the creaminess."
+  },
+  {
+   "q": "Is it heavy for a first course?",
+   "a": "It is rich, but it is an appetizer portion, and the persillade gives it a fresh, garlicky lift. If you are planning on the cassoulet or the Wellington after, I would mention that so we can think about the whole meal."
+  }
+ ],
+ "mixUps": [
+  {
+   "with": "Globe artichoke",
+   "tell": "A globe artichoke is the flower bud of a thistle; a sunchoke is a tuber dug from the ground. They share only a taste comparison."
+  },
+  {
+   "with": "Ginger root or crosnes",
+   "tell": "Sunchokes look like knobbly ginger but smell earthy and sweet, not hot; crosnes are tiny, ridged, white tubers of a different plant."
+  },
+  {
+   "with": "Pilaf or plain buttered rice",
+   "tell": "Pilaf is covered and left alone, grains separate; risotto is stirred with broth added gradually and comes out creamy."
+  },
+  {
+   "with": "Rice with cream sauce",
+   "tell": "A risotto is creamy from its own starch; a rice in cream sauce tastes of cream and grains that do not bind."
+  },
+  {
+   "with": "Gremolata",
+   "tell": "Gremolata carries lemon zest with the parsley and garlic, classically on osso buco; persillade is parsley and garlic without lemon."
+  },
+  {
+   "with": "Chimichurri, pistou and pesto",
+   "tell": "Chimichurri is a loose sauce built on oil and vinegar; pistou and pesto are basil based. Persillade is a dry chop."
+  },
+  {
+   "with": "Oyster mushroom or porcini",
+   "tell": "King trumpet has a fat, white, dense stem and small cap; oyster mushrooms are thin fan shaped caps; porcini have a sponge of pores, not gills."
+  }
+ ],
+ "tableside": {
+  "s10": "For a winter starter, I’d have the Sunchoke Risotto: creamy rice with sweet, nutty sunchoke, roasted king trumpet mushrooms, parsley and garlic.",
+  "s20": "If you’d like a first course with some comfort to it, I’d have the Sunchoke Risotto. Picture a knobby root from a kind of sunflower, sweet and nutty, in creamy Italian rice. With it come roasted king trumpet mushrooms and persillade, parsley and garlic chopped together.",
+  "s45": "Since you’re starting Christmas Eve with something hearty, I’d point you to the Sunchoke Risotto. A sunchoke is the knobby root of a sunflower that grows in North America, also called a Jerusalem artichoke, though it’s not an artichoke at all. Picture that root, sweet and nutty, in Italian rice stirred with broth until it turns creamy on its own. It comes with roasted king trumpet mushrooms, firm and meaty, and persillade, parsley and garlic chopped together. Sunchokes are dug from fall into winter, and growers say frost makes them sweeter, so December suits them."
+ },
+ "lineupAsks": [
+  "How is the sunchoke in the dish: diced in the rice, pureed and stirred in, crisped on top, or more than one?",
+  "Are the sunchokes peeled or skin on?",
+  "Which rice: Carnaroli, Arborio, Vialone Nano or another?",
+  "What broth: vegetable, chicken, mushroom or sunchoke?",
+  "How is it finished: butter and Parmesan, another cheese, cream, or something else?",
+  "How are the king trumpets cut (planks, coins, halves, scored) and roasted in the oven or seared?",
+  "Is the persillade raw, or with oil, lemon or breadcrumbs?",
+  "Is there any other garnish (truffle, oil, chips, herbs) not printed?",
+  "Is the texture loose and flowing or set firmer on the plate?",
+  "Is there wine in the base, and which one?"
+ ],
+ "sources": [
+  {
+   "title": "Brennan’s, Christmas Eve Menu",
+   "url": "https://www.brennansneworleans.com/menus/christmas-eve-menu/",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Jerusalem artichoke",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Smithsonian Magazine, Discovering Sunchokes",
+   "url": "https://www.smithsonianmag.com/arts-culture/discovering-sunchokes-69008701/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Ohio State University Weed Guide, Jerusalem Artichoke",
+   "url": "https://weedguide.cfaes.osu.edu/singlerecord.asp?id=1",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Encyclopedia.com, Artichoke, Jerusalem",
+   "url": "https://encyclopedia.com/plants-and-animals/plants/plants/jerusalem-artichoke",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "WorldAtlas, Are Jerusalem Artichokes Really From Jerusalem?",
+   "url": "https://www.worldatlas.com/articles/are-jerusalem-artichokes-really-from-jerusalem.html",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Brewer’s Dictionary of Phrase and Fable, Palestine Soup",
+   "url": "https://words.fromoldbooks.org/Brewer-DictionaryOfPhraseAndFable/p/palestine-soup.html",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Tablet, Jerusalem artichoke soup",
+   "url": "https://tabletmag.com/sections/food/articles/jerusalem-artichoke-soup-video",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Jewish Link, Hot winter soups for a cold winter",
+   "url": "https://jewishlink.news/hot-winter-soups-for-a-cold-winter/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Frieda’s, Sunchokes have a rich history",
+   "url": "https://www.friedas.com/sunchokes-have-a-rich-history/",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "MOFGA, Jerusalem Artichoke",
+   "url": "https://www.mofga.org/?p=21983",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Old Farmer’s Almanac, Jerusalem Artichokes",
+   "url": "https://www.almanac.com/plant/jerusalem-artichokes",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Harvest to Table, How to Harvest and Store Jerusalem Artichokes",
+   "url": "https://harvesttotable.com/harvest-store-jerusalem-artichokes/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Risotto",
+   "url": "https://en.wikipedia.org/wiki/Risotto",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Italy Magazine, History of risotto alla milanese",
+   "url": "https://italymagazine.com/news/history-risotto-alla-milanese",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Nibble, The History of Risotto",
+   "url": "https://blog.thenibble.com/?p=119560",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Veneranda Fabbrica del Duomo di Milano, The Legend of Risotto alla Milanese",
+   "url": "https://artsandculture.google.com/story/vAUxhRe9GVJFKA",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Pellegrino Artusi, La scienza in cucina e l’arte di mangiar bene (Project Gutenberg)",
+   "url": "https://gutenberg.org/ebooks/59047",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Camera di Commercio di Pavia, Buono a sapersi: riso",
+   "url": "https://www.pv.camcom.gov.it/files/ProdottiTipici/BUONO_A_SAPERSI_riso.pdf",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Dissapore, Il risotto: tutto quello che avete sempre voluto sapere",
+   "url": "https://www.dissapore.com/cucina/come-fare-il-risotto-ideale-impariamolo-una-volta-per-tutte-e-non-pensiamoci-piu",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Dissapore, Come tostare il riso per risotti",
+   "url": "https://www.dissapore.com/cucina/tostare-il-riso-per-risotto/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "NPR, Taking the Risk Out of Risotto",
+   "url": "https://www.npr.org/2008/09/24/94939511/taking-the-risk-out-of-risotto",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "SBS Food, Ricey secrets for the risotto lover",
+   "url": "https://www.sbs.com.au/food/article/ricey-secrets-for-the-risotto-lover/rqwticeno",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Roasting",
+   "url": "https://en.wikipedia.org/wiki/Roasting",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Maillard reaction",
+   "url": "https://en.wikipedia.org/wiki/Maillard_reaction",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Pleurotus eryngii",
+   "url": "https://en.wikipedia.org/wiki/Pleurotus_eryngii",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Foods (2022), study of Pleurotus eryngii (cardoncello), PMC9818939",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9818939",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Mycelia, How to grow Pleurotus eryngii (cardoncello)",
+   "url": "https://mycelia.be/blog/how-to-grow-pleurotus-eryngii-cardoncello/",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Korea Science, Pleurotus eryngii cultivation paper",
+   "url": "https://koreascience.or.kr/article/JAKO201610236161878.pdf",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Rivista di Agraria, Il cardoncello (2007)",
+   "url": "https://www.rivistadiagraria.org/articoli/anno-2007/il-cardoncello/?print=pdf",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Persillade",
+   "url": "https://en.wikipedia.org/wiki/Persillade",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "CooksInfo, Persillade",
+   "url": "https://www.cooksinfo.com/persillade",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Cookipedia, Persillade",
+   "url": "https://www.cookipedia.co.uk/recipes_wiki/Persillade",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Croq’Kilos, Quels sont les ingredients de la persillade",
+   "url": "https://www.croq-kilos.com/actus/quels-sont-les-ingredients-de-la-persillade",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wikipedia, Austin Leslie",
+   "url": "https://en.wikipedia.org/wiki/Austin_Leslie",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "NOMENU, Austin Leslie’s Fried Chicken",
+   "url": "https://nomenu.com/posts/austin-leslie-s-fried-chicken",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Decanter, Risotto and wine pairing: ask Decanter",
+   "url": "https://www.decanter.com/learn/risotto-wine-pairing-ask-decanter-411860/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wine Traveler, Wine to pair with mushroom risotto",
+   "url": "https://www.winetraveler.com/?p=24274",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Matching Food and Wine, mushroom risotto pairings",
+   "url": "https://www.matchingfoodandwine.com/blogs/pairings/tag/mushroom%20risotto",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Press Democrat, Mushroom risotto shines with sparkling wine",
+   "url": "https://www.pressdemocrat.com/lifestyle/7797367-181/pairings-mushroom-risotto-shines-with",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Wine.com, Pinot Noir pairing: porcini risotto",
+   "url": "https://www.wine.com/content/landing/pinot-noir-pairings-recipes",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Italy Heritage, Risotto alla milanese",
+   "url": "https://www.italyheritage.com/cuisine/food/risotto-milanese.htm",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "National Library of Israel, Judith Montefiore on How to Cook Like a Proper Jewish Lady",
+   "url": "https://blog.nli.org.il/en/judith-montefiore",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "The Jewish Manual (1846), Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/12327",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Eliza Acton, Modern Cookery (1845), Jerusalem Artichoke, or Palestine Soup (ckbk)",
+   "url": "https://app.ckbk.com/recipe/moco09596c01s001r028/jerusalem-artichoke-or-palestine-soup",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "University of Florida IFAS Extension, Jerusalem artichoke: a crop for the back forty",
+   "url": "https://nwdistrict.ifas.ufl.edu/phag/2021/11/19/jerusalem-artichoke-sunchoke-a-crop-for-the-back-forty",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Ohio State University Extension, Sunchoke fact sheet ANR-0167",
+   "url": "https://ohioline.osu.edu/factsheet/anr-0167",
+   "kind": "reference",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "US Plant Patent PP23210, Mushroom named PLE-3",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/PP23210",
+   "kind": "primary",
+   "read": "2026-11-29"
+  },
+  {
+   "title": "Decanter, Food and wine wisdom",
+   "url": "https://www.decanter.com/learn/food/food-and-wine-wisdom-464198/",
+   "kind": "secondary",
+   "read": "2026-11-29"
+  }
+ ],
+ "doubts": [
+  "No source found ties sunchoke risotto or sunchokes to Christmas or Christmas Eve; the dish is presented as seasonal, not traditional.",
+  "The dish as a pairing of sunchoke and risotto has no documented origin in the sources found.",
+  "Champlain’s date: the bulk of sources give 1605, others 1603 or 1607; the Wikipedia article gives no year.",
+  "The girasole origin of \"Jerusalem\" is a theory; other origins are offered, and none is proven.",
+  "The sunchoke trademark: 1966 (Tablet) against 1980 (the company’s own page).",
+  "Whether sunchoke shares the globe artichoke’s known effect of making wine taste sweet was not established; the plants are different and no source on sunchoke was found.",
+  "Wine advice specific to sunchoke is thin (one unsourced recommendation); the classic matches are taken from mushroom risotto literature.",
+  "Nothing about the house version (rice, broth, finish, how the sunchoke is used, how the mushrooms are cut) is printed; every such point is a lineup question.",
+  "The 1809 Cuoco moderno is named by Italy Heritage and one other summary; the book itself was not read. One wiki style source credits Antonio Nebbia's 1779 cookbook with the technique, unconfirmed.",
+  "A University of Iowa transcription labelled as an English cookbook of 1799 carries a \"Soup a la Palestine\" of Jerusalem artichokes; it could not be opened, so Acton's 1845 recipe stands as the earliest confirmed here.",
+  "The Acton 1845 recipe was confirmed through a ckbk listing and a search summary; the ckbk page refused the fetch.",
+  "Frost sweetening of sunchokes is reported by extension services and growers; storage studies disagree on inulin loss, and none measured taste.",
+  "King trumpet cultivation: Japan about 1993 rests on one US plant patent; Korea 1995 on Wikipedia; European trials, possibly as early as the 1920s in France, are unconfirmed.",
+  "The sparkling wine match rests on one newspaper column; the Smithsonian, Decanter and Pinot Noir pages could not be read in full, so the pairing citations are confirmed by search summaries."
+ ],
+ "checked": {
+  "by": "refuter",
+  "on": "2026-11-29",
+  "searches": 9,
+  "confirmed": 30,
+  "amended": [
+   {
+    "where": "history[0]",
+    "was": "Risotto belongs to Lombardy and the rice growing Po Valley; the first cookbook recipe identifiable as risotto dates from 1809, rice sauteed in butter with sausage, bone marrow, onion and saffron broth. The 1809 book is not named in the sources found.",
+    "is": "Risotto is believed to have begun in Lombardy, in the rice growing Po Valley. The first recipe identifiable as risotto dates from 1809: \"yellow rice in a pan\" in the anonymous Cuoco moderno printed in Milan, rice fried in butter with cervellata sausage, marrow and onion, with saffron broth added gradually.",
+    "why": "The 1809 book can be named: Italy Heritage gives the anonymous Cuoco moderno, Milan 1809; Wikipedia confirms the date. Lombardy is a belief in the source, not a record.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Risotto",
+     "https://www.italyheritage.com/cuisine/food/risotto-milanese.htm"
+    ]
+   },
+   {
+    "where": "history[5]",
+    "was": "Samuel de Champlain saw the people of Nauset Harbor on Cape Cod growing a root that tasted like artichoke, and sent the plant to France. Sources date the visit to 1605, with some giving 1603 or 1607.",
+    "is": "Samuel de Champlain saw the people of Nauset Harbor on Cape Cod growing a root that tasted like artichoke, and sent the first samples of the plant to France. Wikipedia gives no year; other sources date the visit to 1605, with some giving 1603 or 1607.",
+    "why": "Wikipedia says he sent the first samples to France but gives no year; the year rests on the other sources and varies.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+     "https://weedguide.cfaes.osu.edu/singlerecord.asp?id=1"
+    ]
+   },
+   {
+    "where": "history[8]",
+    "was": "An early printed recipe for the tuber in English appears as \"Palestine Soup\" in The Jewish Manual, attributed to Lady Judith Montefiore.",
+    "is": "\"Palestine soup\", a soup of the tubers, was printed by 1845, as \"Jerusalem Artichoke, or Palestine Soup\" in Eliza Acton's Modern Cookery, and again in The Jewish Manual of 1846. That book was published as \"edited by a Lady\"; it is attributed to Lady Judith Montefiore, but the attribution is unproven. Tablet calls the 1846 recipe the first, and the Acton recipe contradicts that.",
+    "why": "Acton's 1845 Modern Cookery already carries the soup, so 1846 is not first; the National Library of Israel says the Montefiore attribution has no documentary proof and the title page reads only \"edited by a Lady\".",
+    "sources": [
+     "https://app.ckbk.com/recipe/moco09596c01s001r028/jerusalem-artichoke-or-palestine-soup",
+     "https://blog.nli.org.il/en/judith-montefiore",
+     "https://www.gutenberg.org/ebooks/12327"
+    ]
+   },
+   {
+    "where": "history[10]",
+    "was": "Christmas: no source found ties sunchoke risotto, or sunchokes, to Christmas or Christmas Eve. What is true is seasonal: the tubers are dug from late autumn into winter, and cold turns some of their inulin to sugar, so they are sweeter in December.",
+    "is": "Christmas: no source found ties sunchoke risotto, or sunchokes, to Christmas or Christmas Eve. What is true is seasonal: the tubers are dug from mid autumn, after the first frost, into winter, and growers and extension services report that tubers left in the ground past the first frost taste sweeter. Ohio State notes that inulin falls after repeated frost and in cold storage as it breaks down; no taste study was found.",
+    "why": "\"Sweeter in December\" was stated as a fixed rule. Extension sources (Florida, Ohio State) support frost sweetening and inulin loss in cold, but studies of stored tubers disagree and none measured taste.",
+    "sources": [
+     "https://nwdistrict.ifas.ufl.edu/phag/2021/11/19/jerusalem-artichoke-sunchoke-a-crop-for-the-back-forty",
+     "https://ohioline.osu.edu/factsheet/anr-0167"
+    ]
+   },
+   {
+    "where": "components[Sunchoke].background",
+    "was": "Samuel de Champlain met the plant on Cape Cod, where the people of Nauset Harbor grew it, and the sources date his visit to 1605 with some variation. It reached France soon after; the name toupinambeaux is recorded by 1618, and by 1629 John Parkinson called it common in London. The usual story for \"Jerusalem\" is a garbling of Italian girasole, sunflower. The tuber stores its carbohydrate as inulin, 8 to 13 per cent, and cold converts some of it to fructose, which is why frosted tubers taste sweeter. \"Sunchoke\" was a 1960s marketing name from the produce company of Frieda Caplan; the trademark date is given as 1966 or 1980.",
+    "is": "Samuel de Champlain met the plant on Cape Cod, where the people of Nauset Harbor grew it, and the sources date his visit to 1605 with some variation. It reached France soon after; the name toupinambeaux is recorded by 1618, and by 1629 John Parkinson called it common and cheap in London. The usual explanation for \"Jerusalem\" is a garbling of Italian girasole, sunflower, and it remains a theory. The tuber stores its carbohydrate as inulin, 8 to 13 per cent, which breaks down towards fructose in storage; growers report that tubers left in the ground past the first frost taste sweeter. \"Sunchoke\" was a 1960s marketing name from the produce company of Frieda Caplan; the trademark date is given as 1966 (Tablet) or 1980 (the company).",
+    "why": "\"Cold converts inulin to fructose\" stated as mechanism; Wikipedia ties the conversion to storage, and the sweetening after frost is reported by growers and extension services, not measured. Sources for the two trademark dates now named.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jerusalem_artichoke",
+     "https://nwdistrict.ifas.ufl.edu/phag/2021/11/19/jerusalem-artichoke-sunchoke-a-crop-for-the-back-forty",
+     "https://ohioline.osu.edu/factsheet/anr-0167"
+    ]
+   },
+   {
+    "where": "components[Roasted].background",
+    "was": "Roasting first meant cooking meat or a bird on a spit or in front of an open fire; oven cooking by dry heat was called baking. Le Viandier, around 1300, already carries 29 roast recipes. As cheaper iron stoves spread by the 1860s and the open hearth faded, the oven took the old word, and baking came to be called roasting. The flavour it gives comes from browning: caramelisation of sugars and the Maillard reaction between sugars and proteins at the surface, which needs dry heat well above boiling, which is why a crowded, steaming pan does not roast.",
+    "is": "Roasting first meant cooking meat or a bird on a spit or in front of an open fire; until the late nineteenth century, cooking by dry heat in an oven was called baking. Le Viandier, around 1300, already carries 29 roast recipes. Low priced stoves came within reach of working families by the 1860s, and soon after, oven baking came to be called roasting. The flavour comes from browning: caramelisation of sugars and the Maillard reaction between sugars and proteins at the surface, which needs dry heat well above boiling, which is why a crowded, steaming pan does not roast.",
+    "why": "Wikipedia says low priced stoves, not iron stoves, and dates the change of word to the late nineteenth century, after the 1860s, not with them.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Roasting"
+    ]
+   },
+   {
+    "where": "components[King trumpet].background",
+    "was": "Pleurotus eryngii grows wild around the Mediterranean and into Central Europe, western Asia and India, living with the roots of eryngo plants, Eryngium, which gives it its species name. In southern Italy it is the cardoncello, gathered wild in Puglia and Basilicata, where grazing and land change have made it scarcer. Its names include king oyster, French horn and eryngi. Cultivation is recorded from the 1950s in Europe, bottle cultivation began in Japan around 1993, and the sources date its rise in Korea to the mid 1990s or later, so the start dates are uncertain.",
+    "is": "Pleurotus eryngii grows wild from the Atlantic through the Mediterranean and into Central Europe, western Asia and India, living with the roots of eryngo plants, Eryngium, which gives it its species name. In southern Italy it is the cardoncello, much used in the cooking of Puglia and grown commercially in Basilicata. Its names include king oyster, French horn and eryngi. Bottle cultivation began in Japan around 1993, and Korea's crop dates from 1995; earlier European growing trials are reported, but their dates are not settled.",
+    "why": "The PMC paper cited says nothing of cultivation history; the 1950s Europe date found no support. Japan about 1993 rests on a US plant patent, Korea 1995 on Wikipedia. Range now as Wikipedia gives it.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pleurotus_eryngii",
+     "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/PP23210",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9818939"
+    ]
+   },
+   {
+    "where": "components[Persillade].background",
+    "was": "The name comes from persil, French for parsley. Persillade is a staple of French home and bistro cooking, as in pommes persillade, cubed potatoes fried and tossed with it at the end, and cooks add breadcrumbs to make a crust for lamb or veal. With lemon zest it becomes, near enough, the Italian gremolata. It travelled into the Creole and Cajun cooking of Louisiana; the New Orleans chef Austin Leslie (1934 to 2005) of Chez Helene made his name with fried chicken topped with garlicky persillade and dill pickle.",
+    "is": "The name comes from persil, French for parsley. Persillade is a staple of French home and bistro cooking, as in pommes persillade, cubed potatoes fried and tossed with it at the end, and cooks add breadcrumbs to make a crust for lamb or veal. With lemon zest it becomes, near enough, the Italian gremolata. Parsley and garlic finish many dishes in Louisiana too: the New Orleans chef Austin Leslie (1934 to 2005) of Chez Helene was known for fried chicken garnished with chopped dill pickle, garlic and parsley, and Wikipedia says he later served it with persillade at Jacques-Imo's.",
+    "why": "Wikipedia and the NOMENU recipe give the Chez Helene garnish as pickle, garlic and parsley; persillade by name is tied to his later work at Jacques-Imo's. \"Travelled into Creole and Cajun cooking\" had no source.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Austin_Leslie",
+     "https://nomenu.com/posts/austin-leslie-s-fried-chicken"
+    ]
+   },
+   {
+    "where": "components[Persillade].what",
+    "was": "A French mix of parsley chopped together with garlic, usually in about equal parts. It is a seasoning and a garnish, sometimes loosened with olive oil.",
+    "is": "A French mix of parsley chopped together with garlic, in proportions that vary by cook. It is a seasoning and a garnish, sometimes loosened with olive oil.",
+    "why": "\"Usually about equal parts\" is a fixed rule no source in the file states; recipes vary.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Persillade",
+     "https://www.cooksinfo.com/persillade"
+    ]
+   },
+   {
+    "where": "terms[Persillade].kitchen",
+    "was": "Equal parts, knife chopped, made close to service.",
+    "is": "Knife chopped, made close to service; ratio by the house.",
+    "why": "Equal parts is not a fixed rule.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Persillade"
+    ]
+   },
+   {
+    "where": "pairingLogic.classic[1]",
+    "was": "Aged or textured whites with an earthy edge (Friuli whites, Roero Arneis, Pinot Bianco)",
+    "is": "Aged or textured whites with an earthy edge, such as Friuli's Verduzzo or Vitovska",
+    "why": "Decanter names Verduzzo and Vitovska from Friuli; Roero Arneis and Pinot Bianco were not found in the cited pages.",
+    "sources": [
+     "https://www.decanter.com/learn/risotto-wine-pairing-ask-decanter-411860/"
+    ]
+   },
+   {
+    "where": "guestQuestions[Jerusalem]",
+    "was": "Neither, which is why it got a new name. The usual story is that the Italian word for sunflower, girasole, was heard by English speakers as Jerusalem. The artichoke part goes back to Champlain, who said it tasted like one.",
+    "is": "Neither, which is partly why it got a new name. The usual story, and it is only a theory, is that the Italian word for sunflower, girasole, was heard by English speakers as Jerusalem. The explorer Champlain wrote that the root tasted like artichoke.",
+    "why": "The girasole story is a theory and must be said as one; Champlain compared the taste, he did not give the name.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jerusalem_artichoke"
+    ]
+   },
+   {
+    "where": "guestQuestions[persillade]",
+    "was": "It is French: parsley and garlic chopped together very fine. It goes on at the end, so it stays fresh and a little sharp. It is a New Orleans habit too, from the Creole kitchen.",
+    "is": "It is French: parsley and garlic chopped together very fine. It goes on at the end, so it stays fresh and a little sharp. Parsley and garlic finish plenty of New Orleans dishes too.",
+    "why": "\"A New Orleans habit from the Creole kitchen\" had no source.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Austin_Leslie"
+    ]
+   },
+   {
+    "where": "guestQuestions[Christmas]",
+    "was": "Sunchokes are a winter vegetable, dug from late autumn on. The cold actually turns some of their starch to sugar, so they are sweeter now than in summer. I know of no Christmas tradition behind the dish itself, it is a seasonal choice.",
+    "is": "Sunchokes are a winter vegetable, dug from autumn on, and growers say frost makes them sweeter. I know of no Christmas tradition behind the dish itself; it reads as a seasonal choice.",
+    "why": "\"The cold turns some of their starch to sugar\": the carbohydrate is inulin, not starch, and frost sweetening is growers' report, not measured.",
+    "sources": [
+     "https://nwdistrict.ifas.ufl.edu/phag/2021/11/19/jerusalem-artichoke-sunchoke-a-crop-for-the-back-forty",
+     "https://ohioline.osu.edu/factsheet/anr-0167"
+    ]
+   },
+   {
+    "where": "tableside.s10",
+    "was": "For a cold night, the Sunchoke Risotto: creamy rice with the sweet, nutty root of a sunflower, roasted mushrooms and fresh garlic and parsley.",
+    "is": "For a winter starter, the Sunchoke Risotto: creamy rice with the sweet, nutty root of a sunflower, roasted mushrooms and parsley and garlic.",
+    "why": "\"A cold night\" presumes New Orleans weather; \"fresh\" parsley and garlic describes the house prep, which is not printed.",
+    "sources": []
+   },
+   {
+    "where": "tableside.s20",
+    "was": "Since you are starting Christmas Eve with something warm, try the Sunchoke Risotto. The sunchoke is the knobby root of a kind of sunflower. The rice is rich and creamy, with meaty roasted king trumpet mushrooms, and fresh parsley and garlic on top.",
+    "is": "Since you are starting Christmas Eve with something warm, try the Sunchoke Risotto. The sunchoke is the knobbly root of a kind of sunflower. The risotto comes with roasted king trumpet mushrooms and persillade, parsley and garlic, on top.",
+    "why": "\"Rich and creamy\" and \"fresh\" describe the house finish, which is not printed; American knobby to British knobbly; persillade named as printed.",
+    "sources": []
+   },
+   {
+    "where": "tableside.s45",
+    "was": "Since you are starting Christmas Eve with something warm, I would point you to the Sunchoke Risotto. A sunchoke is the knobby root of a kind of sunflower that grows in North America. You may know it as a Jerusalem artichoke, though it is not an artichoke at all. Risotto is Italian rice stirred with broth until it turns creamy on its own. So the plate is rich and soft, with roasted king trumpet mushrooms for a firm, meaty bite. You taste sweet, nutty sunchoke, savory mushroom and fresh parsley and garlic. Sunchokes are dug in winter, and the cold makes them sweeter, so December suits them.",
+    "is": "Since you are starting Christmas Eve with something warm, I would point you to the Sunchoke Risotto. A sunchoke is the knobbly root of a kind of sunflower that grows in North America. You may know it as a Jerusalem artichoke, though it is not an artichoke at all. Risotto is Italian rice stirred with broth until it turns creamy on its own. On top go roasted king trumpet mushrooms, which have a firm, meaty bite, and persillade, parsley and garlic chopped together. Sunchokes are dug from autumn into winter, and growers say frost makes them sweeter, so December suits them.",
+    "why": "Dropped \"rich and soft\" and the taste list as claims about the kitchen; \"dug in winter, the cold makes them sweeter\" was stated as fixed, now attributed to growers; British spelling.",
+    "sources": [
+     "https://nwdistrict.ifas.ufl.edu/phag/2021/11/19/jerusalem-artichoke-sunchoke-a-crop-for-the-back-forty",
+     "https://ohioline.osu.edu/factsheet/anr-0167"
+    ]
+   }
+  ],
+  "struck": [
+   {
+    "where": "components[King trumpet].background",
+    "claim": "Cultivation is recorded from the 1950s in Europe; wild cardoncello in Puglia and Basilicata is scarcer because of grazing and land change.",
+    "why": "The PMC paper cited for these says neither; the scarcity rests on one regional article alone; search found no 1950s European start."
+   },
+   {
+    "where": "components[Persillade].background",
+    "claim": "Persillade travelled into the Creole and Cajun cooking of Louisiana.",
+    "why": "No source cited supports the route; only the Leslie dish is documented."
+   },
+   {
+    "where": "pairingLogic.classic[5]",
+    "claim": "Dry Sauvignon Blanc or Vermentino with Jerusalem artichoke.",
+    "why": "A single unsourced suggestion on a fashion site; fails the two source rule."
+   }
+  ],
+  "doubts": [
+   "No source found ties sunchoke risotto or sunchokes to Christmas or Christmas Eve; the dish is presented as seasonal, not traditional.",
+   "The dish as a pairing of sunchoke and risotto has no documented origin in the sources found.",
+   "Champlain’s date: the bulk of sources give 1605, others 1603 or 1607; the Wikipedia article gives no year.",
+   "The girasole origin of \"Jerusalem\" is a theory; other origins are offered, and none is proven.",
+   "The sunchoke trademark: 1966 (Tablet) against 1980 (the company’s own page).",
+   "Whether sunchoke shares the globe artichoke’s known effect of making wine taste sweet was not established; the plants are different and no source on sunchoke was found.",
+   "Wine advice specific to sunchoke is thin (one unsourced recommendation); the classic matches are taken from mushroom risotto literature.",
+   "Nothing about the house version (rice, broth, finish, how the sunchoke is used, how the mushrooms are cut) is printed; every such point is a lineup question.",
+   "The 1809 Cuoco moderno is named by Italy Heritage and one other summary; the book itself was not read. One wiki style source credits Antonio Nebbia's 1779 cookbook with the technique, unconfirmed.",
+   "A University of Iowa transcription labelled as an English cookbook of 1799 carries a \"Soup a la Palestine\" of Jerusalem artichokes; it could not be opened, so Acton's 1845 recipe stands as the earliest confirmed here.",
+   "The Acton 1845 recipe was confirmed through a ckbk listing and a search summary; the ckbk page refused the fetch.",
+   "Frost sweetening of sunchokes is reported by extension services and growers; storage studies disagree on inulin loss, and none measured taste.",
+   "King trumpet cultivation: Japan about 1993 rests on one US plant patent; Korea 1995 on Wikipedia; European trials, possibly as early as the 1920s in France, are unconfirmed.",
+   "The sparkling wine match rests on one newspaper column; the Smithsonian, Decanter and Pinot Noir pages could not be read in full, so the pairing citations are confirmed by search summaries."
+  ]
+ }
+}

@@ -372,6 +372,192 @@
    },
    "reason": "DRAFT for the fact checker. A guest who asks for the salad may mean either; one is served on one night, the other every day.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fourth line); the Creole Caesar card"
+  },
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Sunchoke Risotto",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Roasted King Trumpet Mushrooms, Persillade",
+    "parts": {
+     "main": "risotto with sunchoke, the sweet, nutty tuber of a North American sunflower",
+     "technique": "risotto, rice stirred with broth until its own starch turns it creamy; learn at lineup how the sunchoke goes in and how it is finished",
+     "sauce": "persillade, parsley and garlic chopped together",
+     "sides": "roasted king trumpet mushrooms",
+     "taste": "creamy rice with sweet, nutty sunchoke, meaty roasted mushrooms and a sharp bite of parsley and garlic"
+    },
+    "lines": {
+     "s10": "For a winter starter, I’d have the Sunchoke Risotto: creamy rice with sweet, nutty sunchoke, roasted king trumpet mushrooms, parsley and garlic.",
+     "s20": "If you’d like a first course with some comfort to it, I’d have the Sunchoke Risotto. Picture a knobby root from a kind of sunflower, sweet and nutty, in creamy Italian rice. With it come roasted king trumpet mushrooms and persillade, parsley and garlic chopped together.",
+     "s45": "Since you’re starting Christmas Eve with something hearty, I’d point you to the Sunchoke Risotto. A sunchoke is the knobby root of a sunflower that grows in North America, also called a Jerusalem artichoke, though it’s not an artichoke at all. Picture that root, sweet and nutty, in Italian rice stirred with broth until it turns creamy on its own. It comes with roasted king trumpet mushrooms, firm and meaty, and persillade, parsley and garlic chopped together. Sunchokes are dug from fall into winter, and growers say frost makes them sweeter, so December suits them."
+    },
+    "say": "Sunchoke Risotto: SUN-choke rih-ZOT-oh. Persillade: pair-see-YAHD.",
+    "guest": "A hearty first course for Christmas Eve: Italian rice stirred creamy, with the sweet, nutty root of a North American sunflower, meaty roasted mushrooms and a sharp chop of parsley and garlic.",
+    "why": "The hearty winter first course among the Christmas Eve appetizers: a risotto of sunchoke, the sunflower root. Offer it to a guest who wants comfort before the main course.",
+    "origin": "Risotto is a northern Italian dish, believed to have begun in Lombardy; the first recipe recognizable as one was printed in Milan in 1809. The sunchoke, Helianthus tuberosus, is a North American sunflower whose tuber Samuel de Champlain saw grown on Cape Cod; sunchoke was a 1960s market name for what English speakers long called the Jerusalem artichoke. This plate pairs it with roasted king trumpet mushrooms and persillade, the French chop of parsley and garlic.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists the sunchoke risotto, roasted king trumpet mushrooms and persillade for this one; the broth, the finish and what else is in it are the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "The Sunchoke Risotto is a winter first course on the Christmas Eve Menu. A sunchoke, also called a Jerusalem artichoke, is the knobby tuber of Helianthus tuberosus, a sunflower native to North America; it is neither from Jerusalem nor an artichoke. Samuel de Champlain saw it grown on Cape Cod and wrote that it tasted like artichoke, and the usual story, only a theory, is that English speakers heard the Italian girasole, sunflower, as Jerusalem. Cooked, it turns soft, sweet and nutty.\n\nRisotto is northern Italian rice, toasted in fat and cooked with hot broth added a ladle at a time while stirring, so its own starch makes it creamy without cream. King trumpet mushrooms, Pleurotus eryngii, have a thick white stem that roasts firm and meaty. Persillade, pair-see-YAHD, is parsley and garlic chopped together.\n\nThe page prints no method: learn at lineup how the sunchoke goes in, which broth is used, how it is finished and how the mushrooms are cut."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who wants something hearty to start Christmas Eve, or who loves mushrooms and wants more than a salad. Give the picture first: a knobby sunflower root, sweet and nutty, in creamy Italian rice. Say: “For something hearty tonight, I’d have the Sunchoke Risotto, with roasted king trumpet mushrooms and a chop of parsley and garlic.” Then offer the Gainey Chardonnay by the glass: creamy but fresh, it meets the richness of the rice and the sweetness of the sunchoke."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What is a sunchoke?\n\nAnswer: The root of a kind of sunflower that grows wild in North America, also sold as Jerusalem artichoke. Cooked, it tastes sweet and nutty, a little like an artichoke heart.\n\nAsked: Is there cream in it?\n\nAnswer: A classic risotto has none: the creaminess comes from the rice’s own starch, stirred with broth, then butter and cheese. How ours is finished is a question for lineup.\n\nAsked: What are king trumpet mushrooms?\n\nAnswer: A cousin of the oyster mushroom with a thick white stem and a small cap. Roasted, they turn firm and meaty; in southern Italy they are the cardoncello."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints the sunchoke, the roasted king trumpet mushrooms and the persillade and no method, so do not say how the sunchoke goes into the rice, which broth is used or how it is finished until the kitchen tells you. A guest who asks whether it is vegetarian needs the kitchen’s answer on the broth before you give one. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about the sunchoke, risotto, king trumpets and persillade rests on the research file named in the source; the broth, the finish and how the sunchoke goes in are asked of the kitchen. No source ties the dish to Christmas, so its case for the night is the season: sunchokes dug through winter, sweeter after frost as growers report.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fifth line); research/menu-2026-11-29-sunchoke-risotto.json"
+  },
+  {
+   "target": "dish:Sunchoke Risotto",
+   "field": "pairing",
+   "value": {
+    "wine": "Gainey Estate Vineyards Chardonnay 2023",
+    "why": "A creamy texture to meet the starch of a risotto, with fresh acidity and ripe fruit so the sweetness of the sunchoke does not make it taste sour.",
+    "sayIt": "With the risotto I’d pour the Gainey Chardonnay from Santa Barbara County: creamy but fresh, with the weight for rice and mushrooms.",
+    "whyThisWine": "A classic risotto’s starch, butter and cheese coat the palate, so a thin wine disappears, and the sweetness of the sunchoke makes a lean, bone dry white taste sour. Published advice names Chardonnay for mushroom risotto: the Gainey is a cool climate Chardonnay from the Sta. Rita Hills, creamy but fresh, with weight to meet the rice and ripe fruit for the sunchoke.",
+    "palate": "The rice coats the palate and the roasted mushrooms bring savory depth. The Chardonnay’s creamy texture matches the risotto, its ripe fruit sits beside the sweet, nutty sunchoke, and its fresh acidity lifts the richness and stands up to the raw garlic of the persillade, so each bite tastes clean again.",
+    "principles": [
+     "weight",
+     "fat",
+     "bridge"
+    ],
+    "second": "Damien Martin Bourgogne Pinot Noir 2023",
+    "secondWhy": "For a guest who wants red: a light Bourgogne Pinot Noir, low in tannin, whose earthy side meets the mushrooms without turning bitter against them.",
+    "stepUp": "Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+    "serve": "Pour as the risotto fires, so it is on the table when the plate lands.",
+    "avoid": "Avoid young, tannic reds such as young Cabernet Sauvignon: the savory depth of mushroom and cheese makes tannin taste harsh. Avoid heavily oaked, buttery whites too, which pile weight on the rice and lose the sunchoke.",
+    "zeroProof": "Oh! What It Seemed to Be",
+    "zeroProofWhy": "its lemon brings the acid a crisp wine would, and its fig and cinnamon meet the sweet, nutty sunchoke."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. A creamy but fresh Chardonnay for the rice and the sunchoke, a light Pinot Noir second and an aged white Burgundy by Coravin as the step up, as the research’s classic styles for mushroom risotto name them.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Gainey Estate Vineyards Chardonnay 2023, $17 glass; Damien Martin Bourgogne Pinot Noir 2023, $18.00; Louis Jadot Les Pucelles 2008 by Coravin, $50; Oh! What It Seemed to Be, $16.00); research/menu-2026-11-29-sunchoke-risotto.json (pairingLogic)"
+  },
+  {
+   "target": "dish:Sunchoke Risotto",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Jean-Philippe Fichet Bourgogne Blanc 2023",
+     "why": "White Burgundy from a Meursault grower: Chardonnay with the weight for a risotto, and lemon and hazelnut that echo the nutty sunchoke.",
+     "sayIt": "For the table, I’d open the Fichet Bourgogne Blanc: creamy, bright white Burgundy, lemon and hazelnut, lovely with the sunchoke."
+    },
+    "classic": {
+     "wine": "Bitouzet-Prieur ‘Les Corbins’ Meursault 2020",
+     "why": "Village Meursault with some age: white Burgundy with nutty, earthy notes from age is the published match for mushroom risotto, creamy and round.",
+     "sayIt": "I’d love the Bitouzet-Prieur Meursault here: creamy white Burgundy with a little age, nutty and earthy like the mushrooms."
+    },
+    "splurge": {
+     "wine": "Domaine Leflaive Puligny-Montrachet 2016",
+     "why": "White Burgundy from Puligny with ten years behind it: silky and citrus bright, with weight for the rice and the earthy depth age brings.",
+     "sayIt": "To celebrate, I’d pour the Leflaive Puligny-Montrachet 2016: silky white Burgundy with some age, beautiful with the mushrooms and the rice."
+    },
+    "half": {
+     "wine": "Louis Jadot Meursault 2022 (375 ml)",
+     "why": "A half bottle of village Meursault: rich, round white Burgundy, hazelnut and toast, for the nutty sunchoke and the richness of the rice.",
+     "sayIt": "For two of you, I’d open a half bottle of Jadot Meursault: round white Burgundy with hazelnut, just right with the sunchoke."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the same reasons as the glass: white Burgundy, with some age where the list has it, for a mushroom risotto.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Fichet Bourgogne Blanc 2023, $95; Bitouzet-Prieur Les Corbins Meursault 2020, $210; Leflaive Puligny-Montrachet 2016, $340; Jadot Meursault 2022 375 ml, $115)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How is the Sunchoke Risotto made on Christmas Eve: is the sunchoke diced in the rice, puréed and stirred in, crisped on top or more than one, which rice and which broth (vegetable, chicken, mushroom or sunchoke), how is it finished (butter and Parmesan, another cheese or cream), how are the king trumpets cut and roasted, and is the persillade raw or loosened with oil? The page prints only Roasted King Trumpet Mushrooms, Persillade.",
+    "askWhom": "chef",
+    "items": [
+     "Sunchoke Risotto"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "DRAFT for the fact checker. The page prints the line and no method, portion or source; the technique part says so, and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fifth line); research/menu-2026-11-29-sunchoke-risotto.json (lineupAsks)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Sunchoke Risotto (the Gainey Chardonnay by the glass, the Damien Martin Pinot Noir second, the Jadot Les Pucelles by Coravin as the step up and Oh! What It Seemed to Be without alcohol) and the bottles (Fichet Bourgogne Blanc, Bitouzet-Prieur Les Corbins Meursault, Leflaive Puligny-Montrachet 2016, the Jadot Meursault half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Sunchoke Risotto"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "DRAFT for the fact checker. The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Sunchoke",
+    "say": "SUN-choke",
+    "toGuest": "A sunchoke is the root of a kind of sunflower that grows wild in North America, also called a Jerusalem artichoke. It tastes sweet and nutty, and it’s in our Christmas Eve risotto.",
+    "items": [
+     "Sunchoke Risotto"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve Menu prints the word and no term said what it is.",
+   "source": "research/menu-2026-11-29-sunchoke-risotto.json (terms, components)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "King trumpet mushroom",
+    "say": "king TRUM-pet",
+    "toGuest": "A king trumpet is a mushroom with a thick white stalk and a small cap, a cousin of the oyster mushroom. Roasted, as on our Christmas Eve risotto, it has a firm, almost meaty bite.",
+    "items": [
+     "Sunchoke Risotto"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The mushroom the menu prints on the risotto; no term said what it is.",
+   "source": "research/menu-2026-11-29-sunchoke-risotto.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who does not eat meat asks about the risotto",
+    "guest": "I don’t eat meat. Can I have the risotto?",
+    "you": "The menu lists sunchoke, roasted king trumpet mushrooms and persillade, but not the broth the rice is cooked in. Let me ask the kitchen before I promise anything.",
+    "principle": "Say what the page prints, and take a diet question to the kitchen before you answer it.",
+    "items": [
+     "Sunchoke Risotto"
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The question the dish will draw on the night: the page prints no broth, and only the kitchen can say what is in it.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fifth line); research/menu-2026-11-29-sunchoke-risotto.json (guestQuestions)"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Sunchoke Risotto",
+    "b": "Maggie’s Mushrooms",
+    "difference": "Both are mushroom dishes. The Sunchoke Risotto is a Christmas Eve appetizer: risotto with sunchoke, roasted king trumpet mushrooms and persillade. Maggie’s Mushrooms is a side on the dinner menu, and the page prints only its name.",
+    "ask": "Do you mean the mushroom risotto on the Christmas Eve menu, or Maggie’s Mushrooms, the side from our dinner menu?"
+   },
+   "reason": "DRAFT for the fact checker. A guest who asks for the mushroom dish may mean either; one is served on one night, the other as a side at dinner.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (APPETIZERS, fifth line); the Maggie’s Mushrooms card"
   }
  ]
 }

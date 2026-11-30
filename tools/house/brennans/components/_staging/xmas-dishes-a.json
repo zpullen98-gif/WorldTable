@@ -145,6 +145,61 @@
    "sources": [
     "research/menu-2026-11-29-endive-waldorf-salad.json (history, components, terms)"
    ]
+  },
+  {
+   "key": "sunchoke-jerusalem-artichoke",
+   "kind": "ingredient",
+   "name": "Sunchoke, the Jerusalem artichoke",
+   "say": "SUN-choke",
+   "explain": "The sunchoke is the knobby tuber of Helianthus tuberosus, a perennial sunflower native to North America; it is neither from Jerusalem nor an artichoke. Raw it is crisp and sweet; cooked it turns soft, sweet and nutty.\n\nSamuel de Champlain met the plant on Cape Cod, where the people of Nauset Harbor grew it, and sent the first samples to France; the visit is usually dated 1605. The French name toupinambeaux is recorded by 1618, and by 1629 John Parkinson called it common and cheap in London. Jerusalem is usually explained as a garbling of the Italian girasole, sunflower, and that remains a theory. Sunchoke was a 1960s market name from the produce company of Frieda Caplan.\n\nThe tubers are dug from mid fall into winter, and growers report that tubers left in the ground past the first frost taste sweeter.",
+   "card": {
+    "front": "Is a sunchoke from Jerusalem, and is it an artichoke?",
+    "back": "Neither: it is the tuber of a North American sunflower; Jerusalem is usually explained as a garbling of the Italian girasole, sunflower, and that is a theory."
+   },
+   "items": [
+    "Sunchoke Risotto"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-sunchoke-risotto.json (history, components, terms)",
+    "pages/brennansneworleans-christmas-eve-menu-2026-11-29.txt"
+   ]
+  },
+  {
+   "key": "risotto-stirred-rice",
+   "kind": "technique",
+   "name": "Risotto, rice that makes its own cream",
+   "say": "rih-ZOT-oh",
+   "explain": "Risotto is a northern Italian way with short grain rice: the grains are toasted in fat, the tostatura, then cooked by adding hot broth a ladle at a time while stirring. The stirring rubs starch from the grains, so the rice turns creamy with no cream. Off the heat, cold butter and grated cheese are beaten in, the mantecatura, and a finished risotto should flow on the plate, all’onda, like a little wave.\n\nRisotto is believed to have begun in Lombardy, in the rice growing Po Valley. The first recipe identifiable as risotto was printed in Milan in 1809, and the name risotto alla milanese in 1829. Carnaroli, Vialone Nano and Arborio, the rices used now, were bred in the twentieth century.\n\nWhich rice, which broth and how the Sunchoke Risotto is finished are for lineup.",
+   "card": {
+    "front": "Where does a risotto’s creaminess come from?",
+    "back": "The rice’s own starch, rubbed out by stirring as hot broth goes in a ladle at a time, then cold butter and cheese beaten in off the heat; no cream."
+   },
+   "items": [
+    "Sunchoke Risotto"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-sunchoke-risotto.json (history, classicMethod, components, terms)"
+   ]
+  },
+  {
+   "key": "king-trumpet-mushroom",
+   "kind": "ingredient",
+   "name": "King trumpet mushroom",
+   "say": "king TRUM-pet",
+   "explain": "The king trumpet, Pleurotus eryngii, is a member of the oyster mushroom genus with a thick, white, dense stem and a small brown cap. Raw it tastes of little; cooked it is firm, meaty and savory, and the stem is the prized part. It is often cut lengthwise into planks or across into thick coins and roasted or seared until brown, which is where its savory depth comes from.\n\nIt grows wild from the Atlantic through the Mediterranean into Central Europe, western Asia and India, living with the roots of eryngo plants, which give it its species name. In southern Italy it is the cardoncello, much used in Puglia and grown in Basilicata; its other names include king oyster and eryngi.\n\nHow the kitchen cuts and roasts the king trumpets on the Sunchoke Risotto is for lineup.",
+   "card": {
+    "front": "What is a king trumpet mushroom, and what is it called in southern Italy?",
+    "back": "Pleurotus eryngii, an oyster mushroom with a thick white stem that roasts firm and meaty; in southern Italy it is the cardoncello."
+   },
+   "items": [
+    "Sunchoke Risotto"
+   ],
+   "terms": [],
+   "sources": [
+    "research/menu-2026-11-29-sunchoke-risotto.json (components, terms)"
+   ]
   }
  ],
  "compare": [
@@ -169,6 +224,18 @@
      "label": "The Waldorf salad of 1896",
      "same": "Diced raw apple and celery, the two ingredients of the first printed Waldorf salad.",
      "different": "The 1896 recipe had only apple, celery and mayonnaise; ours adds walnuts, grapes and endive, and its dressing is not printed."
+    }
+   ]
+  },
+  {
+   "item": "Sunchoke Risotto",
+   "entries": [
+    {
+     "app": "table",
+     "ref": "risotto-alla-milanese",
+     "label": "Risotto alla milanese",
+     "same": "The same northern Italian method: rice toasted in fat, hot broth added a ladle at a time while stirring, and butter and cheese beaten in off the heat.",
+     "different": "The Milanese risotto is colored and flavored with saffron; ours carries sunchoke, with roasted king trumpet mushrooms and persillade, and the kitchen confirms its own finish."
     }
    ]
   }
