@@ -1,30 +1,31 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { House } from '../src/lib/house/house-schema';
 import { TEACHING_FOLIOS } from '../src/lib/teaching-folios';
-import { fixedPriceMenu, HOLIDAY_MEAL, isFixedPrice } from '../src/lib/study';
+import { holidayViews, isFixedPrice } from '../src/lib/study';
 import { goto } from './helpers';
 
 /** The compact Brennan's learning flow, using the actual shipped house. */
 const HERE = dirname(fileURLToPath(import.meta.url));
-const PACK_TEXT = readFileSync(join(HERE, '../static/shared/packs/brennans-new-orleans.v1.oothouse.json'), 'utf8');
+/* OOT_TG_PACK names another pack file to read and serve in place of the shipped one (a scratch build of the staged edition). */
+const OTHER_PACK = process.env.OOT_TG_PACK ?? '';
+const PACK_TEXT = readFileSync(OTHER_PACK && existsSync(OTHER_PACK) ? OTHER_PACK : join(HERE, '../static/shared/packs/brennans-new-orleans.v1.oothouse.json'), 'utf8');
 const HOUSE = JSON.parse(PACK_TEXT).house as House;
 const HUSSARDE = HOUSE.dishes.find(dish => dish.id === 'd-1q0xk7jv')!;
 /* The tasting menus the Menu list draws. A fixed price menu the house files among its tastings (the
    Thanksgiving Day menu) is not one: it is drawn in its own tab, tests/thanksgiving.spec.ts. */
 const TASTINGS = HOUSE.tastings.filter(menu => !isFixedPrice(menu));
-/* The workspaces, counted from the pack: a fifth, named by the meal, only while the house holds that
-   menu, so this holds before its edition, while it is served and after the day. */
-const HOLIDAY = fixedPriceMenu(HOUSE, HOLIDAY_MEAL);
+/* The workspaces, counted from the pack: one more for each fixed price menu the house holds, named by
+   its meal (holidayViews), so this holds before its edition, while it is served and after the day. */
 const VIEWS: ReadonlyArray<readonly [string, string]> = [
 	['Menu', '/menu'],
 	['Kitchen studies', '/menu?view=learn'],
 	['Service rehearsal', '/menu?view=rehearse'],
 	['House reference', '/menu?view=reference'],
-	...(HOLIDAY ? [[HOLIDAY.meal, '/menu?view=thanksgiving'] as const] : [])
+	...holidayViews(HOUSE).map(v => [v.label, v.href] as const)
 ];
 
 test.use({ viewport: { width: 390, height: 844 } });

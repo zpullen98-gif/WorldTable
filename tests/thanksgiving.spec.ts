@@ -4,20 +4,22 @@ import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { House, HouseDish, Tasting } from '../src/lib/house/house-schema';
-import { fixedPriceMenu, HOLIDAY_MEAL, isFixedPrice, SHEET_Q, sheetWords, tastingPlaces, tastingsShown } from '../src/lib/study';
+import { fixedPriceMenus, HOLIDAY_MEAL, holidayViews, isFixedPrice, SHEET_Q, sheetWords, tastingPlaces, tastingsShown } from '../src/lib/study';
 import { goto } from './helpers';
 
 /**
- * The Thanksgiving Day tab of the Brennan's page (22 November 2026): a fixed
- * price menu drawn from the pack in a workspace of its own, and the pairing
- * sheet's words under a tasting's pours.
+ * The holiday tabs of the Brennan's page (the Thanksgiving Day tab of 22
+ * November 2026, made on 29 November 2026 to carry whichever fixed price menu
+ * the house holds: the Christmas Eve Menu now): each a fixed price menu drawn
+ * from the pack in a workspace of its own, the first always under
+ * ?view=thanksgiving, a second under ?view=holiday-2; and the pairing sheet's
+ * words under a tasting's pours.
  *
- * WHICH HOUSE. The tab is data: it stands only while the pack holds a fixed
- * price menu whose meal is Thanksgiving Day. So the spec reads the shipped
- * pack when it holds that menu (the edition that serves it), and otherwise
- * grafts a small stand-in menu onto the shipped house, in memory, so the tab
- * stays proved before the edition is cut and after the day, when the menu
- * retires. OOT_TG_PACK names another pack file to serve in its place (a
+ * WHICH HOUSE. A tab is data: it stands only while the pack holds a fixed
+ * price menu. So the spec reads the shipped pack when it holds one (the
+ * edition that serves it), and otherwise grafts a small stand-in menu onto
+ * the shipped house, in memory, so the tab stays proved before the edition is
+ * cut and after the day, when the menu retires. OOT_TG_PACK names another pack file to serve in its place (a
  * scratch build of the staged edition). Every expectation is computed from
  * the house served, through the same readers the page uses; nothing here
  * names a dish. OOT_TG_SHOTS names a folder to save the 390 px screenshots in.
@@ -78,6 +80,7 @@ function grafted(base: House): House {
 		meal: HOLIDAY_MEAL,
 		includesDrinks: false,
 		line: '3 Courses $80: choice of appetizer, entrée and dessert',
+		supplement: '*$5 upcharge for the stand-in dessert',
 		note: 'A stand-in menu for the test. Allergy questions go to the kitchen.',
 		courses: [course(1, 'Appetizers', [joined[0], added[0]]), course(2, 'Entrées', [added[1], joined[1]]), course(3, 'Desserts', [joined[2], added[2]])],
 		ts: Date.parse(h.pack?.builtAt ?? '2026-11-15T00:00:00Z')
@@ -97,9 +100,9 @@ const ART_LINKS = JSON.parse(readFileSync(join(HERE, '../src/lib/data/brennans-f
 /** True when the dish has a final presentation to draw (brennans-final-dishes.ts finalDishFor, for this house). */
 const plated = (id: string) => !!ART_LINKS[id] || ART.some(art => art.collection === 'house' && art.itemId === id);
 
-const HOUSE: House = fixedPriceMenu(PACK.house, HOLIDAY_MEAL) ? PACK.house : grafted(PACK.house);
-const WITHOUT: House = { ...structuredClone(PACK.house), tastings: PACK.house.tastings.filter(t => !(isFixedPrice(t) && t.meal === HOLIDAY_MEAL)) };
-const MENU = fixedPriceMenu(HOUSE, HOLIDAY_MEAL)!;
+const HOUSE: House = fixedPriceMenus(PACK.house).length ? PACK.house : grafted(PACK.house);
+const WITHOUT: House = { ...structuredClone(PACK.house), tastings: PACK.house.tastings.filter(t => !isFixedPrice(t)) };
+const MENU = fixedPriceMenus(HOUSE)[0];
 const DISHES = MENU.courses.flatMap(c => c.dishes.map(d => ({ ...d, course: c.label })));
 const TAB = '/menu?view=thanksgiving';
 
@@ -132,7 +135,7 @@ async function service(page: Page, value: 'day' | 'night') {
 const noOverflow = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 const sheetPart = (name: string, printed: string) => printed.slice(printed.indexOf(':') + 1).trim() || name;
 
-test('the tab stands fifth under Brennan’s and draws the menu as the pack holds it', async ({ page }) => {
+test('the holiday tab stands fifth under Brennan’s and draws the menu as the pack holds it', async ({ page }) => {
 	expect(MENU.courses.length).toBeGreaterThan(1);
 	await open(page, '/menu');
 	const links = nav(page).locator('a');
@@ -152,6 +155,9 @@ test('the tab stands fifth under Brennan’s and draws the menu as the pack hold
 
 	await expect(tab(page).locator('h2')).toHaveText(MENU.name);
 	await expect(tab(page).locator('.fpline')).toHaveText(MENU.line);
+	/* The supplement the menu prints under its line (the Christmas Eve page's '*$5 upcharge for Bananas Foster'). */
+	await expect(tab(page).locator('.fpsupp')).toHaveCount(MENU.supplement ? 1 : 0);
+	if (MENU.supplement) await expect(tab(page).locator('.fpsupp')).toHaveText(MENU.supplement);
 	await expect(tab(page).locator('.fphead .eyebrow')).toContainText(MENU.meal);
 	if (MENU.days) await expect(tab(page).locator('.fphead .eyebrow')).toContainText(MENU.days);
 	if (MENU.hours) await expect(tab(page).locator('.fphours')).toHaveText(MENU.hours);
@@ -189,12 +195,12 @@ test('the tab stands fifth under Brennan’s and draws the menu as the pack hold
 		expect((await new AxeBuilder({ page }).include('main').analyze()).violations).toEqual([]);
 		if (SHOTS) {
 			mkdirSync(SHOTS, { recursive: true });
-			await page.screenshot({ path: join(SHOTS, `thanksgiving-tab-390-${mode}.png`), fullPage: true });
+			await page.screenshot({ path: join(SHOTS, `holiday-tab-390-${mode}.png`), fullPage: true });
 			/* The phone's own screens: the head of the tab, then the foot (the sides and the note). */
 			await nav(page).scrollIntoViewIfNeeded();
-			await page.screenshot({ path: join(SHOTS, `thanksgiving-tab-390-${mode}-first-screen.png`) });
+			await page.screenshot({ path: join(SHOTS, `holiday-tab-390-${mode}-first-screen.png`) });
 			await tab(page).locator('.fprow').last().scrollIntoViewIfNeeded();
-			await page.screenshot({ path: join(SHOTS, `thanksgiving-tab-390-${mode}-sides.png`) });
+			await page.screenshot({ path: join(SHOTS, `holiday-tab-390-${mode}-sides.png`) });
 			await page.evaluate(() => scrollTo(0, 0));
 		}
 	}
@@ -254,9 +260,9 @@ test('a course dish’s card says the menu and its price, and draws well with no
 		expect(await noOverflow(page)).toBe(true);
 		expect((await new AxeBuilder({ page }).include('main').analyze()).violations).toEqual([]);
 		if (SHOTS) {
-			await page.screenshot({ path: join(SHOTS, `thanksgiving-card-390-${mode}.png`), fullPage: true });
+			await page.screenshot({ path: join(SHOTS, `holiday-card-390-${mode}.png`), fullPage: true });
 			await card.locator('#card-h').scrollIntoViewIfNeeded();
-			await page.screenshot({ path: join(SHOTS, `thanksgiving-card-390-${mode}-first-screen.png`) });
+			await page.screenshot({ path: join(SHOTS, `holiday-card-390-${mode}-first-screen.png`) });
 		}
 	}
 	if (side) {
@@ -265,27 +271,27 @@ test('a course dish’s card says the menu and its price, and draws well with no
 		await expect(card.locator('#card-h')).toHaveText(side.name);
 		await expect(card.locator('.namerow .price')).toHaveText(side.price);
 		await expect(card.locator('.final-dish, p.tasting')).toHaveCount(0);
-		if (SHOTS) await page.screenshot({ path: join(SHOTS, 'thanksgiving-side-card-390-night.png'), fullPage: true });
+		if (SHOTS) await page.screenshot({ path: join(SHOTS, 'holiday-side-card-390-night.png'), fullPage: true });
 	}
 });
 
-test('the deck, the drill and the course cards deal the Thanksgiving dishes alone', async ({ page }) => {
+test('the deck, the drill and the course cards deal the holiday’s dishes alone', async ({ page }) => {
 	await open(page, TAB);
-	/* The edition's own count: fifteen course dishes and four sides. */
-	if (HOUSE === PACK.house) expect(MENU.served).toBe(19);
+	/* The edition's own count: the Christmas Eve Menu's fourteen course dishes and no sides. */
+	if (HOUSE === PACK.house) expect(MENU.served).toBe(14);
 	await tab(page).getByRole('button', { name: `Flash the ${MENU.served} dishes`, exact: true }).click();
-	await expect(page).toHaveURL(url => url.pathname === '/flashcards' && url.searchParams.get('deck') === 'menu' && url.searchParams.get('meal') === HOLIDAY_MEAL);
+	await expect(page).toHaveURL(url => url.pathname === '/flashcards' && url.searchParams.get('deck') === 'menu' && url.searchParams.get('meal') === MENU.meal);
 	await expect(page.locator('.deckframe .where')).toHaveText(`Card 1 of ${Math.min(MENU.served, 20)} · The whole menu`, { timeout: 15_000 });
-	const names = new Set(HOUSE.dishes.filter(d => d.meals.includes(HOLIDAY_MEAL)).map(d => d.name));
+	const names = new Set(HOUSE.dishes.filter(d => d.meals.includes(MENU.meal)).map(d => d.name));
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	expect(names.has(await page.locator('.backname').innerText())).toBe(true);
 	await page.goBack();
 	await expect(tab(page)).toBeVisible();
 
 	await tab(page).getByRole('button', { name: 'Quiz these dishes', exact: true }).click();
-	await expect(page).toHaveURL(url => url.pathname === '/menu/quiz' && url.searchParams.get('mode') === 'drill' && url.searchParams.get('meal') === HOLIDAY_MEAL);
+	await expect(page).toHaveURL(url => url.pathname === '/menu/quiz' && url.searchParams.get('mode') === 'drill' && url.searchParams.get('meal') === MENU.meal);
 	/* The drill says its own scope: the day's dishes and no other. */
-	await expect(page.locator('main p.count[role="status"]')).toContainText(`This round asks about ${HOLIDAY_MEAL} only.`, { timeout: 15_000 });
+	await expect(page.locator('main p.count[role="status"]')).toContainText(`This round asks about ${MENU.meal} only.`, { timeout: 15_000 });
 	await page.goBack();
 	await expect(tab(page)).toBeVisible();
 
@@ -303,7 +309,7 @@ test('the fixed price menu is no tasting menu: the Menu list and the Tasting cou
 	await expect(page.locator(`details[data-tasting-group="${MENU.id}"]`)).toHaveCount(0);
 	await expect(page.locator('details[data-tasting-group]')).toHaveCount(tastings.length);
 	/* At the day's meal the list is the day's dishes, as rows of their sections, and no tasting. */
-	await page.locator('.study .meals').getByRole('button', { name: HOLIDAY_MEAL, exact: true }).click();
+	await page.locator('.study .meals').getByRole('button', { name: MENU.meal, exact: true }).click();
 	await expect(page.locator('.study .chiprow').getByRole('button', { name: `All ${MENU.served}`, exact: true })).toBeVisible();
 	await expect(page.locator('.study .chiprow').getByRole('button', { name: /^Tasting menus/ })).toHaveCount(0);
 	await page.evaluate(() => localStorage.removeItem('oot-study-meal-v1'));
@@ -316,10 +322,10 @@ test('the fixed price menu is no tasting menu: the Menu list and the Tasting cou
 });
 
 test('no tab and no door on a house that holds no such menu', async ({ page }) => {
-	expect(fixedPriceMenu(WITHOUT, HOLIDAY_MEAL)).toBeNull();
+	expect(fixedPriceMenus(WITHOUT)).toEqual([]);
 	await open(page, '/menu', WITHOUT);
 	await expect(nav(page).locator('a')).toHaveText(['Menu', 'Kitchen studies', 'Service rehearsal', 'House reference']);
-	await expect(nav(page).getByRole('link', { name: HOLIDAY_MEAL })).toHaveCount(0);
+	await expect(nav(page).getByRole('link', { name: MENU.meal })).toHaveCount(0);
 	expect(await nav(page).evaluate(element => element.classList.contains('five'))).toBe(false);
 	/* An address saved while the menu was served draws the Menu, never an empty tab. */
 	await goto(page, TAB);
@@ -328,6 +334,82 @@ test('no tab and no door on a house that holds no such menu', async ({ page }) =
 	await expect(tab(page)).toHaveCount(0);
 	await expect(nav(page).getByRole('link', { name: 'Menu', exact: true })).toHaveAttribute('aria-current', 'page');
 	await expect(nav(page).locator('a')).toHaveCount(4);
+});
+
+/** The served house with a second stand-in fixed price menu after the first: its own night, two courses of clones, no supplement. */
+const SECOND_NIGHT = 'A Second Stand-in Night';
+function twoMenus(base: House): House {
+	const h: House = structuredClone(base);
+	const model = h.dishes.find(d => !d.section.startsWith('Past ') && d.pairing?.by === 'person' && d.price)!;
+	const clone = (n: number, name: string): HouseDish => ({ ...structuredClone(model), id: `d-tgsec${String(n).padStart(3, '0')}`, name, section: SECOND_NIGHT, meals: [SECOND_NIGHT], price: '', prices: [] });
+	const added = [clone(1, 'Second Stand-in Soup'), clone(2, 'Second Stand-in Salad'), clone(3, 'Second Stand-in Roast'), clone(4, 'Second Stand-in Fish')];
+	h.dishes.push(...added);
+	h.meals.push({ name: SECOND_NIGHT, days: 'One night', hours: 'Confirm at lineup' });
+	const course = (n: number, label: string, dishes: HouseDish[]) => ({ n, label, choice: true, dishIds: dishes.map(d => d.id), printed: dishes.map(d => `${d.name}: Its Own Words`), pourId: '', pourText: '' });
+	h.tastings.push({
+		id: 't-tgsec001',
+		name: 'A Second Stand-in Menu',
+		price: '$60',
+		meal: SECOND_NIGHT,
+		includesDrinks: false,
+		line: '2 Courses $60',
+		note: '',
+		courses: [course(1, 'Firsts', added.slice(0, 2)), course(2, 'Mains', added.slice(2))],
+		ts: Date.parse(h.pack?.builtAt ?? '2026-11-15T00:00:00Z')
+	});
+	return h;
+}
+
+test('a house holding two fixed price menus draws six links, three over three, and each tab its own menu', async ({ page }) => {
+	const TWO = twoMenus(HOUSE);
+	const views = holidayViews(TWO);
+	expect(views.map(v => [v.id, v.label])).toEqual([['thanksgiving', MENU.meal], ['holiday-2', SECOND_NIGHT]]);
+	await open(page, '/menu', TWO);
+	const links = nav(page).locator('a');
+	await expect(links).toHaveText(['Menu', 'Kitchen studies', 'Service rehearsal', 'House reference', MENU.meal, SECOND_NIGHT]);
+	await expect(links.nth(4)).toHaveAttribute('href', '/menu?view=thanksgiving');
+	await expect(links.nth(5)).toHaveAttribute('href', '/menu?view=holiday-2');
+	/* At a phone's width six doors sit three over three, each a third of the bar and thumb sized. */
+	const boxes = await Promise.all([0, 1, 2, 3, 4, 5].map(async i => (await links.nth(i).boundingBox())!));
+	const navBox = (await nav(page).boundingBox())!;
+	expect(Math.abs(boxes[0].y - boxes[2].y)).toBeLessThan(2);
+	expect(Math.abs(boxes[3].y - boxes[5].y)).toBeLessThan(2);
+	expect(boxes[3].y).toBeGreaterThan(boxes[0].y + 20);
+	for (const b of boxes) {
+		expect(b.width).toBeGreaterThan(navBox.width / 3 - 12);
+		expect(b.height).toBeGreaterThanOrEqual(44);
+	}
+	for (const mode of ['day', 'night'] as const) {
+		await service(page, mode);
+		expect(await noOverflow(page)).toBe(true);
+		if (SHOTS) await nav(page).screenshot({ path: join(SHOTS, `holiday-two-tabs-390-${mode}.png`) });
+	}
+
+	for (const v of views) {
+		await links.filter({ hasText: v.label }).click();
+		await expect(page).toHaveURL(url => url.pathname === '/menu' && url.searchParams.get('view') === v.id);
+		await expect(links.filter({ hasText: v.label })).toHaveAttribute('aria-current', 'page');
+		await expect(tab(page)).toHaveAttribute('data-fixed', v.menu.id);
+		await expect(tab(page).locator('h2')).toHaveText(v.menu.name);
+		await expect(tab(page).locator('.fpline')).toHaveText(v.menu.line);
+		await expect(tab(page).locator('.fpsupp')).toHaveCount(v.menu.supplement ? 1 : 0);
+		await expect(tab(page).locator('.fprow .nm')).toHaveText(v.menu.rows.map(r => r.name));
+		await expect(tab(page).getByRole('button', { name: `Flash the ${v.menu.served} dishes`, exact: true })).toBeVisible();
+		/* A card opened from this tab goes back to this tab, with the focus on its row. */
+		const first = v.menu.rows[0];
+		await row(page, first.id).click();
+		await expect(page.locator('article.card #card-h')).toHaveText(first.name);
+		await expect(page).toHaveURL(url => url.searchParams.get('view') === v.id && url.hash === `#${first.id}`);
+		await back(page).click();
+		await expect(page).toHaveURL(url => url.searchParams.get('view') === v.id && url.hash === '');
+		await expect(row(page, first.id)).toBeFocused();
+		await page.evaluate(() => scrollTo(0, 0));
+	}
+	/* An address for a third tab the house lacks draws the Menu. */
+	await goto(page, '/menu?view=holiday-3');
+	await expect(page.locator('main h1').first()).toHaveText(TWO.name, { timeout: 15_000 });
+	await expect(tab(page)).toHaveCount(0);
+	await expect(nav(page).getByRole('link', { name: 'Menu', exact: true })).toHaveAttribute('aria-current', 'page');
 });
 
 test('a tasting’s pours carry the pairing sheet’s words, on the menu and on the card opened from it', async ({ page }) => {

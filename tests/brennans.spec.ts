@@ -1,7 +1,9 @@
 import { test, expect, type Locator, type Page } from '@playwright/test';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import type { House } from '../src/lib/house/house-schema';
+import { holidayViews } from '../src/lib/study';
 import { goto, seedHouses } from './helpers';
 
 /**
@@ -36,7 +38,9 @@ import { goto, seedHouses } from './helpers';
  */
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const PACK_TEXT = readFileSync(join(HERE, '../static/shared/packs/brennans-new-orleans.v1.oothouse.json'), 'utf8');
+/* OOT_TG_PACK names another pack file to read and serve in place of the shipped one (a scratch build of the staged edition). */
+const OTHER_PACK = process.env.OOT_TG_PACK ?? '';
+const PACK_TEXT = readFileSync(OTHER_PACK && existsSync(OTHER_PACK) ? OTHER_PACK : join(HERE, '../static/shared/packs/brennans-new-orleans.v1.oothouse.json'), 'utf8');
 const PACK = JSON.parse(PACK_TEXT).house as {
 	id: string;
 	name: string;
@@ -182,16 +186,16 @@ test('the bar at 390 and 375: five words in one row, every tab 44 by 44, inside 
 test('the house sections are clear links, with one active destination and a return to Menu', async ({ page }) => {
 	await openHouse(page);
 	const nav = houseSections(page);
-	/* Four sections always; a fifth, named by the pack, only while the house holds a fixed price
-	   menu for Thanksgiving Day (the edition of 22 November 2026 filed one). */
-	const holiday = (JSON.parse(PACK_TEXT).house.tastings as Array<{ meal?: string }>).find(t => t.meal === 'Thanksgiving Day');
+	/* Four sections always; then one holiday tab, named by its meal, for each fixed price menu the
+	   house holds (Thanksgiving Day in the edition of 22 November 2026, Christmas Eve in the edition
+	   of 29 November 2026), read through the page's own holidayViews. */
 	const destinations: Array<readonly [string, string]> = [
 		['Menu', '/menu'],
 		['Kitchen studies', '/menu?view=learn'],
 		['Service rehearsal', '/menu?view=rehearse'],
-		['House reference', '/menu?view=reference']
+		['House reference', '/menu?view=reference'],
+		...holidayViews(JSON.parse(PACK_TEXT).house as House).map(v => [v.label, v.href] as const)
 	];
-	if (holiday?.meal) destinations.push([holiday.meal, '/menu?view=thanksgiving']);
 	await expect(nav.locator('a')).toHaveText(destinations.map(([name]) => name));
 	await expect(page.locator('nav.jumps')).toHaveCount(0);
 	for (const [name, href] of destinations) {
