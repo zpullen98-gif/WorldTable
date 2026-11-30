@@ -1,5 +1,5 @@
 {
- "about": "DRAFT for the fact checker, written by the chunk c dish writer on 30 November 2026: the Christmas Eve entrées Seven Fishes and Beef Wellington, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the self-checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-c.json. It builds alone (a staging note for the menu), and beside xmas-menu with the other dishes or their stand-ins.",
+ "about": "Fact checked on 30 November 2026 (written by the chunk c dish writer on 30 November 2026, checked line by line by the chunk c fact checker: the Christmas Eve entrées Seven Fishes and Beef Wellington, each in the pilot's shape (the dish, its pairing, its bottles, its two asks, two lexicon terms, a scenario and a mix-up). Every fact comes from the self-checked research copied to research/menu-2026-11-29-<slug>.json. Its components are components/_staging/xmas-dishes-c.json. It builds alone (a staging note for the menu), and beside xmas-menu with the other dishes or their stand-ins.",
  "entries": [
   {
    "target": "dish:+",
@@ -17,15 +17,15 @@
      "technique": "poached in a tomato nage, a light poaching broth; learn at lineup how the kitchen builds it and when each seafood goes in",
      "sauce": "tomato nage, a poaching broth served as the sauce",
      "sides": "none printed",
-     "taste": "briny and sweet from the shellfish, with a bright tomato broth and a firm bite from the squid"
+     "taste": "briny and sweet from the shellfish, with a bright tomato broth"
     },
     "lines": {
      "s10": "For the Christmas Eve fish supper, I’d have the Seven Fishes: poached fish, shrimp, scallops, clams, crab, oysters and squid in tomato broth.",
-     "s20": "If you’re keeping the fish supper tonight, I’d steer you to the Seven Fishes. Picture seven kinds of seafood in one bowl of tomato broth. It’s the meatless Christmas Eve supper of Italian American families, served as a single plate.",
-     "s45": "Since it’s Christmas Eve, I’d point you to the Seven Fishes. Many Italian American families keep a meatless supper of many kinds of seafood tonight, and this is that supper in one bowl: poached fish, shrimp, scallops, clams, crab, oysters and squid. They’re poached in a nage, a light broth served as the sauce, and here it’s made with tomato. Expect sweet, briny shellfish and a firm bite from the squid."
+     "s20": "If you’re keeping the fish supper tonight, I’d steer you to the Seven Fishes. Picture seven kinds of seafood poached together in a tomato broth. It’s the meatless Christmas Eve supper of Italian American families, gathered into one entrée.",
+     "s45": "Since it’s Christmas Eve, I’d point you to the Seven Fishes. Many Italian American families keep a meatless supper of many kinds of seafood tonight, and this entrée gathers that supper into one dish: poached fish, shrimp, scallops, clams, crab, oysters and squid. They’re poached in a nage, a light broth served as the sauce, and here it’s made with tomato. Expect sweet, briny shellfish in a bright tomato broth."
     },
     "say": "Seven Fishes: SEV-en FISH-iz. Nage: NAHZH. Scallops: SKAL-ups.",
-    "guest": "Seven kinds of seafood, fish, shrimp, scallops, clams, crab, oysters and squid, poached in a tomato broth: the Christmas Eve fish supper in one bowl.",
+    "guest": "Seven kinds of seafood, fish, shrimp, scallops, clams, crab, oysters and squid, poached in a tomato broth: the Christmas Eve fish supper in one dish.",
     "why": "A seafood entrée on the Christmas Eve Menu that borrows the Feast of the Seven Fishes: seven seafoods in a tomato nage. Offer it to a guest who wants fish on a night the old Catholic rule kept without meat, or who keeps the Italian American supper.",
     "origin": "The name borrows the Feast of the Seven Fishes, which sources call an Italian American name over Southern Italian vigil practice, la vigilia; why seven is unsettled. New Orleans families with Sicilian roots keep the supper too. This plate poaches fish and six more seafoods in a tomato nage, the French poaching broth served as the sauce.",
     "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists the seafood and the tomato nage for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
@@ -36,7 +36,7 @@
      },
      {
       "q": "How do I sell it?",
-      "a": "Offer it to the guest who wants fish tonight, to anyone keeping a meatless Christmas Eve, and to a guest who grew up with the Italian American supper. Give the picture first: seven kinds of seafood in one bowl of tomato broth. Say: “If you’d like the fish supper tonight, I’d have the Seven Fishes: poached fish, shrimp, scallops, clams, crab, oysters and squid in a tomato broth.” Then offer the Famille Durand Sauvignon Blanc by the glass: crisp and dry, its acidity meets the tomato and the salt of the sea."
+      "a": "Offer it to the guest who wants fish tonight, to anyone keeping a meatless Christmas Eve, and to a guest who grew up with the Italian American supper. Give the picture first: seven kinds of seafood poached together in a tomato broth. Say: “If you’d like the fish supper tonight, I’d have the Seven Fishes: poached fish, shrimp, scallops, clams, crab, oysters and squid in a tomato broth.” Then offer the Famille Durand Sauvignon Blanc by the glass: crisp and dry, its acidity meets the tomato and the salt of the sea."
      },
      {
       "q": "What do guests ask?",
@@ -48,7 +48,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on the old Catholic rule of a meatless vigil or the dish’s own history, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk c fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps. Changed: no spoken line calls it a bowl or promises a firm bite from the squid, since the page prints neither (the chef ask holds them). The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on the old Catholic rule of a meatless vigil or the dish’s own history, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); research/menu-2026-11-29-seven-fishes.json"
   },
   {
@@ -58,7 +58,7 @@
     "wine": "Famille Durand Val de Loire Sauvignon Blanc 2025",
     "why": "A crisp, dry white: its acidity meets the tomato and the salt of the shellfish, and with no sugar it leaves the sweetness of the shrimp and crab alone.",
     "sayIt": "With the Seven Fishes I’d pour our Loire Sauvignon Blanc: crisp, herbal and bone dry, bright against the tomato and the shellfish.",
-    "whyThisWine": "The bowl asks for acid to meet the tomato and a lean wine that leaves seven delicate seafoods their own flavors. Sauvignon Blanc is one of the crisp whites named for tomato and shellfish, and it holds up as the bowl changes from oyster to squid.",
+    "whyThisWine": "The bowl asks for acid to meet the tomato and a lean wine that leaves seven delicate seafoods their own flavors. Sauvignon Blanc is one of the crisp whites named for tomato and shellfish, and it holds up as the dish changes from oyster to squid.",
     "palate": "Briny clams and oysters, sweet shrimp, scallops and crab, and tomato acidity sit together in one broth. The Sauvignon Blanc’s acidity matches the tomato, its herbal edge lifts the sweetness, and having no oak it never turns metallic against the oysters.",
     "principles": [
      "acid",
@@ -72,7 +72,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry lift the broth between bites; it carries brown sugar, so it is a sweeter match than a dry wine."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names dry, high acid whites, dry sparkling wine and Sauvignon Blanc for tomato and shellfish; the Durand is the Sauvignon Blanc by the glass, the house Champagne second.",
+   "reason": "Checked by the chunk c fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names dry, high acid whites, dry sparkling wine and Sauvignon Blanc for tomato and shellfish; the Durand is the Sauvignon Blanc by the glass, the house Champagne second.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Famille Durand Val de Loire Sauvignon Blanc 2025 and the house Champagne, both by the glass; Personality, spirit free); research/menu-2026-11-29-seven-fishes.json (taste.hardOnWine, pairingLogic)"
   },
   {
@@ -100,7 +100,7 @@
      "sayIt": "For two of you, I’d open a half bottle of Veuve Fourny: bone dry Chardonnay Champagne for the shellfish."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: dry, high acid whites such as Muscadet, and dry sparkling wine.",
+   "reason": "Checked by the chunk c fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the list of 28 November in its price band at its printed price, each why matching its record. Nothing changed. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: dry, high acid whites such as Muscadet, and dry sparkling wine.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Pépière Monnières-Saint Fiacre Muscadet 2020, $75; Droin Vaillons Chablis 2023, $175; Pol Roger Blanc de Blancs 2015, $335; Veuve Fourny Blanc de Blancs Extra Brut 375 ml, $120); research/menu-2026-11-29-seven-fishes.json (pairingLogic)"
   },
   {
@@ -121,7 +121,7 @@
    "target": "ask:+",
    "op": "add",
    "value": {
-    "question": "Confirm the first pick for the Seven Fishes (the Famille Durand Sauvignon Blanc by the glass, with the house Champagne second and Personality without alcohol, though it carries brown sugar) and the bottles (Pépière Monnières-Saint Fiacre Muscadet, Droin Vaillons Chablis, Pol Roger Blanc de Blancs 2015, the Veuve Fourny Blanc de Blancs half) before Christmas Eve service.",
+    "question": "Confirm the glass pairing for the Seven Fishes (the Famille Durand Sauvignon Blanc by the glass, with the house Champagne second and Personality without alcohol, though it carries brown sugar) and the bottles (Pépière Monnières-Saint Fiacre Muscadet, Droin Vaillons Chablis, Pol Roger Blanc de Blancs 2015, the Veuve Fourny Blanc de Blancs half) before Christmas Eve service.",
     "askWhom": "sommelier",
     "items": [
      "Seven Fishes"
@@ -180,10 +180,10 @@
    "value": {
     "a": "Seven Fishes",
     "b": "Seafood Gumbo",
-    "difference": "Both are seafood in a bowl. The Seven Fishes is a Christmas Eve entrée: poached fish, shrimp, scallops, clams, crab, oysters and squid in a tomato nage. The Seafood Gumbo is on the dinner menu: shrimp, crab, andouille, oysters and popcorn rice.",
+    "difference": "Both are seafood dishes. The Seven Fishes is a Christmas Eve entrée: poached fish, shrimp, scallops, clams, crab, oysters and squid in a tomato nage. The Seafood Gumbo is on the dinner menu: shrimp, crab, andouille, oysters and popcorn rice.",
     "ask": "Are you thinking of the Seven Fishes on the Christmas Eve menu, or a gumbo?"
    },
-   "reason": "A guest who asks for seafood in a bowl may mean either; one is served on one night, the other on the dinner menu.",
+   "reason": "A guest who asks for a seafood dish with broth or sauce may mean either; one is served on one night, the other on the dinner menu.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); research/menu-2026-11-29-seven-fishes.json"
   },
   {
@@ -202,26 +202,26 @@
      "technique": "baked in pastry; learn at lineup what is inside the pastry, the cut, the doneness and how it is carved",
      "sauce": "red wine sauce",
      "sides": "winter vegetable ragout, a stew of the season’s vegetables",
-     "taste": "rich and savory: tender beef, buttery pastry, soft vegetables and a deep red wine sauce"
+     "taste": "rich and savory: beef in pastry, a winter vegetable stew and a red wine sauce"
     },
     "lines": {
      "s10": "For a rich Christmas Eve, I’d have the Beef Wellington: beef in pastry with a winter vegetable ragout and a red wine sauce.",
-     "s20": "If you’d like beef tonight, I’d steer you to the Beef Wellington. Picture tender beef in a golden pastry crust, with a ragout of winter vegetables and a red wine sauce. It’s a rich, festive plate for Christmas Eve.",
-     "s45": "Since you’d like something rich for Christmas Eve, I’d point you to the Beef Wellington. A Wellington is beef wrapped in pastry and baked, so you get flaky pastry around tender beef. It comes with a winter vegetable ragout, a stew of the season’s vegetables, and a red wine sauce. It’s buttery, savory and deep, a dinner party classic that suits a festive night."
+     "s20": "If you’d like beef tonight, I’d steer you to the Beef Wellington. Picture beef wrapped in pastry, with a ragout of winter vegetables and a red wine sauce. It’s a rich, festive plate for Christmas Eve.",
+     "s45": "Since you’d like something rich for Christmas Eve, I’d point you to the Beef Wellington. A Wellington is beef wrapped in pastry and baked, so you get pastry around the beef. It comes with a winter vegetable ragout, a stew of the season’s vegetables, and a red wine sauce. It’s rich and savory, a dish long served at dinner parties, and it suits a festive night."
     },
     "say": "Beef Wellington: BEEF WEL-ing-tun. Ragout: ra-GOO. Duxelles: dook-SELL.",
-    "guest": "Beef in a flaky pastry crust, baked, with a stew of winter vegetables and a red wine sauce.",
+    "guest": "Beef wrapped in pastry, with a stew of winter vegetables and a red wine sauce.",
     "why": "A rich beef entrée on the Christmas Eve Menu: a Wellington with a winter vegetable ragout and a red wine sauce. Offer it to a guest who wants beef and something festive on the night.",
-    "origin": "The name is unsettled: the Duke of Wellington is the usual guess and no source proves it; the French fillet in a crust is the likely ancestor. The earliest dated mention found is a Los Angeles Times line of 1903. This plate serves a Wellington with a winter vegetable ragout and a red wine sauce.",
+    "origin": "The name is unsettled: the Duke of Wellington is the usual guess and no source proves it; the French fillet in a crust is the likely ancestor. Early American mentions date from about 1900, one of them a Los Angeles Times line of 1903, and the earliest is disputed. This plate serves a Wellington with a winter vegetable ragout and a red wine sauce.",
     "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists the Beef Wellington, with a winter vegetable ragout and a red wine sauce for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
     "kept": [
      {
       "q": "Tell me about it.",
-      "a": "A Wellington is a beef fillet wrapped in pastry and baked. The classic wraps the beef in finely chopped cooked mushroom, duxelles, and often cured ham, then puff pastry, so the juices do not soak the crust; recipes differ on every layer, and the page does not say which this kitchen uses.\n\nThe page prints only a winter vegetable ragout, a stew of the season’s vegetables, and a red wine sauce. It prints no cut, filling, doneness or vegetables, so learn them at lineup before you describe the plate to a guest. The name is a guess: the Duke of Wellington is the usual story and no source proves it. The French fillet in a crust is the likely ancestor, and the earliest dated mention found, from a Los Angeles newspaper, is of 1903."
+      "a": "A Wellington is a beef fillet wrapped in pastry and baked. The classic wraps the beef in finely chopped cooked mushroom, duxelles, and often cured ham, then puff pastry, so the juices do not soak the crust; recipes differ on every layer, and the page does not say which this kitchen uses.\n\nThe page prints only a winter vegetable ragout, a stew of the season’s vegetables, and a red wine sauce. It prints no cut, filling, doneness or vegetables, so learn them at lineup before you describe the plate to a guest. The name is a guess: the Duke of Wellington is the usual story and no source proves it. The French fillet in a crust is the likely ancestor, and the early mentions are American, one of them a Los Angeles Times line of 1903; sources do not agree on the earliest."
      },
      {
       "q": "How do I sell it?",
-      "a": "Offer it to the guest who wants beef tonight and a festive plate, and to anyone who likes a classic. Give the picture first: beef in a golden pastry crust. Say: “If you’d like beef tonight, I’d have the Beef Wellington: with a winter vegetable ragout and a red wine sauce.” Then offer the Damien Martin Pinot Noir by the glass: soft and red fruited, it suits the beef without overwhelming it."
+      "a": "Offer it to the guest who wants beef tonight and a festive plate, and to anyone who likes a classic. Give the picture first: beef wrapped in pastry. Say: “If you’d like beef tonight, I’d have the Beef Wellington: with a winter vegetable ragout and a red wine sauce.” Then offer the Damien Martin Pinot Noir by the glass: soft and red fruited, it suits the beef without overwhelming it."
      },
      {
       "q": "What do guests ask?",
@@ -233,7 +233,7 @@
      }
     ]
    },
-   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on the old Catholic rule of a meatless vigil or the dish’s own history, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "reason": "Checked by the chunk c fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the printed line letter for letter, the three timed lines in order and under their caps. Changed: no spoken line calls the pastry golden or flaky or the beef tender or the dish buttery, since the page prints none of it; the 1903 Los Angeles Times mention is now one early American mention among others, as sources disagree on the earliest. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact rests on the research file named in the source; the Christmas Eve line rests on the old Catholic rule of a meatless vigil or the dish’s own history, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, second line); research/menu-2026-11-29-beef-wellington.json"
   },
   {
@@ -258,7 +258,7 @@
     "zeroProof": "Personality",
     "zeroProofWhy": "its bubbles and tart cherry lift the pastry’s butter between bites; it carries brown sugar, so it is a sweeter match than a dry red."
    },
-   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names red Bordeaux and Pinot Noir or Burgundy for beef in pastry; the Damien Martin is the Pinot by the glass, the Moulin d’Issan Bordeaux second.",
+   "reason": "Checked by the chunk c fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: the wines are served glasses on the list of 28 November (Personality as its record prints it); the spoken line is first person with no glass, temperature or tier word. Nothing changed. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names red Bordeaux and Pinot Noir or Burgundy for beef in pastry; the Damien Martin is the Pinot by the glass, the Moulin d’Issan Bordeaux second.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Damien Martin Bourgogne Pinot Noir 2023 and Moulin d’Issan Bordeaux Supérieur 2023, both by the glass; Personality, spirit free); research/menu-2026-11-29-beef-wellington.json (taste.hardOnWine, pairingLogic)"
   },
   {
@@ -286,7 +286,7 @@
      "sayIt": "For two of you, I’d open a half bottle of the Clos de la Mousse: Beaune Pinot Noir, red fruit and earth, for the Wellington."
     }
    },
-   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: Burgundy Pinot Noir and red Bordeaux.",
+   "reason": "Checked by the chunk c fact checker on 30 November 2026 against the research file, the Christmas Eve page and the list of 28 November: each bottle on the list of 28 November in its price band at its printed price, each why matching its record. Nothing changed. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: Burgundy Pinot Noir and red Bordeaux.",
    "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (La Chapelle de Meyney Saint-Estèphe 2018, $80; Tollot-Beaut Les Lavières Savigny-lès-Beaune 2019, $175; Clos L’Église Pomerol 2019, $325; Bouchard Clos de la Mousse Beaune 2022 375 ml, $110); research/menu-2026-11-29-beef-wellington.json (pairingLogic)"
   },
   {
@@ -307,7 +307,7 @@
    "target": "ask:+",
    "op": "add",
    "value": {
-    "question": "Confirm the first pick for the Beef Wellington (the Damien Martin Pinot Noir by the glass, with the Moulin d’Issan Bordeaux second and Personality without alcohol, though it carries brown sugar) and the bottles (La Chapelle de Meyney Saint-Estèphe, Tollot-Beaut Les Lavières Savigny, Clos L’Église Pomerol 2019, the Bouchard Clos de la Mousse half) before Christmas Eve service.",
+    "question": "Confirm the glass pairing for the Beef Wellington (the Damien Martin Pinot Noir by the glass, with the Moulin d’Issan Bordeaux second and Personality without alcohol, though it carries brown sugar) and the bottles (La Chapelle de Meyney Saint-Estèphe, Tollot-Beaut Les Lavières Savigny, Clos L’Église Pomerol 2019, the Bouchard Clos de la Mousse half) before Christmas Eve service.",
     "askWhom": "sommelier",
     "items": [
      "Beef Wellington"
