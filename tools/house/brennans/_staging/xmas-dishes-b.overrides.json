@@ -186,6 +186,192 @@
    },
    "reason": "A guest who asks for the duck on Christmas Eve may mean either; one is served on one night, the other on the dinner tasting.",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, first line); the Roasted Rohan Duck Breast card"
+  },
+  {
+   "target": "dish:+",
+   "op": "add",
+   "value": {
+    "name": "Pomegranate Braised Short Ribs",
+    "section": "Christmas Eve",
+    "meals": [
+     "Christmas Eve"
+    ],
+    "fixedPriceOn": "Christmas Eve Menu",
+    "description": "Brown Butter Turnip Purée, Marcona Almonds, Roasted Brussels Sprouts",
+    "parts": {
+     "main": "beef short ribs braised with pomegranate, a marbled cut from the lower rib cage cooked slowly, covered, in a little liquid",
+     "technique": "braised: classically browned, then cooked slowly, covered, in a little liquid until the connective tissue softens; learn at lineup the cut and what goes into the braise",
+     "sauce": "",
+     "sides": "brown butter turnip purée, Marcona almonds and roasted Brussels sprouts",
+     "taste": "rich, marbled beef with a tart and lightly sweet edge of pomegranate, a nutty turnip purée, crunchy almonds and browned sprouts"
+    },
+    "lines": {
+     "s10": "For a rich Christmas Eve entrée, I’d have the Pomegranate Braised Short Ribs, with brown butter turnip purée, Marcona almonds and roasted Brussels sprouts.",
+     "s20": "If you love beef, I’d go with the Pomegranate Braised Short Ribs. Picture short rib cooked slowly, covered, with pomegranate, a tart winter fruit. It’s rich, with a nutty brown butter turnip purée and crunchy Marcona almonds, a winter plate for Christmas Eve.",
+     "s45": "Since you’re celebrating Christmas Eve and love a rich plate, I’d have the Pomegranate Braised Short Ribs. Short rib is a richly marbled cut from the lower ribs, and braising means cooking it slowly, covered, in a little liquid; here the braise is built on pomegranate, a tart winter fruit. It comes with a turnip purée made nutty with brown butter, Marcona almonds for crunch and roasted Brussels sprouts with browned edges. It’s rich and savory, with a tart edge. Pomegranates and sprouts are winter food, and in old New Orleans Creole families came home from midnight Mass to a réveillon feast."
+    },
+    "say": "Pomegranate Braised Short Ribs: POM-uh-gran-it BRAYZD SHORT ribs. Marcona: mar-KOH-nuh. Purée: pyoo-RAY.",
+    "guest": "A rich Christmas Eve entrée: marbled beef from the lower ribs, cooked slowly with tart pomegranate, with a nutty turnip mash, crunchy almonds of a Spanish variety and browned sprouts.",
+    "why": "The rich beef entrée on the Christmas Eve Menu: short ribs braised with pomegranate, a fruit of the winter table. Offer it to a guest who wants beef with a bright, tart edge.",
+    "origin": "Braised short ribs were on high end and casual American menus alike by 2008, by one trade column, and Korea has its own braised short rib, galbi-jjim. Short ribs braised with pomegranate appear in recent Jewish holiday cooking, and no source gives the dish a single origin. This plate sets the braise with brown butter turnip purée, Marcona almonds and roasted Brussels sprouts.",
+    "serviceNote": "The Christmas Eve page prints no allergen marks for any dish. It lists the short ribs braised with pomegranate, a brown butter turnip purée, Marcona almonds and roasted Brussels sprouts for this one; what else is in it is the kitchen’s to say. Ask the kitchen and confirm at lineup before answering any question about an allergy or a diet.",
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "Short ribs are a cut of beef from the lower part of the rib cage: short lengths of bone with thick layers of meat, fat and connective tissue. Braising, browning the meat and then cooking it slowly, covered, in a little liquid, is the classic treatment: over hours the connective tissue turns to gelatin, which softens the meat and gives the liquid body. Here the braise is built on pomegranate, a tart and lightly sweet fruit picked from late summer and sold into about January, which brings acid against the fat.\n\nThe page prints the beef with a brown butter turnip purée, Marcona almonds and roasted Brussels sprouts. Brown butter is butter cooked until its milk solids turn hazelnut brown; the turnip is a mild, peppery root, lighter than potato. Marcona is a Spanish almond variety, round and flat, softer and sweeter than the common almond and usually fried and salted. The page prints no method: learn at lineup the cut, whether it is on the bone and what goes into the braise."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to the guest who wants beef and something rich, and to anyone who likes a sweet and sour edge on meat. Give the picture first: short rib braised slowly with pomegranate, which works with beef the way cranberry works with turkey. Say: “If you love beef, I’d have the Pomegranate Braised Short Ribs: slow braised with tart pomegranate, with brown butter turnip purée and Marcona almonds.” Then offer the Durban Beaumes-de-Venise Rouge by the glass: its ripe red fruit keeps pace with the pomegranate, and its soft tannin stays smooth beside the sprouts."
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What does pomegranate taste like in a meat dish?\n\nAnswer: It works a lot like cranberry with turkey: tart first and a little sweet, and it cuts through the richness of the beef.\n\nAsked: Is it on the bone?\n\nAnswer: Short ribs are served both ways, on the bone or cut off it. Let me confirm with the kitchen how it comes tonight.\n\nAsked: What’s a Marcona almond?\n\nAnswer: A Spanish variety of almond, rounder and flatter than the common almond and a little sweeter and softer. In Spain they are often fried in olive oil and salted."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is a Christmas Eve dish only: do not offer it on another night. The page prints the beef with a brown butter turnip purée, Marcona almonds and roasted Brussels sprouts, and no method, so do not say it is on the bone, how long it braised or what else is in the liquid until the kitchen tells you. Call the purée turnip, never potato, and do not promise how sweet the pomegranate runs. Allergens: read the service note and confirm at lineup."
+     }
+    ]
+   },
+   "reason": "DRAFT for the fact checker. The Christmas Eve page prints the dish with its line and no price of its own: the menu’s $85 covers it, so it files with fixedPriceOn naming the menu and no price ask. Every fact about short ribs, braising, pomegranate, brown butter, turnip and Marcona almonds rests on the research file named in the source, as the checker amended it in two passes; the Christmas Eve line rests on the season of the fruit and the sprouts and on the New Orleans réveillon, never on a Brennan’s tradition, and what the page does not print is asked of the kitchen.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, second line); research/menu-2026-11-29-pomegranate-braised-short-ribs.json"
+  },
+  {
+   "target": "dish:Pomegranate Braised Short Ribs",
+   "field": "pairing",
+   "value": {
+    "wine": "Domaine de Durban Beaumes-de-Venise Rouge 2024",
+    "why": "Grenache and Syrah from the southern Rhône: ripe red fruit answers the tart, lightly sweet pomegranate, and soft tannin stays smooth beside the sprouts.",
+    "sayIt": "With the short ribs I’d pour the Durban, a Southern Rhône red: ripe and generous, with soft tannins for the pomegranate.",
+    "whyThisWine": "The pomegranate is the hard part: tart and lightly sweet, it makes a wine with less fruit taste thin and a dry, tannic wine taste harsh, and roasted sprouts harden tannin further. A Grenache based red of the southern Rhône brings ripe red fruit that answers the sweetness and soft tannin that stays smooth, with the body for marbled beef.",
+    "palate": "The beef and the brown butter coat the palate with fat and gelatin, and the pomegranate adds a sweet and sour edge. The Durban’s ripe cherry meets that fruit on its own terms, its acidity keeps pace with the sauce, and its soft tannin grips the fat without turning bitter against the sprouts.",
+    "principles": [
+     "sweet",
+     "fat",
+     "tannin"
+    ],
+    "second": "La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+    "secondWhy": "For a guest who wants a brighter red: the Barbera’s high acidity at least matches the pomegranate, and its dark cherry and soft tannin sit easily with the beef.",
+    "stepUp": "",
+    "serve": "Pour as the entrées fire, so it is waiting when the plate lands.",
+    "avoid": "Avoid young, heavily oaked, high tannin Cabernet Sauvignon and light, delicate reds and whites: the pomegranate’s sweetness and the sprouts’ bitterness make hard tannin harsher, and a light wine disappears under the fat.",
+    "zeroProof": "Personality",
+    "zeroProofWhy": "its tart cherry and bubbles answer the tart fruit of the pomegranate and lift the fat of the beef."
+   },
+   "reason": "DRAFT for the fact checker. The pairing for a dish the page prints with no wine: a reading of the present house list, filed with a sommelier ask to confirm it. The research names the Grenache based reds of the southern Rhône for the pomegranate’s sweetness and asks that the wine’s acid at least match the sauce’s; the Durban is that red by the glass, and its own card already names braised short rib.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (the Durban Beaumes-de-Venise Rouge 2024 and La Miraja Barbera d’Asti Superiore 2023, both by the glass; Personality, spirit free); research/menu-2026-11-29-pomegranate-braised-short-ribs.json (taste.hardOnWine, pairingLogic)"
+  },
+  {
+   "target": "dish:Pomegranate Braised Short Ribs",
+   "op": "bottles",
+   "value": {
+    "value": {
+     "wine": "Alain Graillot Crozes-Hermitage 2015",
+     "why": "Northern Rhône Syrah with eleven years: dark fruit, pepper and lively acidity for the pomegranate, and fine tannin for the fat of the rib.",
+     "sayIt": "For the table, I’d open the Crozes-Hermitage: Syrah with eleven years on it, blackberry and pepper, lovely with braised beef."
+    },
+    "classic": {
+     "wine": "CVNE ‘Imperial’ Rioja Reserva 2018",
+     "why": "Rioja Reserva: bright acid and tannin softened by aging, savory notes that suit braised beef, and a Spanish wine beside a Spanish almond.",
+     "sayIt": "I’d love the CVNE Imperial here: Rioja Reserva, cherry, plum and spice with the beef and the almonds."
+    },
+    "splurge": {
+     "wine": "Auguste Clape Cornas 2016",
+     "why": "Traditional Cornas: pure, peppery Syrah with ten years, dark fruit and the acidity and tannin to stand up to marbled beef.",
+     "sayIt": "To celebrate, I’d pour the Cornas 2016: pure, peppery Syrah with ten years of age, ready for the short ribs."
+    },
+    "half": {
+     "wine": "Ridge Vineyards ‘Lytton Springs’ Dry Creek Valley 2021 (375 ml)",
+     "why": "A Zinfandel led field blend: ripe blackberry meets the tart and sweet pomegranate on its own terms, and peppery spice suits the beef.",
+     "sayIt": "For two of you, I’d open a half bottle of Lytton Springs: Zinfandel, blackberry and pepper, lovely with the pomegranate."
+    }
+   },
+   "reason": "DRAFT for the fact checker. The bottles offered with this dish by price: under $100, $100 to $250, over $250, and a half bottle, chosen from the present bottle list for the styles the research names: northern Rhône Syrah (Crozes-Hermitage and Cornas), Rioja Reserva and a balanced Zinfandel.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026) (Graillot Crozes-Hermitage 2015, $90; CVNE Imperial Rioja Reserva 2018, $110; Clape Cornas 2016, $318; Ridge Lytton Springs 2021 375 ml, $70); research/menu-2026-11-29-pomegranate-braised-short-ribs.json (pairingLogic)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "How are the Pomegranate Braised Short Ribs built on Christmas Eve: chuck or plate rib, on the bone or boneless, English cut or flanken; what form of pomegranate goes into the braise (juice, molasses, seeds) and what else is in the liquid (red wine, stock, any spice); is it glazed with the reduced liquid, with seeds or herbs on top; how are the turnip purée, the almonds and the sprouts made; how is it plated? The page prints only Brown Butter Turnip Purée, Marcona Almonds, Roasted Brussels Sprouts.",
+    "askWhom": "chef",
+    "items": [
+     "Pomegranate Braised Short Ribs"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The page prints the garnish and no cut, liquid or method; the technique part says so and the server describes the plate from what the kitchen confirms.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, second line); research/menu-2026-11-29-pomegranate-braised-short-ribs.json (lineupAsks)"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Confirm the first pick for the Pomegranate Braised Short Ribs (the Durban Beaumes-de-Venise Rouge by the glass, with the La Miraja Barbera second and Personality without alcohol) and the bottles (Graillot Crozes-Hermitage 2015, CVNE Imperial Rioja Reserva, Clape Cornas 2016, the Ridge Lytton Springs half) before Christmas Eve service.",
+    "askWhom": "sommelier",
+    "items": [
+     "Pomegranate Braised Short Ribs"
+    ],
+    "until": "Christmas Eve Menu"
+   },
+   "reason": "The pairing and the bottles for a dish the page prints with no wine are a reading of the house list, confirmed before they are said at a table.",
+   "source": "the house wine list in the shipped pack (the catalogue of 28 November 2026)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Braise",
+    "say": "BRAYZ",
+    "toGuest": "Braising usually means browning the meat, then cooking it slowly, covered, in a little liquid for hours. That’s what turns a tough cut like short rib soft.",
+    "items": [
+     "Pomegranate Braised Short Ribs"
+    ]
+   },
+   "reason": "The Christmas Eve Menu prints the word in the dish’s name and no term said what it means.",
+   "source": "research/menu-2026-11-29-pomegranate-braised-short-ribs.json (terms, components, history)"
+  },
+  {
+   "target": "term:+",
+   "op": "add",
+   "value": {
+    "term": "Short rib",
+    "say": "SHORT rib",
+    "toGuest": "Short rib is a well marbled cut of beef from the lower ribs, with lots of connective tissue. Slow cooking melts that into the meat, so it ends up rich.",
+    "items": [
+     "Pomegranate Braised Short Ribs"
+    ]
+   },
+   "reason": "The cut the Christmas Eve dish is named for; no term said where it comes from or why it is braised.",
+   "source": "research/menu-2026-11-29-pomegranate-braised-short-ribs.json (terms, components)"
+  },
+  {
+   "target": "scenario:+",
+   "op": "add",
+   "value": {
+    "title": "Christmas Eve: a guest who worries the short ribs will be sweet",
+    "guest": "Pomegranate with beef? Won’t that be sweet?",
+    "you": "It works a lot like cranberry with turkey: tart first and only a little sweet, and it cuts the richness of the beef. If you like, I’ll ask the kitchen how sweet tonight’s braise runs.",
+    "principle": "Give the guest a picture they already know, and take anything about the house’s own sauce to the kitchen.",
+    "items": [
+     "Pomegranate Braised Short Ribs"
+    ]
+   },
+   "reason": "The question the fruit in the name will draw on the night: the research answers what pomegranate does, and only the kitchen can say how sweet the braise is.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, second line); research/menu-2026-11-29-pomegranate-braised-short-ribs.json (guestQuestions)"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "Pomegranate Braised Short Ribs",
+    "b": "Lamb Shank en Croûte",
+    "difference": "Both are slow braised winter meats. The Pomegranate Braised Short Ribs are a Christmas Eve entrée: beef braised with pomegranate, with brown butter turnip purée, Marcona almonds and roasted Brussels sprouts. The Lamb Shank en Croûte is a lamb shank daube wrapped in puff pastry with a spiced lamb jus.",
+    "ask": "Are you thinking of the beef short ribs on the Christmas Eve menu, or the lamb shank in pastry from our dinner menu?"
+   },
+   "reason": "A guest who asks for the braise on Christmas Eve may mean either; one is served on one night, the other is the lamb braise of the fall menu.",
+   "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (ENTRÉES, second line); the Lamb Shank en Croûte card"
   }
  ]
 }
