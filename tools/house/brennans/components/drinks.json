@@ -379,8 +379,8 @@
 				"back": "French habit and a great coffee port: chicory stretched coffee in Napoleon's blockade and, it is said, in the Civil War. It stayed for its body and cocoa-like bitterness."
 			},
 			"items": [
-				"New Orleans-Style Coffee with Chicory",
-				"Congregation Single-Origin Coffee",
+				"New Orleans Style Coffee",
+				"Single Origin ~ Peru",
 				"Café Glacé de la Maison",
 				"Brennan’s Irish Coffee"
 			],
@@ -407,7 +407,7 @@
 				"Prisoner of Love",
 				"Rumors are Flying",
 				"To Each His Own",
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Five Minutes More",
 				"Personality",
 				"Oh! What It Seemed to Be"
@@ -507,7 +507,7 @@
 				"back": "Hoagy Carmichael, with Jack Brooks, for the 1946 film Canyon Passage; Kay Kyser had the number one. The song is spelled Ole; our menu prints Old."
 			},
 			"items": [
-				"Old Buttermilk Sky"
+				"Ole Buttermilk Sky"
 			],
 			"terms": [],
 			"sources": [
@@ -630,7 +630,7 @@
 			"items": [
 				"Brandy Milk Punch",
 				"Espresso Martini",
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Oh! What It Seemed to Be",
 				"Five Minutes More",
 				"Bodrum",
@@ -725,7 +725,7 @@
 				"back": "Shaking egg white without ice so it whips into a fine foam, then shaking again with ice to chill. It gives a sour its silky body and pale cap."
 			},
 			"items": [
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Oh! What It Seemed to Be"
 			],
 			"terms": [],
@@ -884,7 +884,7 @@
 				"back": "A spirit, a sour part such as lemon, and a sweet part, often with egg white. Old Buttermilk Sky and Five Minutes More follow the pattern."
 			},
 			"items": [
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Oh! What It Seemed to Be",
 				"Five Minutes More",
 				"Apple Crumble"
@@ -921,19 +921,22 @@
 			"kind": "technique",
 			"name": "Cold pressing",
 			"say": "",
-			"explain": "Cold pressing describes extracting juice by pressure. It does not tell a server whether the juice is subsequently heat treated or treated with another pathogen control process.\n\nFDA distinguishes pasteurized and otherwise treated juices from untreated juice. Check the supplier label and bar procedure rather than inferring safety, storage or shelf life from the extraction name.\n\nThe saved Revive menu lists strawberry, apple and pineapple. The supplier and treatment are not confirmed by that list. The extraction term alone is not a description of every production step.",
+			"explain": "Cold pressing describes extracting juice by pressure. It does not tell a server whether the juice is subsequently heat treated or treated with another pathogen control process.\n\nFDA distinguishes pasteurized and otherwise treated juices from untreated juice. Check the supplier label and bar procedure rather than inferring safety, storage or shelf life from the extraction name.\n\nThe menu of 29 November 2026 prints two cold pressed juices: Morning Glow (strawberry, pineapple, basil, apple) and Sunrise (mango, turmeric, orange); the earlier Revive printed strawberry, apple and pineapple. The supplier and treatment are not confirmed by those lists. The extraction term alone is not a description of every production step.",
 			"card": {
 				"front": "Does cold pressed prove a juice is unpasteurized?",
 				"back": "No. It describes extraction. Later heat or nonheat treatment and storage instructions must be checked with the supplier or bar."
 			},
 			"items": [
+				"Morning Glow",
+				"Sunrise",
 				"Revive Cold-Pressed Juice"
 			],
 			"terms": [],
 			"sources": [
 				"research/components-drinks-2026-10-05.md (search 30)",
 				"pages/brennansneworleans-menus-pasted-2026-10-03.txt",
-				"research/brennans-bar-review-2026-10-15.md"
+				"research/brennans-bar-review-2026-10-15.md",
+				"pages/brennansneworleans-breakfast-and-lunch-2026-11-29.txt"
 			]
 		},
 		{
@@ -947,8 +950,8 @@
 				"back": "How they take it, so cream and sugar arrive with it. Then know the choice: chicory coffee, the single origin without chicory, or the cold Café Glacé."
 			},
 			"items": [
-				"New Orleans-Style Coffee with Chicory",
-				"Congregation Single-Origin Coffee",
+				"New Orleans Style Coffee",
+				"Single Origin ~ Peru",
 				"Café Glacé de la Maison"
 			],
 			"terms": [
@@ -1340,7 +1343,7 @@
 				"back": "The roasted root of a hardy plant: body, dark colour and a roasty, cocoa-like bitterness, with no caffeine of its own. New Orleans blends it into its coffee."
 			},
 			"items": [
-				"New Orleans-Style Coffee with Chicory",
+				"New Orleans Style Coffee",
 				"Brennan’s Irish Coffee",
 				"Café Glacé de la Maison",
 				"Espresso Martini",
@@ -1367,8 +1370,8 @@
 				"back": "A roaster with its café in Algiers Point. Single origin means beans from one place, no blend and no chicory; read today's origin from the card."
 			},
 			"items": [
-				"Congregation Single-Origin Coffee",
-				"New Orleans-Style Coffee with Chicory"
+				"Single Origin ~ Peru",
+				"New Orleans Style Coffee"
 			],
 			"terms": [
 				"Congregation Coffee"
@@ -1852,7 +1855,7 @@
 				"Flamingo",
 				"Riviera",
 				"OBX",
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Five Minutes More",
 				"Oh! What It Seemed to Be",
 				"Apple Crumble",
@@ -2201,7 +2204,7 @@
 				"back": "Rested in oak for at least two months and under a year: agave plus vanilla and honey. Volcán reposado, rested in American and European oak, is the base of Old Buttermilk Sky."
 			},
 			"items": [
-				"Old Buttermilk Sky"
+				"Ole Buttermilk Sky"
 			],
 			"terms": [
 				"Volcán",
@@ -2223,7 +2226,7 @@
 				"back": "Old Buttermilk Sky uses fig liqueur with tequila; Oh! What It Seemed to Be uses fig syrup with Lyre's, no spirit. Both add lemon, cinnamon and egg white."
 			},
 			"items": [
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Oh! What It Seemed to Be"
 			],
 			"terms": [],
@@ -2243,7 +2246,7 @@
 				"back": "Old Buttermilk Sky and Oh! What It Seemed to Be. It adds silky texture and a pale cap, not flavour; egg questions go to the service note and lineup."
 			},
 			"items": [
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Oh! What It Seemed to Be"
 			],
 			"terms": [],
@@ -2264,7 +2267,7 @@
 				"back": "Old Buttermilk Sky, Oh! What It Seemed to Be and the Apple Crumble. A syrup carries the flavour smoothly; ground cinnamon would sit gritty."
 			},
 			"items": [
-				"Old Buttermilk Sky",
+				"Ole Buttermilk Sky",
 				"Oh! What It Seemed to Be",
 				"Apple Crumble"
 			],
@@ -2644,6 +2647,24 @@
 				"research/components-drinks-2026-10-05.md (search 51)",
 				"pages/brennansneworleans-menus-pasted-2026-10-03.txt"
 			]
+		},
+		{
+			"key": "bar-pimms-cup",
+			"kind": "story",
+			"name": "Pimm’s and the Pimm’s Cup",
+			"say": "PIMZ",
+			"explain": "Pimm’s No. 1 Cup is a gin based English fruit cup, bottled at about 25 percent alcohol, first made at James Pimm’s oyster bar in London sometime between 1823 and 1840 and sold as the house cup. Long with lemonade, fruit and cucumber, it became the Pimm’s Cup, the English summer drink.\n\nNew Orleans claims it too: the Napoleon House in the French Quarter has long made a Pimm’s Cup with a cucumber its house drink. Our Everything’s Peachy at Bubbles adds peach liqueur and tops it with sparkling wine.",
+			"card": {
+				"front": "What is Pimm’s, and where does New Orleans come in?",
+				"back": "A gin based English fruit cup from James Pimm’s London oyster bar; the Napoleon House made the Pimm’s Cup a French Quarter drink."
+			},
+			"items": [
+				"Everything’s Peachy"
+			],
+			"terms": [],
+			"sources": [
+				"research/menu-2026-11-29-new-regular-items.json (everythingsPeachy)"
+			]
 		}
 	],
 	"compare": [
@@ -2712,7 +2733,7 @@
 					"ref": "Irish Coffee",
 					"label": "The canon Irish Coffee",
 					"same": "Irish whiskey, hot coffee and brown sugar under a float of lightly whipped cream, never stirred.",
-					"different": "Ours uses dark roast coffee with chicory and names Tullamore D.E.W.; the canon leaves the coffee and whiskey open."
+					"different": "Ours uses dark roast coffee with chicory and names Jameson Triple Triple; the canon leaves the coffee and whiskey open."
 				},
 				{
 					"app": "table",
@@ -2912,7 +2933,7 @@
 			]
 		},
 		{
-			"item": "New Orleans-Style Coffee with Chicory",
+			"item": "New Orleans Style Coffee",
 			"entries": [
 				{
 					"app": "ledger",
@@ -2931,7 +2952,7 @@
 			]
 		},
 		{
-			"item": "Congregation Single-Origin Coffee",
+			"item": "Single Origin ~ Peru",
 			"entries": [
 				{
 					"app": "classic",
@@ -2970,6 +2991,30 @@
 					"label": "A spirit-free fruit classic",
 					"same": "A bright, sweet, spirit-free fruit drink with pineapple.",
 					"different": "The Cinderella mixes juices with lemon, grenadine and soda; ours is a cold-pressed strawberry, apple and pineapple juice."
+				}
+			]
+		},
+		{
+			"item": "Morning Glow",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Cinderella",
+					"label": "A spirit-free fruit classic",
+					"same": "A bright, sweet, spirit-free fruit drink with pineapple.",
+					"different": "The Cinderella mixes juices with lemon, grenadine and soda; ours is a cold pressed juice of strawberry, pineapple, basil and apple."
+				}
+			]
+		},
+		{
+			"item": "Sunrise",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Cinderella",
+					"label": "A spirit-free fruit classic",
+					"same": "A bright, spirit-free fruit drink built on orange.",
+					"different": "The Cinderella shakes orange, pineapple and lemon juice with grenadine and tops it with soda; ours is a cold pressed juice of mango, turmeric and orange."
 				}
 			]
 		},
@@ -3029,7 +3074,7 @@
 			]
 		},
 		{
-			"item": "Old Buttermilk Sky",
+			"item": "Ole Buttermilk Sky",
 			"entries": [
 				{
 					"app": "ledger",
@@ -3189,6 +3234,18 @@
 					"label": "A Frangelico coffee drink",
 					"same": "Frangelico's hazelnut, which can be poured into hot coffee.",
 					"different": "The Nutty Irishman pairs it with Irish cream; ours adds Nocello walnut and whipped cream over chicory coffee."
+				}
+			]
+		},
+		{
+			"item": "Everything’s Peachy",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Pimm's Cup",
+					"label": "The Pimm’s classic",
+					"same": "A long drink built on Pimm’s No. 1, with cucumber and fruit.",
+					"different": "The Pimm’s Cup is lengthened with sparkling lemonade; ours adds peach liqueur and lemon and is topped with sparkling wine."
 				}
 			]
 		}

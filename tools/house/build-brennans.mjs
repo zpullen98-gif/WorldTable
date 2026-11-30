@@ -403,17 +403,17 @@ const ALIASES = [
 	[/cherries jubilee|\bjubilee\b/i, 'Cherries Jubilee'], [/lemon tart/i, 'Lemon Tart'], [/tarte tatin/i, 'Pineapple Tarte Tatin'],
 	[/catalina island/i, 'Catalina Island'], [/black hills/i, 'Black Hills'], [/tomato tostada|\btostada\b/i, 'Creole Tomato Tostada'],
 	[/blackened tofu|\btofu\b/i, 'Blackened Tofu'], [/smoked cauliflower/i, 'Smoked Cauliflower'], [/french toast/i, 'Framboise French Toast'],
-	[/creole caesar|\bcaesar\b/i, 'Creole Caesar'], [/pecan gulf fish|pecan fish/i, 'Pecan Gulf Fish'], [/crab & corn omelette|\bomelette\b/i, 'Crab & Corn Omelette'],
+	[/creole caesar|\bcaesar\b/i, 'Creole Caesar'], [/pecan (?:gulf )?fish|pecan redfish/i, 'Pecan Redfish'], [/crab & corn omelette|\bomelette\b/i, 'Crab & Corn Omelette'],
 	[/shrimp & grits|shrimp and grits/i, 'New Orleans Shrimp & Grits'], [/duck confit waffle|duck waffle/i, 'Duck Confit Waffle'],
-	[/louisiana oysters/i, 'Louisiana Oysters'], [/crab claws/i, 'Louisiana Crab Claws'], [/grand isle|jewel oysters|raw oysters|\boysters\b/i, 'Grand Isle Jewel Oysters'],
+	[/louisiana oysters/i, 'Louisiana Oysters'], [/crab claws/i, 'Louisiana Crab Claws'], [/grande? isle|jewel oysters|raw oysters|\boysters\b/i, 'Grande Isle Jewel Oysters'],
 	[/milk punch/i, 'Brandy Milk Punch'], [/bloody bull/i, 'Bloody Bull'], [/dulce de leche/i, 'Dulce de Leche'], [/sazerac/i, 'Classic Sazerac'],
 	[/irish coffee/i, 'Brennan’s Irish Coffee'], [/moulin d.issan/i, 'Moulin d’Issan Bordeaux Supérieur 2023'], [/\bdurban\b/i, 'Domaine de Durban Beaumes-de-Venise Rouge 2024'],
 	[/bread pudding/i, 'New Orleans Bread Pudding'], [/\bbiscuit\b/i, 'Buttermilk Biscuit'], [/cheddar grits|(?<!shrimp & |shrimp and )\bgrits\b/i, 'Cheddar Grits'],
 	[/brabant potatoes|\bpotatoes\b/i, 'Brabant Potatoes'], [/egg any style/i, 'Egg Any Style'], [/\bbacon\b/i, 'Thick-Cut Bacon'],
 	[/petite filet|\bfilet\b/i, 'Petite Filet Mignon'], [/baked apple/i, 'Baked Apple'], [/coffee cake/i, 'Café Brûlot Coffee Cake'],
-	[/papillote/i, 'Gulf Fish en Papillote'], [/the snickers/i, 'The Snickers'], [/bbq lobster|\blobster\b/i, 'Louisiana BBQ Lobster'],
-	[/rohan duck|duck breast/i, 'Roasted Rohan Duck Breast'], [/redfish/i, 'Redfish Véronique'], [/poussin|\bhen\b/i, 'Poussin à la Moutarde'],
-	[/hanger steak/i, 'Creole Hanger Steak'], [/steak tartare(?! cannoli)|\btartare\b(?! cannoli)/i, 'Steak Tartare with Rye'], [/\bcannoli\b/i, 'Steak Tartare Cannoli'], [/blackberry trifle|\btrifle\b/i, 'Blackberry Trifle'],
+	[/papillote/i, 'Redfish en Papillote'], [/the snickers/i, 'The Snickers'], [/bbq lobster|\blobster\b/i, 'Louisiana BBQ Lobster'],
+	[/rohan duck|duck breast/i, 'Roasted Rohan Duck Breast'], [/(?<!pecan )\bredfish\b(?! en papillote| bouillabaisse)|v[eé]ronique/i, 'Redfish Véronique'], [/poussin|\bhen\b/i, 'Poussin à la Moutarde'],
+	[/hanger steak/i, 'Creole Hanger Steak'], [/steak tartare(?! cannoli)|\btartare\b(?! cannoli)/i, 'Montreal Spiced Steak Tartare'], [/\bcannoli\b/i, 'Steak Tartare Cannoli'], [/blackberry trifle|\btrifle\b/i, 'Blackberry Trifle'],
 	[/succotash/i, 'Succotash'], [/shells & cheese|shells and cheese/i, 'Shells & Cheese'], [/maggie/i, 'Maggie’s Mushrooms'], [/rice dressing/i, 'South Louisiana Rice Dressing'],
 	[/creamed spinach/i, 'Creamed Spinach'], [/sausage/i, 'Housemade Pork Sausage Patty'], [/leflaive/i, 'Domaine Leflaive Mâcon-Verzé 2022 (Coravin)'],
 	[/gainey/i, 'Gainey Estate Vineyards Chardonnay 2023'], [/berres|riesling/i, 'C.H. Berres ‘Old Vines’ Riesling 2022'], [/banyuls/i, 'Domaine La Tour Vieille Banyuls Reserva NV'],
@@ -425,10 +425,10 @@ const ALIASES = [
 	[/yellowstone/i, 'Yellowstone'], [/miami beach/i, 'Miami Beach'], [/niagara falls/i, 'Niagara Falls'], [/\bhavana\b/i, 'Havana'], [/acapulco/i, 'Acapulco'],
 	[/flamingo/i, 'Flamingo'], [/birdcage/i, 'Birdcage'], [/spoonbill/i, 'Spoonbill'], [/thompson.s dream/i, 'Thompson’s Dream'], [/origin story/i, 'Origin Story'],
 	[/brennan.s bloody mary/i, 'Brennan’s Bloody Mary'], [/champagne cocktail/i, 'Brennan’s Champagne Cocktail'],
-	[/chicory coffee|coffee with chicory/i, 'New Orleans-Style Coffee with Chicory'], [/caf[eé] glac[eé]/i, 'Café Glacé de la Maison'],
-	[/single.origin/i, 'Congregation Single-Origin Coffee'], [/\brevive\b|cold.pressed juice/i, 'Revive Cold-Pressed Juice'],
-	[/spiced nuts/i, 'Creole Spiced Nuts'], [/meat pies?/i, 'Crawfish Meat Pies'], [/pink sauce/i, 'Fries with Pink Sauce'], [/fried pickles/i, 'Fried Pickles'],
-	[/popcorn shrimp/i, 'Popcorn Shrimp'], [/cheese board/i, 'Cheese Board'], [/roost burger/i, 'Roost Burger']
+	[/chicory coffee|coffee with chicory|new orleans.style coffee/i, 'New Orleans Style Coffee'], [/caf[eé] glac[eé]/i, 'Café Glacé de la Maison'],
+	[/single.origin/i, 'Single Origin ~ Peru'], [/\brevive\b|cold.pressed juice/i, 'Revive Cold-Pressed Juice'],
+	[/spiced (?:mixed )?nuts/i, 'Creole Spiced Mixed Nuts'], [/meat pies?/i, 'Crawfish Meat Pies'], [/pink sauce/i, 'French Fries'], [/fried pickles/i, 'Fried Pickles'],
+	[/popcorn shrimp/i, 'Popcorn Shrimp'], [/cheese board/i, 'Cheese Board'], [/roost burger/i, 'The Roost Burger']
 ];
 
 /* ---------- the model ---------- */
@@ -962,7 +962,9 @@ function newItem(list, v, n) {
 	const base = {
 		name: v.name, section: v.section, signature: false, meals: [...v.meals], price: unpriced ? '' : v.price, prices: unpriced ? [] : v.prices.map((p) => ({ meal: p.meal, printed: p.printed })),
 		parts: Object.assign({}, v.parts), lines: Object.assign({}, v.lines), serviceNote: v.serviceNote || '',
-		say: v.say, guest: v.guest, why: v.why, pairs: v.pairs || '', origin: v.origin || '', kept: Array.isArray(v.kept) ? v.kept.map((k) => ({ q: k.q, a: k.a })) : []
+		say: v.say, guest: v.guest, why: v.why, pairs: v.pairs || '', origin: v.origin || '', kept: Array.isArray(v.kept) ? v.kept.map((k) => ({ q: k.q, a: k.a })) : [],
+		/* The name its id is minted from, kept when a later entry renames it (the menus of 29 November 2026). */
+		idName: v.name
 	};
 	if (list === 'dishes') {
 		need(str(v.description), 'its menu line');
@@ -1245,7 +1247,8 @@ const byName = new Map();
 const nameOf = (list, rec) => rec[KEY[list]];
 for (const list of ['dishes', 'wines', 'cocktails']) for (const r of clean[list]) {
 	r.id = idFor(list, slug(r.idName || r.name));
-	byName.set(slug(r.name), r.id);
+	/* Past records sort last; a name a served record already holds stays the served record's (the menus of 29 November 2026). */
+	if (!(byName.has(slug(r.name)) && lib.isPast(r))) byName.set(slug(r.name), r.id);
 	if (r.idName && slug(r.idName) !== slug(r.name)) byName.set(slug(r.idName), r.id);
 }
 /* A former name (see formerNames above) resolves only where no record carries it now. */
@@ -1271,7 +1274,7 @@ const zeroIds = new Map(clean.cocktails.filter((c) => c.zeroProof).map((c) => [s
 /* The guide names a zero-proof pick in its own words; a pick that is not a drink's name exactly is
    read here. The breakfast tasting's Congregation Coffee & Chicory is the house's chicory coffee
    (the tasting page names it Brennan's Private Blend Congregation Coffee & Chicory, gap-fill-2). */
-const ZERO_ALIASES = [[/^congregation coffee (&|and) chicory$/i, 'New Orleans-Style Coffee with Chicory']];
+const ZERO_ALIASES = [[/^congregation coffee (&|and) chicory$/i, 'New Orleans Style Coffee']];
 function zeroIdFor(text) {
 	if (!text) return '';
 	const direct = zeroIds.get(slug(text));
@@ -1672,9 +1675,15 @@ function producerFrom(p, need, where) {
 	}
 	return out;
 }
+/* Two records may carry one name when an override renames a record onto the name of a past one (the
+   Chateau Espagnole of 29 November 2026 became the Roasted Chateaubriand, and the earlier Roasted
+   Chateaubriand is past). A fragment written under the name means the record that always carried it;
+   one written under the former name reaches the renamed record below, by formerNames. */
+const renamedInto = new Set(['dishes', 'wines', 'cocktails'].flatMap((list) => clean[list].filter((r) => (r.formerNames || []).length).map((r) => r.id)));
+const firstOf = (rows) => (rows.length > 1 ? rows.find((x) => !renamedInto.has(x.id)) || rows[0] : rows[0]);
 const exactItem = (name) => {
 	for (const list of ['dishes', 'wines', 'cocktails']) {
-		const r = house[list].find((x) => x.name === name) || house[list].find((x) => slug(x.name) === slug(name));
+		const r = firstOf(house[list].filter((x) => x.name === name)) || firstOf(house[list].filter((x) => slug(x.name) === slug(name)));
 		if (r) return { list, rec: r };
 	}
 	/* A name the record answered to before an override renamed it (formerNames), as the pairings resolve it. */

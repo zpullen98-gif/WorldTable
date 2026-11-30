@@ -6808,6 +6808,80 @@
 				"research/winelist/producers-c.json elena-walch",
 				"page:binwise-wine-list-2026-11-28.txt lines 165, 6635, 6640 and 16606"
 			]
+		},
+		{
+			"key": "wine-story-pierre-sparr",
+			"kind": "story",
+			"name": "Pierre Sparr of Sigolsheim",
+			"say": "SHPAR; SEE-gol-shime",
+			"explain": "Pierre Sparr is an Alsace house whose family story begins at Sigolsheim, in the heart of Alsace, in 1680, when the family winery was founded in the village. Sigolsheim and its vineyards were destroyed in the Second World War, and the house was rebuilt after 1945. Since 2009 the name has belonged to the Cave de Beblenheim, a growers’ cooperative.\n\nTwo of its wines are ours: the Pierre Sparr Brut Rosé Crémant d’Alsace by the glass, all Pinot Noir made the Champagne way, and the Pinot Gris poured with the fourth course of the breakfast tasting. Both say Sparr, so name the right one.",
+			"card": {
+				"front": "Where is Pierre Sparr, and how old is the house?",
+				"back": "At Sigolsheim in Alsace, a house whose family story goes back to 1680; since 2009 it has belonged to the Cave de Beblenheim cooperative."
+			},
+			"items": [
+				"Pierre Sparr Pinot Gris Alsace 2023",
+				"Pierre Sparr Brut Rosé Crémant d’Alsace NV"
+			],
+			"terms": [],
+			"sources": [
+				"research/menu-2026-11-29-new-regular-items.json (wines.pierreSparrPinotGris)"
+			]
+		},
+		{
+			"key": "wine-region-tokaj",
+			"kind": "story",
+			"name": "Tokaj and Royal Tokaji",
+			"say": "TOH-kai",
+			"explain": "Tokaj is a wine region of northeast Hungary, famous for sweet wine for centuries and one of the first in Europe to rank its vineyards and fix its borders, in the eighteenth century. Its grapes are chiefly Furmint, with Hárslevelű and Yellow Muscat; Furmint keeps a bright acidity even when the berries shrivel and take noble rot.\n\nRoyal Tokaji was founded at Mád in 1990, after the fall of Communism, with some sixty local growers. Its Late Harvest is picked by partial bunch selection, ripe, overripe and nobly rotten berries together, with a few months in Hungarian oak. It is not an Aszú, the wine of berries picked one by one.",
+			"card": {
+				"front": "What is the difference between a late harvest Tokaji and an Aszú?",
+				"back": "Late harvest is picked by the bunch, ripe and nobly rotten berries together; Aszú is made from rotten berries picked one by one."
+			},
+			"items": [
+				"Royal Tokaji ‘Late Harvest’ Tokaji 2019"
+			],
+			"terms": [],
+			"sources": [
+				"research/menu-2026-11-29-new-regular-items.json (wines.royalTokajiLateHarvest)"
+			]
+		},
+		{
+			"key": "wine-story-roumieu-barsac",
+			"kind": "story",
+			"name": "Château Roumieu of Barsac",
+			"say": "roo-MYUH; bar-SAHK",
+			"explain": "Château Roumieu is a family estate in Barsac, the village within Sauternes, on red sands over limestone rich in fossil shells. Its Sauternes is mostly Sémillon with Sauvignon Blanc and a little Muscadelle, made sweet by noble rot, the grapes picked in passes as the rot spreads.\n\nIt is a different property from Château Roûmieu-Lacoste, also of Barsac; do not mix the two. The dessert menu prints the 2024, a very young Sauternes, vivid with honey, apricot and candied citrus, as the pair for the New Orleans Bread Pudding.",
+			"card": {
+				"front": "Which Roumieu is on our dessert menu?",
+				"back": "Château Roumieu, a family estate in Barsac on red sands over limestone, Sémillon led; not Château Roûmieu-Lacoste, a different Barsac property."
+			},
+			"items": [
+				"Château Roumieu Sauternes 2024"
+			],
+			"terms": [],
+			"sources": [
+				"research/menu-2026-11-29-new-regular-items.json (wines.chateauRoumieu)"
+			]
+		},
+		{
+			"key": "wine-region-muscat-beaumes-de-venise",
+			"kind": "story",
+			"name": "Muscat de Beaumes-de-Venise",
+			"say": "moos-KAH duh bohm duh vuh-NEEZ",
+			"explain": "Muscat de Beaumes-de-Venise is a sweet fortified white of the southern Rhône, made an appellation by a decree of 1945 and made only from Muscat à petits grains. Grape spirit stops the fermentation partway, so the grape’s own sugar stays, a vin doux naturel at about 15 percent alcohol.\n\nThe vines lie in Beaumes-de-Venise and Aubignan on the southern slopes of the Dentelles de Montmirail. Domaine de Durban, the Leydier family’s estate high above the village, makes the one on our dessert menu, and its dry red is on our glass list.",
+			"card": {
+				"front": "What is Muscat de Beaumes-de-Venise?",
+				"back": "A sweet fortified white of the southern Rhône from Muscat à petits grains, its fermentation stopped with grape spirit; an appellation since 1945."
+			},
+			"items": [
+				"Domaine de Durban Muscat de Beaumes-de-Venise 2021",
+				"Domaine de Durban Beaumes-de-Venise Rouge 2024"
+			],
+			"terms": [],
+			"sources": [
+				"research/menu-2026-11-29-new-regular-items.json (wines.durbanMuscat)"
+			]
 		}
 	],
 	"compare": [

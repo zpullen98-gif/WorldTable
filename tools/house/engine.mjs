@@ -255,7 +255,18 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    _staging/nov28-cut2.base-edits.mjs. The counts stand as the 15:47 cut had them: 293 wines, 86 dishes,
    646 asks, 12 disputes, 18 sources. Stamped at the minute of its build, never ahead of the clock and
    later than every tombstone. */
-export const EDITION_BUILT_AT = '2026-11-28T20:24:00.000Z';
+/* The 22:12 edition of 30 November 2026 is the menus and Christmas Eve edition, read from the restaurant's
+   pages of 29 November 2026: the regular menus audited against the pages (prices, names, printed lines,
+   sections, past filings, the tastings and the sweep), their new records (three dishes, the breakfast
+   tasting's fourth course, four dessert pours, a cocktail and two juices), and the Christmas Eve Menu of
+   24 December 2026 as a meal of its own with its twelve new dishes and the two the house already serves.
+   From eight staged chunks (nov29-new, nov29-regular, xmas-dishes-pilot, xmas-dishes-a to d, xmas-menu)
+   merged into overrides.json, six staged fragments into components/dishes.json, wines.json and
+   drinks.json, and the base edits of _staging/nov29-regular.base-edits.mjs. The counts move with it: 102
+   dishes, 35 cocktails (8 spirit-free), 45 wines on the menus (MENU_WINES), 3 tastings, 20 sources, 71
+   pairings, 6 Bubbles snacks. Stamped at the minute of its build, never ahead of the clock and later than
+   every tombstone. */
+export const EDITION_BUILT_AT = '2026-11-30T22:12:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -377,7 +388,7 @@ export const LEFT_Q = 'Why did it leave the menu?';
    wine:+ add whose value says list "bottle", and every dish a 'bottles' entry names. A count passed
    in `expect` stands instead (a test, or an integrator holding the edition to a figure it states). */
 export const OVERRIDES = path.join(DIR, 'overrides.json');
-export const MENU_WINES = 40;
+export const MENU_WINES = 45;
 export function overrideCounts(file = OVERRIDES) {
 	const out = { bottles: 0, tiered: 0 };
 	if (!fs.existsSync(file)) return out;
@@ -465,12 +476,12 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	const eq = (what, got, want) => { if (got !== want) out.push(`${what}: ${got}, expected ${want}`); };
 	const ge = (what, got, want) => { if (got < want) out.push(`${what}: ${got}, expected at least ${want}`); };
 	const inSection = (names) => (house.dishes || []).filter((d) => names.includes(d.section)).length;
-	eq('dishes', n('dishes'), 86);
+	eq('dishes', n('dishes'), 102);
 	eq("children's plates", inSection(CHILD_SECTIONS), 8);
-	eq('Bubbles snacks', inSection([SNACK_SECTION]), 7);
-	eq('cocktails', n('cocktails'), 32);
-	eq('spirit-free cocktails', zero, 6);
-	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 118);
+	eq('Bubbles snacks', inSection([SNACK_SECTION]), 6);
+	eq('cocktails', n('cocktails'), 35);
+	eq('spirit-free cocktails', zero, 8);
+	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 137);
 	const bottles = (house.wines || []).filter((w) => w.list === 'bottle');
 	eq('wines on the menus (list glass)', n('wines') - bottles.length, MENU_WINES);
 	eq("the floor's bottles (list bottle, from the overrides' wine:+ adds)", bottles.length, expect.bottles);
@@ -478,15 +489,15 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	for (const w of bottles) if (!w.size || !w.bottle) out.push(`bottle ${w.name}: a bottle on the list carries its size and bottle price`);
 	const tiered = (house.dishes || []).filter((d) => d.pairing && d.pairing.value && d.pairing.value.bottles).length;
 	eq("dishes with bottle tiers (from the overrides' bottles entries)", tiered, expect.tiered);
-	eq('tastings', n('tastings'), 2);
-	eq('sources', (house.sources || []).length, 18);
+	eq('tastings', n('tastings'), 3);
+	eq('sources', (house.sources || []).length, 20);
 	ge('terms', n('lexicon'), 115);
 	ge('scenarios', n('scenarios'), 33);
 	ge('mix-ups', n('mixUps'), 4);
 	ge('must-knows', n('mustKnows'), 12);
 	ge('askAtLineup', n('askAtLineup'), 60);
 	const pairings = (house.dishes || []).filter((d) => d.pairing && d.pairing.value && d.pairing.value.wineId).length;
-	eq('pairings', pairings, 55);
+	eq('pairings', pairings, 71);
 	const disputeText = JSON.stringify(house.disputes || []).toLowerCase();
 	for (const [name, re] of [
 		['the Hussarde Champagne', /lafitte/],

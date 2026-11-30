@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 279,
+	"count": 269,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -97,11 +97,6 @@
 			"path": "model.dishes[0].pairing.zeroProofText",
 			"before": "For guests skipping the milk punch: Café Glacé de la Maison — its cardamom-clove syrup echoes the baked-apple spice.",
 			"after": "For guests skipping the milk punch: Café Glacé de la Maison, its cardamom-clove syrup echoes the baked-apple spice."
-		},
-		{
-			"path": "model.dishes[0].pairing.zeroProofWhy",
-			"before": "For guests skipping the milk punch — its cardamom-clove syrup echoes the baked-apple spice.",
-			"after": "For guests skipping the milk punch, its cardamom-clove syrup echoes the baked-apple spice."
 		},
 		{
 			"path": "model.dishes[1].description",
@@ -223,11 +218,6 @@
 			"after": "Our New Orleans-style coffee with chicory: roast and gentle bitterness balance the sweet mousse and berries."
 		},
 		{
-			"path": "model.dishes[5].pairing.zeroProof",
-			"before": "New Orleans–style coffee with chicory",
-			"after": "New Orleans-style coffee with chicory"
-		},
-		{
 			"path": "model.dishes[6].lines.s10",
 			"before": "Our Café Brûlot Coffee Cake — chicory coffee and bittersweet chocolate, pecans, spiced citrus glaze and whipped crème fraîche.",
 			"after": "Our Café Brûlot Coffee Cake: chicory coffee and bittersweet chocolate, pecans, spiced citrus glaze and whipped crème fraîche."
@@ -247,16 +237,6 @@
 			"path": "model.dishes[6].pairing.zeroProofText",
 			"before": "New Orleans–style coffee with chicory — the classic — or the Café Glacé de la Maison if the guest wants it cold.",
 			"after": "New Orleans-style coffee with chicory, the classic, or the Café Glacé de la Maison if the guest wants it cold."
-		},
-		{
-			"path": "model.dishes[6].pairing.zeroProof",
-			"before": "New Orleans–style coffee with chicory",
-			"after": "New Orleans-style coffee with chicory"
-		},
-		{
-			"path": "model.dishes[6].pairing.zeroProofWhy",
-			"before": "the classic — or the Café Glacé de la Maison if the guest wants it cold.",
-			"after": "the classic, or the Café Glacé de la Maison if the guest wants it cold."
 		},
 		{
 			"path": "model.dishes[7].pairing.sayIt",
@@ -867,19 +847,15 @@
 			"after": "The menu prints no description. At lineup, learn the mushroom varieties, how they’re cooked, who Maggie is, and whether it’s vegetarian (butter, stock), then tighten these lines."
 		},
 		{
-			"path": "model.dishes[41].description",
-			"before": "Invented in 1951 at Brennan’s — bananas, butter, brown sugar, cinnamon, rum, housemade vanilla ice cream, flambéed tableside (minimum 2 people per order)",
-			"after": "Invented in 1951 at Brennan’s: bananas, butter, brown sugar, cinnamon, rum, housemade vanilla ice cream, flambéed tableside (minimum 2 people per order)"
-		},
-		{
 			"path": "model.dishes[41].lines.s10",
 			"before": "Bananas Foster — invented here in 1951 — flambéed right at your table and spooned over our vanilla ice cream.",
 			"after": "Bananas Foster, invented here in 1951, flambéed right at your table and spooned over our vanilla ice cream."
 		},
 		{
 			"path": "model.dishes[41].serviceNote",
-			"before": "Minimum 2 people per order ($14). Seed it with the entrée order. The printed menu says rum; Brennan’s own published recipe also uses banana liqueur — follow the house procedure you’re trained on. TABLESIDE SAFETY: (1) Set the cart where nothing hangs overhead and away from drapes, décor and air vents; clear menus, napkins and paper from it. (2) Guests seated and back from the cart; no one leaning in; watch children, loose sleeves and long hair. (3) Measure the rum into a small vessel first — never pour from the bottle near a flame. (4) Pull the pan off the flame to add rum, then tilt the far edge toward the flame to ignite, away from you and the guests. (5) Never add alcohol to a lit pan. (6) Keep a lid or cover within reach to smother, and know where the extinguisher is. (7) Let the flame burn out before plating; turn the burner off before you leave the cart. Flambéing doesn’t remove all the alcohol — tell guests who avoid it. Dairy (butter, ice cream); ice cream likely contains egg. On the breakfast tasting it comes with Congregation Coffee & Chicory.",
-			"after": "Minimum 2 people per order ($14). Seed it with the entrée order. The printed menu says rum; Brennan’s own published recipe also uses banana liqueur, follow the house procedure you’re trained on. TABLESIDE SAFETY: (1) Set the cart where nothing hangs overhead and away from drapes, décor and air vents; clear menus, napkins and paper from it. (2) Guests seated and back from the cart; no one leaning in; watch children, loose sleeves and long hair. (3) Measure the rum into a small vessel first, never pour from the bottle near a flame. (4) Pull the pan off the flame to add rum, then tilt the far edge toward the flame to ignite, away from you and the guests. (5) Never add alcohol to a lit pan. (6) Keep a lid or cover within reach to smother, and know where the extinguisher is. (7) Let the flame burn out before plating; turn the burner off before you leave the cart. Flambéing doesn’t remove all the alcohol, tell guests who avoid it. Dairy (butter, ice cream); ice cream likely contains egg. On the breakfast tasting it comes with Congregation Coffee & Chicory."
+			"before": "Minimum 2 people per order ($14). Seed it with the entrée order. The printed menu says rum; Brennan’s own published recipe also uses banana liqueur — follow the house procedure you’re trained on. TABLESIDE SAFETY: (1) Set the cart where nothing hangs overhead and away from drapes, décor and air vents; clear menus, napkins and paper from it. (2) Guests seated and back from the cart; no one leaning in; watch children, loose sleeves and long hair. (3) Measure the rum into a small vessel first — never pour from the bottle near a flame. (4) Pull the pan off the flame to add rum, then tilt the far edge toward the flame to ignite, away from you and the guests. (5) Never add alcohol to a lit pan. (6) Keep a lid or cover within reach to smother, and know where the extinguisher is. (7) Let the flame burn out before plating; turn the burner off before you leave the cart. Flambéing doesn’t remove all the alcohol — tell guests who avoid it. Dairy (butter, ice cream); ice cream likely contains egg. On the breakfast tasting it comes with Congregation Coffee & Chicory. The menu prints: Pair, Royal Tokaji \"Late Harvest\" Tokaji, Hungary 2019, $16.",
+			"after": "Minimum 2 people per order ($14). Seed it with the entrée order. The printed menu says rum; Brennan’s own published recipe also uses banana liqueur, follow the house procedure you’re trained on. TABLESIDE SAFETY: (1) Set the cart where nothing hangs overhead and away from drapes, décor and air vents; clear menus, napkins and paper from it. (2) Guests seated and back from the cart; no one leaning in; watch children, loose sleeves and long hair. (3) Measure the rum into a small vessel first, never pour from the bottle near a flame. (4) Pull the pan off the flame to add rum, then tilt the far edge toward the flame to ignite, away from you and the guests. (5) Never add alcohol to a lit pan. (6) Keep a lid or cover within reach to smother, and know where the extinguisher is. (7) Let the flame burn out before plating; turn the burner off before you leave the cart. Flambéing doesn’t remove all the alcohol, tell guests who avoid it. Dairy (butter, ice cream); ice cream likely contains egg. On the breakfast tasting it comes with Congregation Coffee & Chicory. The menu prints: Pair, Royal Tokaji \"Late Harvest\" Tokaji, Hungary 2019, $16.",
+			"override": 7153
 		},
 		{
 			"path": "model.dishes[41].pairing.sayIt",
@@ -947,11 +923,6 @@
 			"after": "New Orleans-style coffee with chicory: roast and bitterness balance sweet cherries and ice cream."
 		},
 		{
-			"path": "model.dishes[42].pairing.zeroProof",
-			"before": "New Orleans–style coffee with chicory",
-			"after": "New Orleans-style coffee with chicory"
-		},
-		{
 			"path": "model.dishes[43].parts.main",
 			"before": "Bread pudding — bread baked in a sweet custard",
 			"after": "Bread pudding, bread baked in a sweet custard"
@@ -973,15 +944,10 @@
 			"after": "New Orleans-style coffee with chicory: roast and bitterness cut the caramel’s sweetness."
 		},
 		{
-			"path": "model.dishes[43].pairing.zeroProof",
-			"before": "New Orleans–style coffee with chicory",
-			"after": "New Orleans-style coffee with chicory"
-		},
-		{
 			"path": "model.dishes[44].serviceNote",
-			"before": "PEANUTS — confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin — ask the kitchen for vegetarian guests. Dinner Tasting Menu, Fifth Course.",
-			"after": "PEANUTS, confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin, ask the kitchen for vegetarian guests. Dinner Tasting Menu, Fifth Course.",
-			"override": 3438
+			"before": "PEANUTS — confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin — ask the kitchen for vegetarian guests. The dessert menu of 29 November 2026 prints it at $15.00; the Dark Chocolate Crémeux is the fifth course of the Dinner Tasting Menu. The menu prints: Pair, M. Chapoutier Banyuls, FR 2012, $18.",
+			"after": "PEANUTS, confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin, ask the kitchen for vegetarian guests. The dessert menu of 29 November 2026 prints it at $15.00; the Dark Chocolate Crémeux is the fifth course of the Dinner Tasting Menu. The menu prints: Pair, M. Chapoutier Banyuls, FR 2012, $18.",
+			"override": 7355
 		},
 		{
 			"path": "model.dishes[44].pairing.sayIt",
@@ -999,14 +965,10 @@
 			"after": "New Orleans-style coffee with chicory: its roast and bitterness balance milk chocolate and caramel."
 		},
 		{
-			"path": "model.dishes[44].pairing.zeroProof",
-			"before": "New Orleans–style coffee with chicory",
-			"after": "New Orleans-style coffee with chicory"
-		},
-		{
 			"path": "model.dishes[45].serviceNote",
-			"before": "Eggs (meringue, mousse), dairy, gluten (pastry). The lightest dessert — suggest it after a rich meal.",
-			"after": "Eggs (meringue, mousse), dairy, gluten (pastry). The lightest dessert, suggest it after a rich meal."
+			"before": "Eggs (meringue, mousse), dairy, gluten (pastry). The lightest dessert — suggest it after a rich meal. The menu prints: Pair, Domaine De Durban Muscat De Beaumes-de-Venise 2021, $13.",
+			"after": "Eggs (meringue, mousse), dairy, gluten (pastry). The lightest dessert, suggest it after a rich meal. The menu prints: Pair, Domaine De Durban Muscat De Beaumes-de-Venise 2021, $13.",
+			"override": 7156
 		},
 		{
 			"path": "model.dishes[45].pairing.sayIt",
@@ -1256,8 +1218,9 @@
 		},
 		{
 			"path": "model.cocktails[1].serviceNote",
-			"before": "Contains beef — not vegetarian (offer the Brennan’s Bloody Mary, $11, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol.",
-			"after": "Contains beef: not vegetarian (offer the Brennan’s Bloody Mary, $11, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol."
+			"before": "Contains beef — not vegetarian (offer the Brennan’s Bloody Mary, $12, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol.",
+			"after": "Contains beef: not vegetarian (offer the Brennan’s Bloody Mary, $12, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol.",
+			"override": 7219
 		},
 		{
 			"path": "model.cocktails[2].serviceNote",
@@ -1380,8 +1343,9 @@
 		},
 		{
 			"path": "model.mixUps[2].difference",
-			"before": "The breakfast/lunch hanger ($38) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise — steak and eggs. The dinner hanger ($42) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp — spicier, with no egg.",
-			"after": "The breakfast/lunch hanger ($38) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise, steak and eggs. The dinner hanger ($42) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp, spicier, with no egg."
+			"before": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise — steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp — spicier, with no egg.",
+			"after": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise, steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp, spicier, with no egg.",
+			"override": 7232
 		},
 		{
 			"path": "model.mixUps[2].ask",
@@ -1415,18 +1379,6 @@
 			"path": "model.mustKnows[3].title",
 			"before": "Traditional Breakfast at Brennan’s — $80",
 			"after": "Traditional Breakfast at Brennan’s, $80"
-		},
-		{
-			"path": "model.mustKnows[6].body",
-			"before": "Brennan's first won the Wine Spectator Grand Award in 1983, lost the cellar to Katrina in 2005 when a month without power cooked about 35,000 bottles, and won it back in 2021 after rebuilding to more than 15,000 bottles, with Burgundy and Champagne the deep end of the list; the Wine Spectator listing shows about 3,600 selections and more than 19,000 bottles, deepest in Burgundy, Bordeaux and California. Confirm the award years from the listing at lineup. The Wines by the Glass sheet of 15 November 2026 pours three by Coravin: Rare 2012, the Louis Jadot Les Pucelles 2008 and the Domaine de Courcel Pommard 2007. The restaurant’s own “Cocktails & Wine by the Glass” page shows an older, different glass list (e.g., Drouhin Chablis, Peter Michael, Rare 2013) — check the list you’re handed on shift.",
-			"after": "Brennan's first won the Wine Spectator Grand Award in 1983, lost the cellar to Katrina in 2005 when a month without power cooked about 35,000 bottles, and won it back in 2021 after rebuilding to more than 15,000 bottles, with Burgundy and Champagne the deep end of the list; the Wine Spectator listing shows about 3,600 selections and more than 19,000 bottles, deepest in Burgundy, Bordeaux and California. Confirm the award years from the listing at lineup. The Wines by the Glass sheet of 15 November 2026 pours three by Coravin: Rare 2012, the Louis Jadot Les Pucelles 2008 and the Domaine de Courcel Pommard 2007. The restaurant’s own “Cocktails & Wine by the Glass” page shows an older, different glass list (e.g., Drouhin Chablis, Peter Michael, Rare 2013), check the list you’re handed on shift.",
-			"override": 6101
-		},
-		{
-			"path": "model.mustKnows[7].body",
-			"before": "Classic eye openers: Bloody Bull $13, Brandy Milk Punch $12, Brennan’s Bloody Mary $11 (pickled okra, spicy beans), Brennan’s Irish Coffee $12. Coffee $11: New Orleans– style with chicory, a single origin from Congregation Coffee (the menu prints a Papua New Guinea, roasted for Brennan's), and Café Glacé de la Maison (chicory cold brew, cardamom-clove syrup, orange flower cold foam). Revive cold-pressed juice $10. Congregation roasts in Algiers; Congregation rotates its single origins, so read the current one from the coffee card on shift.",
-			"after": "Classic eye openers: Bloody Bull $13, Brandy Milk Punch $12, Brennan’s Bloody Mary $11 (pickled okra, spicy beans), Brennan’s Irish Coffee $12. Coffee $11: New Orleans-style with chicory, a single origin from Congregation Coffee (the menu prints a Papua New Guinea, roasted for Brennan's), and Café Glacé de la Maison (chicory cold brew, cardamom-clove syrup, orange flower cold foam). Revive cold-pressed juice $10. Congregation roasts in Algiers; Congregation rotates its single origins, so read the current one from the coffee card on shift.",
-			"override": 5345
 		},
 		{
 			"path": "model.mustKnows[8].body",

@@ -23,6 +23,16 @@ const house = JSON.parse(fs.readFileSync(PACK, 'utf8')).house;
 const dishNames = new Set(house.dishes.map((d) => d.name));
 const allItems = new Set([...house.dishes, ...house.cocktails, ...house.wines].map((d) => d.name));
 const termNames = new Set(house.lexicon.map((t) => t.term));
+/* A name an override renamed onto the name of another record (the Chateau Espagnole of 29 November 2026
+   became the Roasted Chateaubriand while the earlier Roasted Chateaubriand is past) stays the name the
+   fragments reach the renamed record by, as the builder resolves it (formerNames); here it counts as
+   that record's current name. */
+const former = new Map();
+for (const e of JSON.parse(fs.readFileSync(path.join(HERE, '..', 'overrides.json'), 'utf8')).entries) {
+	const m = /^dish:(.+)$/.exec(e.target || '');
+	if (m && e.field === 'name' && e.op === 'set' && !allItems.has(m[1]) && dishNames.has(e.value)) former.set(m[1], e.value);
+}
+const canon = (n) => (allItems.has(n) ? n : former.get(n) || n);
 
 const recipes = new Set(JSON.parse(fs.readFileSync(path.join(WT, 'src/lib/data/recipes.index.json'), 'utf8')).map((r) => r.slug));
 const techniques = new Set(JSON.parse(fs.readFileSync(path.join(WT, 'src/lib/data/techniques.json'), 'utf8')).map((t) => t.slug));
@@ -101,7 +111,8 @@ for (const c of comps) {
 	if (!fw || fw > 14) bad(`${at}: card front is ${fw} words, at most 14`);
 	if (bw < 20 || bw > 45) bad(`${at}: card back is ${bw} words, the range is 20 to 45`);
 	if (!Array.isArray(c.items) || !c.items.length) bad(`${at}: no items`);
-	for (const i of c.items || []) {
+	for (const i0 of c.items || []) {
+		const i = canon(i0);
 		if (!allItems.has(i)) bad(`${at}: item "${i}" is not in the pack`);
 		else if (!dishNames.has(i)) bad(`${at}: item "${i}" is not a dish`);
 		perItem.set(i, (perItem.get(i) || 0) + 1);
@@ -117,9 +128,9 @@ for (const c of comps) {
 const compared = new Set();
 for (const row of frag.compare || []) {
 	const at = `compare ${row.item}`;
-	if (!dishNames.has(row.item)) bad(`${at}: not a pack dish`);
-	if (compared.has(row.item)) bad(`${at}: compared twice`);
-	compared.add(row.item);
+	if (!dishNames.has(canon(row.item))) bad(`${at}: not a pack dish`);
+	if (compared.has(canon(row.item))) bad(`${at}: compared twice`);
+	compared.add(canon(row.item));
 	const es = row.entries || [];
 	if (es.length < 1 || es.length > 2) bad(`${at}: ${es.length} entries, one or two`);
 	if (es.length === 2 && es[0].app === 'classic' && es[1].app !== 'classic') bad(`${at}: classic before an in-app match`);

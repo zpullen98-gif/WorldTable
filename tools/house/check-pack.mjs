@@ -116,7 +116,9 @@ for (const d of house.dishes) {
 	const child = CHILD_SECTIONS.includes(d.section);
 	/* A sides section is the menus' Sides or a section ending " sides" (engine.mjs isSidesSection). */
 	const side = isSidesSection(d.section);
-	if (!side && !child && d.section !== SNACK_SECTION && !d.pairing) F(`dish ${d.name} lacks a pairing`);
+	/* A past dish is read, never sold, and keeps the pairing it had: a side or a bar snack filed as past
+	   (the Succotash and the Crawfish Meat Pies of 29 November 2026) never had one to keep. */
+	if (!side && !child && d.section !== SNACK_SECTION && !d.pairing && !lib.isPast(d)) F(`dish ${d.name} lacks a pairing`);
 	if (child && (d.pairing || d.pairs)) F(`dish ${d.name} is a child's plate and carries a pairing; none is ever invented for one`);
 	if (!d.say || !d.guest) F(`dish ${d.name} lacks say or guest`);
 	if (!side && !d.why) F(`dish ${d.name} lacks a why line`);
@@ -142,8 +144,9 @@ for (const c of house.cocktails) {
 }
 /* Every zero-proof pick a pairing names in its words resolves to a drink when the house pours one by that name. */
 const coffees = house.dishes.filter((d) => d.pairing && d.pairing.value.zeroProofId && /coffee/i.test((drinkIds.get(d.pairing.value.zeroProofId) || {}).family || '')).length;
-/* The guide's 9 coffee picks and, from the 12:30 edition of 17 October 2026, the Chocolate Crémeux's chicory coffee (the sommelier's pick for the chocolate course, on the Snickers' precedent). */
-if (coffees !== 10) F(`${coffees} pairings take a coffee as their zero-proof pick, expected the guide's 9 and the Chocolate Crémeux's chicory coffee`);
+/* The guide's 9 coffee picks and, from the 12:30 edition of 17 October 2026, the Chocolate Crémeux's chicory coffee (the sommelier's pick for the chocolate course, on the Snickers' precedent).
+   From the 22:12 edition of 30 November 2026: the Café Glacé is past, so the Baked Apple, the Turtle Soup and the Duck Confit Waffle take the Personality, and the new Brûléed Grapefruit takes the chicory coffee: 8. */
+if (coffees !== 8) F(`${coffees} pairings take a coffee as their zero-proof pick, expected 8: the guide's 9 less the three the Café Glacé left, the Dark Chocolate Crémeux's chicory coffee and the Brûléed Grapefruit's`);
 
 /* The edition rule: one stamp, Date.parse(house.pack.builtAt), on every mark, kept note and record. */
 const EDITION = house.pack ? Date.parse(house.pack.builtAt) : NaN;
