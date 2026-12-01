@@ -660,24 +660,24 @@
    "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
    "field": "lines.s10",
    "op": "set",
-   "value": "López de Heredia Viña Cubillo, a ten-year-old Rioja Crianza from Haro: mellow, for the Roost Burger.",
-   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "value": "López de Heredia Viña Cubillo, a Rioja Crianza from Haro: mellow, for the Roost Burger.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept; and programme C, the age taken out of the line",
    "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
   },
   {
    "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
    "field": "lines.s20",
    "op": "set",
-   "value": "Viña Cubillo is López de Heredia’s youngest red, mostly Tempranillo from Haro in Rioja Alta, now ten years old: dried cherry, strawberry and leather, light tannin and lively acidity. Lovely with the short rib and bacon of the Roost Burger.",
-   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "value": "Viña Cubillo is López de Heredia’s youngest red, mostly Tempranillo from Haro in Rioja Alta, now: dried cherry, strawberry and leather, light tannin and lively acidity. Lovely with the short rib and bacon of the Roost Burger.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept; and programme C, the age taken out of the line",
    "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
   },
   {
    "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
    "field": "lines.s45",
    "op": "set",
-   "value": "López de Heredia Viña Cubillo Rioja Crianza 2016 comes from a family bodega in Haro, Rioja Alta: Tempranillo with Garnacha, Graciano and Mazuelo. The grapes are picked by hand, fermented in old wooden vats and aged about three years in old American oak from the bodega’s own cooperage, so the oak reads as mellow spice. At ten years: dried cherry, strawberry, leather and gentle spice, with light tannin and lively acidity. It is the value bottle for the Roost Burger. We pour it at 60 to 63°F in a Bordeaux glass, no decanting. Founded in 1877, the house has changed nothing on purpose.",
-   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "value": "López de Heredia Viña Cubillo Rioja Crianza 2016 comes from a family bodega in Haro, Rioja Alta: Tempranillo with Garnacha, Graciano and Mazuelo. The grapes are picked by hand, fermented in old wooden vats and aged about three years in old American oak from the bodega’s own cooperage, so the oak reads as mellow spice. Today: dried cherry, strawberry, leather and gentle spice, with light tannin and lively acidity. It is the value bottle for the Roost Burger. We pour it at 60 to 63°F in a Bordeaux glass, no decanting. Founded in 1877, the house has changed nothing on purpose.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept; and programme C, the age taken out of the line",
    "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
   },
   {
@@ -687,6 +687,1142 @@
    "value": "Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018 is Riesling from the Kranklei, a parcel of Ürzig’s steep Würzgarten, the spice garden, on red slate and volcanic sandstone above the Mosel. The gold capsule is the grower’s own mark of a richer Spätlese, from riper grapes, not a legal category. Sweet and light: white peach, apricot, lime, spice and slate, with electric acidity. It is the value bottle for the Framboise French Toast and the Lemon Tart, bright beside lemon. We pour it at 46 to 50°F in a small dessert glass, from an ice bucket. The family estate is at Erden.",
    "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
    "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Riveyrac Rivesaltes 1975",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Riveyrac Rivesaltes 1975 is Grenache and Grenache Gris from Rivesaltes, near Perpignan in Roussillon. It is a vin doux naturel: grape spirit goes in partway through fermentation, so the grape’s own sugar stays and nothing sweet is added; then it ages for decades in old casks, where air turns it amber. Today: caramel, walnut, quince, marmalade, coffee and spice, with a delicate acidity. It is the classic with the World Famous Bananas Foster, echoing its brown sugar and rum. We pour it at 55 to 60°F in a small port glass; no decanting. Eight growers founded its cooperative cellar at Salses-le-Château in 1909.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine de la Romanée-Conti Echézeaux Grand Cru 2015",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine de la Romanée-Conti Echézeaux Grand Cru 2015 is Pinot Noir from a Grand Cru in Flagey-Echézeaux, above the Clos de Vougeot, where the domaine holds a parcel. The domaine ferments whole bunches and ages long in new oak, for perfume and lift over weight. Today: red and black cherry with rose and spice, fresh, silky and more open than its siblings. It crowns a celebration with duck, squab, veal or beef tenderloin, or stands alone. The sommelier opens it and decides on decanting; we pour at 60 to 63°F in large Burgundy bowls. The domaine dates from 1869 and owns Romanée-Conti and La Tâche entire.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Margaux 1er Cru Classé 2007",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Château Margaux is led by Cabernet Sauvignon, with Merlot, Cabernet Franc and Petit Verdot, from Margaux in the southern Médoc. Today it tastes of cassis, violet and rose, with cedar and silky, fine tannin. It suits the Roasted Chateaubriand and lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Margaux 1er Cru Classé 2007",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Margaux 1er Cru Classé 2007 is the first growth of the Margaux appellation in the southern Médoc, the château that shares its name with the village. Cabernet Sauvignon leads Merlot, Cabernet Franc and Petit Verdot on gravel croupes, and lots kept out of the grand vin go to Pavillon Rouge. Today it gives rose and violet over cassis and cedar, silky and fine: perfume before power. It suits lamb, beef tenderloin and roast veal. We serve it at 61 to 64°F in a Bordeaux glass, decanted by the sommelier. In 1787 an American minister to France named it among four growths of the first quality.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Baumard’s Clos Sainte Catherine is sweet Chenin Blanc from the Coteaux du Layon in Anjou: quince, baked apple, honey and a little ginger, bright with acidity, for the brown sugar glaze of the Baked Apple and the whiskey caramel of the New Orleans Bread Pudding.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006 is Chenin Blanc from a single named vineyard on the Layon slopes of Anjou, in the Loire. Made at moderate sweetness, between the dry and the noble rot styles, it keeps for decades on Chenin’s searching acidity. Today: quince, baked apple, honey, apricot and a little ginger. It is the value bottle for the Baked Apple, the New Orleans Bread Pudding and the Pineapple Tarte Tatin, echoing glaze and caramel. We pour it at 46 to 50°F in a small dessert glass, from an ice bucket. Baumard is a family estate at Rochefort-sur-Loire.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Georges Roumier ‘Clos de la Bussière’ Morey-Saint-Denis Premier Cru 2014",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Georges Roumier Clos de la Bussière Morey-Saint-Denis Premier Cru 2014 is Pinot Noir from a walled clos the domaine owns alone, though its cellars sit in Chambolle-Musigny. Whole bunches are used sparingly and oak with restraint, and this clos shows the darker, earthier face of the house. Today: dark cherry and plum, earth, iron and spice, firm yet silky. That earth answers the shiitakes and rice grits in the Blackened Tofu, our celebration bottle for it. We pour at 60 to 63°F in a Burgundy bowl, opened thirty minutes ahead or briefly decanted, as the sommelier advises. Georges Roumier founded the domaine in 1924.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Pétrus Pomerol 1980",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Pétrus 1980 from Pomerol: velvety Merlot today, for the Roasted Chateaubriand or on its own as the evening’s event.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Pétrus Pomerol 1980",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Pétrus is almost entirely Merlot, from a small outcrop of blue clay in Pomerol, on the Right Bank. Today it should taste of dried plum and fig, truffle, leather and earth, soft and velvety. Keep the food simple: the Roasted Chateaubriand, or the bottle alone.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Pétrus Pomerol 1980",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Pétrus Pomerol 1980 is almost entirely Merlot, from the buttonhole of blue clay atop the Pomerol plateau. It is made in tiny quantities from that one vineyard, and carries no rank, since Pomerol was never classified. Today expect truffle, leather and earth around dried plum and fig, soft as velvet, every old bottle its own. It suits a quiet, simple course, roast squab, duck or beef, or the bottle alone. We stand it upright well ahead; the sommelier opens it with an old cork tool and decants it off its sediment at 61 to 64°F. The name is Latin for Peter, whose portrait the label carries.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Sandeman Late Bottled Vintage Port 1999",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Sandeman’s 1999 is Late Bottled Vintage Port, Douro red grapes from one year aged in wood, then long in bottle: dark cherry, plum, fig and spice, sweet and mellow, for the Cherries Jubilee and the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Sandeman Late Bottled Vintage Port 1999",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Sandeman Late Bottled Vintage Port 1999 is Port from the Douro, red grapes of one year kept four to six years in wood before bottling, and long in bottle since. Today, a mature garnet: dark cherry, plum, fig, spice and a little chocolate, generous, with softened tannin and a long finish. It is the value bottle for the Cherries Jubilee, meeting its black cherries and Luxardo sauce after the flambé. We stand it upright, decant it off any sediment and serve it at 60 to 64°F in a port glass. George Sandeman founded the house in London in 1790; its caped Don was drawn in 1928.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Dom Pérignon P2 2006 is the prestige vintage of Moët & Chandon in Épernay, always Chardonnay and Pinot Noir, released at its second plénitude. The house holds that each vintage has three peaks, and P2 is this 2006 kept about Today its lees. It is deep and smoky: toasted brioche, hazelnut, candied citrus and a little smoke, with creamy bubbles and a very long finish. It suits the grand moment at the table, raw oysters and rich plates. We pour it at 48 to 52°F in a white-wine glass. It is named for Dom Pierre Pérignon, the Benedictine monk of Hautvillers, who died in 1715.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2013",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Joseph Phelps Insignia from the Napa Valley: polished blackcurrant and cedar today, for the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2013",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Insignia is Joseph Phelps’s Cabernet-led blend with the other Bordeaux grapes, from Napa: today it’s rich and polished, blackcurrant, cocoa and cedar, grand with the Roasted Chateaubriand or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2013",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Joseph Phelps Insignia Napa Valley 2013 is a Cabernet Sauvignon led blend with the other Bordeaux grapes from the estate’s Napa vineyards, the mix changing with every vintage, aged in new French oak. Today it is rich and polished: blackcurrant, black cherry, cocoa, cedar and violet, with fine, firm tannin. It wants prime steaks and lamb at a celebration. We pour it at 60 to 64°F in a large Bordeaux glass, decanted forty-five minutes ahead, leaving any sediment behind. First made in 1974, it was one of California’s first proprietary blends, sold under its own name rather than a grape’s, more than a decade before Meritage.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Auguste Clape Cornas 2016",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Clape’s Cornas is traditional Syrah from the steep granite of the Northern Rhône: blackberry, violet, pepper and smoke, with firm tannin opening. Lovely with lamb or the Creole Hanger Steak.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Auguste Clape Cornas 2016",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Auguste Clape Cornas 2016 is Syrah from Cornas, a small, steep granite amphitheater at the south of the Northern Rhône, where the red is Syrah alone. It is made the traditional way: whole bunches, old foudres, no new oak and no filtering. Today it tastes of black cherry and blackberry, violet, pepper, smoke and earth, with firm tannin starting to open, so it wants lamb, venison or a peppery steak. We serve it at 61 to 64°F in a large red glass, decanted about an hour ahead. Auguste Clape founded this family estate in Cornas, and his son and grandson carry it on.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Taylor Fladgate Vintage Port 1977",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Taylor Fladgate 1977 Vintage Port from the Douro: refined, for the Cherries Jubilee.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Taylor Fladgate Vintage Port 1977",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Taylor Fladgate’s 1977 is Vintage Port from native Douro red grapes, a declared year, long in bottle: dried cherry, plum, violet and spice, sweet but refined, its dried cherry meeting the flambéed black cherries and Luxardo sauce of the Cherries Jubilee.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Taylor Fladgate Vintage Port 1977",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Taylor Fladgate Vintage Port 1977 is Port from the Douro, native red grapes built on Quinta de Vargellas and Terra Feita, from a declared year. The house style is structure: firm, tannic Port bottled young and slow to mature in glass. Today: dried cherry, plum, violet, fig, spice and a little cedar, sweet but refined, with a long, elegant finish. It is the celebration bottle for the Cherries Jubilee, poured after the flambé. The sommelier draws the old cork with a two-prong opener and decants it off the crust; we pour at 60 to 64°F. Its story begins in 1692 with an English merchant, Job Bearsley.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Ridge’s Monte Bello is a Cabernet-led blend from a high limestone ridge in the Santa Cruz Mountains, south of San Francisco: today, blackcurrant, cedar, graphite and mint, fresh and firm, for the Roasted Chateaubriand or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Ridge Monte Bello Santa Cruz Mountains 2012 is a Cabernet Sauvignon led blend with Merlot and a little Petit Verdot and Cabernet Franc, grown at about 800 meters on a limestone ridge above the San Andreas fault, and aged in American oak. Today it is savory and fresh: blackcurrant, cedar, graphite, mint and earth, with fine, firm tannin. It suits roast beef or lamb. We decant it forty-five minutes ahead, leaving any sediment, and pour it at 60 to 64°F in a large Bordeaux glass. The Monte Bello 1971 came fifth among the reds at Paris in 1976, and first at the rematch of 2006.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Trimbach Gewurztraminer Vendanges Tardives 2007",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Trimbach Gewurztraminer Vendanges Tardives 2007 is late harvest Gewürztraminer from the family house at Ribeauvillé in Alsace. Vendanges Tardives grapes are picked by hand, with no sugar added, and the wine waits eighteen months before sale. Today it is rich and perfumed: lychee, rose, candied ginger, cinnamon, baked apple and honey, sweet and full, with a gently fresh finish. It is the celebration bottle for the Baked Apple, its spice echoing the crumble and glaze. We pour it at 46 to 50°F in a small dessert glass, from an ice bucket. Founded in 1626, Trimbach is known above all for bone dry Riesling.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Henri Gouges ‘Les Pruliers’ Nuits-Saint-Georges Premier Cru 2016",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Gouges’ Les Pruliers is Premier Cru Pinot Noir from the south side of Nuits-Saint-Georges: dark cherry and plum, earth and a little spice, firm but softening. That earthy depth stands up to the Roasted Rohan Duck Breast, and the fruit meets its cane syrup peaches.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Henri Gouges ‘Les Pruliers’ Nuits-Saint-Georges Premier Cru 2016",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Henri Gouges Les Pruliers Nuits-Saint-Georges Premier Cru 2016 is Pinot Noir from a Premier Cru on the south side of the town, farmed organically by a fourth-generation family domaine and built firm to age. Today it gives dark cherry, plum, earth and spice, the structure easing into a long, savory finish. That earthy weight holds its own with the Roasted Rohan Duck Breast while the fruit picks up the cane syrup-glazed peaches: our classic bottle for the duck. We open it twenty to thirty minutes ahead and pour at 60 to 63°F in a Burgundy bowl. Henri Gouges helped lead Burgundy to estate bottling.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Penfolds ‘Grange’ Shiraz 2004",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Penfolds Grange 2004, South Australian Shiraz: dense and powerful, for the Roasted Chateaubriand at a celebration.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Penfolds ‘Grange’ Shiraz 2004",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Penfolds Grange Shiraz 2004 is mostly Shiraz with a little Cabernet Sauvignon, blended across old South Australian vineyards rather than one site and finished in new American oak hogsheads. Today, it gives blackberry, plum, mocha, liquorice, leather and spice, dense and powerful, the tannin softening into a long finish. It is for big beef at a celebration, prime steak or beef tenderloin, and for lamb. Our sommelier presents it, stood upright ahead and decanted forty-five minutes before pouring, off the sediment, at 60 to 64°F in large Bordeaux glasses. Max Schubert, Penfolds’ chief winemaker, studied Bordeaux in 1950 and made the first experimental Grange in 1951.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Mirabelle Brut Rosé North Coast NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "The Mirabelle Brut Rosé is the North Coast label of Schramsberg, the Calistoga house: Pinot Noir and Chardonnay from cool vineyards in Carneros, the Sonoma Coast, Anderson Valley and Marin, made the Champagne way and left Today its lees. It's a sparkling rosé, not Champagne, dry, with red berry fruit and fresh bubbles, and bubbles love salt, so it's made for fried bar snacks. We pour it at 43 to 46°F in a flute or tulip, easing the cork out with a quiet sigh and pouring in two stages. Schramsberg's Blanc de Blancs was poured at the Toast to Peace in Beijing in 1972.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Latour Pauillac 1er Cru Classé 2005",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Latour is Cabernet Sauvignon with Merlot from southern Pauillac, by the Gironde. Today it is still young: blackcurrant, cassis, cedar and walnut, deep, with firm tannin. It wants the Roasted Chateaubriand, and the sommelier decants it well ahead.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Clos L’Église Pomerol 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Clos L’Église Pomerol 2019 is Merlot with Cabernet Franc grown on a small estate on the Pomerol plateau, on Bordeaux’s Right Bank, run by one family since 1997. The vines are farmed organically, and the wine spends sixteen to twenty-four months in new French oak. Today it is still young: black cherry, plum, mocha, violet and spice, rich and polished with a long finish. It suits duck, lamb and beef. We serve it at 61 to 64°F in a Bordeaux glass, decanted an hour ahead. In French a clos is a walled vineyard and l’église the church; it is not L’Église-Clinet, a different Pomerol.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Huet’s Le Mont Moelleux is sweet Chenin Blanc from Vouvray in the Loire: honeyed quince, baked apple, chamomile and beeswax, as sweet as the brown sugar glaze of the Baked Apple, with fresh acidity that lifts its crème fraîche.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009 is Chenin Blanc from Le Mont, one of Huet’s three biodynamic vineyards in Vouvray, in the Loire. Huet makes its Chenin sec, demi-sec and moelleux, and moelleux means sweet. Today, golden: honeyed quince, baked apple, chamomile and beeswax, with Chenin’s fresh acidity and a long, mineral finish. It is the classic with the Baked Apple, as sweet as its brown sugar glaze, its acidity lifting the crème fraîche. We pour it at 46 to 50°F in a small dessert glass, from an ice bucket. Victor Huet founded the domaine in 1928, and Le Mont joined it in 1957.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château d’Yquem Sauternes 2007",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château d’Yquem Sauternes 2007 is Sémillon with Sauvignon Blanc from a hilltop estate in Sauternes. Pickers pass through the rows again and again for berries shriveled by noble rot, the wine is aged in new oak, and in poor years none is made. Today: apricot, honey, candied orange, pineapple, vanilla and saffron, rich, with fresh acidity and an endless finish. It is the celebration bottle for the New Orleans Bread Pudding, a match for the custard. The sommelier presents it; small pours at 50 to 54°F in a small white wine glass, from an ice bucket. Thomas Jefferson ordered it for himself and George Washington.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Talbot Saint-Julien 4ème Cru Classé 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Talbot Saint-Julien 4ème Cru Classé 2019 is a fourth growth of the 1855 classification, between Pauillac and Margaux: Cabernet Sauvignon with Merlot, aged in French oak. Today it tastes of blackcurrant and plum, cedar and cigar box, medium to full, with firm but fine tannin. That structure meets the tenderloin of the Roasted Chateaubriand, and the cedar and fruit stand up to its rich sauce Espagnole. We serve it at 61 to 64°F in a Bordeaux glass, decanted about an hour ahead, opened as the order goes in. It is named for John Talbot, the English commander killed at Castillon in 1453, when England lost Bordeaux.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Graham’s Vintage Port 1983",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Graham’s 1983 Vintage Port from the Douro: nutty, for The Snickers.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Graham’s Vintage Port 1983",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Graham’s 1983 is Vintage Port from native Douro red grapes, the rich Graham’s style mellowed in bottle: dried cherry, fig, toffee and walnut, sweet and long, with a nutty depth for the nougat ice cream and roasted peanuts of The Snickers.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Gloria Saint-Julien 2017",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Château Gloria 2017 from Saint-Julien: cassis and cedar, supple now, for the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Gloria Saint-Julien 2017",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Gloria is Saint-Julien, Cabernet Sauvignon with Merlot and Petit Verdot: cassis, plum and cedar with fresh, fine tannin. The 2017 is open now for the Roasted Chateaubriand and its sauce Espagnole.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Gloria Saint-Julien 2017",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Gloria is the Saint-Julien estate Henri Martin built from 1942, parcel by parcel, out of vines he bought from the classed growths around it; it came together long after 1855, so it stands outside that ranking. The 2017 is 61 percent Cabernet Sauvignon with Merlot, Petit Verdot and a little Cabernet Franc, aged 14 months in French oak. Saint-Julien largely escaped the April frost that year, and the wine is fresh: cassis and plum, cedar and a touch of violet, medium bodied. Its tannin has softened, so it meets the tenderloin and the sauce Espagnole of the Roasted Chateaubriand after a short decant.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Hexamer is Riesling Spätlese from Meddersheim on the Nahe: honey, baked apple and apricot with a touch of petrol, sweet enough for the brown sugar and rum of the World Famous Bananas Foster, with acidity that cuts the butter.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010 is Riesling from the Rheingrafenberg at Meddersheim, on the Nahe, between the Mosel and the Rhine. Spätlese is a later harvest of riper grapes, and this one is made sweet. Today: honey, baked apple, apricot, a little petrol and spice, the marks of aged Riesling, over racy acidity. It is the value bottle for the World Famous Bananas Foster, sweet enough for the caramel and sharp enough to lighten the butter. We pour it at 46 to 50°F in a small dessert glass, from an ice bucket with water. The family estate also makes it dry, as a Trocken.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Canon Saint-Émilion Premier Grand Cru Classé 1946",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Château Canon 1946 from Saint-Émilion’s limestone, harvested the year Brennan’s opened: delicate today, to close a birthday dinner.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Canon Saint-Émilion Premier Grand Cru Classé 1946",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Château Canon is Merlot with Cabernet Franc from the limestone plateau beside the town of Saint-Émilion, harvested in 1946, the year Brennan’s opened. Today expect dried cherry, rose petal, mushroom and a chalky freshness. It suits the Roasted Chateaubriand or Maggie’s Mushrooms.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Canon Saint-Émilion Premier Grand Cru Classé 1946",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Canon Saint-Émilion Premier Grand Cru Classé 1946 is Merlot with Cabernet Franc from a walled vineyard on the limestone plateau just west of the town of Saint-Émilion. Ours comes from 1946, the year Brennan’s opened. Today, expect a pale, fragile wine: rose petal and mushroom around dried cherry, with the chalky freshness limestone gives. It suits roast chicken or mushrooms, or a quiet glass to close a birthday dinner. The sommelier stands it upright a day ahead, eases out the cork with a two-prong opener, never a Coravin, and decants it off the sediment at 60 to 64°F. It is not Canon-la-Gaffelière, a different estate.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Armand Rousseau ‘Clos Saint Jacques’ Gevrey-Chambertin Premier Cru 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Armand Rousseau Clos Saint Jacques Gevrey-Chambertin Premier Cru 2019 is Pinot Noir from a Premier Cru above Gevrey-Chambertin that many place beside the Grand Crus, and Rousseau owns the lion’s share. Destemmed, it is built deep and savory on tannin and length rather than sweetness. Today it is still young: dark cherry, raspberry and spice, deep yet refined. It wants beef, lamb or game. The sommelier decants it, usually an hour ahead; we pour at 60 to 63°F in large Burgundy bowls. In the 1930s, when Burgundy usually left the cellar in cask for a merchant, Rousseau was already bottling under its own name.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Romanée-Conti is a Grand Cru of under two hectares in Vosne-Romanée, owned entire by the domaine that takes its name: Pinot Noir today, red and black fruit, rose, spice and earth, weightless and silky. Keep the food simple, the Roasted Chateaubriand or the wine alone.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014 is Pinot Noir from a Vosne-Romanée vineyard of under two hectares, owned whole by the domaine named after it. Made with whole bunches and aged long in new oak, it comes to a few hundred cases a year. Today, red and black fruit meet rose and spice over earth, weightless, silky and endlessly long. Keep the plate simple: squab, duck, beef tenderloin or the wine alone. The sommelier presents, opens and decides on decanting; we pour at 60 to 63°F in large Burgundy bowls. The Prince de Conti bought the vineyard in 1760, and it took his name.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Mouton-Rothschild Pauillac 1er Cru Classé 2005",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Mouton is Pauillac led by Cabernet Sauvignon, with Merlot and Cabernet Franc, and today it tastes of cassis, blackberry, cedar and coffee, opulent and long. It wants the Roasted Chateaubriand, and every vintage wears a different artist’s label.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Mouton-Rothschild Pauillac 1er Cru Classé 2005",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Mouton-Rothschild Pauillac 1er Cru Classé 2005 is Cabernet Sauvignon with Merlot and Cabernet Franc from a first growth in Pauillac, promoted from second growth in 1973, the one change ever made to the 1855 ranking of the reds. Made in an opulent style with sweet new oak, today it shows coffee, cedar, blackberry and cassis, the firm tannin softening, the finish very long. It suits rich beef and lamb. We serve it at 61 to 64°F in a Bordeaux glass; the sommelier decants it an hour or more ahead. Since 1945 each label has carried the work of a different artist, paid in wine.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Jean Grivot Echézeaux Grand Cru 2011",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Grivot’s Echézeaux Grand Cru 2011: silky red Burgundy today, the celebration bottle for the Roasted Rohan Duck Breast.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Jean Grivot Echézeaux Grand Cru 2011",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Grivot’s Echézeaux is Grand Cru Pinot Noir from the slope between Vosne-Romanée and the Clos de Vougeot: dark cherry, rose, spice and forest floor, silky and long. It rises to the rich Roasted Rohan Duck Breast and its cane syrup-glazed peaches.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Jean Grivot Echézeaux Grand Cru 2011",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Jean Grivot Echézeaux Grand Cru 2011 is Pinot Noir from the slope above the Clos de Vougeot in Flagey-Echézeaux, made classical and firm, with moderate new oak, by a Vosne-Romanée family. Today: dark cherry, rose and spice, forest floor arriving, silky and layered. Our celebration bottle for the Roasted Rohan Duck Breast, it has fruit for the glazed peaches and a savory side for the candied hazelnuts. We stand it upright ahead and pour at 60 to 63°F in a large Burgundy bowl, decanted off sediment if the sommelier advises. In the late 1980s the domaine tried cold maceration, then stepped back towards clarity.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Joseph Drouhin ‘Clos des Mouches’ Beaune Premier Cru 2015",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Drouhin’s Clos des Mouches is Pinot Noir from a Premier Cru on the slope above Beaune: red and black cherry, rose and spice, silky and long. It suits the Roasted Rohan Duck Breast, or the Blackened Tofu for a guest who wants perfume.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Joseph Drouhin ‘Clos des Mouches’ Beaune Premier Cru 2015",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Joseph Drouhin Clos des Mouches Beaune Premier Cru 2015 is Pinot Noir grown on the slope above Beaune, where the Drouhin house owns much of the clos. It is farmed organically and biodynamically and raised with modest new oak, for elegance over weight. Today, red and black cherry meet rose and spice, silky and long, for roast poultry, veal, mushrooms and a guest who wants perfume over power. We serve it at 58 to 62°F in a Burgundy bowl, no decanting, and let it open in the glass. Joseph Drouhin founded the house in 1880, and it makes the clos in red and white.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Vieux Télégraphe La Crau is Grenache-led Châteauneuf-du-Pape with Mourvèdre and Syrah: kirsch, garrigue, pepper and leather, warm and silky, with soft tannin that loves the Creole Hanger Steak and its chili crisp.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014 is Grenache with Mourvèdre and Syrah from the high La Crau plateau, where the vines grow among large round stones that hold the day’s heat. It is raised in large oak foudres. Today it tastes of kirsch and dried cherry, leather, pepper and garrigue, warm, savory and silky. It is the celebration bottle for the Creole Hanger Steak, its soft tannin easy with the chili crisp. We serve it at 61 to 64°F in a large red glass, decanted thirty minutes ahead. The name comes from the signal telegraph tower that stood on the plateau from 1793.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Gaja Barbaresco 2012",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Gaja’s Barbaresco is Nebbiolo from the family’s own vineyards in the village of Barbaresco: red cherry, rose, dried orange peel, tobacco and spice, refined tannin and fresh acidity. Lovely with the Roasted Chateaubriand and Maggie’s Mushrooms.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Gaja Barbaresco 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Gaja Barbaresco 2012 is Nebbiolo grown in several of the family’s parcels around Barbaresco, in Piedmont: the blended wine that is still the house’s calling card. It is polished, from low yields with rigorous selection and French oak. Today it shows rose, red cherry and dried orange peel over tobacco and spice, the tannin refined and the acidity fresh. It wants beef, mushrooms and earthy, buttery plates at a celebration dinner. We decant it forty-five minutes ahead, leaving any sediment behind, and pour it at 60 to 64°F in a large Burgundy bowl. Founded in 1859, the house carried Piedmont onto restaurant lists far outside Italy.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Tollot-Beaut Les Lavières Savigny-lès-Beaune Premier Cru 2019 is Pinot Noir from a Premier Cru just north of Beaune, made by a family domaine in Chorey-lès-Beaune that raises its reds ripe, with a touch of new oak. Today: red cherry, raspberry, spice and toast, supple and medium bodied. The Eggs Owen braises its short rib in red wine, so the wine mirrors the plate yet stays light for the egg: our classic bottle for it. We serve it at 58 to 62°F in a Burgundy bowl, no decanting. Chorey has no Premier Cru, so the domaine looks to neighboring villages for its Premier Crus.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Haut-Brion is Merlot and the Cabernets from gravel in Pessac, on the edge of Bordeaux, the one first growth of 1855 outside the Médoc. Today it tastes of cassis and plum, tobacco, smoke and gravel, silky and resolved. It suits the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002 is Merlot, Cabernet Sauvignon and Cabernet Franc from gravel mounds in Pessac, on the edge of Bordeaux, in the Graves; in 1855 it was the one estate outside the Médoc ranked a first growth. Blended and made to age, today it gives smoke, tobacco and warm gravel over cassis and plum, silky and resolved, with a long, savory finish. It suits roast beef, lamb, game and mushrooms. We serve it at 61 to 64°F in a Bordeaux glass, stood upright ahead; the sommelier decants it off its sediment. A London diarist praised Ho Bryan by name in 1663.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Lafite-Rothschild Pauillac 1er Cru Classé 2004",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Lafite is Cabernet Sauvignon with Merlot from the north of Pauillac, by Saint-Estèphe. Today it tastes of cassis, cedar, graphite and pencil shavings, with fine, refined tannin and a long finish. It suits the Roasted Chateaubriand and lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Lafite-Rothschild Pauillac 1er Cru Classé 2004",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Lafite-Rothschild Pauillac 1er Cru Classé 2004 is Cabernet Sauvignon with Merlot from gravel rises in the north of Pauillac, running to the Saint-Estèphe boundary; in 1855 it was listed first among the first growths. Made for finesse rather than weight, the lots left out going to Carruades de Lafite, today it gives pencil shavings, graphite and cedar over cassis, the tannin refined, the finish long. It suits rack of lamb and beef at a milestone dinner. We serve it at 61 to 64°F in a Bordeaux glass, decanted by the sommelier. Baron James de Rothschild bought Lafite in 1868, and his family owns it still.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Dominus Estate Napa Valley 2014",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Dominus Estate Napa Valley 2014 blends Cabernet Sauvignon, Cabernet Franc and Petit Verdot from one vineyard, Napanook, a gravelly bench at Yountville planted in the nineteenth century. It is made with Bordeaux restraint, dry and dusty, with no sweetness on the finish. Today: blackcurrant, graphite, tobacco, dried herbs and earth, with firm, fine tannin and fresh acidity. It suits roast beef and lamb with savory sides at a quiet celebration. We pour it at 60 to 64°F in a large Bordeaux glass, decanted forty-five minutes ahead. First made in 1983 by the Moueix house of Libourne, it shares a family with our 1946 Trotanoy.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Tignanello, one of the first Super Tuscans, is Sangiovese with Cabernet Sauvignon and Cabernet Franc from Antinori’s vineyard in the Chianti Classico hills: dried cherry, plum, cedar, tobacco and leather. For the Roasted Chateaubriand, lamb or Maggie’s Mushrooms.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Antinori Tignanello Toscana 2010 blends Sangiovese with Cabernet Sauvignon and Cabernet Franc grown in the Tignanello vineyard in the Chianti Classico hills. From its 1971 vintage, small French barrels and a blend outside the Chianti rules meant it was sold as table wine, and Cabernet joined with 1975. Today: dried cherry, plum, cedar, tobacco and leather, with polished tannin and lively acidity. It suits roast beef and lamb, mushrooms and aged cheese at a slow dinner. We decant it thirty minutes ahead, leaving any sediment, and pour it at 60 to 64°F in a large Bordeaux glass. The family has traded wine in Florence since 1385.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Ornellaia ‘Masseto’ Toscana 2011",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Masseto is pure Merlot from one hill of blue clay at Bolgheri on the Tuscan coast, aged in new French oak, now: plum, black cherry, chocolate, truffle and spice, velvet tannin. For the Roasted Chateaubriand and its sauce Espagnole, or Maggie’s Mushrooms.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Ornellaia ‘Masseto’ Toscana 2011",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Ornellaia Masseto Toscana 2011 is pure Merlot grown on a single hill of blue clay at Bolgheri, near the Tuscan coast. The clay holds water through the hot coastal summer, which shapes the Merlot as nowhere else in Tuscany, and the wine is aged in new French oak. Today it is opulent: plum, black cherry, chocolate, truffle and spice, with velvet tannin and a long finish. It wants rich beef, truffle and mushrooms. We decant it forty-five minutes ahead, leaving any sediment, and pour it at 60 to 64°F in a large Bordeaux glass. Tenuta dell’Ornellaia first planted the hill, and the first vintage was 1986.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Biondi Santi family is credited with creating Brunello at Tenuta Greppo in Montalcino; this Annata is all Sangiovese: sour cherry, dried rose, leather, tobacco and earth, elegant rather than big. For the Roasted Chateaubriand, lamb or Maggie’s Mushrooms.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Biondi Santi Tenuta Greppo Brunello di Montalcino 2012 is all Sangiovese from the Greppo estate south-east of Montalcino, where Brunello was created in the nineteenth century. This is the Annata, the Brunello of the year, aged in large old Slavonian oak casks. Today it is more elegant than powerful: dried rose, sour cherry, leather, earth and tobacco, with high acidity and fine, firm tannin. It suits roast beef, lamb and aged cheese. We decant it forty-five minutes ahead, leaving any sediment, and pour it at 60 to 64°F in a large Bordeaux glass. Brunello, the local name for the grape, means little dark one.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Feist Late Bottled Vintage Port 2006",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Feist’s 2006 is Late Bottled Vintage Port, Douro red grapes from one year aged in wood, now: black cherry, raisin and cocoa, sweet and supple, for The Snickers and the chicory coffee and chocolate of the Café Brûlot Coffee Cake.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Feist Late Bottled Vintage Port 2006",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Feist Late Bottled Vintage Port 2006 is Port from the Douro in Portugal, red grapes of a single year bottled after four to six years in wood, while a vintage Port goes to bottle young. Today it is unusually mature for its kind: black cherry, plum, raisin, cocoa and spice, sweet and supple, with softened tannin. It’s the value bottle for the Café Brûlot Coffee Cake, The Snickers and the Dark Chocolate Crémeux, its cocoa meeting chicory and chocolate. We pour it at 60 to 64°F in a port glass, decanted shortly before pouring if it shows sediment. Two German cousins founded Feist in London in 1836.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Alain Graillot Crozes-Hermitage 2015",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Alain Graillot’s Crozes-Hermitage 2015: peppery Northern Rhône Syrah today, for the Creole Hanger Steak or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Alain Graillot Crozes-Hermitage 2015",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Graillot’s Crozes-Hermitage is Syrah from the Northern Rhône: blackberry and olive, black pepper and smoked meat, medium-bodied with fine tannin. Lovely with the Creole Hanger Steak and its chili crisp, or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Alain Graillot Crozes-Hermitage 2015",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Alain Graillot Crozes-Hermitage 2015 is Syrah from the larger appellation around the hill of Hermitage, in the Northern Rhône, with vines on the stony Chassis plain south of Tain. The domaine ferments with whole bunches and ages in neutral wood, not new oak. Today it tastes of black olive and blackberry, cracked pepper and smoked meat, medium in body, with fine tannin, so it loves grilled beef, lamb, duck and charcuterie. We serve it at 60 to 63°F in a large red glass, decanted twenty to thirty minutes ahead. The domaine, founded in 1985, did as much as any to raise the name of Crozes-Hermitage.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Rayas Châteauneuf-du-Pape 2011",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Château Rayas is Châteauneuf-du-Pape from Grenache alone, grown on sand in cool parcels among pine woods: strawberry, kirsch and rose, translucent and silky. Lovely with the Roasted Rohan Duck Breast or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Rayas Châteauneuf-du-Pape 2011",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Rayas Châteauneuf-du-Pape 2011 is Grenache alone, from cool, sandy parcels shaded by pine woods, with very low yields, raised in old wood with no new oak. Where Châteauneuf is usually a dark, warm blend, this is pale and fine: today, raspberry, strawberry and kirsch, rose, spice and earth, translucent, silky and perfumed, for duck, game birds and mushrooms. We serve it at 60 to 63°F in a large Burgundy bowl; the sommelier decides on decanting, and the pale color is the style, never a flaw. Rayas is the Reynaud family’s estate, and Jacques Reynaud ran it until his death in 1997.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Jean-Louis Chave Hermitage 2013",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Chave’s Hermitage is Syrah blended from several sectors of the hill of Hermitage: blackberry, cassis, violet, smoke and iron, deep, firm and very long. It wants the Roasted Chateaubriand or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Jean-Louis Chave Hermitage 2013",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Jean-Louis Chave Hermitage 2013 is Syrah from the hill of Hermitage, above the Rhône at Tain; the domaine is across the river at Mauves. Rather than bottle each plot alone, it blends parcels from the hill’s named sectors, Les Bessards, Le Méal, L’Ermite, Péléat and Les Rocoules, into one wine. Today it tastes of cassis, blackberry, violet, smoke and iron, deep and firm, with a very long finish, a match for roast beef, lamb and venison. We serve it at 61 to 64°F in a large red glass, and the sommelier decants it an hour or more ahead. The Chave family has grown vines since 1481.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Rare Champagne ‘Rare’ Brut 2013",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Rare 2013 is a prestige vintage Champagne from Reims, Chardonnay-led with Pinot Noir and at least Today its lees: white peach, candied citrus and toasted almond, rich enough for the bacon and marchand de vin on the Eggs Hussarde.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Rare Champagne ‘Rare’ Brut 2013",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Rare Brut 2013 is the prestige vintage of Rare Champagne in Reims: 70 percent Chardonnay and 30 percent Pinot Noir from eleven villages, seven of them grand cru. It spent at least Today its lees and a further year under cork. It is rich and elegant: white peach, candied citrus and toasted almond, with a long, fine mousse. It is our celebration bottle for the Eggs Hussarde, its depth meeting the coffee-cured bacon and the marchand de vin. We pour it at 46 to 50°F in a white-wine glass. Rare was first made at Piper-Heidsieck in 1976 and became its own house in 2018.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:La Chapelle de Meyney Saint-Estèphe 2018",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "La Chapelle de Meyney Saint-Estèphe 2018 is the second wine of Château Meyney, in the north of the Médoc, from the estate’s younger vines. Cabernet Sauvignon leads, with Merlot and some Petit Verdot, aged in French oak, part of it new; today it shows blackcurrant, plum, cedar, tobacco and earth over firm, fine tannin. As our value bottle for the Creole-Spiced Hanger Steak, that grip meets the beef and cuts the béarnaise and yolk. We serve it at 60 to 64°F in a Bordeaux glass, decanted thirty minutes ahead when the table can wait. Saint-Estèphe’s clay under the gravel holds water, giving its reds flesh and grip.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château-Figeac Saint-Émilion Premier Grand Cru Classé 1946",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Château-Figeac 1946 from Saint-Émilion, harvested the year Brennan’s opened: cedary, for a 1946 birthday.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château-Figeac Saint-Émilion Premier Grand Cru Classé 1946",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Château-Figeac grows Cabernet Sauvignon and Cabernet Franc beside its Merlot, on gravel in Saint-Émilion; ours was harvested in 1946, the year Brennan’s opened. Today expect dried red fruit, tobacco leaf, cedar and earth, with a fresh thread. It suits the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château-Figeac Saint-Émilion Premier Grand Cru Classé 1946",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château-Figeac Saint-Émilion Premier Grand Cru Classé 1946 comes from a gravel rise it shares with Cheval Blanc, and where Saint-Émilion is mostly Merlot, Figeac grows roughly a third each of Cabernet Sauvignon, Cabernet Franc and Merlot. Ours comes from 1946, the year Brennan’s opened. Today, expect tobacco leaf, cedar and earth around dried red fruit, with a fresh thread from Cabernet. It suits roast lamb, or a slow glass after dinner. The sommelier stands it upright a day ahead, eases out the cork with a two-prong opener and decants it off the sediment at 60 to 64°F. Cheval Blanc was sold out of Figeac in 1832.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Trotanoy Pomerol 1946",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Château Trotanoy 1946 from Pomerol, harvested the year Brennan’s opened: earthy Merlot for a 1946 celebration.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Trotanoy Pomerol 1946",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Château Trotanoy is Merlot with Cabernet Franc from Pomerol, on the Right Bank, harvested in 1946, the year Brennan’s opened. Today expect dried plum, truffle, earth and a sweet, faded fruit. A gentle plate suits it: the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Trotanoy Pomerol 1946",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Trotanoy Pomerol 1946 is Merlot with a little Cabernet Franc from clay over gravel on the western slope of the Pomerol plateau. Ours was harvested in 1946, the year Brennan’s opened, from vines that stood before the 1956 frost forced Pomerol to replant. In the bottle it shows truffle and earth around dried plum and a sweet, faded fruit, soft and fragile. It suits a gentle, savory plate, a simple roast or cheese after dinner. The sommelier stands it upright a day ahead, eases out the old cork with a two-prong opener, never a Coravin, and decants it off the sediment at 60 to 64°F.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Giuseppe Quintarelli Recioto della Valpolicella Classico 1997 is Corvina, Corvinone, Rondinella and other local grapes from the hills above Negrar, near Verona. The grapes dry for months on racks and in crates, and the fermentation is stopped while the wine is still sweet. Today: dark cherry, blackberry, fig, raisin, chocolate and spice, velvety, with fresh acidity. It is the celebration bottle with the Blackberry Trifle and the Dark Chocolate Crémeux. We stand it upright ahead, decant it off its sediment just before pouring, and serve it at 60 to 63°F in a small red wine glass. Bepi Quintarelli ran the estate until his death in 2012.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Grivot’s Les Charmois is Pinot Noir from a village vineyard in Nuits-Saint-Georges: dried cherry, forest floor and mushroom, silky and fresh. Those savory notes echo the preserved shiitakes in our Blackened Tofu, and the soft tannin stays calm under the blackened crust.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine Jean Grivot Les Charmois Nuits-Saint-Georges 2013 is Pinot Noir from a village vineyard south of the town, made by a family domaine in Vosne-Romanée and aged about eighteen months in French oak. Today its red cherry has dried, with forest floor and mushroom, silky tannin and fresh acidity. Those earthy notes answer the preserved shiitakes and rice grits of the Blackened Tofu, and the gentle tannin stays calm under the spice: our classic bottle for the tofu. We serve it at 58 to 62°F in a Burgundy bowl, poured slowly, decanted only for sediment. The family’s range climbs from village wines like this to Richebourg.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Musar Bekaa Valley 2003",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Château Musar 2003, Bekaa Valley, Lebanon: savory and spiced, for the Lamb Shank en Croûte.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Grand-Puy-Lacoste is Pauillac led by Cabernet Sauvignon with Merlot, and today it tastes of cassis, cedar, tobacco and earth, the firm tannin resolved. It’s our celebration bottle for the Creole-Spiced Hanger Steak at lunch and the Roasted Chateaubriand at dinner.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008 is a fifth growth of 1855, one block on a gravel rise inland from the river. Cabernet Sauvignon dominant with Merlot, it is made pure and unfussy, with no cosmetic oak, and today gives cassis, cedar, tobacco, earth and graphite, the firm tannin resolved into a long, savory finish. Our celebration bottle, it meets the beef and béarnaise of the Creole-Spiced Hanger Steak at lunch, and at dinner the Roasted Chateaubriand and its brown sauce. We stand it upright and decant it gently off its sediment before pouring, at 61 to 64°F. Puy is the local word for a rise.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Niepoort Vintage Port 1987",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Niepoort Vintage 1987 from the Douro: mellow Port, for the Café Brûlot Coffee Cake.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Niepoort Vintage Port 1987",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Niepoort Vintage Port 1987 is Port from the Douro, native red grapes from a family house of Dutch origin. It spent about two years in wood, then matured in glass, throwing a crust. Today: dried cherry, fig, raisin, cocoa, coffee and spice, sweet and mellow, with softened tannin and a long, elegant finish. It is the celebration bottle for the Café Brûlot Coffee Cake, its cocoa and coffee meeting the chicory and bittersweet chocolate. The sommelier draws the old cork with a two-prong opener and decants it off the crust; we pour at 60 to 64°F. Niepoort was founded in 1842 at Vila Nova de Gaia.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine de la Romanée-Conti La Tâche Grand Cru 2012",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "La Tâche is a Grand Cru in Vosne-Romanée that the Domaine de la Romanée-Conti owns entire: Pinot Noir today, black cherry, rose and exotic spice, savory, silky and very long. It is the center of the evening, beside the Roasted Chateaubriand or the Roasted Rohan Duck Breast.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine de la Romanée-Conti La Tâche Grand Cru 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine de la Romanée-Conti La Tâche Grand Cru 2012 is Pinot Noir from a Vosne-Romanée Grand Cru owned entire by the domaine, across the narrow La Grande Rue from the Romanée-Conti vineyard. Made with whole bunches and long aging in new oak, it is the spicier, denser sibling of Romanée-Conti. Today: black cherry, rose and exotic spice over savory depth, silky and very long. It anchors an evening beside duck, squab, game or beef tenderloin. The sommelier opens it and decides on decanting; we pour at 60 to 63°F in large Burgundy bowls. The vineyard grew in 1933, when part of Les Gaudichots was taken into it.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine Huet Pétillant Vouvray 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "The Domaine Huet Pétillant 2019 is a lightly sparkling Vouvray, all Chenin Blanc, from the Loire near Tours. It is made by the traditional method but to about half the usual pressure, then rests at least Today its lees, so the fizz is soft and creamy. It tastes of quince, apple and honeysuckle, held up by Chenin's high, bright acidity. That acidity stands up to vinegar and frying at the Roost Bar. We pour it at 43 to 46°F in a tulip or white-wine glass, easing the cork out gently. Victor and Anna-Constance Huet bought their first Vouvray vineyard, Le Haut-Lieu, in 1928.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Dr. Hermann's Erdener Prälat is Riesling Auslese, a selected harvest from a steep Mosel vineyard at Erden under a red slate crag that throws heat back onto the vines. It's sweet, with apricot, honey, pineapple and electric acidity, and its time in bottle adds depth. Sweeter than our desserts, it never tastes sour beside them: our first pick with the Lemon Tart, the Pineapple Tarte Tatin, the World Famous Bananas Foster, the New Orleans Bread Pudding and the sweet breakfast starters. Dr. Hermann is a family estate at Erden. We pour 2 to 3 oz at 45 to 50°F in a dessert glass, about four from the half bottle.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:E. Guigal ‘La Mouline’ Côte-Rôtie 2012",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Guigal’s La Mouline is Côte-Rôtie from a single terraced vineyard: Syrah fermented with a little Viognier, violet, raspberry, bacon and spice, silky and perfumed. Lovely with the Roasted Rohan Duck Breast or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:E. Guigal ‘La Mouline’ Côte-Rôtie 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "E. Guigal ‘La Mouline’ Côte-Rôtie 2012 is Syrah from a terraced amphitheater on the Côte Blonde, where Viognier grows among the Syrah and is fermented with it, around a tenth. Like the house’s other two single vineyards, it spends around forty-two months in new oak. Today it is the perfumed one of the three: raspberry, violet and blackberry, bacon and spice, silky and long, for lamb, duck and game birds. We serve it at 61 to 64°F in a large Burgundy glass, and the sommelier decants it an hour or so ahead. Collectors call the three the La La’s, and La Mouline was first made in 1966.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Caymus ‘Special Selection’ Napa Valley Cabernet Sauvignon 2018",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Caymus Special Selection Napa Valley Cabernet Sauvignon 2018 is the winery’s flagship Cabernet Sauvignon, made in some years from selected lots and aged longer in oak than the Napa Valley bottling. Today it is opulent: black cherry, blackberry, cocoa, vanilla and sweet spice, with velvety tannin; it tastes rich from ripe fruit and oak, yet it is dry. It wants rich beef, prime steaks and short rib. We pour it at 60 to 64°F in a large Bordeaux glass, decanted thirty minutes ahead. The winery was founded in Rutherford in 1972, and its ripe, plush style is the one guests ask for by name.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Tenuta San Guido ‘Sassicaia’ Bolgheri Sassicaia 2018",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Tenuta San Guido Sassicaia Bolgheri Sassicaia 2018 blends Cabernet Sauvignon and Cabernet Franc grown on stony slopes at Bolgheri, on the Tuscan coast. Aged in French oak, it has had an appellation of its own since 2013, the only one in Italy for a single estate. Today it is elegant: blackcurrant, cedar, graphite, herbs and violet, with fine, firm tannin and fresh acidity. It wants beef and lamb at a celebration dinner. We decant it an hour ahead and pour it at 60 to 64°F in a large Bordeaux glass. It was made only for the family table until its first sale, with the 1968 vintage.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Clos des Ducs is Pinot Noir from the walled Volnay Premier Cru beside the d’Angerville house: red cherry, rose and violet, silky today. It meets the short rib débris and marchand de vin of the Eggs Owen, and the Montreal Spiced Steak Tartare.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Marquis d’Angerville Clos des Ducs Volnay Premier Cru 2014 is Pinot Noir from the walled clos beside the family’s house in Volnay, a monopole. Farmed biodynamically, it is made pale and fine with little new oak. Today: red cherry, rose and violet, fine dry tannin, a long finish. Its depth meets the red wine-braised short rib of the Eggs Owen, and its softened tannin flatters the raw beef of the Montreal Spiced Steak Tartare: our celebration bottle for both. We open it thirty minutes ahead and pour at 58 to 62°F in a Burgundy bowl. Sem d’Angerville helped force estate bottling in the 1930s.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Bellegrave Pomerol 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Bellegrave Pomerol 2019 is Merlot with Cabernet Franc, about three parts to one, from a small family estate in the south west of Pomerol, on Bordeaux’s Right Bank. Its vines grow on clay and gravel and have been farmed organically since the estate converted, with certification in 2009. Today it tastes of black cherry, blackcurrant and plum, cocoa and violet, plush and supple with a fresh, cedary finish. It suits duck, lamb or beef in a gentler sauce. We serve it at 60 to 64°F in a Bordeaux glass, decanted thirty to forty-five minutes ahead. The same family has owned the estate since 1951.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Screaming Eagle ‘Second Flight’ Napa Valley 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Screaming Eagle Second Flight Napa Valley 2012 is the second wine of a small estate on the eastern side of the Oakville valley floor: Cabernet Sauvignon, Merlot and Cabernet Franc from lots that do not go into the estate wine. Today: cassis, plum, black olive, spice and earth, plush yet savory, with fine tannin. It suits a great steak at a grand celebration. We pour it at 60 to 64°F in a large Bordeaux glass, decanted thirty to forty-five minutes ahead, leaving any sediment. The estate’s 1992 debut opened Napa’s cult era, and the second wine became The Flight from the 2015 vintage.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Vega Sicilia ‘Único’ Ribera del Duero 2009",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Vega Sicilia Único Ribera del Duero 2009 is led by Tinto Fino, the local Tempranillo, and Cabernet Sauvignon, from a single estate at Valbuena de Duero. It spends about ten years in casks of several sizes, then in bottle, before release: layered and fresh today, with dark cherry and plum, cedar, sweet spice and tobacco, fine tannin, lively acidity. It suits roast beef, lamb and aged cheese. We decant it forty-five minutes to an hour ahead, leaving any sediment, and pour it at 60 to 64°F in a large Bordeaux glass. Founded in 1864, the estate made this red for over a century before its denomination existed.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020 is mostly Grenache with Syrah, Mourvèdre and other permitted varieties, fermented with whole bunches and aged about two years in large old casks. Today it tastes of kirsch and plum, leather, garrigue and spice, warm and generous. It is the classic bottle for the Lamb Shank en Croûte at dinner and the Petite Filet Mignon by day, meeting the spiced jus and the beef. We serve it at 61 to 64°F in a large red glass, decanted forty-five minutes ahead. Pegau is old Provençal for a wine jug; the Réservée was the share the family kept back to bottle.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Kosta Browne Sonoma Coast Pinot Noir 2021",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Kosta Browne Sonoma Coast Pinot Noir 2021 is Pinot Noir from cool vineyards on the Sonoma Coast, near the Pacific, made in a rich, polished style and aged in French oak. Today it gives black cherry, raspberry, cola and baking spice with a touch of oak, medium-full and smooth in tannin. It suits duck, pork, salmon and mushrooms, and a guest who wants Pinot Noir richer than Burgundy. We pour it at 58 to 62°F in a Burgundy bowl, no decanting. The Sebastopol winery was started by two restaurant workers with tip money they had saved, and it grew into a Pinot Noir house guests seek out.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Kongsgaard Chardonnay from the Napa Valley, today: rich and layered, for the Pecan Redfish.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Kongsgaard is a small Napa Valley family winery, and its 2016 Chardonnay is open now: lemon curd, baked pear, hazelnut and honey with a smoky depth, rich yet fresh, for the Pecan Redfish or the Louisiana BBQ Lobster.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987 is Port from Quinta de Vargellas, the house’s estate in the hot, dry Douro Superior. In 1987 Taylor did not declare a classic vintage, so it bottled Vargellas alone, still a true Vintage Port, aged in glass. Today: dried cherry, plum, violet, spice and fig, sweet, with softened tannin and a fine, long finish. It is the classic with the Cherries Jubilee. The bottle stands upright a day or more; the sommelier draws the old cork with a two-prong opener and decants it off the crust; we pour at 60 to 64°F. The house bought Vargellas in 1893.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Dow’s Vintage Port 1985",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Dow’s 1985 Vintage Port from the Douro: mellow, for the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Gilette ‘Crème de Tête’ Sauternes 1989",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Gilette ‘Crème de Tête’ Sauternes 1989 is mainly Sémillon with some Sauvignon Blanc, shriveled by noble rot, from a tiny estate at Preignac. The estate’s special selection, it rests close to twenty years in small concrete vats, never in oak, before bottling. Today it is amber gold: crème brûlée, caramel, dried apricot, orange peel and saffron, with a surprising freshness. It is the celebration bottle for the World Famous Bananas Foster, poured after the flambé, never near the flame. We pour it at 50 to 54°F in a small white wine glass, from an ice bucket. Never ranked in 1855, Gilette is known instead for patience.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Beaucastel’s Oenothèque 2007 is Châteauneuf-du-Pape with a large share of Mourvèdre and held in the château’s cellar until release: dried cherry, leather and truffle, silky and savory, for the Petite Filet Mignon.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007 gives Mourvèdre a large share, with Grenache, Syrah and Counoise. The estate flash-heats the harvest before fermentation and raises the wine in large old foudres, and Oenothèque bottles are older vintages held in the château’s cellar and released later. Today it tastes of dried cherry, truffle, leather and garrigue, with silky tannin and savory depth. It is the celebration bottle for the Petite Filet Mignon, meeting tender beef without overpowering it. We stand it upright, serve it at 61 to 64°F in a large red glass and decant it gently off its sediment. The Perrin family has run Beaucastel since 1909.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Heitz Cellar Martha’s Vineyard from Oakville in the Napa Valley: Cabernet with mint and cedar today, for the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Martha’s Vineyard is Heitz Cellar’s Cabernet Sauvignon from Tom and Martha May’s vineyard in Oakville: today, blackcurrant, cedar and its signature mint and eucalyptus, the tannin softened, lovely with the Roasted Chateaubriand or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Heitz Cellar Martha’s Vineyard Napa Valley 2009 is Cabernet Sauvignon from a single vineyard in Oakville, bottled under its own name by the St. Helena cellar and held back for years before release. Today it shows blackcurrant, cedar and earth with the vineyard’s signature mint and eucalyptus, the tannin softened. It suits roast beef and lamb with herbs over a long, slow dinner. We stand it upright a day ahead, decant it thirty minutes ahead leaving the sediment, and pour it at 60 to 64°F in a large Bordeaux glass. From the 1966 vintage it was among the first California Cabernets named for a vineyard.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Suduiraut Sauternes Premier Cru Classé 2010",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Suduiraut Sauternes Premier Cru Classé 2010 is Sémillon with a little Sauvignon Blanc from Preignac, where mist off the Ciron brings noble rot. Grapes shriveled by it are picked by hand in several passes, and the wine is aged in oak. Today: honeyed apricot, orange marmalade, crème brûlée, vanilla and spice, sweet, with fresh acidity. It is the classic with the New Orleans Bread Pudding, a match for the whiskey caramel and pralines. We pour it at 48 to 52°F in a small white wine glass, from an ice bucket. Its formal gardens are attributed to André Le Nôtre, the gardener of Versailles.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Opus One Napa Valley 2010",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Opus One from Oakville in the Napa Valley: silky today, blackcurrant and cedar, for the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Opus One Napa Valley 2010",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Opus One began as Robert Mondavi’s partnership with Baron Philippe de Rothschild of Mouton: a Cabernet-led blend from Oakville, today blackcurrant, cedar, tobacco and cocoa, silky and long, for the Roasted Chateaubriand or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Opus One Napa Valley 2010",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Opus One Napa Valley 2010 is a Cabernet Sauvignon led blend with the other Bordeaux grapes from estate vineyards at Oakville, beside the historic To Kalon vineyard, made in Bordeaux proportion with polish ahead of power. Today: blackcurrant, black cherry, cedar, tobacco and cocoa, with silky tannin and a long finish. It suits beef at a celebration, prime steak and lamb. We pour it at 60 to 64°F in a large Bordeaux glass, decanted thirty to forty-five minutes ahead. It began with the 1979 vintage as a partnership of Robert Mondavi and Baron Philippe de Rothschild of Château Mouton Rothschild, the first between Napa and Bordeaux.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Pichon Lalande is Pauillac Cabernet Sauvignon with more Merlot than its neighbors, and today it tastes of cassis, cedar, tobacco and dried rose, silky and long. It’s a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Charles Heidsieck Réserve Brut is a Reims Champagne of Pinot Noir, Chardonnay and Meunier, roughly a third of each, with about 40 percent reserve wines, aged in the chalk cellars dug beneath the city and at least Today its lees. It is rich and toasty: roasted nuts, brioche, dried apricot and a creamy texture, dry, with a long finish. Its toastiness suits roasted and nutty flavors. We pour it at 45 to 48°F in a tulip or white-wine glass, a touch warmer so its richness shows. Its founder, Charles-Camille Heidsieck, called Champagne Charlie, was arrested in Union-occupied New Orleans in 1862 and held at Fort Jackson.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Climens Barsac Premier Cru Classé 2010",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Climens Barsac Premier Cru Classé 2010 is Sémillon alone, from a plateau of red sand over limestone in Barsac, one of the five communes of Sauternes. Grapes shriveled by noble rot are picked by hand in several passes, and the wine is aged in oak. Today: candied lemon, apricot, honey and saffron, rich, with the freshness Barsac is known for. It is the classic with the Lemon Tart, its citrus meeting the yuzu and meringue. We pour it at 48 to 52°F in a small white wine glass, from an ice bucket. Ranked a first growth in 1855, it is called the Lord of Barsac.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "René Rostaing’s Ampodium Côte-Rôtie 2012: perfumed Syrah today, for the Roasted Rohan Duck Breast or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Rostaing’s Ampodium is Syrah from Côte-Rôtie, the steep roasted slope of the Northern Rhône: blackberry, violet, black olive and pepper, silky and fragrant. Lovely with the Roasted Rohan Duck Breast or lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "René Rostaing ‘Ampodium’ Côte-Rôtie 2012 is Syrah from Côte-Rôtie, the roasted slope: steep terraces above the Rhône at Ampuis. Ampodium, once called Cuvée Classique, blends the domaine’s many parcels in its gentle style, aged in large, mostly old casks. Today it tastes of violet, blackberry, black olive, smoked meat and pepper, silky and fragrant, with a long, savory finish, so it suits lamb, duck and game. We serve it at 60 to 63°F in a large Burgundy glass, decanted gently twenty to thirty minutes ahead. The domaine dates from 1971 and bottles both hillsides, the perfumed Côte Blonde and the firmer Côte Brune.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:André Perret Condrieu 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "André Perret Condrieu 2019 is Viognier from Condrieu, a small appellation of steep granite slopes in the Northern Rhône and the home of the grape, from a domaine at Chavanay in its south. It is fermented fully dry, yet full of perfume: today, honeysuckle, apricot and peach, with a rich, rounded texture and a fresh, mineral finish. That richness loves seafood and fish in butter. We serve it at 50 to 54°F in a white Burgundy bowl, cool rather than ice cold, so the perfume shows. The family grew orchards at Chavanay before the vines, and the domaine passed from father to son in 1982.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Château Latour 1946, a Pauillac first growth from the year Brennan’s opened: fragile today, for a 1946 milestone.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Château Latour 1946 is Cabernet Sauvignon with Merlot from Pauillac, harvested the year Brennan’s opened. Today expect cedar, dried fruit, leather and earth on a fragile frame. A quiet plate suits it: the Roasted Chateaubriand, or nothing at all.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Latour Pauillac Premier Cru Classé 1946 is a first growth of 1855 from southern Pauillac, Cabernet Sauvignon blended with Merlot, and ours was harvested in 1946, the year Brennan’s opened. Aged in oak and then in bottle, it has traded fresh fruit for leather, earth and cedar around faded, dried fruit, its frame fragile, and no two bottles are the same. It suits a plain filet, or nothing at all. The sommelier stands it upright a day ahead, eases out the cork with a two-prong opener, never a Coravin, and decants it off the sediment at 60 to 64°F in a large Bordeaux glass.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018 is a fifth growth of 1855 with its main parcel beside Château Latour, certified organic and biodynamic since 2019. About three quarters Cabernet Sauvignon with Merlot, aged in French oak, part of it new, today it gives blackcurrant, graphite and cedar, ripe, with firm, polished tannin. As our classic bottle for the Roasted Chateaubriand, its cedar echoes the roasted stock of the sauce and its tannin meets the lean beef. We serve it at 61 to 64°F in a Bordeaux glass, decanted an hour ahead. Haut is French for high: the upper ground of the Bages plateau.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Cheval Blanc is Cabernet Franc with Merlot from Saint-Émilion, on the Pomerol border, with far more Cabernet Franc than its neighbors. Today: red and black fruit, violet, mint and spice, silky, fresh and long. It suits the Roasted Rohan Duck Breast and lamb.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008 is Cabernet Franc and Merlot from the far north west of Saint-Émilion, hard against Pomerol, on gravel, sand and clay rather than limestone. Blended in near equal parts, with Cabernet Franc where Merlot is expected, it was ranked Premier Grand Cru Classé A for this vintage. Today it shows violet, mint and spice over red and black fruit, silky and fresh, with a very long finish. It suits duck, lamb and veal. We serve it at 61 to 64°F in a Bordeaux glass, decanted by the sommelier. Its land was separated from Figeac in 1832.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Harlan Estate Oakville 2006",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Harlan Estate from the hills above Oakville: dense yet silky Cabernet today, for the Roasted Chateaubriand, with little else to distract.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Harlan Estate Oakville 2006",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Harlan Estate is the hillside estate Bill Harlan founded above Oakville on the Bordeaux first growth model: a Cabernet-led blend, today blackcurrant, cedar, graphite and violet, dense yet silky, for the Roasted Chateaubriand, with little else to distract.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Harlan Estate Oakville 2006",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Harlan Estate Oakville 2006 is a Cabernet Sauvignon led blend from hillside vineyards in the western hills above Oakville, planted off the valley floor on the model of a Bordeaux first growth, and aged in new French oak. Today: blackcurrant, black cherry, cedar, graphite, tobacco and violet, dense yet silky, with a very long finish. It wants a great steak at a great occasion, with little else to distract. The sommelier stands it upright, decants it off the sediment just before pouring and serves it at 60 to 64°F in a large Bordeaux glass. It belongs to the vertical Wine Spectator named in our cellar in 2021.",
+   "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
+   "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
   }
  ]
 }
