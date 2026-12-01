@@ -192,7 +192,7 @@ test('the Eggs Hussarde card: the first screen answers the table, the rest teach
 
 	// The pour line follows the lines: the next thing a server needs.
 	const pour = c.locator('.pourline');
-	await expect(pour).toHaveText(/^Pour: Brennan’s Essential by Piper-Heidsieck Extra Brut NV, \$30\.00\.\s+Without alcohol: Personality\.$/);
+	await expect(pour).toHaveText(/^Pour: Brennan’s Essential by Piper-Heidsieck Extra Brut NV, \$30\.00\.\s+Without alcohol: Sunrise\.$/);
 	const pb = (await pour.boundingBox())!;
 	expect(pb.y).toBeGreaterThan(l45.y + l45.height - 1);
 
