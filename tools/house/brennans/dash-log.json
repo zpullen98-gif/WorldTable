@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 269,
+	"count": 263,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -66,11 +66,6 @@
 			"path": "model.dishes[0].description",
 			"before": "Oatmeal–pecan–raisin crumble, brown sugar glaze, sweetened crème fraîche",
 			"after": "Oatmeal-pecan-raisin crumble, brown sugar glaze, sweetened crème fraîche"
-		},
-		{
-			"path": "model.dishes[0].serviceNote",
-			"before": "Breakfast tasting ($80) includes tasting portions and all listed drinks. Tree nuts (pecans), dairy; oats may carry gluten — confirm.",
-			"after": "Breakfast tasting ($80) includes tasting portions and all listed drinks. Tree nuts (pecans), dairy; oats may carry gluten, confirm."
 		},
 		{
 			"path": "model.dishes[0].pairing.sayIt",
@@ -895,12 +890,6 @@
 			"after": "Cherries Jubilee, tart black cherries in a Luxardo sauce, flambéed at your table over vanilla ice cream."
 		},
 		{
-			"path": "model.dishes[42].serviceNote",
-			"before": "Flambéed tableside — follow the same safety steps as Bananas Foster. Cherries may contain pits — confirm with the kitchen whether they’re pitted and warn guests if not. Dairy; alcohol not fully burned off. No minimum is printed (Foster’s is two) — confirm at lineup. Not on the current dessert menu (3 October 2026): confirm with a manager that it is served before offering it.",
-			"after": "Flambéed tableside, follow the same safety steps as Bananas Foster. Cherries may contain pits, confirm with the kitchen whether they’re pitted and warn guests if not. Dairy; alcohol not fully burned off. No minimum is printed (Foster’s is two), confirm at lineup. Not on the current dessert menu (3 October 2026): confirm with a manager that it is served before offering it.",
-			"override": 1488
-		},
-		{
 			"path": "model.dishes[42].pairing.sayIt",
 			"before": "With the cherries, a glass of Banyuls — a sweet Grenache from France — tastes of fig, caramel and cocoa. It’s lovely with it.",
 			"after": "With the cherries, a glass of Banyuls, a sweet Grenache from France, tastes of fig, caramel and cocoa. It’s lovely with it.",
@@ -942,12 +931,6 @@
 			"path": "model.dishes[43].pairing.zeroProofText",
 			"before": "New Orleans–style coffee with chicory: roast and bitterness cut the caramel’s sweetness.",
 			"after": "New Orleans-style coffee with chicory: roast and bitterness cut the caramel’s sweetness."
-		},
-		{
-			"path": "model.dishes[44].serviceNote",
-			"before": "PEANUTS — confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin — ask the kitchen for vegetarian guests. The dessert menu of 29 November 2026 prints it at $15.00; the Dark Chocolate Crémeux is the fifth course of the Dinner Tasting Menu. The menu prints: Pair, M. Chapoutier Banyuls, FR 2012, $18.",
-			"after": "PEANUTS, confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin, ask the kitchen for vegetarian guests. The dessert menu of 29 November 2026 prints it at $15.00; the Dark Chocolate Crémeux is the fifth course of the Dinner Tasting Menu. The menu prints: Pair, M. Chapoutier Banyuls, FR 2012, $18.",
-			"override": 7359
 		},
 		{
 			"path": "model.dishes[44].pairing.sayIt",
@@ -1310,12 +1293,6 @@
 			"after": "Just me, can I get the Bananas Foster?"
 		},
 		{
-			"path": "model.scenarios[1].principle",
-			"before": "Explain the reason for the rule, then offer an alternative with the same theater — and check before you promise. Cherries Jubilee is not on the current dessert menu: confirm with a manager that it is served, and whether a single order is possible, before you mention it.",
-			"after": "Explain the reason for the rule, then offer an alternative with the same theater, and check before you promise. Cherries Jubilee is not on the current dessert menu: confirm with a manager that it is served, and whether a single order is possible, before you mention it.",
-			"override": 1494
-		},
-		{
 			"path": "model.scenarios[6].guest",
 			"before": "It’s our anniversary — something special to start?",
 			"after": "It’s our anniversary, something special to start?"
@@ -1353,22 +1330,10 @@
 			"after": "Mostly a matter of meal, at dinner, ask: “Do you enjoy a little heat? The chili crisp brings some.”"
 		},
 		{
-			"path": "model.mixUps[3].difference",
-			"before": "Both are flambéed tableside over housemade vanilla ice cream. Bananas Foster (invented here in 1951) is bananas in butter, brown sugar, cinnamon and rum — rich and caramel. Cherries Jubilee is fresh tart black cherries in Luxardo sauce — brighter and fruitier. Cherries Jubilee is not on the dessert menu of 3 October 2026; confirm with a manager before offering it.",
-			"after": "Both are flambéed tableside over housemade vanilla ice cream. Bananas Foster (invented here in 1951) is bananas in butter, brown sugar, cinnamon and rum, rich and caramel. Cherries Jubilee is fresh tart black cherries in Luxardo sauce, brighter and fruitier. Cherries Jubilee is not on the dessert menu of 3 October 2026; confirm with a manager before offering it.",
-			"override": 1498
-		},
-		{
 			"path": "model.mustKnows[0].body",
 			"before": "Invented at Brennan’s in 1951 — Owen Brennan challenged his sister Ella and chef Paul Blangé to create a banana dessert (the house's own page and Ralph Brennan credit Ella with Blangé; the commission is also called the Metropolitan Crime Commission), named for Richard Foster, Owen’s friend and chairman of the New Orleans Crime Commission. Flambéed tableside, $14, minimum 2 people per order; 2026 is its 75th year.",
 			"after": "Invented at Brennan’s in 1951: Owen Brennan challenged his sister Ella and chef Paul Blangé to create a banana dessert (the house's own page and Ralph Brennan credit Ella with Blangé; the commission is also called the Metropolitan Crime Commission), named for Richard Foster, Owen’s friend and chairman of the New Orleans Crime Commission. Flambéed tableside, $14, minimum 2 people per order; 2026 is its 75th year.",
 			"override": 253
-		},
-		{
-			"path": "model.mustKnows[1].body",
-			"before": "Two desserts are flambéed at the table: Bananas Foster and Cherries Jubilee. Chef Kris Padalino (executive chef since June 2025) has said she wants to bring back more tableside cooking — ask at training who performs it (server or captain) and learn the house procedure. Cherries Jubilee is not on the dessert menu of 3 October 2026: confirm with a manager that it is served before offering it.",
-			"after": "Two desserts are flambéed at the table: Bananas Foster and Cherries Jubilee. Chef Kris Padalino (executive chef since June 2025) has said she wants to bring back more tableside cooking, ask at training who performs it (server or captain) and learn the house procedure. Cherries Jubilee is not on the dessert menu of 3 October 2026: confirm with a manager that it is served before offering it.",
-			"override": 1499
 		},
 		{
 			"path": "model.mustKnows[2].body",

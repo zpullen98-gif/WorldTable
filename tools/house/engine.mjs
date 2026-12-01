@@ -263,7 +263,7 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    From eight staged chunks (nov29-new, nov29-regular, xmas-dishes-pilot, xmas-dishes-a to d, xmas-menu)
    merged into overrides.json, six staged fragments into components/dishes.json, wines.json and
    drinks.json, and the base edits of _staging/nov29-regular.base-edits.mjs. The counts move with it: 102
-   dishes, 35 cocktails (8 spirit-free), 45 wines on the menus (MENU_WINES), 3 tastings, 20 sources, 71
+   dishes, 35 cocktails (8 spirit-free), 45 wines on the menus (MENU_WINES; 50 from the 02:25 cut), 3 tastings, 20 sources, 71
    pairings, 6 Bubbles snacks. Stamped at the minute of its build, never ahead of the clock and later than
    every tombstone. */
 /* The 01:24 edition of 1 December 2026 is the same edition cut a second time; the 22:12 cut was never
@@ -272,7 +272,17 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    lines now take the page's names alone and the sheet's words stand. The counts stand as the 22:12 cut
    had them. Stamped at the minute of its build, never ahead of the clock and later than every tombstone
    (the latest is 2026-11-28T20:24:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-01T01:24:00.000Z';
+/* The 02:25 edition of 1 December 2026 is the same edition cut a third time; the 01:24 cut was never
+   published and this one replaces it. An independent reading of the cut found four faults, repaired
+   here: the wine notes that still set the menu page of 3 October against the Binwise list now say what
+   the page of 29 November prints and that the card follows the list; the five Bubbles bottles the page
+   prints and the pack lacked (Rodez, Taittinger La Française, Gonet-Médeville, Delamotte, Louis Salmon
+   2009) are filed at the page's prices, 303 wines in all; the Beef Wellington no longer names a filling
+   the page does not print; Cherries Jubilee records the owner's word of 29 November that it is served
+   and its ask is answered, and the allergen wording beyond the pointer line leaves three cards. Stamped
+   at the minute of its build, never ahead of the clock and later than every tombstone (the latest is
+   2026-11-28T20:24:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-01T02:25:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -394,7 +404,7 @@ export const LEFT_Q = 'Why did it leave the menu?';
    wine:+ add whose value says list "bottle", and every dish a 'bottles' entry names. A count passed
    in `expect` stands instead (a test, or an integrator holding the edition to a figure it states). */
 export const OVERRIDES = path.join(DIR, 'overrides.json');
-export const MENU_WINES = 45;
+export const MENU_WINES = 50;
 export function overrideCounts(file = OVERRIDES) {
 	const out = { bottles: 0, tiered: 0 };
 	if (!fs.existsSync(file)) return out;

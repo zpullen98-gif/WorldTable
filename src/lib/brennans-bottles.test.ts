@@ -130,7 +130,7 @@ describe("the Brennan's builder: the bottle list and the tiers", () => {
 		const h = JSON.parse(readFileSync(join(ROOT, 'static', 'shared', 'packs', 'brennans-new-orleans.v1.oothouse.json'), 'utf8')).house;
 		/* The shipped pack against the shipped fragments' figures (none when the directory is absent). */
 		expect(engine.countProblems(h)).toEqual([]);
-		expect(engine.MENU_WINES).toBe(45);
+		expect(engine.MENU_WINES).toBe(50);
 		const more = JSON.parse(JSON.stringify(h));
 		more.wines.push({ ...more.wines[0], id: 'w-testbot1', name: 'A bottle', list: 'bottle', bin: '1', size: '750ml', bottle: '$90' });
 		/* The clone is a new bottle, not a compared item: the first wine's comparison stays with it. */

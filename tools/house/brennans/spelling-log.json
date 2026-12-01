@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1110,
+	"count": 1109,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -2084,14 +2084,6 @@
 			"after": "State the advisory, never decide for the guest, never moralize, have a cooked alternative ready.",
 			"words": [
 				"moralise"
-			]
-		},
-		{
-			"path": "model.scenarios[14].principle",
-			"before": "The reason, the same theatre, check before promising, a small consolation. Cherries Jubilee is off the current dessert menu: check with a manager before you mention it.",
-			"after": "The reason, the same theater, check before promising, a small consolation. Cherries Jubilee is off the current dessert menu: check with a manager before you mention it.",
-			"words": [
-				"theatre"
 			]
 		},
 		{
