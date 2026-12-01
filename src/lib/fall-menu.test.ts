@@ -97,4 +97,13 @@ describe('Fall 2026 training collection', () => {
 		expect(parentOf({ path: '/menu', search: '?view=fall&kind=cocktail&item=apple-crumble' })).toBe('/menu?view=fall&kind=cocktail');
 		expect(parentOf({ path: '/menu', search: '?view=fall' })).toBe('/menu');
 	});
+	it('finds a bound dish by its id under the name the menus of 29 November gave it, and never by a name bound elsewhere', () => {
+		expect(fallItemForDish('Montreal Spiced Steak Tartare', 'd-jlc7ybty')?.id).toBe('steak-tartare-rye');
+		expect(fallItemForDish('Roasted Chateaubriand', 'd-8onx3lq1')?.id).toBe('chateau-espagnole');
+		expect(fallItemForDish('Redfish Bouillabaisse', 'd-iwmu4qf7')?.id).toBe('fish-bouillabaisse-tasting');
+		/* The past Roasted Chateaubriand, with its Foyot, is not the sheet's dish. */
+		expect(fallItemForDish('Roasted Chateaubriand', 'd-5wcuejdy')).toBeUndefined();
+		expect(fallItemForDish('Chateau Espagnole', 'd-zzzzzzzz')).toBeUndefined();
+		expect(fallItemForDish('Ole Buttermilk Sky', 'b-anything')?.id).toBe('fall-ole-buttermilk-sky');
+	});
 });

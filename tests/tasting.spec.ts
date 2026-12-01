@@ -110,8 +110,8 @@ test('two separate tasting menus at the top of the house\'s page, each in the ex
 		'Bloody Bull Cocktail',
 		'Eggs Hussarde',
 		'Charles Lafitte Brut Champagne FR NV [4oz]',
-		'Petite Filet Mignon',
-		'Domaine De Châteaumar ‘Cuvée Vincent’ Côtes Du Rhône FR 2023 [4oz]',
+		'Gulf Shrimp & Grits',
+		'Pierre Sparr Pinot Gris Alsace FR 2023 [4oz]',
 		'World Famous Bananas Foster',
 		'Brennan’s Private Blend Congregation Coffee & Chicory'
 	]);
@@ -134,11 +134,12 @@ test('two separate tasting menus at the top of the house\'s page, each in the ex
 	await expect(d.locator('.clabel')).toHaveText(['First Course', 'Second Course', 'Third Course', 'Fourth Course', 'Fifth Course']);
 	await expect(d.locator('.titem.dish .tname')).toHaveText(['Grande Isle Jewel Oysters', 'Tuna Crudo', 'Redfish Bouillabaisse', 'Roasted Rohan Duck Breast', 'Dark Chocolate Crémeux']);
 	await expect(d.locator('.titem.pour .tname')).toHaveText([
-		'Charles Lafitte Champagne',
-		'Domaine Weinbach Sylvaner',
-		'Domaine du Vieux Lazaret Blanc',
-		'Paul Hobbs "Coombsville" Cabernet Sauvignon',
-		'Domaine la Tour Vieille'
+		/* The pours as the tasting page of 29 November 2026 prints them, the year on the course line. */
+		'Charles Lafitte Brut Champagne FR NV',
+		'Domaine Weinbach Alsace FR Sylvaner 2022',
+		'Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024',
+		'Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021',
+		'Domaine La Tour Vieille Reserva Banyuls FR NV'
 	]);
 	await expect(d.locator('.plabel')).toHaveText(['Suggested Pairing', 'Suggested Pairing', 'Suggested Pairing', 'Suggested Pairing', 'Suggested Pairing']);
 	await expect(d.locator('.choice')).toHaveCount(0);
@@ -172,7 +173,7 @@ test('the Tasting menus chip shows the block alone, another section hides it, an
 	await expect(page.locator('.study .row')).toHaveCount(0);
 	await expect(page.locator('.study [aria-live="polite"]')).toHaveText('Showing Tasting menus: 2 menus');
 
-	await page.getByRole('button', { name: 'Entrées 13' }).click();
+	await page.getByRole('button', { name: 'Entrées 15' }).click();
 	await expect(page.locator('.study .tastings')).toHaveCount(0);
 	await page.getByRole('button', { name: `All ${PACK.dishes.length}` }).click();
 
@@ -184,8 +185,8 @@ test('the Tasting menus chip shows the block alone, another section hides it, an
 	await expect(page.locator('.study .tmenu h4')).toHaveText([BREAKFAST, DINNER]);
 
 	// A dish only a tasting serves is not a loose row, but a search still finds it.
-	await expect(page.locator('.study .row[data-id="' + idOf('Baked Apple') + '"]')).toHaveCount(0);
-	await page.getByPlaceholder('Find a dish').fill('baked apple');
+	await expect(page.locator('.study .row[data-id="' + idOf('Roasted Rohan Duck Breast') + '"]')).toHaveCount(0);
+	await page.getByPlaceholder('Find a dish').fill('roasted rohan duck');
 	await expect(page.locator('.study .row')).toHaveCount(1);
 	await expect(page.locator('.study .row').first()).toBeVisible();
 	await expect(page.locator('.study .tastings')).toHaveCount(0);
@@ -264,13 +265,13 @@ test('a dish and a pour open their study cards, walk the menu in printed order, 
 	await oysters.click();
 	await expect(c.locator('#card-h')).toHaveText('Grande Isle Jewel Oysters');
 	await expect(c.locator('.tcourse .eyebrow')).toHaveText(`${DINNER} · $80`);
-	await tastingFirst(page, ['First Course. Suggested Pairing: Charles Lafitte Champagne']);
+	await tastingFirst(page, ['First Course. Suggested Pairing: Charles Lafitte Brut Champagne FR NV']);
 	await expect(c.locator('.tcourse')).toContainText('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
 	await page.locator('.backline button.back').click();
 	await expect(card(page)).toHaveCount(0);
 
 	// From the list, the same dish is the list's: its pour line first, no tasting block.
-	await page.getByRole('button', { name: 'Entrées 13' }).click();
+	await page.getByRole('button', { name: 'Entrées 15' }).click();
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Eggs Hussarde' }) }).click();
 	await expect(c.locator('#card-h')).toHaveText('Eggs Hussarde');
 	await expect(c.locator('.tcourse')).toHaveCount(0);
@@ -288,7 +289,7 @@ test('the Tasting courses deck deals one card per course in printed order, under
 		await expect(deck.locator('.where')).toHaveText(`Card ${i + 1} of 5 · Dinner Tasting Menu: the courses`);
 		await expect(deck.locator('.scard .term')).toHaveText(fronts[i]);
 		await page.getByRole('button', { name: 'Flip' }).click();
-		if (i === 2) await expect(deck.locator('.scard .back')).toHaveText('Redfish Bouillabaisse. Suggested Pairing: Domaine du Vieux Lazaret Blanc');
+		if (i === 2) await expect(deck.locator('.scard .back')).toHaveText('Redfish Bouillabaisse. Suggested Pairing: Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024');
 		await page.getByRole('button', { name: 'Got it', exact: true }).click();
 	}
 	await expect(page.locator('main h1')).toHaveText('Deck done');

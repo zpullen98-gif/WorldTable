@@ -64,9 +64,12 @@ for (const mode of ['drill', 'pair']) test(`${mode} reveals full context and ret
 	await page.getByRole('button', { name: mode === 'pair' ? 'Deal the pairings' : 'Deal ▸', exact: mode !== 'pair' }).click();
 	await expect(page.locator('.answer-reading')).toHaveCount(0);
 	const stem = await page.locator('.quizdef').innerText();
-	const q = drillQuestions.find(question => question.stem === stem)!;
+	/* Two kinds of question can share a stem (LaPlace andouille: which dish, and where it is from), so
+	   the question is the one with that stem whose answer is among the options shown. */
+	const shown = (await page.locator('.opts .opt').allTextContents()).map(value => value.trim());
+	const q = drillQuestions.find(question => question.stem === stem && shown.includes(question.answer))!;
 	expect(q).toBeTruthy();
-	const wrong = (await page.locator('.opts .opt').allTextContents()).find(value => value.trim() !== q.answer)!;
+	const wrong = shown.find(value => value !== q.answer)!;
 	await page.getByRole('button', { name: wrong.trim(), exact: true }).click();
 	await expect(page.locator('.answer')).toContainText('Not that one.');
 	const score = await page.locator('.score').innerText();

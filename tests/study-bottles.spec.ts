@@ -64,7 +64,7 @@ test('the Hussarde card shows By the bottle: three tiers and a half, each with b
 	await serve(page);
 	await goto(page, '/menu#' + HUSSARDE);
 	const c = page.locator('article.card');
-	await expect(c.locator('h2')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
+	await expect(c.locator('#card-h')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
 	await expect(c.locator('#pour-h')).toHaveText('Pour with it');
 	await expect(c.locator('.bottlehead')).toHaveText('By the bottle');
 	const rows = c.locator('dl.bottles > div');
@@ -92,9 +92,9 @@ test('a dish with no tiers shows no By the bottle block', async ({ page }) => {
 	await serve(page);
 	await goto(page, '/menu#' + HUSSARDE);
 	const c = page.locator('article.card');
-	await expect(c.locator('h2')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
+	await expect(c.locator('#card-h')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
 	await c.getByRole('button', { name: /^Next/ }).first().click();
-	await expect(c.locator('h2')).not.toHaveText('Eggs Hussarde');
+	await expect(c.locator('#card-h')).not.toHaveText('Eggs Hussarde');
 	await expect(c.locator('.bottlehead')).toHaveCount(0);
 	await expect(c.locator('dl.bottles')).toHaveCount(0);
 });
@@ -109,7 +109,7 @@ test('the shipped Hussarde tiers: four rows from the pack, each named, priced an
 	await page.route('**/shared/packs/brennans-new-orleans.v1.oothouse.json', (route) => route.fulfill({ status: 200, contentType: 'application/json', body }));
 	await goto(page, '/menu#' + HUSSARDE);
 	const c = page.locator('article.card');
-	await expect(c.locator('h2')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
+	await expect(c.locator('#card-h')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
 	const rows = c.locator('dl.bottles > div');
 	await expect(rows).toHaveCount(4);
 	for (let i = 0; i < order.length; i++) {

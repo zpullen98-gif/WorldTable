@@ -273,11 +273,13 @@ test('Kitchen studies preserves the twelve Cuisine chapters and every Fieldbook 
 	await expect(heading(page)).toHaveText(PACK.name);
 });
 
-test('the Fall 2026 section leads the chips, reveals all eight dishes, and respects the meal filter', async ({ page }) => {
+test('the Fall 2026 section leads the chips, reveals its two dishes, and respects the meal filter', async ({ page }) => {
 	await openHouse(page);
 	const chips = page.locator('.study .bar button.chip.sec');
 	const fallChip = chips.filter({ hasText: /^Fall 2026 \d+$/ });
-	expect(FALL_IN_PACK.length, 'the sheet names eight dishes').toBe(8);
+	/* The sheet names eight dishes; the menus of 29 November print six of them in their own sections, so
+	   the section keeps the two no page prints, the Agnolotti del Plin and the Lamb Shank en Croûte. */
+	expect(FALL_IN_PACK.map((d) => d.name), 'the section keeps the two dishes no page prints').toEqual(['Agnolotti del Plin', 'Lamb Shank en Croûte']);
 	await expect(chips.nth(2)).toHaveText(`Fall 2026 ${FALL_IN_PACK.length}`);
 	await fallChip.click();
 	const group = page.locator('.study details[data-section="Fall 2026"]');
@@ -300,16 +302,18 @@ test('the Fall 2026 section leads the chips, reveals all eight dishes, and respe
 });
 
 test("a Fall 2026 dish of the Brennan's house draws the sheet's field notes on its card: the ingredients, the compact image and the two quiet links; a dish off the sheet, and the sheet's name on another house, draw none", async ({ page }) => {
-	// The join is by the sheet's name, for the Brennan's house alone (the sheet is its training
-	// sheet): proved on the pack's own Montreal Spiced Steak Tartare, then refused on a dish off the sheet
-	// and on a seeded house whose dish takes the sheet's name verbatim.
+	// The join is by the dish's bound id, else the sheet's name, for the Brennan's house alone (the sheet
+	// is its training sheet): proved on the pack's own Montreal Spiced Steak Tartare, the sheet's Steak
+	// Tartare with Rye renamed by the menus of 29 November, then refused on a dish off the sheet and on a
+	// seeded house whose dish takes the sheet's name verbatim.
 	const item = FALL.items.find((i) => i.id === 'steak-tartare-rye')!;
-	expect(FALL_IN_PACK.some((d) => d.name === item.name), "the pack carries the sheet's dish by name").toBe(true);
+	const dish = PACK.dishes.find((d) => d.id === 'd-jlc7ybty')!;
+	expect(dish.name, "the pack carries the sheet's dish under the name the menu prints").toBe('Montreal Spiced Steak Tartare');
 	await openHouse(page);
-	await page.getByRole('button', { name: `${FALL_SECTION} ${FALL_IN_PACK.length}`, exact: true }).click();
-	await page.locator('.study .row', { has: page.locator('.nm', { hasText: item.name }) }).click();
+	await page.getByRole('button', { name: `${dish.section} ${PACK.dishes.filter((d) => d.section === dish.section).length}`, exact: true }).click();
+	await page.locator('.study .row', { has: page.locator('.nm', { hasText: dish.name }) }).click();
 	const c = card(page);
-	await expect(c.locator('#card-h')).toHaveText(item.name);
+	await expect(c.locator('#card-h')).toHaveText(dish.name);
 	const notes = c.locator('section.fallnotes[aria-labelledby="fall-h"]');
 	await expect(notes.locator('#fall-h')).toHaveText('Fall 2026 field notes');
 	await expect(notes.locator('p.soft').first()).toHaveText(`From the Fall 2026 training sheet, ${item.photoFile}: the sheet's words, never the kitchen's spec.`);
@@ -355,7 +359,7 @@ test("a Fall 2026 dish of the Brennan's house draws the sheet's field notes on i
 	await shot(page, 'fall-card-top');
 	// A dish off the sheet draws no field notes.
 	await backBtn(page).click();
-	await page.getByRole('button', { name: 'Entrées 13', exact: true }).click();
+	await page.getByRole('button', { name: `Entrées ${PACK.dishes.filter((d) => d.section === 'Entrées').length}`, exact: true }).click();
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Eggs Hussarde' }) }).click();
 	await expect(card(page).locator('#card-h')).toContainText('Eggs Hussarde');
 	await expect(card(page).locator('#fall-h')).toHaveCount(0);
@@ -375,7 +379,7 @@ test("a Fall 2026 dish of the Brennan's house draws the sheet's field notes on i
 
 test('the Eggs Hussarde card opens on its three lines and draws Go deeper by chapter, the hollandaise entry a link into Cuisine and back', async ({ page }) => {
 	await openHouse(page);
-	await page.getByRole('button', { name: 'Entrées 13' }).click();
+	await page.getByRole('button', { name: 'Entrées 15' }).click();
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Eggs Hussarde' }) }).click();
 	const c = card(page);
 	await expect(c.locator('h2').first()).toHaveText('Eggs Hussarde');

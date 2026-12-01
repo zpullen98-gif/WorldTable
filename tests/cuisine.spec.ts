@@ -231,12 +231,17 @@ test("the bar holds five words in one row at 375 and 390, every tab 44 by 44, an
 		if (SHOTS) await page.locator('nav.modebar').screenshot({ path: `${SHOTS}${width}-bar.png` });
 
 		// To Cuisine the way the bar leads there now: the Brennan's word, then
-		// the house page's lead door under The cooking; Cuisine's address lights
-		// the Brennan's word.
+		// the house's Kitchen studies and its lead door under Cooking lessons;
+		// Cuisine's address lights the Brennan's word.
 		await page.locator('nav.modebar .modetab', { hasText: BRENNANS }).click();
 		await expect(page).toHaveURL(/\/menu$/);
 		await expect(heading(page)).toHaveText(BRENNANS, { timeout: 15_000 });
-		await page.locator('.house-groups a.door[data-door="cuisine"]').click();
+		await page.locator('nav.house-sections').getByRole('link', { name: 'Kitchen studies', exact: true }).click();
+		const door = page.locator('.house-learning a.door[data-door="cuisine"]');
+		for (const disclosure of await door.locator('xpath=ancestor::details').all()) {
+			if (!(await disclosure.evaluate((el: HTMLDetailsElement) => el.open))) await disclosure.locator(':scope > summary').click();
+		}
+		await door.click();
 		await expect(page).toHaveURL(/\/cuisine$/);
 		await expect(heading(page)).toHaveText('Cuisine');
 		await expect(page.locator('.modetab[aria-current="page"]')).toHaveText(BRENNANS);
@@ -291,7 +296,7 @@ test("Hollandaise reads whole, and At Brennan's reaches the Eggs Hussarde card w
 
 	await dish.click();
 	await expect(page).toHaveURL(new RegExp(`/menu#${HUSSARDE}$`));
-	await expect(page.locator('article.card h2')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
+	await expect(page.locator('article.card #card-h')).toHaveText('Eggs Hussarde', { timeout: 15_000 });
 	await backBtn(page).click();
 	await expect(heading(page)).toHaveText(HOLLANDAISE.title);
 });

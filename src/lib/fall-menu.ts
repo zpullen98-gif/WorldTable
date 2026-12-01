@@ -1,4 +1,5 @@
 import data from './data/fall-menu-2026.json';
+import houseToFall from './data/brennans-final-dish-links.json';
 import { drilledKey, type DrilledEntry } from './house-drilled';
 
 export interface FallSource { id: string; title: string; url: string; note?: string }
@@ -38,16 +39,28 @@ function foldFallName(s: string): string {
 const fallByFoldedName = new Map(fallMenu.items.map((i) => [foldFallName(i.name), i]));
 const fallAliasByFoldedName = new Map(Object.entries(FALL_NAME_ALIASES).map(([house, sheet]) => [foldFallName(house), foldFallName(sheet)]));
 
+const fallById = new Map(fallMenu.items.map((i) => [i.id, i]));
+const fallByHouseId: ReadonlyMap<string, string> = new Map(Object.entries(houseToFall as Record<string, string>));
+const boundFallIds = new Set(fallByHouseId.values());
+
 /**
  * The Fall 2026 training sheet's item for a house item of this name, or
- * undefined when the sheet has none: the alias first, then the folded name
- * (accents and apostrophes folded, lower case). PURE, so a card's join is
- * tested under plain Node.
+ * undefined when the sheet has none. A house dish the sheet's dish is bound to
+ * by id (data/brennans-final-dish-links.json) finds it under any name the menus
+ * have since given it (the Montreal Spiced Steak Tartare, the Roasted
+ * Chateaubriand of 29 November), and another house dish never takes a sheet's
+ * dish that is bound to a different id. Otherwise the alias first, then the
+ * folded name (accents and apostrophes folded, lower case). PURE, so a card's
+ * join is tested under plain Node.
  */
-export function fallItemForDish(name: string): FallItem | undefined {
+export function fallItemForDish(name: string, houseId?: string): FallItem | undefined {
+	const bound = houseId ? fallByHouseId.get(houseId) : undefined;
+	if (bound) return fallById.get(bound);
 	const key = foldFallName(name);
 	if (!key) return undefined;
-	return fallByFoldedName.get(fallAliasByFoldedName.get(key) ?? key);
+	const hit = fallByFoldedName.get(fallAliasByFoldedName.get(key) ?? key);
+	if (hit && houseId && boundFallIds.has(hit.id)) return undefined;
+	return hit;
 }
 // Curriculum practice uses the bounded local drill log, outside every live house.
 // It cannot edit a menu, approve a Maître d' mark, or raise a professional level.

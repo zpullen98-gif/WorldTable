@@ -199,7 +199,7 @@
 	/* The Fall 2026 field notes: the training sheet's item of this name, joined in fall-menu.ts, for
 	   the Brennan's house alone (the sheet is its training sheet; another house's dish of the same
 	   name draws none). */
-	const fall = $derived(isBrennans ? fallItemForDish(dish.name) : undefined);
+	const fall = $derived(isBrennans ? fallItemForDish(dish.name, dish.id) : undefined);
 	const fallSources = (ids: readonly string[]) => ids.map((id) => fallSourceById.get(id)).filter((s): s is NonNullable<typeof s> => !!s);
 
 	let heading: HTMLHeadingElement | undefined = $state();
