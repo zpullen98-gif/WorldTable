@@ -1,0 +1,38 @@
+{
+ "drink": "Cousin Eddie",
+ "searches": [
+  "Cousin Eddie character",
+  "Bumbu rum and creme liqueur",
+  "Bushwacker origin"
+ ],
+ "facts": [
+  {
+   "fact": "The sheet prints Bumbu Rum, Bumbu Crème Liqueur, banana liqueur and brown sugar simple syrup, garnish holiday sprinkles, $25, descriptors Brennan's Classic, creamy, decadent, fun, and an asterisk it does not explain.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary)",
+   "status": "checked"
+  },
+  {
+   "fact": "Cousin Eddie is a character of National Lampoon's Christmas Vacation (1989), a relative who arrives unannounced and lives in an RV at the Griswolds' house. He is not a character of It's a Wonderful Life, so the sheet's theme line does not cover him.",
+   "source": "https://www.rogerebert.com/reviews/national-lampoons-christmas-vacation-1989 ; https://en.wikiquote.org/wiki/National_Lampoon%27s_Christmas_Vacation",
+   "status": "checked, two sources; flagged for the owner"
+  },
+  {
+   "fact": "Bumbu Crème is a 15 percent rum cream liqueur from Barbados, spice forward (chai, coconut, cinnamon), not banana forward.",
+   "source": "https://www.masterofmalt.com/liqueurs/bumbu/bumbu-cream-liqueur/",
+   "status": "one retail source; the card says only rum cream liqueur"
+  },
+  {
+   "fact": "The Bushwacker is a frozen, creamy rum drink said to be made in the Virgin Islands in 1975 and carried to Pensacola; recipes vary.",
+   "source": "https://punchdrink.com/articles/long-live-bushwacker-frozen-rum-cocktail-recipe/",
+   "status": "checked, sources differ on the bar"
+  },
+  {
+   "fact": "World Famous Bananas Foster is made with rum, banana liqueur and brown sugar (the pack's own card and recipe).",
+   "source": "house.json dish World Famous Bananas Foster",
+   "status": "checked, primary"
+  }
+ ],
+ "open": [
+  "The asterisk is unexplained. The sheet does not say frozen, blended or shaken, nor the glass."
+ ]
+}
