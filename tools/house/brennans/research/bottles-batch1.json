@@ -1,0 +1,521 @@
+{
+ "about": "Served wines not poured by the glass or in a tasting, ranked by the served dishes whose pairing names them; ties by bottle price.",
+ "candidates": 133,
+ "top": [
+  {
+   "rank": 1,
+   "id": "w-lkox3rl4",
+   "name": "Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+   "section": "Dessert wines",
+   "bottle": "$80 half-bottle",
+   "dishes": 7,
+   "named": [
+    "Baked Apple",
+    "Framboise French Toast",
+    "Satsuma Pancakes",
+    "World Famous Bananas Foster",
+    "New Orleans Bread Pudding",
+    "Lemon Tart",
+    "Pineapple Tarte Tatin"
+   ]
+  },
+  {
+   "rank": 2,
+   "id": "w-ryatol7k",
+   "name": "Domaine Huet ‘Le Mont’ Vouvray Demi-Sec 2023 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$60",
+   "dishes": 5,
+   "named": [
+    "Baked Apple",
+    "Tuna Crudo",
+    "Duck Confit Waffle",
+    "Satsuma Pancakes",
+    "Endive Waldorf Salad"
+   ]
+  },
+  {
+   "rank": 3,
+   "id": "w-3pcqa2ty",
+   "name": "J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Kabinett 2020",
+   "section": "Other whites",
+   "bottle": "$135",
+   "dishes": 5,
+   "named": [
+    "Tuna Crudo",
+    "Seafood Gumbo",
+    "Satsuma Pancakes",
+    "White Cheddar Gougères",
+    "Endive Waldorf Salad"
+   ]
+  },
+  {
+   "rank": 4,
+   "id": "w-3d60gfn3",
+   "name": "Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006",
+   "section": "Dessert and fortified",
+   "bottle": "$90",
+   "dishes": 4,
+   "named": [
+    "Baked Apple",
+    "New Orleans Bread Pudding",
+    "Pineapple Tarte Tatin",
+    "Panettone Bread Pudding"
+   ]
+  },
+  {
+   "rank": 5,
+   "id": "w-remgp2fk",
+   "name": "Château Suduiraut Sauternes 2016 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$135",
+   "dishes": 4,
+   "named": [
+    "New Orleans Bread Pudding",
+    "White Cheddar Gougères",
+    "Panettone Bread Pudding",
+    "Pecan Mont Blanc"
+   ]
+  },
+  {
+   "rank": 6,
+   "id": "w-2ujm9hay",
+   "name": "Pol Roger ‘Blanc de Blancs’ Brut 2015",
+   "section": "Champagne bottles",
+   "bottle": "$335",
+   "dishes": 4,
+   "named": [
+    "Poussin à la Moutarde",
+    "White Cheddar Gougères",
+    "Butter Poached Halibut",
+    "Seven Fishes"
+   ]
+  },
+  {
+   "rank": 7,
+   "id": "w-7g6cp24m",
+   "name": "Egon Müller ‘Scharzhofberger’ Riesling Kabinett 2020",
+   "section": "Other whites",
+   "bottle": "$395",
+   "dishes": 4,
+   "named": [
+    "Brûléed Grapefruit",
+    "Tuna Crudo",
+    "Seafood Gumbo",
+    "Endive Waldorf Salad"
+   ]
+  },
+  {
+   "rank": 8,
+   "id": "w-kkyqlh3y",
+   "name": "Louis Jadot Beaujolais-Villages 2021 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$25",
+   "dishes": 3,
+   "named": [
+    "Montreal Spiced Steak Tartare",
+    "New Orleans Shrimp & Grits",
+    "Agnolotti del Plin"
+   ]
+  },
+  {
+   "rank": 9,
+   "id": "w-2e9l0yek",
+   "name": "Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+   "section": "Other whites",
+   "bottle": "$50",
+   "dishes": 3,
+   "named": [
+    "Creole Tomato Tostada",
+    "Redfish Bouillabaisse",
+    "Shrimp à la Plancha"
+   ]
+  },
+  {
+   "rank": 10,
+   "id": "w-du80kehr",
+   "name": "Stein ‘Weihwasser’ Riesling Feinherb 2023",
+   "section": "Other whites",
+   "bottle": "$55",
+   "dishes": 3,
+   "named": [
+    "Brûléed Grapefruit",
+    "Tuna Crudo",
+    "Seafood Gumbo"
+   ]
+  },
+  {
+   "rank": 11,
+   "id": "w-emjo4lpj",
+   "name": "Feist Late Bottled Vintage Port 2006",
+   "section": "Dessert and fortified",
+   "bottle": "$60",
+   "dishes": 3,
+   "named": [
+    "Café Brûlot Coffee Cake",
+    "Dark Chocolate Crémeux",
+    "The Snickers"
+   ]
+  },
+  {
+   "rank": 12,
+   "id": "w-31o8mfmw",
+   "name": "Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$65",
+   "dishes": 3,
+   "named": [
+    "Redfish Bouillabaisse",
+    "Crab & Corn Omelette",
+    "Crab and Avocado Salad"
+   ]
+  },
+  {
+   "rank": 13,
+   "id": "w-mcovz280",
+   "name": "Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+   "section": "Other whites",
+   "bottle": "$75",
+   "dishes": 3,
+   "named": [
+    "Grande Isle Jewel Oysters",
+    "Crab and Avocado Salad",
+    "Seven Fishes"
+   ]
+  },
+  {
+   "rank": 14,
+   "id": "w-affs1m68",
+   "name": "Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+   "section": "Dessert and fortified",
+   "bottle": "$85",
+   "dishes": 3,
+   "named": [
+    "Satsuma Pancakes",
+    "World Famous Bananas Foster",
+    "Mulled Wine Poached Pears"
+   ]
+  },
+  {
+   "rank": 15,
+   "id": "w-1j9ri89c",
+   "name": "Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+   "section": "Dessert and fortified",
+   "bottle": "$95",
+   "dishes": 3,
+   "named": [
+    "Framboise French Toast",
+    "Lemon Tart",
+    "Mulled Wine Poached Pears"
+   ]
+  },
+  {
+   "rank": 16,
+   "id": "w-tmm38vzi",
+   "name": "Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$120",
+   "dishes": 3,
+   "named": [
+    "Grande Isle Jewel Oysters",
+    "Butter Poached Halibut",
+    "Seven Fishes"
+   ]
+  },
+  {
+   "rank": 17,
+   "id": "w-ohgxn0df",
+   "name": "Niepoort Colheita Port 1997 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$120",
+   "dishes": 3,
+   "named": [
+    "Café Brûlot Coffee Cake",
+    "Dark Chocolate Crémeux",
+    "Pecan Mont Blanc"
+   ]
+  },
+  {
+   "rank": 18,
+   "id": "w-y3ku8i1t",
+   "name": "Domaine Tempier Bandol Rosé 2024",
+   "section": "Other whites",
+   "bottle": "$120",
+   "dishes": 3,
+   "named": [
+    "Creole Tomato Tostada",
+    "Redfish Bouillabaisse",
+    "Shrimp à la Plancha"
+   ]
+  },
+  {
+   "rank": 19,
+   "id": "w-7x3etqia",
+   "name": "Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+   "section": "Dessert and fortified",
+   "bottle": "$135",
+   "dishes": 3,
+   "named": [
+    "Baked Apple",
+    "Panettone Bread Pudding",
+    "Mulled Wine Poached Pears"
+   ]
+  },
+  {
+   "rank": 20,
+   "id": "w-3dewjxlz",
+   "name": "Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+   "section": "White Burgundy",
+   "bottle": "$175",
+   "dishes": 3,
+   "named": [
+    "Crab and Avocado Salad",
+    "Butter Poached Halibut",
+    "Seven Fishes"
+   ]
+  },
+  {
+   "rank": 21,
+   "id": "w-o6n4n781",
+   "name": "Broadbent ‘Single Cask’ Malvasia Madeira 500 ml 2009",
+   "section": "Dessert and fortified",
+   "bottle": "$240",
+   "dishes": 3,
+   "named": [
+    "Café Brûlot Coffee Cake",
+    "Dark Chocolate Crémeux",
+    "Pecan Mont Blanc"
+   ]
+  },
+  {
+   "rank": 22,
+   "id": "w-wmyu1uii",
+   "name": "Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+   "section": "Other whites",
+   "bottle": "$270",
+   "dishes": 3,
+   "named": [
+    "Creole Tomato Tostada",
+    "New Orleans Shrimp & Grits",
+    "Shrimp à la Plancha"
+   ]
+  },
+  {
+   "rank": 23,
+   "id": "w-62yqx152",
+   "name": "Trimbach Gewurztraminer Vendanges Tardives 2007",
+   "section": "Dessert and fortified",
+   "bottle": "$295",
+   "dishes": 3,
+   "named": [
+    "Baked Apple",
+    "Satsuma Pancakes",
+    "Mulled Wine Poached Pears"
+   ]
+  },
+  {
+   "rank": 24,
+   "id": "w-selhncvi",
+   "name": "Bründlmayer ‘Terrassen’ Grüner Veltliner 2023 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$50",
+   "dishes": 2,
+   "named": [
+    "Eggs Sardou",
+    "Shrimp à la Plancha"
+   ]
+  },
+  {
+   "rank": 25,
+   "id": "w-f53clius",
+   "name": "Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$55",
+   "dishes": 2,
+   "named": [
+    "Lamb Shank en Croûte",
+    "Cassoulet"
+   ]
+  },
+  {
+   "rank": 26,
+   "id": "w-zisvd8al",
+   "name": "Domaine Coudert ‘Clos de la Roilette’ Fleurie 2023",
+   "section": "Red Burgundy",
+   "bottle": "$65",
+   "dishes": 2,
+   "named": [
+    "Montreal Spiced Steak Tartare",
+    "New Orleans Shrimp & Grits"
+   ]
+  },
+  {
+   "rank": 27,
+   "id": "w-6fihmc7q",
+   "name": "Ridge Vineyards ‘Lytton Springs’ Dry Creek Valley 2021 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$70",
+   "dishes": 2,
+   "named": [
+    "Creole Hanger Steak",
+    "Pomegranate Braised Short Ribs"
+   ]
+  },
+  {
+   "rank": 28,
+   "id": "w-8nal3e6x",
+   "name": "Domaine de l’Écu ‘Orthogneiss’ Muscadet Sèvre-et-Maine 2022",
+   "section": "Other whites",
+   "bottle": "$70",
+   "dishes": 2,
+   "named": [
+    "Creole Caesar",
+    "Butter Poached Halibut"
+   ]
+  },
+  {
+   "rank": 29,
+   "id": "w-4npjd8x1",
+   "name": "Sandeman Late Bottled Vintage Port 1999",
+   "section": "Dessert and fortified",
+   "bottle": "$75",
+   "dishes": 2,
+   "named": [
+    "Cherries Jubilee",
+    "Pecan Mont Blanc"
+   ]
+  },
+  {
+   "rank": 30,
+   "id": "w-gesqzqf1",
+   "name": "La Chapelle de Meyney Saint-Estèphe 2018",
+   "section": "Bordeaux",
+   "bottle": "$80",
+   "dishes": 2,
+   "named": [
+    "Creole-Spiced Hanger Steak",
+    "Beef Wellington"
+   ]
+  },
+  {
+   "rank": 31,
+   "id": "w-c5m9qx3y",
+   "name": "Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$85",
+   "dishes": 2,
+   "named": [
+    "Framboise French Toast",
+    "Brûléed Grapefruit"
+   ]
+  },
+  {
+   "rank": 32,
+   "id": "w-4ubmmj4a",
+   "name": "Domaine du Roc des Boutires ‘En Bertilionne’ Pouilly-Fuissé 2020",
+   "section": "White Burgundy",
+   "bottle": "$90",
+   "dishes": 2,
+   "named": [
+    "Louisiana Crab Claws",
+    "Swordfish Grenobloise"
+   ]
+  },
+  {
+   "rank": 33,
+   "id": "w-hyeiikih",
+   "name": "Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2024",
+   "section": "Other whites",
+   "bottle": "$90",
+   "dishes": 2,
+   "named": [
+    "Louisiana Oysters",
+    "Endive Waldorf Salad"
+   ]
+  },
+  {
+   "rank": 34,
+   "id": "w-xakh7w3y",
+   "name": "Louis Jadot Meursault 2022 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$115",
+   "dishes": 2,
+   "named": [
+    "Swordfish Grenobloise",
+    "Sunchoke Risotto"
+   ]
+  },
+  {
+   "rank": 35,
+   "id": "w-8ht6rqnn",
+   "name": "Dow’s Vintage Port 2000 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$120",
+   "dishes": 2,
+   "named": [
+    "Dark Chocolate Crémeux",
+    "The Snickers"
+   ]
+  },
+  {
+   "rank": 36,
+   "id": "w-uwkowe16",
+   "name": "Dönnhoff ‘Oberhäuser Brücke’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$135",
+   "dishes": 2,
+   "named": [
+    "Lemon Tart",
+    "Mulled Wine Poached Pears"
+   ]
+  },
+  {
+   "rank": 37,
+   "id": "w-9fxnmc52",
+   "name": "Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$175",
+   "dishes": 2,
+   "named": [
+    "Creole-Spiced Hanger Steak",
+    "Roasted Chateaubriand"
+   ]
+  },
+  {
+   "rank": 38,
+   "id": "w-2yvmmtl2",
+   "name": "Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+   "section": "Champagne bottles",
+   "bottle": "$180",
+   "dishes": 2,
+   "named": [
+    "Framboise French Toast",
+    "Brûléed Grapefruit"
+   ]
+  },
+  {
+   "rank": 39,
+   "id": "w-tfl1dbss",
+   "name": "Bitouzet-Prieur ‘Les Corbins’ Meursault 2020",
+   "section": "White Burgundy",
+   "bottle": "$210",
+   "dishes": 2,
+   "named": [
+    "Poussin à la Moutarde",
+    "Sunchoke Risotto"
+   ]
+  },
+  {
+   "rank": 40,
+   "id": "w-q84u09p0",
+   "name": "Domaine de Trévallon Blanc Alpilles 2016",
+   "section": "Other whites",
+   "bottle": "$265",
+   "dishes": 2,
+   "named": [
+    "Redfish Bouillabaisse",
+    "Redfish en Papillote"
+   ]
+  }
+ ]
+}
