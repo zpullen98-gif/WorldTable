@@ -947,7 +947,7 @@
 			"path": "model.dishes[44].serviceNote",
 			"before": "PEANUTS — confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin — ask the kitchen for vegetarian guests. The dessert menu of 29 November 2026 prints it at $15.00; the Dark Chocolate Crémeux is the fifth course of the Dinner Tasting Menu. The menu prints: Pair, M. Chapoutier Banyuls, FR 2012, $18.",
 			"after": "PEANUTS, confirm before ordering. Dairy, eggs. Bavarian creams are usually set with gelatin, ask the kitchen for vegetarian guests. The dessert menu of 29 November 2026 prints it at $15.00; the Dark Chocolate Crémeux is the fifth course of the Dinner Tasting Menu. The menu prints: Pair, M. Chapoutier Banyuls, FR 2012, $18.",
-			"override": 7355
+			"override": 7359
 		},
 		{
 			"path": "model.dishes[44].pairing.sayIt",
@@ -1220,7 +1220,7 @@
 			"path": "model.cocktails[1].serviceNote",
 			"before": "Contains beef — not vegetarian (offer the Brennan’s Bloody Mary, $12, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol.",
 			"after": "Contains beef: not vegetarian (offer the Brennan’s Bloody Mary, $12, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol.",
-			"override": 7219
+			"override": 7223
 		},
 		{
 			"path": "model.cocktails[2].serviceNote",
@@ -1345,7 +1345,7 @@
 			"path": "model.mixUps[2].difference",
 			"before": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise — steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp — spicier, with no egg.",
 			"after": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise, steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp, spicier, with no egg.",
-			"override": 7232
+			"override": 7236
 		},
 		{
 			"path": "model.mixUps[2].ask",

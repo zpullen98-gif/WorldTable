@@ -91977,44 +91977,43 @@
     },
     {
       "target": "tasting:Dinner Tasting Menu",
-      "op": "pours",
-      "value": {
-        "sheet": "the Dinner Tasting Menu page of 29 November 2026",
-        "courses": [
-          {
-            "n": 1,
-            "pour": "Charles Lafitte Brut Champagne NV",
-            "pourText": "Charles Lafitte Brut Champagne FR NV",
-            "words": "Charles Lafitte Brut Champagne FR NV"
-          },
-          {
-            "n": 2,
-            "pour": "Domaine Weinbach Sylvaner",
-            "pourText": "Domaine Weinbach Alsace FR Sylvaner 2022",
-            "words": "Domaine Weinbach Alsace FR Sylvaner 2022"
-          },
-          {
-            "n": 3,
-            "pour": "Domaine du Vieux Lazaret Châteauneuf-du-Pape Blanc",
-            "pourText": "Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024",
-            "words": "Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024"
-          },
-          {
-            "n": 4,
-            "pour": "Paul Hobbs Coombsville Cabernet Sauvignon 2021",
-            "pourText": "Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021",
-            "words": "Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021"
-          },
-          {
-            "n": 5,
-            "pour": "Domaine La Tour Vieille Banyuls Reserva NV",
-            "pourText": "Domaine La Tour Vieille Reserva Banyuls FR NV",
-            "words": "Domaine La Tour Vieille Reserva Banyuls FR NV"
-          }
-        ]
-      },
-      "reason": "Ruling (b): every course's pour as the tasting page of 29 November 2026 prints it, the year on the course line; the wine records keep their own vintages",
-      "source": "page:brennansneworleans-dinner-tasting-menu-2026-11-29.txt (\"Suggested Pairing\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+      "field": "courses.0.pourText",
+      "op": "set",
+      "value": "Charles Lafitte Brut Champagne FR NV",
+      "reason": "Ruling (b): the course's pour as the tasting page of 29 November 2026 prints it, the year on the course line; the pour stays the wine the Dinner Pairing Wines sheet of 22 November named, and the sheet's words for it stay the sheet's, since the page prints no words under a pour",
+      "source": "page:brennansneworleans-dinner-tasting-menu-2026-11-29.txt (\"Charles Lafitte Brut Champagne FR NV\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+    },
+    {
+      "target": "tasting:Dinner Tasting Menu",
+      "field": "courses.1.pourText",
+      "op": "set",
+      "value": "Domaine Weinbach Alsace FR Sylvaner 2022",
+      "reason": "Ruling (b): the course's pour as the tasting page of 29 November 2026 prints it, the year on the course line; the pour stays the wine the Dinner Pairing Wines sheet of 22 November named, and the sheet's words for it stay the sheet's, since the page prints no words under a pour",
+      "source": "page:brennansneworleans-dinner-tasting-menu-2026-11-29.txt (\"Domaine Weinbach Alsace FR Sylvaner 2022\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+    },
+    {
+      "target": "tasting:Dinner Tasting Menu",
+      "field": "courses.2.pourText",
+      "op": "set",
+      "value": "Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024",
+      "reason": "Ruling (b): the course's pour as the tasting page of 29 November 2026 prints it, the year on the course line; the pour stays the wine the Dinner Pairing Wines sheet of 22 November named, and the sheet's words for it stay the sheet's, since the page prints no words under a pour",
+      "source": "page:brennansneworleans-dinner-tasting-menu-2026-11-29.txt (\"Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+    },
+    {
+      "target": "tasting:Dinner Tasting Menu",
+      "field": "courses.3.pourText",
+      "op": "set",
+      "value": "Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021",
+      "reason": "Ruling (b): the course's pour as the tasting page of 29 November 2026 prints it, the year on the course line; the pour stays the wine the Dinner Pairing Wines sheet of 22 November named, and the sheet's words for it stay the sheet's, since the page prints no words under a pour",
+      "source": "page:brennansneworleans-dinner-tasting-menu-2026-11-29.txt (\"Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021\"); the audit of 29 November 2026 (menus/audit/changes.json)"
+    },
+    {
+      "target": "tasting:Dinner Tasting Menu",
+      "field": "courses.4.pourText",
+      "op": "set",
+      "value": "Domaine La Tour Vieille Reserva Banyuls FR NV",
+      "reason": "Ruling (b): the course's pour as the tasting page of 29 November 2026 prints it, the year on the course line; the pour stays the wine the Dinner Pairing Wines sheet of 22 November named, and the sheet's words for it stay the sheet's, since the page prints no words under a pour",
+      "source": "page:brennansneworleans-dinner-tasting-menu-2026-11-29.txt (\"Domaine La Tour Vieille Reserva Banyuls FR NV\"); the audit of 29 November 2026 (menus/audit/changes.json)"
     },
     {
       "target": "tasting:Dinner Tasting Menu",

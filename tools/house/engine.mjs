@@ -266,7 +266,13 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    dishes, 35 cocktails (8 spirit-free), 45 wines on the menus (MENU_WINES), 3 tastings, 20 sources, 71
    pairings, 6 Bubbles snacks. Stamped at the minute of its build, never ahead of the clock and later than
    every tombstone. */
-export const EDITION_BUILT_AT = '2026-11-30T22:12:00.000Z';
+/* The 01:24 edition of 1 December 2026 is the same edition cut a second time; the 22:12 cut was never
+   published and this one replaces it. The gates after the cut found the page's pour names filed as the
+   dinner tasting's pairing sheet words, in place of the Dinner Pairing Wines sheet's own: the course
+   lines now take the page's names alone and the sheet's words stand. The counts stand as the 22:12 cut
+   had them. Stamped at the minute of its build, never ahead of the clock and later than every tombstone
+   (the latest is 2026-11-28T20:24:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-01T01:24:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
