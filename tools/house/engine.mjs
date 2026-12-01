@@ -290,7 +290,15 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    the clock and later than every tombstone (the latest is 2026-11-28T20:24:00.001Z). Recut at the same
    stamp with the staff sheet of 1 December as the 21st source and menusReadOn 2026-11-29, the winter
    cards' own notes saying their price is the sheet's. */
-export const EDITION_BUILT_AT = '2026-12-01T05:17:00.000Z';
+/* The 17:49 edition of 1 December 2026 is the pours edition: the staged chunks pours-a and pours-b merged
+   into overrides.json. Twenty-seven wines are said to the tableside standard (PLAN section 3: the guest,
+   the name once and short, one picture, the glass honestly, one served dish and why), twenty-three cards'
+   bridges re-pointed from a past dish to a served one, the wine's age out of the spoken lines of about
+   ninety served wines, and the four past Bubbles rosé bottles no longer draw their prices under By the
+   glass. No record joins or leaves, so the counts stand as the 05:17 edition had them. Stamped at the
+   minute of its build, never ahead of the clock and later than every tombstone (the latest is
+   2026-12-01T02:25:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-01T17:49:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1245,4 +1253,78 @@ export function thinLines(house) {
 		}
 	}
 	return { fatal, report };
+}
+
+/* THE SPOKEN LINE LINT (the tableside standard of December 2026, PLAN section 3): what a served
+   wine's timed lines (s10, s20, s45) must never say at the table, each a code. A report, never a
+   gate: the legacy lines still carry these, and the gates hold only the thin lines above. Each
+   problem opens with the record, then its code and a colon, as thinLines does, so thin-lines.mjs
+   counts them by code. Past wines are read, never poured, and are left alone.
+   - degree: a temperature (a figure with a degree sign, or the word degrees).
+   - glass: a glass's name (a flute, a coupe, a Burgundy bowl, a white wine glass).
+   - tier-word: a house tier word (first pick, value bottle, classic bottle, celebration bottle,
+     sweet spot).
+   - third-person: "the sommelier" in any line, or an s20 or s45 that speaks to nobody: no I, me,
+     my, we, our, and no you or your.
+   - past-dish: a dish the house no longer serves (isPast), named whole.
+   - age-in-words: the wine's age said aloud ("ten years old", "at twelve years", "with fourteen
+     years", "twelve years on", "eighty years"); a time in cask, on the lees or before release is
+     the making, not the age, and a sentence about the vines is the vineyard's age: neither is read.
+   - long-sentence: a sentence over SPOKEN_SENTENCE_CAP words.
+   - unsaid-sweetness: the card says the wine is off dry (or keeps a touch of sweetness) and its s10
+     or s20 does not say so. */
+export const SPOKEN_CODES = ['degree', 'glass', 'tier-word', 'third-person', 'past-dish', 'age-in-words', 'long-sentence', 'unsaid-sweetness'];
+export const SPOKEN_SENTENCE_CAP = 25;
+const SPOKEN_KEYS = ['s10', 's20', 's45'];
+const NUM_WORD = '(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|a hundred)(?:[- ](?:one|two|three|four|five|six|seven|eight|nine))?';
+export const SPOKEN_RULES = {
+	degree: /\d+\s*°|°\s*[FC]\b|\bdegrees?\b/i,
+	glass: /\b(?:flutes?|coupes?|tulips?|Zalto|Riedel|copitas?|stemware|(?:Burgundy|Bordeaux|white[- ]wine|red[- ]wine|universal|all[- ]purpose|dessert|port|sherry|aromatic|standard|wide|large|big|tasting)[- ](?:glass(?:es)?|bowls?|stems?))\b/i,
+	'tier-word': /\b(?:first pick|value bottle|classic bottle|celebration bottle|sweet spot)\b/i,
+	sommelier: /\bsommeliers?\b/i,
+	person: /\b(?:I|me|my|you|your|yours|we|us|our)\b/i,
+	'age-in-words': new RegExp(`\\b${NUM_WORD}[- ]years?[- ]old\\b|\\b(?:at|with|after|now) ${NUM_WORD} years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak)\\b)|\\b${NUM_WORD} years on\\b(?! (?:the )?(?:lees|yeast|skins?|cork)\\b)|\\b(?:eighty|seventy|ninety|sixty|fifty|forty|thirty|twenty|a hundred) years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak|ago)\\b)`, 'i'),
+	offDry: /\boff[- ]dry\b|\bmedium[- ](?:dry|sweet)\b|\bdemi[- ]sec\b|\bsemi[- ]sweet\b|\bhalbtrocken\b|\bfeinherb\b|\b(?:a )?(?:touch|hint|kiss|trace) of (?:residual )?sweetness\b|\bresidual sugar\b/i,
+	saysSweet: /\bsweet\w*|\boff[- ]dry\b|\bdemi[- ]sec\b/i,
+};
+const spokenSentences = (s) => s.split(/(?<=[.!?][”"']?)\s+/).filter((x) => x.trim());
+export function spokenLineProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const kv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : undefined);
+	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
+	/* A past dish is named whole; a past name a served dish also bears (a dish carried over) is not read. */
+	const pastDishes = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	for (const w of house.wines || []) {
+		if (past(w)) continue;
+		const L = kv(w.lines);
+		if (!L) continue;
+		const at = `wines ${w.name}`;
+		for (const k of SPOKEN_KEYS) {
+			const s = typeof L[k] === 'string' ? L[k] : '';
+			if (!s.trim()) continue;
+			const hit = (re) => (s.match(re) || [])[0];
+			for (const code of ['degree', 'glass', 'tier-word']) { const m = hit(SPOKEN_RULES[code]); if (m) out.push(`${at}: ${code}: lines.${k} says "${m}"`); }
+			/* The age of the vines is the vineyard, not the wine: a sentence about vines is not read for age. */
+			for (const sentence of spokenSentences(s)) { const m = /\bvines?\b/i.test(sentence) ? null : (sentence.match(SPOKEN_RULES['age-in-words']) || [])[0]; if (m) out.push(`${at}: age-in-words: lines.${k} says "${m}"`); }
+			if (SPOKEN_RULES.sommelier.test(s)) out.push(`${at}: third-person: lines.${k} says "${hit(SPOKEN_RULES.sommelier)}"; he is the sommelier and says "I"`);
+			else if (k !== 's10' && !SPOKEN_RULES.person.test(s)) out.push(`${at}: third-person: lines.${k} speaks to nobody (no I, no you); he says "I" to the guest`);
+			const f = fold(s);
+			for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: lines.${k} names ${p.name}, which the house no longer serves`);
+			for (const sentence of spokenSentences(s)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: lines.${k} has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
+		}
+		const card = [w.style, kv(w.profile), JSON.stringify(kv(w.parts) || {})].filter((x) => typeof x === 'string').join(' ');
+		if (SPOKEN_RULES.offDry.test(card)) for (const k of ['s10', 's20']) {
+			const s = typeof L[k] === 'string' ? L[k] : '';
+			if (s.trim() && !SPOKEN_RULES.saysSweet.test(s)) out.push(`${at}: unsaid-sweetness: the card says "${card.match(SPOKEN_RULES.offDry)[0]}" and lines.${k} does not say it`);
+		}
+	}
+	return out;
+}
+/* The counts by code, every code present (0 where nothing is found). */
+export function spokenLineCounts(problems) {
+	const out = Object.fromEntries(SPOKEN_CODES.map((c) => [c, 0]));
+	for (const p of problems) { const c = (p.match(/: ([a-z-]+): /) || [])[1]; if (c in out) out[c]++; }
+	return out;
 }

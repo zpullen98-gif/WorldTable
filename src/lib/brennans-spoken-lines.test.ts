@@ -1,0 +1,139 @@
+/* The spoken line lint of the tableside standard (December 2026): tools/house/engine.mjs
+ * spokenLineProblems, a report over every served wine's timed lines (s10, s20, s45), never a gate.
+ * Each code is proved on a wine of its own, said wrongly and then said to the standard; then the
+ * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none. */
+import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { join } from 'node:path';
+
+const ROOT = fileURLToPath(new URL('../..', import.meta.url));
+const PACK = join(ROOT, 'static', 'shared', 'packs', 'brennans-new-orleans.v1.oothouse.json');
+type Lint = (house: unknown, isPast?: (r: unknown) => boolean) => string[];
+type Counts = (problems: string[]) => Record<string, number>;
+const engine = (await import(/* @vite-ignore */ pathToFileURL(join(ROOT, 'tools', 'house', 'engine.mjs')).href)) as {
+	spokenLineProblems: Lint;
+	spokenLineCounts: Counts;
+	SPOKEN_CODES: string[];
+};
+
+/* A line said to the standard: the guest, the name, the glass, the dish and why, the close. */
+const GOOD = {
+	s10: 'For your oysters, the Argyle: a dry sparkling wine from Oregon, with apple and citrus zest.',
+	s20: 'For your oysters, the Argyle, a sparkling wine from Oregon. It is dry: apple and citrus zest. Dry bubbles cut the salt on your plate.',
+	s45: 'You have the oysters, so I would pour the Argyle. It is sparkling wine from Oregon, made the Champagne way. It is dry, with apple and citrus zest. Dry bubbles cut the salt. May I bring you a taste?'
+};
+const wine = (lines: Partial<typeof GOOD>, extra: Record<string, unknown> = {}) => ({
+	name: 'Test Wine',
+	section: 'Sparkling',
+	style: 'Dry sparkling',
+	lines: { value: { ...GOOD, ...lines } },
+	...extra
+});
+const house = (wines: unknown[], dishes: unknown[] = []) => ({ wines, dishes, cocktails: [] });
+const codes = (h: unknown) => engine.spokenLineProblems(h).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
+
+describe('the spoken line lint', () => {
+	it('names the eight codes and passes a line said to the standard', () => {
+		expect(engine.SPOKEN_CODES).toEqual(['degree', 'glass', 'tier-word', 'third-person', 'past-dish', 'age-in-words', 'long-sentence', 'unsaid-sweetness']);
+		expect(engine.spokenLineProblems(house([wine({})]))).toEqual([]);
+		expect(engine.spokenLineCounts([])).toEqual(Object.fromEntries(engine.SPOKEN_CODES.map((c) => [c, 0])));
+	});
+
+	it('degree: a temperature in a line', () => {
+		expect(codes(house([wine({ s45: GOOD.s45 + ' We pour it at 45 to 48°F.' })]))).toContain('degree');
+		expect(codes(house([wine({ s45: GOOD.s45 + ' Served cold, a few degrees warmer than the fridge.' })]))).toContain('degree');
+	});
+
+	it('glass: the name of a glass', () => {
+		expect(codes(house([wine({ s45: GOOD.s45 + ' I pour it in a Burgundy bowl.' })]))).toEqual(['glass']);
+		expect(codes(house([wine({ s20: GOOD.s20 + ' Poured in a flute.' })]))).toEqual(['glass']);
+		expect(codes(house([wine({ s20: 'For your duck, the Bordeaux: dry, with plum and cedar. I pour you a glass to taste.' })]))).toEqual([]);
+	});
+
+	it('tier-word: a house tier word', () => {
+		expect(codes(house([wine({ s10: 'For your oysters, the Argyle, our celebration bottle: dry, with apple and citrus zest.' })]))).toEqual(['tier-word']);
+		expect(codes(house([wine({ s20: GOOD.s20 + ' It is the first pick.' })]))).toEqual(['tier-word']);
+	});
+
+	it('third-person: "the sommelier", or a line that speaks to nobody', () => {
+		expect(codes(house([wine({ s45: GOOD.s45.replace('I would pour', 'the sommelier would pour') })]))).toEqual(['third-person']);
+		expect(codes(house([wine({ s20: 'The Argyle is a sparkling wine from Oregon. It is dry, with apple and citrus zest, and it suits oysters.' })]))).toEqual(['third-person']);
+		/* An s10 carries beats 1, 2 and 4 only; it is read for the sommelier, not for a person. */
+		expect(codes(house([wine({ s10: 'The Argyle: a dry sparkling wine from Oregon, with apple and citrus zest.' })]))).toEqual([]);
+	});
+
+	it('past-dish: a dish the house no longer serves, named whole; a name a served dish also bears is not read', () => {
+		const dishes = [
+			{ name: 'Eggs Owen', section: 'Past menu items' },
+			{ name: 'Oysters', section: 'Past menu items' },
+			{ name: 'Louisiana Oysters', section: 'Starters' }
+		];
+		expect(codes(house([wine({ s20: GOOD.s20 + ' It is lovely with your Eggs Owen.' })], dishes))).toEqual(['past-dish']);
+		expect(codes(house([wine({})], dishes))).toEqual([]);
+		/* The engine's isPast, handed in, decides; the fallback reads the same "Past " section. */
+		expect(engine.spokenLineProblems(house([wine({ s20: GOOD.s20 + ' With the Eggs Owen.' })], dishes), () => false)).toEqual([]);
+	});
+
+	it("age-in-words: the wine's age said aloud, never the making or the vines", () => {
+		for (const said of ['It is ten years old today.', 'At twelve years it sings.', 'With fourteen years it has softened.', 'Twelve years on, it is round.', 'It has eighty years behind it.']) {
+			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual(['age-in-words']);
+		}
+		for (const said of ['It spends five years on the lees.', 'It rests three years in cask.', 'The vines are over 50 years old.', 'It ages ten years before release.']) {
+			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual([]);
+		}
+	});
+
+	it('long-sentence: a sentence over 25 words', () => {
+		const long = 'You have the oysters with the barbecue sauce and the fried crumble on top, so I would pour the Argyle, a sparkling wine from Oregon made the Champagne way.';
+		expect(codes(house([wine({ s45: long + ' ' + GOOD.s45 })]))).toEqual(['long-sentence']);
+	});
+
+	it('unsaid-sweetness: an off dry card whose s10 or s20 does not say so', () => {
+		const offDry = { style: 'Off-dry Riesling', section: 'Riesling & aromatic whites' };
+		expect(codes(house([wine({}, offDry)]))).toEqual(['unsaid-sweetness', 'unsaid-sweetness']);
+		expect(codes(house([wine({ s10: 'For your gumbo, the Berres: Riesling, just off dry, with peach and lime.', s20: 'For your gumbo, the Berres. It keeps a touch of sweetness: peach and lime. The sweetness cools your andouille.' }, offDry)]))).toEqual([]);
+		expect(codes(house([wine({}, { profile: { value: 'It may keep a touch of sweetness.' } })]))).toEqual(['unsaid-sweetness', 'unsaid-sweetness']);
+	});
+
+	it('leaves a past wine alone', () => {
+		expect(engine.spokenLineProblems(house([wine({ s45: 'At 45°F in a flute, the sommelier pours it.' }, { section: 'Past menu items' })]))).toEqual([]);
+	});
+
+	it('finds none of the eight in the 27 pours written to the tableside standard (pours-a and pours-b, December 2026)', () => {
+		const POURS = [
+			'Argyle Brut Willamette Valley 2022',
+			'Pierre Sparr Brut Rosé Crémant d’Alsace NV',
+			'Brennan’s Essential by Piper-Heidsieck Extra Brut NV',
+			'Rare Brut 2012 (Coravin)',
+			'Pazo das Bruxas Albariño 2025',
+			'C.H. Berres ‘Old Vines’ Riesling 2022',
+			'Famille Durand Val de Loire Sauvignon Blanc 2025',
+			'Gainey Estate Vineyards Chardonnay 2023',
+			'Lemelson Vineyards ‘Tikka’s Run’ Pinot Gris 2022',
+			'Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)',
+			'Charles Lafitte Brut Champagne NV',
+			'Domaine Weinbach Sylvaner',
+			'Domaine du Vieux Lazaret Châteauneuf-du-Pape Blanc',
+			'Pierre Sparr Pinot Gris Alsace 2023',
+			'Minuty ‘Prestige’ Côtes de Provence Rosé 2025',
+			'Domaine de Durban Beaumes-de-Venise Rouge 2024',
+			'La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023',
+			'Damien Martin Bourgogne Pinot Noir 2023',
+			'Moulin d’Issan Bordeaux Supérieur 2023',
+			'Kokomo Sonoma County Cabernet Sauvignon 2022',
+			'Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)',
+			'Paul Hobbs Coombsville Cabernet Sauvignon 2021',
+			'Domaine La Tour Vieille Banyuls Reserva NV',
+			'Château Roumieu Sauternes 2024',
+			'M. Chapoutier Banyuls 2012',
+			'Domaine de Durban Muscat de Beaumes-de-Venise 2021',
+			'Royal Tokaji ‘Late Harvest’ Tokaji 2019'
+		];
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
+		const wines = h.wines.filter((w) => POURS.includes(w.name));
+		expect(wines.map((w) => w.name).sort()).toEqual([...POURS].sort());
+		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
+		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+});

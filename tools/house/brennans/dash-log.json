@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 261,
+	"count": 260,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -830,11 +830,6 @@
 			"path": "model.dishes[39].serviceNote",
 			"before": "The menu prints no description. At lineup, learn the mushroom varieties, how they’re cooked, who Maggie is, and whether it’s vegetarian (butter, stock) — then tighten these lines.",
 			"after": "The menu prints no description. At lineup, learn the mushroom varieties, how they’re cooked, who Maggie is, and whether it’s vegetarian (butter, stock), then tighten these lines."
-		},
-		{
-			"path": "model.dishes[41].lines.s10",
-			"before": "Bananas Foster — invented here in 1951 — flambéed right at your table and spooned over our vanilla ice cream.",
-			"after": "Bananas Foster, invented here in 1951, flambéed right at your table and spooned over our vanilla ice cream."
 		},
 		{
 			"path": "model.dishes[41].serviceNote",

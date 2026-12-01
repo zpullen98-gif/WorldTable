@@ -142,10 +142,11 @@ describe('the rows on the Brennan’s pack', () => {
 		);
 	});
 	it('takes a wine’s paraphrase of its own name off, and keeps a line that does not open on it', () => {
-		expect(shortLine(byName(PACK, 'C.H. Berres ‘Old Vines’ Riesling 2022'))).toBe('Light, racy and off-dry, our glass for anything spicy.');
-		expect(shortLine(byName(PACK, 'Brennan’s Essential by Piper-Heidsieck Extra Brut NV'))).toBe(
-			'Our house Champagne: Extra Brut, very dry and crisp, a beautiful way to start.'
-		);
+		expect(shortLine(byName(PACK, 'Chapel Down Rosé Brut Kent NV'))).toBe('English sparkling rosé, dry and light, lovely with the Cheese Board.');
+		expect(shortLine(byName(PACK, 'Jansz ‘Premier Cuvée’ Brut Tasmania 2022'))).toBe('Crisp and clean, a bottle of bubbles for the Creole Spiced Mixed Nuts.');
+		/* The pours edition of 1 December opens a glass pour on the guest's dish, never on the name: kept whole. */
+		const berres = byName(PACK, 'C.H. Berres ‘Old Vines’ Riesling 2022');
+		expect(shortLine(berres)).toBe((berres.lines!.value as { s10: string }).s10);
 		const lafitte = byName(PACK, 'Charles Lafitte Brut Champagne NV');
 		expect(shortLine(lafitte)).toBe((lafitte.lines!.value as { s10: string }).s10);
 	});
@@ -170,10 +171,12 @@ describe('the rows on the Brennan’s pack', () => {
 		expect(pinot.length).toBeGreaterThan(0);
 		for (const n of pinot) expect(PACK.wines.find((w) => w.name === n)!.grapes.join(' ')).toMatch(/Pinot/);
 		expect(searchElsewhere(PACK, 'dish', 'sazerac').map((x) => x.name)).toEqual(['Classic Sazerac', 'Thompson’s Dream', 'Origin Story']);
-		/* The dish first; after it, any floor bottle whose card offers it with the Hussarde. */
+		/* The dish first; after it, any wine whose card offers it with the Hussarde: the floor bottles, and since the
+		   pours edition of 1 December the Brennan's Essential by the glass, whose lines bridge to it. */
 		const hussarde = searchElsewhere(PACK, 'cocktail', 'hussarde').map((x) => x.name);
 		expect(hussarde[0]).toBe('Eggs Hussarde');
-		for (const n of hussarde.slice(1)) expect(PACK.wines.find((w) => w.name === n)!.list, n).toBe('bottle');
+		expect(hussarde).toContain('Brennan’s Essential by Piper-Heidsieck Extra Brut NV');
+		for (const n of hussarde.slice(1)) expect(JSON.stringify(PACK.wines.find((w) => w.name === n)), n).toMatch(/Hussarde/);
 		expect(searchElsewhere(PACK, 'dish', '')).toEqual([]);
 	});
 	it('narrows to a meal and keeps an item nobody tagged', () => {

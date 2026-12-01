@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1117,
+	"count": 1079,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -351,22 +351,6 @@
 			"after": "Rice dressing is what South Louisiana families serve at Sunday dinners and holidays. Traditionally it is rice cooked with well-seasoned ground meat, often with a little liver for depth, and the holy trinity of onion, celery and bell pepper, so it tastes savory and hearty, a lot like dirty rice, its Cajun cousin. The menu prints no more than the name, so which meats go into ours tonight is a question I will put to the kitchen for you, and it is not the side to choose if you want only vegetables. It is a great partner for the Poussin à la Moutarde or the Creole Hanger Steak.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[41].lines.s20",
-			"before": "Bananas Foster was invented right here at Brennan’s in 1951. We cook bananas in butter, brown sugar and cinnamon, flambé them with rum at your table and spoon it all over our housemade vanilla ice cream: warm, caramelised and a little boozy over cold, creamy vanilla.",
-			"after": "Bananas Foster was invented right here at Brennan’s in 1951. We cook bananas in butter, brown sugar and cinnamon, flambé them with rum at your table and spoon it all over our housemade vanilla ice cream: warm, caramelized and a little boozy over cold, creamy vanilla.",
-			"words": [
-				"caramelised"
-			]
-		},
-		{
-			"path": "model.dishes[41].lines.s45",
-			"before": "World Famous Bananas Foster was born here in 1951: Owen Brennan asked his sister Ella and chef Paul Blangé for a banana dessert, and named it for his friend Richard Foster. We flambé it at your table, for two or more: butter, brown sugar and cinnamon melt into a caramel, the bananas go in to soften, then the rum is lit, and as the flame burns the caramel deepens. We spoon the bananas over our housemade vanilla ice cream, then the sauce: warm, caramelised and a little boozy over cold, creamy vanilla. It turns seventy-five this year, so if it is your first visit, save room for it.",
-			"after": "World Famous Bananas Foster was born here in 1951: Owen Brennan asked his sister Ella and chef Paul Blangé for a banana dessert, and named it for his friend Richard Foster. We flambé it at your table, for two or more: butter, brown sugar and cinnamon melt into a caramel, the bananas go in to soften, then the rum is lit, and as the flame burns the caramel deepens. We spoon the bananas over our housemade vanilla ice cream, then the sauce: warm, caramelized and a little boozy over cold, creamy vanilla. It turns seventy-five this year, so if it is your first visit, save room for it.",
-			"words": [
-				"caramelised"
 			]
 		},
 		{
@@ -733,22 +717,6 @@
 			]
 		},
 		{
-			"path": "model.wines[0].lines.s20",
-			"before": "Our house Champagne comes from Piper-Heidsieck in Reims and is labelled for Brennan's. It's Extra Brut, a very dry style: citrus, orchard fruit and brioche, fine bubbles and a chalky finish, lovely with the Turtle Soup, the Grande Isle Jewel Oysters and the Eggs Hussarde.",
-			"after": "Our house Champagne comes from Piper-Heidsieck in Reims and is labeled for Brennan's. It's Extra Brut, a very dry style: citrus, orchard fruit and brioche, fine bubbles and a chalky finish, lovely with the Turtle Soup, the Grande Isle Jewel Oysters and the Eggs Hussarde.",
-			"words": [
-				"labelled"
-			]
-		},
-		{
-			"path": "model.wines[0].lines.s45",
-			"before": "Brennan's Essential is our house Champagne, an Extra Brut from Piper-Heidsieck, labelled for us. Its bubbles come from a second fermentation in the bottle, and it's very dry: citrus, orchard fruit, brioche and a firm, chalky finish. That dryness and fine bubbles cut rich, salty food, so it's our first pick with the Grande Isle Jewel Oysters, the Eggs Hussarde and the Turtle Soup, and the second choice with the Louisiana Oysters, the Creole Caesar and the Crab & Corn Omelette. We pour it at 43 to 46°F in a tulip, easing the cork out with a quiet sigh. Piper-Heidsieck was founded in Reims in 1785.",
-			"after": "Brennan's Essential is our house Champagne, an Extra Brut from Piper-Heidsieck, labeled for us. Its bubbles come from a second fermentation in the bottle, and it's very dry: citrus, orchard fruit, brioche and a firm, chalky finish. That dryness and fine bubbles cut rich, salty food, so it's our first pick with the Grande Isle Jewel Oysters, the Eggs Hussarde and the Turtle Soup, and the second choice with the Louisiana Oysters, the Creole Caesar and the Crab & Corn Omelette. We pour it at 43 to 46°F in a tulip, easing the cork out with a quiet sigh. Piper-Heidsieck was founded in Reims in 1785.",
-			"words": [
-				"labelled"
-			]
-		},
-		{
 			"path": "model.wines[0].lines.sale",
 			"before": "Our house Champagne is an Extra Brut from Piper-Heidsieck labelled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Grande Isle Jewel Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
 			"after": "Our house Champagne is an Extra Brut from Piper-Heidsieck labeled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Grande Isle Jewel Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
@@ -794,22 +762,6 @@
 			"after": "All Syrah from fifty year old vines on two parcels beside Châteauneuf-du-Pape, nine kilometers from Orange, farmed organically without certification; unusual in the south, where Grenache usually leads.",
 			"words": [
 				"kilometres"
-			]
-		},
-		{
-			"path": "model.wines[15].lines.s45",
-			"before": "The Moulin d'Issan is made by the team behind Château d'Issan, a moated château in Margaux, from vineyards on low ground outside the Margaux appellation, so it's labelled Bordeaux Supérieur; it's named for a ruined seventeenth century windmill. It's Merlot and Cabernet Sauvignon, aged partly in new barrels, with cedar, plum and cassis and polished tannin. That structure is what steak and béarnaise want, so it's our first pick with the Roasted Chateaubriand and the Creole-Spiced Hanger Steak, and the second choice with the Creole Hanger Steak and the Lamb Shank en Croûte. We pour it at 60 to 62°F in a Bordeaux glass.",
-			"after": "The Moulin d'Issan is made by the team behind Château d'Issan, a moated château in Margaux, from vineyards on low ground outside the Margaux appellation, so it's labeled Bordeaux Supérieur; it's named for a ruined seventeenth century windmill. It's Merlot and Cabernet Sauvignon, aged partly in new barrels, with cedar, plum and cassis and polished tannin. That structure is what steak and béarnaise want, so it's our first pick with the Roasted Chateaubriand and the Creole-Spiced Hanger Steak, and the second choice with the Creole Hanger Steak and the Lamb Shank en Croûte. We pour it at 60 to 62°F in a Bordeaux glass.",
-			"words": [
-				"labelled"
-			]
-		},
-		{
-			"path": "model.wines[22].lines.s20",
-			"before": "For a pink toast for two, the Paul Bara half bottle is grower Champagne from Bouzy, mostly Pinot Noir with Chardonnay, coloured with a little Bouzy red: dry, with red berries and more body than a white, lovely with the Steak Tartare Cannoli.",
-			"after": "For a pink toast for two, the Paul Bara half bottle is grower Champagne from Bouzy, mostly Pinot Noir with Chardonnay, colored with a little Bouzy red: dry, with red berries and more body than a white, lovely with the Steak Tartare Cannoli.",
-			"words": [
-				"coloured"
 			]
 		},
 		{
@@ -905,32 +857,6 @@
 			]
 		},
 		{
-			"path": "model.wines[44].lines.s10",
-			"before": "Chartogne-Taillet Rosé Brut, grower Champagne from Merfy, near Reims: dry and savoury, our pink Champagne for the Steak Tartare Cannoli.",
-			"after": "Chartogne-Taillet Rosé Brut, grower Champagne from Merfy, near Reims: dry and savory, our pink Champagne for the Steak Tartare Cannoli.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[44].lines.s20",
-			"before": "Chartogne-Taillet is a family grower in Merfy, north-west of Reims, and this rosé takes its colour from a little red wine of Merfy Pinot Noir: dry, red currant and wild strawberry with a savoury, chalky finish, lovely with the Steak Tartare Cannoli.",
-			"after": "Chartogne-Taillet is a family grower in Merfy, north-west of Reims, and this rosé takes its color from a little red wine of Merfy Pinot Noir: dry, red currant and wild strawberry with a savory, chalky finish, lovely with the Steak Tartare Cannoli.",
-			"words": [
-				"colour",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[44].lines.s45",
-			"before": "The Chartogne-Taillet Rosé Brut is a grower Champagne from Merfy, on the Massif de Saint-Thierry north-west of Reims, where the vines grow in sand over chalk. It is Chardonnay and Pinot Noir, given its colour by a little red wine made from Merfy Pinot Noir. It is dry, with red currant, wild strawberry and a savoury, chalky finish. It is our classic bottle for the Steak Tartare Cannoli, its red fruit for the raw beef, its freshness for the yolk. We pour it at 45 to 48°F in a tulip or white-wine glass, in two stages. An ancestor, Fiacre Taillet, kept a register of his vines.",
-			"after": "The Chartogne-Taillet Rosé Brut is a grower Champagne from Merfy, on the Massif de Saint-Thierry north-west of Reims, where the vines grow in sand over chalk. It is Chardonnay and Pinot Noir, given its color by a little red wine made from Merfy Pinot Noir. It is dry, with red currant, wild strawberry and a savory, chalky finish. It is our classic bottle for the Steak Tartare Cannoli, its red fruit for the raw beef, its freshness for the yolk. We pour it at 45 to 48°F in a tulip or white-wine glass, in two stages. An ancestor, Fiacre Taillet, kept a register of his vines.",
-			"words": [
-				"colour",
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[44].lines.sale",
 			"before": "The Chartogne-Taillet rosé is grower Champagne from Merfy, north-west of Reims: dry, with red currant, wild strawberry and a savoury, chalky finish. It is the classic bottle for the Steak Tartare Cannoli, real red fruit for the raw beef, by the bottle.",
 			"after": "The Chartogne-Taillet rosé is grower Champagne from Merfy, north-west of Reims: dry, with red currant, wild strawberry and a savory, chalky finish. It is the classic bottle for the Steak Tartare Cannoli, real red fruit for the raw beef, by the bottle.",
@@ -961,14 +887,6 @@
 			"words": [
 				"colour",
 				"honours"
-			]
-		},
-		{
-			"path": "model.wines[49].lines.s45",
-			"before": "Charles Heidsieck Réserve Brut is a Reims Champagne of Pinot Noir, Chardonnay and Meunier, roughly a third of each, with about 40 percent reserve wines, aged in the chalk cellars dug beneath the city and at least three years on its lees. It is rich and toasty: roasted nuts, brioche, dried apricot and a creamy texture, dry, with a long finish. Its toastiness suits roasted and nutty flavours. We pour it at 45 to 48°F in a tulip or white-wine glass, a touch warmer so its richness shows. Its founder, Charles-Camille Heidsieck, called Champagne Charlie, was arrested in Union-occupied New Orleans in 1862 and held at Fort Jackson.",
-			"after": "Charles Heidsieck Réserve Brut is a Reims Champagne of Pinot Noir, Chardonnay and Meunier, roughly a third of each, with about 40 percent reserve wines, aged in the chalk cellars dug beneath the city and at least three years on its lees. It is rich and toasty: roasted nuts, brioche, dried apricot and a creamy texture, dry, with a long finish. Its toastiness suits roasted and nutty flavors. We pour it at 45 to 48°F in a tulip or white-wine glass, a touch warmer so its richness shows. Its founder, Charles-Camille Heidsieck, called Champagne Charlie, was arrested in Union-occupied New Orleans in 1862 and held at Fort Jackson.",
-			"words": [
-				"flavours"
 			]
 		},
 		{
@@ -1138,14 +1056,6 @@
 			"after": "Suduiraut is Sauternes from Yquem’s neighbor, honey, apricot, candied orange and vanilla, luscious but fresh. It is the half bottle for the New Orleans Bread Pudding, sweet enough for the whiskey caramel and the pralines.",
 			"words": [
 				"neighbour"
-			]
-		},
-		{
-			"path": "model.wines[93].lines.s45",
-			"before": "Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 comes from the Hermannshöhle in Niederhausen on the Nahe, its vines on steep slate and volcanic rock. Auslese means a selected harvest of riper grapes, and the gold capsule marks the grower’s richer selection. It tastes of peach and honey, with a stony, smoky edge, sweet and concentrated, and piercing acidity. Its sweetness meets the blackberry and lemon curds while its acidity keeps them fresh, so it is the half bottle for the Blackberry Trifle. We pour 2 to 3 oz at 45 to 50°F in a small dessert glass, then recork the rest. Dönnhoff is a family estate in neighbouring Oberhausen.",
-			"after": "Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 comes from the Hermannshöhle in Niederhausen on the Nahe, its vines on steep slate and volcanic rock. Auslese means a selected harvest of riper grapes, and the gold capsule marks the grower’s richer selection. It tastes of peach and honey, with a stony, smoky edge, sweet and concentrated, and piercing acidity. Its sweetness meets the blackberry and lemon curds while its acidity keeps them fresh, so it is the half bottle for the Blackberry Trifle. We pour 2 to 3 oz at 45 to 50°F in a small dessert glass, then recork the rest. Dönnhoff is a family estate in neighboring Oberhausen.",
-			"words": [
-				"neighbouring"
 			]
 		},
 		{
@@ -1399,49 +1309,9 @@
 			]
 		},
 		{
-			"path": "model.wines[163].lines.s20",
-			"before": "Grivot’s Les Charmois is Pinot Noir from a village vineyard in Nuits-Saint-Georges, thirteen years old: dried cherry, forest floor and mushroom, silky and fresh. Those savoury notes echo the preserved shiitakes in our Blackened Tofu, and the soft tannin stays calm under the blackened crust.",
-			"after": "Grivot’s Les Charmois is Pinot Noir from a village vineyard in Nuits-Saint-Georges, thirteen years old: dried cherry, forest floor and mushroom, silky and fresh. Those savory notes echo the preserved shiitakes in our Blackened Tofu, and the soft tannin stays calm under the blackened crust.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[164].lines.s45",
-			"before": "Domaine Tollot-Beaut Les Lavières Savigny-lès-Beaune Premier Cru 2019 is Pinot Noir from a Premier Cru just north of Beaune, made by a family domaine in Chorey-lès-Beaune that raises its reds ripe, with a touch of new oak. Seven years on: red cherry, raspberry, spice and toast, supple and medium bodied. The Eggs Owen braises its short rib in red wine, so the wine mirrors the plate yet stays light for the egg: our classic bottle for it. We serve it at 58 to 62°F in a Burgundy bowl, no decanting. Chorey has no Premier Cru, so the domaine looks to neighbouring villages for its Premier Crus.",
-			"after": "Domaine Tollot-Beaut Les Lavières Savigny-lès-Beaune Premier Cru 2019 is Pinot Noir from a Premier Cru just north of Beaune, made by a family domaine in Chorey-lès-Beaune that raises its reds ripe, with a touch of new oak. Seven years on: red cherry, raspberry, spice and toast, supple and medium bodied. The Eggs Owen braises its short rib in red wine, so the wine mirrors the plate yet stays light for the egg: our classic bottle for it. We serve it at 58 to 62°F in a Burgundy bowl, no decanting. Chorey has no Premier Cru, so the domaine looks to neighboring villages for its Premier Crus.",
-			"words": [
-				"neighbouring"
-			]
-		},
-		{
-			"path": "model.wines[165].lines.s45",
-			"before": "Domaine Henri Gouges Les Pruliers Nuits-Saint-Georges Premier Cru 2016 is Pinot Noir from a Premier Cru on the south side of the town, farmed organically by a fourth-generation family domaine and built firm to age. At ten years it gives dark cherry, plum, earth and spice, the structure easing into a long, savoury finish. That earthy weight holds its own with the Roasted Rohan Duck Breast while the fruit picks up the cane syrup-glazed peaches: our classic bottle for the duck. We open it twenty to thirty minutes ahead and pour at 60 to 63°F in a Burgundy bowl. Henri Gouges helped lead Burgundy to estate bottling.",
-			"after": "Domaine Henri Gouges Les Pruliers Nuits-Saint-Georges Premier Cru 2016 is Pinot Noir from a Premier Cru on the south side of the town, farmed organically by a fourth-generation family domaine and built firm to age. At ten years it gives dark cherry, plum, earth and spice, the structure easing into a long, savory finish. That earthy weight holds its own with the Roasted Rohan Duck Breast while the fruit picks up the cane syrup-glazed peaches: our classic bottle for the duck. We open it twenty to thirty minutes ahead and pour at 60 to 63°F in a Burgundy bowl. Henri Gouges helped lead Burgundy to estate bottling.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[165].lines.sale",
 			"before": "Les Pruliers is firm, earthy Nuits-Saint-Georges with ten years on it, dark cherry, plum and spice softening into a long, savoury finish. It is our classic bottle for the Roasted Rohan Duck Breast, opened ahead by the bottle.",
 			"after": "Les Pruliers is firm, earthy Nuits-Saint-Georges with ten years on it, dark cherry, plum and spice softening into a long, savory finish. It is our classic bottle for the Roasted Rohan Duck Breast, opened ahead by the bottle.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[169].lines.s45",
-			"before": "Domaine Jean Grivot Echézeaux Grand Cru 2011 is Pinot Noir from the slope above the Clos de Vougeot in Flagey-Echézeaux, made classical and firm, with moderate new oak, by a Vosne-Romanée family. Fifteen years on: dark cherry, rose and spice, forest floor arriving, silky and layered. Our celebration bottle for the Roasted Rohan Duck Breast, it has fruit for the glazed peaches and a savoury side for the candied hazelnuts. We stand it upright ahead and pour at 60 to 63°F in a large Burgundy bowl, decanted off sediment if the sommelier advises. In the late 1980s the domaine tried cold maceration, then stepped back towards clarity.",
-			"after": "Domaine Jean Grivot Echézeaux Grand Cru 2011 is Pinot Noir from the slope above the Clos de Vougeot in Flagey-Echézeaux, made classical and firm, with moderate new oak, by a Vosne-Romanée family. Fifteen years on: dark cherry, rose and spice, forest floor arriving, silky and layered. Our celebration bottle for the Roasted Rohan Duck Breast, it has fruit for the glazed peaches and a savory side for the candied hazelnuts. We stand it upright ahead and pour at 60 to 63°F in a large Burgundy bowl, decanted off sediment if the sommelier advises. In the late 1980s the domaine tried cold maceration, then stepped back towards clarity.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[172].lines.s45",
-			"before": "Domaine Armand Rousseau Clos Saint Jacques Gevrey-Chambertin Premier Cru 2019 is Pinot Noir from a Premier Cru above Gevrey-Chambertin that many place beside the Grand Crus, and Rousseau owns the lion’s share. Destemmed, it is built deep and savoury on tannin and length rather than sweetness. At seven years it is still young: dark cherry, raspberry and spice, deep yet refined. It wants beef, lamb or game. The sommelier decants it, usually an hour ahead; we pour at 60 to 63°F in large Burgundy bowls. In the 1930s, when Burgundy usually left the cellar in cask for a merchant, Rousseau was already bottling under its own name.",
-			"after": "Domaine Armand Rousseau Clos Saint Jacques Gevrey-Chambertin Premier Cru 2019 is Pinot Noir from a Premier Cru above Gevrey-Chambertin that many place beside the Grand Crus, and Rousseau owns the lion’s share. Destemmed, it is built deep and savory on tannin and length rather than sweetness. At seven years it is still young: dark cherry, raspberry and spice, deep yet refined. It wants beef, lamb or game. The sommelier decants it, usually an hour ahead; we pour at 60 to 63°F in large Burgundy bowls. In the 1930s, when Burgundy usually left the cellar in cask for a merchant, Rousseau was already bottling under its own name.",
 			"words": [
 				"savoury"
 			]
@@ -1452,24 +1322,6 @@
 			"after": "La Tâche from the Domaine de la Romanée-Conti, Vosne-Romanée Grand Cru 2012: spicy Pinot Noir, the center of a celebration.",
 			"words": [
 				"centre"
-			]
-		},
-		{
-			"path": "model.wines[173].lines.s20",
-			"before": "La Tâche is a Grand Cru in Vosne-Romanée that the Domaine de la Romanée-Conti owns entire: Pinot Noir with fourteen years, black cherry, rose and exotic spice, savoury, silky and very long. It is the centre of the evening, beside the Roasted Chateaubriand or the Roasted Rohan Duck Breast.",
-			"after": "La Tâche is a Grand Cru in Vosne-Romanée that the Domaine de la Romanée-Conti owns entire: Pinot Noir with fourteen years, black cherry, rose and exotic spice, savory, silky and very long. It is the center of the evening, beside the Roasted Chateaubriand or the Roasted Rohan Duck Breast.",
-			"words": [
-				"savoury",
-				"centre"
-			]
-		},
-		{
-			"path": "model.wines[173].lines.s45",
-			"before": "Domaine de la Romanée-Conti La Tâche Grand Cru 2012 is Pinot Noir from a Vosne-Romanée Grand Cru owned entire by the domaine, across the narrow La Grande Rue from the Romanée-Conti vineyard. Made with whole bunches and long ageing in new oak, it is the spicier, denser sibling of Romanée-Conti. Fourteen years on: black cherry, rose and exotic spice over savoury depth, silky and very long. It anchors an evening beside duck, squab, game or beef tenderloin. The sommelier opens it and decides on decanting; we pour at 60 to 63°F in large Burgundy bowls. The vineyard grew in 1933, when part of Les Gaudichots was taken into it.",
-			"after": "Domaine de la Romanée-Conti La Tâche Grand Cru 2012 is Pinot Noir from a Vosne-Romanée Grand Cru owned entire by the domaine, across the narrow La Grande Rue from the Romanée-Conti vineyard. Made with whole bunches and long aging in new oak, it is the spicier, denser sibling of Romanée-Conti. Fourteen years on: black cherry, rose and exotic spice over savory depth, silky and very long. It anchors an evening beside duck, squab, game or beef tenderloin. The sommelier opens it and decides on decanting; we pour at 60 to 63°F in large Burgundy bowls. The vineyard grew in 1933, when part of Les Gaudichots was taken into it.",
-			"words": [
-				"ageing",
-				"savoury"
 			]
 		},
 		{
@@ -1489,51 +1341,11 @@
 			]
 		},
 		{
-			"path": "model.wines[180].lines.s45",
-			"before": "Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008 is a fifth growth of 1855, one block on a gravel rise inland from the river. Cabernet Sauvignon dominant with Merlot, it is made pure and unfussy, with no cosmetic oak, and at eighteen years gives cassis, cedar, tobacco, earth and graphite, the firm tannin resolved into a long, savoury finish. Our celebration bottle, it meets the beef and béarnaise of the Creole-Spiced Hanger Steak at lunch, and at dinner the Roasted Chateaubriand and its brown sauce. We stand it upright and decant it gently off its sediment before pouring, at 61 to 64°F. Puy is the local word for a rise.",
-			"after": "Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008 is a fifth growth of 1855, one block on a gravel rise inland from the river. Cabernet Sauvignon dominant with Merlot, it is made pure and unfussy, with no cosmetic oak, and at eighteen years gives cassis, cedar, tobacco, earth and graphite, the firm tannin resolved into a long, savory finish. Our celebration bottle, it meets the beef and béarnaise of the Creole-Spiced Hanger Steak at lunch, and at dinner the Roasted Chateaubriand and its brown sauce. We stand it upright and decant it gently off its sediment before pouring, at 61 to 64°F. Puy is the local word for a rise.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[181].lines.s20",
-			"before": "Pichon Lalande is Pauillac Cabernet Sauvignon with more Merlot than its neighbours, and at twenty-two years it tastes of cassis, cedar, tobacco and dried rose, silky and long. It’s a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole.",
-			"after": "Pichon Lalande is Pauillac Cabernet Sauvignon with more Merlot than its neighbors, and at twenty-two years it tastes of cassis, cedar, tobacco and dried rose, silky and long. It’s a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole.",
-			"words": [
-				"neighbours"
-			]
-		},
-		{
 			"path": "model.wines[181].lines.sale",
 			"before": "Pichon Lalande 2004 is silky Pauillac with more Merlot than its neighbours: cassis, cedar, tobacco and dried rose at twenty-two years. It is a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole, by the bottle, decanted gently off its sediment.",
 			"after": "Pichon Lalande 2004 is silky Pauillac with more Merlot than its neighbors: cassis, cedar, tobacco and dried rose at twenty-two years. It is a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole, by the bottle, decanted gently off its sediment.",
 			"words": [
 				"neighbours"
-			]
-		},
-		{
-			"path": "model.wines[183].lines.s45",
-			"before": "Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002 is Merlot, Cabernet Sauvignon and Cabernet Franc from gravel mounds in Pessac, on the edge of Bordeaux, in the Graves; in 1855 it was the one estate outside the Médoc ranked a first growth. Blended and made to age, at twenty-four years it gives smoke, tobacco and warm gravel over cassis and plum, silky and resolved, with a long, savoury finish. It suits roast beef, lamb, game and mushrooms. We serve it at 61 to 64°F in a Bordeaux glass, stood upright ahead; the sommelier decants it off its sediment. A London diarist praised Ho Bryan by name in 1663.",
-			"after": "Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002 is Merlot, Cabernet Sauvignon and Cabernet Franc from gravel mounds in Pessac, on the edge of Bordeaux, in the Graves; in 1855 it was the one estate outside the Médoc ranked a first growth. Blended and made to age, at twenty-four years it gives smoke, tobacco and warm gravel over cassis and plum, silky and resolved, with a long, savory finish. It suits roast beef, lamb, game and mushrooms. We serve it at 61 to 64°F in a Bordeaux glass, stood upright ahead; the sommelier decants it off its sediment. A London diarist praised Ho Bryan by name in 1663.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[186].lines.s20",
-			"before": "Cheval Blanc is Cabernet Franc with Merlot from Saint-Émilion, on the Pomerol border, with far more Cabernet Franc than its neighbours. At eighteen years: red and black fruit, violet, mint and spice, silky, fresh and long. It suits the Roasted Rohan Duck Breast and lamb.",
-			"after": "Cheval Blanc is Cabernet Franc with Merlot from Saint-Émilion, on the Pomerol border, with far more Cabernet Franc than its neighbors. At eighteen years: red and black fruit, violet, mint and spice, silky, fresh and long. It suits the Roasted Rohan Duck Breast and lamb.",
-			"words": [
-				"neighbours"
-			]
-		},
-		{
-			"path": "model.wines[193].lines.s45",
-			"before": "René Rostaing ‘Ampodium’ Côte-Rôtie 2012 is Syrah from Côte-Rôtie, the roasted slope: steep terraces above the Rhône at Ampuis. Ampodium, once called Cuvée Classique, blends the domaine’s many parcels in its gentle style, aged in large, mostly old casks. At fourteen years it tastes of violet, blackberry, black olive, smoked meat and pepper, silky and fragrant, with a long, savoury finish, so it suits lamb, duck and game. We serve it at 60 to 63°F in a large Burgundy glass, decanted gently twenty to thirty minutes ahead. The domaine dates from 1971 and bottles both hillsides, the perfumed Côte Blonde and the firmer Côte Brune.",
-			"after": "René Rostaing ‘Ampodium’ Côte-Rôtie 2012 is Syrah from Côte-Rôtie, the roasted slope: steep terraces above the Rhône at Ampuis. Ampodium, once called Cuvée Classique, blends the domaine’s many parcels in its gentle style, aged in large, mostly old casks. At fourteen years it tastes of violet, blackberry, black olive, smoked meat and pepper, silky and fragrant, with a long, savory finish, so it suits lamb, duck and game. We serve it at 60 to 63°F in a large Burgundy glass, decanted gently twenty to thirty minutes ahead. The domaine dates from 1971 and bottles both hillsides, the perfumed Côte Blonde and the firmer Côte Brune.",
-			"words": [
-				"savoury"
 			]
 		},
 		{
@@ -1545,67 +1357,11 @@
 			]
 		},
 		{
-			"path": "model.wines[195].lines.s20",
-			"before": "Beaucastel’s Oenothèque 2007 is Châteauneuf-du-Pape with a large share of Mourvèdre, nineteen years old and held in the château’s cellar until release: dried cherry, leather and truffle, silky and savoury, for the Petite Filet Mignon.",
-			"after": "Beaucastel’s Oenothèque 2007 is Châteauneuf-du-Pape with a large share of Mourvèdre, nineteen years old and held in the château’s cellar until release: dried cherry, leather and truffle, silky and savory, for the Petite Filet Mignon.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[195].lines.s45",
-			"before": "Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007 gives Mourvèdre a large share, with Grenache, Syrah and Counoise. The estate flash-heats the harvest before fermentation and raises the wine in large old foudres, and Oenothèque bottles are older vintages held in the château’s cellar and released later. At nineteen years it tastes of dried cherry, truffle, leather and garrigue, with silky tannin and savoury depth. It is the celebration bottle for the Petite Filet Mignon, meeting tender beef without overpowering it. We stand it upright, serve it at 61 to 64°F in a large red glass and decant it gently off its sediment. The Perrin family has run Beaucastel since 1909.",
-			"after": "Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007 gives Mourvèdre a large share, with Grenache, Syrah and Counoise. The estate flash-heats the harvest before fermentation and raises the wine in large old foudres, and Oenothèque bottles are older vintages held in the château’s cellar and released later. At nineteen years it tastes of dried cherry, truffle, leather and garrigue, with silky tannin and savory depth. It is the celebration bottle for the Petite Filet Mignon, meeting tender beef without overpowering it. We stand it upright, serve it at 61 to 64°F in a large red glass and decant it gently off its sediment. The Perrin family has run Beaucastel since 1909.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[196].lines.s45",
-			"before": "Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014 is Grenache with Mourvèdre and Syrah from the high La Crau plateau, where the vines grow among large round stones that hold the day’s heat. It is raised in large oak foudres. At twelve years it tastes of kirsch and dried cherry, leather, pepper and garrigue, warm, savoury and silky. It is the celebration bottle for the Creole Hanger Steak, its soft tannin easy with the chili crisp. We serve it at 61 to 64°F in a large red glass, decanted thirty minutes ahead. The name comes from the signal telegraph tower that stood on the plateau from 1793.",
-			"after": "Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014 is Grenache with Mourvèdre and Syrah from the high La Crau plateau, where the vines grow among large round stones that hold the day’s heat. It is raised in large oak foudres. At twelve years it tastes of kirsch and dried cherry, leather, pepper and garrigue, warm, savory and silky. It is the celebration bottle for the Creole Hanger Steak, its soft tannin easy with the chili crisp. We serve it at 61 to 64°F in a large red glass, decanted thirty minutes ahead. The name comes from the signal telegraph tower that stood on the plateau from 1793.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[197].lines.s45",
-			"before": "Auguste Clape Cornas 2016 is Syrah from Cornas, a small, steep granite amphitheatre at the south of the Northern Rhône, where the red is Syrah alone. It is made the traditional way: whole bunches, old foudres, no new oak and no filtering. At ten years it tastes of black cherry and blackberry, violet, pepper, smoke and earth, with firm tannin starting to open, so it wants lamb, venison or a peppery steak. We serve it at 61 to 64°F in a large red glass, decanted about an hour ahead. Auguste Clape founded this family estate in Cornas, and his son and grandson carry it on.",
-			"after": "Auguste Clape Cornas 2016 is Syrah from Cornas, a small, steep granite amphitheater at the south of the Northern Rhône, where the red is Syrah alone. It is made the traditional way: whole bunches, old foudres, no new oak and no filtering. At ten years it tastes of black cherry and blackberry, violet, pepper, smoke and earth, with firm tannin starting to open, so it wants lamb, venison or a peppery steak. We serve it at 61 to 64°F in a large red glass, decanted about an hour ahead. Auguste Clape founded this family estate in Cornas, and his son and grandson carry it on.",
-			"words": [
-				"amphitheatre"
-			]
-		},
-		{
-			"path": "model.wines[199].lines.s45",
-			"before": "E. Guigal ‘La Mouline’ Côte-Rôtie 2012 is Syrah from a terraced amphitheatre on the Côte Blonde, where Viognier grows among the Syrah and is fermented with it, around a tenth. Like the house’s other two single vineyards, it spends around forty-two months in new oak. At fourteen years it is the perfumed one of the three: raspberry, violet and blackberry, bacon and spice, silky and long, for lamb, duck and game birds. We serve it at 61 to 64°F in a large Burgundy glass, and the sommelier decants it an hour or so ahead. Collectors call the three the La La’s, and La Mouline was first made in 1966.",
-			"after": "E. Guigal ‘La Mouline’ Côte-Rôtie 2012 is Syrah from a terraced amphitheater on the Côte Blonde, where Viognier grows among the Syrah and is fermented with it, around a tenth. Like the house’s other two single vineyards, it spends around forty-two months in new oak. At fourteen years it is the perfumed one of the three: raspberry, violet and blackberry, bacon and spice, silky and long, for lamb, duck and game birds. We serve it at 61 to 64°F in a large Burgundy glass, and the sommelier decants it an hour or so ahead. Collectors call the three the La La’s, and La Mouline was first made in 1966.",
-			"words": [
-				"amphitheatre"
-			]
-		},
-		{
 			"path": "model.wines[199].lines.sale",
 			"before": "La Mouline is Guigal’s Côte-Rôtie from one terraced amphitheatre, Syrah fermented with a little Viognier: violet, raspberry, bacon and spice, silky and perfumed. Offer it by the bottle with lamb, duck or game birds, decanted by the sommelier an hour or so ahead.",
 			"after": "La Mouline is Guigal’s Côte-Rôtie from one terraced amphitheater, Syrah fermented with a little Viognier: violet, raspberry, bacon and spice, silky and perfumed. Offer it by the bottle with lamb, duck or game birds, decanted by the sommelier an hour or so ahead.",
 			"words": [
 				"amphitheatre"
-			]
-		},
-		{
-			"path": "model.wines[200].lines.s45",
-			"before": "Château Rayas Châteauneuf-du-Pape 2011 is Grenache alone, from cool, sandy parcels shaded by pine woods, with very low yields, raised in old wood with no new oak. Where Châteauneuf is usually a dark, warm blend, this is pale and fine: at fifteen years, raspberry, strawberry and kirsch, rose, spice and earth, translucent, silky and perfumed, for duck, game birds and mushrooms. We serve it at 60 to 63°F in a large Burgundy bowl; the sommelier decides on decanting, and the pale colour is the style, never a flaw. Rayas is the Reynaud family’s estate, and Jacques Reynaud ran it until his death in 1997.",
-			"after": "Château Rayas Châteauneuf-du-Pape 2011 is Grenache alone, from cool, sandy parcels shaded by pine woods, with very low yields, raised in old wood with no new oak. Where Châteauneuf is usually a dark, warm blend, this is pale and fine: at fifteen years, raspberry, strawberry and kirsch, rose, spice and earth, translucent, silky and perfumed, for duck, game birds and mushrooms. We serve it at 60 to 63°F in a large Burgundy bowl; the sommelier decides on decanting, and the pale color is the style, never a flaw. Rayas is the Reynaud family’s estate, and Jacques Reynaud ran it until his death in 1997.",
-			"words": [
-				"colour"
-			]
-		},
-		{
-			"path": "model.wines[202].lines.s45",
-			"before": "Château Trotanoy Pomerol 1946 is Merlot with a little Cabernet Franc from clay over gravel on the western slope of the Pomerol plateau. Ours was harvested in 1946, the year Brennan’s opened, from vines that stood before the 1956 frost forced Pomerol to replant. After eighty years in bottle it shows truffle and earth around dried plum and a sweet, faded fruit, soft and fragile. It suits a gentle, savoury plate, a simple roast or cheese after dinner. The sommelier stands it upright a day ahead, eases out the old cork with a two-prong opener, never a Coravin, and decants it off the sediment at 60 to 64°F.",
-			"after": "Château Trotanoy Pomerol 1946 is Merlot with a little Cabernet Franc from clay over gravel on the western slope of the Pomerol plateau. Ours was harvested in 1946, the year Brennan’s opened, from vines that stood before the 1956 frost forced Pomerol to replant. After eighty years in bottle it shows truffle and earth around dried plum and a sweet, faded fruit, soft and fragile. It suits a gentle, savory plate, a simple roast or cheese after dinner. The sommelier stands it upright a day ahead, eases out the old cork with a two-prong opener, never a Coravin, and decants it off the sediment at 60 to 64°F.",
-			"words": [
-				"savoury"
 			]
 		},
 		{
@@ -1681,15 +1437,6 @@
 			]
 		},
 		{
-			"path": "model.wines[229].lines.s45",
-			"before": "Ridge Monte Bello Santa Cruz Mountains 2012 is a Cabernet Sauvignon led blend with Merlot and a little Petit Verdot and Cabernet Franc, grown at about 800 metres on a limestone ridge above the San Andreas fault, and aged in American oak. At fourteen years it is savoury and fresh: blackcurrant, cedar, graphite, mint and earth, with fine, firm tannin. It suits roast beef or lamb. We decant it forty-five minutes ahead, leaving any sediment, and pour it at 60 to 64°F in a large Bordeaux glass. The Monte Bello 1971 came fifth among the reds at Paris in 1976, and first at the rematch of 2006.",
-			"after": "Ridge Monte Bello Santa Cruz Mountains 2012 is a Cabernet Sauvignon led blend with Merlot and a little Petit Verdot and Cabernet Franc, grown at about 800 meters on a limestone ridge above the San Andreas fault, and aged in American oak. At fourteen years it is savory and fresh: blackcurrant, cedar, graphite, mint and earth, with fine, firm tannin. It suits roast beef or lamb. We decant it forty-five minutes ahead, leaving any sediment, and pour it at 60 to 64°F in a large Bordeaux glass. The Monte Bello 1971 came fifth among the reds at Paris in 1976, and first at the rematch of 2006.",
-			"words": [
-				"metres",
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[232].lines.s10",
 			"before": "Dominus, from Yountville in the Napa Valley: savoury Cabernet with a Bordeaux soul, for the Roasted Chateaubriand or lamb.",
 			"after": "Dominus, from Yountville in the Napa Valley: savory Cabernet with a Bordeaux soul, for the Roasted Chateaubriand or lamb.",
@@ -1701,14 +1448,6 @@
 			"path": "model.wines[232].lines.s20",
 			"before": "Dominus is the Napa estate Christian Moueix created on the Napanook vineyard at Yountville: Cabernet Sauvignon with Cabernet Franc and Petit Verdot, blackcurrant, graphite and tobacco, savoury rather than sweet, for the Roasted Chateaubriand or lamb.",
 			"after": "Dominus is the Napa estate Christian Moueix created on the Napanook vineyard at Yountville: Cabernet Sauvignon with Cabernet Franc and Petit Verdot, blackcurrant, graphite and tobacco, savory rather than sweet, for the Roasted Chateaubriand or lamb.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[232].lines.s45",
-			"before": "Dominus Estate Napa Valley 2014 blends Cabernet Sauvignon, Cabernet Franc and Petit Verdot from one vineyard, Napanook, a gravelly bench at Yountville planted in the nineteenth century. It is made with Bordeaux restraint, dry and dusty, with no sweetness on the finish. At twelve years: blackcurrant, graphite, tobacco, dried herbs and earth, with firm, fine tannin and fresh acidity. It suits roast beef and lamb with savoury sides at a quiet celebration. We pour it at 60 to 64°F in a large Bordeaux glass, decanted forty-five minutes ahead. First made in 1983 by the Moueix house of Libourne, it shares a family with our 1946 Trotanoy.",
-			"after": "Dominus Estate Napa Valley 2014 blends Cabernet Sauvignon, Cabernet Franc and Petit Verdot from one vineyard, Napanook, a gravelly bench at Yountville planted in the nineteenth century. It is made with Bordeaux restraint, dry and dusty, with no sweetness on the finish. At twelve years: blackcurrant, graphite, tobacco, dried herbs and earth, with firm, fine tannin and fresh acidity. It suits roast beef and lamb with savory sides at a quiet celebration. We pour it at 60 to 64°F in a large Bordeaux glass, decanted forty-five minutes ahead. First made in 1983 by the Moueix house of Libourne, it shares a family with our 1946 Trotanoy.",
 			"words": [
 				"savoury"
 			]
@@ -1733,14 +1472,6 @@
 			"path": "model.wines[236].lines.s20",
 			"before": "Second Flight is the second wine of Screaming Eagle, the Oakville cult estate. The 2012 blends Cabernet Sauvignon, Merlot and Cabernet Franc: cassis, plum, black olive and spice, plush yet savoury, for the Roasted Chateaubriand.",
 			"after": "Second Flight is the second wine of Screaming Eagle, the Oakville cult estate. The 2012 blends Cabernet Sauvignon, Merlot and Cabernet Franc: cassis, plum, black olive and spice, plush yet savory, for the Roasted Chateaubriand.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[236].lines.s45",
-			"before": "Screaming Eagle Second Flight Napa Valley 2012 is the second wine of a small estate on the eastern side of the Oakville valley floor: Cabernet Sauvignon, Merlot and Cabernet Franc from lots that do not go into the estate wine. At fourteen years: cassis, plum, black olive, spice and earth, plush yet savoury, with fine tannin. It suits a great steak at a grand celebration. We pour it at 60 to 64°F in a large Bordeaux glass, decanted thirty to forty-five minutes ahead, leaving any sediment. The estate’s 1992 debut opened Napa’s cult era, and the second wine became The Flight from the 2015 vintage.",
-			"after": "Screaming Eagle Second Flight Napa Valley 2012 is the second wine of a small estate on the eastern side of the Oakville valley floor: Cabernet Sauvignon, Merlot and Cabernet Franc from lots that do not go into the estate wine. At fourteen years: cassis, plum, black olive, spice and earth, plush yet savory, with fine tannin. It suits a great steak at a grand celebration. We pour it at 60 to 64°F in a large Bordeaux glass, decanted thirty to forty-five minutes ahead, leaving any sediment. The estate’s 1992 debut opened Napa’s cult era, and the second wine became The Flight from the 2015 vintage.",
 			"words": [
 				"savoury"
 			]
@@ -1786,14 +1517,6 @@
 			]
 		},
 		{
-			"path": "model.wines[244].lines.s10",
-			"before": "Château Musar 2003, Bekaa Valley, Lebanon: twenty-three years old, savoury and spiced, for the Lamb Shank en Croûte.",
-			"after": "Château Musar 2003, Bekaa Valley, Lebanon: twenty-three years old, savory and spiced, for the Lamb Shank en Croûte.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[244].lines.s20",
 			"before": "Château Musar is Cabernet Sauvignon, Cinsault and Carignan grown high in Lebanon’s Bekaa Valley: our 2003 is dried cherry, fig, spice, leather and incense, silky and savoury, lovely with the Lamb Shank en Croûte or the Cheese Board.",
 			"after": "Château Musar is Cabernet Sauvignon, Cinsault and Carignan grown high in Lebanon’s Bekaa Valley: our 2003 is dried cherry, fig, spice, leather and incense, silky and savory, lovely with the Lamb Shank en Croûte or the Cheese Board.",
@@ -1818,14 +1541,6 @@
 			]
 		},
 		{
-			"path": "model.wines[252].lines.s45",
-			"before": "Château Climens Barsac Premier Cru Classé 2010 is Sémillon alone, from a plateau of red sand over limestone in Barsac, one of the five communes of Sauternes. Grapes shrivelled by noble rot are picked by hand in several passes, and the wine is aged in oak. At sixteen years: candied lemon, apricot, honey and saffron, rich, with the freshness Barsac is known for. It is the classic with the Lemon Tart, its citrus meeting the yuzu and meringue. We pour it at 48 to 52°F in a small white wine glass, from an ice bucket. Ranked a first growth in 1855, it is called the Lord of Barsac.",
-			"after": "Château Climens Barsac Premier Cru Classé 2010 is Sémillon alone, from a plateau of red sand over limestone in Barsac, one of the five communes of Sauternes. Grapes shriveled by noble rot are picked by hand in several passes, and the wine is aged in oak. At sixteen years: candied lemon, apricot, honey and saffron, rich, with the freshness Barsac is known for. It is the classic with the Lemon Tart, its citrus meeting the yuzu and meringue. We pour it at 48 to 52°F in a small white wine glass, from an ice bucket. Ranked a first growth in 1855, it is called the Lord of Barsac.",
-			"words": [
-				"shrivelled"
-			]
-		},
-		{
 			"path": "model.wines[252].kept[0].a",
 			"before": "Château Climens 2010 is the sweet spot bottle with the Lemon Tart: bin 192821, $200.\n\nBarsac is the village next to Sauternes in Bordeaux, on lower, limestone ground, and its sweet wines are known for a lifted freshness. Château Climens, klee-MAHNS, is a first growth of Barsac in the 1855 classification of sweet wines, farmed biodynamically. Unusually, it makes its wine from Sémillon alone. The grapes are picked by hand in several passes once noble rot has shrivelled and concentrated them, and the wine is aged in oak.\n\nAt sixteen years it is deep gold. It tastes of candied lemon, apricot, pineapple, honey and saffron, sweet and rich, but with a freshness that keeps it lively.\n\nIt is on the list as one of the great sweet wines of Bordeaux, and it suits the Lemon Tart because its citrus meets the yuzu and lemon jelly, and its honey loves the toasted meringue.",
 			"after": "Château Climens 2010 is the sweet spot bottle with the Lemon Tart: bin 192821, $200.\n\nBarsac is the village next to Sauternes in Bordeaux, on lower, limestone ground, and its sweet wines are known for a lifted freshness. Château Climens, klee-MAHNS, is a first growth of Barsac in the 1855 classification of sweet wines, farmed biodynamically. Unusually, it makes its wine from Sémillon alone. The grapes are picked by hand in several passes once noble rot has shriveled and concentrated them, and the wine is aged in oak.\n\nAt sixteen years it is deep gold. It tastes of candied lemon, apricot, pineapple, honey and saffron, sweet and rich, but with a freshness that keeps it lively.\n\nIt is on the list as one of the great sweet wines of Bordeaux, and it suits the Lemon Tart because its citrus meets the yuzu and lemon jelly, and its honey loves the toasted meringue.",
@@ -1834,33 +1549,9 @@
 			]
 		},
 		{
-			"path": "model.wines[254].lines.s45",
-			"before": "Château Suduiraut Sauternes Premier Cru Classé 2010 is Sémillon with a little Sauvignon Blanc from Preignac, where mist off the Ciron brings noble rot. Grapes shrivelled by it are picked by hand in several passes, and the wine is aged in oak. At sixteen years: honeyed apricot, orange marmalade, crème brûlée, vanilla and spice, sweet, with fresh acidity. It is the classic with the New Orleans Bread Pudding, a match for the whiskey caramel and pralines. We pour it at 48 to 52°F in a small white wine glass, from an ice bucket. Its formal gardens are attributed to André Le Nôtre, the gardener of Versailles.",
-			"after": "Château Suduiraut Sauternes Premier Cru Classé 2010 is Sémillon with a little Sauvignon Blanc from Preignac, where mist off the Ciron brings noble rot. Grapes shriveled by it are picked by hand in several passes, and the wine is aged in oak. At sixteen years: honeyed apricot, orange marmalade, crème brûlée, vanilla and spice, sweet, with fresh acidity. It is the classic with the New Orleans Bread Pudding, a match for the whiskey caramel and pralines. We pour it at 48 to 52°F in a small white wine glass, from an ice bucket. Its formal gardens are attributed to André Le Nôtre, the gardener of Versailles.",
-			"words": [
-				"shrivelled"
-			]
-		},
-		{
 			"path": "model.wines[254].kept[2].a",
 			"before": "Asked: How is Sauternes made?\n\nAnswer: From grapes shrivelled by noble rot in misty autumns, which concentrates their sugar and flavor.\n\nAsked: Is it near Yquem?\n\nAnswer: Right beside it, at Preignac; both are first growths of Sauternes.\n\nAsked: How long does an open bottle last?\n\nAnswer: Sweet wine keeps longer than dry once open; the sommelier sets the house rule.",
 			"after": "Asked: How is Sauternes made?\n\nAnswer: From grapes shriveled by noble rot in misty autumns, which concentrates their sugar and flavor.\n\nAsked: Is it near Yquem?\n\nAnswer: Right beside it, at Preignac; both are first growths of Sauternes.\n\nAsked: How long does an open bottle last?\n\nAnswer: Sweet wine keeps longer than dry once open; the sommelier sets the house rule.",
-			"words": [
-				"shrivelled"
-			]
-		},
-		{
-			"path": "model.wines[257].lines.s45",
-			"before": "Château Gilette ‘Crème de Tête’ Sauternes 1989 is mainly Sémillon with some Sauvignon Blanc, shrivelled by noble rot, from a tiny estate at Preignac. The estate’s special selection, it rests close to twenty years in small concrete vats, never in oak, before bottling. Thirty-seven years on it is amber gold: crème brûlée, caramel, dried apricot, orange peel and saffron, with a surprising freshness. It is the celebration bottle for the World Famous Bananas Foster, poured after the flambé, never near the flame. We pour it at 50 to 54°F in a small white wine glass, from an ice bucket. Never ranked in 1855, Gilette is known instead for patience.",
-			"after": "Château Gilette ‘Crème de Tête’ Sauternes 1989 is mainly Sémillon with some Sauvignon Blanc, shriveled by noble rot, from a tiny estate at Preignac. The estate’s special selection, it rests close to twenty years in small concrete vats, never in oak, before bottling. Thirty-seven years on it is amber gold: crème brûlée, caramel, dried apricot, orange peel and saffron, with a surprising freshness. It is the celebration bottle for the World Famous Bananas Foster, poured after the flambé, never near the flame. We pour it at 50 to 54°F in a small white wine glass, from an ice bucket. Never ranked in 1855, Gilette is known instead for patience.",
-			"words": [
-				"shrivelled"
-			]
-		},
-		{
-			"path": "model.wines[258].lines.s45",
-			"before": "Château d’Yquem Sauternes 2007 is Sémillon with Sauvignon Blanc from a hilltop estate in Sauternes. Pickers pass through the rows again and again for berries shrivelled by noble rot, the wine is aged in new oak, and in poor years none is made. At nineteen years: apricot, honey, candied orange, pineapple, vanilla and saffron, rich, with fresh acidity and an endless finish. It is the celebration bottle for the New Orleans Bread Pudding, a match for the custard. The sommelier presents it; small pours at 50 to 54°F in a small white wine glass, from an ice bucket. Thomas Jefferson ordered it for himself and George Washington.",
-			"after": "Château d’Yquem Sauternes 2007 is Sémillon with Sauvignon Blanc from a hilltop estate in Sauternes. Pickers pass through the rows again and again for berries shriveled by noble rot, the wine is aged in new oak, and in poor years none is made. At nineteen years: apricot, honey, candied orange, pineapple, vanilla and saffron, rich, with fresh acidity and an endless finish. It is the celebration bottle for the New Orleans Bread Pudding, a match for the custard. The sommelier presents it; small pours at 50 to 54°F in a small white wine glass, from an ice bucket. Thomas Jefferson ordered it for himself and George Washington.",
 			"words": [
 				"shrivelled"
 			]
