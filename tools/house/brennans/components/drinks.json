@@ -2665,6 +2665,201 @@
 			"sources": [
 				"research/menu-2026-11-29-new-regular-items.json (everythingsPeachy)"
 			]
+		},
+		{
+			"key": "winter-film-its-a-wonderful-life",
+			"kind": "story",
+			"name": "It’s a Wonderful Life, the film behind the winter list",
+			"say": "",
+			"explain": "The winter cocktail list that launches on 3 December 2026 is themed on characters from It’s a Wonderful Life, the 1946 Christmas film. The drinks are named for the film itself, for George Bailey, the man the angel is sent to save, for Mary, his wife, for Harry, his younger brother, a Navy pilot who earns the Medal of Honor, for Mrs. Martini, whose family gets a housewarming gift of bread, salt and wine from the Baileys, and for Clarence Odbody, the angel second class waiting some two hundred years for his wings. A bell rings at the end: every time a bell rings, an angel gets his wings.\n\nTwo drinks stand apart. Cousin Eddie is a character of a different Christmas film, National Lampoon’s Christmas Vacation (1989), and is printed with an asterisk the sheet does not explain; the Sweet Potato 75 is printed under Roost Bar Cocktail and is named for the French 75, not a character.",
+			"card": {
+				"front": "Which film is the winter list named for?",
+				"back": "It’s a Wonderful Life (1946); Cousin Eddie is the exception, from Christmas Vacation (1989), and the Sweet Potato 75 is a French 75."
+			},
+			"items": [
+				"It’s A Wonderful Life",
+				"Mrs. Martini",
+				"George Bailey",
+				"Cousin Eddie",
+				"Clarence Odbody",
+				"Sweet Potato 75",
+				"Little Mary",
+				"Little Harry Bailey"
+			],
+			"terms": [],
+			"sources": [
+				"page:brennans-winter-cocktails-2026-sheet.txt",
+				"research/winter-2026-its-a-wonderful-life.json",
+				"research/winter-2026-clarence-odbody.json",
+				"research/winter-2026-cousin-eddie.json",
+				"research/winter-2026-little-harry-bailey.json"
+			]
+		},
+		{
+			"key": "winter-rhum-agricole-and-rum",
+			"kind": "ingredient",
+			"name": "Rhum, cane juice rum and molasses rum",
+			"say": "ROHM",
+			"explain": "Rum is made from sugar cane in two ways. Most is made from molasses, the dark syrup left when sugar is made. Rhum agricole, the French word and style, is made from fresh pressed cane juice, which tastes greener, with notes of grass and underripe banana, as the winter sheet says. In French usage molasses rum is rhum industriel or rhum traditionnel; only agricole rhum made in Martinique to its rules carries the Martinique appellation.\n\nSo the word rhum on a label is not a guarantee. The sheet calls the Brennan’s Oxbow Barrel Select a rhum and its explanation is the cane juice one, but Oxbow Rum Distillery of Baton Rouge makes both: a cane juice agricole, the Rhum Louisiane, and rums from molasses, so which one is in the Barrel Select is for the bar to say. Oxbow farms its own cane; False River is its spiced and dark rum line.",
+			"card": {
+				"front": "What does rhum mean on the winter sheet?",
+				"back": "Rum from fresh sugar cane juice instead of molasses, greener, with grass and underripe banana; a bottle labelled rhum may not be."
+			},
+			"items": [
+				"George Bailey"
+			],
+			"terms": [
+				"Rhum",
+				"Oxbow Rum",
+				"Brennan’s Barrel Select"
+			],
+			"sources": [
+				"page:brennans-winter-cocktails-2026-sheet.txt (Vocabulary)",
+				"research/winter-2026-vocabulary.json"
+			]
+		},
+		{
+			"key": "winter-midwinter-dram-and-carpano",
+			"kind": "ingredient",
+			"name": "A Midwinter Night’s Dram and Carpano Antica",
+			"say": "",
+			"explain": "A Midwinter Night’s Dram is a High West rye whiskey finished in port and sherry casks, which gives it nutty, spiced notes; High West releases it each winter and the casks change from one release to the next, so the bar’s bottle is the one to ask about. Carpano Antica is an Italian sweet vermouth infused with herbs and spices: vermouth is wine flavored with herbs, and the Carpano name goes back to Turin in the 1780s, though the Antica Formula sold today dates from 2001.\n\nBoth go into the Clarence Odbody with Campari, the bitter red Italian aperitif.",
+			"card": {
+				"front": "What are the two bottles in the Clarence Odbody?",
+				"back": "A Midwinter Night’s Dram, a port and sherry finished rye, and Carpano Antica, an Italian sweet vermouth of herbs and spices."
+			},
+			"items": [
+				"Clarence Odbody"
+			],
+			"terms": [
+				"A Midwinter Night’s Dram",
+				"Carpano Antica"
+			],
+			"sources": [
+				"page:brennans-winter-cocktails-2026-sheet.txt (Vocabulary)",
+				"research/winter-2026-vocabulary.json"
+			]
+		},
+		{
+			"key": "winter-boulevardier",
+			"kind": "story",
+			"name": "The Boulevardier",
+			"say": "BOOL-uh-vard-YAY",
+			"explain": "The Boulevardier is a Negroni with whiskey in place of gin: whiskey, sweet vermouth and Campari. It first appeared in print in 1927, in a bar book of Harry’s New York Bar in Paris, and is credited to a regular of the bar, an American who edited a Paris magazine of the same name. The Ledger holds both the Negroni and the Boulevardier.\n\nThe Clarence Odbody is a Boulevardier in build: a rye, a sweet vermouth and Campari. It differs in the whiskey, a port and sherry finished rye, and in the vermouth, Carpano Antica.",
+			"card": {
+				"front": "What is a Boulevardier?",
+				"back": "A Negroni with whiskey in place of gin: whiskey, sweet vermouth and Campari, first in print in 1927 in a Paris bar book, and the build of the Clarence Odbody."
+			},
+			"items": [
+				"Clarence Odbody"
+			],
+			"terms": [],
+			"sources": [
+				"research/winter-2026-clarence-odbody.json",
+				"the Ledger entries Boulevardier and Negroni"
+			]
+		},
+		{
+			"key": "winter-french-75-and-cognac",
+			"kind": "story",
+			"name": "The French 75 and its cognac version",
+			"say": "",
+			"explain": "The French 75 is a Champagne cocktail: in its modern form gin, lemon, sugar and Champagne, in print in 1927, with older stories tracing it to a Paris bar around the First World War. A cognac version is common, and in New Orleans it is a signature at Arnaud’s.\n\nThe Sweet Potato 75 is the Roost Bar’s winter version: Hennessy cognac, sweet potato syrup and Moët & Chandon Champagne, with a cinnamon stick. The sheet prints no lemon and no measures; the sweet potato brings the autumn spice.",
+			"card": {
+				"front": "What is a French 75, and where does cognac come in?",
+				"back": "Gin, lemon, sugar and Champagne, in print in 1927; a cognac version is a signature at Arnaud’s in New Orleans, and the Sweet Potato 75 is cognac with sweet potato syrup."
+			},
+			"items": [
+				"Sweet Potato 75"
+			],
+			"terms": [
+				"Moët"
+			],
+			"sources": [
+				"research/winter-2026-sweet-potato-75.json",
+				"the Ledger entry French 75"
+			]
+		},
+		{
+			"key": "winter-bananas-foster-flavors",
+			"kind": "story",
+			"name": "Rum, banana liqueur and brown sugar",
+			"say": "",
+			"explain": "Rum, banana liqueur and brown sugar are the three flavors of World Famous Bananas Foster, which Brennan’s invented in 1951; the house’s published recipe uses banana liqueur and rum in equal measure. The Cousin Eddie puts the same three flavors in a glass, with a rum cream liqueur and sprinkles. It also resembles a Bushwacker, the creamy frozen rum drink said to come from the Virgin Islands in 1975, and the Ledger’s Dirty Banana.\n\nThe sheet prints Cousin Eddie as a Brennan’s Classic: it does not say frozen, so say it is creamy and ask the bar.",
+			"card": {
+				"front": "Which dessert has the same flavors as the Cousin Eddie?",
+				"back": "World Famous Bananas Foster, which Brennan’s invented in 1951: rum, banana liqueur and brown sugar, here as a creamy drink."
+			},
+			"items": [
+				"Cousin Eddie",
+				"World Famous Bananas Foster"
+			],
+			"terms": [],
+			"sources": [
+				"research/winter-2026-cousin-eddie.json",
+				"the pack’s dish card World Famous Bananas Foster"
+			]
+		},
+		{
+			"key": "winter-holiday-pie-bitters",
+			"kind": "ingredient",
+			"name": "Holiday Pie Bitters",
+			"say": "",
+			"explain": "Bitters are a concentrated, bitter flavoring, used a few drops at a time to season a cocktail the way salt seasons food. The sheet says Holiday Pie Bitters taste of pumpkin, pecan, apple and sweet potato, all the favorite holiday pie flavors, so they season the George Bailey with the warm spices of a holiday table.\n\nA New Orleans bitters maker, El Guapo, sells a Holiday Pie Bitters of those four flavors, with a warm seasonal spice and a clean bitter finish. The sheet does not name a maker, so ask the bar which bottle it pours before you name one to a guest.",
+			"card": {
+				"front": "What do Holiday Pie Bitters taste of?",
+				"back": "Pumpkin, pecan, apple and sweet potato, all the favorite holiday pie flavors, a few drops of bitters seasoning the George Bailey."
+			},
+			"items": [
+				"George Bailey"
+			],
+			"terms": [
+				"Holiday Pie Bitters"
+			],
+			"sources": [
+				"page:brennans-winter-cocktails-2026-sheet.txt (Vocabulary)",
+				"research/winter-2026-vocabulary.json"
+			]
+		},
+		{
+			"key": "winter-espresso-martini",
+			"kind": "story",
+			"name": "The Espresso Martini",
+			"say": "",
+			"explain": "The espresso martini began in a London bar in the 1980s as a vodka, coffee liqueur and fresh espresso drink, first called the Vodka Espresso; any cocktail in a V shaped glass was then called a martini. The house’s Espresso Martini adds chicory, Frangelico and Kahlua to its vodka.\n\nMrs. Martini, on the winter sheet, keeps the vodka and the espresso and uses a cream liqueur, with a peppermint rim, so it drinks softer and sweeter than the classic. Which cream liqueur, and whether it is shaken, are lineup questions.",
+			"card": {
+				"front": "Where does the espresso martini come from?",
+				"back": "A London bar in the 1980s: vodka, coffee liqueur and fresh espresso, first called the Vodka Espresso before it was renamed a martini for its glass."
+			},
+			"items": [
+				"Mrs. Martini",
+				"Espresso Martini"
+			],
+			"terms": [],
+			"sources": [
+				"research/winter-2026-mrs-martini.json",
+				"the Ledger entry Espresso Martini"
+			]
+		},
+		{
+			"key": "winter-zero-proof-rum",
+			"kind": "ingredient",
+			"name": "A zero proof rum",
+			"say": "",
+			"explain": "A zero proof rum is a spirit alternative made to stand in for rum in a drink with no alcohol in its spec. Ritual Zero Proof Rum Alternative is made to replace dark rum one for one, and its maker lists vanilla, toasted spice and honey. Zero proof is a name, not a promise of 0.0.\n\nIn the Little Harry Bailey it is paired with butterscotch syrup, the same flavor as the schnapps in the George Bailey, so the two drinks are brothers. For a guest who avoids alcohol entirely, the bar reads the label of the rum alternative and the syrup before you promise anything.",
+			"card": {
+				"front": "What is a zero proof rum?",
+				"back": "A spirit alternative made to replace rum with no alcohol in its spec; zero proof is a name, not 0.0."
+			},
+			"items": [
+				"Little Harry Bailey"
+			],
+			"terms": [
+				"Zero proof"
+			],
+			"sources": [
+				"research/winter-2026-little-harry-bailey.json"
+			]
 		}
 	],
 	"compare": [
@@ -3246,6 +3441,144 @@
 					"label": "The Pimm’s classic",
 					"same": "A long drink built on Pimm’s No. 1, with cucumber and fruit.",
 					"different": "The Pimm’s Cup is lengthened with sparkling lemonade; ours adds peach liqueur and lemon and is topped with sparkling wine."
+				}
+			]
+		},
+		{
+			"item": "It’s A Wonderful Life",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Bellini",
+					"label": "The Bellini",
+					"same": "Fruit purée and sparkling wine.",
+					"different": "The Bellini is white peach purée and prosecco; ours is kiwi purée with pineapple and lime, and the sparkling wine is the bar’s to confirm."
+				},
+				{
+					"app": "ledger",
+					"ref": "Mimosa",
+					"label": "The mimosa",
+					"same": "Fruit juice and sparkling wine.",
+					"different": "The mimosa is orange juice and Champagne in equal parts; ours is kiwi, pineapple and lime, finished with candied cranberries."
+				}
+			]
+		},
+		{
+			"item": "Mrs. Martini",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Espresso Martini",
+					"label": "The espresso martini",
+					"same": "Vodka and espresso.",
+					"different": "The classic uses coffee liqueur and sugar; ours is vodka with espresso and a cream liqueur, with a peppermint rim."
+				},
+				{
+					"app": "ledger",
+					"ref": "Mudslide",
+					"label": "The Mudslide",
+					"same": "Vodka with a cream liqueur, a creamy dessert drink.",
+					"different": "The Mudslide adds coffee liqueur and cream and is blended or shaken; ours prints vodka, espresso and cream liqueur only."
+				}
+			]
+		},
+		{
+			"item": "George Bailey",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Old Fashioned",
+					"label": "The old fashioned",
+					"same": "A spirit, something sweet and bitters.",
+					"different": "The classic is whiskey with sugar and Angostura; ours is two rums with butterscotch schnapps and Holiday Pie Bitters, and the sheet does not say stirred."
+				},
+				{
+					"app": "ledger",
+					"ref": "Hot Buttered Rum",
+					"label": "Hot buttered rum",
+					"same": "Rum with butter, brown sugar and spice.",
+					"different": "Hot buttered rum is served hot with a spiced butter batter; ours has butterscotch schnapps, the sheet calls it buttery and does not print whether it is hot."
+				}
+			]
+		},
+		{
+			"item": "Cousin Eddie",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Bushwacker",
+					"label": "The Bushwacker",
+					"same": "A creamy, sweet rum drink, a beach bar dessert.",
+					"different": "The Bushwacker is blended with coffee liqueur and coconut cream; ours prints rum, a rum cream liqueur and banana liqueur, and not whether it is frozen."
+				},
+				{
+					"app": "table",
+					"ref": "recipe/bananas-foster",
+					"label": "Bananas Foster",
+					"same": "Rum, banana liqueur and brown sugar are the heart of the dessert.",
+					"different": "The dessert is bananas flambéed in a pan at the table; ours is the same flavors as a creamy drink, with Bumbu rum and cream liqueur."
+				}
+			]
+		},
+		{
+			"item": "Clarence Odbody",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Boulevardier",
+					"label": "The Boulevardier",
+					"same": "Whiskey, sweet vermouth and Campari.",
+					"different": "The Ledger’s Boulevardier is bourbon, sweet vermouth and Campari; ours is a rye finished in port and sherry casks with Carpano Antica, and the proportions are the bar’s."
+				},
+				{
+					"app": "ledger",
+					"ref": "Negroni",
+					"label": "The Negroni",
+					"same": "Campari, sweet vermouth and a spirit in the same bitter, red build.",
+					"different": "The Negroni uses gin; ours uses a rye whiskey, which makes it warmer and nuttier."
+				}
+			]
+		},
+		{
+			"item": "Sweet Potato 75",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "French 75",
+					"label": "The French 75",
+					"same": "Spirit, sweetener and Champagne: the classic Champagne cocktail.",
+					"different": "The classic is gin, lemon and sugar; ours is cognac with sweet potato syrup, and whether it has lemon is not printed."
+				},
+				{
+					"app": "ledger",
+					"ref": "Champagne Cocktail",
+					"label": "The Champagne cocktail",
+					"same": "A Champagne drink with a sweet, spiced edge.",
+					"different": "The classic is a sugar cube, bitters and Champagne; ours has cognac and sweet potato syrup."
+				}
+			]
+		},
+		{
+			"item": "Little Mary",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Brandy Alexander",
+					"label": "The Brandy Alexander",
+					"same": "A cream drink sweet enough to be dessert.",
+					"different": "The Alexander is brandy and crème de cacao with cream; ours has no spirit and is fig syrup, cream and vanilla bean."
+				}
+			]
+		},
+		{
+			"item": "Little Harry Bailey",
+			"entries": [
+				{
+					"app": "ledger",
+					"ref": "Hot Buttered Rum",
+					"label": "Hot buttered rum",
+					"same": "A buttery, brown sugar, spiced rum drink.",
+					"different": "Hot buttered rum has real rum and a butter batter; ours is a zero proof rum with butterscotch syrup, and whether it is hot is not printed."
 				}
 			]
 		}

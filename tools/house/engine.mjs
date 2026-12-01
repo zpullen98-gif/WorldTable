@@ -282,7 +282,13 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    and its ask is answered, and the allergen wording beyond the pointer line leaves three cards. Stamped
    at the minute of its build, never ahead of the clock and later than every tombstone (the latest is
    2026-11-28T20:24:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-01T02:25:00.000Z';
+/* The 05:17 edition of 1 December 2026 is the winter cocktails edition: the staged chunk winter-cocktails
+   (the Brennan's Winter Cocktails 2026 staff sheet, launching 3 December 2026) merged into overrides.json,
+   its fragment into components/drinks.json. Eight drinks join (six cocktails and two spirit-free), the
+   eight 1946 drinks are filed under Past menu items, six terms join. The counts move with it: 43
+   cocktails (10 spirit-free), 145 dishes and cocktails. Stamped at the minute of its build, never ahead of
+   the clock and later than every tombstone (the latest is 2026-11-28T20:24:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-01T05:17:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -495,9 +501,9 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	eq('dishes', n('dishes'), 102);
 	eq("children's plates", inSection(CHILD_SECTIONS), 8);
 	eq('Bubbles snacks', inSection([SNACK_SECTION]), 6);
-	eq('cocktails', n('cocktails'), 35);
-	eq('spirit-free cocktails', zero, 8);
-	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 137);
+	eq('cocktails', n('cocktails'), 43);
+	eq('spirit-free cocktails', zero, 10);
+	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 145);
 	const bottles = (house.wines || []).filter((w) => w.list === 'bottle');
 	eq('wines on the menus (list glass)', n('wines') - bottles.length, MENU_WINES);
 	eq("the floor's bottles (list bottle, from the overrides' wine:+ adds)", bottles.length, expect.bottles);

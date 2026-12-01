@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 263,
+	"count": 261,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -338,16 +338,6 @@
 			"path": "model.dishes[12].parts.main",
 			"before": "Turtle soup — 100% turtle meat",
 			"after": "Turtle soup, 100% turtle meat"
-		},
-		{
-			"path": "model.dishes[12].lines.s10",
-			"before": "Our Turtle Soup — 100% turtle meat, brown butter spinach and grated egg, finished with aged Sherry. A Brennan’s classic.",
-			"after": "Our Turtle Soup: 100% turtle meat, brown butter spinach and grated egg, finished with aged Sherry. A Brennan’s classic."
-		},
-		{
-			"path": "model.dishes[12].lines.s20",
-			"before": "Our Turtle Soup is made with 100% turtle meat, with brown butter spinach and grated egg, and aged Sherry for a nutty lift at the end — rich, savory and very New Orleans.",
-			"after": "Our Turtle Soup is made with 100% turtle meat, with brown butter spinach and grated egg, and aged Sherry for a nutty lift at the end, rich, savory and very New Orleans."
 		},
 		{
 			"path": "model.dishes[12].serviceNote",
