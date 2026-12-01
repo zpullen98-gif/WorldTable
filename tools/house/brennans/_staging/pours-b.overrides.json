@@ -311,6 +311,382 @@
    "value": "You have the Bananas Foster, flambéed at your table, with caramel, bananas and vanilla ice cream. I would pour the Royal Tokaji Late Harvest. It comes from Tokaj in Hungary and is mostly Furmint, picked late by bunch selection, so some berries are shriveled and touched by noble rot. It is sweet, with a few months in Hungarian oak, and tastes of honey, apricot and orange blossom. Furmint keeps a fresh acidity, so it stays lively beside the caramel instead of piling sugar on sugar.",
    "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
    "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For a pink toast for two, the Paul Bara half bottle is grower Champagne from Bouzy, mostly Pinot Noir with Chardonnay, colored with a little Bouzy red: dry, with red berries and more body than a white, lovely with the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For a table that loves a fuller Champagne, the Bollinger magnum is Pinot Noir-led Champagne from Aÿ, part fermented in old oak: rich, toasty and dry with firm acidity, from the Turtle Soup and the Seafood Gumbo to the Roasted Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Chapel Down Rosé Brut Kent NV",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Chapel Down Rosé Brut from Kent: English sparkling rosé, dry and light, lovely with the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Chapel Down Rosé Brut Kent NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Chapel Down makes this rosé in Kent, in England, the Champagne way, led by Chardonnay and Pinot Noir: dry and light, strawberry and red currant with bright acidity, lovely with the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Chapel Down Rosé Brut Kent NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "The Chapel Down Rosé Brut is English sparkling rosé from Kent, led by Chardonnay and Pinot Noir with a little Meunier. It is made by the traditional method, with about eighteen months on its lees in the bottle. Dry and light, it tastes of strawberry and red currant, with bright English acidity and fine bubbles. It is our value bottle for the Cheese Board, its red fruit meeting the chutney while the bubbles keep the cheese from cloying. We pour it at 43 to 46°F in a flute or tulip, in two stages. Its home vineyard at Tenterden was first planted in 1977.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Domaine Huet Pétillant Vouvray 2019",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Huet Pétillant is all Chenin Blanc from Vouvray, on the Loire, made the Champagne way at gentler pressure: quince, apple and honeysuckle, soft creamy bubbles and bright acidity, for the Fried Pickles or the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Ferrari Rosé Brut NV",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Ferrari Rosé Brut from Trento, in the Italian Alps: wild strawberry and creamy bubbles, for the Popcorn Shrimp.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Ferrari Rosé Brut NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Ferrari rosé is Trentodoc from the Italian Alps, Pinot Noir with Chardonnay, made the Champagne way: wild strawberry and raspberry, a creamy mousse and a dry finish, for the Popcorn Shrimp.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Ferrari Rosé Brut NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "The Ferrari Rosé Brut is a Trento DOC sparkling rosé from the Italian Alps, about 60 percent Pinot Noir and 40 percent Chardonnay, picked by hand. It is made by the traditional method and rests at least twenty months on its lees. It is dry, with real body for a pink sparkler: wild strawberry, raspberry, fresh mountain acidity and a creamy mousse. That body suits fried snacks like the Popcorn Shrimp. We pour it at 43 to 46°F in a flute or tulip, in two stages. Giulio Ferrari founded the house in Trento in 1902, after learning the Champagne method in Épernay; it is no relation to the cars.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Billecart-Salmon Réserve Brut, family house Champagne from Mareuil-sur-Aÿ: fresh and fine, for the Eggs Hussarde.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Billecart-Salmon Réserve is the Brut of a family house in Mareuil-sur-Aÿ: Meunier, Chardonnay and Pinot Noir with reserve wines, fresh and delicate, pear, citrus and a light brioche, for the Eggs Hussarde or the Montreal Spiced Steak Tartare.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Chartogne-Taillet Rosé Brut NV",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Chartogne-Taillet Rosé Brut, grower Champagne from Merfy, near Reims: dry and savory, our pink Champagne for the Poussin à la Moutarde.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Chartogne-Taillet Rosé Brut NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Chartogne-Taillet is a family grower in Merfy, north-west of Reims, and this rosé takes its color from a little red wine of Merfy Pinot Noir: dry, red currant and wild strawberry with a savory, chalky finish, lovely with the Poussin à la Moutarde.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Chartogne-Taillet Rosé Brut NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "The Chartogne-Taillet Rosé Brut is a grower Champagne from Merfy, on the Massif de Saint-Thierry north-west of Reims, where the vines grow in sand over chalk. It is Chardonnay and Pinot Noir, given its color by a little red wine made from Merfy Pinot Noir. It is dry, with red currant, wild strawberry and a savory, chalky finish. It is our classic bottle for the Poussin à la Moutarde, its red fruit for the fried hen, its freshness for the mustard cream. We pour it at 45 to 48°F in a tulip or white-wine glass, in two stages. An ancestor, Fiacre Taillet, kept a register of his vines.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Veuve Clicquot ‘Yellow Label’ Brut NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Yellow Label is Veuve Clicquot's Brut from Reims, Pinot Noir-led with Meunier and Chardonnay: ripe apple, citrus and brioche, round and dry with a soft finish, lovely for a toast, with the Eggs Hussarde or the Turtle Soup.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Nectar Imperial Rosé is Moët & Chandon's sweet pink Champagne from Épernay, a Demi-Sec, Pinot Noir-led with Meunier and Chardonnay: ripe strawberry and raspberry with a creamy sweetness, lovely with the Framboise French Toast or the Baked Apple.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Bollinger La Grande Année 2015, vintage Champagne from Aÿ: rich and nutty, for the Turtle Soup.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "La Grande Année is Bollinger’s vintage Champagne from Aÿ, Pinot Noir-led with Chardonnay, all 2015 and fermented in oak barrels: baked apple, hazelnut and honey with firm acidity, lovely with the Turtle Soup.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Bollinger La Grande Année 2015 is the vintage Champagne of the family house in Aÿ, made only from a harvest it judges great: 60 percent Pinot Noir and 40 percent Chardonnay from eleven villages. It is fermented in oak barrels and aged under natural cork for more than twice the time the rules require. It is rich and layered: baked apple, hazelnut, honey and spice, held by firm acidity and a long finish. That acidity suits a rich soup like the Turtle Soup. We pour it at 46 to 50°F in a white-wine glass, warmer than the house bubbles. Queen Victoria granted the house its Royal Warrant in 1884.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Nicchia Lambrusco di Modena NV",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Nicchia Lambrusco: a gently fizzy red from Modena, black plum and tart cherry, medium sweet, for the Duck Confit Waffle.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Nicchia Lambrusco di Modena NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Nicchia is red Lambrusco from Modena, in Emilia-Romagna: black plum and tart cherry, gently fizzy, medium sweet and only about 8.5 percent alcohol. Served cool, its bubbles cut the rich duck of the Duck Confit Waffle and its sweetness meets the mustard maple syrup.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Nicchia Lambrusco di Modena NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Lambrusco is the red sparkling wine of Emilia-Romagna, and Nicchia comes from the Carafoli family near Modena, a blend of three Lambrusco grapes: Salamino, Marani and Grasparossa. The bubbles are made in a pressure tank, which keeps the fruit fresh and the fizz soft, frizzante rather than Champagne’s full sparkle. It pours ruby and tastes of black plum and tart cherry, medium sweet, at about 8.5 percent alcohol. Its fizz and fruit suit rich, salty food, so it suits our Duck Confit Waffle, where its sweetness meets the mustard maple syrup.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Ferrari Brut Trento NV (375 ml)",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "A half-bottle of Ferrari Brut from Trento: crisp, all Chardonnay Italian sparkling, for two with the Popcorn Shrimp.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Ferrari Brut Trento NV (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For two at the Roost Bar, the Ferrari Brut half-bottle is all Chardonnay from Trento in the Italian Alps, made the Champagne way: green apple, citrus and a light bread crust, crisp enough for the Popcorn Shrimp.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "A half-bottle of Veuve Fourny Premier Cru Rosé Brut, Champagne from Vertus: bright and dry, to start with the Louisiana Crab Claws.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "The Veuve Fourny rosé is grower Champagne from Vertus, a Premier Cru village of the Côte des Blancs, Brut and dry: red currant, strawberry and a chalky freshness, its bubbles lifting the Louisiana Crab Claws.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Veuve Fourny et Fils Premier Cru Rosé Brut NV is grower Champagne from the Premier Cru village of Vertus, in the Côte des Blancs, its bubbles from a second fermentation in bottle. It is pale pink, light and bright: red currant, strawberry and a chalky freshness, dry, with fine bubbles. Its red fruit and fine bubbles keep a starter light, so it is the half bottle for the Louisiana Crab Claws. We pour it at 43 to 46°F in a flute or tulip from an ice bucket, in two stages. Veuve means widow: the family has grown vines in Vertus since 1856.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "A half-bottle of Dönnhoff Hermannshöhle Auslese from the Nahe: honeyed Riesling for the Lemon Tart or the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Dönnhoff’s Hermannshöhle is Riesling from a steep slope of slate and volcanic rock on the Nahe: peach, honey and a stony, smoky edge, sweet but bright, for the lemon of the Lemon Tart and the salty cheeses of the Cheese Board.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 comes from the Hermannshöhle in Niederhausen on the Nahe, its vines on steep slate and volcanic rock. Auslese means a selected harvest of riper grapes, and the gold capsule marks the grower’s richer selection. It tastes of peach and honey, with a stony, smoky edge, sweet and concentrated, and piercing acidity. Its sweetness meets the lemon while its acidity keeps it fresh, so it is the half bottle for the Lemon Tart. We pour 2 to 3 oz at 45 to 50°F in a small dessert glass, then recork the rest. Dönnhoff is a family estate in neighboring Oberhausen.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "The Côte du Py is the hill at the center of Morgon, one of the ten Beaujolais crus. Its soil is decomposed schist, the roches pourries, with blue stone, rich in iron and manganese, and its Gamay is usually dense and stony. Foillard makes it with whole bunches and native yeasts, unfined and unfiltered. 2024 was wet, with mildew and hail, and this vintage is lighter in body and fresh: plum and crushed stone with an earthy edge and lively acidity. A magnum pours ten to twelve glasses a touch cool, and that freshness suits the Poussin à la Moutarde.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Château Charmail Haut-Médoc 2020 (1.5 L magnum)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Château Charmail is in Saint-Seurin-de-Cadourne, just north of Saint-Estèphe by the Gironde, its vineyard one block facing Sociando-Mallet across the road. The estate is known for cold soaking its grapes before fermentation, which draws out color and fruit and gives soft tannin. The 2020 is Merlot and Cabernet Sauvignon with a third Cabernet Franc and Petit Verdot: dark plum, cassis and black fruit with a violet lift, soft and generous. A magnum is two bottles, ten to twelve glasses, and with the same air under one cork it ages more slowly, a claret for a table sharing the Chateaubriand.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Trimbach Riesling Réserve 2020",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "This is Riesling from Trimbach of Ribeauvillé in Alsace, and it is bone dry: lime, green apple, white flowers and a stony, steely finish, crisp and taut, with the backbone for the Seafood Gumbo and the New Orleans Shrimp & Grits.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Château La Tour de Mons Margaux 2020",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "La Tour de Mons 2020, Margaux: plum, cassis and rose petal, soft and perfumed, for the Creole-Spiced Hanger Steak.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Château La Tour de Mons Margaux 2020",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "If you would like Margaux with the hanger steak, La Tour de Mons is Merlot-led, from Soussans at the north of the appellation: plum and cassis with a perfume of rose petal, and soft tannin for the steak and its béarnaise.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Château La Tour de Mons Margaux 2020",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Margaux is the Médoc village known for perfume, and La Tour de Mons is one of its old estates, at Soussans on the northern edge, named for Pierre de Mons, who came to own it in 1623. Unusually for the Médoc, Merlot leads: the 2020 is 57 percent Merlot with Cabernet Sauvignon and a little Cabernet Franc and Petit Verdot, aged in oak, a quarter of it new. A hot, dry summer gave a small, ripe crop, and it tastes of plum, cassis and red berries with rose petal. Its soft tannin and ripe plum meet the Creole-Spiced Hanger Steak and its béarnaise.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:André Perret Condrieu 2019",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "André Perret’s Condrieu 2019: perfumed, dry Viognier from the Northern Rhône, rich enough for the Pecan Redfish.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:André Perret Condrieu 2019",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "André Perret’s Condrieu is Viognier from its home in the Northern Rhône: apricot, peach and honeysuckle, rich and round yet dry and fresh. Lovely with the Pecan Redfish.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "If you are enjoying the Durban, La Bernardine is the step up: Chapoutier’s Châteauneuf-du-Pape, mostly Grenache with Syrah and Mourvèdre, kept in concrete so the fruit stays fresh: plum, black cherry, blackcurrant and garrigue. Round and warm, it loves the Creole spice and chili crisp of the Creole Hanger Steak.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Châteauneuf-du-Pape is the Southern Rhône village named for the popes’ summer castle near Avignon. Chapoutier, a Tain-l’Hermitage house whose history goes back to 1808, names La Bernardine for a house among its vines there. About four fifths Grenache with Syrah and Mourvèdre from several terroirs, it is fermented and aged in concrete, not oak, so it tastes of fruit: plum, black cherry, blackcurrant, garrigue and a roasted coffee note. 2023 was a hot year. Our Durban glass is Grenache too; this is its bottle step, generous and round enough for the Creole Hanger Steak and its Madeira-glazed broccolini.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Vignobles Levet Côte-Rôtie 2022",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "Levet Côte-Rôtie 2022: young Syrah from the roasted slope, dark cherry and spice, structured enough for the Creole Hanger Steak.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Vignobles Levet Côte-Rôtie 2022",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Levet is a small family estate in Ampuis, and this is its Côte-Rôtie, all Syrah, fermented with a large share of whole bunches: dark cherry, wild blackberry and spice, with fine tannin. Decanted, it stands up to the Creole spice and chili crisp of the Creole Hanger Steak.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Vignobles Levet Côte-Rôtie 2022",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Côte-Rôtie is the roasted slope: steep terraces above the Rhône at Ampuis, where the Levet family farms only Syrah, on the dark schist of the Côte Brune and the lighter Côte Blonde. This house blend is fermented with a large share of whole bunches, stems and all, and aged about two years in large, mostly old casks, so fruit and spice lead, not oak. 2022 was hot and dry, a small crop, though Côte-Rôtie caught a little more rain: dark cherry, wild blackberry, spice and fine tannin. Decanted forty-five minutes, it meets the Creole spice and chili crisp of the Creole Hanger Steak.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "López de Heredia Viña Cubillo, a ten-year-old Rioja Crianza from Haro: mellow, for the Roost Burger.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Viña Cubillo is López de Heredia’s youngest red, mostly Tempranillo from Haro in Rioja Alta, now ten years old: dried cherry, strawberry and leather, light tannin and lively acidity. Lovely with the short rib and bacon of the Roost Burger.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "López de Heredia Viña Cubillo Rioja Crianza 2016 comes from a family bodega in Haro, Rioja Alta: Tempranillo with Garnacha, Graciano and Mazuelo. The grapes are picked by hand, fermented in old wooden vats and aged about three years in old American oak from the bodega’s own cooperage, so the oak reads as mellow spice. At ten years: dried cherry, strawberry, leather and gentle spice, with light tannin and lively acidity. It is the value bottle for the Roost Burger. We pour it at 60 to 63°F in a Bordeaux glass, no decanting. Founded in 1877, the house has changed nothing on purpose.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
+  },
+  {
+   "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018 is Riesling from the Kranklei, a parcel of Ürzig’s steep Würzgarten, the spice garden, on red slate and volcanic sandstone above the Mosel. The gold capsule is the grower’s own mark of a richer Spätlese, from riper grapes, not a legal category. Sweet and light: white peach, apricot, lime, spice and slate, with electric acidity. It is the value bottle for the Framboise French Toast and the Lemon Tart, bright beside lemon. We pour it at 46 to 50°F in a small dessert glass, from an ice bucket. The family estate is at Erden.",
+   "reason": "December 2026 tableside standard, programme B: the bridge re-pointed from a dish past or off the menu to a served dish the wine’s own card already pairs; the rest of the line kept",
+   "source": "the wine’s own card in the pack (why and goesWith) and the served dish’s own menu description"
   }
  ]
 }
