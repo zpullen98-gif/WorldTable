@@ -1,0 +1,32 @@
+{
+ "drink": "Mrs. Martini",
+ "searches": [
+  "It's a Wonderful Life Martini housewarming bread salt wine",
+  "Espresso Martini origin"
+ ],
+ "facts": [
+  {
+   "fact": "The sheet prints vodka, espresso and cream liqueur, garnish peppermint rim, $16, descriptors creamy/silky, festive.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary)",
+   "status": "checked"
+  },
+  {
+   "fact": "In the film the Martini family gets a housewarming gift of bread, salt and wine from George and Mary Bailey; sources differ on who hands over which item, so the card says the Baileys.",
+   "source": "https://notesforneighbors.substack.com/p/bread-salt-and-wine",
+   "status": "checked, one source plus the film (primary)"
+  },
+  {
+   "fact": "The Espresso Martini began as a vodka, coffee liqueur and fresh espresso drink made in London in the 1980s, first called the Vodka Espresso.",
+   "source": "https://punchdrink.com/articles/how-espresso-martini-became-modern-classic-cocktail-recipe/",
+   "status": "checked"
+  },
+  {
+   "fact": "The Ledger holds the Espresso Martini and the Mudslide (vodka, coffee liqueur, Irish cream, cream).",
+   "source": "Ledger js/data-core.js",
+   "status": "checked, primary"
+  }
+ ],
+ "open": [
+  "The sheet does not say shaken, which cream liqueur, whether coffee liqueur is in it, the glass, or whether the peppermint rim is crushed candy."
+ ]
+}
