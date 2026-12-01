@@ -85,7 +85,8 @@ describe("the Brennan's pack", () => {
 		expect(r.stdout).toMatch(/\d+ marks all by person/);
 		expect(r.stdout).toContain(`notes ${[ABOUT_Q, ...COACH, POUR_Q].map(notes).join('/')} under the five fixed questions, ${kept} kept notes in all; 0 thin lines`);
 		/* The Thanksgiving edition of 22 November files the sixteen dishes of the Thanksgiving Day menu (70 to 86); none of their pairings takes a coffee. */
-		expect(r.stdout).toContain('86 dishes, 32 cocktails (6 spirit-free, 10 pairings on a coffee)');
+		/* The menus and Christmas Eve edition of 30 November: 102 dishes (the three new regular dishes, the breakfast tasting's fourth course and the twelve Christmas Eve dishes), 35 cocktails (Everything's Peachy and the two cold pressed juices, spirit-free); the Café Glacé is past, so 8 pairings take a coffee. */
+		expect(r.stdout).toContain('102 dishes, 35 cocktails (8 spirit-free, 8 pairings on a coffee)');
 		/* The five-star card edition of 2 November gave all 271 wines a sale and the November edition's four new glass wines carry one too (275), as do the two new pours of the Dinner Pairing Wines sheet of 22 November (277) and the sixteen bottle cards written for the wine list of 28 November (293), so the gate runs with --require-sale and a wine without one fails it. */
 		const withSale = h.wines.filter((w) => typeof w.lines?.value.sale === 'string' && w.lines.value.sale.trim()).length;
 		expect(withSale).toBe(h.wines.length);
@@ -168,8 +169,8 @@ describe("the Brennan's pack", () => {
 		const h = house();
 		const id = (name: string) => ([] as Row[]).concat(h.dishes, h.cocktails).find((r) => r.name === name)!.id;
 		const term = (t: string) => h.lexicon.find((x) => x.term === t)!;
-		expect(term('Chicory').itemIds).not.toContain(id('Congregation Single-Origin Coffee'));
-		expect(term('Chicory').itemIds).toContain(id('New Orleans-Style Coffee with Chicory'));
+		expect(term('Chicory').itemIds).not.toContain(id('Single Origin ~ Peru'));
+		expect(term('Chicory').itemIds).toContain(id('New Orleans Style Coffee'));
 		expect(term("Peychaud's").itemIds).toContain(id('Classic Sazerac'));
 		expect([...term('Lillet Blanc').itemIds!].sort()).toEqual([id('To Each His Own'), id('Riviera')].sort());
 		expect(term('Brabant potatoes').say!.value).toBe('bra-BAHNT');
@@ -246,6 +247,10 @@ describe("the Brennan's pack", () => {
 		const wineList = Date.parse('2026-11-28T00:01:00.000Z') + 1;
 		for (const id of LIST_ASKS) later[id] = wineList;
 		for (const id of LIST_ASKS) expect(h.removed[id], id).toBe(wineList);
+		// The menus and Christmas Eve edition of 30 November answered 16 asks from the pages of 29 November, each
+		// tombstoned a millisecond after the 20:24 edition of 28 November, the last that carried them.
+		const menus29 = Date.parse('2026-11-28T20:24:00.000Z') + 1;
+		for (const id of ['a-knyrwg2h', 'a-oiavccr7', 'a-w4xrn6re', 'a-xwsl3e0k', 'a-pn7xhvht', 'a-t933x7lw', 'a-xx75xzw7', 'a-4pd56b00', 'a-fp0u3s1j', 'a-pp71hf8t', 'a-iolrj56f', 'a-7r8nj6wx', 'a-e86p7ler', 'a-6baaye2i', 'a-aivt8epf', 'a-ylsx1sry']) later[id] = menus29;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});

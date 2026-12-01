@@ -88,7 +88,8 @@ describe('Brennan’s reviewed bar facts and service boundaries', () => {
 
 	it('does not infer beef absence from a Bloody Mary menu description', () => {
 		const mary = drink('b-vvhi9iji');
-		expect(mary.spec).toEqual(['housemade Bloody Mary mix', 'vodka', 'pickled okra', 'spicy beans']);
+		/* The page of 29 November 2026 prints "Our Bloody Mary Base, Vodka, Pickled Okra, Spicy Beans". */
+		expect(mary.spec).toEqual(['Our Bloody Mary base', 'vodka', 'pickled okra', 'spicy beans']);
 		expect(note(mary.id, 'What do guests ask?')).toMatch(/does not establish beef absence/);
 		expect(note(mary.id, 'What should I watch for?')).toMatch(/complete mix recipe before recommending/);
 		expect(text(mary)).not.toMatch(/rather skip beef|without (?:the )?beef|no beef|beef free|beef-free/i);

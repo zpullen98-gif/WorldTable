@@ -301,7 +301,7 @@ test('the Fall 2026 section leads the chips, reveals all eight dishes, and respe
 
 test("a Fall 2026 dish of the Brennan's house draws the sheet's field notes on its card: the ingredients, the compact image and the two quiet links; a dish off the sheet, and the sheet's name on another house, draw none", async ({ page }) => {
 	// The join is by the sheet's name, for the Brennan's house alone (the sheet is its training
-	// sheet): proved on the pack's own Steak Tartare with Rye, then refused on a dish off the sheet
+	// sheet): proved on the pack's own Montreal Spiced Steak Tartare, then refused on a dish off the sheet
 	// and on a seeded house whose dish takes the sheet's name verbatim.
 	const item = FALL.items.find((i) => i.id === 'steak-tartare-rye')!;
 	expect(FALL_IN_PACK.some((d) => d.name === item.name), "the pack carries the sheet's dish by name").toBe(true);
