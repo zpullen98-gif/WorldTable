@@ -34,8 +34,8 @@ const house = (wines: unknown[], dishes: unknown[] = []) => ({ wines, dishes, co
 const codes = (h: unknown) => engine.spokenLineProblems(h).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
 
 describe('the spoken line lint', () => {
-	it('names the eight codes and passes a line said to the standard', () => {
-		expect(engine.SPOKEN_CODES).toEqual(['degree', 'glass', 'tier-word', 'third-person', 'past-dish', 'age-in-words', 'long-sentence', 'unsaid-sweetness']);
+	it('names the nine codes and passes a line said to the standard', () => {
+		expect(engine.SPOKEN_CODES).toEqual(['degree', 'glass', 'tier-word', 'third-person', 'past-dish', 'age-in-words', 'long-sentence', 'unsaid-sweetness', 'capital-today']);
 		expect(engine.spokenLineProblems(house([wine({})]))).toEqual([]);
 		expect(engine.spokenLineCounts([])).toEqual(Object.fromEntries(engine.SPOKEN_CODES.map((c) => [c, 0])));
 	});
@@ -79,7 +79,7 @@ describe('the spoken line lint', () => {
 		for (const said of ['It is ten years old today.', 'At twelve years it sings.', 'With fourteen years it has softened.', 'Twelve years on, it is round.', 'It has eighty years behind it.']) {
 			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual(['age-in-words']);
 		}
-		for (const said of ['It spends five years on the lees.', 'It rests three years in cask.', 'The vines are over 50 years old.', 'It ages ten years before release.']) {
+		for (const said of ['It spends five years on the lees.', 'It rests three years on its lees.', 'It rests three years in cask.', 'The vines are over 50 years old.', 'It ages ten years before release.']) {
 			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual([]);
 		}
 	});
@@ -96,11 +96,20 @@ describe('the spoken line lint', () => {
 		expect(codes(house([wine({}, { profile: { value: 'It may keep a touch of sweetness.' } })]))).toEqual(['unsaid-sweetness', 'unsaid-sweetness']);
 	});
 
+	it('capital-today: a capital Today anywhere but the start of a sentence', () => {
+		for (const said of ['It spent at least Today its lees.', 'Rested at least three years: Today it is round.', 'It is rich Today and long.']) {
+			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual(['capital-today']);
+		}
+		for (const said of ['Today it is round and long.', 'It is round today and long.', 'It is ready. Today: dried cherry and spice.']) {
+			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual([]);
+		}
+	});
+
 	it('leaves a past wine alone', () => {
 		expect(engine.spokenLineProblems(house([wine({ s45: 'At 45°F in a flute, the sommelier pours it.' }, { section: 'Past menu items' })]))).toEqual([]);
 	});
 
-	it('finds none of the eight in the 27 pours written to the tableside standard (pours-a and pours-b, December 2026)', () => {
+	it('finds none of the nine in the 27 pours written to the tableside standard (pours-a and pours-b, December 2026)', () => {
 		const POURS = [
 			'Argyle Brut Willamette Valley 2022',
 			'Pierre Sparr Brut Rosé Crémant d’Alsace NV',

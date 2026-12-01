@@ -1272,8 +1272,10 @@ export function thinLines(house) {
      the making, not the age, and a sentence about the vines is the vineyard's age: neither is read.
    - long-sentence: a sentence over SPOKEN_SENTENCE_CAP words.
    - unsaid-sweetness: the card says the wine is off dry (or keeps a touch of sweetness) and its s10
-     or s20 does not say so. */
-export const SPOKEN_CODES = ['degree', 'glass', 'tier-word', 'third-person', 'past-dish', 'age-in-words', 'long-sentence', 'unsaid-sweetness'];
+     or s20 does not say so.
+   - capital-today: a capitalised "Today" anywhere but the first word of a sentence, the scar of an
+     age taken out of a line by a find and replace ("left Today its lees"). */
+export const SPOKEN_CODES = ['degree', 'glass', 'tier-word', 'third-person', 'past-dish', 'age-in-words', 'long-sentence', 'unsaid-sweetness', 'capital-today'];
 export const SPOKEN_SENTENCE_CAP = 25;
 const SPOKEN_KEYS = ['s10', 's20', 's45'];
 const NUM_WORD = '(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|a hundred)(?:[- ](?:one|two|three|four|five|six|seven|eight|nine))?';
@@ -1283,7 +1285,7 @@ export const SPOKEN_RULES = {
 	'tier-word': /\b(?:first pick|value bottle|classic bottle|celebration bottle|sweet spot)\b/i,
 	sommelier: /\bsommeliers?\b/i,
 	person: /\b(?:I|me|my|you|your|yours|we|us|our)\b/i,
-	'age-in-words': new RegExp(`\\b${NUM_WORD}[- ]years?[- ]old\\b|\\b(?:at|with|after|now) ${NUM_WORD} years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak)\\b)|\\b${NUM_WORD} years on\\b(?! (?:the )?(?:lees|yeast|skins?|cork)\\b)|\\b(?:eighty|seventy|ninety|sixty|fifty|forty|thirty|twenty|a hundred) years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak|ago)\\b)`, 'i'),
+	'age-in-words': new RegExp(`\\b${NUM_WORD}[- ]years?[- ]old\\b|\\b(?:at|with|after|now) ${NUM_WORD} years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak)\\b)|\\b${NUM_WORD} years on\\b(?! (?:the |its |their )?(?:lees|yeast|skins?|cork)\\b)|\\b(?:eighty|seventy|ninety|sixty|fifty|forty|thirty|twenty|a hundred) years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak|ago)\\b)`, 'i'),
 	offDry: /\boff[- ]dry\b|\bmedium[- ](?:dry|sweet)\b|\bdemi[- ]sec\b|\bsemi[- ]sweet\b|\bhalbtrocken\b|\bfeinherb\b|\b(?:a )?(?:touch|hint|kiss|trace) of (?:residual )?sweetness\b|\bresidual sugar\b/i,
 	saysSweet: /\bsweet\w*|\boff[- ]dry\b|\bdemi[- ]sec\b/i,
 };
@@ -1312,6 +1314,7 @@ export function spokenLineProblems(house, isPast) {
 			else if (k !== 's10' && !SPOKEN_RULES.person.test(s)) out.push(`${at}: third-person: lines.${k} speaks to nobody (no I, no you); he says "I" to the guest`);
 			const f = fold(s);
 			for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: lines.${k} names ${p.name}, which the house no longer serves`);
+			for (const sentence of spokenSentences(s)) if (/\S\s+Today\b/.test(sentence)) out.push(`${at}: capital-today: lines.${k} has a capital Today in mid sentence`);
 			for (const sentence of spokenSentences(s)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: lines.${k} has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
 		}
 		const card = [w.style, kv(w.profile), JSON.stringify(kv(w.parts) || {})].filter((x) => typeof x === 'string').join(' ');

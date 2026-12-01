@@ -3,7 +3,7 @@
    by code (short-10, short-20, short-45, menu-line, dup-part, long-part, price-in-profile), then the
    items with an empty part, the coaching notes each item carries under the fixed questions, and the
    spoken line lint of the tableside standard over every served wine (engine.mjs spokenLineProblems:
-   degree, glass, tier-word, third-person, past-dish, age-in-words, long-sentence, unsaid-sweetness),
+   degree, glass, tier-word, third-person, past-dish, age-in-words, long-sentence, unsaid-sweetness, capital-today),
    each code counted, 0 included, and with --spoken every line listed.
    A report, not a gate: it exits 0 whatever it finds (validate-pack and check-pack hold the gate,
    through engine.mjs thinLines and noteProblems).
