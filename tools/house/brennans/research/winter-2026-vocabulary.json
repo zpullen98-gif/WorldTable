@@ -1,0 +1,45 @@
+{
+ "drink": "The sheet's Vocabulary",
+ "searches": [
+  "Oxbow Rum",
+  "High West Midwinter Night's Dram",
+  "Carpano Antica",
+  "Holiday Pie Bitters",
+  "rhum agricole"
+ ],
+ "facts": [
+  {
+   "fact": "Oxbow Rum, the sheet: locally made in BR. Oxbow's own pages: a family owned distillery in downtown Baton Rouge, cane from its own fields, fresh pressed cane juice for the agricole, molasses for the others. The sheet is the primary for the house; Oxbow's own description is the primary for Oxbow.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary) ; https://www.explorelouisiana.com/distilleries/oxbow-rum-distillery",
+   "status": "checked"
+  },
+  {
+   "fact": "Brennan's Barrel Select, the sheet: we own the barrel, so the spirit made in it can only be enjoyed at Brennan's. Quoted as the house's words; the card does not say who owns it or who fills it.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary)",
+   "status": "checked"
+  },
+  {
+   "fact": "A Midwinter Night's Dram, the sheet: rye finished in port and sherry casks, nutty spiced notes. High West: port finished rye, the current act adding sherry casks.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary) ; https://thewhiskeywash.com/whiskey-news/high-west-launches-a-midwinter-nights-dram-act-14/",
+   "status": "checked"
+  },
+  {
+   "fact": "Carpano Antica, the sheet: Italian sweet vermouth infused with herbs and spices. Carpano's own history page: the formula goes back to Antonio Benedetto Carpano in Turin in 1786 and the brand is now made by Fratelli Branca; the Antica Formula as sold was revived in 2001, so unchanged since 1786 is the brand's own story.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary) ; https://carpano.com/en/the-history/ ; https://vinepair.com/articles/ntk-carpano-antica-formula/",
+   "status": "checked, two sources"
+  },
+  {
+   "fact": "Rhum, the sheet: rum from 100 percent sugar cane juice rather than molasses, a little greener, grass and underripe banana. That is the meaning of rhum agricole. In French usage molasses rum is rhum industriel or traditionnel; only Martinique rhum agricole meets the AOC; and some cane juice distilleries avoid the word agricole. So a bottle labelled rhum is not always cane juice.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary) ; https://en.wikipedia.org/wiki/Rhum_agricole ; https://www.thewhiskyexchange.com/inspiration/article/18332/rhum-agricole",
+   "status": "checked, two sources"
+  },
+  {
+   "fact": "Holiday Pie Bitters, the sheet: pumpkin, pecan, apple, sweet potato. El Guapo, a New Orleans bitters maker, sells a Holiday Pie Bitters of those four; the sheet names no maker.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary) ; https://www.diffordsguide.com/beer-wine-spirits/7199/el-guapo-holiday-pie-bitters",
+   "status": "one source for the maker; the card does not name it as the house bottle"
+  }
+ ],
+ "open": [
+  "Whether Brennan's Oxbow Barrel Select is the cane juice rhum or a molasses rum: the sheet calls it Rhum; ask the bar."
+ ]
+}
