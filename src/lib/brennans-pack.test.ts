@@ -90,7 +90,7 @@ describe("the Brennan's pack", () => {
 		/* The five-star card edition of 2 November gave all 271 wines a sale and the November edition's four new glass wines carry one too (275), as do the two new pours of the Dinner Pairing Wines sheet of 22 November (277) and the sixteen bottle cards written for the wine list of 28 November (293), and the five glass wines the menus of 29 November first print (298), so the gate runs with --require-sale and a wine without one fails it. */
 		const withSale = h.wines.filter((w) => typeof w.lines?.value.sale === 'string' && w.lines.value.sale.trim()).length;
 		expect(withSale).toBe(h.wines.length);
-		expect(r.stdout).toContain(`${h.wines.length} wines (${timed} with timed lines, 298 with a sale, required)`);
+		expect(r.stdout).toContain(`${h.wines.length} wines (${timed} with timed lines, 303 with a sale, required)`);
 		expect(r.stdout).toContain('0 banned lines');
 		expect(timed).toBe(h.wines.length);
 		expect(r.stdout).toContain(`${h.lexicon.length} terms, ${h.scenarios.length} scenarios, ${h.mixUps.length} mix-ups, ${h.mustKnows.length} must-knows`);
@@ -247,10 +247,10 @@ describe("the Brennan's pack", () => {
 		const wineList = Date.parse('2026-11-28T00:01:00.000Z') + 1;
 		for (const id of LIST_ASKS) later[id] = wineList;
 		for (const id of LIST_ASKS) expect(h.removed[id], id).toBe(wineList);
-		// The menus and Christmas Eve edition of 30 November answered 16 asks from the pages of 29 November, each
+		// The menus and Christmas Eve edition of 30 November answered 16 asks from the pages of 29 November (and the 02:25 cut a 17th, the Cherries Jubilee ask, from the owner's word of 29 November), each
 		// tombstoned a millisecond after the 20:24 edition of 28 November, the last that carried them.
 		const menus29 = Date.parse('2026-11-28T20:24:00.000Z') + 1;
-		for (const id of ['a-knyrwg2h', 'a-oiavccr7', 'a-w4xrn6re', 'a-xwsl3e0k', 'a-pn7xhvht', 'a-t933x7lw', 'a-xx75xzw7', 'a-4pd56b00', 'a-fp0u3s1j', 'a-pp71hf8t', 'a-iolrj56f', 'a-7r8nj6wx', 'a-e86p7ler', 'a-6baaye2i', 'a-aivt8epf', 'a-ylsx1sry']) later[id] = menus29;
+		for (const id of ['a-knyrwg2h', 'a-oiavccr7', 'a-w4xrn6re', 'a-xwsl3e0k', 'a-pn7xhvht', 'a-t933x7lw', 'a-xx75xzw7', 'a-4pd56b00', 'a-fp0u3s1j', 'a-pp71hf8t', 'a-iolrj56f', 'a-7r8nj6wx', 'a-e86p7ler', 'a-6baaye2i', 'a-aivt8epf', 'a-ylsx1sry', 'a-dlfr0u0l']) later[id] = menus29;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});

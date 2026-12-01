@@ -93,7 +93,7 @@ describe("the Brennan's builder: the bottle list and the tiers", () => {
 		const r = build(dir);
 		expect(r.status, r.stderr).toBe(0);
 		/* The four test bottles over the floor's own, and the menus' 40 wines beside them. */
-		expect(r.stdout).toContain(`${OWN + 4} of ${OWN + 4 + 45} wines are on the bottle list; 1 dishes carry bottle tiers`);
+		expect(r.stdout).toContain(`${OWN + 4} of ${OWN + 4 + 50} wines are on the bottle list; 1 dishes carry bottle tiers`);
 		const h = JSON.parse(readFileSync(join(dir, 'tools', 'house', 'brennans', 'house.json'), 'utf8'));
 		const byName = new Map(h.wines.map((w: Entry) => [w.name, w]));
 		expect(byName.get('Test Half White 2021')).toMatchObject({ list: 'bottle', bin: '9004', size: '375ml', bottle: '$54' });
