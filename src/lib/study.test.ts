@@ -120,17 +120,17 @@ describe('fold and nameIn', () => {
 
 describe('the rows on the Brennan’s pack', () => {
 	const rows = studyRows(PACK, 'dish');
-	it('keeps the menu’s order and its sections, opening on the tasting menus', () => {
+	it('keeps the menu’s order and its sections, opening on the starters since the Baked Apple, the first record, joined them on 29 November', () => {
 		expect(rows).toHaveLength(PACK.dishes.length);
 		const secs = studySections(rows);
-		expect(secs[0]).toEqual({ section: 'Tasting menus', count: 3 });
+		expect(secs[0]).toEqual({ section: 'Starters', count: 9 });
 		expect(secs.slice(1, 7)).toEqual([
-			{ section: 'Starters', count: 7 },
+			{ section: 'Tasting menus', count: 5 },
 			{ section: 'Soups', count: 2 },
 			{ section: 'Salads', count: 1 },
-			{ section: 'Entrées', count: 13 },
-			{ section: 'Sides', count: 12 },
-			{ section: 'Desserts', count: 5 }
+			{ section: 'Entrées', count: 15 },
+			{ section: 'Sides', count: 11 },
+			{ section: 'Desserts', count: 6 }
 		]);
 	});
 	it('takes a leading copy of the name off the short line', () => {

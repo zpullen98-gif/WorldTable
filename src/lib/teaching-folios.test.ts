@@ -240,7 +240,7 @@ describe('kitchen companion teaching manifest', () => {
 		const studies = [
 			{ id: 'eggs-hussarde-components', dish: 'd-1q0xk7jv', name: 'Eggs Hussarde', terms: ['English muffins', 'coffee-cured Canadian bacon', 'hollandaise', 'poached eggs', 'marchand de vin'] },
 			{ id: 'chateaubriand-study', dish: 'd-5wcuejdy', name: 'Roasted Chateaubriand', terms: ['tenderloin', 'summer squash', 'Foyot'] },
-			{ id: 'gulf-fish-papillote', dish: 'd-szzugxzi', name: 'Gulf Fish en Papillote', terms: ['Banana leaf', 'crab', 'sorghum', 'Marcona almonds', 'Castelvetrano olives', 'tomato'] }
+			{ id: 'gulf-fish-papillote', dish: 'd-szzugxzi', name: 'Redfish en Papillote', terms: ['Banana leaf', 'crab', 'sorghum', 'Marcona almonds', 'Castelvetrano olives', 'tomato'] }
 		];
 		for (const study of studies) {
 			const folio = TEACHING_FOLIOS.find(folio => folio.id === study.id)!;

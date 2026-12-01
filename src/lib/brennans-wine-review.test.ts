@@ -64,9 +64,11 @@ describe('Brennan’s reviewed wine labels and service', () => {
 		expect(glass.name).toBe('Rare Brut 2012 (Coravin)');
 		expect(glass.vintage).toBe('2012');
 		expect(glass.price).toBe('$75 glass');
-		// No line promises a vintage; which one is open is a lineup question.
+		// No line promises a vintage. The pages of 29 November print the 2012 as the open bottle, which
+		// answered the old vintage question; what stays at lineup is how the opened bottle is kept.
 		expect(JSON.stringify(glass.lines!.value)).not.toMatch(/2012|2013/);
-		expect(house.askAtLineup!.some(a => a.itemIds.includes(glass.id) && /Which Rare vintage is open/.test(a.question))).toBe(true);
+		expect(house.askAtLineup!.some(a => a.itemIds.includes(glass.id) && /Which Rare vintage is open/.test(a.question))).toBe(false);
+		expect(house.askAtLineup!.some(a => a.itemIds.includes(glass.id) && /^Rare 2012 is open under the Coravin/.test(a.question))).toBe(true);
 		expect(wine('w-gcoxn5b8').compare!.value[0].different).toContain('read the open bottle');
 	});
 	it('distinguishes Fichet’s foundation from the next generation joining', () => {

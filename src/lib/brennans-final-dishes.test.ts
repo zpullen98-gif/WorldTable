@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { brennansFinalDishes, finalDishKey, finalDishFor, filterFinalDishes, houseDishIdForFinal, isUnplated, UNPLATED_SECTIONS, FINAL_DISH_HOUSE_TO_FALL, FINAL_DISH_CAPTION, type BrennanFinalDish } from './brennans-final-dishes';
+import { brennansFinalDishes, finalDishKey, finalDishFor, filterFinalDishes, houseDishIdForFinal, isUnplated, UNPLATED_SECTIONS, UNPLATED_DISHES, FINAL_DISH_HOUSE_TO_FALL, FINAL_DISH_CAPTION, type BrennanFinalDish } from './brennans-final-dishes';
 import { BRENNANS_HOUSE_ID } from './teaching-folios';
 import { fallMenu } from './fall-menu';
 import { plateArtworkUrl } from './plate-artwork';
@@ -49,7 +49,10 @@ describe('Brennan final presentations', () => {
 
 	it('draws no plate for the holiday menus, filed from their pages alone: Thanksgiving Day’s sixteen dishes, then Christmas Eve’s twelve', () => {
 		expect(UNPLATED_SECTIONS).toEqual(['Thanksgiving Day', 'Thanksgiving Day sides', 'Past Thanksgiving Day 2026', 'Past Thanksgiving Day 2026 sides', 'Christmas Eve', 'Past Christmas Eve 2026']);
-		expect([16, 28]).toContain(unplated.length);
+		expect(UNPLATED_DISHES).toEqual(['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c']);
+		for (const id of UNPLATED_DISHES) expect(house.dishes.some((dish: { id: string }) => dish.id === id), id).toBe(true);
+		expect([16, 28]).toContain(unplated.filter((dish: { id: string }) => !UNPLATED_DISHES.includes(dish.id)).length);
+		expect(unplated.filter((dish: { id: string }) => UNPLATED_DISHES.includes(dish.id))).toHaveLength(4);
 		for (const dish of unplated) {
 			expect(finalDishFor(house.id, dish.id), dish.name).toBeUndefined();
 			expect(FINAL_DISH_HOUSE_TO_FALL[dish.id], dish.name).toBeUndefined();

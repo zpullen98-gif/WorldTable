@@ -558,7 +558,11 @@ check('every Brennan final presentation ships on demand with its readable ingred
 	const unplatedSource = readFileSync(join(ROOT, 'src/lib/brennans-final-dishes.ts'), 'utf8').match(/UNPLATED_SECTIONS[^=]*=\s*(\[[^\]]*\])/);
 	assert(unplatedSource, 'src/lib/brennans-final-dishes.ts no longer names UNPLATED_SECTIONS');
 	const unplatedSections = JSON.parse(unplatedSource[1].replace(/'/g, '"'));
-	const plated = house.dishes.filter(d => !unplatedSections.includes((d.section ?? '').trim()));
+	/* And the everyday dishes filed from a page with no plate, named once beside them (UNPLATED_DISHES). */
+	const unplatedIdsSource = readFileSync(join(ROOT, 'src/lib/brennans-final-dishes.ts'), 'utf8').match(/UNPLATED_DISHES[^=]*=\s*(\[[^\]]*\])/);
+	assert(unplatedIdsSource, 'src/lib/brennans-final-dishes.ts no longer names UNPLATED_DISHES');
+	const unplatedIds = JSON.parse(unplatedIdsSource[1].replace(/'/g, '"'));
+	const plated = house.dishes.filter(d => !unplatedSections.includes((d.section ?? '').trim()) && !unplatedIds.includes(d.id));
 	const expected = [...plated.filter(d => !aliases[d.id]).map(d => `house:${d.id}`), ...fall.items.filter(d => d.kind === 'dish').map(d => `fall:${d.id}`)].sort();
 	const keys = art.items.map(item => `${item.collection}:${item.itemId}`).sort();
 	assert(JSON.stringify(keys) === JSON.stringify(expected), 'final presentations must cover every plated dish and legacy fall route without duplicate images');

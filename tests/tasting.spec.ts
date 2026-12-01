@@ -126,13 +126,13 @@ test('two separate tasting menus at the top of the house\'s page, each in the ex
 	await expect(b.locator('.course[data-n="1"] .printed')).toHaveText('Brandy, Heavy Cream, Vanilla Bean, Nutmeg');
 	await expect(b.locator('.course[data-n="4"] .printed')).toHaveText('Housemade English Muffin, Coffee-cured Canadian Bacon, Hollandaise, Poached Egg, Marchand De Vin Sauce');
 	// The coffee course opens the house's chicory coffee.
-	await expect(b.locator('.course[data-n="6"] .titem.pour')).toHaveAttribute('data-id', idOf('New Orleans-Style Coffee with Chicory'));
+	await expect(b.locator('.course[data-n="6"] .titem.pour')).toHaveAttribute('data-id', idOf('New Orleans Style Coffee'));
 
 	const d = menu(page, DINNER_ID);
 	await expect(d.locator('.tline')).toHaveText('Celebrating 80 Years in 2026! Add Wine Pairing Supplement [4oz pours] $120');
 	await expect(d.locator('.tterms')).toHaveText('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
 	await expect(d.locator('.clabel')).toHaveText(['First Course', 'Second Course', 'Third Course', 'Fourth Course', 'Fifth Course']);
-	await expect(d.locator('.titem.dish .tname')).toHaveText(['Grand Isle Jewel Oysters', 'Tuna Crudo', 'Fish Bouillabaisse', 'Roasted Rohan Duck Breast', 'Chocolate Crémeux']);
+	await expect(d.locator('.titem.dish .tname')).toHaveText(['Grande Isle Jewel Oysters', 'Tuna Crudo', 'Redfish Bouillabaisse', 'Roasted Rohan Duck Breast', 'Dark Chocolate Crémeux']);
 	await expect(d.locator('.titem.pour .tname')).toHaveText([
 		'Charles Lafitte Champagne',
 		'Domaine Weinbach Sylvaner',
@@ -262,7 +262,7 @@ test('a dish and a pour open their study cards, walk the menu in printed order, 
 	const oysters = d.locator('.course[data-n="1"] .titem.dish');
 	await oysters.scrollIntoViewIfNeeded();
 	await oysters.click();
-	await expect(c.locator('#card-h')).toHaveText('Grand Isle Jewel Oysters');
+	await expect(c.locator('#card-h')).toHaveText('Grande Isle Jewel Oysters');
 	await expect(c.locator('.tcourse .eyebrow')).toHaveText(`${DINNER} · $80`);
 	await tastingFirst(page, ['First Course. Suggested Pairing: Charles Lafitte Champagne']);
 	await expect(c.locator('.tcourse')).toContainText('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
@@ -288,7 +288,7 @@ test('the Tasting courses deck deals one card per course in printed order, under
 		await expect(deck.locator('.where')).toHaveText(`Card ${i + 1} of 5 · Dinner Tasting Menu: the courses`);
 		await expect(deck.locator('.scard .term')).toHaveText(fronts[i]);
 		await page.getByRole('button', { name: 'Flip' }).click();
-		if (i === 2) await expect(deck.locator('.scard .back')).toHaveText('Fish Bouillabaisse. Suggested Pairing: Domaine du Vieux Lazaret Blanc');
+		if (i === 2) await expect(deck.locator('.scard .back')).toHaveText('Redfish Bouillabaisse. Suggested Pairing: Domaine du Vieux Lazaret Blanc');
 		await page.getByRole('button', { name: 'Got it', exact: true }).click();
 	}
 	await expect(page.locator('main h1')).toHaveText('Deck done');

@@ -213,7 +213,7 @@ export const TEACHING_FOLIOS: readonly TeachingFolio[] = [
 		sources: [ { title: 'Brennan’s: current dinner menu', url: 'https://www.brennansneworleans.com/menus/dinner/' }, { title: 'Beef Checkoff: Chateaubriand tenderloin roast', url: 'https://www.beefitswhatsfordinner.com/cuts/cut/2446/chateaubriand-tenderloin-roast' } ]
 	},
 	{
-		id: 'gulf-fish-papillote', group: 'ingredients', title: 'Gulf Fish en Papillote: outside and within',
+		id: 'gulf-fish-papillote', group: 'ingredients', title: 'Redfish en Papillote: outside and within',
 		intro: 'Compare the banana-leaf parcel with an opened ingredient study of the same dish.',
 		scope: 'The menu names Gulf fish without specifying its species. The opened view shows the listed ingredients for recognition; it does not establish their proportions, exact cooking sequence, fastening or tableside opening method.',
 		image: { src: 'house/brennans/gulf-fish-papillote-v1.webp', thumb: 'house/brennans/gulf-fish-papillote-v1.thumb.webp', width: 1536, height: 1024 },

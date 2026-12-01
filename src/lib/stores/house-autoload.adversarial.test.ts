@@ -221,7 +221,13 @@ describe('auto-load of an edition that retires drinks', () => {
 		clock.at = NEW_AT + 3600000;
 		const second = await boot(backing, first.rec, PACK, clock);
 		expect(second.res.action).toBe('refreshed');
-		if (second.res.action === 'refreshed') expect(second.res.counts.removed).toBe(Object.keys(removed).length - 1);
+		/* Only the retired records the old edition carried are there to drop: later editions retire
+		   records (the asks the pages of 29 November answered) that the 22:00 edition never had. */
+		const oldHouse = JSON.parse(old).house;
+		const carried = (['dishes', 'wines', 'cocktails', 'lexicon', 'scenarios', 'mixUps', 'mustKnows', 'askAtLineup', 'disputes', 'tastings'] as const)
+			.flatMap((l) => ((oldHouse[l] ?? []) as { id: string }[]).map((r) => r.id))
+			.filter((id) => id in removed);
+		if (second.res.action === 'refreshed') expect(second.res.counts.removed).toBe(carried.length - 1);
 		const house = second.api.current()!;
 		expect(house.cocktails.find((c) => c.id === touched)?.say).toEqual({ value: 'My own way to say it', by: 'person', ts: touchedAt });
 		const left = (['dishes', 'wines', 'cocktails', 'lexicon', 'scenarios', 'mixUps', 'mustKnows', 'askAtLineup', 'disputes', 'tastings'] as const)

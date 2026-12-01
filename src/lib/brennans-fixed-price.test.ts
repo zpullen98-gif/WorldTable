@@ -122,9 +122,9 @@ describe("the Brennan's pack rules: the menu rules and the sides", () => {
 		expect(e.menuProblems(h, isPast)).toEqual([]);
 		/* A fall dish priced by ask, with the ask gone: nobody would know to ask. */
 		const noAsk = JSON.parse(JSON.stringify(h));
-		const tartare = noAsk.dishes.find((d: Entry) => d.name === 'Steak Tartare with Rye');
+		const tartare = noAsk.dishes.find((d: Entry) => d.name === 'Agnolotti del Plin');
 		noAsk.askAtLineup = noAsk.askAtLineup.filter((a: Entry) => !(a.blocksField === 'price' && a.itemIds.includes(tartare.id)));
-		expect(e.menuProblems(noAsk, isPast)).toEqual([expect.stringMatching(/^unpriced-dish: dish Steak Tartare with Rye:/)]);
+		expect(e.menuProblems(noAsk, isPast)).toEqual([expect.stringMatching(/^unpriced-dish: dish Agnolotti del Plin:/)]);
 		/* The same dish on a course of a menu is priced by the menu. */
 		noAsk.tastings[1].courses[0].dishIds.push(tartare.id);
 		expect(e.menuProblems(noAsk, isPast)).toEqual([]);

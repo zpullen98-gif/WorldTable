@@ -67,7 +67,10 @@ const MENU = 'Test Yule Menu';
 const MEAL = 'Test Yule';
 const NOW_Q = 'What changes on Test Yule?';
 const THEN_Q = 'What changed on Test Yule 2026?';
-const SOUP_MEALS = ['Breakfast & lunch', 'Dinner', 'Breakfast tasting'];
+/* The base carries the real Christmas Eve Menu from the edition of 30 November 2026, so the soup and the
+   house already list that night; the test night comes after it. */
+const XMAS = { name: 'Christmas Eve', days: 'Thursday, December 24, 2026', hours: '5:30 pm to 9:00 pm' };
+const SOUP_MEALS = ['Breakfast & lunch', 'Dinner', 'Breakfast tasting', XMAS.name];
 const dishBase = () => JSON.parse(JSON.stringify(BASE.find((e) => e.target === 'dish:+')!.value));
 function dish(name: string, more: Entry = {}): Entry {
 	const v = dishBase();
@@ -82,7 +85,7 @@ function side(name: string): Entry {
 	return e;
 }
 const MEALS: Entry = { target: 'house', field: 'meals', reason: 'test', value: [
-	{ name: 'Breakfast & lunch', days: 'Monday to Friday', hours: '9 am to 2 pm' }, { name: 'Dinner', days: 'Nightly', hours: '6 pm to 10 pm' }, { name: MEAL, days: 'One night', hours: '5:30 pm to 9:00 pm' }
+	{ name: 'Breakfast & lunch', days: 'Monday to Friday', hours: '9 am to 2 pm' }, { name: 'Dinner', days: 'Nightly', hours: '6 pm to 10 pm' }, XMAS, { name: MEAL, days: 'One night', hours: '5:30 pm to 9:00 pm' }
 ] };
 const SOUP: Entry = { target: 'dish:Turtle Soup', field: 'meals', reason: 'test', value: [...SOUP_MEALS, MEAL] };
 const SOUP_NOTE: Entry = { target: 'dish:Turtle Soup', op: 'add', field: 'kept', reason: 'test', value: { q: NOW_Q, a: 'On the night it is one of two appetizers.' } };
@@ -136,11 +139,11 @@ describe("the Brennan's builder: a second holiday menu, and its day after in one
 		const named = (h: Entry, name: string) => h.dishes.find((d: Entry) => d.name === name);
 		const asked = (h: Entry, start: string) => h.askAtLineup.find((x: Entry) => x.question.startsWith(start));
 		/* The edition: a third record among the tastings, with the upcharge it prints as its supplement; the night a meal of the house. */
-		expect(a.tastings.map((t: Entry) => t.name)).toEqual(['Traditional Breakfast at Brennan’s', 'Dinner Tasting Menu', MENU]);
-		const menuId = a.tastings[2].id;
-		expect(a.tastings[2]).toMatchObject({ price: '$85', meal: MEAL, supplement: '*$5 upcharge for Bananas Foster' });
-		expect(a.tastings[2].courses.map((c: Entry) => c.dishIds.length)).toEqual([2, 2]);
-		expect(a.meals.map((m: Entry) => m.name)).toEqual(['Breakfast & lunch', 'Dinner', MEAL]);
+		expect(a.tastings.map((t: Entry) => t.name)).toEqual(['Traditional Breakfast at Brennan’s', 'Dinner Tasting Menu', 'Christmas Eve Menu', MENU]);
+		const menuId = a.tastings[3].id;
+		expect(a.tastings[3]).toMatchObject({ price: '$85', meal: MEAL, supplement: '*$5 upcharge for Bananas Foster' });
+		expect(a.tastings[3].courses.map((c: Entry) => c.dishIds.length)).toEqual([2, 2]);
+		expect(a.meals.map((m: Entry) => m.name)).toEqual(['Breakfast & lunch', 'Dinner', XMAS.name, MEAL]);
 		/* The past Thanksgiving Day dishes stand as they were, last, and the new section sits before every past one. */
 		const sections: string[] = [];
 		for (const d of a.dishes) if (!sections.includes(d.section)) sections.push(d.section);
@@ -148,7 +151,7 @@ describe("the Brennan's builder: a second holiday menu, and its day after in one
 		expect(named(a, 'Turtle Soup').meals).toEqual([...SOUP_MEALS, MEAL]);
 		/* No key of a route reaches the house. */
 		for (const x of a.askAtLineup) expect('until' in x || 'moot' in x).toBe(false);
-		expect('fixedPrice' in a.tastings[2]).toBe(false);
+		expect('fixedPrice' in a.tastings[3]).toBe(false);
 		const ids = { asks: ASKS.map((e) => asked(a, e.value.question).id), scenes: SCENES.map((e) => a.scenarios.find((s: Entry) => s.title === e.value.title).id) };
 		const puffId = named(a, 'Test Yule Puff').id;
 
@@ -158,9 +161,9 @@ describe("the Brennan's builder: a second holiday menu, and its day after in one
 		expect(second.status, second.stderr).toBe(0);
 		const b = built(dir);
 		const at = Date.parse(STAMP);
-		expect(b.tastings.map((t: Entry) => t.name)).toEqual(['Traditional Breakfast at Brennan’s', 'Dinner Tasting Menu']);
+		expect(b.tastings.map((t: Entry) => t.name)).toEqual(['Traditional Breakfast at Brennan’s', 'Dinner Tasting Menu', 'Christmas Eve Menu']);
 		expect(b.removed[menuId]).toBe(at);
-		expect(b.meals.map((m: Entry) => m.name)).toEqual(['Breakfast & lunch', 'Dinner']);
+		expect(b.meals.map((m: Entry) => m.name)).toEqual(['Breakfast & lunch', 'Dinner', XMAS.name]);
 		/* Its own dishes: the id, the meal they were served at and no price, under the past section, each saying why with its course counted. */
 		const puff = named(b, 'Test Yule Puff');
 		expect(puff).toMatchObject({ id: puffId, section: 'Past Test Yule 2026', meals: [MEAL], price: '', prices: [] });
@@ -194,15 +197,15 @@ describe("the Brennan's builder: a second holiday menu, and its day after in one
 
 	it('adds the night to the house’s meals and to a dish’s meals where they stand, so no chunk restates a list another edits', async () => {
 		/* The same edition with the two sets replaced by adds, and an everyday edit of the meals filed first, as another chunk would. */
-		const EVERYDAY: Entry = { target: 'house', field: 'meals', reason: 'test', value: MEALS.value.slice(0, 2).map((m: Entry) => Object.assign({}, m, m.name === 'Dinner' ? { hours: '5 pm to 10 pm' } : {})) };
-		const ADD_MEAL: Entry = { target: 'house', op: 'add', field: 'meals', reason: 'test', value: MEALS.value[2] };
+		const EVERYDAY: Entry = { target: 'house', field: 'meals', reason: 'test', value: MEALS.value.slice(0, 3).map((m: Entry) => Object.assign({}, m, m.name === 'Dinner' ? { hours: '5 pm to 10 pm' } : {})) };
+		const ADD_MEAL: Entry = { target: 'house', op: 'add', field: 'meals', reason: 'test', value: MEALS.value[3] };
 		const ADD_SOUP: Entry = { target: 'dish:Turtle Soup', op: 'add', field: 'meals', reason: 'test', value: MEAL };
 		const whole = WHOLE.map((e) => (e === MEALS ? ADD_MEAL : e === SOUP ? ADD_SOUP : e));
 		const dir = tree([EVERYDAY, ...whole]);
 		const r = await build(dir);
 		expect(r.status, r.stderr).toBe(0);
 		const a = built(dir);
-		expect(a.meals).toEqual([...EVERYDAY.value, MEALS.value[2]]);
+		expect(a.meals).toEqual([...EVERYDAY.value, MEALS.value[3]]);
 		expect(a.dishes.find((d: Entry) => d.name === 'Turtle Soup').meals).toEqual([...SOUP_MEALS, MEAL]);
 		/* The day after takes the night off both, as it does from a list set whole. */
 		append(dir, [past()]);
