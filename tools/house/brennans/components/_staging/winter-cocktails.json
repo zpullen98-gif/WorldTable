@@ -98,7 +98,7 @@
    "kind": "story",
    "name": "The French 75 and its cognac version",
    "say": "",
-   "explain": "The French 75 is a Champagne cocktail: in its modern form gin, lemon, sugar and Champagne, in print in 1927, with older stories tracing it to a Paris bar around the First World War. A cognac version is common, and in New Orleans it is a signature at Arnaud’s, which makes it with cognac and Moët & Chandon Champagne.\n\nThe Sweet Potato 75 is the Roost Bar’s winter version: Hennessy cognac, sweet potato syrup and Moët & Chandon Champagne, with a cinnamon stick. The sheet prints no lemon and no measures; the sweet potato brings the autumn spice.",
+   "explain": "The French 75 is a Champagne cocktail: in its modern form gin, lemon, sugar and Champagne, in print in 1927, with older stories tracing it to a Paris bar around the First World War. A cognac version is common, and in New Orleans it is a signature at Arnaud’s.\n\nThe Sweet Potato 75 is the Roost Bar’s winter version: Hennessy cognac, sweet potato syrup and Moët & Chandon Champagne, with a cinnamon stick. The sheet prints no lemon and no measures; the sweet potato brings the autumn spice.",
    "card": {
     "front": "What is a French 75, and where does cognac come in?",
     "back": "Gin, lemon, sugar and Champagne, in print in 1927; a cognac version is a signature at Arnaud’s in New Orleans, and the Sweet Potato 75 is cognac with sweet potato syrup."
@@ -204,14 +204,14 @@
      "app": "ledger",
      "ref": "Bellini",
      "label": "The Bellini",
-     "same": "Fruit purée under sparkling wine, poured gently.",
+     "same": "Fruit purée and sparkling wine.",
      "different": "The Bellini is white peach purée and prosecco; ours is kiwi purée with pineapple and lime, and the sparkling wine is the bar’s to confirm."
     },
     {
      "app": "ledger",
      "ref": "Mimosa",
      "label": "The mimosa",
-     "same": "Fruit juice and sparkling wine in a tall glass.",
+     "same": "Fruit juice and sparkling wine.",
      "different": "The mimosa is orange juice and Champagne in equal parts; ours is kiwi, pineapple and lime, finished with candied cranberries."
     }
    ]
@@ -223,7 +223,7 @@
      "app": "ledger",
      "ref": "Espresso Martini",
      "label": "The espresso martini",
-     "same": "Vodka and fresh espresso, shaken cold.",
+     "same": "Vodka and espresso.",
      "different": "The classic uses coffee liqueur and sugar; ours is vodka with espresso and a cream liqueur, with a peppermint rim."
     },
     {
@@ -242,7 +242,7 @@
      "app": "ledger",
      "ref": "Old Fashioned",
      "label": "The old fashioned",
-     "same": "A spirit, something sweet and bitters, stirred over ice.",
+     "same": "A spirit, something sweet and bitters.",
      "different": "The classic is whiskey with sugar and Angostura; ours is two rums with butterscotch schnapps and Holiday Pie Bitters, and the sheet does not say stirred."
     },
     {
@@ -250,7 +250,7 @@
      "ref": "Hot Buttered Rum",
      "label": "Hot buttered rum",
      "same": "Rum with butter, brown sugar and spice.",
-     "different": "Hot buttered rum is a hot drink with a spiced butter batter; ours gets its butter note from butterscotch schnapps, and whether it is served hot is not printed."
+     "different": "Hot buttered rum is a hot drink with a spiced butter batter; ours has butterscotch schnapps and the sheet calls it buttery, and whether it is served hot is not printed."
     }
    ]
   },
@@ -280,8 +280,8 @@
      "app": "ledger",
      "ref": "Boulevardier",
      "label": "The Boulevardier",
-     "same": "Whiskey, sweet vermouth and Campari, a bitter, stirred drink.",
-     "different": "The classic is bourbon or rye in equal parts; ours is a rye finished in port and sherry casks with Carpano Antica, and the proportions are the bar’s."
+     "same": "Whiskey, sweet vermouth and Campari.",
+     "different": "The Ledger’s Boulevardier is bourbon, sweet vermouth and Campari; ours is a rye finished in port and sherry casks with Carpano Antica, and the proportions are the bar’s."
     },
     {
      "app": "ledger",
