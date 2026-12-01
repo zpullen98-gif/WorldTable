@@ -220,8 +220,8 @@
 			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
 			"field": "lines.s45",
 			"op": "set",
-			"value": "You have the Eggs Sardou, with its crispy artichokes. Artichokes flatten many wines or make them taste oddly sweet, so I would pour the Durand. It is a Sauvignon Blanc from the Loire Valley, a cool region of crisp, fresh wines. It is bone dry and zippy: grapefruit, cut grass and a flinty note. That sharp, herbal acidity stands up to the artichokes and meets the tarragon in the Choron sauce.",
-			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"value": "You have the Eggs Sardou, with its crispy artichokes. Artichokes flatten many wines or make them taste oddly sweet, so I would pour the Durand. It is a Sauvignon Blanc from the Loire Valley. It is bone dry and zippy: grapefruit, cut grass and a flinty note. That sharp, herbal acidity stands up to the artichokes and the Choron sauce.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card; checked",
 			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 		},
 		{
@@ -252,8 +252,8 @@
 			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
 			"field": "lines.s45",
 			"op": "set",
-			"value": "You have the poussin, a fried hen under mustard cream. Cream wants a wine that is creamy too, with acidity to stay fresh, so I would pour the Gainey, a Chardonnay from the Sta. Rita Hills, the cold western end of California's Santa Ynez Valley, where Pacific wind and fog pour in. That cool air keeps the acidity bright. You taste lemon curd and baked apple, with a creamy texture. It meets the mustard cream and cuts the fry.",
-			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"value": "You have the poussin, a fried hen under mustard cream. Cream wants a wine that is creamy too, but fresh. So I would pour the Gainey, a Chardonnay from the Sta. Rita Hills, where the ocean keeps the climate cool. It is creamy but fresh, with lemon curd and baked apple. The bright acidity cuts the fry, and the creamy texture meets the mustard cream.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card; checked",
 			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 		},
 		{
@@ -340,16 +340,16 @@
 			"target": "wine:Charles Lafitte Brut Champagne NV",
 			"field": "lines.s20",
 			"op": "set",
-			"value": "With your oysters, the Lafitte, a Brut Champagne of Chardonnay, Pinot Noir and Meunier. It is dry and fresh, with crisp apple and honey. Its acidity answers the mignonette on your plate.",
-			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"value": "With your oysters, the Lafitte, a Brut Champagne. It is dry and fresh, with crisp apple and honey. Its acidity answers the mignonette on your plate.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card; checked",
 			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 		},
 		{
 			"target": "wine:Charles Lafitte Brut Champagne NV",
 			"field": "lines.s45",
 			"op": "set",
-			"value": "You have the raw oysters, with Fresno chile mignonette, and that wants something sharp and fresh. So I would pour the Lafitte, a Brut Champagne from the Vranken-Pommery group. It is a blend of Chardonnay, Pinot Noir and Meunier, with its bubbles made by a second fermentation in the bottle. It is dry and bright, with crisp apple and honey. The acidity answers the mignonette, and the fruit softens the chile.",
-			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"value": "You have the raw oysters, with Fresno chile mignonette, and that wants something sharp and fresh. So I would pour the Lafitte, a Brut Champagne from the Vranken-Pommery group, which launched the Lafitte brand in 1983. It is the pour that opens our dinner tasting menu. It is dry, vibrant and fresh, with crisp apple and honey. The acidity answers the mignonette, and the fruit softens the chile.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card; checked",
 			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 		},
 		{
@@ -404,8 +404,8 @@
 			"target": "wine:Domaine du Vieux Lazaret Châteauneuf-du-Pape Blanc",
 			"field": "lines.s20",
 			"op": "set",
-			"value": "With your bouillabaisse, the Vieux Lazaret, a white Châteauneuf-du-Pape from the southern Rhône, mostly Grenache Blanc. It is full-bodied and made mostly in tank: white flowers, lemon and apricot. Its lemon lifts the fennel and the fish.",
-			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"value": "With your bouillabaisse, the Vieux Lazaret, a white Châteauneuf-du-Pape from the southern Rhône, led by Grenache Blanc. It is full-bodied and made mostly in tank: white flowers, lemon and apricot. Its lemon lifts the fennel and the fish.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card; checked",
 			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 		},
 		{
