@@ -159,6 +159,166 @@
 			"value": "You have the redfish baked in banana leaf, with crab, olives and tomato. Salt and freshness suit that, so I would pour the Pazo, an Albariño from Rías Baixas on Spain's Atlantic coast, made by Familia Torres. The name means manor of the witches. It is dry, unoaked and bottled young: lemon, white peach and an almost sea-spray snap. That snap meets the olives, and the lemon lifts the crab.",
 			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
 			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+			"field": "say",
+			"op": "set",
+			"value": "C.H. Berres: BEH-ress.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your gumbo, the Berres, a light Riesling from the Mosel. It is off dry, with green apple, peach and slate.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+			"field": "lines.s20",
+			"op": "set",
+			"value": "Your gumbo has andouille and a little heat, so I would pour the Berres, a Riesling from old vines on the Mosel. It is light and off dry: green apple, peach and slate. The touch of sweetness cools the spice.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+			"field": "lines.s45",
+			"op": "set",
+			"value": "You have the seafood gumbo, with andouille and a little heat. I would pour the Berres, a Riesling from old vines on the Mosel slate, made by a family estate at Ürzig. It is light and off dry, at only 11.5 percent alcohol. You taste green apple, peach and slate, with a touch of sweetness under racy acidity. That sweetness cools the spice, the low alcohol keeps the heat from flaring, and the acidity readies you for the next spoonful.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "say",
+			"op": "set",
+			"value": "Famille Durand: fah-MEE doo-RAHN; Val de Loire: val duh LWAHR.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your Eggs Sardou, the Durand, a Loire Sauvignon Blanc: bone dry, with grapefruit, cut grass and a flinty edge.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "lines.s20",
+			"op": "set",
+			"value": "Your Sardou has crispy artichokes, which flatten many wines, so I would pour the Durand, a Sauvignon Blanc from the Loire. It is bone dry: grapefruit, cut grass and flint. Its sharp, herbal acidity stands up to the artichokes.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "lines.s45",
+			"op": "set",
+			"value": "You have the Eggs Sardou, with its crispy artichokes. Artichokes flatten many wines or make them taste oddly sweet, so I would pour the Durand. It is a Sauvignon Blanc from the Loire Valley, a cool region of crisp, fresh wines. It is bone dry and zippy: grapefruit, cut grass and a flinty note. That sharp, herbal acidity stands up to the artichokes and meets the tarragon in the Choron sauce.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+			"field": "say",
+			"op": "set",
+			"value": "Gainey: GAY-nee (worth an ear check at lineup).",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your fried hen, the Gainey, a Chardonnay from California's Sta. Rita Hills: creamy but fresh, with lemon curd and baked apple.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+			"field": "lines.s20",
+			"op": "set",
+			"value": "With your fried hen and its mustard cream, the Gainey, a Chardonnay from California's cool Sta. Rita Hills. It is creamy but fresh: lemon curd and baked apple. Its bright acidity keeps the cream from feeling heavy.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+			"field": "lines.s45",
+			"op": "set",
+			"value": "You have the poussin, a fried hen under mustard cream. Cream wants a wine that is creamy too, with acidity to stay fresh, so I would pour the Gainey, a Chardonnay from the Sta. Rita Hills, the cold western end of California's Santa Ynez Valley, where Pacific wind and fog pour in. That cool air keeps the acidity bright. You taste lemon curd and baked apple, with a creamy texture. It meets the mustard cream and cuts the fry.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Lemelson Vineyards ‘Tikka’s Run’ Pinot Gris 2022",
+			"field": "say",
+			"op": "set",
+			"value": "Pinot Gris: PEE-noh GREE; Lemelson: LEM-el-sun.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Lemelson Vineyards ‘Tikka’s Run’ Pinot Gris 2022",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your omelette, the Lemelson, a Pinot Gris from Oregon: soft and full, with pear, peach and lemon.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Lemelson Vineyards ‘Tikka’s Run’ Pinot Gris 2022",
+			"field": "lines.s20",
+			"op": "set",
+			"value": "Your omelette has lump crab, sweet corn and miso butter, so I would pour the Lemelson, a Pinot Gris from Oregon's Willamette Valley. It is soft and full: pear, peach and lemon. That weight meets the butter, and the lemon meets the lemon on your plate.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Lemelson Vineyards ‘Tikka’s Run’ Pinot Gris 2022",
+			"field": "lines.s45",
+			"op": "set",
+			"value": "You have the Crab & Corn Omelette: lump crab, sweet corn and miso butter, with lemon on top. That wants some weight and some lemon, so I would pour the Lemelson, a Pinot Gris from the Willamette Valley in Oregon. It comes from an organically farmed estate at Carlton, and it is named for the estate's Great Pyrenees, who patrolled the vines. It is soft, full and velvety: pear, peach and lemon. The weight meets the butter, and its lemon joins the lemon in your omelette.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+			"field": "say",
+			"op": "set",
+			"value": "Jadot: zhah-DOH; Puligny-Montrachet: poo-lee-NYEE mohn-rah-SHAY; Pucelles: poo-SELL.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your crab claws, the Jadot, a white Burgundy fermented in oak: rich and lush, with lemon cream pie and vanilla.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+			"field": "lines.s20",
+			"op": "set",
+			"value": "With your crab claws in brown butter, the Jadot, a premier cru white Burgundy from Puligny-Montrachet. It is rich and lush, fermented in oak: lemon cream pie and vanilla. Its richness mirrors the brown butter.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+		},
+		{
+			"target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+			"field": "lines.s45",
+			"op": "set",
+			"value": "You have the crab claws in warm brown butter, and that calls for something rich. So I would pour the Jadot, a premier cru white Burgundy from Puligny-Montrachet, from a vineyard next to the grand cru Bâtard-Montrachet. It is Chardonnay, fermented in oak barrels and aged on its fine lees. It is rich and lush, and still vibrant: lemon cream pie and vanilla. That richness mirrors the brown butter, and the vibrancy keeps the crab bright.",
+			"reason": "December 2026 tableside standard: the pour said in the sommelier’s own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price or age; every fact is the wine’s own card",
+			"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 		}
 	]
 }
