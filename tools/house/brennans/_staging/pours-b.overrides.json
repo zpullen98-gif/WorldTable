@@ -972,7 +972,7 @@
    "target": "wine:Graham’s Vintage Port 1983",
    "field": "lines.s10",
    "op": "set",
-   "value": "Graham’s 1983 Vintage Port from the Douro: nutty, for The Snickers.",
+   "value": "Graham’s 1983 Vintage Port from the Douro: sweet and nutty, mellow, for The Snickers.",
    "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
    "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
   },
@@ -1823,6 +1823,94 @@
    "value": "Harlan Estate Oakville 2006 is a Cabernet Sauvignon led blend from hillside vineyards in the western hills above Oakville, planted off the valley floor on the model of a Bordeaux first growth, and aged in new French oak. Today: blackcurrant, black cherry, cedar, graphite, tobacco and violet, dense yet silky, with a very long finish. It wants a great steak at a great occasion, with little else to distract. The sommelier stands it upright, decants it off the sediment just before pouring and serves it at 60 to 64°F in a large Bordeaux glass. It belongs to the vertical Wine Spectator named in our cellar in 2021.",
    "reason": "December 2026 tableside standard, programme C: the wine’s age taken out of the spoken line (the vintage year, the bottle and the card keep it; the glass names today); nothing else changed",
    "source": "the wine’s own card in the pack; PLAN section 3, the tableside standard (never an age in words)"
+  },
+  {
+   "target": "wine:Louis Pommery Rosé Brut NV",
+   "field": "price",
+   "op": "set",
+   "value": "",
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "wine:Louis Pommery Rosé Brut NV",
+   "field": "prices",
+   "op": "set",
+   "value": [],
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "wine:Moët & Chandon ‘Imperial’ Rosé Brut NV",
+   "field": "price",
+   "op": "set",
+   "value": "",
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "wine:Moët & Chandon ‘Imperial’ Rosé Brut NV",
+   "field": "prices",
+   "op": "set",
+   "value": [],
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "wine:Taittinger ‘Prestige’ Rosé Brut NV",
+   "field": "price",
+   "op": "set",
+   "value": "",
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "wine:Taittinger ‘Prestige’ Rosé Brut NV",
+   "field": "prices",
+   "op": "set",
+   "value": [],
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "price",
+   "op": "set",
+   "value": "",
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "prices",
+   "op": "set",
+   "value": [],
+   "reason": "December 2026, the past Bubbles rosé bottle: the card draws every printed price of a wine not filed from the bottle list under By the glass, so the bottle's own prices (the Bubbles price and the original) were drawn there; the one bottle price stays in its bottle field, and the Bubbles price and the original stay in the why and the service note",
+   "source": "the Codex wine block (codex28 v28WineBlock: printed prices under By the glass, the bottle field under Bottle) and the bottle prices on the Bubbles page of 3 October 2026"
+  },
+  {
+   "target": "dish:World Famous Bananas Foster",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "I flambé our Bananas Foster right at your table: invented here in 1951, and spooned over housemade vanilla ice cream.",
+   "reason": "December 2026 tableside standard: the timed lines of the Bananas Foster said in his own first person (I for we), no fact added; the age in words dropped from the long line",
+   "source": "the dish's own lines in the pack and its menu description"
+  },
+  {
+   "target": "dish:World Famous Bananas Foster",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "Bananas Foster was invented right here at Brennan’s in 1951. I cook bananas in butter, brown sugar and cinnamon, flambé them with rum at your table and spoon it all over our housemade vanilla ice cream: warm, caramelized and a little boozy over cold, creamy vanilla.",
+   "reason": "December 2026 tableside standard: the timed lines of the Bananas Foster said in his own first person (I for we), no fact added; the age in words dropped from the long line",
+   "source": "the dish's own lines in the pack and its menu description"
+  },
+  {
+   "target": "dish:World Famous Bananas Foster",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "World Famous Bananas Foster was born here in 1951: Owen Brennan asked his sister Ella and chef Paul Blangé for a banana dessert, and named it for his friend Richard Foster. I flambé it at your table, for two or more: butter, brown sugar and cinnamon melt into a caramel, the bananas go in to soften, then the rum is lit, and as the flame burns the caramel deepens. I spoon the bananas over our housemade vanilla ice cream, then the sauce: warm, caramelized and a little boozy over cold, creamy vanilla. If it is your first visit, save room for it.",
+   "reason": "December 2026 tableside standard: the timed lines of the Bananas Foster said in his own first person (I for we), no fact added; the age in words dropped from the long line",
+   "source": "the dish's own lines in the pack and its menu description"
   }
  ]
 }
