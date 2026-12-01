@@ -234,7 +234,7 @@ describe('the cards and the progress', () => {
 		expect(h.back.price).toBe('$27');
 		expect(h.back.pairs).toEqual([
 			['First pick', 'Brennan’s Essential by Piper-Heidsieck Extra Brut NV, $30.00'],
-			['Without alcohol', 'Personality']
+			['Without alcohol', 'Sunrise']
 		]);
 	});
 	it('counts the latest verdict per item and keeps the menu order for the weak ones', () => {

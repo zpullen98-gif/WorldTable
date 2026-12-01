@@ -86,7 +86,8 @@ describe("the Brennan's pack", () => {
 		expect(r.stdout).toContain(`notes ${[ABOUT_Q, ...COACH, POUR_Q].map(notes).join('/')} under the five fixed questions, ${kept} kept notes in all; 0 thin lines`);
 		/* The Thanksgiving edition of 22 November files the sixteen dishes of the Thanksgiving Day menu (70 to 86); none of their pairings takes a coffee. */
 		/* The menus and Christmas Eve edition of 30 November: 102 dishes (the three new regular dishes, the breakfast tasting's fourth course and the twelve Christmas Eve dishes), 35 cocktails (Everything's Peachy and the two cold pressed juices, spirit-free); the Café Glacé is past, so 8 pairings take a coffee. */
-		expect(r.stdout).toContain('102 dishes, 35 cocktails (8 spirit-free, 8 pairings on a coffee)');
+		/* The winter cocktails edition of 1 December (05:17): the eight drinks of the Winter Cocktails 2026 sheet join, Little Mary and Little Harry Bailey spirit-free, 43 cocktails; the eight 1946 drinks go past, still counted. */
+		expect(r.stdout).toContain('102 dishes, 43 cocktails (10 spirit-free, 8 pairings on a coffee)');
 		/* The five-star card edition of 2 November gave all 271 wines a sale and the November edition's four new glass wines carry one too (275), as do the two new pours of the Dinner Pairing Wines sheet of 22 November (277) and the sixteen bottle cards written for the wine list of 28 November (293), and the five glass wines the menus of 29 November first print (298), so the gate runs with --require-sale and a wine without one fails it. */
 		const withSale = h.wines.filter((w) => typeof w.lines?.value.sale === 'string' && w.lines.value.sale.trim()).length;
 		expect(withSale).toBe(h.wines.length);

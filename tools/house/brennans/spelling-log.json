@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1109,
+	"count": 1117,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -4631,11 +4631,71 @@
 			]
 		},
 		{
+			"path": "house.components[533].explain",
+			"before": "The winter cocktail list that launches on 3 December 2026 is themed on characters from It’s a Wonderful Life, the 1946 Christmas film. The drinks are named for the film itself, for George Bailey, the man the angel is sent to save, for Mary, his wife, for Harry, his younger brother, a Navy pilot who earns the Medal of Honour, for Mrs. Martini, whose family gets a housewarming gift of bread, salt and wine from the Baileys, and for Clarence Odbody, the angel second class waiting some two hundred years for his wings. A bell rings at the end: every time a bell rings, an angel gets his wings.\n\nTwo drinks stand apart. Cousin Eddie is a character of a different Christmas film, National Lampoon’s Christmas Vacation (1989), and is printed with an asterisk the sheet does not explain; the Sweet Potato 75 is printed under Roost Bar Cocktail and is named for the French 75, not a character.",
+			"after": "The winter cocktail list that launches on 3 December 2026 is themed on characters from It’s a Wonderful Life, the 1946 Christmas film. The drinks are named for the film itself, for George Bailey, the man the angel is sent to save, for Mary, his wife, for Harry, his younger brother, a Navy pilot who earns the Medal of Honor, for Mrs. Martini, whose family gets a housewarming gift of bread, salt and wine from the Baileys, and for Clarence Odbody, the angel second class waiting some two hundred years for his wings. A bell rings at the end: every time a bell rings, an angel gets his wings.\n\nTwo drinks stand apart. Cousin Eddie is a character of a different Christmas film, National Lampoon’s Christmas Vacation (1989), and is printed with an asterisk the sheet does not explain; the Sweet Potato 75 is printed under Roost Bar Cocktail and is named for the French 75, not a character.",
+			"words": [
+				"Honour"
+			]
+		},
+		{
 			"path": "house.components[534].card.back",
 			"before": "Rum from fresh sugar cane juice instead of molasses, greener, with grass and underripe banana; a bottle labelled rhum may not be.",
 			"after": "Rum from fresh sugar cane juice instead of molasses, greener, with grass and underripe banana; a bottle labeled rhum may not be.",
 			"words": [
 				"labelled"
+			]
+		},
+		{
+			"path": "house.components[535].explain",
+			"before": "A Midwinter Night’s Dram is a High West rye whiskey finished in port and sherry casks, which gives it nutty, spiced notes; High West releases it each winter and the casks change from one release to the next, so the bar’s bottle is the one to ask about. Carpano Antica is an Italian sweet vermouth infused with herbs and spices: vermouth is wine flavoured with herbs, and the Carpano name goes back to Turin in the 1780s, though the Antica Formula sold today dates from 2001.\n\nBoth go into the Clarence Odbody with Campari, the bitter red Italian aperitif.",
+			"after": "A Midwinter Night’s Dram is a High West rye whiskey finished in port and sherry casks, which gives it nutty, spiced notes; High West releases it each winter and the casks change from one release to the next, so the bar’s bottle is the one to ask about. Carpano Antica is an Italian sweet vermouth infused with herbs and spices: vermouth is wine flavored with herbs, and the Carpano name goes back to Turin in the 1780s, though the Antica Formula sold today dates from 2001.\n\nBoth go into the Clarence Odbody with Campari, the bitter red Italian aperitif.",
+			"words": [
+				"flavoured"
+			]
+		},
+		{
+			"path": "house.components[538].explain",
+			"before": "Rum, banana liqueur and brown sugar are the three flavours of World Famous Bananas Foster, which Brennan’s invented in 1951; the house’s published recipe uses banana liqueur and rum in equal measure. The Cousin Eddie puts the same three flavours in a glass, with a rum cream liqueur and sprinkles. It also resembles a Bushwacker, the creamy frozen rum drink said to come from the Virgin Islands in 1975, and the Ledger’s Dirty Banana.\n\nThe sheet prints Cousin Eddie as a Brennan’s Classic: it does not say frozen, so say it is creamy and ask the bar.",
+			"after": "Rum, banana liqueur and brown sugar are the three flavors of World Famous Bananas Foster, which Brennan’s invented in 1951; the house’s published recipe uses banana liqueur and rum in equal measure. The Cousin Eddie puts the same three flavors in a glass, with a rum cream liqueur and sprinkles. It also resembles a Bushwacker, the creamy frozen rum drink said to come from the Virgin Islands in 1975, and the Ledger’s Dirty Banana.\n\nThe sheet prints Cousin Eddie as a Brennan’s Classic: it does not say frozen, so say it is creamy and ask the bar.",
+			"words": [
+				"flavours",
+				"flavours"
+			]
+		},
+		{
+			"path": "house.components[538].card.front",
+			"before": "Which dessert has the same flavours as the Cousin Eddie?",
+			"after": "Which dessert has the same flavors as the Cousin Eddie?",
+			"words": [
+				"flavours"
+			]
+		},
+		{
+			"path": "house.components[539].explain",
+			"before": "Bitters are a concentrated, bitter flavouring, used a few drops at a time to season a cocktail the way salt seasons food. The sheet says Holiday Pie Bitters taste of pumpkin, pecan, apple and sweet potato, all the favourite holiday pie flavours, so they season the George Bailey with the warm spices of a holiday table.\n\nA New Orleans bitters maker, El Guapo, sells a Holiday Pie Bitters of those four flavours, with a warm seasonal spice and a clean bitter finish. The sheet does not name a maker, so ask the bar which bottle it pours before you name one to a guest.",
+			"after": "Bitters are a concentrated, bitter flavouring, used a few drops at a time to season a cocktail the way salt seasons food. The sheet says Holiday Pie Bitters taste of pumpkin, pecan, apple and sweet potato, all the favorite holiday pie flavors, so they season the George Bailey with the warm spices of a holiday table.\n\nA New Orleans bitters maker, El Guapo, sells a Holiday Pie Bitters of those four flavors, with a warm seasonal spice and a clean bitter finish. The sheet does not name a maker, so ask the bar which bottle it pours before you name one to a guest.",
+			"words": [
+				"favourite",
+				"flavours",
+				"flavours"
+			]
+		},
+		{
+			"path": "house.components[539].card.back",
+			"before": "Pumpkin, pecan, apple and sweet potato, all the favourite holiday pie flavours, a few drops of bitters seasoning the George Bailey.",
+			"after": "Pumpkin, pecan, apple and sweet potato, all the favorite holiday pie flavors, a few drops of bitters seasoning the George Bailey.",
+			"words": [
+				"favourite",
+				"flavours"
+			]
+		},
+		{
+			"path": "house.components[541].explain",
+			"before": "A zero proof rum is a spirit alternative made to stand in for rum in a drink with no alcohol in its spec. Ritual Zero Proof Rum Alternative is made to replace dark rum one for one, and its maker lists vanilla, toasted spice and honey. Zero proof is a name, not a promise of 0.0.\n\nIn the Little Harry Bailey it is paired with butterscotch syrup, the same flavour as the schnapps in the George Bailey, so the two drinks are brothers. For a guest who avoids alcohol entirely, the bar reads the label of the rum alternative and the syrup before you promise anything.",
+			"after": "A zero proof rum is a spirit alternative made to stand in for rum in a drink with no alcohol in its spec. Ritual Zero Proof Rum Alternative is made to replace dark rum one for one, and its maker lists vanilla, toasted spice and honey. Zero proof is a name, not a promise of 0.0.\n\nIn the Little Harry Bailey it is paired with butterscotch syrup, the same flavor as the schnapps in the George Bailey, so the two drinks are brothers. For a guest who avoids alcohol entirely, the bar reads the label of the rum alternative and the syrup before you promise anything.",
+			"words": [
+				"flavour"
 			]
 		},
 		{
@@ -8950,6 +9010,14 @@
 			"path": "cocktails:Espresso Martini.compare[1].same",
 			"before": "Frangelico's hazelnut with coffee flavours after dinner.",
 			"after": "Frangelico's hazelnut with coffee flavors after dinner.",
+			"words": [
+				"flavours"
+			]
+		},
+		{
+			"path": "cocktails:Cousin Eddie.compare[1].different",
+			"before": "The dessert is bananas flambéed in a pan at the table; ours is the same flavours as a creamy drink, with Bumbu rum and cream liqueur.",
+			"after": "The dessert is bananas flambéed in a pan at the table; ours is the same flavors as a creamy drink, with Bumbu rum and cream liqueur.",
 			"words": [
 				"flavours"
 			]
