@@ -239,6 +239,126 @@
    "value": "You have the seafood gumbo, with shrimp, crab, andouille and a roux that carries the spice. A little sweetness calms heat, so I would pour the Stein. It is a feinherb Riesling, which means just off dry, from a small estate in Alf on the Mosel. The estate has spent years rescuing steep slate vineyards that others abandoned. Weihwasser means holy water. The wine is pale gold, with Asian pear, lime and lychee. The touch of sweetness cools the andouille, and the crisp acidity readies you for the next spoonful.",
    "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
    "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Feist Late Bottled Vintage Port 2006",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your Snickers, the Feist: a sweet Port from 2006, with black cherry, plum and cocoa.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Feist Late Bottled Vintage Port 2006",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your Snickers, I would pour the Feist, a Late Bottled Vintage Port from the Douro, a 2006. It is sweet and supple, with black cherry, plum and cocoa. Its softened tannin lets the caramel and the peanuts lead.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Feist Late Bottled Vintage Port 2006",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Snickers, with Bavarian milk chocolate, caramel custard, nougat ice cream and roasted peanuts. Chocolate and caramel want a sweet red with some depth, so I would pour the Feist. It is a Late Bottled Vintage Port, from a single year, the 2006, aged several years in wood before bottling. Feist is an old Port house founded by two German cousins. The wine is sweet and supple, with black cherry, plum and cocoa, and its tannin has softened. That sweetness stands up to the caramel, and the dark fruit meets the milk chocolate.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your crab omelette, the Michel: a dry, unoaked Chablis, with lemon, green apple and chalk.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your crab omelette, I would pour the Michel, a Chablis Premier Cru from the Montmains slope. It is dry and made without oak, with lemon, green apple and chalk. That crisp finish meets the lump crab and the lemon.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the crab and corn omelette, with lump crab, roasted sweet corn, miso butter and basil. Sweet crab and corn want a crisp, clean white, so I would pour the Michel. It is a Chablis Premier Cru from the Montmains slope, made by a family estate in Chablis, the northernmost part of Burgundy. The wine is Chardonnay, made in steel tanks with no oak, and the half bottle pours two or three glasses. It is dry, with lemon, green apple and white flowers, and a chalky, oyster shell finish. That crispness lifts the miso butter, and the lemon meets the crab.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your oysters, the Pépière: a bone dry Muscadet from the Loire, with lemon, green apple and sea spray.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your oysters, I would pour the Pépière, a Muscadet from the Monnières-Saint Fiacre cru near Nantes. It is bone dry and saline, with lemon, green apple and sea spray. That salinity meets the raw oysters.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the raw oysters, with a preserved Fresno chile mignonette and parsley. Oysters want a wine that tastes of the sea, so I would pour the Pépière. It is Muscadet from the Melon de Bourgogne grape, grown near Nantes where the Loire meets the Atlantic. The estate was founded by Marc Ollivier, and the wine comes from the Monnières-Saint Fiacre cru, aged long on its lees. It is bone dry and saline, with more depth and texture than a young Muscadet, and lemon, green apple and sea spray. That salinity meets the oysters, and the acidity answers the chile.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your Bananas Foster, the Hexamer: a sweet Nahe Riesling Spätlese from 2010, with baked apple, apricot and honey.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your Bananas Foster, I would pour the Hexamer, a Riesling Spätlese from the Nahe, a 2010. It is sweet, with baked apple, apricot and honey. Its bright acidity cuts the brown sugar butter and the rum.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Bananas Foster, flambéed at the table with rum, brown sugar and vanilla ice cream. A dessert wine must be sweeter than the plate, so I would pour the Hexamer. It is a Riesling Spätlese, which means late harvest, from the Rheingrafenberg vineyard at Meddersheim on the Nahe. Hexamer is a family estate, and this is the 2010. The wine is deep gold and sweet, with baked apple, apricot and honey. Its acidity is still bright and racy. That acidity cuts the brown sugar butter, and the honey meets the bananas.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your French toast, the Würzgarten: a sweet Mosel Riesling Spätlese, with white peach, apricot and lime.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your French toast, I would pour the Würzgarten, a Riesling Spätlese from Ürzig on the Mosel. It is sweet and light in body, with white peach, apricot and lime. Its electric acidity meets the raspberry.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Framboise French Toast, with citrus brioche, mascarpone mousse and raspberry coulis. Sweet berries and cream need a sweet wine with real acidity, so I would pour the Würzgarten. It is a Riesling Spätlese from the Kranklei, a parcel of the Ürziger Würzgarten, the spice garden of Ürzig, on red slate above the river. Dr. Hermann is a family estate at Erden. The gold capsule marks a richer selection of the harvest. The wine is sweet and piercing, light in body, with white peach, apricot and lime. That acidity meets the raspberry, and the sweetness matches the mascarpone.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
   }
  ]
 }
