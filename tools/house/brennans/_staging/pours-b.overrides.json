@@ -167,6 +167,150 @@
    "value": "You have the Chateaubriand, tenderloin in a deep Espagnole sauce. For a guest who loves red Burgundy, I would pour the Courcel. It is Pinot Noir from the Grand Clos des Épenots, a walled vineyard the family owns alone in Pommard. This one is the 2007. Its tannins have softened, so it is mellow and earthy, with dark cherry, plum and spice. That softness lets the beef and the sauce lead.",
    "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
    "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Paul Hobbs Coombsville Cabernet Sauvignon 2021",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your duck, the Paul Hobbs: a full bodied Napa Cabernet, with blackberry, cassis and sage over silky tannins.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Paul Hobbs Coombsville Cabernet Sauvignon 2021",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "With your duck, I would pour the Paul Hobbs, a Cabernet from Coombsville, a cool corner of Napa. It is full bodied and aged in French oak, with blackberry, cassis and sage over silky tannins. The dark fruit meets the peaches.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Paul Hobbs Coombsville Cabernet Sauvignon 2021",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the duck, with cane syrup peaches and candied hazelnuts. For that, I would pour the Paul Hobbs. It is Cabernet Sauvignon from Coombsville, east of the city of Napa. That bowl of volcanic soil is cooled by fog and breezes off San Pablo Bay, so the fruit keeps its freshness. It is full bodied and aged in French oak, with blackberry, cassis and sage, and silky tannins. The dark fruit meets the peaches, and the silky tannin binds with the fat of the duck.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine La Tour Vieille Banyuls Reserva NV",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your chocolate, the Banyuls: a sweet red from the south of France, with dried fig, caramel and coffee.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine La Tour Vieille Banyuls Reserva NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "With your chocolate crémeux, I would pour the Banyuls, a sweet red from Roussillon in the south of France, mostly Grenache. It is jammy, with dried fig, caramel and coffee. Chocolate never turns it bitter.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine La Tour Vieille Banyuls Reserva NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the dark chocolate crémeux, with cocoa nibs and lemon olive oil. For that, I would pour the Banyuls from La Tour Vieille. It is a sweet red from the terraces of Collioure in Roussillon, mostly Grenache. Grape spirit stops the fermentation, so the grape's own sugar stays. It is aged partly in large casks and partly in glass jars left out in the sun, which gives dried fig, caramel and coffee. It is sweet enough that chocolate never turns it bitter, so it closes the meal on the crémeux.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Château Roumieu Sauternes 2024",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your bread pudding, the Roumieu: a sweet Sauternes from Barsac, with honey, apricot and candied orange.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Château Roumieu Sauternes 2024",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "With your bread pudding, I would pour the Roumieu, a sweet Sauternes from Barsac in Bordeaux. It is honey, apricot and candied orange, with bright acidity that cuts the whiskey caramel and the pralines.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Château Roumieu Sauternes 2024",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the bread pudding, with whiskey caramel, buttermilk ice cream and pralines. I would pour the Roumieu, a sweet Sauternes from Barsac, the village inside Sauternes. Noble rot concentrates the Sémillon grapes there. You taste honey, apricot and candied orange. It is a young one, so it tastes vivid and lively. Its bright acidity stays fresh against the caramel and the pralines instead of piling sugar on sugar.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:M. Chapoutier Banyuls 2012",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your Snickers, the Chapoutier: a sweet red Banyuls, with black cherry, fig and cocoa.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:M. Chapoutier Banyuls 2012",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "With your Snickers, I would pour the Chapoutier Banyuls, a sweet red Grenache from the far south of France. It has black cherry, fig and cocoa, with fine tannins. Chocolate and caramel need a wine at least as sweet.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:M. Chapoutier Banyuls 2012",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Snickers, with milk chocolate, caramel custard and roasted peanuts. I would pour the Chapoutier Banyuls. It comes from steep terraces above the sea. It is made like Port: grape spirit goes in partway through, so the Grenache keeps its own sweetness. It is a sweet red, with black cherry, fig and cocoa. Chocolate and caramel need a wine at least as sweet, and the fine tannins cut through the peanuts.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine de Durban Muscat de Beaumes-de-Venise 2021",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your lemon tart, the Durban Muscat: a sweet, fragrant wine from the Rhône, with orange blossom, honeysuckle and apricot.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine de Durban Muscat de Beaumes-de-Venise 2021",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "With your lemon tart, I would pour the Durban Muscat, a sweet wine from the southern Rhône. It is light and fragrant, with orange blossom, honeysuckle and apricot, and it lifts the lemon.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Domaine de Durban Muscat de Beaumes-de-Venise 2021",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the lemon tart, with yuzu mousse and toasted meringue. I would pour the Durban Muscat. The estate sits in the hills above Beaumes de Venise, under the Dentelles de Montmirail. Its Muscat is made with grape spirit added. That keeps the grape's sweetness. It is sweet, light and fragrant, with orange blossom, honeysuckle and apricot, the smell of the grape itself. That lifts the lemon and the yuzu instead of smothering them.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Royal Tokaji ‘Late Harvest’ Tokaji 2019",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your Bananas Foster, the Tokaji: a sweet Hungarian wine with honey, apricot and orange blossom, and bright acidity.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Royal Tokaji ‘Late Harvest’ Tokaji 2019",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "With your Bananas Foster, I would pour the Royal Tokaji, a sweet late harvest wine from Hungary. It has honey, apricot and orange blossom, and the bright acidity of Furmint, so it never tastes heavy beside the caramel.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Royal Tokaji ‘Late Harvest’ Tokaji 2019",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Bananas Foster, flambéed at your table, with caramel, bananas and vanilla ice cream. I would pour the Royal Tokaji Late Harvest. It comes from Tokaj in Hungary and is mostly Furmint, picked late by bunch selection, so some berries are shriveled and touched by noble rot. It is sweet, with a few months in Hungarian oak, and tastes of honey, apricot and orange blossom. Furmint keeps a fresh acidity, so it stays lively beside the caramel instead of piling sugar on sugar.",
+   "reason": "December 2026 tableside standard: the pour said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one dish on this table; no temperature, glass, tier word, price, age or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
   }
  ]
 }
