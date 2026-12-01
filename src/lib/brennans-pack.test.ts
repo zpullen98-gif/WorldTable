@@ -252,6 +252,11 @@ describe("the Brennan's pack", () => {
 		// tombstoned a millisecond after the 20:24 edition of 28 November, the last that carried them.
 		const menus29 = Date.parse('2026-11-28T20:24:00.000Z') + 1;
 		for (const id of ['a-knyrwg2h', 'a-oiavccr7', 'a-w4xrn6re', 'a-xwsl3e0k', 'a-pn7xhvht', 'a-t933x7lw', 'a-xx75xzw7', 'a-4pd56b00', 'a-fp0u3s1j', 'a-pp71hf8t', 'a-iolrj56f', 'a-7r8nj6wx', 'a-e86p7ler', 'a-6baaye2i', 'a-aivt8epf', 'a-ylsx1sry', 'a-dlfr0u0l']) later[id] = menus29;
+		// The winter cocktails edition of 1 December answered 12 lineup asks about the 1946 drinks it files as past
+		// (how each is made and poured, the songs, the Chartreuse allocation), each tombstoned a millisecond after the
+		// 02:25 edition of 1 December, the last that carried them.
+		const winter = Date.parse('2026-12-01T02:25:00.000Z') + 1;
+		for (const id of ['a-pdwoyu8y', 'a-xnowtmgr', 'a-mjt007oj', 'a-15tdqraa', 'a-lze37uee', 'a-5zw4zhpb', 'a-h5sibygy', 'a-wyv2b6b2', 'a-3qnbmu6z', 'a-5m0vcbeb', 'a-lbik03aq', 'a-bt1zxz8v']) later[id] = winter;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});

@@ -1292,7 +1292,10 @@ function termsIn(text) {
 		const full = ' ' + fold(t.term).replace(/[^a-z0-9']+/g, ' ') + ' ';
 		if (f.indexOf(full.trim() ? full : '\u0000') >= 0) { out.push(t); continue; }
 		const first = fold(t.term).split(/[^a-z0-9']+/)[0];
-		if (first.length >= 5 && f.indexOf(' ' + first + ' ') >= 0 && !/^(creole|grand|domaine|chateau|extra|louis|pierre|charles|paul|bitter|uncle|peychaud's|appleton|rabbit|congregation|popcorn)$/.test(first)) out.push(t);
+		/* A term of several words that opens on the house's own word (Brennan's, holiday) is reached only by its whole name:
+		   Brennan's Barrel Select is not a Brennan's Irish Coffee, nor Holiday Pie Bitters a holiday sprinkle. */
+		const houseWord = /^(brennan's|holiday)$/.test(first) && full.trim().split(' ').length > 1;
+		if (first.length >= 5 && !houseWord && f.indexOf(' ' + first + ' ') >= 0 && !/^(creole|grand|domaine|chateau|extra|louis|pierre|charles|paul|bitter|uncle|peychaud's|appleton|rabbit|congregation|popcorn)$/.test(first)) out.push(t);
 	}
 	return out;
 }

@@ -287,7 +287,9 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    its fragment into components/drinks.json. Eight drinks join (six cocktails and two spirit-free), the
    eight 1946 drinks are filed under Past menu items, six terms join. The counts move with it: 43
    cocktails (10 spirit-free), 145 dishes and cocktails. Stamped at the minute of its build, never ahead of
-   the clock and later than every tombstone (the latest is 2026-11-28T20:24:00.001Z). */
+   the clock and later than every tombstone (the latest is 2026-11-28T20:24:00.001Z). Recut at the same
+   stamp with the staff sheet of 1 December as the 21st source and menusReadOn 2026-11-29, the winter
+   cards' own notes saying their price is the sheet's. */
 export const EDITION_BUILT_AT = '2026-12-01T05:17:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
@@ -512,7 +514,7 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	const tiered = (house.dishes || []).filter((d) => d.pairing && d.pairing.value && d.pairing.value.bottles).length;
 	eq("dishes with bottle tiers (from the overrides' bottles entries)", tiered, expect.tiered);
 	eq('tastings', n('tastings'), 3);
-	eq('sources', (house.sources || []).length, 20);
+	eq('sources', (house.sources || []).length, 21);
 	ge('terms', n('lexicon'), 115);
 	ge('scenarios', n('scenarios'), 33);
 	ge('mix-ups', n('mixUps'), 4);
