@@ -1,0 +1,26 @@
+{
+ "drink": "Little Mary",
+ "searches": [
+  "It's a Wonderful Life Mary and Harry Bailey"
+ ],
+ "facts": [
+  {
+   "fact": "The sheet prints fig syrup, heavy cream and vanilla bean, garnish mini candy cane, $12, under N/A Cocktails, descriptors creamy, decadent, honeyed, rich.",
+   "source": "page:brennans-winter-cocktails-2026-sheet.txt (the restaurant's staff sheet, primary)",
+   "status": "checked"
+  },
+  {
+   "fact": "Mary is George Bailey's wife in the film (the film, primary).",
+   "source": "https://britannica.com/topic/Its-a-Wonderful-Life",
+   "status": "film is the primary; one source"
+  },
+  {
+   "fact": "The Ledger holds the Brandy Alexander (brandy, crème de cacao, cream, family Egg & Cream).",
+   "source": "Ledger js/data-core.js",
+   "status": "checked, primary"
+  }
+ ],
+ "open": [
+  "The sheet does not say shaken, blended, served over ice or topped with soda; why it is Little."
+ ]
+}
