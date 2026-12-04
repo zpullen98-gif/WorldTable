@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1079,
+	"count": 1069,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -881,15 +881,6 @@
 			]
 		},
 		{
-			"path": "model.wines[48].lines.s45",
-			"before": "Moët & Chandon Nectar Imperial Rosé is a Demi-Sec rosé Champagne from Épernay, Pinot Noir-led with Meunier and Chardonnay, part of the Pinot Noir made as red wine for its colour. It is finished with far more sugar than a Brut, so it is gently sweet: ripe strawberry, raspberry and a creamy sweetness, with bubbles that keep it from feeling heavy. It is our classic bottle for the Framboise French Toast, its red berries for the raspberries and its bubbles to lift the mascarpone mousse. We pour it well chilled, 43 to 46°F, in a flute or tulip. The house was founded in Épernay in 1743, and Imperial honours Napoleon.",
-			"after": "Moët & Chandon Nectar Imperial Rosé is a Demi-Sec rosé Champagne from Épernay, Pinot Noir-led with Meunier and Chardonnay, part of the Pinot Noir made as red wine for its color. It is finished with far more sugar than a Brut, so it is gently sweet: ripe strawberry, raspberry and a creamy sweetness, with bubbles that keep it from feeling heavy. It is our classic bottle for the Framboise French Toast, its red berries for the raspberries and its bubbles to lift the mascarpone mousse. We pour it well chilled, 43 to 46°F, in a flute or tulip. The house was founded in Épernay in 1743, and Imperial honors Napoleon.",
-			"words": [
-				"colour",
-				"honours"
-			]
-		},
-		{
 			"path": "model.wines[49].lines.sale",
 			"before": "Charles Heidsieck Réserve is a rich, toasty Brut from Reims, deep in reserve wines: roasted nuts, brioche, dried apricot and a creamy texture. With roasted, nutty flavours at the table, offer it by the bottle.",
 			"after": "Charles Heidsieck Réserve is a rich, toasty Brut from Reims, deep in reserve wines: roasted nuts, brioche, dried apricot and a creamy texture. With roasted, nutty flavors at the table, offer it by the bottle.",
@@ -995,22 +986,6 @@
 			]
 		},
 		{
-			"path": "model.wines[85].lines.s45",
-			"before": "Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV is all Chardonnay grown in Vertus, in the Côte des Blancs. It is a grower’s Champagne, finished Extra Brut with 0 to 6 grams of sugar a litre. It tastes of lemon, green apple and chalk, with fine bubbles and a saline finish. It is the half bottle for the Grande Isle Jewel Oysters, its chalk and salt meeting their brine. We pour it at 43 to 46°F in a tulip, the cork eased out with a quiet sigh. Veuve means widow; the Fourny family has grown vines in Vertus since 1856.",
-			"after": "Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV is all Chardonnay grown in Vertus, in the Côte des Blancs. It is a grower’s Champagne, finished Extra Brut with 0 to 6 grams of sugar a liter. It tastes of lemon, green apple and chalk, with fine bubbles and a saline finish. It is the half bottle for the Grande Isle Jewel Oysters, its chalk and salt meeting their brine. We pour it at 43 to 46°F in a tulip, the cork eased out with a quiet sigh. Veuve means widow; the Fourny family has grown vines in Vertus since 1856.",
-			"words": [
-				"litre"
-			]
-		},
-		{
-			"path": "model.wines[88].lines.s45",
-			"before": "Niepoort Colheita Port 1997 is tawny Port from the Douro, one harvest left for years in old casks until it turned amber and nutty; its label carries the bottling date as well as the harvest. It tastes of walnut, caramel, dried orange peel, coffee and spice, sweet and silky, with a long, nutty finish. Its flavours are the coffee cake’s own, so it’s the half bottle for the Café Brûlot Coffee Cake, and the second choice for the Dark Chocolate Crémeux. We pour 3 oz a touch cool, 55 to 60°F, in a small Port glass, never decanted. Niepoort is a Port house of Dutch origin, founded in 1842.",
-			"after": "Niepoort Colheita Port 1997 is tawny Port from the Douro, one harvest left for years in old casks until it turned amber and nutty; its label carries the bottling date as well as the harvest. It tastes of walnut, caramel, dried orange peel, coffee and spice, sweet and silky, with a long, nutty finish. Its flavors are the coffee cake’s own, so it’s the half bottle for the Café Brûlot Coffee Cake, and the second choice for the Dark Chocolate Crémeux. We pour 3 oz a touch cool, 55 to 60°F, in a small Port glass, never decanted. Niepoort is a Port house of Dutch origin, founded in 1842.",
-			"words": [
-				"flavours"
-			]
-		},
-		{
 			"path": "model.wines[90].lines.s10",
 			"before": "A half-bottle of Domaine Henri Gouges Nuits-Saint-Georges: savoury red Burgundy for the Roasted Rohan Duck Breast.",
 			"after": "A half-bottle of Domaine Henri Gouges Nuits-Saint-Georges: savory red Burgundy for the Roasted Rohan Duck Breast.",
@@ -1040,14 +1015,6 @@
 			"after": "Gouges’ Nuits-Saint-Georges is sturdy, savory Pinot Noir, dark cherry, plum and earth with an iron note and firm tannin. It is the half bottle for the Roasted Rohan Duck Breast, its acidity cutting the duck and its fruit meeting the glazed peaches.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[92].lines.s20",
-			"before": "Suduiraut is Sauternes from Preignac, beside Yquem, Sémillon with Sauvignon Blanc shrivelled by noble rot: honey, apricot, candied orange and vanilla, sweet enough for the whiskey caramel and pralines of the New Orleans Bread Pudding.",
-			"after": "Suduiraut is Sauternes from Preignac, beside Yquem, Sémillon with Sauvignon Blanc shriveled by noble rot: honey, apricot, candied orange and vanilla, sweet enough for the whiskey caramel and pralines of the New Orleans Bread Pudding.",
-			"words": [
-				"shrivelled"
 			]
 		},
 		{
@@ -1156,49 +1123,9 @@
 			]
 		},
 		{
-			"path": "model.wines[126].lines.s45",
-			"before": "Château d’Esclans Whispering Angel 2024 is a pale, dry Côtes de Provence rosé led by Grenache, with Cinsault and Rolle. Pressed gently for a blush of colour, it blends bought fruit with estate fruit. It tastes of white peach, wild strawberry and citrus zest, with a light mineral finish. Its acidity meets raw tomato and its delicacy meets aioli, so it is our value bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse. We pour it at 45 to 48°F in a white wine glass, from the ice bucket. The name comes from two carved cherubs above the chapel altar, who seem to whisper.",
-			"after": "Château d’Esclans Whispering Angel 2024 is a pale, dry Côtes de Provence rosé led by Grenache, with Cinsault and Rolle. Pressed gently for a blush of color, it blends bought fruit with estate fruit. It tastes of white peach, wild strawberry and citrus zest, with a light mineral finish. Its acidity meets raw tomato and its delicacy meets aioli, so it is our value bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse. We pour it at 45 to 48°F in a white wine glass, from the ice bucket. The name comes from two carved cherubs above the chapel altar, who seem to whisper.",
-			"words": [
-				"colour"
-			]
-		},
-		{
-			"path": "model.wines[130].lines.s45",
-			"before": "Domaine de l’Écu ‘Orthogneiss’ Muscadet Sèvre-et-Maine 2022 is all Melon de Bourgogne, grown biodynamically at Le Landreau near Nantes and bottled by the rock beneath the vines. Orthogneiss is a hard rock, and of the estate’s three soil wines this is the taut, saline one, aged long on its lees: lemon, green apple, crushed stone and a salty, savoury depth, bone dry. Its salt matches the smoked oyster dressing and its acidity cuts the Grana Padano, so it is our value bottle for the Creole Caesar. We pour it at 46 to 50°F in a white wine glass. Sèvre-et-Maine names two rivers, not two villages.",
-			"after": "Domaine de l’Écu ‘Orthogneiss’ Muscadet Sèvre-et-Maine 2022 is all Melon de Bourgogne, grown biodynamically at Le Landreau near Nantes and bottled by the rock beneath the vines. Orthogneiss is a hard rock, and of the estate’s three soil wines this is the taut, saline one, aged long on its lees: lemon, green apple, crushed stone and a salty, savory depth, bone dry. Its salt matches the smoked oyster dressing and its acidity cuts the Grana Padano, so it is our value bottle for the Creole Caesar. We pour it at 46 to 50°F in a white wine glass. Sèvre-et-Maine names two rivers, not two villages.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[141].lines.s45",
 			"before": "Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023 comes from the volcanic Greek island where vines are trained low into baskets against the salt wind, and many grow on their own roots, since phylloxera never reached the pumice soils. It is fermented with indigenous yeasts and aged partly in steel, oak, acacia and ceramic: lemon, salt, flint and white flowers, bone dry, with piercing acidity and a savoury depth. Its salt and acidity meet the olives and tomato, so it is the classic bottle for the Redfish en Papillote. We pour it at 46 to 50°F in a white wine glass. The basket training is called kouloura.",
 			"after": "Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023 comes from the volcanic Greek island where vines are trained low into baskets against the salt wind, and many grow on their own roots, since phylloxera never reached the pumice soils. It is fermented with indigenous yeasts and aged partly in steel, oak, acacia and ceramic: lemon, salt, flint and white flowers, bone dry, with piercing acidity and a savory depth. Its salt and acidity meet the olives and tomato, so it is the classic bottle for the Redfish en Papillote. We pour it at 46 to 50°F in a white wine glass. The basket training is called kouloura.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[142].lines.s10",
-			"before": "Domaine Tempier Bandol Rosé from the Provençal coast: dry and savoury, with the body for the Creole Tomato Tostada.",
-			"after": "Domaine Tempier Bandol Rosé from the Provençal coast: dry and savory, with the body for the Creole Tomato Tostada.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[142].lines.s20",
-			"before": "Tempier's Bandol rosé is Mourvèdre with Grenache and Cinsault from the Provençal coast: wild strawberry, blood orange and herbs, dry and savoury, with the body for the Creole Tomato Tostada and the Redfish Bouillabaisse.",
-			"after": "Tempier's Bandol rosé is Mourvèdre with Grenache and Cinsault from the Provençal coast: wild strawberry, blood orange and herbs, dry and savory, with the body for the Creole Tomato Tostada and the Redfish Bouillabaisse.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[142].lines.s45",
-			"before": "Domaine Tempier Bandol Rosé 2024 is Mourvèdre-led, with Grenache and Cinsault, grown on the coast between Marseille and Toulon, where Mourvèdre finds the heat and long season it needs. It is made to age: wild strawberry, blood orange, garrigue herbs and a savoury, saline depth, dry, with more body than ordinary rosé. That body stands up to smoked tomato and a rich broth, so it is the classic bottle for the Redfish Bouillabaisse and the Creole Tomato Tostada. We pour it at 48 to 52°F in a white wine glass, never ice cold. Lulu Peyraud, whose Provençal cooking made the estate a pilgrimage, died in 2020 aged 102.",
-			"after": "Domaine Tempier Bandol Rosé 2024 is Mourvèdre-led, with Grenache and Cinsault, grown on the coast between Marseille and Toulon, where Mourvèdre finds the heat and long season it needs. It is made to age: wild strawberry, blood orange, garrigue herbs and a savory, saline depth, dry, with more body than ordinary rosé. That body stands up to smoked tomato and a rich broth, so it is the classic bottle for the Redfish Bouillabaisse and the Creole Tomato Tostada. We pour it at 48 to 52°F in a white wine glass, never ice cold. Lulu Peyraud, whose Provençal cooking made the estate a pilgrimage, died in 2020 aged 102.",
 			"words": [
 				"savoury"
 			]
@@ -1233,14 +1160,6 @@
 			"after": "Cepas Vellas is Albariño from vines older than the appellation, on the Galician coast: lemon, white peach and sea spray with a savory, stony depth. It is the classic bottle for the Creole Caesar, poured by the bottle.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[150].lines.s45",
-			"before": "Pascal Cotat ‘Lot 2024’ Chavignol Rosé is Pinot Noir from a tiny parcel planted in the 1930s at Chavignol, a Sancerre village of steep clay-limestone slopes. It is fermented with native yeasts and aged in old casks: wild strawberry, red currant and crushed chalk, dry and taut. Its acidity and red fruit meet heirloom tomato and the tasso, so it is the celebration bottle for the Creole Tomato Tostada and the New Orleans Shrimp & Grits. We pour it at 48 to 52°F in a white wine glass, never ice cold. After a local dispute the parcel left the Sancerre appellation, so it is labelled by lot.",
-			"after": "Pascal Cotat ‘Lot 2024’ Chavignol Rosé is Pinot Noir from a tiny parcel planted in the 1930s at Chavignol, a Sancerre village of steep clay-limestone slopes. It is fermented with native yeasts and aged in old casks: wild strawberry, red currant and crushed chalk, dry and taut. Its acidity and red fruit meet heirloom tomato and the tasso, so it is the celebration bottle for the Creole Tomato Tostada and the New Orleans Shrimp & Grits. We pour it at 48 to 52°F in a white wine glass, never ice cold. After a local dispute the parcel left the Sancerre appellation, so it is labeled by lot.",
-			"words": [
-				"labelled"
 			]
 		},
 		{

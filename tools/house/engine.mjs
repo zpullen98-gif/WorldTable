@@ -298,7 +298,13 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    glass. No record joins or leaves, so the counts stand as the 05:17 edition had them. Stamped at the
    minute of its build, never ahead of the clock and later than every tombstone (the latest is
    2026-12-01T02:25:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-01T17:49:00.000Z';
+/* The 22:24 edition of 4 December 2026 is the bottles edition: the staged chunks bottles-a and bottles-b
+   merged into overrides.json. Forty served bottles, ranked by the served dishes whose pairing names
+   them (tools/house/rank-bottles.mjs), are said to the tableside standard (PLAN section 3), each bridged
+   to one served everyday dish. No record joins or leaves, so the counts stand as the 17:49 edition had
+   them. Stamped at the minute of its build, never ahead of the clock and later than every tombstone
+   (the latest is 2026-12-01T02:25:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-04T22:24:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a

@@ -1,7 +1,8 @@
 /* The spoken line lint of the tableside standard (December 2026): tools/house/engine.mjs
  * spokenLineProblems, a report over every served wine's timed lines (s10, s20, s45), never a gate.
  * Each code is proved on a wine of its own, said wrongly and then said to the standard; then the
- * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none. */
+ * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none,
+ * nor do the 40 bottles (bottles-a and bottles-b). */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -142,6 +143,56 @@ describe('the spoken line lint', () => {
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
 		const wines = h.wines.filter((w) => POURS.includes(w.name));
 		expect(wines.map((w) => w.name).sort()).toEqual([...POURS].sort());
+		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
+		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+
+	it('finds none of the nine in the 40 bottles written to the tableside standard (bottles-a and bottles-b, December 2026)', () => {
+		const BOTTLES = [
+			'Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)',
+			'Domaine Huet ‘Le Mont’ Vouvray Demi-Sec 2023 (375 ml)',
+			'J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Kabinett 2020',
+			'Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006',
+			'Château Suduiraut Sauternes 2016 (375 ml)',
+			'Pol Roger ‘Blanc de Blancs’ Brut 2015',
+			'Egon Müller ‘Scharzhofberger’ Riesling Kabinett 2020',
+			'Louis Jadot Beaujolais-Villages 2021 (375 ml)',
+			'Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024',
+			'Stein ‘Weihwasser’ Riesling Feinherb 2023',
+			'Feist Late Bottled Vintage Port 2006',
+			'Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)',
+			'Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020',
+			'Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010',
+			'Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018',
+			'Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)',
+			'Niepoort Colheita Port 1997 (375 ml)',
+			'Domaine Tempier Bandol Rosé 2024',
+			'Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009',
+			'Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023',
+			'Broadbent ‘Single Cask’ Malvasia Madeira 500 ml 2009',
+			'Pascal Cotat ‘Lot 2024’ Chavignol Rosé',
+			'Trimbach Gewurztraminer Vendanges Tardives 2007',
+			'Bründlmayer ‘Terrassen’ Grüner Veltliner 2023 (375 ml)',
+			'Domaine Raspail-Ay Gigondas 2021 (375 ml)',
+			'Domaine Coudert ‘Clos de la Roilette’ Fleurie 2023',
+			'Ridge Vineyards ‘Lytton Springs’ Dry Creek Valley 2021 (375 ml)',
+			'Domaine de l’Écu ‘Orthogneiss’ Muscadet Sèvre-et-Maine 2022',
+			'Sandeman Late Bottled Vintage Port 1999',
+			'La Chapelle de Meyney Saint-Estèphe 2018',
+			'Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)',
+			'Domaine du Roc des Boutires ‘En Bertilionne’ Pouilly-Fuissé 2020',
+			'Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2024',
+			'Louis Jadot Meursault 2022 (375 ml)',
+			'Dow’s Vintage Port 2000 (375 ml)',
+			'Dönnhoff ‘Oberhäuser Brücke’ Riesling Auslese Goldkapsel 2023 (375 ml)',
+			'Château Troplong Mondot Saint-Émilion 2020 (375 ml)',
+			'Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV',
+			'Bitouzet-Prieur ‘Les Corbins’ Meursault 2020',
+			'Domaine de Trévallon Blanc Alpilles 2016'
+		];
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
+		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));
+		expect(wines.map((w) => w.name).sort()).toEqual([...BOTTLES].sort());
 		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
 		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
 	});
