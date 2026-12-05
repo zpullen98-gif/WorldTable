@@ -3,7 +3,8 @@
  * Each code is proved on a wine of its own, said wrongly and then said to the standard; then the
  * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none,
  * nor do the 40 bottles (bottles-a and bottles-b), nor the 40 of the second batch (bottles-2),
- * nor the 40 of the third (bottles-3), nor the 40 of the fourth (bottles-4). */
+ * nor the 40 of the third (bottles-3), nor the 40 of the fourth (bottles-4), nor the 40 of the fifth
+ * (bottles-5). */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -340,6 +341,56 @@ describe('the spoken line lint', () => {
 			'Inglenook ‘Rubicon’ Rutherford 2010',
 			'Silver Oak Napa Valley Cabernet Sauvignon 2020',
 			'F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007'
+		];
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
+		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));
+		expect(wines.map((w) => w.name).sort()).toEqual([...BOTTLES].sort());
+		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
+		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+
+	it('finds none of the nine in the fifth 40 bottles written to the tableside standard (bottles-5, December 2026)', () => {
+		const BOTTLES = [
+			'Joseph Phelps ‘Insignia’ Napa Valley 2013',
+			'Caymus ‘Special Selection’ Napa Valley Cabernet Sauvignon 2018',
+			'Domaine Roulot Meursault 2022',
+			'Jacques Selosse ‘Initial’ Blanc de Blancs Brut NV',
+			'Krug ‘Grande Cuvée 170th Edition’ Brut NV',
+			'Domaine Coche-Dury Bourgogne Blanc 2022',
+			'Louis Roederer ‘Cristal’ Brut 2015',
+			'Opus One Napa Valley 2010',
+			'Vega Sicilia ‘Único’ Ribera del Duero 2009',
+			'E. Guigal ‘La Mouline’ Côte-Rôtie 2012',
+			'Domaine de la Romanée-Conti Echézeaux Grand Cru 2015',
+			'Château Lafite-Rothschild Pauillac 1er Cru Classé 2004',
+			'Domaine Armand Rousseau ‘Clos Saint Jacques’ Gevrey-Chambertin Premier Cru 2019',
+			'Domaine de la Romanée-Conti La Tâche Grand Cru 2012',
+			'Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014',
+			'Elena Walch Pinot Grigio Alto Adige 2025',
+			'Jansz ‘Premier Cuvée’ Brut Tasmania 2022',
+			'Chapel Down Rosé Brut Kent NV',
+			'Domaine Daulny Sancerre 2024',
+			'Piedrasassi ‘Bien Nacido Vineyard’ Santa Maria Valley Syrah 2021',
+			'Trimbach Riesling Réserve 2020',
+			'Domaine Huet Pétillant Vouvray 2019',
+			'Fattoria di Fèlsina Chianti Classico 2022',
+			'Chappellet ‘Mountain Cuvée’ Napa Valley 2024',
+			'Duckhorn Napa Valley Cabernet Sauvignon 2022',
+			'Ferrari Rosé Brut NV',
+			'Domaine Maurice Charleux ‘La Fussière’ Maranges 2022',
+			'JM Sélèque ‘Solessence’ Extra Brut NV',
+			'Cakebread Cellars Chardonnay Napa Valley 2023',
+			'Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 (375 ml)',
+			'CVNE ‘Imperial’ Rioja Reserva 2018',
+			'Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)',
+			'Louis Roederer ‘Collection 244’ Brut NV',
+			'Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)',
+			'Penfolds ‘Bin 389’ Cabernet Shiraz 2019',
+			'Fattoria di Fèlsina ‘Rancia’ Chianti Classico Riserva 2019',
+			'Frog’s Leap ‘Estate’ Rutherford Cabernet Sauvignon 2021',
+			'Peay Vineyards ‘Scallop Shelf’ Sonoma Coast Pinot Noir 2023',
+			'Lucien Crochet Sancerre Rosé 2024 (1.5 L magnum)',
+			'Château Bellegrave Pomerol 2019'
 		];
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
 		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));

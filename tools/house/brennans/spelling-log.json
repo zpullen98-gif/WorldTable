@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1036,
+	"count": 1024,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -765,15 +765,6 @@
 			]
 		},
 		{
-			"path": "model.wines[22].lines.s45",
-			"before": "The Paul Bara Grand Cru Reserve Rosé is grower Champagne from Bouzy, Grand Cru Pinot Noir country on the Montagne de Reims, made by a family only from its own vines: mostly Pinot Noir with Chardonnay, its colour from a little of Bouzy's own still red wine. It's dry, with red berry fruit, fine bubbles and more body than a white Champagne, enough for raw beef, duck, savoury pies and cheese. We pour the half bottle, two or three glasses, at 43 to 46°F in a tulip, in two stages so the mousse doesn't overflow. The family first sold Champagne under the Paul Bara name in the 1950s.",
-			"after": "The Paul Bara Grand Cru Reserve Rosé is grower Champagne from Bouzy, Grand Cru Pinot Noir country on the Montagne de Reims, made by a family only from its own vines: mostly Pinot Noir with Chardonnay, its color from a little of Bouzy's own still red wine. It's dry, with red berry fruit, fine bubbles and more body than a white Champagne, enough for raw beef, duck, savory pies and cheese. We pour the half bottle, two or three glasses, at 43 to 46°F in a tulip, in two stages so the mousse doesn't overflow. The family first sold Champagne under the Paul Bara name in the 1950s.",
-			"words": [
-				"colour",
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[24].lines.s10",
 			"before": "A magnum of Billecart-Salmon Sous Bois, labelled for our 80th anniversary: round, toasty Champagne from oak-fermented wines, for the table.",
 			"after": "A magnum of Billecart-Salmon Sous Bois, labeled for our 80th anniversary: round, toasty Champagne from oak-fermented wines, for the table.",
@@ -905,30 +896,6 @@
 			]
 		},
 		{
-			"path": "model.wines[83].lines.s10",
-			"before": "A half-bottle of Ridge Estate Cabernet Sauvignon from the Santa Cruz Mountains: savoury, for two with the Roasted Chateaubriand.",
-			"after": "A half-bottle of Ridge Estate Cabernet Sauvignon from the Santa Cruz Mountains: savory, for two with the Roasted Chateaubriand.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[83].lines.s20",
-			"before": "This is Ridge’s Estate Cabernet Sauvignon from its mountain vineyards in the Santa Cruz Mountains: blackcurrant, cedar and graphite, firm and savoury, and the beef and sauce Espagnole of the Roasted Chateaubriand round out its tannin.",
-			"after": "This is Ridge’s Estate Cabernet Sauvignon from its mountain vineyards in the Santa Cruz Mountains: blackcurrant, cedar and graphite, firm and savory, and the beef and sauce Espagnole of the Roasted Chateaubriand round out its tannin.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[83].lines.s45",
-			"before": "Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 comes from the vineyards around Monte Bello, high on a ridge south of San Francisco, where Ridge was founded in 1962. It is aged in American oak, and Ridge prints every ingredient on the back label. It is structured rather than plush: blackcurrant, cedar, graphite and a savoury herb note, with firm tannin and fresh acidity. Protein and fat soften tannin, so it is a half bottle for the Roasted Chateaubriand and its sauce Espagnole. We pour it at 60 to 64°F in a large Bordeaux glass, decanted if the guest likes, or simply swirled.",
-			"after": "Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 comes from the vineyards around Monte Bello, high on a ridge south of San Francisco, where Ridge was founded in 1962. It is aged in American oak, and Ridge prints every ingredient on the back label. It is structured rather than plush: blackcurrant, cedar, graphite and a savory herb note, with firm tannin and fresh acidity. Protein and fat soften tannin, so it is a half bottle for the Roasted Chateaubriand and its sauce Espagnole. We pour it at 60 to 64°F in a large Bordeaux glass, decanted if the guest likes, or simply swirled.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[83].lines.sale",
 			"before": "Ridge’s Estate is mountain Cabernet from the Santa Cruz Mountains: blackcurrant, cedar and graphite, firm and savoury rather than plush. It is a half bottle for the Roasted Chateaubriand, the beef rounding out its tannin for two glasses each.",
 			"after": "Ridge’s Estate is mountain Cabernet from the Santa Cruz Mountains: blackcurrant, cedar and graphite, firm and savory rather than plush. It is a half bottle for the Roasted Chateaubriand, the beef rounding out its tannin for two glasses each.",
@@ -985,14 +952,6 @@
 			]
 		},
 		{
-			"path": "model.wines[123].lines.s45",
-			"before": "Domaine Coche-Dury Bourgogne Blanc 2022 is Chardonnay under Burgundy’s regional name, from a Meursault estate that makes it with the same care as its Grand Cru. Long ageing on the lees in barrel, with regular stirring, gives the house its flinty, reductive style: hazelnut, lemon and a struck-match note, taut and long. It wants simple, pure seafood, crab or oysters, so nothing hides it. We pour it at 50 to 54°F in a white Burgundy bowl, never decanted; it opens in the glass. Léon Coche began buying vines in Meursault, Auxey-Duresses and Monthélie in 1923, and the estate first traded under his wife’s family name.",
-			"after": "Domaine Coche-Dury Bourgogne Blanc 2022 is Chardonnay under Burgundy’s regional name, from a Meursault estate that makes it with the same care as its Grand Cru. Long aging on the lees in barrel, with regular stirring, gives the house its flinty, reductive style: hazelnut, lemon and a struck-match note, taut and long. It wants simple, pure seafood, crab or oysters, so nothing hides it. We pour it at 50 to 54°F in a white Burgundy bowl, never decanted; it opens in the glass. Léon Coche began buying vines in Meursault, Auxey-Duresses and Monthélie in 1923, and the estate first traded under his wife’s family name.",
-			"words": [
-				"ageing"
-			]
-		},
-		{
 			"path": "model.wines[142].lines.sale",
 			"before": "Tempier is the reference estate of Bandol, and its rosé is Mourvèdre-led, dry and savoury, with wild strawberry, blood orange and garrigue herbs. It is the classic bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse, poured by the bottle.",
 			"after": "Tempier is the reference estate of Bandol, and its rosé is Mourvèdre-led, dry and savory, with wild strawberry, blood orange and garrigue herbs. It is the classic bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse, poured by the bottle.",
@@ -1022,14 +981,6 @@
 			"after": "Les Pruliers is firm, earthy Nuits-Saint-Georges with ten years on it, dark cherry, plum and spice softening into a long, savory finish. It is our classic bottle for the Roasted Rohan Duck Breast, opened ahead by the bottle.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[173].lines.s10",
-			"before": "La Tâche from the Domaine de la Romanée-Conti, Vosne-Romanée Grand Cru 2012: spicy Pinot Noir, the centre of a celebration.",
-			"after": "La Tâche from the Domaine de la Romanée-Conti, Vosne-Romanée Grand Cru 2012: spicy Pinot Noir, the center of a celebration.",
-			"words": [
-				"centre"
 			]
 		},
 		{
@@ -1065,33 +1016,9 @@
 			]
 		},
 		{
-			"path": "model.wines[208].lines.s20",
-			"before": "CVNE Imperial is a Rioja Reserva from Haro, mostly Tempranillo, aged in oak and then in bottle so it arrives ready: red and black cherry, plum, sweet spice and leather, polished and savoury. Lovely with lamb and both hanger steaks.",
-			"after": "CVNE Imperial is a Rioja Reserva from Haro, mostly Tempranillo, aged in oak and then in bottle so it arrives ready: red and black cherry, plum, sweet spice and leather, polished and savory. Lovely with lamb and both hanger steaks.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[210].lines.s45",
-			"before": "Fattoria di Fèlsina Rancia Chianti Classico Riserva 2019 is all Sangiovese from the Rancia vineyard at Castelnuovo Berardenga, the warm southern corner of Chianti Classico. Bottled on its own as a Riserva, it is aged in oak barrels and then in bottle, longer than the estate’s Chianti Classico, so it is deeper and firmer: dark cherry, plum, dried herbs, leather and spice, with fine tannin and long, savoury acidity. It wants richer meat and earthy plates: roast beef, lamb and wild mushrooms. We decant it thirty to forty-five minutes ahead and pour it at 60 to 64°F in a large Bordeaux glass. The vineyard was once a monastic site.",
-			"after": "Fattoria di Fèlsina Rancia Chianti Classico Riserva 2019 is all Sangiovese from the Rancia vineyard at Castelnuovo Berardenga, the warm southern corner of Chianti Classico. Bottled on its own as a Riserva, it is aged in oak barrels and then in bottle, longer than the estate’s Chianti Classico, so it is deeper and firmer: dark cherry, plum, dried herbs, leather and spice, with fine tannin and long, savory acidity. It wants richer meat and earthy plates: roast beef, lamb and wild mushrooms. We decant it thirty to forty-five minutes ahead and pour it at 60 to 64°F in a large Bordeaux glass. The vineyard was once a monastic site.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[212].lines.s45",
 			"before": "Il Poggione Brunello di Montalcino 2018 is Sangiovese alone, grown around Sant’Angelo in Colle, a hamlet in the warm southern sector of Montalcino, south of Siena. It is aged in large oak casks and released only after five years, as Brunello must be. At eight years: dark cherry, plum, dried herbs, leather and a little balsamic warmth, with firm tannin and bright acidity. It wants beef and rich, savoury sauces, roast lamb and aged cheese. We decant it forty-five minutes to an hour ahead and pour it at 60 to 64°F in a large Bordeaux glass. The estate has been in one family since the late 1800s.",
 			"after": "Il Poggione Brunello di Montalcino 2018 is Sangiovese alone, grown around Sant’Angelo in Colle, a hamlet in the warm southern sector of Montalcino, south of Siena. It is aged in large oak casks and released only after five years, as Brunello must be. At eight years: dark cherry, plum, dried herbs, leather and a little balsamic warmth, with firm tannin and bright acidity. It wants beef and rich, savory sauces, roast lamb and aged cheese. We decant it forty-five minutes to an hour ahead and pour it at 60 to 64°F in a large Bordeaux glass. The estate has been in one family since the late 1800s.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[224].lines.s45",
-			"before": "Frog’s Leap Estate Rutherford Cabernet Sauvignon 2021 comes from the winery’s own vineyards in Rutherford, on the Napa Valley floor, farmed organically and without irrigation, so the roots go deep for water, and the wine stays lower in alcohol than many Napa reds. It is restrained for Napa: cherry, red and black currant, dried herbs and dusty earth, with fresh acidity and fine, firm tannin. It suits steak and roast beef with savoury sides, lamb and mushrooms. We pour it at 60 to 64°F in a Bordeaux glass, decanted thirty minutes ahead. Rutherford dust, André Tchelistcheff’s phrase, is the old shorthand for the dusty tannin found there.",
-			"after": "Frog’s Leap Estate Rutherford Cabernet Sauvignon 2021 comes from the winery’s own vineyards in Rutherford, on the Napa Valley floor, farmed organically and without irrigation, so the roots go deep for water, and the wine stays lower in alcohol than many Napa reds. It is restrained for Napa: cherry, red and black currant, dried herbs and dusty earth, with fresh acidity and fine, firm tannin. It suits steak and roast beef with savory sides, lamb and mushrooms. We pour it at 60 to 64°F in a Bordeaux glass, decanted thirty minutes ahead. Rutherford dust, André Tchelistcheff’s phrase, is the old shorthand for the dusty tannin found there.",
 			"words": [
 				"savoury"
 			]
@@ -1156,30 +1083,6 @@
 			"path": "model.wines[236].lines.sale",
 			"before": "Second Flight is the second wine of the Oakville cult estate: cassis, plum, black olive and spice, plush yet savoury. For a great steak at a grand celebration, it comes by the bottle, decanted thirty to forty-five minutes ahead.",
 			"after": "Second Flight is the second wine of the Oakville cult estate: cassis, plum, black olive and spice, plush yet savory. For a great steak at a grand celebration, it comes by the bottle, decanted thirty to forty-five minutes ahead.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[239].lines.s10",
-			"before": "Piedrasassi Bien Nacido Syrah from the Santa Maria Valley: savoury and peppery, lovely with lamb.",
-			"after": "Piedrasassi Bien Nacido Syrah from the Santa Maria Valley: savory and peppery, lovely with lamb.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[239].lines.s20",
-			"before": "Piedrasassi’s Bien Nacido is Syrah from the cool Santa Maria Valley, made the Northern Rhône way: black cherry, black pepper, smoked meat and olive, savoury and fresh, for lamb, the hanger steaks or the Roost Burger.",
-			"after": "Piedrasassi’s Bien Nacido is Syrah from the cool Santa Maria Valley, made the Northern Rhône way: black cherry, black pepper, smoked meat and olive, savory and fresh, for lamb, the hanger steaks or the Roost Burger.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[239].lines.s45",
-			"before": "Piedrasassi Bien Nacido Vineyard Santa Maria Valley Syrah 2021 is Syrah from old vines in the Bien Nacido Vineyard, a grower’s vineyard in the cool Santa Maria Valley of Santa Barbara County. Made in Lompoc since 2003 in a Northern Rhône style, it is savoury rather than jammy: black cherry, black pepper, smoked meat, olive and herbs, with fine tannin and lively acidity. Pepper and smoke come alive with lamb and grilled red meat, and with any Northern Rhône lover. We pour it at 60 to 63°F in a large Burgundy or Syrah glass, decanted twenty minutes ahead. Its Syrah comes from the X block, planted in 1973.",
-			"after": "Piedrasassi Bien Nacido Vineyard Santa Maria Valley Syrah 2021 is Syrah from old vines in the Bien Nacido Vineyard, a grower’s vineyard in the cool Santa Maria Valley of Santa Barbara County. Made in Lompoc since 2003 in a Northern Rhône style, it is savory rather than jammy: black cherry, black pepper, smoked meat, olive and herbs, with fine tannin and lively acidity. Pepper and smoke come alive with lamb and grilled red meat, and with any Northern Rhône lover. We pour it at 60 to 63°F in a large Burgundy or Syrah glass, decanted twenty minutes ahead. Its Syrah comes from the X block, planted in 1973.",
 			"words": [
 				"savoury"
 			]

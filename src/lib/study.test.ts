@@ -142,9 +142,18 @@ describe('the rows on the Brennan’s pack', () => {
 		);
 	});
 	it('takes a wine’s paraphrase of its own name off, and keeps a line that does not open on it', () => {
-		expect(shortLine(byName(PACK, 'Chapel Down Rosé Brut Kent NV'))).toBe('English sparkling rosé, dry and light, lovely with the Cheese Board.');
-		expect(shortLine(byName(PACK, 'Jansz ‘Premier Cuvée’ Brut Tasmania 2022'))).toBe('Crisp and clean, a bottle of bubbles for the Creole Spiced Mixed Nuts.');
-		/* The pours edition of 1 December opens a glass pour on the guest's dish, never on the name: kept whole. */
+		/* The pours edition of 1 December opens a glass pour on the guest's dish, never on the name: kept whole.
+		   The fifth bottles edition of 5 December does the same for the two bottles that pinned the paraphrase,
+		   so the rule that takes a paraphrase off is proved on a line built to open on one. */
+		for (const n of ['Chapel Down Rosé Brut Kent NV', 'Jansz ‘Premier Cuvée’ Brut Tasmania 2022']) {
+			const w = byName(PACK, n);
+			expect(shortLine(w)).toBe((w.lines!.value as { s10: string }).s10);
+		}
+		const para = byName(PACK, 'Chapel Down Rosé Brut Kent NV');
+		const v = para.lines!.value as { s10: string };
+		expect(shortLine({ ...para, lines: { ...para.lines!, value: { ...v, s10: 'The Chapel Down Rosé: English sparkling rosé, dry and light.' } } } as HouseItem)).toBe(
+			'English sparkling rosé, dry and light.'
+		);
 		const berres = byName(PACK, 'C.H. Berres ‘Old Vines’ Riesling 2022');
 		expect(shortLine(berres)).toBe((berres.lines!.value as { s10: string }).s10);
 		const lafitte = byName(PACK, 'Charles Lafitte Brut Champagne NV');
