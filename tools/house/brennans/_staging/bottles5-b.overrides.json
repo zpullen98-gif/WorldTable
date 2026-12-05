@@ -238,5 +238,125 @@
 		"value": "You have the Roasted Chateaubriand, beef tenderloin with frascarelli and sauce Espagnole, served for two. Beef wants a Cabernet with structure, so I would pour the Ridge Estate. It comes from Ridge's own vineyards around Monte Bello, high on a ridge in the Santa Cruz Mountains south of San Francisco. It is a mountain Cabernet, savory and fresh rather than ripe and heavy. It is structured rather than plush, with blackcurrant, cedar and graphite, firm tannin and fresh acidity. That frame suits the tender beef and its sauce Espagnole.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:CVNE ‘Imperial’ Rioja Reserva 2018",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your lamb shank, the CVNE Imperial: classic Rioja, polished and savory, with cherry, plum and leather.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:CVNE ‘Imperial’ Rioja Reserva 2018",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Lamb Shank en Croûte, I would pour the CVNE Imperial Reserva, a classic Rioja from Haro. It is polished and savory, with cherry, plum and leather. Its fresh acidity and polished tannin suit the lamb jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:CVNE ‘Imperial’ Rioja Reserva 2018",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Lamb Shank en Croûte, a lamb shank daube under puff pastry with a spiced lamb jus. Lamb calls for a polished, savory red, so I would pour the CVNE Imperial Reserva from the 2018 harvest. It is Tempranillo with a little Graciano and Mazuelo from Haro in Rioja Alta, aged in oak and in bottle before release. It is medium to full in body, with red and black cherry, plum and leather, polished tannin and fresh acidity. The acidity keeps the pastry and the lamb from feeling heavy, and the tannin suits the spiced jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your duck waffle, the Bara: a dry grower rosé Champagne with red berry fruit and fine bubbles.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Duck Confit Waffle, I would pour the Bara, a grower rosé Champagne from the Grand Cru village of Bouzy. It is dry, with red berry fruit, fine bubbles and a little more body than a white Champagne. That body suits the Rohan duck.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Duck Confit Waffle, with Rohan duck leg, a cornbread and chive waffle, mustard maple syrup and a sunny-side-up egg. Duck wants a Champagne with some body, so I would open the Paul Bara rosé. It is grower Champagne from Grand Cru vineyards in the Montagne de Reims, mostly Pinot Noir from Bouzy with Chardonnay. It is dry, with red berry fruit and fine bubbles, and a little more body than a white Champagne. That body stands up to the duck, and the red fruit meets the maple syrup.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Louis Roederer ‘Collection 244’ Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Caesar, the Roederer Collection: a fresh, fine Brut with citrus and white peach.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Louis Roederer ‘Collection 244’ Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Creole Caesar, I would pour the Roederer Collection, a Brut Champagne from Reims. It is fresh and fine, with citrus, white peach and a crisp finish. Its acidity freshens the smoked oyster dressing.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Louis Roederer ‘Collection 244’ Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole Caesar, with Gem lettuce, smoked oyster dressing, Grana Padano and Leidenheimer crisps. Smoked oyster and crunch want a fresh Champagne, so I would open the Roederer Collection 244. Roederer is a family Champagne house in Reims, the house of Cristal. This is its multi-vintage Brut, built on the 2019 harvest with wines from its perpetual reserve. It is fresh and fine, with citrus, white peach and a light pastry note, crisp and long. The acidity cuts through the oyster dressing and the cheese, and the bubbles suit the crisps.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your crab claws, the Fourny rosé: a dry, bright Champagne with red currant and strawberry.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Louisiana Crab Claws, I would pour the Fourny rosé, a grower Champagne from Vertus. It is dry, light and bright, with red currant, strawberry and a chalky freshness. That freshness lifts the brown butter.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Louisiana Crab Claws, warm in brown butter vinaigrette with fines herbes. Delicate crab and warm butter want something light and bright, so I would open the Fourny rosé. It is a premier cru grower Champagne from Vertus, a village at the southern end of the Côte des Blancs. It is dry, light and bright, with red currant, strawberry and a chalky freshness, and fine bubbles. The freshness lifts the brown butter, and the red fruit is a gentle match for the crab.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Penfolds ‘Bin 389’ Cabernet Shiraz 2019",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your hanger steak, the Bin 389: a rich Australian Cabernet Shiraz with blackcurrant, plum and mocha.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Penfolds ‘Bin 389’ Cabernet Shiraz 2019",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Creole-Spiced Hanger Steak, I would pour the Bin 389, a Cabernet and Shiraz blend from South Australia. It is rich and firm, with blackcurrant, plum and mocha. That full body and solid tannin suit the steak and its smoked potato pavé.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Penfolds ‘Bin 389’ Cabernet Shiraz 2019",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole-Spiced Hanger Steak, with a smoked potato pavé, a sunny-side-up egg and béarnaise. Big beef and smoke call for a rich red, so I would pour the Bin 389. Penfolds is South Australia's most famous wine house, and Bin 389 is its Cabernet Shiraz. It is aged in American oak, including barrels that earlier held Grange. It is full in body and firm, with blackcurrant, plum and mocha, and solid tannin. That tannin stands up to the steak, and the rich fruit meets the smoke of the pavé.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
