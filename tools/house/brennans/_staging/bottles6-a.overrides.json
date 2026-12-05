@@ -358,5 +358,125 @@
 		"value": "You have the Poussin à la Moutarde, a sweet tea-brined and fried Cornish hen in a mustard cream sauce. Fried hen and a cream sauce want a round Champagne, so I would open the Billecart-Salmon magnum. It is the Sous Bois, labeled for Brennan’s 80th anniversary. Every base wine is fermented in oak barrels and rests for years on its lees. The blend is usually about equal parts Chardonnay, Pinot Noir and Meunier. The result is dry and round, with toasty, nutty depth. That roundness suits the fried hen, and the dry finish cuts the mustard cream.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Heitz: Oakville Cabernet with its famous mint, blackcurrant and cedar.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Heitz, a Cabernet from Martha’s Vineyard in Oakville. It is fresh and long, with blackcurrant, cedar and its famous mint, and the tannin has softened. That softness suits the tender beef and the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. That is a classic plate, so I would pour a Napa classic, the Heitz. It is Cabernet Sauvignon from Martha’s Vineyard in Oakville, bottled on its own since the 1960s. The vineyard is named for Martha May, whose vineyard it was with her husband Tom. The wine is famous for its mint, with blackcurrant and cedar. The tannin has softened, and it is fresh and long. That softness suits the tenderloin, and the freshness lifts the sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Penfolds ‘Grange’ Shiraz 2004",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your hanger steak, the Grange: dense, powerful Shiraz with blackberry, mocha and licorice.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Penfolds ‘Grange’ Shiraz 2004",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your hanger steak, I would pour the Grange, a Shiraz from old vineyards across South Australia. Aged in new American oak, it is dense and powerful, with blackberry, mocha and licorice. That power stands up to the Creole spice and the chili crisp.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Penfolds ‘Grange’ Shiraz 2004",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole Hanger Steak, with Creole spice, Madeira-glazed broccolini and chili crisp. Big beef and strong spice want a big red, so I would pour the Grange. It is Shiraz with a little Cabernet Sauvignon, blended from old vineyards across South Australia. Max Schubert, the chief winemaker at Penfolds, created it in the 1950s after a visit to Bordeaux. The wine is aged in new American oak. It is dense and powerful, with blackberry, mocha and licorice, and the ripe tannin has softened into a long finish. That power stands up to the steak, and the soft tannin meets the chili crisp.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Haut-Brion: a silky, smoky first growth from the Graves with cassis and plum.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Haut-Brion, the first growth of the Graves, from Pessac at the edge of Bordeaux. It is silky and resolved, with cassis, plum and smoke. That silk suits the tender beef, and the long finish carries the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. For a plate like that, I would make the Haut-Brion the heart of the dinner. It is the only first growth of the 1855 classification outside the Médoc, at Pessac on the edge of the city of Bordeaux. The wine is Merlot and the Cabernets, from the Pessac-Léognan appellation of the Graves. It is silky and resolved, with cassis, plum and smoke, and a long finish. That silk suits the tenderloin, and the long finish carries the sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your lamb shank, the Tignanello: Sangiovese with Cabernet, dried cherry, plum and cedar.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your lamb shank, I would pour the Tignanello, a Sangiovese with Cabernet from the Chianti Classico hills. It has dried cherry, plum and cedar, with polished tannin and lively acidity. That acidity suits the rich lamb and its spiced jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Lamb Shank en Croûte, braised lamb in puff pastry with a spiced jus. A long, slow dish like that wants a red with acidity, so I would pour the Tignanello. It comes from the vineyard of that name on the Antinori estate in the Chianti Classico hills. The family has made wine in Florence for centuries, and this wine helped begin the Super Tuscans. It is Sangiovese with Cabernet Sauvignon and Cabernet Franc, aged in small oak barrels. You find dried cherry, plum and cedar, with polished tannin. That tannin holds the lamb, and the lively acidity lifts the spiced jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ornellaia ‘Masseto’ Toscana 2011",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Masseto: velvet Merlot from Bolgheri with plum, chocolate and truffle.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ornellaia ‘Masseto’ Toscana 2011",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Masseto, pure Merlot from one hill of blue clay at Bolgheri. It is opulent, with plum, chocolate and truffle, and velvet tannin. That richness meets the beef, and the truffle suits the brown sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ornellaia ‘Masseto’ Toscana 2011",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. Rich beef calls for a rich red, so I would pour the Masseto. It is pure Merlot from a single hill of blue clay at Bolgheri, on the Tuscan coast. The wine began at Tenuta dell’Ornellaia and is now an estate of its own. It is aged in new French oak. It is opulent, with plum, chocolate and truffle, velvet tannin and a fresh, long finish. That richness meets the tenderloin, and the fresh finish clears the sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
