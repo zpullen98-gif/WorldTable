@@ -118,5 +118,125 @@
 		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. Tender beef wants a plush Napa red, so I would pour the Second Flight, from the 2012 harvest in Napa Valley. It is the second wine of the Screaming Eagle estate in Oakville, made in tiny amounts. It is a rare wine from a cult estate. It is Cabernet Sauvignon, Merlot and Cabernet Franc, plush yet savory, with cassis, plum and black olive, and fine tannin. That plushness suits the tenderloin, and the savory edge meets the sauce Espagnole.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Latour Pauillac 1er Cru Classé 2005",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Latour: powerful first growth Pauillac, with blackcurrant, cedar and walnut.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Latour Pauillac 1er Cru Classé 2005",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Latour, a first growth from Pauillac, led by Cabernet Sauvignon. It is powerful and deep, with blackcurrant, cedar and walnut, and firm tannin. That firm tannin suits the rich tenderloin and the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Latour Pauillac 1er Cru Classé 2005",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. The richest beef calls for a powerful Pauillac, so I would pour the Latour, a first growth of 1855 from the 2005 harvest. The grapes grow in vineyards by the Gironde, and Cabernet Sauvignon leads, with Merlot. It is built to last for decades and is still young for its kind. It is powerful and deep, with blackcurrant, cedar and walnut, and firm tannin. That firm tannin suits the tenderloin, and its depth meets the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your bread pudding, the Founder’s Solera Madeira: sweet and velvety, with dried fruit, spice and honey.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your bread pudding, I would pour the Founder’s Solera, a sweet Madeira from a solera with an 1894 base year. It is velvety, with dried fruit, spice and honey, and an intense finish. That sweetness holds up to the whiskey caramel and the pralines.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the New Orleans Bread Pudding, with whiskey caramel, buttermilk ice cream and pralines. A dessert wine should be at least as sweet as the dessert, so I would pour the Founder’s Solera. It is a sweet Madeira from the Henriques & Henriques solera. The year 1894 is the base year of its original wine, not the age of every part. It is a historic wine for a special occasion, deep amber and velvety, with dried fruit, spice and honey. That sweetness answers the caramel, and the spice sits well with the pecans in the pralines.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Trotanoy Pomerol 1946",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Trotanoy from 1946, the year Brennan’s opened: soft Pomerol Merlot, and I look for dried plum and truffle.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Trotanoy Pomerol 1946",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would open the Trotanoy, Merlot with Cabernet Franc from Pomerol, harvested in 1946, the year Brennan’s opened. It is soft and fragile, and I look for dried plum, truffle and earth. A gentle wine wants a gentle plate, and tenderloin is tender beef.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Trotanoy Pomerol 1946",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. A wine this old is soft and fragile, so I would open the Trotanoy. Pomerol is the softer, Merlot led side of Bordeaux. This is Merlot with Cabernet Franc from one of the Moueix family’s estates, harvested in 1946, the year Brennan’s opened. I look for a garnet color edged with brick, then dried plum, truffle and earth. That is a gentle plate, and tender beef lets a fragile wine be heard, because the tenderloin will not overpower it.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Pétrus Pomerol 1980",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Pétrus: soft, velvety Pomerol Merlot, with dried plum, truffle and leather.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Pétrus Pomerol 1980",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would open the Pétrus, a Merlot from a small plateau of clay in Pomerol. It is soft and velvety, with dried plum, truffle and leather, and at this age every bottle is its own. Tenderloin is a quiet, fine course for it.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Pétrus Pomerol 1980",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. A quiet, fine course suits a wine like this, so I would open the Pétrus from 1980. It is Merlot from a small plateau of clay in Pomerol, made in tiny quantities. It is all Merlot, and a bottle like this deserves a plain plate with nothing fussy. It is soft and velvety, with dried plum, truffle and leather, and at this age every bottle is its own. That softness suits the tender beef, because the tenderloin will not overpower it.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Gloria Saint-Julien 2017",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Gloria: supple Saint-Julien, with cassis, plum and cedar.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Gloria Saint-Julien 2017",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Gloria, a Saint-Julien led by Cabernet Sauvignon, from classed growth vines. It is medium bodied and fresh, with cassis, plum and cedar, and its tannin has softened. That freshness suits the rich sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Gloria Saint-Julien 2017",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, a classic brown sauce, enough for two. Beef with a rich sauce suits a Saint-Julien, so I would pour the Gloria. Saint-Julien sits in the Médoc, and this is a Cabernet led claret. It is 61 percent Cabernet Sauvignon with Merlot, Petit Verdot and Cabernet Franc, from classed growth vines and aged in French oak. It is medium bodied and fresh, with cassis, plum and cedar, and the tannin has softened. That freshness cuts the rich sauce Espagnole, and the softness suits the tenderloin.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
