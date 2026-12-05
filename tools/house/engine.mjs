@@ -339,7 +339,10 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    standard (PLAN section 3), each bridged to one served everyday dish. No record joins or leaves, so the
    counts stand. Stamped at the minute of its build, never ahead of the clock and later than every
    tombstone (the latest is 2026-12-01T02:25:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-05T14:56:00.000Z';
+/* The 15:58 recut of 5 December 2026 mends the Huet Pétillant lines to say its plain answer (dry or very
+   nearly so) and tidies eleven other bottles' s10, s20 and s45 after the recheck; no record joins or leaves.
+   Stamped at the minute of the build. */
+export const EDITION_BUILT_AT = '2026-12-05T15:58:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
