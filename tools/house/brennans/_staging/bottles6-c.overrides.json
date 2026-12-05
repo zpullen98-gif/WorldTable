@@ -238,5 +238,125 @@
 		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, a classic brown sauce, enough for two. Beef with a rich sauce suits a Saint-Julien, so I would pour the Gloria. Saint-Julien sits in the Médoc, and this is a Cabernet led claret. It is 61 percent Cabernet Sauvignon with Merlot, Petit Verdot and Cabernet Franc, from classed growth vines and aged in French oak. It is medium bodied and fresh, with cassis, plum and cedar, and the tannin has softened. That freshness cuts the rich sauce Espagnole, and the softness suits the tenderloin.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Cos d’Estournel Saint-Estèphe 2015 (1.5 L magnum)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your hanger steak, the Cos d’Estournel magnum: powerful, polished Saint-Estèphe, with blackcurrant, cedar and cocoa.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Cos d’Estournel Saint-Estèphe 2015 (1.5 L magnum)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your hanger steak, I would pour the Cos d’Estournel, here in magnum, a second growth from Saint-Estèphe. It is Cabernet Sauvignon with Merlot, powerful and polished, with blackcurrant, cedar and cocoa. Its firm, fine tannin suits the beef.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Cos d’Estournel Saint-Estèphe 2015 (1.5 L magnum)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole Hanger Steak, with housemade Creole spice, Madeira-glazed broccolini and chili crisp. That is spiced beef, so I would pour the Cos d’Estournel, a second growth of 1855 from Saint-Estèphe in the Médoc. This is the 2015 in magnum, a great Médoc in a party bottle, which suits a table sharing the beef. It is Cabernet Sauvignon with Merlot, powerful and polished, with blackcurrant, cedar and cocoa, and firm, fine tannin, from the Left Bank of Bordeaux. That tannin suits the beef, and the polish keeps pace with the spice.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Nicchia Lambrusco di Modena NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your agnolotti, the Nicchia Lambrusco: a gently fizzy red, medium sweet, with black plum and tart cherry.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Nicchia Lambrusco di Modena NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your agnolotti, I would pour the Nicchia, a red Lambrusco from Modena. It is gently fizzy and medium sweet, light, with black plum and tart cherry. Its bubbles suit the pork and ricotta, and its fruit suits the Parmesan.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Nicchia Lambrusco di Modena NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Agnolotti del Plin, with pork, braised collards, ricotta, Parmesan and lemon pangratto. Pork and salty cheese like a little sweetness, so I would pour the Nicchia. It is a red Lambrusco from near Modena, a blend of three Lambrusco grapes that gets its bubbles in a pressure tank. It is gently fizzy, light and medium sweet, with black plum and tart cherry, at about 8.5 percent alcohol. That keeps it light beside the rich pork. The bubbles lift the pork and ricotta, and the fruit meets the Parmesan.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Taittinger ‘La Française’ Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your poussin, the Taittinger: a dry Brut Champagne from Reims, with a high share of Chardonnay.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Taittinger ‘La Française’ Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your poussin, I would pour the Taittinger La Française, a Brut Champagne from Reims. It is a dry blend of Chardonnay, Pinot Noir and Meunier, clean and fresh. The dry bubbles cut through the fried hen and the mustard cream.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Taittinger ‘La Française’ Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Poussin à la Moutarde, a sweet tea-brined and fried Cornish hen with turnips, shallots and a mustard cream sauce. Fried food wants something dry with bubbles, so I would pour the Taittinger La Française. It is Brut Champagne from the house at Reims, 40 percent Chardonnay, 35 percent Pinot Noir and 25 percent Meunier, by the house’s own sheet. It is dry, clean and fresh, with a high share of Chardonnay for a non-vintage Champagne. The dry bubbles cut the fried crust, and the cream sauce finishes clean.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Delamotte ‘Le Mesnil sur Oger’ Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your shells and cheese, the Delamotte: a dry Brut Champagne from a small house in Le Mesnil-sur-Oger.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Delamotte ‘Le Mesnil sur Oger’ Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your shells and cheese, I would pour the Delamotte, a Brut Champagne from a small house in Le Mesnil-sur-Oger, sister to Salon. It is dry and clean, with fine bubbles. Its dry fizz suits the cream and the salt of the Mimolette and the Grana Padano.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Delamotte ‘Le Mesnil sur Oger’ Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Shells & Cheese, with a Mimolette fondue and Grana Padano. Salt and cream want something dry with bubbles, so I would pour the Delamotte. It is a small Champagne house at Le Mesnil-sur-Oger, a Grand Cru village of the Côte des Blancs, founded in 1760. It is sister house to Salon, in the same village and under the same owner. This is its Brut non-vintage, dry and clean, with fine bubbles. The dry bubbles cut the cream of the fondue, and the clean finish suits the salty cheese.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your popcorn shrimp, the Rodez Cuvée des Crayères: a very dry Extra Brut Champagne from Ambonnay.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your popcorn shrimp, I would pour the Rodez, a very dry Extra Brut from Ambonnay, made from Pinot Noir and Chardonnay. It is firm and clean. Salt softens a very dry wine, and the fried shrimp brings the salt.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Popcorn Shrimp, small fried Louisiana shrimp with a Crystal gastrique. Salt softens a very dry wine, so I would pour the Rodez Cuvée des Crayères. It is the Extra Brut of the Rodez estate at Ambonnay, a Grand Cru village of Champagne, made from Pinot Noir and Chardonnay. Extra Brut is the drier sibling of Brut. It is very dry, firm and clean, assembled from many wines of several harvests. The fried shrimp brings the salt that softens that dryness, and the bubbles keep each bite clean.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
