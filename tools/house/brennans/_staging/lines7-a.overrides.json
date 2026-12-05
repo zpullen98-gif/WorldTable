@@ -142,5 +142,149 @@
 		"value": "Our bacon is cut thick, so it cooks up meaty in the middle while the edges crisp. It is smoky, salty and satisfying, with a real bite. It is not the chicory coffee-cured Canadian bacon on the Eggs Hussarde. That one belongs to its dish, and this is the plate of thick strips you add to anything. Tell me how crisp you like it and I will ask the kitchen. It is the natural partner for an egg dish without meat, the Eggs Sardou or the Crab & Corn Omelette. A table can also share it with the cheddar grits or the Brabant potatoes.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Egg Any Style",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "I would add an egg to your grits or potatoes, cooked any style: scrambled, fried, over easy, sunny-side up or poached.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Egg Any Style",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would add an egg, cooked any style you like, to the cheddar grits, the Brabant potatoes or the hanger steak. It is simple, and I write the style and doneness on the ticket exactly as you ask.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Egg Any Style",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "If you would like an extra egg, we cook one any way you like: scrambled, fried, over easy, sunny-side up or poached. It is your egg, so tell me exactly how you like it. I will write the style and doneness on the ticket that way. It is the simplest way to turn the cheddar grits or the Brabant potatoes into a small breakfast. It also adds a little more to the hanger steak.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Creamed Spinach",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our creamed spinach: spinach cooked down in cream until rich and silky, a New Orleans and steakhouse classic.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Creamed Spinach",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would add our creamed spinach beside your hanger steak or your eggs. It is spinach cooked down in a rich cream sauce until spoonable, a New Orleans and steakhouse classic: rich, silky and green.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Creamed Spinach",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Creamed spinach is a New Orleans and steakhouse classic. The spinach is cooked down in a rich cream sauce until it is spoonable, so it comes rich, silky and green. The menu prints nothing more than creamed spinach. If it matters whether ours carries Parmesan, like the Eggs Sardou spinach, or how the sauce is thickened, I will check with the kitchen. It is the natural partner for the Creole-Spiced Hanger Steak: something green and creamy beside the beef and the béarnaise. It also sits comfortably beside any of our egg dishes.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:South Louisiana Rice Dressing",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our South Louisiana rice dressing, the Cajun cousin of dirty rice: savory and hearty.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:South Louisiana Rice Dressing",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "If you want something hearty beside your entrée, I would add our rice dressing, a South Louisiana classic. It is traditionally rice cooked with well-seasoned meat and the holy trinity of onion, celery and bell pepper, savory like dirty rice.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:South Louisiana Rice Dressing",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Rice dressing is a South Louisiana classic. Traditionally it is rice cooked with well-seasoned ground meat, often with a little liver for depth. It carries the holy trinity of onion, celery and bell pepper. It tastes savory and hearty, a lot like dirty rice, its Cajun cousin. The menu prints only the name, so I will ask the kitchen which meats go into ours tonight. It is not the side to choose if you want only vegetables, but it is savory and hearty on the plate.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Eggs Any Style with Toast and Bacon",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "For your child, eggs any style with toast and bacon, cooked the way they like, from our children’s breakfast.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Eggs Any Style with Toast and Bacon",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would put your child on the eggs any style with toast and bacon, cooked the way they like. It is the plate in our three-course children’s breakfast for ten and under, with sliced fresh fruit first and vanilla ice cream after.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Eggs Any Style with Toast and Bacon",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Eggs Any Style with Toast and Bacon is the breakfast a child knows from home. It is one of four plates on our children’s breakfast menu, for ten and under. The eggs are cooked any style, the way your child asks, and I write the choice on the ticket. Toast and bacon come beside them. The plate sits in a three-course set at one price, with a kid’s drink. Sliced fresh fruit comes first, then the eggs, then a scoop of vanilla ice cream. It is simple, warm and familiar, so the grown-ups can take their time over the Eggs Hussarde.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Buttered Noodles with Cheese",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "For your child, buttered noodles with cheese: the mildest plate in our children’s dinner, for ten and under.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Buttered Noodles with Cheese",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would put a cautious eater on the buttered noodles with cheese, the mildest plate in our three-course children’s dinner for ten and under. The noodles are tossed in butter and finished with cheese. A salami and cheese starter comes first, and vanilla ice cream after.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Buttered Noodles with Cheese",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Buttered Noodles with Cheese is the mildest plate on our children’s dinner menu, for ten and under. It is the one for a child who likes things plain. The noodles are tossed in butter and finished with cheese, and nothing on the plate will surprise a cautious eater. Which cheese goes on is a question I will ask the kitchen for you. The plate sits in a three-course set at one price, with a kid’s drink. A salami and cheese starter comes first, then the noodles, then a scoop of vanilla ice cream. It is soft, buttery and mild.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Lamb Shank en Croûte",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our lamb shank en croûte: tender lamb shank daube in puff pastry, with a jus scented with star anise, orange and cinnamon.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Lamb Shank en Croûte",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "Our lamb shank en croûte is lamb shank cooked slowly as a daube, a Provençal braise, until tender. It is wrapped in puff pastry and baked crisp, with a spiced jus of star anise, orange and a touch of cinnamon. It is the rich, comforting plate.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Lamb Shank en Croûte",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "En croûte, ahn KROOT, means baked in a crust, and daube, DOHB, is the slow braise of Provence. We start with lamb shank, a working cut from the lower leg. It needs slow cooking and rewards it with deep flavor and a tender texture. The daube is wrapped in puff pastry and baked, so you get a crisp, flaky crust around the soft lamb. The jus, ZHOO, is spiced with star anise, orange and a touch of cinnamon, so it tastes warm and aromatic. It is a fall plate through and through. I would pour the Durban Beaumes-de-Venise with it.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
 	}
 ]
