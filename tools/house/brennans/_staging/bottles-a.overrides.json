@@ -239,6 +239,126 @@
    "value": "You have the duck confit waffle, with foie gras butter, mustard maple syrup and a sunny-side-up egg. Maple and rich duck want a touch of sweetness and plenty of acidity, so I would pour the Stein. It is a Riesling Spätlese from the Palmberg terraces, made by a small Mosel estate, from the 2014 harvest. Spätlese means late picked, and feinherb means the wine is finished just off dry. It is off dry, with apricot, honey and baked apple. The sweetness meets the maple, and the juicy acidity cuts the duck fat and the foie gras butter.",
    "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
    "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your Hussarde, the Feuillatte: a dry Champagne, with apple, pear and a light brioche note.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your Hussarde, I would pour the Feuillatte, a dry Champagne in a half-bottle, right for two. It is fresh and friendly, with apple, pear and a light brioche note. The bubbles and acidity scrub the hollandaise from your palate.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Eggs Hussarde, with hollandaise, poached eggs and marchand de vin sauce. Rich sauce and yolk want bubbles and acidity, so I would pour the Feuillatte. Nicolas Feuillatte is a Champagne brand made by a large growers’ cooperative in Chouilly, near Épernay, drawing on grapes from many grower families. This is a half-bottle, right for two at brunch. The Réserve Brut blends Pinot Noir and Meunier with Chardonnay, and it is dry and easy, with apple, pear and a light brioche note. Its bubbles and acidity scrub the hollandaise and the yolk from the palate, so each bite tastes fresh.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your tofu, the Bergstrom: an earthy Oregon Pinot Noir, with red cherry, cranberry and forest floor.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your tofu, I would pour the Bergstrom, a Pinot Noir from Oregon’s Willamette Valley, in a half-bottle. It is light on its feet, with red cherry, cranberry and forest floor. Its earthy note echoes the shiitake, and the fine tannin keeps the spice calm.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the blackened tofu, with rice grits and preserved shiitake mushrooms. Earthy mushrooms want a red with earth of its own and not much weight, so I would pour the Bergstrom. It is a Pinot Noir from a family winery near Newberg, in Oregon’s Willamette Valley. The valley is to American Pinot Noir what Burgundy is to France. This is the Reserve, in a half-bottle. The wine is light on its feet, with red cherry, cranberry and forest floor, fine tannin and bright acidity. That earthy note echoes the shiitake, and the fine tannin keeps the spice calm.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your poussin, the Schramsberg: crisp California bubbles, all Chardonnay, with green apple, lemon and brioche.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your poussin, I would pour the Schramsberg, a California sparkling wine made only from Chardonnay, in a half-bottle. It tastes of green apple, lemon and a light brioche. Its bubbles cut the fried crust and the mustard cream.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the poussin, a sweet tea-brined, fried Cornish hen with a mustard cream sauce. Fried skin and cream want bubbles, so I would pour the Schramsberg. It is a Blanc de Blancs, all Chardonnay from North Coast vineyards, from the 2021 harvest. Schramsberg is in Calistoga, at the north end of the Napa Valley, and ages its traditional method wines in caves dug into the hillside. This is a half-bottle. The wine is crisp and fine, with green apple, lemon and a light brioche. Those bubbles cut the fried crust, and the acidity cuts the mustard cream.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your papillote, the Ultreia: a textured Godello from Bierzo, with lemon, pear and almond.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your papillote, I would pour the Ultreia, a Godello from Bierzo in northwest Spain, made by Raúl Pérez. It is textured and fresh, with lemon, pear and almond. A saline edge meets the olives and the Marcona almonds in the leaf.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Redfish en Papillote, Gulf fish wrapped in banana leaf with Louisiana crab, Marcona almonds and Castelvetrano olives. Salt and almond in the dish want a white with the same notes, so I would pour the Ultreia. It is a Godello, the white grape of Bierzo, a mountain region in northwest Spain beside Galicia. Raúl Pérez, who made it, is one of Spain’s most celebrated winemakers. This is the 2021. The wine is textured and round yet fresh, with lemon, pear and almond and a saline edge. That salt meets the olives and the almonds, and the texture suits the fish and the crab.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your lamb shank, the Cubillo: a mellow, savory Rioja, with dried cherry, leather and gentle spice.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your lamb shank, I would pour the Cubillo, a traditional Rioja Crianza from the 2016 harvest. It is mellow and savory, with dried cherry, leather and a gentle spice. Its light tannin and lively acidity suit the tender lamb and the spiced jus.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the lamb shank, a daube under puff pastry with a spiced lamb jus. A daube wants soft tannin and savory fruit, so I would pour the Cubillo. López de Heredia is one of the oldest bodegas in Haro, in Rioja Alta, still family run and making wine the slow, traditional way. The Cubillo is its youngest red, mostly Tempranillo with Garnacha, Graciano and Mazuelo, aged in old American oak barrels from its own cooperage. This is the 2016. The wine is mellow and savory, with dried cherry, leather and a gentle spice. Its light tannin leaves the tender lamb to lead, and the lively acidity lifts the jus.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
   }
  ]
 }
