@@ -2,7 +2,7 @@
  * spokenLineProblems, a report over every served wine's timed lines (s10, s20, s45), never a gate.
  * Each code is proved on a wine of its own, said wrongly and then said to the standard; then the
  * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none,
- * nor do the 40 bottles (bottles-a and bottles-b). */
+ * nor do the 40 bottles (bottles-a and bottles-b), nor the 40 of the second batch (bottles-2). */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -189,6 +189,56 @@ describe('the spoken line lint', () => {
 			'Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV',
 			'Bitouzet-Prieur ‘Les Corbins’ Meursault 2020',
 			'Domaine de Trévallon Blanc Alpilles 2016'
+		];
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
+		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));
+		expect(wines.map((w) => w.name).sort()).toEqual([...BOTTLES].sort());
+		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
+		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+
+	it('finds none of the nine in the second 40 bottles written to the tableside standard (bottles-2, December 2026)', () => {
+		const BOTTLES = [
+			'Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008',
+			'Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022',
+			'Chalk Hill Chardonnay Sonoma County 2021 (375 ml)',
+			'Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)',
+			'Thierry et Pascale Matrot Bourgogne Blanc 2022 (375 ml)',
+			'Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)',
+			'Loimer ‘Lois’ Grüner Veltliner 2022',
+			'Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021',
+			'Ridge ‘Three Valleys’ Sonoma County 2023',
+			'Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014',
+			'Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)',
+			'Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)',
+			'Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)',
+			'Raúl Pérez ‘Ultreia’ Godello Bierzo 2021',
+			'López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016',
+			'Ridgeview ‘Bloomsbury’ Brut Sussex NV',
+			'Damien Laureau ‘L’Alliance’ Savennières 2022',
+			'Sandhi Chardonnay Sta. Rita Hills 2021',
+			'Bründlmayer ‘Heiligenstein’ Riesling 2022 (375 ml)',
+			'Lemelson ‘Thea’s Selection’ Willamette Valley Pinot Noir 2022',
+			'Domaine Faiveley Bourgogne Rouge 2022',
+			'Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021',
+			'Kumeu River ‘Estate’ Chardonnay Auckland 2022',
+			'Produttori del Barbaresco Barbaresco 2020',
+			'Les Héritiers du Comte Lafon Mâcon-Milly-Lamartine 2023',
+			'Ridge Vineyards ‘Essence’ Zinfandel Sonoma 2014 (375 ml)',
+			'Albert Boxler Pinot Gris 2020',
+			'Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023',
+			'Billecart-Salmon ‘Réserve’ Brut NV',
+			'Jean Foillard ‘Côte du Py’ Morgon 2022',
+			'Pierre Paillard Grand Cru ‘Les Parcelles XVIII’ Extra Brut NV',
+			'La Cigarrera Manzanilla Sanlúcar de Barrameda NV (375 ml)',
+			'Ridge ‘Lytton Springs’ Dry Creek Valley 2022',
+			'Domaine Henri Gouges Nuits-Saint-Georges 2021 (375 ml)',
+			'Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV',
+			'Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018',
+			'Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013',
+			'Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV',
+			'Grgich Hills ‘Violetta’ Late Harvest Napa Valley 2012 (375 ml)',
+			'Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023'
 		];
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
 		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));

@@ -106702,6 +106702,966 @@
       "value": "You have the redfish en papillote, wrapped in banana leaf with crab, olives and tomato. Olives and tomato want herbs and texture, so I would pour the Trévallon. It is a rare white from a family estate in the Alpilles, the limestone hills near Les Baux. The estate makes it outside the local appellation rules, led by Marsanne with Roussanne and Chardonnay. This is the 2016. The wine is a deep gold, rich and textured, with apricot, white flowers and fennel, and a fresh, stony finish. Its Provençal herbs echo the olives, the tomato and the banana leaf.",
       "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card. Adversarial check, 1 December 2026: every fact read against the card and its sources, dish against the menu, the lint at 0.",
       "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your hanger steak, the Grand-Puy-Lacoste: a mature Pauillac, with cassis, cedar and tobacco.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your hanger steak, with its béarnaise and egg, I would pour the Grand-Puy-Lacoste, a Pauillac from the 2008 harvest. It is led by Cabernet Sauvignon, with cassis, cedar and tobacco. Its firm tannin has softened, and that structure holds the béarnaise.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the hanger steak, with a sunny-side-up egg and béarnaise. Steak and béarnaise want structure, and mature Bordeaux gives it without harshness, so I would pour the Grand-Puy-Lacoste. It is a fifth growth of the 1855 classification in Pauillac, owned by the Borie family and known for classic wines that age well. This is the 2008 harvest. The wine is led by Cabernet Sauvignon with Merlot, with cassis, cedar and tobacco, and its firm tannin is now resolved. That tannin holds up to the béarnaise, and the savory finish stays with the steak.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your crab omelette, the Lafon: a rich, precise Meursault, with ripe lemon, hazelnut and brioche.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your crab and corn omelette, I would pour the Lafon, a Meursault from a walled vineyard the family owns entirely. It is rich and creamy, with ripe lemon, hazelnut and brioche. That richness meets the miso butter, and the stony freshness answers the lemon.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the crab and corn omelette, with miso butter, basil and a crunch of almond. Sweet crab and miso butter are rich, so I want a white with richness of its own and freshness to lift it. I would pour the Lafon. It is a Meursault from the Clos de la Baronne, a vineyard enclosed by a wall that Comtes Lafon owns entirely. Lafon is one of the great estates of the village. The wine is rich and creamy, with ripe lemon, hazelnut and brioche, and a stony freshness through a long finish. That richness meets the miso butter, and the freshness answers the lemon and basil.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your redfish, the Chalk Hill: a creamy Sonoma Chardonnay, with ripe pear, baked apple and a little toast.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your redfish, I would pour the Chalk Hill, a Sonoma Chardonnay in a half-bottle. It is creamy and round, with ripe pear, baked apple and a little toast. That cream mirrors the cauliflower purée, and the freshness keeps the crab bright.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the redfish, with lump crab, pecan bordelaise and cauliflower purée. A creamy plate wants a creamy wine, so I would pour the Chalk Hill. It is a Sonoma County Chardonnay from an estate named for the Chalk Hill area, in the hills east of Windsor. This is a half-bottle, enough for two or three pours. The wine is creamy and round, with ripe pear, baked apple and a little toast, and enough freshness to stay lively. That cream mirrors the purée, and the freshness keeps the crab and the bordelaise from feeling heavy.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your Caesar, the Duckhorn: a crisp North Coast Sauvignon Blanc, with grapefruit, melon and herbs.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your Caesar, I would pour the Duckhorn, a Sauvignon Blanc from California’s North Coast, in a half-bottle. It is crisp, with grapefruit, melon and fresh herbs. That acidity meets the smoked oyster dressing, and a little roundness keeps it friendly.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Caesar, with gem lettuce, a smoked oyster dressing, Grana Padano and crisps. A dressing like that needs a wine with plenty of acidity, so I would pour the Duckhorn. Duckhorn is a Napa Valley winery best known for its Merlot, and this Sauvignon Blanc comes from vineyards across the North Coast. This is a half-bottle, enough for two or three pours. The wine is crisp and clean, with grapefruit, melon and fresh herbs, and a little roundness. That acidity meets the oyster dressing and the cheese, and the roundness keeps it friendly beside the crisps.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Thierry et Pascale Matrot Bourgogne Blanc 2022 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your crab claws, the Matrot: a fresh white Burgundy, with lemon, apple and a nutty roundness.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Thierry et Pascale Matrot Bourgogne Blanc 2022 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your crab claws, I would pour the Matrot, a Bourgogne Blanc from a Meursault family. It is all Chardonnay, fresh, with lemon and apple and a light nutty roundness. That roundness meets the warm brown butter, and the acidity matches the vinaigrette.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Thierry et Pascale Matrot Bourgogne Blanc 2022 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the crab claws, in a warm brown butter vinaigrette with fines herbes. Brown butter wants a white with some roundness and enough acidity to cut it, so I would pour the Matrot. It is a Bourgogne Blanc, the regional white Burgundy, all Chardonnay, from a family domaine in Meursault. Meursault is one of the great white wine villages of the Côte de Beaune. This is a half-bottle, enough to share. The wine is fresh, with lemon and apple, a light nutty roundness and bright acidity. That roundness meets the butter, and the acidity matches the vinaigrette.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your oysters, the Huet: a dry Vouvray, with quince, pear and beeswax.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your oysters, I would pour the Huet, a dry Vouvray from Le Haut-Lieu, the vineyard where the estate began. It is all Chenin Blanc, with quince, pear and beeswax. Its bright acidity cuts the pickled collards, and its texture holds the barbecue sauce.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Louisiana oysters, with barbecue sauce, pickled collard greens and a fried saltine crumble. Barbecue sauce and pickles want a wine with acidity and some body, so I would pour the Huet. Domaine Huet is one of the great estates of Vouvray, on the Loire near Tours, and Le Haut-Lieu is the vineyard where it began. This is the 2019 harvest, all Chenin Blanc, in a half-bottle. The wine is dry and textured, with quince, pear and beeswax. Its bright acidity cuts the pickled collards, and its texture holds up to the sauce.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Loimer ‘Lois’ Grüner Veltliner 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your Sardou, the Loimer: a crisp, dry Grüner Veltliner, with green apple, lime and white pepper.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Loimer ‘Lois’ Grüner Veltliner 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your Sardou, I would pour the Loimer, a dry Grüner Veltliner from the Kamptal in Austria. It is light and crisp, with green apple, lime and white pepper. It stays itself beside the artichokes, and the pepper cuts the creamed spinach.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Loimer ‘Lois’ Grüner Veltliner 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Eggs Sardou, with crispy artichokes, Parmesan creamed spinach, poached eggs and Choron sauce. Artichokes make most wines taste sweet or metallic, so I would pour the Loimer. It is a Grüner Veltliner, Austria’s own white grape, from an estate in Langenlois, in the Kamptal northwest of Vienna. Lois is the estate’s fresh bottling. The wine is dry, light and crisp, with green apple, lime and white pepper. Grüner is one of the few wines that stays itself beside artichokes, and its pepper cuts the creamed spinach and the Choron.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your hanger steak, the Cadrans: a soft Saint-Émilion, with red cherry, plum and a little spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your hanger steak, I would pour the Cadrans, a Saint-Émilion made mostly from Merlot, with Cabernet Franc. It is soft and fresh, with red cherry, plum and a little spice. Its refined tannin lets the steak lead without adding weight.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the hanger steak, with a sunny-side-up egg and béarnaise. If you want Bordeaux without the weight, I would pour the Cadrans. It is the second wine of Château Lassègue in Saint-Émilion, made from younger vines and the lower slopes. Its name comes from the sundials on the château’s front. This is the 2021, and Right Bank Bordeaux is softer than the Médoc. It is mostly Merlot with Cabernet Franc, soft and fresh, with red cherry, plum and a little spice. Its refined tannin is gentle beside the steak, and the fresh finish cuts the béarnaise.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge ‘Three Valleys’ Sonoma County 2023",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your hanger steak, the Three Valleys: a juicy Sonoma Zinfandel blend, with blackberry, raspberry and pepper.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge ‘Three Valleys’ Sonoma County 2023",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your hanger steak, I would pour the Three Valleys, a dry Zinfandel blend from Sonoma County. It is juicy, with blackberry, raspberry and black pepper. Its soft tannin and bright acidity stay calm beside the chili crisp and Creole spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge ‘Three Valleys’ Sonoma County 2023",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the hanger steak, with Creole spice and a chili crisp. Chili crisp and Creole seasoning make a firm, tannic red taste bitter, so I would pour the Three Valleys. It is Ridge’s Sonoma County blend, built on Zinfandel with Petite Sirah and other old field grapes from several valleys. Ridge is the Santa Cruz Mountains winery behind Monte Bello and Lytton Springs. The wine is dry and juicy, with blackberry, raspberry and black pepper. Its ripe fruit and soft tannin stay smooth with the heat, and the bright acidity keeps the char fresh.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your duck waffle, the Stein: an off dry Mosel Riesling, with apricot, honey and baked apple.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your duck waffle, I would pour the Stein, a Riesling Spätlese from the Palmberg terraces on the Mosel. It is off dry, with apricot, honey and baked apple. That touch of sweetness meets the maple, and the juicy acidity cuts the duck fat.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the duck confit waffle, with foie gras butter, mustard maple syrup and a sunny-side-up egg. Maple and rich duck want a touch of sweetness and plenty of acidity, so I would pour the Stein. It is a Riesling Spätlese from the Palmberg terraces, made by a small Mosel estate, from the 2014 harvest. Spätlese means late picked, and feinherb means the wine is finished just off dry. It is off dry, with apricot, honey and baked apple. The sweetness meets the maple, and the juicy acidity cuts the duck fat and the foie gras butter.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your Hussarde, the Feuillatte: a dry Champagne, with apple, pear and a light brioche note.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your Hussarde, I would pour the Feuillatte, a dry Champagne in a half-bottle, right for two. It is fresh and friendly, with apple, pear and a light brioche note. The bubbles and acidity scrub the hollandaise from your palate.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Eggs Hussarde, with hollandaise, poached eggs and marchand de vin sauce. Rich sauce and yolk want bubbles and acidity, so I would pour the Feuillatte. Nicolas Feuillatte is a Champagne brand made by a large growers’ cooperative in Chouilly, near Épernay, drawing on grapes from many grower families. This is a half-bottle, right for two at brunch. The Réserve Brut blends Pinot Noir and Meunier with Chardonnay, and it is dry and easy, with apple, pear and a light brioche note. Its bubbles and acidity scrub the hollandaise and the yolk from the palate, so each bite tastes fresh.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your tofu, the Bergstrom: an earthy Oregon Pinot Noir, with red cherry, cranberry and forest floor.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your tofu, I would pour the Bergstrom, a Pinot Noir from Oregon’s Willamette Valley, in a half-bottle. It is light on its feet, with red cherry, cranberry and forest floor. Its earthy note echoes the shiitake, and the fine tannin keeps the spice calm.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the blackened tofu, with rice grits and preserved shiitake mushrooms. Earthy mushrooms want a red with earth of its own and not much weight, so I would pour the Bergstrom. It is a Pinot Noir from a family winery near Newberg, in Oregon’s Willamette Valley. The valley is to American Pinot Noir what Burgundy is to France. This is the Reserve, in a half-bottle. The wine is light on its feet, with red cherry, cranberry and forest floor, fine tannin and bright acidity. That earthy note echoes the shiitake, and the fine tannin keeps the spice calm.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your poussin, the Schramsberg: crisp California bubbles, all Chardonnay, with green apple, lemon and brioche.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your poussin, I would pour the Schramsberg, a California sparkling wine made only from Chardonnay, in a half-bottle. It tastes of green apple, lemon and a light brioche. Its bubbles cut the fried crust and the mustard cream.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the poussin, a sweet tea-brined, fried Cornish hen with a mustard cream sauce. Fried skin and cream want bubbles, so I would pour the Schramsberg. It is a Blanc de Blancs, all Chardonnay from North Coast vineyards, from the 2021 harvest. Schramsberg is in Calistoga, at the north end of the Napa Valley, and ages its traditional method wines in caves dug into the hillside. This is a half-bottle. The wine is crisp and fine, with green apple, lemon and a light brioche. Those bubbles cut the fried crust, and the acidity cuts the mustard cream.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your papillote, the Ultreia: a textured Godello from Bierzo, with lemon, pear and almond.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your papillote, I would pour the Ultreia, a Godello from Bierzo in northwest Spain, made by Raúl Pérez. It is textured and fresh, with lemon, pear and almond. A saline edge meets the olives and the Marcona almonds in the leaf.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the papillote, Gulf fish wrapped in banana leaf with Louisiana crab, Marcona almonds and Castelvetrano olives. Salt and almond in the dish want a white with the same notes, so I would pour the Ultreia. It is a Godello, the white grape of Bierzo, a mountain region in northwest Spain beside Galicia. Raúl Pérez, who made it, is one of Spain’s most celebrated winemakers. This is the 2021. The wine is textured and round yet fresh, with lemon, pear and almond and a saline edge. That salt meets the olives and the almonds, and the texture suits the fish and the crab.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your lamb shank, the Cubillo: a mellow, savory Rioja, with dried cherry, leather and gentle spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your lamb shank, I would pour the Cubillo, a traditional Rioja Crianza from the 2016 harvest. It is mellow and savory, with dried cherry, leather and a gentle spice. Its light tannin and lively acidity suit the tender lamb and the spiced jus.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the lamb shank, a daube under puff pastry with a spiced lamb jus. A daube wants soft tannin and savory fruit, so I would pour the Cubillo. López de Heredia is one of the oldest bodegas in Haro, in Rioja Alta, still family run and making wine the slow, traditional way. The Cubillo is its youngest red, mostly Tempranillo with Garnacha, Graciano and Mazuelo, aged in old American oak barrels from its own cooperage. This is the 2016. The wine is mellow and savory, with dried cherry, leather and a gentle spice. Its light tannin leaves the tender lamb to lead, and the lively acidity lifts the jus.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridgeview ‘Bloomsbury’ Brut Sussex NV",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your Hussarde, the Bloomsbury: a dry English sparkling wine, with green apple, lemon and a little toast.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridgeview ‘Bloomsbury’ Brut Sussex NV",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your Hussarde, I would pour the Bloomsbury, a dry sparkling wine from Sussex, made the way Champagne is made. It is crisp, with green apple, lemon and a light toast. Its bright acidity cuts the hollandaise and the yolk.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridgeview ‘Bloomsbury’ Brut Sussex NV",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Eggs Hussarde, with hollandaise, poached eggs and marchand de vin sauce. Rich sauce wants bubbles and acidity, so I would pour the Bloomsbury. It is an English sparkling wine from Ridgeview, an estate at Ditchling in Sussex, founded by the Roberts family. It is made the way Champagne is, with the same three grapes, mostly Chardonnay with Pinot Noir and Meunier. The wine is dry, with green apple, lemon zest and a light toast, a fine mousse and crisp acidity. That acidity cuts the hollandaise, and the bubbles clear the yolk from the palate.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Damien Laureau ‘L’Alliance’ Savennières 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your turtle soup, the Laureau: a dry Savennières, rich and nutty, with quince, beeswax and toasted nuts.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Damien Laureau ‘L’Alliance’ Savennières 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your turtle soup, I would pour the Laureau, a dry Savennières from the Loire, all Chenin Blanc. It is full and waxy, with quince, beeswax and toasted nuts. That nutty depth echoes the aged sherry, and the acidity cuts the richness.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Damien Laureau ‘L’Alliance’ Savennières 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the turtle soup, with brown butter spinach, grated egg and aged sherry. Sherry and brown butter want a dry white with depth, so I would pour the Laureau. Savennières is a small appellation on the north bank of the Loire in Anjou, famous for dry Chenin Blanc. Damien Laureau is a grower there. This is the 2022. The wine is dry, full and waxy, with quince, beeswax and toasted nuts, firm acidity and a stony finish. That nutty depth echoes the sherry, and the acidity cuts the richness of the soup. A young bottle opens with air.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your redfish, the Sandhi: a fresh but creamy California Chardonnay, with lemon, white peach and hazelnut.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your redfish, I would pour the Sandhi, a Chardonnay from the cool Sta. Rita Hills, close to the Pacific. It is fresh but creamy, with lemon, white peach and a little hazelnut. That texture meets the crab and purée, and the acidity keeps the fish light.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the redfish, with lump crab, pecan bordelaise and cauliflower purée. A creamy plate wants a Chardonnay with texture and enough acidity to keep it light, so I would pour the Sandhi. It is made in the Sta. Rita Hills of Santa Barbara County, a cool appellation close to the Pacific, where ocean fog and wind keep Chardonnay bright. This is the 2021. The wine is fresh but creamy, with lemon, white peach and a little hazelnut, in a restrained, Burgundian style. That texture meets the lump crab and the purée, and the acidity keeps the flaky fish light against the bordelaise.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Heiligenstein’ Riesling 2022 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your gumbo, the Bründlmayer: a dry Austrian Riesling, with lime, white peach and stone.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Heiligenstein’ Riesling 2022 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your gumbo, I would pour the Bründlmayer, a dry Riesling from the Heiligenstein, a steep hill in Austria’s Kamptal, in a half-bottle. It is bright, with lime, white peach and a stony edge. Its acidity cuts the roux and freshens the seafood.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Heiligenstein’ Riesling 2022 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the seafood gumbo, with shrimp, crab, oysters and andouille. A rich roux and spice want a dry, high acid white, so I would pour the Bründlmayer. It is a Riesling from the Heiligenstein, a steep hill above Zöbing in the Kamptal, northwest of Vienna. It is one of Austria’s great Riesling vineyards, and Bründlmayer is the family estate in Langenlois. This is a half-bottle. The wine is dry, with lime, white peach and a stony, slightly smoky edge, and piercing acidity. That acidity cuts the roux and the andouille, and it keeps the shrimp, crab and oysters fresh.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Lemelson ‘Thea’s Selection’ Willamette Valley Pinot Noir 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your tofu, the Lemelson: a bright Oregon Pinot Noir, with red currant, tart cherry and cranberry.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Lemelson ‘Thea’s Selection’ Willamette Valley Pinot Noir 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your tofu, I would pour the Lemelson, an Oregon Pinot Noir from an organically farmed estate. It is bright and medium bodied, with red currant, tart cherry and cranberry. Its earthy fruit meets the shiitake, and the fine tannin stays calm with the spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Lemelson ‘Thea’s Selection’ Willamette Valley Pinot Noir 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the blackened tofu, with rice grits and preserved shiitake mushrooms. Earthy mushrooms and blackening spice want a red with fine tannin, so I would pour the Lemelson. Thea’s Selection is the house Pinot Noir of Lemelson Vineyards, at Carlton in Oregon’s Willamette Valley, an estate farmed organically from the beginning. It is blended from vineyards across three of the valley’s sub-regions, so it speaks of the estate rather than one site. This is the 2022. The wine is bright and medium bodied, with red currant, tart cherry and cranberry. Its earthy fruit meets the shiitake, and the fine, chalky tannin stays calm with the spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Faiveley Bourgogne Rouge 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your duck, the Faiveley: a bright, fresh red Burgundy, with cherry and red currant.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Faiveley Bourgogne Rouge 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your duck, with its glazed peaches, I would pour the Faiveley, a Pinot Noir from vineyards across Burgundy. It is light to medium bodied, with cherry and red currant. Its fresh acidity cuts the rich meat, and the fruit meets the peaches.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Faiveley Bourgogne Rouge 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the roasted duck, with glazed peaches and candied hazelnuts. Rich duck wants fresh acidity and soft fruit, so I would pour the Faiveley. It is Pinot Noir under the regional Bourgogne name, from a family house in Nuits-Saint-Georges, from the 2022 harvest. Because it comes from vineyards across Burgundy rather than one village, it shows the grape first. It is light to medium bodied, with bright cherry, red currant and fine tannin. Its color is a clear, bright ruby. The acidity trims the duck, and the red fruit echoes the glazed peaches.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your poussin, the Au Bon Climat: a rich, fresh California Chardonnay, with lemon curd and pear.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your poussin, with its mustard cream, I would pour the Au Bon Climat, a Chardonnay from the Sanford & Benedict vineyard in Sta. Rita Hills. It is rich but fresh, with lemon curd, pear and hazelnut. Its richness mirrors the cream, and its acidity cuts the fried crust.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the poussin, a sweet tea-brined, fried Cornish hen with turnips, shallots and a mustard cream sauce. Cream and a fried crust want richness with acidity, so I would pour the Au Bon Climat. It is Chardonnay from the Sanford & Benedict vineyard, one of the oldest in Sta. Rita Hills, a cool appellation near the Pacific, from the 2021 harvest. The late Jim Clendenen founded the winery and made California Chardonnay in a Burgundian style. The wine is rich but fresh, with lemon curd, pear and hazelnut. Its richness mirrors the cream, and its bright acidity cuts the crust.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Kumeu River ‘Estate’ Chardonnay Auckland 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your crab omelette, the Kumeu River: a fresh, creamy New Zealand Chardonnay, with lemon and white peach.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Kumeu River ‘Estate’ Chardonnay Auckland 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your crab omelette, with its miso butter, I would pour the Kumeu River, a Chardonnay from the Brajkovich family’s own vineyards near Auckland. It is gently creamy, with lemon, white peach and hazelnut. The creaminess meets the butter, and the citrus answers the lemon on the plate.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Kumeu River ‘Estate’ Chardonnay Auckland 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the crab and corn omelette, with lump crab, roasted sweet corn, miso butter, lemon and basil. Sweet crab and butter want gentle richness and plenty of citrus, so I would pour the Kumeu River. It is Chardonnay from the Brajkovich family’s own vineyards around Kumeu, near Auckland, from the 2022 harvest, and it is often compared with white Burgundy. The wine is gently creamy, with lemon, white peach and hazelnut, and a fine, mineral finish. The creaminess meets the crab and the miso butter, and the citrus answers the lemon and basil.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Produttori del Barbaresco Barbaresco 2020",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your agnolotti, the Barbaresco: a firm, perfumed Nebbiolo, with red cherry, rose and tar.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Produttori del Barbaresco Barbaresco 2020",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your agnolotti, I would pour the Barbaresco, a Nebbiolo from the village cooperative. It is pale but firm, with red cherry, rose and tar. Its high acidity cuts the richness of the pork and cheese, and that richness softens the grip.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Produttori del Barbaresco Barbaresco 2020",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the agnolotti, with pork, braised collards, ricotta and Parmesan. Rich pasta and pork want acidity and a little grip, so I would pour the Barbaresco. It is Nebbiolo from the village of Barbaresco in Piedmont, made by a cooperative of some fifty grower families, from the 2020 harvest. It is blended from many of their vineyards and aged in large oak casks. Pale in color but firm, it shows red cherry, rose and tar, with high acidity and grippy tannin. The acidity cuts the richness, and the richness of the dish softens the grip.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Les Héritiers du Comte Lafon Mâcon-Milly-Lamartine 2023",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your crab omelette, the Lafon Mâcon: a round, bright white Burgundy, with pear and lemon.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Les Héritiers du Comte Lafon Mâcon-Milly-Lamartine 2023",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your crab omelette, I would pour the Lafon Mâcon, a white Burgundy from the Lafon family’s estate in the Mâconnais. It is round and ripe, with pear, lemon and white flowers. The round fruit meets the sweet corn, and a chalky freshness answers the lemon.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Les Héritiers du Comte Lafon Mâcon-Milly-Lamartine 2023",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the crab and corn omelette, with lump crab, roasted sweet corn, miso butter, lemon and basil. Sweet corn and butter want round fruit with a clean finish, so I would pour the Lafon Mâcon. It is Chardonnay from the Lafon family’s estate in the Mâconnais, in southern Burgundy, from vines around Milly-Lamartine. The same family makes a great Meursault, which our list carries. The 2023 is round and ripe, with pear, lemon and white flowers, and a chalky freshness. The fruit meets the corn and the miso butter, and the freshness answers the lemon and basil.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge Vineyards ‘Essence’ Zinfandel Sonoma 2014 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your cherries jubilee, the Ridge Essence: a sweet Zinfandel, with dark cherry, plum and raisin.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge Vineyards ‘Essence’ Zinfandel Sonoma 2014 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your cherries jubilee, I would pour the Ridge Essence, a sweet late harvest Zinfandel, in a half-bottle. It is dense, with dark cherry, plum and raisin. The dark cherry echoes the tart black cherries and the Luxardo sauce.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge Vineyards ‘Essence’ Zinfandel Sonoma 2014 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the cherries jubilee, flambéed at the table with tart black cherries, vanilla ice cream and Luxardo sauce. Cherries and ice cream want a sweet red with real fruit, so I would pour the Ridge Essence. It is a late harvest Zinfandel from Sonoma, from the 2014 harvest. It is made only in rare years, when the grapes hang until they shrivel and their sugar concentrates. This is a half-bottle. The wine is sweet and dense, with dark cherry, plum and raisin, and caramel from its time in bottle. The dark cherry echoes the black cherries in the sauce.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Albert Boxler Pinot Gris 2020",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your duck waffle, the Boxler: a rich Alsace Pinot Gris, with ripe pear, quince and honey. Ask me about its sweetness.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Albert Boxler Pinot Gris 2020",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your duck waffle, I would pour the Boxler, a Pinot Gris from Alsace. It is rich and full, with ripe pear, quince and honey. Ask me about its sweetness. In Alsace this grape is a classic with foie gras, and your waffle has foie gras butter.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Albert Boxler Pinot Gris 2020",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the duck confit waffle, with foie gras butter, mustard maple syrup and a sunny-side-up egg. Rich duck and foie gras want a rich white with acidity, so I would pour the Boxler. It is Pinot Gris from Albert Boxler, a small family estate in Niedermorschwihr, in the hills above Colmar, from the 2020 harvest. Alsace Pinot Gris is richer, fuller and more aromatic than Italian Pinot Grigio. The wine is rich and full, with ripe pear, quince and honey, and enough acidity to balance its weight. In Alsace it is a classic with foie gras, and it stands up to the duck.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your redfish, the Gaia: a bone dry Greek Assyrtiko, with lemon, salt and flint.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your redfish, I would pour the Gaia, an Assyrtiko from the volcanic island of Santorini. It is bone dry, with lemon, salt and flint. Its salty acidity meets the olives and tomato, and its texture suits the crab.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the redfish, a Gulf fish wrapped in banana leaf, with Louisiana crab, olives and tomato. Fish with brine and tomato wants sharp acidity, so I would pour the Gaia. It is Assyrtiko, the island’s great white grape, from Santorini in the Aegean, from the 2023 harvest. The vines grow low, trained into baskets against the wind, in soils of volcanic ash and pumice. The wine is bone dry, with lemon, salt and flint, and piercing acidity. That salty acidity meets the olives and tomato, and its texture suits the crab.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your steak tartare, the Billecart: a fresh, delicate Champagne, with pear, citrus and a light brioche.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your steak tartare, I would pour the Billecart, a non-vintage Brut Champagne from a family house in Mareuil-sur-Aÿ. It is fresh and delicate, with pear, citrus and a light brioche. Its fine bubbles cut the egg yolk and the spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Montreal spiced steak tartare, with an egg yolk and a rye tuile. Raw beef and yolk want bubbles and freshness, so I would pour the Billecart. It is a non-vintage Brut from a family house in Mareuil-sur-Aÿ, founded in 1818 and still run by the family. It is blended from Meunier, Chardonnay and Pinot Noir, with reserve wines from earlier harvests for depth. The style is fresh and delicate rather than heavy, with pear, citrus and a light brioche. Its fine bubbles cut the richness of the yolk, and the clean finish suits the spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your shrimp and grits, the Foillard: a savory Beaujolais, with dark cherry and plum.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your shrimp and grits, I would pour the Foillard, a Morgon made from Gamay on the Côte du Py hill. It is medium bodied and savory, with dark cherry, plum and a stony edge. Its soft tannin stays gentle with the Creole sauce.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the shrimp and grits, with a fried pimento cheese grit cake, tasso and Creole sauce. Smoke and Creole spice want a red with depth but soft tannin, so I would pour the Foillard. It is Morgon, one of the ten crus of Beaujolais, from Jean Foillard, a grower who led the region back to whole-bunch Gamay. The vines are on the Côte du Py, the hill at the center of Morgon, and this is the 2022. The wine is deeper than most Beaujolais, with dark cherry, plum and a stony edge. It has the depth for the tasso, and its tannin stays gentle with the spice.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Pierre Paillard Grand Cru ‘Les Parcelles XVIII’ Extra Brut NV",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your oysters, the Paillard: a very dry Grand Cru Champagne, with red apple, citrus peel and chalk.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Pierre Paillard Grand Cru ‘Les Parcelles XVIII’ Extra Brut NV",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your oysters, with their barbecue sauce, I would pour the Paillard, a grower Champagne from the Grand Cru village of Bouzy. It is very dry, with red apple, citrus peel and chalk. Its Pinot Noir body holds the sauce, and the bubbles cut the crumble.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Pierre Paillard Grand Cru ‘Les Parcelles XVIII’ Extra Brut NV",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Louisiana oysters, with New Orleans barbecue sauce, pickled collard greens, shallots and a fried saltine crumble. Sauce, brine and crunch want bubbles with body, so I would pour the Paillard. It is a grower Champagne from Bouzy, a Grand Cru village famous for Pinot Noir. The grapes come from the family’s own parcels there. It is Pinot Noir with Chardonnay, and it is Extra Brut, so very dry. The wine shows red apple, citrus peel and chalk, with real Pinot Noir body. That body holds the sauce, and the bubbles cut the crumble and the brine.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:La Cigarrera Manzanilla Sanlúcar de Barrameda NV (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your turtle soup, the Cigarrera: a bone dry Manzanilla sherry, with green apple, almond and sea salt.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:La Cigarrera Manzanilla Sanlúcar de Barrameda NV (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your turtle soup, I would pour the Cigarrera, a bone dry Manzanilla sherry from Sanlúcar de Barrameda, in a half-bottle. It is light and salty, with green apple, almond and bread dough. Your soup is finished with aged sherry, and this repeats that note.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:La Cigarrera Manzanilla Sanlúcar de Barrameda NV (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the turtle soup, with brown butter spinach, grated egg and a finish of aged sherry. A soup finished with sherry wants a dry sherry beside it, so I would pour the Cigarrera. It is a Manzanilla from the seaside town of Sanlúcar de Barrameda, made from the Palomino grape by a family bodega. It is aged under flor, a living layer of yeast that keeps it pale and fresh. This is a half-bottle. The wine is bone dry and light, with green apple, almond and a salty sea breeze. It repeats the sherry in your soup and cuts the richness.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge ‘Lytton Springs’ Dry Creek Valley 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your hanger steak, the Lytton Springs: a brambly old vine Zinfandel, with blackberry, black cherry and pepper.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge ‘Lytton Springs’ Dry Creek Valley 2022",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your hanger steak, with its Creole spice, I would pour the Lytton Springs, an old vine Zinfandel from Ridge in the Dry Creek Valley. It is medium full, with blackberry, black cherry and black pepper. Its spice meets the seasoning, and its ripe fruit meets the glaze.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Ridge ‘Lytton Springs’ Dry Creek Valley 2022",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Creole hanger steak, with Madeira-glazed broccolini, pepita persillade and chili crisp. Spice and a Madeira glaze want ripe fruit and pepper, so I would pour the Lytton Springs. It is a field blend from Ridge’s old vines in the Dry Creek Valley, from the 2022 harvest. Zinfandel grows beside Petite Sirah and Carignane, and they are picked and fermented together. It is aged in American oak. The wine is medium full and brambly, with blackberry, black cherry and black pepper, and firm but ripe tannin. The spice meets the Creole seasoning, and the ripe fruit meets the Madeira glaze.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Henri Gouges Nuits-Saint-Georges 2021 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your duck, the Gouges: a savory red Burgundy, with dark cherry, plum and earth.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Henri Gouges Nuits-Saint-Georges 2021 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your duck, I would pour the Gouges, a Nuits-Saint-Georges from a family domaine, in a half-bottle. It is Pinot Noir with dark cherry, plum and earth. Its fresh acidity cuts the duck, and the fruit meets the glazed peaches.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Henri Gouges Nuits-Saint-Georges 2021 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the roasted duck, with cane syrup-glazed peaches and candied hazelnuts. Rich duck wants a red with acidity and a savory edge, so I would pour the Gouges. It is a village Nuits-Saint-Georges from Henri Gouges, a family domaine and one of the reference names of the village, from the 2021 harvest. It is all Pinot Noir, in a half-bottle. The wine is sturdier than a Beaune, with dark cherry, plum and earth, firm tannin and fresh acidity. The acidity cuts the fat, the fruit meets the peaches, and the earth suits the hazelnuts.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your oysters, the Larmandier: a bone dry, all Chardonnay Champagne, with lemon, green apple and chalk.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your oysters, I would pour the Larmandier, a Blanc de Blancs Champagne from a family grower in Vertus. It is bone dry, with lemon, green apple and chalk. Its saline finish meets the brine, and the bubbles cut the mignonette.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the oysters, served raw with a preserved Fresno chile mignonette and parsley. Raw brine and a little heat want bubbles that are dry and chalky, so I would pour the Larmandier. It is a Premier Cru Blanc de Blancs, all Chardonnay, from a family grower in Vertus, at the southern end of the Côte des Blancs. Its cuvée name, Longitude, comes from villages on one line of longitude. The wine is Extra Brut, so bone dry, with lemon, green apple and chalk, and a saline, lingering finish. That finish meets the brine, and the bubbles clear the chile.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your tenderloin, the Haut-Bages: a firm, ripe Pauillac, with blackcurrant, graphite and cedar.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your tenderloin, I would pour the Haut-Bages, a Pauillac from a fifth growth farmed organically and biodynamically. It is ripe and firm, with blackcurrant, graphite and cedar. Its polished tannin holds the beef, and its fruit stands up to the Espagnole.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the tenderloin, with frascarelli and a sauce Espagnole, for two. Tender beef and a dark sauce want ripe fruit and polished tannin, so I would pour the Haut-Bages. It is a Pauillac fifth growth from the 1855 classification, certified organic and biodynamic, from the 2018 harvest. Its largest parcel lies beside Château Latour. It is mostly Cabernet Sauvignon with Merlot, aged in French oak. The wine is ripe and firm, with blackcurrant, graphite and cedar. Its polished tannin holds the beef, and its dark fruit meets the Espagnole.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your tofu, the Grivot: a savory, silky red Burgundy, with dried cherry, forest floor and mushroom.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your tofu, I would pour the Grivot, a village Nuits-Saint-Georges from the Les Charmois vineyard, made by a Vosne-Romanée domaine. It is silky and savory, with dried cherry, forest floor and mushroom. Those mushroom notes echo the preserved shiitakes.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the blackened tofu, with rice grits and preserved shiitake mushrooms. Earthy mushrooms and blackening spice want a red that is savory and soft in tannin, so I would pour the Grivot. It is a village Nuits-Saint-Georges from the Les Charmois vineyard, just south of the town, from the 2013 harvest. The family domaine that makes it is in Vosne-Romanée. It is Pinot Noir aged in barrel and then in bottle. Time has turned the fresh cherry to dried cherry, forest floor and mushroom, with silky tannin and fresh acidity. Those notes echo the shiitakes, and the acidity lifts the rice grits.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your poached eggs, the Essential: our own house Champagne by Piper-Heidsieck, very dry and crisp.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your poached eggs, I would pour the Essential, our house Champagne, made by Piper-Heidsieck in Reims. It is Extra Brut, so very dry and crisp. Those bubbles cut the hollandaise and the richness of the egg, and the dry finish keeps the plate light.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the Eggs Hussarde, with poached eggs on English muffins, chicory coffee-cured Canadian bacon, hollandaise and a marchand de vin sauce. Hollandaise and a rich sauce want bubbles with a crisp edge, so I would pour the Essential. It is our own house Champagne, made by Piper-Heidsieck in Reims and carrying the Brennan’s name. It is Extra Brut, which means very little sugar and overlaps with Brut, so it is very dry and crisp. Those bubbles cut the hollandaise and the egg, and the dry finish keeps the plate light.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Grgich Hills ‘Violetta’ Late Harvest Napa Valley 2012 (375 ml)",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your bananas Foster, the Violetta: a rich, sweet Napa dessert wine, with dried peach, candied orange and honey.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Grgich Hills ‘Violetta’ Late Harvest Napa Valley 2012 (375 ml)",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your bananas Foster, I would pour the Violetta, a sweet late harvest wine from Grgich Hills in Napa Valley, in a half-bottle. It is rich and luscious, with dried peach, candied orange and honey. Its honeyed fruit meets the caramel, and its fresh acidity keeps the sweetness clean.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Grgich Hills ‘Violetta’ Late Harvest Napa Valley 2012 (375 ml)",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the bananas Foster, flambéed at the table with bananas, butter, brown sugar, cinnamon, rum and vanilla bean ice cream. Caramel and warm bananas want a sweet wine with fresh acidity, so I would pour the Violetta. It is a late harvest wine from Grgich Hills in Rutherford, from the 2012 harvest. It is made only in a handful of years, when noble rot shrivels the grapes. It is Sauvignon Blanc, Riesling and a little Gewürztraminer, in a half-bottle. The wine is sweet, rich and luscious, with dried peach, candied orange and honey. Its honey meets the caramel, and the acidity keeps the sweetness fresh.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your poached eggs, the Bründlmayer: a dry, textured old vine Grüner Veltliner, with ripe pear and white pepper.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "For your poached eggs, with their crispy artichokes, I would pour the Bründlmayer, an old vine Grüner Veltliner from the Kamptal. It is dry and textured, with ripe pear, citrus and white pepper. It handles the artichokes, and its texture holds the Choron sauce.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "wine:Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the poached eggs, with crispy artichokes, Parmesan creamed spinach and Choron sauce. Artichokes upset most wines, and a rich sauce wants texture, so I would pour the Bründlmayer. It is Grüner Veltliner from old vines, from the leading family estate of Langenlois in Austria’s Kamptal, from the 2023 harvest. Older vines give smaller crops and deeper wine. It is dry, fuller and more textured than a classic Grüner, with ripe pear, citrus and white pepper, and a long finish. Like every Grüner it handles the artichokes, and its texture holds the Choron sauce and the creamed spinach.",
+      "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card; checked December 2026 line by line against the card, its kept answers and the dish’s menu description",
+      "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
     }
   ]
 }

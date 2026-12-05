@@ -309,7 +309,13 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    than a roux, and the Huet card no longer says the family bought Le Mont in 1957. Stamped at the minute of
    its build, never ahead of the clock and later than every tombstone (the latest is
    2026-12-01T02:25:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-04T23:00:00.000Z';
+/* The 02:00 edition of 5 December 2026 is the second bottles edition: the staged chunks bottles-a and
+   bottles-b of bottles-2 merged into overrides.json. Forty more served bottles, ranked by the served
+   dishes whose pairing names them (tools/house/rank-bottles.mjs, batch one excluded), are said to the
+   tableside standard (PLAN section 3), each bridged to one served everyday dish. No record joins or
+   leaves, so the counts stand as the 23:00 edition had them. Stamped at the minute of its build, never
+   ahead of the clock and later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-05T02:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a

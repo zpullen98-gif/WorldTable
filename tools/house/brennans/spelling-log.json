@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1069,
+	"count": 1056,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -865,22 +865,6 @@
 			]
 		},
 		{
-			"path": "model.wines[46].lines.s20",
-			"before": "For the whole table, a bottle of our house Champagne: Brennan’s Essential, an Extra Brut from Piper-Heidsieck in Reims, labelled for us. Very dry, citrus, orchard fruit and brioche with a chalky finish, it keeps the hollandaise on the Eggs Hussarde light.",
-			"after": "For the whole table, a bottle of our house Champagne: Brennan’s Essential, an Extra Brut from Piper-Heidsieck in Reims, labeled for us. Very dry, citrus, orchard fruit and brioche with a chalky finish, it keeps the hollandaise on the Eggs Hussarde light.",
-			"words": [
-				"labelled"
-			]
-		},
-		{
-			"path": "model.wines[46].lines.s45",
-			"before": "Piper-Heidsieck Brennan's Essential is our house Champagne by the bottle, an Extra Brut made by Piper-Heidsieck in Reims and labelled for us, the same wine we pour by the glass. Its bubbles come from a second fermentation in the bottle, and as an Extra Brut it is very dry: citrus, orchard fruit, brioche and a firm, chalky finish. It is our classic bottle for the Eggs Hussarde, cutting the hollandaise and the yolk, its toastiness suiting the coffee-cured bacon. We pour it at 43 to 46°F in a tulip or white-wine glass, turning the bottle as we ease the cork. Florens-Louis Heidsieck founded the house in Reims in 1785.",
-			"after": "Piper-Heidsieck Brennan's Essential is our house Champagne by the bottle, an Extra Brut made by Piper-Heidsieck in Reims and labeled for us, the same wine we pour by the glass. Its bubbles come from a second fermentation in the bottle, and as an Extra Brut it is very dry: citrus, orchard fruit, brioche and a firm, chalky finish. It is our classic bottle for the Eggs Hussarde, cutting the hollandaise and the yolk, its toastiness suiting the coffee-cured bacon. We pour it at 43 to 46°F in a tulip or white-wine glass, turning the bottle as we ease the cork. Florens-Louis Heidsieck founded the house in Reims in 1785.",
-			"words": [
-				"labelled"
-			]
-		},
-		{
 			"path": "model.wines[49].lines.sale",
 			"before": "Charles Heidsieck Réserve is a rich, toasty Brut from Reims, deep in reserve wines: roasted nuts, brioche, dried apricot and a creamy texture. With roasted, nutty flavours at the table, offer it by the bottle.",
 			"after": "Charles Heidsieck Réserve is a rich, toasty Brut from Reims, deep in reserve wines: roasted nuts, brioche, dried apricot and a creamy texture. With roasted, nutty flavors at the table, offer it by the bottle.",
@@ -938,14 +922,6 @@
 			]
 		},
 		{
-			"path": "model.wines[76].lines.s45",
-			"before": "Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 is from a family winery near Newberg, in Oregon’s Willamette Valley, whose vines are farmed biodynamically, in a cool, rainy climate that is a cousin of Burgundy’s. It tastes of red cherry and cranberry with a savoury note of forest floor, fine tannin and bright acidity, light on its feet but deep. That earthiness answers the preserved shiitake and rice grits, so it is the half bottle for the Blackened Tofu. We pour it slightly cool, 58 to 62°F, in a Burgundy bowl, a few minutes in the ice bucket if the room is warm, and never decant it.",
-			"after": "Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 is from a family winery near Newberg, in Oregon’s Willamette Valley, whose vines are farmed biodynamically, in a cool, rainy climate that is a cousin of Burgundy’s. It tastes of red cherry and cranberry with a savory note of forest floor, fine tannin and bright acidity, light on its feet but deep. That earthiness answers the preserved shiitake and rice grits, so it is the half bottle for the Blackened Tofu. We pour it slightly cool, 58 to 62°F, in a Burgundy bowl, a few minutes in the ice bucket if the room is warm, and never decant it.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[76].lines.sale",
 			"before": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savoury note of forest floor. It is the half bottle for the Blackened Tofu, its earthiness meeting the preserved shiitake.",
 			"after": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savory note of forest floor. It is the half bottle for the Blackened Tofu, its earthiness meeting the preserved shiitake.",
@@ -981,30 +957,6 @@
 			"path": "model.wines[83].lines.sale",
 			"before": "Ridge’s Estate is mountain Cabernet from the Santa Cruz Mountains: blackcurrant, cedar and graphite, firm and savoury rather than plush. It is a half bottle for the Roasted Chateaubriand, the beef rounding out its tannin for two glasses each.",
 			"after": "Ridge’s Estate is mountain Cabernet from the Santa Cruz Mountains: blackcurrant, cedar and graphite, firm and savory rather than plush. It is a half bottle for the Roasted Chateaubriand, the beef rounding out its tannin for two glasses each.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[90].lines.s10",
-			"before": "A half-bottle of Domaine Henri Gouges Nuits-Saint-Georges: savoury red Burgundy for the Roasted Rohan Duck Breast.",
-			"after": "A half-bottle of Domaine Henri Gouges Nuits-Saint-Georges: savory red Burgundy for the Roasted Rohan Duck Breast.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[90].lines.s20",
-			"before": "The Henri Gouges half-bottle is Pinot Noir from Nuits-Saint-Georges in the Côte de Nuits: dark cherry, plum and earth with a savoury, iron note, its acidity cutting the duck and its fruit meeting the cane syrup-glazed peaches of the Roasted Rohan Duck Breast.",
-			"after": "The Henri Gouges half-bottle is Pinot Noir from Nuits-Saint-Georges in the Côte de Nuits: dark cherry, plum and earth with a savory, iron note, its acidity cutting the duck and its fruit meeting the cane syrup-glazed peaches of the Roasted Rohan Duck Breast.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[90].lines.s45",
-			"before": "Domaine Henri Gouges Nuits-Saint-Georges 2021 is the domaine’s village Pinot Noir from the Côte de Nuits, organically farmed and made firm and earthy, sturdier than a Beaune. It tastes of dark cherry, plum, earth and iron, firm for Burgundy, savoury rather than sweet, with fresh acidity. Duck is rich, so it is the half bottle for the Roasted Rohan Duck Breast, an extra beside the tasting’s pour: acidity for the fat, fruit for the cane syrup peaches. We pour it at 58 to 62°F in a Burgundy bowl, swirled and given a minute, never decanted. Nuits-Saint-Georges has no Grand Cru, and Gouges is one of its reference names.",
-			"after": "Domaine Henri Gouges Nuits-Saint-Georges 2021 is the domaine’s village Pinot Noir from the Côte de Nuits, organically farmed and made firm and earthy, sturdier than a Beaune. It tastes of dark cherry, plum, earth and iron, firm for Burgundy, savory rather than sweet, with fresh acidity. Duck is rich, so it is the half bottle for the Roasted Rohan Duck Breast, an extra beside the tasting’s pour: acidity for the fat, fruit for the cane syrup peaches. We pour it at 58 to 62°F in a Burgundy bowl, swirled and given a minute, never decanted. Nuits-Saint-Georges has no Grand Cru, and Gouges is one of its reference names.",
 			"words": [
 				"savoury"
 			]
@@ -1123,25 +1075,9 @@
 			]
 		},
 		{
-			"path": "model.wines[141].lines.s45",
-			"before": "Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023 comes from the volcanic Greek island where vines are trained low into baskets against the salt wind, and many grow on their own roots, since phylloxera never reached the pumice soils. It is fermented with indigenous yeasts and aged partly in steel, oak, acacia and ceramic: lemon, salt, flint and white flowers, bone dry, with piercing acidity and a savoury depth. Its salt and acidity meet the olives and tomato, so it is the classic bottle for the Redfish en Papillote. We pour it at 46 to 50°F in a white wine glass. The basket training is called kouloura.",
-			"after": "Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023 comes from the volcanic Greek island where vines are trained low into baskets against the salt wind, and many grow on their own roots, since phylloxera never reached the pumice soils. It is fermented with indigenous yeasts and aged partly in steel, oak, acacia and ceramic: lemon, salt, flint and white flowers, bone dry, with piercing acidity and a savory depth. Its salt and acidity meet the olives and tomato, so it is the classic bottle for the Redfish en Papillote. We pour it at 46 to 50°F in a white wine glass. The basket training is called kouloura.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[142].lines.sale",
 			"before": "Tempier is the reference estate of Bandol, and its rosé is Mourvèdre-led, dry and savoury, with wild strawberry, blood orange and garrigue herbs. It is the classic bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse, poured by the bottle.",
 			"after": "Tempier is the reference estate of Bandol, and its rosé is Mourvèdre-led, dry and savory, with wild strawberry, blood orange and garrigue herbs. It is the classic bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse, poured by the bottle.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[145].lines.s45",
-			"before": "Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023 comes from a family estate in Langenlois, in Austria’s Kamptal. Alte Reben means old vines, and the wine is made fuller and more textured than a classic Grüner: ripe pear, citrus, white pepper and a savoury note, dry, with a long finish. Grüner handles artichokes, which upset many wines, and its texture meets the Choron sauce, so it is the classic bottle for the Eggs Sardou. We pour it at 48 to 52°F in a white wine glass, briefly in the ice bucket. The estate is a major holder of the Heiligenstein, a hill of ancient desert sandstone.",
-			"after": "Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023 comes from a family estate in Langenlois, in Austria’s Kamptal. Alte Reben means old vines, and the wine is made fuller and more textured than a classic Grüner: ripe pear, citrus, white pepper and a savory note, dry, with a long finish. Grüner handles artichokes, which upset many wines, and its texture meets the Choron sauce, so it is the classic bottle for the Eggs Sardou. We pour it at 48 to 52°F in a white wine glass, briefly in the ice bucket. The estate is a major holder of the Heiligenstein, a hill of ancient desert sandstone.",
 			"words": [
 				"savoury"
 			]
@@ -1187,42 +1123,9 @@
 			]
 		},
 		{
-			"path": "model.wines[162].lines.s10",
-			"before": "Jean Foillard’s Côte du Py Morgon: savoury cru Beaujolais, the bottle for the tasso in our New Orleans Shrimp & Grits.",
-			"after": "Jean Foillard’s Côte du Py Morgon: savory cru Beaujolais, the bottle for the tasso in our New Orleans Shrimp & Grits.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[162].lines.s20",
-			"before": "Foillard’s Côte du Py is Gamay from the hill at the heart of Morgon: dark cherry and plum with a savoury, stony edge, deeper than most Beaujolais but soft in tannin, so it meets the tasso and Creole sauce of the New Orleans Shrimp & Grits.",
-			"after": "Foillard’s Côte du Py is Gamay from the hill at the heart of Morgon: dark cherry and plum with a savory, stony edge, deeper than most Beaujolais but soft in tannin, so it meets the tasso and Creole sauce of the New Orleans Shrimp & Grits.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[162].lines.s45",
-			"before": "Jean Foillard Côte du Py Morgon 2022 is Gamay grown on the hill at the centre of Morgon, its decomposed schist unlike the granite of other crus. It ferments long and cool in whole bunches with native yeasts and rests in old Burgundy barrels. Dark cherry, plum and violet carry a stony, savoury edge, deeper than the usual Beaujolais, and soft tannin meets the tasso, Creole sauce and pimento cheese grit cake: our classic bottle for the New Orleans Shrimp & Grits. We serve it at 57 to 60°F in a Burgundy bowl, no decanting. An old local verb, morgonner, names a Morgon that has aged into kirsch and earth.",
-			"after": "Jean Foillard Côte du Py Morgon 2022 is Gamay grown on the hill at the center of Morgon, its decomposed schist unlike the granite of other crus. It ferments long and cool in whole bunches with native yeasts and rests in old Burgundy barrels. Dark cherry, plum and violet carry a stony, savory edge, deeper than the usual Beaujolais, and soft tannin meets the tasso, Creole sauce and pimento cheese grit cake: our classic bottle for the New Orleans Shrimp & Grits. We serve it at 57 to 60°F in a Burgundy bowl, no decanting. An old local verb, morgonner, names a Morgon that has aged into kirsch and earth.",
-			"words": [
-				"centre",
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[162].lines.sale",
 			"before": "Côte du Py is the hill at the heart of Morgon, and its Gamay is dark cherry and plum with a stony, savoury edge. It is our classic bottle for the New Orleans Shrimp & Grits, poured by the bottle a touch cool.",
 			"after": "Côte du Py is the hill at the heart of Morgon, and its Gamay is dark cherry and plum with a stony, savory edge. It is our classic bottle for the New Orleans Shrimp & Grits, poured by the bottle a touch cool.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[163].lines.s10",
-			"before": "Grivot’s Les Charmois Nuits-Saint-Georges 2013: savoury red Burgundy with age, for the shiitakes of the Blackened Tofu.",
-			"after": "Grivot’s Les Charmois Nuits-Saint-Georges 2013: savory red Burgundy with age, for the shiitakes of the Blackened Tofu.",
 			"words": [
 				"savoury"
 			]
@@ -1281,14 +1184,6 @@
 			"after": "La Mouline is Guigal’s Côte-Rôtie from one terraced amphitheater, Syrah fermented with a little Viognier: violet, raspberry, bacon and spice, silky and perfumed. Offer it by the bottle with lamb, duck or game birds, decanted by the sommelier an hour or so ahead.",
 			"words": [
 				"amphitheatre"
-			]
-		},
-		{
-			"path": "model.wines[207].lines.s45",
-			"before": "Produttori del Barbaresco Barbaresco 2020 is Nebbiolo grown in the Langhe hills of Piedmont and made by the village cooperative of about fifty grower families. It is blended from many members’ vineyards and aged in large oak casks: pale in colour but firm, with red cherry, rose, dried herbs and tar, high acidity and grippy tannin that want food. It is the value bottle for the Agnolotti del Plin, pasta from the same Piedmont hills. We pour it at 60 to 64°F in a large Burgundy bowl, decanted thirty minutes ahead when the table can wait. The cooperative was founded in 1958 on roots going back to 1894.",
-			"after": "Produttori del Barbaresco Barbaresco 2020 is Nebbiolo grown in the Langhe hills of Piedmont and made by the village cooperative of about fifty grower families. It is blended from many members’ vineyards and aged in large oak casks: pale in color but firm, with red cherry, rose, dried herbs and tar, high acidity and grippy tannin that want food. It is the value bottle for the Agnolotti del Plin, pasta from the same Piedmont hills. We pour it at 60 to 64°F in a large Burgundy bowl, decanted thirty minutes ahead when the table can wait. The cooperative was founded in 1958 on roots going back to 1894.",
-			"words": [
-				"colour"
 			]
 		},
 		{
