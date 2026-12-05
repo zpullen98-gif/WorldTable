@@ -322,7 +322,11 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    second batch are recast. No record joins or leaves, so the counts stand as the 02:00 edition had
    them. Stamped at the minute of its build, never ahead of the clock and later than every tombstone
    (the latest is 2026-12-01T02:25:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-05T03:30:00.000Z';
+/* The 04:09 edition of 5 December 2026 corrects one line of the 03:30 edition: the Vieux Telegraphe
+   La Crau 2014 line s45 no longer says the wine was raised in large oak foudres, which its card does
+   not state; it says La Crau is the estate's main red. No record joins or leaves. Stamped at the minute
+   of its build (the latest tombstone is 2026-12-01T02:25:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-05T04:09:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
