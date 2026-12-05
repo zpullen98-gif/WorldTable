@@ -4,7 +4,7 @@
  * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none,
  * nor do the 40 bottles (bottles-a and bottles-b), nor the 40 of the second batch (bottles-2),
  * nor the 40 of the third (bottles-3), nor the 40 of the fourth (bottles-4), nor the 40 of the fifth
- * (bottles-5). */
+ * (bottles-5), nor the 60 of the sixth (bottles-6). */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -391,6 +391,76 @@ describe('the spoken line lint', () => {
 			'Peay Vineyards ‘Scallop Shelf’ Sonoma Coast Pinot Noir 2023',
 			'Lucien Crochet Sancerre Rosé 2024 (1.5 L magnum)',
 			'Château Bellegrave Pomerol 2019'
+		];
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
+		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));
+		expect(wines.map((w) => w.name).sort()).toEqual([...BOTTLES].sort());
+		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
+		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+
+	it('finds none of the nine in the sixth 60 bottles written to the tableside standard (bottles-6, December 2026)', () => {
+		const BOTTLES = [
+			'Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)',
+			'Château Charmail Haut-Médoc 2020 (1.5 L magnum)',
+			'Vignobles Levet Côte-Rôtie 2022',
+			'Domaine Joseph Drouhin ‘Clos des Mouches’ Beaune Premier Cru 2015',
+			'Château Talbot Saint-Julien 4ème Cru Classé 2019',
+			'Gaja Barbaresco 2012',
+			'Ridge ‘Monte Bello’ Santa Cruz Mountains 2012',
+			'Biondi Santi Tenuta Greppo Brunello di Montalcino 2012',
+			'Domaine Jean-Louis Chave Hermitage 2013',
+			'Dominus Estate Napa Valley 2014',
+			'Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)',
+			'Opus One Napa Valley 2015 (375 ml)',
+			'Krug ‘Grand Cuvée’ Brut NV (375 ml)',
+			'Clos L’Église Pomerol 2019',
+			'Billecart-Salmon ‘Brennan’s 80th Anniversary’ Brut Sous Bois NV (1.5 L magnum)',
+			'Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009',
+			'Penfolds ‘Grange’ Shiraz 2004',
+			'Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002',
+			'Antinori ‘Tignanello’ Toscana 2010',
+			'Ornellaia ‘Masseto’ Toscana 2011',
+			'Château Mouton-Rothschild Pauillac 1er Cru Classé 2005',
+			'Château Margaux 1er Cru Classé 2007',
+			'Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008',
+			'Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes 2012',
+			'Salon ‘Le Mesnil’ Blanc de Blancs Brut 2013',
+			'Château Canon Saint-Émilion Premier Grand Cru Classé 1946',
+			'Château-Figeac Saint-Émilion Premier Grand Cru Classé 1946',
+			'Barbadillo ‘Pale Cream’ Sherry NV',
+			'Louis Michel Chablis 2023',
+			'Alain Graillot Crozes-Hermitage 2015',
+			'Château La Tour de Mons Margaux 2020',
+			'Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)',
+			'André Perret Condrieu 2019',
+			'René Rostaing ‘Ampodium’ Côte-Rôtie 2012',
+			'Duckhorn Cabernet Sauvignon Napa Valley 2022 (1.5 L magnum)',
+			'Dow’s Vintage Port 1985',
+			'Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)',
+			'Auguste Clape Cornas 2016',
+			'Armand de Brignac ‘Gold’ Brut NV',
+			'Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004',
+			'Bollinger ‘La Grande Année’ Brut 2015',
+			'Tenuta San Guido ‘Sassicaia’ Bolgheri Sassicaia 2018',
+			'Krug Rosé Brut NV',
+			'Dom Pérignon ‘P2’ Brut 2006',
+			'Screaming Eagle ‘Second Flight’ Napa Valley 2012',
+			'Château Latour Pauillac 1er Cru Classé 2005',
+			'Henriques & Henriques ‘Founder’s Solera’ Madeira 1894',
+			'Château Trotanoy Pomerol 1946',
+			'Pétrus Pomerol 1980',
+			'Château Gloria Saint-Julien 2017',
+			'Château Cos d’Estournel Saint-Estèphe 2015 (1.5 L magnum)',
+			'Nicchia Lambrusco di Modena NV',
+			'Taittinger ‘La Française’ Brut NV',
+			'Delamotte ‘Le Mesnil sur Oger’ Brut NV',
+			'Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV',
+			'M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023',
+			'Altesino Brunello di Montalcino 2020',
+			'Gonet-Médeville ‘Tradition’ Premier Cru Brut NV',
+			'Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009',
+			'Cru Monplaisir Bordeaux Supérieur 2022'
 		];
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
 		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));

@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1024,
+	"count": 1014,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -765,22 +765,6 @@
 			]
 		},
 		{
-			"path": "model.wines[24].lines.s10",
-			"before": "A magnum of Billecart-Salmon Sous Bois, labelled for our 80th anniversary: round, toasty Champagne from oak-fermented wines, for the table.",
-			"after": "A magnum of Billecart-Salmon Sous Bois, labeled for our 80th anniversary: round, toasty Champagne from oak-fermented wines, for the table.",
-			"words": [
-				"labelled"
-			]
-		},
-		{
-			"path": "model.wines[24].lines.s45",
-			"before": "Billecart-Salmon's Sous Bois, in a magnum labelled for Brennan's 80th anniversary, is Brut Champagne whose name means under wood: every base wine is fermented in oak barrels, Chardonnay, Pinot Noir and Meunier, then left years on its lees. It's dry and round, toasty with a nutty depth from the oak, one bottle to carry a celebrating table from soup to steak. We ease the cork out with a quiet sigh and pour at 43 to 46°F in a tulip, from a deep bucket, with two hands, thumb in the punt. Billecart-Salmon was founded at Mareuil-sur-Aÿ in 1818, on the marriage of Nicolas François Billecart and Elisabeth Salmon.",
-			"after": "Billecart-Salmon's Sous Bois, in a magnum labeled for Brennan's 80th anniversary, is Brut Champagne whose name means under wood: every base wine is fermented in oak barrels, Chardonnay, Pinot Noir and Meunier, then left years on its lees. It's dry and round, toasty with a nutty depth from the oak, one bottle to carry a celebrating table from soup to steak. We ease the cork out with a quiet sigh and pour at 43 to 46°F in a tulip, from a deep bucket, with two hands, thumb in the punt. Billecart-Salmon was founded at Mareuil-sur-Aÿ in 1818, on the marriage of Nicolas François Billecart and Elisabeth Salmon.",
-			"words": [
-				"labelled"
-			]
-		},
-		{
 			"path": "model.wines[27].lines.sale",
 			"before": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three litres it is four bottles in one. Offer it to a party of eight or more with raw oysters and crab: the double magnum, iced ahead and opened by the sommelier.",
 			"after": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three liters it is four bottles in one. Offer it to a party of eight or more with raw oysters and crab: the double magnum, iced ahead and opened by the sommelier.",
@@ -872,22 +856,6 @@
 			]
 		},
 		{
-			"path": "model.wines[60].lines.s20",
-			"before": "Krug Rosé is a Reims blend of several years, Pinot Noir, Chardonnay and Meunier, coloured with a little red Pinot Noir: red berries, blood orange and spice, dry and powerful, with the body for the New Orleans Shrimp & Grits.",
-			"after": "Krug Rosé is a Reims blend of several years, Pinot Noir, Chardonnay and Meunier, colored with a little red Pinot Noir: red berries, blood orange and spice, dry and powerful, with the body for the New Orleans Shrimp & Grits.",
-			"words": [
-				"coloured"
-			]
-		},
-		{
-			"path": "model.wines[60].lines.s45",
-			"before": "Krug Rosé Brut is the prestige rosé of Krug in Reims, a blend of several years of Pinot Noir, Chardonnay and Meunier. Each wine is first fermented in small oak casks, and the blend takes its colour from a little red wine made from Pinot Noir. It is powerful and spicy: red berries, blood orange, rose hip and toasted brioche, dry and very long. It stands up to shrimp, smoke and spice. We pour it at 48 to 52°F in a white-wine glass. The fifth generation of the family created it after seven years of research, from the 1976 harvest, and released it in 1983.",
-			"after": "Krug Rosé Brut is the prestige rosé of Krug in Reims, a blend of several years of Pinot Noir, Chardonnay and Meunier. Each wine is first fermented in small oak casks, and the blend takes its color from a little red wine made from Pinot Noir. It is powerful and spicy: red berries, blood orange, rose hip and toasted brioche, dry and very long. It stands up to shrimp, smoke and spice. We pour it at 48 to 52°F in a white-wine glass. The fifth generation of the family created it after seven years of research, from the 1976 harvest, and released it in 1983.",
-			"words": [
-				"colour"
-			]
-		},
-		{
 			"path": "model.wines[76].lines.sale",
 			"before": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savoury note of forest floor. It is the half bottle for the Blackened Tofu, its earthiness meeting the preserved shiitake.",
 			"after": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savory note of forest floor. It is the half bottle for the Blackened Tofu, its earthiness meeting the preserved shiitake.",
@@ -917,14 +885,6 @@
 			"after": "Suduiraut is Sauternes from Yquem’s neighbor, honey, apricot, candied orange and vanilla, luscious but fresh. It is the half bottle for the New Orleans Bread Pudding, sweet enough for the whiskey caramel and the pralines.",
 			"words": [
 				"neighbour"
-			]
-		},
-		{
-			"path": "model.wines[98].lines.s45",
-			"before": "Opus One Napa Valley 2015 is one grand vin from Oakville, blended from Cabernet Sauvignon and the other Bordeaux grapes, with Cabernet in the lead. It shows blackcurrant, black cherry, cocoa, violet and graphite, with polished tannin, a long finish and the first savoury notes of age. Its tannin wants protein, so it suits beef and a celebration for two. We pour it at 60 to 64°F in a large Bordeaux glass, decanted briefly or swirled well: two or three glasses. Opus One began as a partnership of Napa and Château Mouton Rothschild, and its first vintage was 1979, the first such venture between Bordeaux and California.",
-			"after": "Opus One Napa Valley 2015 is one grand vin from Oakville, blended from Cabernet Sauvignon and the other Bordeaux grapes, with Cabernet in the lead. It shows blackcurrant, black cherry, cocoa, violet and graphite, with polished tannin, a long finish and the first savory notes of age. Its tannin wants protein, so it suits beef and a celebration for two. We pour it at 60 to 64°F in a large Bordeaux glass, decanted briefly or swirled well: two or three glasses. Opus One began as a partnership of Napa and Château Mouton Rothschild, and its first vintage was 1979, the first such venture between Bordeaux and California.",
-			"words": [
-				"savoury"
 			]
 		},
 		{
@@ -1032,49 +992,9 @@
 			]
 		},
 		{
-			"path": "model.wines[229].lines.s10",
-			"before": "Ridge Monte Bello from the Santa Cruz Mountains: savoury mountain Cabernet, cedar and blackcurrant, for the Roasted Chateaubriand or lamb.",
-			"after": "Ridge Monte Bello from the Santa Cruz Mountains: savory mountain Cabernet, cedar and blackcurrant, for the Roasted Chateaubriand or lamb.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[232].lines.s10",
-			"before": "Dominus, from Yountville in the Napa Valley: savoury Cabernet with a Bordeaux soul, for the Roasted Chateaubriand or lamb.",
-			"after": "Dominus, from Yountville in the Napa Valley: savory Cabernet with a Bordeaux soul, for the Roasted Chateaubriand or lamb.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[232].lines.s20",
-			"before": "Dominus is the Napa estate Christian Moueix created on the Napanook vineyard at Yountville: Cabernet Sauvignon with Cabernet Franc and Petit Verdot, blackcurrant, graphite and tobacco, savoury rather than sweet, for the Roasted Chateaubriand or lamb.",
-			"after": "Dominus is the Napa estate Christian Moueix created on the Napanook vineyard at Yountville: Cabernet Sauvignon with Cabernet Franc and Petit Verdot, blackcurrant, graphite and tobacco, savory rather than sweet, for the Roasted Chateaubriand or lamb.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[232].lines.sale",
 			"before": "Dominus is Napa grown and Bordeaux minded: Cabernet Sauvignon with Cabernet Franc and Petit Verdot, blackcurrant, graphite, tobacco and dried herbs, savoury rather than sweet. For roast beef or lamb at a quiet celebration, it comes by the bottle, decanted forty-five minutes ahead.",
 			"after": "Dominus is Napa grown and Bordeaux minded: Cabernet Sauvignon with Cabernet Franc and Petit Verdot, blackcurrant, graphite, tobacco and dried herbs, savory rather than sweet. For roast beef or lamb at a quiet celebration, it comes by the bottle, decanted forty-five minutes ahead.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[236].lines.s10",
-			"before": "Screaming Eagle Second Flight from Oakville in the Napa Valley: the estate’s second wine, plush yet savoury, for the Roasted Chateaubriand.",
-			"after": "Screaming Eagle Second Flight from Oakville in the Napa Valley: the estate’s second wine, plush yet savory, for the Roasted Chateaubriand.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[236].lines.s20",
-			"before": "Second Flight is the second wine of Screaming Eagle, the Oakville cult estate. The 2012 blends Cabernet Sauvignon, Merlot and Cabernet Franc: cassis, plum, black olive and spice, plush yet savoury, for the Roasted Chateaubriand.",
-			"after": "Second Flight is the second wine of Screaming Eagle, the Oakville cult estate. The 2012 blends Cabernet Sauvignon, Merlot and Cabernet Franc: cassis, plum, black olive and spice, plush yet savory, for the Roasted Chateaubriand.",
 			"words": [
 				"savoury"
 			]
