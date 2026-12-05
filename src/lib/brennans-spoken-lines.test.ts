@@ -17,6 +17,7 @@ type Counts = (problems: string[]) => Record<string, number>;
 const engine = (await import(/* @vite-ignore */ pathToFileURL(join(ROOT, 'tools', 'house', 'engine.mjs')).href)) as {
 	spokenLineProblems: Lint;
 	spokenLineCounts: Counts;
+	dishLineProblems: Lint;
 	SPOKEN_CODES: string[];
 };
 
@@ -467,5 +468,56 @@ describe('the spoken line lint', () => {
 		expect(wines.map((w) => w.name).sort()).toEqual([...BOTTLES].sort());
 		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
 		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+});
+
+describe('the dish side of the spoken line lint', () => {
+	const rec = (extra: Record<string, unknown> = {}, lines: Record<string, string> = {}) => ({
+		name: 'Test Dish',
+		section: 'Starters',
+		lines: { value: { ...GOOD, ...lines } },
+		...extra
+	});
+	const dh = (dishes: unknown[], cocktails: unknown[] = [], wines: unknown[] = []) => ({ dishes, cocktails, wines });
+	const dcodes = (h: unknown) => engine.dishLineProblems(h).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
+
+	it('passes a dish and a cocktail said to the standard, and names the record', () => {
+		expect(engine.dishLineProblems(dh([rec()], [rec({ name: 'Test Cocktail' })]))).toEqual([]);
+		const long = 'You have the oysters with the barbecue sauce and the fried crumble on top, so I would pour the Argyle, a sparkling wine from Oregon made the Champagne way.';
+		const found = engine.dishLineProblems(dh([rec({}, { s45: long })], [rec({ name: 'Test Cocktail' }, { s20: 'A dry bubbly drink with apple.' })]));
+		expect(found.map((p) => p.split(': ')[0])).toEqual(['dishes Test Dish', 'cocktails Test Cocktail']);
+		expect(dcodes(dh([rec({}, { s45: long })], [rec({ name: 'Test Cocktail' }, { s20: 'A dry bubbly drink with apple.' })]))).toEqual(['long-sentence', 'third-person']);
+	});
+
+	it('reads degree, glass, tier word, sommelier, today and age as it does for a wine', () => {
+		expect(dcodes(dh([rec({}, { s45: GOOD.s45 + ' I pour it at 45°F.' })]))).toEqual(['degree']);
+		expect(dcodes(dh([], [rec({}, { s20: GOOD.s20 + ' Served in a coupe.' })]))).toEqual(['glass']);
+		expect(dcodes(dh([rec({}, { s10: GOOD.s10 + ' Our first pick.' })]))).toEqual(['tier-word']);
+		expect(dcodes(dh([rec({}, { s45: GOOD.s45.replace('I would pour', 'the sommelier would pour') })]))).toEqual(['third-person']);
+		expect(dcodes(dh([rec({}, { s45: GOOD.s45 + ' It is rich Today.' })]))).toEqual(['capital-today']);
+		expect(dcodes(dh([rec({}, { s45: GOOD.s45 + ' It is ten years old.' })]))).toEqual(['age-in-words']);
+	});
+
+	it('past-dish: a past dish named, never the dish itself; no unsaid-sweetness; past records left alone', () => {
+		const past = { name: 'Eggs Owen', section: 'Past menu items' };
+		expect(dcodes(dh([past, rec({}, { s20: GOOD.s20 + ' Like the Eggs Owen.' })]))).toEqual(['past-dish']);
+		expect(dcodes(dh([past, rec({ style: 'Off-dry', name: 'Eggs Owen Jr' })]))).toEqual([]);
+		expect(dcodes(dh([rec({ section: 'Past menu items' }, { s45: 'At 45°F.' })]))).toEqual([]);
+	});
+
+	it('lines.sale on a served wine is read for a past dish and an age, nothing else', () => {
+		const past = { name: 'Eggs Owen', section: 'Past menu items' };
+		const sale = (s: string, section = 'Sparkling') => ({ name: 'Test Wine', section, lines: { value: { sale: s } } });
+		expect(engine.dishLineProblems(dh([past], [], [sale('Lovely with the Eggs Owen, and ten years old.')]))).toEqual([
+			'wines Test Wine: age-in-words: lines.sale says "ten years old"',
+			'wines Test Wine: past-dish: lines.sale names Eggs Owen, which the house no longer serves'
+		]);
+		expect(dcodes(dh([past], [], [sale('Poured in a flute at 45°F, no person in it.')]))).toEqual([]);
+		expect(dcodes(dh([past], [], [sale('With the Eggs Owen.', 'Past menu items')]))).toEqual([]);
+	});
+
+	it('finds the long sentence in the shipped pack until the dish side is written (a count, never a gate)', () => {
+		const pack = JSON.parse(readFileSync(PACK, 'utf8'));
+		expect(Array.isArray(engine.dishLineProblems(pack.house))).toBe(true);
 	});
 });

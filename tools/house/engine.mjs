@@ -1375,6 +1375,52 @@ export function spokenLineProblems(house, isPast) {
 	}
 	return out;
 }
+/* The same lint over the served dishes and cocktails (the dish side of the tableside standard): their
+   s10, s20 and s45 are read by the same rules and messages as a wine's, the record named "dishes
+   <name>" or "cocktails <name>", minus unsaid-sweetness (which asks a wine's card). A served wine's
+   lines.sale is read for past-dish and age-in-words only ("wines <name>: <code>: lines.sale ...").
+   A dish's own name, and any name a served dish also bears, is never a past dish. The glass rule
+   reads cocktails too: no cocktail card keeps a glass, so a cocktail line that names one says
+   what its card does not. Past records are left alone. */
+export function dishLineProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const kv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : undefined);
+	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
+	const pastDishes = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	const read = (at, k, s, keys) => {
+		if (!s.trim()) return;
+		const hit = (re) => (s.match(re) || [])[0];
+		const full = keys !== 'sale';
+		if (full) for (const code of ['degree', 'glass', 'tier-word']) { const m = hit(SPOKEN_RULES[code]); if (m) out.push(`${at}: ${code}: lines.${k} says "${m}"`); }
+		for (const sentence of spokenSentences(s)) { const m = /\bvines?\b/i.test(sentence) ? null : (sentence.match(SPOKEN_RULES['age-in-words']) || [])[0]; if (m) out.push(`${at}: age-in-words: lines.${k} says "${m}"`); }
+		if (full) {
+			if (SPOKEN_RULES.sommelier.test(s)) out.push(`${at}: third-person: lines.${k} says "${hit(SPOKEN_RULES.sommelier)}"; he is the sommelier and says "I"`);
+			else if (k !== 's10' && !SPOKEN_RULES.person.test(s)) out.push(`${at}: third-person: lines.${k} speaks to nobody (no I, no you); he says "I" to the guest`);
+		}
+		const f = fold(s);
+		for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: lines.${k} names ${p.name}, which the house no longer serves`);
+		if (full) {
+			for (const sentence of spokenSentences(s)) if (/\S\s+Today\b/.test(sentence)) out.push(`${at}: capital-today: lines.${k} has a capital Today in mid sentence`);
+			for (const sentence of spokenSentences(s)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: lines.${k} has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
+		}
+	};
+	for (const [list, label] of [[house.dishes, 'dishes'], [house.cocktails, 'cocktails']]) {
+		for (const r of list || []) {
+			if (past(r)) continue;
+			const L = kv(r.lines);
+			if (!L) continue;
+			for (const k of SPOKEN_KEYS) read(`${label} ${r.name}`, k, typeof L[k] === 'string' ? L[k] : '', 'full');
+		}
+	}
+	for (const w of house.wines || []) {
+		if (past(w)) continue;
+		const L = kv(w.lines);
+		if (L && typeof L.sale === 'string') read(`wines ${w.name}`, 'sale', L.sale, 'sale');
+	}
+	return out;
+}
 /* The counts by code, every code present (0 where nothing is found). */
 export function spokenLineCounts(problems) {
 	const out = Object.fromEntries(SPOKEN_CODES.map((c) => [c, 0]));

@@ -12,7 +12,7 @@
    Runs from any directory. */
 
 import fs from 'node:fs';
-import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts } from './engine.mjs';
+import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems } from './engine.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
@@ -41,4 +41,9 @@ const spoken = spokenLineProblems(house, loadEngine(fail).isPast);
 const sc = spokenLineCounts(spoken);
 console.log(`spoken lines (a report): ${Object.entries(sc).map(([c, n]) => `${c} ${n}`).join(', ')}; ${new Set(spoken.map((l) => l.split(': ')[0])).size} served wine(s) with one`);
 if (args.includes('--spoken')) for (const l of spoken) console.log('    ' + l);
+const dishSide = dishLineProblems(house, loadEngine(fail).isPast);
+const dsc = spokenLineCounts(dishSide);
+const recs = (pre) => new Set(dishSide.filter((l) => l.startsWith(pre)).map((l) => l.split(': ')[0])).size;
+console.log(`dish side (a report): ${Object.entries(dsc).map(([c, n]) => `${c} ${n}`).join(', ')}; ${recs('dishes ')} dish(es), ${recs('cocktails ')} cocktail(s), ${recs('wines ')} wine sale line(s) with one`);
+if (args.includes('--spoken')) for (const l of dishSide) console.log('    ' + l);
 console.log(`thin-lines: ${REL(FILE)}: ${fatal.length} thin line(s), ${report.length} item(s) with an empty part (a report; exit 0)`);
