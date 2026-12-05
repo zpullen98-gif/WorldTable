@@ -1,0 +1,486 @@
+{
+ "about": "Served wines ranked by their spoken line findings (engine spokenLineProblems), most first; ties by bottle price.",
+ "candidates": 60,
+ "top": [
+  {
+   "rank": 1,
+   "id": "w-xxoa9z7b",
+   "name": "Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)",
+   "section": "Large formats",
+   "bottle": "$220",
+   "findings": 5
+  },
+  {
+   "rank": 2,
+   "id": "w-ahjozfd1",
+   "name": "Château Charmail Haut-Médoc 2020 (1.5 L magnum)",
+   "section": "Large formats",
+   "bottle": "$240",
+   "findings": 5
+  },
+  {
+   "rank": 3,
+   "id": "w-ni8zorwr",
+   "name": "Vignobles Levet Côte-Rôtie 2022",
+   "section": "Rhône",
+   "bottle": "$240",
+   "findings": 5
+  },
+  {
+   "rank": 4,
+   "id": "w-c1zkvrly",
+   "name": "Domaine Joseph Drouhin ‘Clos des Mouches’ Beaune Premier Cru 2015",
+   "section": "Red Burgundy",
+   "bottle": "$245",
+   "findings": 5
+  },
+  {
+   "rank": 5,
+   "id": "w-97e9jb74",
+   "name": "Château Talbot Saint-Julien 4ème Cru Classé 2019",
+   "section": "Bordeaux",
+   "bottle": "$245",
+   "findings": 5
+  },
+  {
+   "rank": 6,
+   "id": "w-a7np8xs9",
+   "name": "Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
+   "section": "Birthday Bubbles: Champagne large formats",
+   "bottle": "$275.00",
+   "findings": 5
+  },
+  {
+   "rank": 7,
+   "id": "w-qma74007",
+   "name": "Opus One Napa Valley 2015 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$275",
+   "findings": 5
+  },
+  {
+   "rank": 8,
+   "id": "w-5mat1jha",
+   "name": "Krug ‘Grand Cuvée’ Brut NV (375 ml)",
+   "section": "Birthday Bubbles: Champagne half bottles",
+   "bottle": "$305.00",
+   "findings": 5
+  },
+  {
+   "rank": 9,
+   "id": "w-7o6juia9",
+   "name": "Clos L’Église Pomerol 2019",
+   "section": "Bordeaux",
+   "bottle": "$325",
+   "findings": 5
+  },
+  {
+   "rank": 10,
+   "id": "w-757tk8s7",
+   "name": "Billecart-Salmon ‘Brennan’s 80th Anniversary’ Brut Sous Bois NV (1.5 L magnum)",
+   "section": "Birthday Bubbles: Champagne large formats",
+   "bottle": "$350.00",
+   "findings": 5
+  },
+  {
+   "rank": 11,
+   "id": "w-cn6yo3te",
+   "name": "Gaja Barbaresco 2012",
+   "section": "Italy and Spain",
+   "bottle": "$380",
+   "findings": 5
+  },
+  {
+   "rank": 12,
+   "id": "w-615b5d35",
+   "name": "Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+   "section": "California Cabernet and Napa",
+   "bottle": "$410",
+   "findings": 5
+  },
+  {
+   "rank": 13,
+   "id": "w-ek07frjn",
+   "name": "Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+   "section": "Italy and Spain",
+   "bottle": "$425",
+   "findings": 5
+  },
+  {
+   "rank": 14,
+   "id": "w-g9wc8l9a",
+   "name": "Domaine Jean-Louis Chave Hermitage 2013",
+   "section": "Rhône",
+   "bottle": "$490",
+   "findings": 5
+  },
+  {
+   "rank": 15,
+   "id": "w-dozzew00",
+   "name": "Dominus Estate Napa Valley 2014",
+   "section": "California Cabernet and Napa",
+   "bottle": "$495",
+   "findings": 5
+  },
+  {
+   "rank": 16,
+   "id": "w-u9lf40wo",
+   "name": "Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+   "section": "California Cabernet and Napa",
+   "bottle": "$540",
+   "findings": 5
+  },
+  {
+   "rank": 17,
+   "id": "w-6ya91igy",
+   "name": "Penfolds ‘Grange’ Shiraz 2004",
+   "section": "Other reds",
+   "bottle": "$650",
+   "findings": 5
+  },
+  {
+   "rank": 18,
+   "id": "w-cswruazp",
+   "name": "Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+   "section": "Bordeaux",
+   "bottle": "$700",
+   "findings": 5
+  },
+  {
+   "rank": 19,
+   "id": "w-dvmmkycl",
+   "name": "Antinori ‘Tignanello’ Toscana 2010",
+   "section": "Italy and Spain",
+   "bottle": "$720",
+   "findings": 5
+  },
+  {
+   "rank": 20,
+   "id": "w-e0ueblrl",
+   "name": "Ornellaia ‘Masseto’ Toscana 2011",
+   "section": "Italy and Spain",
+   "bottle": "$1080",
+   "findings": 5
+  },
+  {
+   "rank": 21,
+   "id": "w-bsi7oel3",
+   "name": "Château Mouton-Rothschild Pauillac 1er Cru Classé 2005",
+   "section": "Bordeaux",
+   "bottle": "$1400",
+   "findings": 5
+  },
+  {
+   "rank": 22,
+   "id": "w-2oueak6f",
+   "name": "Château Margaux 1er Cru Classé 2007",
+   "section": "Bordeaux",
+   "bottle": "$1425",
+   "findings": 5
+  },
+  {
+   "rank": 23,
+   "id": "w-ypxq3tia",
+   "name": "Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008",
+   "section": "Bordeaux",
+   "bottle": "$1450",
+   "findings": 5
+  },
+  {
+   "rank": 24,
+   "id": "w-0obhzlmb",
+   "name": "Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes 2012",
+   "section": "Red Burgundy",
+   "bottle": "$1560",
+   "findings": 5
+  },
+  {
+   "rank": 25,
+   "id": "w-mgnwvxmr",
+   "name": "Salon ‘Le Mesnil’ Blanc de Blancs Brut 2013",
+   "section": "Champagne bottles",
+   "bottle": "$2080",
+   "findings": 5
+  },
+  {
+   "rank": 26,
+   "id": "w-ahurh184",
+   "name": "Château Canon Saint-Émilion Premier Grand Cru Classé 1946",
+   "section": "Bordeaux",
+   "bottle": "$3100",
+   "findings": 5
+  },
+  {
+   "rank": 27,
+   "id": "w-h4dmq6ms",
+   "name": "Château-Figeac Saint-Émilion Premier Grand Cru Classé 1946",
+   "section": "Bordeaux",
+   "bottle": "$3200",
+   "findings": 5
+  },
+  {
+   "rank": 28,
+   "id": "w-sdqxd93y",
+   "name": "Barbadillo ‘Pale Cream’ Sherry NV",
+   "section": "Dessert and fortified",
+   "bottle": "$50",
+   "findings": 4
+  },
+  {
+   "rank": 29,
+   "id": "w-o5v4lzkc",
+   "name": "Louis Michel Chablis 2023",
+   "section": "White Burgundy",
+   "bottle": "$80",
+   "findings": 4
+  },
+  {
+   "rank": 30,
+   "id": "w-f7747ywz",
+   "name": "Alain Graillot Crozes-Hermitage 2015",
+   "section": "Rhône",
+   "bottle": "$90",
+   "findings": 4
+  },
+  {
+   "rank": 31,
+   "id": "w-vea2csvj",
+   "name": "Château La Tour de Mons Margaux 2020",
+   "section": "Bordeaux",
+   "bottle": "$110",
+   "findings": 4
+  },
+  {
+   "rank": 32,
+   "id": "w-5txzjnqt",
+   "name": "Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$145",
+   "findings": 4
+  },
+  {
+   "rank": 33,
+   "id": "w-x6tr21xj",
+   "name": "André Perret Condrieu 2019",
+   "section": "Rhône",
+   "bottle": "$165",
+   "findings": 4
+  },
+  {
+   "rank": 34,
+   "id": "w-wltf5551",
+   "name": "René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+   "section": "Rhône",
+   "bottle": "$170",
+   "findings": 4
+  },
+  {
+   "rank": 35,
+   "id": "w-26r927go",
+   "name": "Duckhorn Cabernet Sauvignon Napa Valley 2022 (1.5 L magnum)",
+   "section": "Large formats",
+   "bottle": "$255",
+   "findings": 4
+  },
+  {
+   "rank": 36,
+   "id": "w-tq5twu85",
+   "name": "Dow’s Vintage Port 1985",
+   "section": "Dessert and fortified",
+   "bottle": "$260",
+   "findings": 4
+  },
+  {
+   "rank": 37,
+   "id": "w-gnj2jh83",
+   "name": "Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)",
+   "section": "Large formats",
+   "bottle": "$270",
+   "findings": 4
+  },
+  {
+   "rank": 38,
+   "id": "w-5bdp9pur",
+   "name": "Auguste Clape Cornas 2016",
+   "section": "Rhône",
+   "bottle": "$318",
+   "findings": 4
+  },
+  {
+   "rank": 39,
+   "id": "w-cp0e7p4g",
+   "name": "Armand de Brignac ‘Gold’ Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$325",
+   "findings": 4
+  },
+  {
+   "rank": 40,
+   "id": "w-vl6upukh",
+   "name": "Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+   "section": "Bordeaux",
+   "bottle": "$325",
+   "findings": 4
+  },
+  {
+   "rank": 41,
+   "id": "w-dp948xn6",
+   "name": "Bollinger ‘La Grande Année’ Brut 2015",
+   "section": "Champagne bottles",
+   "bottle": "$495",
+   "findings": 4
+  },
+  {
+   "rank": 42,
+   "id": "w-oaxlotfl",
+   "name": "Tenuta San Guido ‘Sassicaia’ Bolgheri Sassicaia 2018",
+   "section": "Italy and Spain",
+   "bottle": "$515",
+   "findings": 4
+  },
+  {
+   "rank": 43,
+   "id": "w-v8xtsq21",
+   "name": "Krug Rosé Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$865",
+   "findings": 4
+  },
+  {
+   "rank": 44,
+   "id": "w-5622vopw",
+   "name": "Dom Pérignon ‘P2’ Brut 2006",
+   "section": "Champagne bottles",
+   "bottle": "$1260",
+   "findings": 4
+  },
+  {
+   "rank": 45,
+   "id": "w-quuqkb1d",
+   "name": "Screaming Eagle ‘Second Flight’ Napa Valley 2012",
+   "section": "California Cabernet and Napa",
+   "bottle": "$1400",
+   "findings": 4
+  },
+  {
+   "rank": 46,
+   "id": "w-7g999mkn",
+   "name": "Château Latour Pauillac 1er Cru Classé 2005",
+   "section": "Bordeaux",
+   "bottle": "$2130",
+   "findings": 4
+  },
+  {
+   "rank": 47,
+   "id": "w-ay6nux07",
+   "name": "Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+   "section": "Dessert and fortified",
+   "bottle": "$3200",
+   "findings": 4
+  },
+  {
+   "rank": 48,
+   "id": "w-ifeuldxp",
+   "name": "Château Trotanoy Pomerol 1946",
+   "section": "Bordeaux",
+   "bottle": "$3700",
+   "findings": 4
+  },
+  {
+   "rank": 49,
+   "id": "w-4capyhmx",
+   "name": "Pétrus Pomerol 1980",
+   "section": "Bordeaux",
+   "bottle": "$7700",
+   "findings": 4
+  },
+  {
+   "rank": 50,
+   "id": "w-9vcq7far",
+   "name": "Château Gloria Saint-Julien 2017",
+   "section": "Bordeaux",
+   "bottle": "$155",
+   "findings": 3
+  },
+  {
+   "rank": 51,
+   "id": "w-exwncua8",
+   "name": "Château Cos d’Estournel Saint-Estèphe 2015 (1.5 L magnum)",
+   "section": "Large formats",
+   "bottle": "$600",
+   "findings": 3
+  },
+  {
+   "rank": 52,
+   "id": "w-alt43yex",
+   "name": "Nicchia Lambrusco di Modena NV",
+   "section": "Champagne bottles",
+   "bottle": "$50",
+   "findings": 2
+  },
+  {
+   "rank": 53,
+   "id": "w-05q45ggp",
+   "name": "Taittinger ‘La Française’ Brut NV",
+   "section": "Bubbles at Brennan's: Champagne bottles",
+   "bottle": "$115",
+   "findings": 2
+  },
+  {
+   "rank": 54,
+   "id": "w-zefr77re",
+   "name": "Delamotte ‘Le Mesnil sur Oger’ Brut NV",
+   "section": "Bubbles at Brennan's: Champagne bottles",
+   "bottle": "$115",
+   "findings": 2
+  },
+  {
+   "rank": 55,
+   "id": "w-zj0plbpg",
+   "name": "Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+   "section": "Bubbles at Brennan's: Champagne bottles",
+   "bottle": "$140.00",
+   "findings": 2
+  },
+  {
+   "rank": 56,
+   "id": "w-4ecs4p1h",
+   "name": "M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+   "section": "Rhône",
+   "bottle": "$150",
+   "findings": 2
+  },
+  {
+   "rank": 57,
+   "id": "w-qpuu2m6z",
+   "name": "Altesino Brunello di Montalcino 2020",
+   "section": "Italy and Spain",
+   "bottle": "$150",
+   "findings": 2
+  },
+  {
+   "rank": 58,
+   "id": "w-7tnd9eza",
+   "name": "Gonet-Médeville ‘Tradition’ Premier Cru Brut NV",
+   "section": "Bubbles at Brennan's: Champagne bottles",
+   "bottle": "$150",
+   "findings": 2
+  },
+  {
+   "rank": 59,
+   "id": "w-i42p5mtu",
+   "name": "Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "section": "Bubbles at Brennan's: Champagne bottles",
+   "bottle": "$280",
+   "findings": 2
+  },
+  {
+   "rank": 60,
+   "id": "w-saldkh5f",
+   "name": "Cru Monplaisir Bordeaux Supérieur 2022",
+   "section": "Bordeaux",
+   "bottle": "$75",
+   "findings": 1
+  }
+ ]
+}
