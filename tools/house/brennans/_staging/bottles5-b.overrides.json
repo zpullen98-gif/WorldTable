@@ -118,5 +118,125 @@
 		"value": "You have the Roasted Chateaubriand, beef tenderloin with frascarelli and sauce Espagnole. Tenderloin with a deep brown sauce wants a Cabernet with ripe fruit and structure, so I would pour the Duckhorn. It is Cabernet Sauvignon with a little of the other Bordeaux grapes, from Napa vineyards, aged in French oak. Dan and Margaret Duckhorn founded the house in St. Helena, and it became famous first for Merlot. It is ripe and structured, with blackberry, cassis and cocoa, and firm but polished tannin. That structure meets the tenderloin, and the ripe fruit meets the sauce Espagnole.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ferrari Rosé Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your tartare, the Ferrari Rosé: a dry Trento sparkler with wild strawberry and raspberry.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ferrari Rosé Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Steak Tartare, I would pour the Ferrari Rosé, a sparkler from Trento made the Champagne way. It is dry, with wild strawberry, raspberry and a creamy mousse. Its fresh acidity and body hold up to the raw beef.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ferrari Rosé Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Montreal Spiced Steak Tartare, with a Vital Farms egg yolk and a rye tuile. Raw beef and spice want a sparkler with some body, so I would open the Ferrari Rosé. It comes from Trento in the Italian Alps, made by the Champagne method, led by Pinot Noir with Chardonnay. It is dry, with wild strawberry, raspberry and a creamy mousse, and more body than most pink sparklers. The fresh acidity cuts the egg yolk, and the body stands up to the beef.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Poussin, the Charleux: a red Burgundy from Maranges with ripe cherry, raspberry and a mushroom edge.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Poussin à la Moutarde, I would pour the Charleux, a premier cru red Burgundy from Maranges. It is Pinot Noir, firm and savory, with ripe cherry and raspberry. Its fine acidity suits the mustard cream.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Poussin à la Moutarde, a fried Cornish hen with turnips, shallots and a mustard cream sauce. Mustard cream wants a red with cherry and acidity, so I would pour the Charleux. It is Pinot Noir from La Fussière, a premier cru slope at the southern end of the Côte de Beaune, on limestone over marl. It is firm and savory, with ripe cherry, raspberry and an earthy mushroom edge. The fine acidity cuts the cream, and the cherry suits the fried hen.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your oysters, the Sélèque: a very dry grower Champagne, chalky and precise, with ripe citrus and white flowers.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Jewel Oysters, I would pour the Sélèque, a grower Champagne from Pierry, near Épernay. It is very dry and chalky, with white flowers, ripe citrus and almond paste. That precise dryness suits the raw oysters.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette. Raw oysters want something very dry and bright, so I would open the Sélèque. It is grower Champagne from Pierry, near Épernay, made by the family that farms it, from its own vineyards across seven villages. It is Extra Brut, Chardonnay and Meunier with a little Pinot Noir, part fermented in oak. It is very dry, chalky and precise, with white flowers, ripe citrus and almond paste. The dryness suits the brine, and the citrus meets the mignonette.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Pecan Redfish, the Cakebread: a round Napa Chardonnay with ripe pear, apple and a touch of vanilla.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Pecan Redfish, I would pour the Cakebread, a Napa Chardonnay from Rutherford. It is round and polished, with ripe pear, apple and a touch of vanilla from oak. Its fresh acidity keeps the crab and the pecan bordelaise bright.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Pecan Redfish, with Louisiana lump crab, pecan bordelaise and cauliflower purée and wilted collard greens. Crab and a rich sauce call for a round white, so I would pour the Cakebread. It is Napa Valley Chardonnay from a family winery in Rutherford, in the heart of the Napa Valley, founded by Jack and Dolores Cakebread. It is round and polished, with ripe pear, apple and a touch of vanilla from oak. Its fresh acidity keeps it balanced against the pecan bordelaise, and the round fruit suits the crab.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 (375 ml)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Ridge: a structured mountain Cabernet with blackcurrant, cedar and savory herbs.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 (375 ml)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Roasted Chateaubriand, I would pour the Ridge Estate Cabernet, from the Santa Cruz Mountains. It is structured rather than plush, with blackcurrant, cedar and savory herbs. Its firm tannin and fresh acidity suit the tender beef.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 (375 ml)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with frascarelli and sauce Espagnole, served for two. Beef wants a Cabernet with structure, so I would pour the Ridge Estate. It comes from Ridge's own vineyards around Monte Bello, high on a ridge in the Santa Cruz Mountains south of San Francisco. It is a mountain Cabernet, savory and fresh rather than ripe and heavy. It is structured rather than plush, with blackcurrant, cedar and graphite, firm tannin and fresh acidity. That frame suits the tender beef and its sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
