@@ -358,5 +358,125 @@
 		"value": "You have the Popcorn Shrimp, small fried Louisiana shrimp with a Crystal gastrique. Salt softens a very dry wine, so I would pour the Rodez Cuvée des Crayères. It is the Extra Brut of the Rodez estate at Ambonnay, a Grand Cru village of Champagne, made from Pinot Noir and Chardonnay. Extra Brut is the drier sibling of Brut. It is very dry, firm and clean, assembled from many wines of several harvests. The fried shrimp brings the salt that softens that dryness, and the bubbles keep each bite clean.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your lamb shank, the Bernardine: Grenache led Châteauneuf-du-Pape, round and generous, with plum, black cherry and garrigue.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your lamb shank, I would pour the Bernardine, Chapoutier’s Châteauneuf-du-Pape, about four fifths Grenache with Syrah and Mourvèdre. It is round and generous, with plum, black cherry and garrigue. That roundness suits the lamb and its spiced jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Lamb Shank en Croûte, a lamb shank daube in puff pastry with a spiced lamb jus. That is a rich, spiced braise, so I would pour the Bernardine. It is Chapoutier’s Châteauneuf-du-Pape, about four fifths Grenache with Syrah and Mourvèdre. The grapes grow on several terroirs of the southern Rhône, the rolled stones of the old river bed among them. The wine is fermented and aged in concrete vats rather than oak. It is round and generous from a hot year, with plum, black cherry and garrigue. That generous fruit suits the braised lamb, and the roundness softens the spice of the jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Altesino Brunello di Montalcino 2020",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Altesino: Brunello, all Sangiovese, firm and bright, with cherry, plum and violet.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Altesino Brunello di Montalcino 2020",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Altesino Brunello, all Sangiovese from several corners of Montalcino, aged in large Slavonian oak casks. It is firm and bright, with cherry, plum and violet. Its acidity suits the rich sauce Espagnole, and its grip suits the beef.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Altesino Brunello di Montalcino 2020",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. Beef with a brown sauce suits a Brunello, so I would pour the Altesino 2020, a classic Brunello di Montalcino from Tuscany. It is all Sangiovese from vineyards in several corners of Montalcino, aged in large Slavonian oak casks before release. The year was warm but never scorching, so it kept its freshness. It is classic Tuscan Sangiovese, made for beef and a rich brown sauce. It is firm and bright, with cherry, plum and violet, and polished tannin. That acidity cuts the rich sauce Espagnole, and the grip suits the tenderloin.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Gonet-Médeville ‘Tradition’ Premier Cru Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your poussin, the Gonet-Médeville: a dry Premier Cru Brut, Chardonnay led, from a family grower estate.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Gonet-Médeville ‘Tradition’ Premier Cru Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your poussin, I would pour the Gonet-Médeville Tradition, a non-vintage Premier Cru Brut from a family grower estate. It is dry and clean, Chardonnay led with Pinot Noir and Meunier. That crisp fizz cuts through the fried hen.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Gonet-Médeville ‘Tradition’ Premier Cru Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Poussin à la Moutarde, a sweet tea-brined and fried Cornish hen with turnips, shallots and a mustard cream sauce. Crisp, fried food wants something dry with bubbles, so I would pour the Gonet-Médeville Tradition. It is the non-vintage Premier Cru Brut of a family grower estate in Champagne, with parcels in eight villages, three of them Grand Cru. It is about 70 percent Chardonnay with Pinot Noir and Meunier, by one retailer’s account. It is dry and clean. The dry bubbles cut the fried crust, and the cream sauce stays light.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Caesar, the Louis Salmon: a dry, crisp Blanc de Blancs, all Chardonnay, for a celebration.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Caesar, I would open the Billecart-Salmon Louis Salmon, a 2009 Blanc de Blancs from the Côte des Blancs. It is all Chardonnay, a dry Brut, crisp and fine. Its fine bubbles suit the Grana Padano and the smoked oyster dressing.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole Caesar, with gem lettuce, smoked oyster dressing, Grana Padano and Leidenheimer crisps. Cheese and salt want something dry and crisp, so I would open the Billecart-Salmon Louis Salmon. It is a vintage Blanc de Blancs from the 2009 harvest, all Chardonnay from the Côte des Blancs, made in stainless steel. The malolactic fermentation is largely blocked, which leaves it crisp and taut. It is a dry Brut, crisp and fine. That crispness suits the Grana Padano and the smoked oyster dressing, and the fine bubbles clear the crisps.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Cru Monplaisir Bordeaux Supérieur 2022",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your hanger steak, the Monplaisir: supple, juicy Merlot led claret, with plum, red berries and cedar.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Cru Monplaisir Bordeaux Supérieur 2022",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your hanger steak, I would pour the Cru Monplaisir, a Merlot led claret from two parcels just outside Margaux. It is supple and juicy, with plum, red berries and cedar. Its juicy fruit suits the beef and the béarnaise.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Cru Monplaisir Bordeaux Supérieur 2022",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole-Spiced Hanger Steak, with a smoked potato pavé, a sunny-side-up egg and béarnaise. Steak and a red wine sauce suit a juicy claret, so I would pour the Cru Monplaisir. It is about three quarters Merlot with Cabernet Sauvignon and Cabernet Franc. The grapes grow in two parcels just outside the Margaux appellation. One is on silt below Château d’Issan, and one is on gravel and clay below Château Margaux. It is supple and juicy, with ripe plum, red berries and cedar. That juicy fruit suits the beef, and the supple tannin sits well with the béarnaise.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
