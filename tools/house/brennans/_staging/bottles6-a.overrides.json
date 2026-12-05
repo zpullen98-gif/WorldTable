@@ -120,6 +120,126 @@
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	},
 	{
+		"target": "wine:Gaja Barbaresco 2012",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Gaja: a polished Barbaresco, all Nebbiolo, with red cherry, rose and tobacco.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Gaja Barbaresco 2012",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Gaja, a Barbaresco from the family winery in the village. It is polished Nebbiolo, with red cherry, rose and tobacco. Its refined tannin and fresh acidity suit the beef and the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Gaja Barbaresco 2012",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. Tender beef like that wants a refined red, so I would pour the Gaja. It is Barbaresco from the family winery in the village of Barbaresco, in Piedmont. Angelo Gaja made the name known around the world. The wine is polished Nebbiolo from the family’s own vineyards, with red cherry, rose and tobacco. It is a modern classic, polished and long. The tannin is refined and the acidity fresh. That tannin suits the tenderloin, and the acidity lifts the rich sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your lamb shank, the Monte Bello: a mountain Cabernet blend with blackcurrant, cedar and graphite.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your lamb shank, I would pour the Monte Bello, a Cabernet blend from high vineyards on limestone in the Santa Cruz Mountains. It has blackcurrant, cedar and graphite, with fresh acidity and firm tannin. That freshness suits the rich lamb and its spiced jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Lamb Shank en Croûte, braised lamb in puff pastry with a spiced jus. That is a classic, savory plate, so I would pour a classic, savory red, the Monte Bello. It is a blend led by Cabernet Sauvignon, with Merlot and a little Petit Verdot and Cabernet Franc. The vineyards are high on limestone in the Santa Cruz Mountains, south of San Francisco, and the wine is aged in American oak. You find blackcurrant, cedar and graphite, with fresh acidity and fine, firm tannin. That firmness stands up to the braised lamb, and the freshness suits the spiced jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your lamb shank, the Biondi Santi: a taut, elegant Brunello with sour cherry, dried rose and leather.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your lamb shank, I would pour the Biondi Santi, a Brunello di Montalcino from the estate where Brunello began. It is Sangiovese, elegant rather than big, with sour cherry, dried rose and leather. Its high acidity and firm tannin suit the braised lamb.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Lamb Shank en Croûte, braised lamb in puff pastry with a spiced jus. It is a long, slow dish, so I would pour the Biondi Santi. It comes from Tenuta Greppo, outside Montalcino, where the family created Brunello in the nineteenth century. The wine is Sangiovese, aged in large Slavonian oak casks. It is the original Brunello, taut and long-lived. It is elegant rather than powerful, with sour cherry, dried rose and leather. High acidity and fine, firm tannin suit the braised lamb, and the acidity lifts the spiced jus.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Jean-Louis Chave Hermitage 2013",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Chave: Hermitage, deep Syrah with blackberry, cassis and smoke.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Jean-Louis Chave Hermitage 2013",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Chave, Hermitage from the family domaine in Mauves, across the river. It is deep Syrah, firm and very long, with blackberry, cassis and smoke. That depth and firmness stand up to the beef and the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Jean-Louis Chave Hermitage 2013",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. That is a classic plate, so I would pour a classic red, the Chave. It is Hermitage, Syrah from the hill of Hermitage, blended from several of its plots. The Chave family makes it at their domaine in Mauves, across the river from the hill. Chave is the name guests ask for when they mean Hermitage. The wine is deep, firm and very long, with blackberry, cassis and smoke. That depth stands up to the tenderloin, and the firm tannin meets the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dominus Estate Napa Valley 2014",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Dominus: Napa Cabernet made with a Bordeaux hand, with blackcurrant, graphite and tobacco.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dominus Estate Napa Valley 2014",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Dominus, a Napa red from the Napanook vineyard at Yountville. It is Cabernet, firm and fine, with blackcurrant, graphite and tobacco. That structure suits the beef, and its savory side suits the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dominus Estate Napa Valley 2014",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. I would pour the Dominus with it. Christian Moueix created the estate on the Napanook vineyard at Yountville, in the Napa Valley. His Bordeaux family is behind Pétrus and Trotanoy, and he makes this wine with a Bordeaux hand. It is Napa grown and Bordeaux minded. The wine is Cabernet Sauvignon with Cabernet Franc and Petit Verdot. It is firm, fine and savory, with blackcurrant, graphite and tobacco. That structure stands up to the tenderloin, and the savory side suits the sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
 		"target": "wine:Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
 		"field": "lines.s10",
 		"op": "set",
