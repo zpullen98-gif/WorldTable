@@ -359,6 +359,126 @@
    "value": "You have the turtle soup, with brown butter spinach, grated egg and aged sherry. Rich soup and sherry want a Champagne with depth, so I would pour the Bollinger. It is the Special Cuvée, a non-vintage Brut from a family-owned house in Aÿ, a village known for Pinot Noir. The blend is led by Pinot Noir with Chardonnay and a little Meunier, partly fermented in oak. The house keeps its older reserve wines in magnum, which adds depth. It is rich and structured, with baked apple, toasted nuts and a firm, dry finish. That nutty depth echoes the sherry and lifts the spinach.",
    "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
    "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:La Rioja Alta ‘Gran Reserva 904’ Rioja 2015",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your hanger steak, the 904 from La Rioja Alta: a silky, savory Rioja, with dried cherry, tobacco and vanilla.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:La Rioja Alta ‘Gran Reserva 904’ Rioja 2015",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your hanger steak, with its Creole seasoning and béarnaise, I would pour the 904 from La Rioja Alta, a Rioja Gran Reserva. It is silky and savory, with dried cherry, tobacco and vanilla. Its mellow tannin and spice suit the seasoning and the smoked potato.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:La Rioja Alta ‘Gran Reserva 904’ Rioja 2015",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Creole-spiced hanger steak, with smoked potato pavé, a sunny-side-up egg and béarnaise. Seasoned beef and smoke want mellow tannin and savory spice, so I would pour the 904 from La Rioja Alta. It is Tempranillo with a little Graciano, from a historic house in Haro, from the 2015 harvest. It was aged about four years in American oak barrels from the house’s own cooperage, then years in bottle. The wine is silky and savory, with dried cherry, tobacco and vanilla, and its tannin is mellow. That gentle tannin and spice meet the Creole seasoning, the smoked potato and the béarnaise.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Graham’s Vintage Port 1983",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your Snickers, the 1983 Graham’s: a sweet, mellow vintage Port, with dried cherry, fig and walnut.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Graham’s Vintage Port 1983",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your Snickers, I would pour the Graham’s from 1983, a declared vintage Port. It is sweet and mellow, with dried cherry, fig and walnut, and a long, nutty finish. Its nutty depth meets the nougat ice cream and the roasted peanuts.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Graham’s Vintage Port 1983",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have The Snickers, with milk chocolate, caramel custard, nougat ice cream and roasted peanuts. Nuts and caramel want a Port whose richness has mellowed into nutty depth, so I would pour the Graham’s from 1983. It comes from the Symington family, whose vintage Ports are known for a rich, ripe style. Graham’s declared 1983 a vintage, and the Port was bottled young and aged in bottle, where it throws a crust. It is sweet and mellow, with dried cherry, fig and walnut, and its tannin has softened. That nutty depth meets the nougat ice cream, the peanuts and the caramel custard.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:François Carillon Puligny-Montrachet 2022",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your crab claws, the Carillon: an elegant Puligny-Montrachet, with citrus, white peach and toasted hazelnut.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:François Carillon Puligny-Montrachet 2022",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your crab claws, with their warm brown butter vinaigrette, I would pour the Carillon, a village Puligny-Montrachet. It is elegant and precise, with citrus, white peach and toasted hazelnut. The toasty depth mirrors the brown butter, and the chalky tension keeps the sweet crab fresh.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:François Carillon Puligny-Montrachet 2022",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Louisiana crab claws, with a warm brown butter vinaigrette and fines herbes. Brown butter wants toasty, nutty depth, and sweet crab wants tension, so I would pour the Carillon. It is a village Puligny-Montrachet from the 2022 harvest. François Carillon comes from a family that has farmed the village for centuries, and he set up his own domaine in 2010. The wine is elegant and precise, with citrus, white peach and toasted hazelnut, and a long finish. The toasty depth mirrors the butter and lifts the herbs, and the chalky tension keeps the crab fresh.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your pecan redfish, the Kongsgaard: a rich, layered Napa Chardonnay, with lemon curd, baked pear and hazelnut.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your pecan redfish, with its lump crab, I would pour the Kongsgaard, a Napa Chardonnay with years in bottle. It is rich and layered yet fresh, with lemon curd, baked pear and hazelnut. Its power stands up to the pecan bordelaise and the crab.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the pecan redfish, with lump crab and a pecan bordelaise. Pecans and crab want weight with some age behind it, so I would pour the Kongsgaard. It is Chardonnay from the family winery of John Kongsgaard in the Napa Valley, from 2016. It is made in small amounts in a rich, long-aging style, and the years in bottle have added depth. The wine is rich and layered yet fresh, with lemon curd, baked pear and hazelnut, and a very long finish. That power stands up to the pecan bordelaise and the lump crab.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Château Musar Bekaa Valley 2003",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your lamb shank, the Musar: a silky Lebanese red, with dried cherry, fig and spice.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Château Musar Bekaa Valley 2003",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your lamb shank, with its spiced jus and puff pastry, I would pour the Musar, a red from the Bekaa Valley in Lebanon. It is silky and savory, with dried cherry, fig and spice. Its lively acidity cuts the pastry, and it suits spiced lamb.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+  },
+  {
+   "target": "wine:Château Musar Bekaa Valley 2003",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the lamb shank en croûte, a daube of lamb in puff pastry with a spiced lamb jus. Spiced lamb wants a red with savor and lively acidity, so I would pour the Musar. Château Musar was founded in Lebanon by Gaston Hochar and made famous by his son Serge. It is Cabernet Sauvignon, Cinsault and Carignan from the high Bekaa Valley, aged in oak and bottle for years before release. This is the 2003. The wine is silky, with dried cherry, fig and spice, and a wild, savory edge. That savory edge suits the spiced jus, and the acidity cuts the pastry.",
+   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
   }
  ]
 }
