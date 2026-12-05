@@ -3,7 +3,7 @@
    number of served dishes whose pairing names them (first pick, second pick, the bottle ladder's
    value, classic, splurge and half tiers); Christmas Eve dishes are left out of the count by default
    (--christmas-eve counts them), and the wines of the files named by --exclude (by default the first
-   batch, research/bottles-batch1.json) are left out of the list; ties by price order (the bottle price, lowest first, then
+   two batches, research/bottles-batch1.json and bottles-batch2.json) are left out of the list; ties by price order (the bottle price, lowest first, then
    the house's own order). A served dish is one outside a Past section. Writes the top N, with counts,
    to a JSON file. A report that writes only the file asked for.
 
@@ -17,14 +17,14 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
-	console.log('rank-bottles.mjs: rank served wines not poured by the glass or in a tasting by the dishes that name them.\n\n  --file <path>  the built house (default brennans/house.json)\n  --top <n>      how many to keep (default 40)\n  --out <path>   the file to write (default brennans/research/bottles-batch2.json)\n  --exclude <a,b> files whose top list is left out (default brennans/research/bottles-batch1.json)\n  --christmas-eve  count the Christmas Eve dishes too (by default they are left out of the count)');
+	console.log('rank-bottles.mjs: rank served wines not poured by the glass or in a tasting by the dishes that name them.\n\n  --file <path>  the built house (default brennans/house.json)\n  --top <n>      how many to keep (default 40)\n  --out <path>   the file to write (default brennans/research/bottles-batch3.json)\n  --exclude <a,b> files whose top list is left out (default batch1 and batch2)\n  --christmas-eve  count the Christmas Eve dishes too (by default they are left out of the count)');
 	process.exit(0);
 }
 const opt = (name, dflt) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : dflt; };
 const FILE = opt('--file', path.join(here, 'brennans/house.json'));
 const TOP = Number(opt('--top', '40'));
-const OUT = opt('--out', path.join(here, 'brennans/research/bottles-batch2.json'));
-const EXCL = opt('--exclude', path.join(here, 'brennans/research/bottles-batch1.json')).split(',').filter(Boolean);
+const OUT = opt('--out', path.join(here, 'brennans/research/bottles-batch3.json'));
+const EXCL = opt('--exclude', path.join(here, 'brennans/research/bottles-batch1.json') + ',' + path.join(here, 'brennans/research/bottles-batch2.json')).split(',').filter(Boolean);
 const XMAS = args.includes('--christmas-eve');
 if (!fs.existsSync(FILE)) { console.error('rank-bottles: ' + FILE + ': missing'); process.exit(1); }
 const house = JSON.parse(fs.readFileSync(FILE, 'utf8'));
