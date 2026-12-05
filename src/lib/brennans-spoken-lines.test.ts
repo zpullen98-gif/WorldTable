@@ -2,7 +2,8 @@
  * spokenLineProblems, a report over every served wine's timed lines (s10, s20, s45), never a gate.
  * Each code is proved on a wine of its own, said wrongly and then said to the standard; then the
  * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none,
- * nor do the 40 bottles (bottles-a and bottles-b), nor the 40 of the second batch (bottles-2). */
+ * nor do the 40 bottles (bottles-a and bottles-b), nor the 40 of the second batch (bottles-2),
+ * nor the 40 of the third (bottles-3). */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -239,6 +240,56 @@ describe('the spoken line lint', () => {
 			'Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV',
 			'Grgich Hills ‘Violetta’ Late Harvest Napa Valley 2012 (375 ml)',
 			'Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023'
+		];
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
+		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));
+		expect(wines.map((w) => w.name).sort()).toEqual([...BOTTLES].sort());
+		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
+		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+
+	it('finds none of the nine in the third 40 bottles written to the tableside standard (bottles-3, December 2026)', () => {
+		const BOTTLES = [
+			'Do Ferreiro ‘Cepas Vellas’ Albariño Rías Baixas 2018',
+			'Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022',
+			'Chateau Montelena Chardonnay Napa Valley 2023',
+			'Produttori del Barbaresco ‘Asili’ Barbaresco 2019',
+			'Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987',
+			'Kracher ‘Cuvée’ Auslese Burgenland 2017',
+			'Riveyrac Rivesaltes 1975',
+			'Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020',
+			'Château Climens Barsac Premier Cru Classé 2010',
+			'Graham’s Vintage Port 2000',
+			'Domaine Paul Pillot ‘Le Charmois’ Saint-Aubin Premier Cru 2022',
+			'Château Suduiraut Sauternes Premier Cru Classé 2010',
+			'Keller ‘PIUS’ Auslese Rheinhessen 2022 (375 ml)',
+			'Domaine Henri Gouges ‘Les Pruliers’ Nuits-Saint-Georges Premier Cru 2016',
+			'Bollinger ‘Special Cuvée’ Brut NV',
+			'La Rioja Alta ‘Gran Reserva 904’ Rioja 2015',
+			'Graham’s Vintage Port 1983',
+			'François Carillon Puligny-Montrachet 2022',
+			'Kongsgaard Chardonnay Napa Valley 2016',
+			'Château Musar Bekaa Valley 2003',
+			'Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014',
+			'Niepoort Vintage Port 1987',
+			'Franz Hirtzberger ‘Honivogl’ Grüner Veltliner Smaragd 2022',
+			'Domaine Georges Roumier ‘Clos de la Bussière’ Morey-Saint-Denis Premier Cru 2014',
+			'Bartolo Mascarello Barolo 2017',
+			'Bollinger ‘PNTX20’ Brut NV',
+			'Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015',
+			'Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022',
+			'F.E. Trimbach Pinot Gris ‘Réserve Personnelle’ 2007',
+			'Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014',
+			'Château d’Yquem Sauternes 2015 (375 ml)',
+			'Château d’Yquem Sauternes 2016 (375 ml)',
+			'Domaine Jean Grivot Echézeaux Grand Cru 2011',
+			'Giuseppe Quintarelli Recioto della Valpolicella Classico 1997',
+			'Château Gilette ‘Crème de Tête’ Sauternes 1989',
+			'Taylor Fladgate Vintage Port 1977',
+			'J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Auslese Goldkapsel 2015 (1.5 L magnum)',
+			'Rare Champagne ‘Rare’ Brut 2013',
+			'Domaine du Pélican Vin Jaune Arbois 2016',
+			'Château d’Yquem Sauternes 2007'
 		];
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
 		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));

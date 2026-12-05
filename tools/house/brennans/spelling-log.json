@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1056,
+	"count": 1047,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -1019,22 +1019,6 @@
 			]
 		},
 		{
-			"path": "model.wines[99].lines.s20",
-			"before": "Château d’Yquem 2015 is Sauternes, Sémillon-led with Sauvignon Blanc from grapes shrivelled by noble rot: apricot, candied orange, saffron and honey, rich enough for the mascarpone mousse of the Framboise French Toast, with acidity to keep the brioche light.",
-			"after": "Château d’Yquem 2015 is Sauternes, Sémillon-led with Sauvignon Blanc from grapes shriveled by noble rot: apricot, candied orange, saffron and honey, rich enough for the mascarpone mousse of the Framboise French Toast, with acidity to keep the brioche light.",
-			"words": [
-				"shrivelled"
-			]
-		},
-		{
-			"path": "model.wines[99].lines.s45",
-			"before": "Château d’Yquem Sauternes 2015 is led by Sémillon, with Sauvignon Blanc, from grapes noble rot has shrivelled, taken berry by berry as the pickers pass through the vines many times; in poor years no Yquem is made. The 2015 tastes of apricot, candied orange, saffron, honey and vanilla, luscious, with fresh acidity and a very long finish. Its richness meets the mascarpone mousse and raspberry coulis, so it is the celebration bottle for the Framboise French Toast. We pour 2 to 3 oz at 50 to 54°F in a white wine glass and recork it. The 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur.",
-			"after": "Château d’Yquem Sauternes 2015 is led by Sémillon, with Sauvignon Blanc, from grapes noble rot has shriveled, taken berry by berry as the pickers pass through the vines many times; in poor years no Yquem is made. The 2015 tastes of apricot, candied orange, saffron, honey and vanilla, luscious, with fresh acidity and a very long finish. Its richness meets the mascarpone mousse and raspberry coulis, so it is the celebration bottle for the Framboise French Toast. We pour 2 to 3 oz at 50 to 54°F in a white wine glass and recork it. The 1855 classification gave Yquem a rank of its own, Premier Cru Supérieur.",
-			"words": [
-				"shrivelled"
-			]
-		},
-		{
 			"path": "model.wines[103].lines.s45",
 			"before": "Jean Foillard Côte du Py Morgon 2023, in magnum, is Gamay from old vines on the Côte du Py, the schist hill at the heart of Morgon, a Beaujolais cru. Made with whole bunches, native yeasts and little sulphur, then aged in old Burgundy barrels, it gives dark cherry, raspberry, violet and an earthy depth, with silky tannin and lively acidity. Light enough for fish and deep enough for duck, mushrooms or cheese, it suits a table of mixed plates. We serve it slightly cool, 55 to 58°F, in a Burgundy bowl. The Gang of Four of Morgon followed the oenologist Jules Chauvet back to these old ways.",
 			"after": "Jean Foillard Côte du Py Morgon 2023, in magnum, is Gamay from old vines on the Côte du Py, the schist hill at the heart of Morgon, a Beaujolais cru. Made with whole bunches, native yeasts and little sulfur, then aged in old Burgundy barrels, it gives dark cherry, raspberry, violet and an earthy depth, with silky tannin and lively acidity. Light enough for fish and deep enough for duck, mushrooms or cheese, it suits a table of mixed plates. We serve it slightly cool, 55 to 58°F, in a Burgundy bowl. The Gang of Four of Morgon followed the oenologist Jules Chauvet back to these old ways.",
@@ -1083,33 +1067,9 @@
 			]
 		},
 		{
-			"path": "model.wines[147].lines.s45",
-			"before": "Do Ferreiro ‘Cepas Vellas’ Albariño Rías Baixas 2018 comes from the cool, coastal Salnés valley of Rías Baixas, on Galicia’s Atlantic shore. Cepas Vellas means old vines, here a plot of very old Albariño on granite, made with a light hand for texture and salt rather than perfume: lemon, white peach and sea spray with a savoury, stony depth, and the 2018 has years in bottle. Its salt and depth meet the smoked oyster dressing, so it is the classic bottle for the Creole Caesar. We pour it at 48 to 52°F in a white wine glass, briefly iced. Ferreiro is the Galician word for a blacksmith.",
-			"after": "Do Ferreiro ‘Cepas Vellas’ Albariño Rías Baixas 2018 comes from the cool, coastal Salnés valley of Rías Baixas, on Galicia’s Atlantic shore. Cepas Vellas means old vines, here a plot of very old Albariño on granite, made with a light hand for texture and salt rather than perfume: lemon, white peach and sea spray with a savory, stony depth, and the 2018 has years in bottle. Its salt and depth meet the smoked oyster dressing, so it is the classic bottle for the Creole Caesar. We pour it at 48 to 52°F in a white wine glass, briefly iced. Ferreiro is the Galician word for a blacksmith.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[147].lines.sale",
 			"before": "Cepas Vellas is Albariño from vines older than the appellation, on the Galician coast: lemon, white peach and sea spray with a savoury, stony depth. It is the classic bottle for the Creole Caesar, poured by the bottle.",
 			"after": "Cepas Vellas is Albariño from vines older than the appellation, on the Galician coast: lemon, white peach and sea spray with a savory, stony depth. It is the classic bottle for the Creole Caesar, poured by the bottle.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[151].lines.s45",
-			"before": "Kongsgaard Chardonnay Napa Valley 2016 comes from a small family winery in the Napa Valley making Chardonnay in a rich style built to age in bottle like great white Burgundy. The 2016 has a decade on it: honey, hazelnut, baked pear and lemon curd, with a smoky, savoury depth, rich and layered yet fresh, with a long finish. It has the power for the pecan bordelaise and the lump crab, so it is the celebration bottle for the Pecan Redfish. We pour it barely chilled, 52 to 55°F, in a large white Burgundy bowl, and let it open. Its rare collector’s bottling is called The Judge.",
-			"after": "Kongsgaard Chardonnay Napa Valley 2016 comes from a small family winery in the Napa Valley making Chardonnay in a rich style built to age in bottle like great white Burgundy. The 2016 has a decade on it: honey, hazelnut, baked pear and lemon curd, with a smoky, savory depth, rich and layered yet fresh, with a long finish. It has the power for the pecan bordelaise and the lump crab, so it is the celebration bottle for the Pecan Redfish. We pour it barely chilled, 52 to 55°F, in a large white Burgundy bowl, and let it open. Its rare collector’s bottling is called The Judge.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[157].lines.s10",
-			"before": "Domaine du Pélican Vin Jaune from Arbois in the Jura: nutty and savoury, made for the sherry in the Turtle Soup.",
-			"after": "Domaine du Pélican Vin Jaune from Arbois in the Jura: nutty and savory, made for the sherry in the Turtle Soup.",
 			"words": [
 				"savoury"
 			]
@@ -1206,14 +1166,6 @@
 			"path": "model.wines[212].lines.s45",
 			"before": "Il Poggione Brunello di Montalcino 2018 is Sangiovese alone, grown around Sant’Angelo in Colle, a hamlet in the warm southern sector of Montalcino, south of Siena. It is aged in large oak casks and released only after five years, as Brunello must be. At eight years: dark cherry, plum, dried herbs, leather and a little balsamic warmth, with firm tannin and bright acidity. It wants beef and rich, savoury sauces, roast lamb and aged cheese. We decant it forty-five minutes to an hour ahead and pour it at 60 to 64°F in a large Bordeaux glass. The estate has been in one family since the late 1800s.",
 			"after": "Il Poggione Brunello di Montalcino 2018 is Sangiovese alone, grown around Sant’Angelo in Colle, a hamlet in the warm southern sector of Montalcino, south of Siena. It is aged in large oak casks and released only after five years, as Brunello must be. At eight years: dark cherry, plum, dried herbs, leather and a little balsamic warmth, with firm tannin and bright acidity. It wants beef and rich, savory sauces, roast lamb and aged cheese. We decant it forty-five minutes to an hour ahead and pour it at 60 to 64°F in a large Bordeaux glass. The estate has been in one family since the late 1800s.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[214].lines.s45",
-			"before": "La Rioja Alta Gran Reserva 904 Rioja 2015 is Tempranillo with a little Graciano from Rioja Alta, made in the station quarter of Haro. It spends about four years in American oak barrels from the house’s own cooperage, then years in bottle before release: silky and savoury, with dried cherry, strawberry, tobacco, vanilla, leather and sweet spice, mellow tannin and a long finish. It is the classic bottle for the Creole-Spiced Hanger Steak, its spice meeting the Creole seasoning. We decant it gently twenty minutes ahead, leaving any sediment behind, and pour it at 60 to 64°F in a Bordeaux glass. The name marks the house’s merger in 1904.",
-			"after": "La Rioja Alta Gran Reserva 904 Rioja 2015 is Tempranillo with a little Graciano from Rioja Alta, made in the station quarter of Haro. It spends about four years in American oak barrels from the house’s own cooperage, then years in bottle before release: silky and savory, with dried cherry, strawberry, tobacco, vanilla, leather and sweet spice, mellow tannin and a long finish. It is the classic bottle for the Creole-Spiced Hanger Steak, its spice meeting the Creole seasoning. We decant it gently twenty minutes ahead, leaving any sediment behind, and pour it at 60 to 64°F in a Bordeaux glass. The name marks the house’s merger in 1904.",
 			"words": [
 				"savoury"
 			]
@@ -1328,30 +1280,6 @@
 			"after": "Piedrasassi makes this Bien Nacido Syrah the Northern Rhône way, black cherry, black pepper, smoked meat and olive, savory and fresh. It loves lamb and grilled red meat, decanted twenty minutes ahead and poured by the bottle.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[244].lines.s20",
-			"before": "Château Musar is Cabernet Sauvignon, Cinsault and Carignan grown high in Lebanon’s Bekaa Valley: our 2003 is dried cherry, fig, spice, leather and incense, silky and savoury, lovely with the Lamb Shank en Croûte or the Cheese Board.",
-			"after": "Château Musar is Cabernet Sauvignon, Cinsault and Carignan grown high in Lebanon’s Bekaa Valley: our 2003 is dried cherry, fig, spice, leather and incense, silky and savory, lovely with the Lamb Shank en Croûte or the Cheese Board.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[244].lines.s45",
-			"before": "Château Musar Bekaa Valley 2003 blends Cabernet Sauvignon, Cinsault and Carignan from vines at around a thousand metres in Lebanon’s Bekaa Valley. It is made at Ghazir, near the coast, and aged in oak and bottle for about seven years before release. Now twenty-three: dried cherry, fig and spice, leather and incense, silky and wild: our celebration bottle for the Lamb Shank en Croûte. We stand it upright ahead, decant it off the sediment thirty minutes before pouring and serve it at 60 to 64°F in a large Bordeaux glass. Gaston Hochar founded the estate in 1930, and it kept making wine through fifteen years of civil war.",
-			"after": "Château Musar Bekaa Valley 2003 blends Cabernet Sauvignon, Cinsault and Carignan from vines at around a thousand meters in Lebanon’s Bekaa Valley. It is made at Ghazir, near the coast, and aged in oak and bottle for about seven years before release. Now twenty-three: dried cherry, fig and spice, leather and incense, silky and wild: our celebration bottle for the Lamb Shank en Croûte. We stand it upright ahead, decant it off the sediment thirty minutes before pouring and serve it at 60 to 64°F in a large Bordeaux glass. Gaston Hochar founded the estate in 1930, and it kept making wine through fifteen years of civil war.",
-			"words": [
-				"metres"
-			]
-		},
-		{
-			"path": "model.wines[252].lines.s20",
-			"before": "Château Climens is Barsac made from Sémillon alone, grapes shrivelled by noble rot: candied lemon, apricot, pineapple and honey, sweet and rich but lifted, so its citrus meets the yuzu and lemon of the Lemon Tart and its honey suits the toasted meringue.",
-			"after": "Château Climens is Barsac made from Sémillon alone, grapes shriveled by noble rot: candied lemon, apricot, pineapple and honey, sweet and rich but lifted, so its citrus meets the yuzu and lemon of the Lemon Tart and its honey suits the toasted meringue.",
-			"words": [
-				"shrivelled"
 			]
 		},
 		{
