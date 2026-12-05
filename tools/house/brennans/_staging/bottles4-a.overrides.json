@@ -358,5 +358,125 @@
   "value": "You have the Creole-spiced hanger steak, with smoked potato pavé, a sunny-side-up egg and béarnaise. Beef with smoke wants ripe fruit and soft tannin, so I would pour the Caymus Napa Valley Cabernet. It is Cabernet Sauvignon from the Wagner family, made in a ripe, plush style from the 2023 harvest. It is full bodied and generous, with black cherry, cassis and cocoa, and its tannin is soft and velvety. That ripe fruit meets the beef and the Creole seasoning, and the soft tannin goes well with the smoked potato and the béarnaise.",
   "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
   "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)",
+  "field": "lines.s10",
+  "op": "set",
+  "value": "With your seafood gumbo, the Bollinger Special Cuvée in magnum: full, rich, dry Champagne with toasty depth.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)",
+  "field": "lines.s20",
+  "op": "set",
+  "value": "For your seafood gumbo, I would pour the Bollinger Special Cuvée in magnum. It is a full, rich style of dry Champagne, with toasty depth and firm acidity. That richness holds up to the roux and the andouille, and the acidity keeps the rice fresh.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)",
+  "field": "lines.s45",
+  "op": "set",
+  "value": "You have the seafood gumbo, with shrimp, crab, oysters, andouille and popcorn rice. A rich gumbo wants a Champagne with depth, so I would pour the Bollinger Special Cuvée in magnum. It is the house’s non-vintage Brut, led by Pinot Noir with Chardonnay and Meunier, and partly fermented in old oak. The wine is full and rich, dry, with toasty depth and firm acidity. Bollinger builds it on reserve wines kept in magnum. That richness carries through the whole bowl, and the firm acidity keeps each spoonful fresh.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Taittinger ‘La Francaise’ Brut NV (3 L double magnum)",
+  "field": "lines.s10",
+  "op": "set",
+  "value": "With your crab claws, the Taittinger La Française in double magnum: dry, fresh and elegant, with fine bubbles.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Taittinger ‘La Francaise’ Brut NV (3 L double magnum)",
+  "field": "lines.s20",
+  "op": "set",
+  "value": "For your crab claws in warm brown butter, I would pour the Taittinger La Française in double magnum. It is dry, fresh and elegant, with fine bubbles, from the house’s non-vintage Brut. Its freshness suits the sweet crab and cuts through the butter.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Taittinger ‘La Francaise’ Brut NV (3 L double magnum)",
+  "field": "lines.s45",
+  "op": "set",
+  "value": "You have the Louisiana crab claws, warm in brown butter with fines herbes. Crab and butter want a Champagne that is fresh, so I would pour the Taittinger La Française in double magnum. It is the house’s non-vintage Brut, rich in Chardonnay for a house Brut, with Pinot Noir and Meunier. That is where its elegance comes from. It is dry and fresh, with fine bubbles. Its freshness suits the crab and cuts through the brown butter. One bottle can carry a party from the first toast to the main course.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Château Rayas Châteauneuf-du-Pape 2011",
+  "field": "lines.s10",
+  "op": "set",
+  "value": "With your lamb shank, the Rayas Châteauneuf: silky, perfumed Grenache with strawberry, raspberry and kirsch.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Château Rayas Châteauneuf-du-Pape 2011",
+  "field": "lines.s20",
+  "op": "set",
+  "value": "For your lamb shank en croûte, I would pour the Rayas, a Châteauneuf-du-Pape of Grenache alone. It is translucent, silky and perfumed, with strawberry, raspberry and kirsch. It is closer to Burgundy than to the Rhône in feel, and it suits the lamb.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Château Rayas Châteauneuf-du-Pape 2011",
+  "field": "lines.s45",
+  "op": "set",
+  "value": "You have the lamb shank en croûte, a daube under puff pastry with a spiced lamb jus. Lamb wants a red with perfume and silk more than weight, so I would pour the Rayas. It is Châteauneuf-du-Pape from the Reynaud family, all Grenache, from sandy soils in cool, wooded parcels, from the 2011 harvest. It is translucent, silky and perfumed, with strawberry, raspberry and kirsch, and then rose, spice and earth. It is more Burgundy than Rhône in feel. That silk and spice meet the lamb and its jus without overpowering them.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Harlan Estate Oakville 2006",
+  "field": "lines.s10",
+  "op": "set",
+  "value": "With your Chateaubriand, the Harlan Estate: dense yet silky Napa Cabernet with blackcurrant, cedar and graphite.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Harlan Estate Oakville 2006",
+  "field": "lines.s20",
+  "op": "set",
+  "value": "For your Chateaubriand, I would pour the Harlan Estate, a Cabernet Sauvignon-led blend from the hills above Oakville. It is dense yet silky, with blackcurrant, cedar and graphite, and a very long finish. That silk and depth suit a great steak.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Harlan Estate Oakville 2006",
+  "field": "lines.s45",
+  "op": "set",
+  "value": "You have the roasted Chateaubriand, tender beef tenderloin with frascarelli and sauce Espagnole. A great steak on a great occasion wants a wine with depth and silk, so I would pour the Harlan Estate. It is a Cabernet Sauvignon-led blend with the other Bordeaux grapes, from the hillside estate Bill Harlan founded above Oakville, from the 2006 harvest. It is aged in new French oak. It is dense yet silky, with blackcurrant, cedar and graphite, and a very long finish. That silk and depth meet the tenderloin, and the cedar suits the sauce.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+  "field": "lines.s10",
+  "op": "set",
+  "value": "With your pecan redfish, the Leflaive Chevalier-Montrachet: stony, powerful Chardonnay with lemon curd, white flowers and hazelnut.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+  "field": "lines.s20",
+  "op": "set",
+  "value": "For your pecan redfish with its lump crab, I would pour the Leflaive Chevalier-Montrachet, a Grand Cru from Puligny. It is stony and powerful, with lemon curd, white flowers and hazelnut. That hazelnut echoes the pecan, and the power holds up to the bordelaise.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+ },
+ {
+  "target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+  "field": "lines.s45",
+  "op": "set",
+  "value": "You have the pecan redfish, with lump crab, pecan bordelaise, cauliflower purée and wilted collard greens. Rich seafood in a rich sauce wants a white with real power and depth, so I would pour the Leflaive Chevalier-Montrachet. It is Chardonnay from a Grand Cru in Puligny-Montrachet, made by Domaine Leflaive, from the 2015 harvest. It is stony and powerful, with lemon curd, white flowers and hazelnut, and a smoky mineral depth. Its layers keep unfolding for minutes after each sip. That hazelnut echoes the pecan, and the power holds up to the bordelaise.",
+  "reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+  "source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
  }
 ]
