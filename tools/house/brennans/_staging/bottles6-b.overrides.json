@@ -358,5 +358,125 @@
 		"value": "You have the Creole Hanger Steak, with housemade Creole spice, Madeira-glazed broccolini and chili crisp. A rich steak wants a ripe, polished red, so I would open the Duckhorn magnum. It holds two bottles, enough for a table sharing the wine. It is Napa Valley Cabernet Sauvignon from vineyards across the valley, aged in oak, from the winery best known for Merlot. It is ripe and polished, with blackcurrant, black cherry and cocoa, and firm but rounded tannin. That tannin holds up to the steak, and the ripe fruit meets the Creole spice.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dow’s Vintage Port 1985",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your shells and cheese, the Dow’s 1985 Vintage Port: sweet but mellow, with dried plum, fig and cedar.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dow’s Vintage Port 1985",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your shells and cheese, I would open the Dow’s 1985, a declared vintage Port from the Symington house, in a drier style. It is sweet but mellow, with dried plum, fig and cedar. That mellow sweetness suits the salty cheeses.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dow’s Vintage Port 1985",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Shells & Cheese, with a Mimolette fondue and Grana Padano. Salty cheese wants a mellow, sweet wine, so I would open the Dow’s 1985 Vintage Port. Dow’s is a house of the Symington family, known for vintage Ports in a drier style. Quinta do Bomfim is its home estate in the Douro. This is a declared vintage, sweet but mellow, with dried plum, fig and cedar, the tannin softened and the finish long. That sweetness answers the salt of the cheeses, and the softened tannin leaves the cheese to speak.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your poussin, the Foillard magnum: Morgon Gamay, fresh and lively, with plum, crushed stone and an earthy edge.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your poussin, I would open the Foillard magnum, a Morgon from the Côte du Py hill in Beaujolais. It is Gamay, light in body and tannin, with bright acidity, plum and crushed stone. That freshness cuts the fried hen and the mustard cream.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2024 (1.5 L magnum)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Poussin à la Moutarde, a sweet tea-brined, fried Cornish hen with turnips, shallots and a mustard cream sauce. Fried hen and cream want a fresh red with bright acidity, so I would open the Foillard magnum. It is Gamay from the Côte du Py, the hill at the center of Morgon in Beaujolais, made with whole bunches and native yeasts. The wine is light in body and tannin, with plum, crushed stone and an earthy edge. That freshness cuts the fried hen and the cream, and the earthy edge suits the turnips and shallots.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Auguste Clape Cornas 2016",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your hanger steak, the Clape: Cornas, pure Syrah with blackberry, violet and pepper, and firm tannin.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Auguste Clape Cornas 2016",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your hanger steak, I would pour the Clape, a Cornas from the granite slopes of the Northern Rhône. The Clape family makes it in the traditional way. It is Syrah with blackberry, violet and pepper, and firm tannin. That pepper and tannin suit the Creole spice and the steak.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Auguste Clape Cornas 2016",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole Hanger Steak, with housemade Creole spice, Madeira-glazed broccolini and chili crisp. Pepper and spice on a steak want a peppery, firm red, so I would pour the Clape. It is Cornas, Syrah from the steep granite amphitheater at the south of the Northern Rhône, from the Clape family estate. They make it the traditional way, with whole bunches and old casks. You find blackberry, violet and pepper, with firm tannin that is opening. That pepper meets the Creole spice, and the tannin holds up to the steak.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your raw oysters, the Ace of Spades: dry, ripe Champagne in the gold bottle, with white peach, brioche and honey.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your raw oysters, I would open the Armand de Brignac, the gold Ace of Spades bottle from the Cattier family. It is a dry Brut, ripe and generous, with white peach, brioche and honey. Its dry style and soft, creamy mousse suit the oysters.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette. For a big celebration at your table, I would open the Armand de Brignac, the gold Ace of Spades. The Cattier family makes it in Chigny-les-Roses on the Montagne de Reims, from Pinot Noir, Chardonnay and Meunier. It is a dry Brut, ripe and generous, with white peach, brioche and honey, and a soft, creamy mousse. The bottle is opaque gold with a pewter ace of spades. That dry style keeps the oysters clean, and the soft bubbles cushion the chile.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Pichon Lalande: silky Pauillac with cassis, cedar and tobacco, elegant and long.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Pichon Lalande, a second growth from Pauillac. It has more Merlot than its neighbors, and it is silky and elegant, with cassis, cedar and tobacco. Its silky tannin has depth for the tenderloin and the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. A classic beef course calls for a classic Pauillac, so I would pour the Pichon Lalande. It is a second growth of the 1855 classification, across the road from Château Latour. It carries more Merlot than its neighbors, and Louis Roederer has owned it since 2007. It is silky and elegant, with cassis, cedar and tobacco, and the tannin is resolved, with a long, elegant finish. That silk has depth for the tenderloin and the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
