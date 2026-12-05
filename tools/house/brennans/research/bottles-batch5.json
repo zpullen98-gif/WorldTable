@@ -1,0 +1,326 @@
+{
+ "about": "Served wines ranked by their spoken line findings (engine spokenLineProblems), most first; ties by bottle price.",
+ "candidates": 100,
+ "top": [
+  {
+   "rank": 1,
+   "id": "w-59fn16w9",
+   "name": "Joseph Phelps ‘Insignia’ Napa Valley 2013",
+   "section": "California Cabernet and Napa",
+   "bottle": "$440",
+   "findings": 6
+  },
+  {
+   "rank": 2,
+   "id": "w-nhg7xn40",
+   "name": "Caymus ‘Special Selection’ Napa Valley Cabernet Sauvignon 2018",
+   "section": "California Cabernet and Napa",
+   "bottle": "$480",
+   "findings": 6
+  },
+  {
+   "rank": 3,
+   "id": "w-lm7mggqk",
+   "name": "Domaine Roulot Meursault 2022",
+   "section": "White Burgundy",
+   "bottle": "$500",
+   "findings": 6
+  },
+  {
+   "rank": 4,
+   "id": "w-b3lm4k76",
+   "name": "Jacques Selosse ‘Initial’ Blanc de Blancs Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$560",
+   "findings": 6
+  },
+  {
+   "rank": 5,
+   "id": "w-sven7j3q",
+   "name": "Krug ‘Grande Cuvée 170th Edition’ Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$615",
+   "findings": 6
+  },
+  {
+   "rank": 6,
+   "id": "w-0jfgq158",
+   "name": "Domaine Coche-Dury Bourgogne Blanc 2022",
+   "section": "White Burgundy",
+   "bottle": "$690",
+   "findings": 6
+  },
+  {
+   "rank": 7,
+   "id": "w-itryoukh",
+   "name": "Louis Roederer ‘Cristal’ Brut 2015",
+   "section": "Champagne bottles",
+   "bottle": "$775",
+   "findings": 6
+  },
+  {
+   "rank": 8,
+   "id": "w-v4b3ntfe",
+   "name": "Opus One Napa Valley 2010",
+   "section": "California Cabernet and Napa",
+   "bottle": "$775",
+   "findings": 6
+  },
+  {
+   "rank": 9,
+   "id": "w-qwxby6pq",
+   "name": "Vega Sicilia ‘Único’ Ribera del Duero 2009",
+   "section": "Italy and Spain",
+   "bottle": "$850",
+   "findings": 6
+  },
+  {
+   "rank": 10,
+   "id": "w-lyikt99y",
+   "name": "E. Guigal ‘La Mouline’ Côte-Rôtie 2012",
+   "section": "Rhône",
+   "bottle": "$1100",
+   "findings": 6
+  },
+  {
+   "rank": 11,
+   "id": "w-1mkmk9j0",
+   "name": "Domaine de la Romanée-Conti Echézeaux Grand Cru 2015",
+   "section": "Red Burgundy",
+   "bottle": "$1650",
+   "findings": 6
+  },
+  {
+   "rank": 12,
+   "id": "w-d32b1nsu",
+   "name": "Château Lafite-Rothschild Pauillac 1er Cru Classé 2004",
+   "section": "Bordeaux",
+   "bottle": "$2100",
+   "findings": 6
+  },
+  {
+   "rank": 13,
+   "id": "w-aip7138a",
+   "name": "Domaine Armand Rousseau ‘Clos Saint Jacques’ Gevrey-Chambertin Premier Cru 2019",
+   "section": "Red Burgundy",
+   "bottle": "$2300",
+   "findings": 6
+  },
+  {
+   "rank": 14,
+   "id": "w-kn4fuubp",
+   "name": "Domaine de la Romanée-Conti La Tâche Grand Cru 2012",
+   "section": "Red Burgundy",
+   "bottle": "$3800",
+   "findings": 6
+  },
+  {
+   "rank": 15,
+   "id": "w-au9xfxhe",
+   "name": "Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014",
+   "section": "Red Burgundy",
+   "bottle": "$12500",
+   "findings": 6
+  },
+  {
+   "rank": 16,
+   "id": "w-ht606i8l",
+   "name": "Elena Walch Pinot Grigio Alto Adige 2025",
+   "section": "Other whites",
+   "bottle": "$55",
+   "findings": 5
+  },
+  {
+   "rank": 17,
+   "id": "w-lx0lfo3w",
+   "name": "Jansz ‘Premier Cuvée’ Brut Tasmania 2022",
+   "section": "Champagne bottles",
+   "bottle": "$65",
+   "findings": 5
+  },
+  {
+   "rank": 18,
+   "id": "w-iawg2ni8",
+   "name": "Chapel Down Rosé Brut Kent NV",
+   "section": "Champagne bottles",
+   "bottle": "$75",
+   "findings": 5
+  },
+  {
+   "rank": 19,
+   "id": "w-7d8ok78c",
+   "name": "Domaine Daulny Sancerre 2024",
+   "section": "Other whites",
+   "bottle": "$80",
+   "findings": 5
+  },
+  {
+   "rank": 20,
+   "id": "w-tqbjr0q6",
+   "name": "Piedrasassi ‘Bien Nacido Vineyard’ Santa Maria Valley Syrah 2021",
+   "section": "Other reds",
+   "bottle": "$80",
+   "findings": 5
+  },
+  {
+   "rank": 21,
+   "id": "w-ev3v8m4g",
+   "name": "Trimbach Riesling Réserve 2020",
+   "section": "Other whites",
+   "bottle": "$85",
+   "findings": 5
+  },
+  {
+   "rank": 22,
+   "id": "w-kspquur7",
+   "name": "Domaine Huet Pétillant Vouvray 2019",
+   "section": "Champagne bottles",
+   "bottle": "$90",
+   "findings": 5
+  },
+  {
+   "rank": 23,
+   "id": "w-v9cdsc5q",
+   "name": "Fattoria di Fèlsina Chianti Classico 2022",
+   "section": "Italy and Spain",
+   "bottle": "$90",
+   "findings": 5
+  },
+  {
+   "rank": 24,
+   "id": "w-y1kpx6u9",
+   "name": "Chappellet ‘Mountain Cuvée’ Napa Valley 2024",
+   "section": "California Cabernet and Napa",
+   "bottle": "$90",
+   "findings": 5
+  },
+  {
+   "rank": 25,
+   "id": "w-s0vc3yz6",
+   "name": "Duckhorn Napa Valley Cabernet Sauvignon 2022",
+   "section": "California Cabernet and Napa",
+   "bottle": "$90",
+   "findings": 5
+  },
+  {
+   "rank": 26,
+   "id": "w-568xl8n8",
+   "name": "Ferrari Rosé Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$95",
+   "findings": 5
+  },
+  {
+   "rank": 27,
+   "id": "w-vy50ws53",
+   "name": "Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+   "section": "Red Burgundy",
+   "bottle": "$95",
+   "findings": 5
+  },
+  {
+   "rank": 28,
+   "id": "w-s3ih8iz8",
+   "name": "JM Sélèque ‘Solessence’ Extra Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$100",
+   "findings": 5
+  },
+  {
+   "rank": 29,
+   "id": "w-pwiuqnhi",
+   "name": "Cakebread Cellars Chardonnay Napa Valley 2023",
+   "section": "Other whites",
+   "bottle": "$100",
+   "findings": 5
+  },
+  {
+   "rank": 30,
+   "id": "w-i42v0cdg",
+   "name": "Ridge Vineyards ‘Estate’ Cabernet Sauvignon Santa Cruz Mountains 2020 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$110",
+   "findings": 5
+  },
+  {
+   "rank": 31,
+   "id": "w-28px2dxy",
+   "name": "CVNE ‘Imperial’ Rioja Reserva 2018",
+   "section": "Italy and Spain",
+   "bottle": "$110",
+   "findings": 5
+  },
+  {
+   "rank": 32,
+   "id": "w-r238y26n",
+   "name": "Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+   "section": "Birthday Bubbles: Champagne half bottles",
+   "bottle": "$120.00",
+   "findings": 5
+  },
+  {
+   "rank": 33,
+   "id": "w-zlepo7bf",
+   "name": "Louis Roederer ‘Collection 244’ Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$120",
+   "findings": 5
+  },
+  {
+   "rank": 34,
+   "id": "w-yyjn4yrr",
+   "name": "Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$125",
+   "findings": 5
+  },
+  {
+   "rank": 35,
+   "id": "w-gith6jcg",
+   "name": "Penfolds ‘Bin 389’ Cabernet Shiraz 2019",
+   "section": "Other reds",
+   "bottle": "$145",
+   "findings": 5
+  },
+  {
+   "rank": 36,
+   "id": "w-r1ognjpd",
+   "name": "Fattoria di Fèlsina ‘Rancia’ Chianti Classico Riserva 2019",
+   "section": "Italy and Spain",
+   "bottle": "$165",
+   "findings": 5
+  },
+  {
+   "rank": 37,
+   "id": "w-ft23mm20",
+   "name": "Frog’s Leap ‘Estate’ Rutherford Cabernet Sauvignon 2021",
+   "section": "California Cabernet and Napa",
+   "bottle": "$165",
+   "findings": 5
+  },
+  {
+   "rank": 38,
+   "id": "w-ssxlfz3w",
+   "name": "Peay Vineyards ‘Scallop Shelf’ Sonoma Coast Pinot Noir 2023",
+   "section": "Other reds",
+   "bottle": "$180",
+   "findings": 5
+  },
+  {
+   "rank": 39,
+   "id": "w-0nsk1g4a",
+   "name": "Lucien Crochet Sancerre Rosé 2024 (1.5 L magnum)",
+   "section": "Large formats",
+   "bottle": "$185",
+   "findings": 5
+  },
+  {
+   "rank": 40,
+   "id": "w-p4vku3eb",
+   "name": "Château Bellegrave Pomerol 2019",
+   "section": "Bordeaux",
+   "bottle": "$190",
+   "findings": 5
+  }
+ ]
+}
