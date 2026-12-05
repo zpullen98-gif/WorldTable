@@ -574,5 +574,149 @@
 		"value": "A buttermilk biscuit is the Southern breakfast bread. The buttermilk gives it a gentle tang, and it bakes up golden outside with soft, flaky layers inside: tender, buttery and a little tangy. Its real job here is the sauce. The Eggs Hussarde comes with hollandaise and marchand de vin, our red wine and mushroom sauce. A warm biscuit finishes every last bit of both. The menu prints the biscuit on its own, so I will check with the kitchen what comes beside it today. It also rounds out a lighter plate like the omelette.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Cheddar Grits",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our cheddar grits: slow-cooked corn with cheddar stirred in, creamy, rich and a little sharp.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Cheddar Grits",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "If you have never had grits, I would start you with our cheddar grits. They are coarsely ground corn cooked slowly until creamy, with cheddar stirred in: creamy, rich and a little sharp, with the gentle sweetness of corn.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Cheddar Grits",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Grits are coarsely ground corn, cooked slowly until creamy, the Southern answer to polenta. Ours have cheddar stirred in, so they come to the table rich and a little sharp, with the corn’s gentle sweetness. They are the Southern breakfast staple, and the cheese makes them friendly if you have never had grits before. They are not the pimento cheese grit cake on our New Orleans Shrimp & Grits, nor the rice grits under the dinner Blackened Tofu. An egg any style on top turns this creamy bowl into a small meal. It sits well beside the thick-cut bacon or our housemade sausage.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Smoked Cauliflower",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our smoked cauliflower, finished with preserved lemon and harissa: smoky, bright and gently spicy.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Smoked Cauliflower",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would add our smoked cauliflower for a vegetable with the most going on. It is smoked for a deep, savory flavor, then finished with preserved lemon and harissa, the North African chili paste. It is smoky, bright and gently spicy.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Smoked Cauliflower",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "We smoke the cauliflower so it picks up a deep, savory flavor. Then we finish it with preserved lemon, lemons cured in salt, and harissa, huh-REE-suh, the North African hot pepper paste with warm spice. So it is smoky first, then bright and citrusy, with a moderate warmth from the harissa, worth knowing if you are shy of spice. If you are keeping to a vegetarian meal, I will confirm it with the kitchen. It is the vegetable side with the most going on, a good partner for the Blackened Tofu or the Redfish en Papillote.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:World Famous Bananas Foster",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "We flambé our bananas Foster right at your table: invented here in 1951, and spooned over housemade vanilla ice cream.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:World Famous Bananas Foster",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "Bananas Foster was invented right here at Brennan’s in 1951. We cook bananas in butter, brown sugar and cinnamon, and flambé them with rum at your table. We spoon it all over our housemade vanilla ice cream. It is warm, caramelized and a little boozy over cold, creamy vanilla.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:World Famous Bananas Foster",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "World Famous Bananas Foster was born here in 1951. Owen Brennan asked his sister Ella and chef Paul Blangé for a banana dessert, and named it for his friend Richard Foster. We flambé it at your table, for two or more. Butter, brown sugar and cinnamon melt into a caramel, and the bananas go in to soften. Then the rum is lit, and as the flame burns the caramel deepens. We spoon the bananas over our housemade vanilla ice cream, then the sauce. It is warm, caramelized and a little boozy over cold, creamy vanilla.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Cherries Jubilee",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our cherries Jubilee: tart black cherries in a Luxardo sauce, flambéed at your table over vanilla ice cream.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Cherries Jubilee",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "Cherries Jubilee is our other flambé classic. We flame fresh, tart black cherries in a Luxardo sauce at your table and spoon them over housemade vanilla ice cream. It is warm and tart-sweet, brighter and fruitier than the Foster.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Cherries Jubilee",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Cherries Jubilee is our other tableside flambé, and it is older than the Foster. Escoffier is credited with it, for one of Queen Victoria’s jubilees in the 1890s. Fresh tart black cherries go into a warm Luxardo sauce. Luxardo, loo-KSAR-doh, is the Italian house famous for maraschino cherries and the liqueur. We light it at your table, and as the flame burns the sauce deepens and the cherries soften. Then it all goes over our housemade vanilla ice cream, warm over cold. It tastes warm and tart-sweet, lighter and fruitier than the Foster’s caramel. If bananas are not your thing, or the table wants two flambés, this is the one.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:New Orleans Bread Pudding",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our New Orleans bread pudding: warm, with a whiskey caramel, tangy buttermilk ice cream and pralines, the pecan candy.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:New Orleans Bread Pudding",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would offer our New Orleans bread pudding: bread baked in a sweet custard until soft inside and golden on top. It comes with a warm whiskey caramel, buttermilk ice cream and pralines, the pecan candy. It is warm, soft and custardy, with a tangy, cold scoop.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:New Orleans Bread Pudding",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Bread pudding is New Orleans’ comfort dessert, an old thrift dish for stale bread. The bread is soaked in a sweet custard and baked until soft inside and golden on top. Ours goes a step past the usual whiskey sauce, with a whiskey caramel, rich and a little boozy. The buttermilk ice cream has a gentle tang that keeps it from being too sweet. Pralines, PRAH-leens, are the New Orleans candy of pecans, butter and brown sugar, crumbled over for crunch. It tastes warm, soft and custardy, warm and cold together. If you want comfort after your meal, or a dessert to share beside a flambé, this is it.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Popcorn Shrimp with Brabant Potatoes",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "For your child, popcorn shrimp with Brabant potatoes: bite-size fried shrimp, easy for small hands, from our children’s breakfast.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Popcorn Shrimp with Brabant Potatoes",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your child, our popcorn shrimp are bite-size fried shrimp, easy for small hands, with crisp Brabant potatoes. It is the plate in our three-course children’s breakfast, with fresh fruit first and vanilla ice cream after. Crunchy and golden.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Popcorn Shrimp with Brabant Potatoes",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Popcorn Shrimp with Brabant Potatoes is the seafood plate on our children’s breakfast menu, for ten and under. Popcorn shrimp are shrimp fried in bite-size pieces, crunchy and golden outside, sweet inside and easy for small hands. Beside them come Brabant potatoes, bra-BAHNT, the crisp cubed potatoes New Orleans restaurants have served since the early 1900s. They are the same side the grown-ups order with their eggs. The plate sits in a three-course set at one price, with a kid’s drink. Sliced fresh fruit comes first, then the shrimp, then a scoop of vanilla ice cream. It is the breakfast for a child who would rather not have eggs.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
 	}
 ]
