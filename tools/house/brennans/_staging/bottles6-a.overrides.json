@@ -118,5 +118,125 @@
 		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. That is a classic French beef course, so I would pour a classic Bordeaux, the Talbot. It is a fourth growth of the 1855 classification, from Saint-Julien, in the middle of the Médoc between Pauillac and Margaux. The grapes are Cabernet Sauvignon and Merlot, and the wine is aged in French oak. It is medium to full, with blackcurrant, plum and cedar, and firm but fine tannin. That structure stands up to the tenderloin, and the cedar suits the brown sauce.",
 		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
 		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Caesar, the Piper-Heidsieck magnum: a dry, crisp, lively Champagne, two bottles in one.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Caesar, I would open the Piper-Heidsieck magnum, a Champagne from the Reims house behind Brennan’s Essential. It is dry, crisp and lively, and the magnum is two bottles in one. That crispness suits the gem lettuce and the smoked oyster dressing.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole Caesar, with gem lettuce, a smoked oyster dressing, Grana Padano and Leidenheimer crisps. A crisp salad with a smoky dressing wants a dry, lively wine, so I would open the Piper-Heidsieck magnum. It is the Cuvée Brut, from the Reims house behind Brennan’s Essential. A magnum holds two standard bottles, enough to share across the table, a friendly toast for everyone. The wine is dry and crisp, with a lively edge. That crispness suits the lettuce and the crisps, and the dry style lets the smoked oyster dressing come through.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Opus One Napa Valley 2015 (375 ml)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your hanger steak, the Opus One half-bottle: polished Napa Cabernet with blackcurrant, black cherry and cocoa.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Opus One Napa Valley 2015 (375 ml)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your hanger steak, I would open the Opus One half-bottle, a Cabernet blend from Oakville in the Napa Valley. It is polished, with blackcurrant, black cherry and cocoa, and a long finish. That polish suits the steak, and the dark fruit meets the Creole spice.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Opus One Napa Valley 2015 (375 ml)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Creole Hanger Steak, with Creole spice, Madeira-glazed broccolini and chili crisp. For a beef plate like that, I would open the Opus One half-bottle. It comes from Oakville, in the Napa Valley. It began as a partnership between Robert Mondavi and Baron Philippe de Rothschild of Château Mouton Rothschild. The wine is Cabernet Sauvignon led, with the other Bordeaux grapes. It is polished, with blackcurrant, black cherry and cocoa, and a long finish. That polished tannin suits the steak, and the dark fruit meets the Creole spice and the chili crisp.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Krug ‘Grand Cuvée’ Brut NV (375 ml)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your turtle soup, the Krug half bottle: a dry, deep, toasty Champagne with fine bubbles.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Krug ‘Grand Cuvée’ Brut NV (375 ml)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your turtle soup, I would open the Krug, the house’s prestige Champagne in a half bottle. It is dry, deep and toasty, with fine bubbles and a long finish. That toasty depth suits the brown butter and the aged Sherry in the soup.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Krug ‘Grand Cuvée’ Brut NV (375 ml)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Turtle Soup, with brown butter spinach, grated egg and aged Sherry. A rich soup like that wants depth, so I would open the Krug Grande Cuvée in a half bottle. It is the Krug house’s prestige non-vintage Champagne, blended from more than a hundred wines of many harvests. Pinot Noir, Chardonnay and Meunier go in, and it ages for years in the cellars. The result is dry, deep and toasty, with fine bubbles and a long finish. That toasty depth meets the brown butter and the aged Sherry in the soup.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Clos L’Église Pomerol 2019",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your Chateaubriand, the Clos L’Église: rich, polished Pomerol with black cherry, plum and mocha.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Clos L’Église Pomerol 2019",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your Chateaubriand, I would pour the Clos L’Église, a Pomerol of Merlot with Cabernet Franc. It is rich and polished, with black cherry, plum and mocha, and a long finish. That richness suits the tenderloin and the sauce Espagnole.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Clos L’Église Pomerol 2019",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Roasted Chateaubriand, beef tenderloin with a sauce Espagnole, enough for two. Rich beef and a brown sauce want a rich, polished red, so I would pour the Clos L’Église. It is a small estate on the Pomerol plateau, farmed organically. Sylviane Garcin-Cathiard bought it in 1997, and her family runs it. The wine is Merlot with Cabernet Franc, aged in new French oak. It is rich and polished, with black cherry, plum and mocha, and a long finish. That richness meets the tenderloin, and the polish suits the sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Brennan’s 80th Anniversary’ Brut Sous Bois NV (1.5 L magnum)",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "With your poussin, the Billecart-Salmon magnum: a dry, round Champagne, oak-aged, toasty and nutty.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Brennan’s 80th Anniversary’ Brut Sous Bois NV (1.5 L magnum)",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For your poussin, I would open the Billecart-Salmon magnum, the Sous Bois labeled for our 80th anniversary. It is dry and round, with toasty, nutty depth from the oak. That roundness suits the fried hen and its mustard cream sauce.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Brennan’s 80th Anniversary’ Brut Sous Bois NV (1.5 L magnum)",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "You have the Poussin à la Moutarde, a sweet tea-brined and fried Cornish hen in a mustard cream sauce. Fried hen and a cream sauce want a round Champagne, so I would open the Billecart-Salmon magnum. It is the Sous Bois, labeled for Brennan’s 80th anniversary. Every base wine is fermented in oak barrels and rests for years on its lees. The blend is usually about equal parts Chardonnay, Pinot Noir and Meunier. The result is dry and round, with toasty, nutty depth. That roundness suits the fried hen, and the dry finish cuts the mustard cream.",
+		"reason": "December 2026 tableside standard: the bottle said in his own voice, the guest first, the name once and short, one picture, the glass honestly, one served dish on this table; no temperature, glass, tier word, price, age in words or Coravin; every fact is the wine’s own card",
+		"source": "the wine’s own card in the pack (profile, style, goesWith, why, description kept answers) and the dish’s own menu description; PLAN section 3, the tableside standard"
 	}
 ]
