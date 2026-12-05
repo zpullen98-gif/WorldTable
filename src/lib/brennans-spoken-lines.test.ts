@@ -3,7 +3,7 @@
  * Each code is proved on a wine of its own, said wrongly and then said to the standard; then the
  * shipped pack is read and the 27 pours written to the standard (pours-a and pours-b) carry none,
  * nor do the 40 bottles (bottles-a and bottles-b), nor the 40 of the second batch (bottles-2),
- * nor the 40 of the third (bottles-3). */
+ * nor the 40 of the third (bottles-3), nor the 40 of the fourth (bottles-4). */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -290,6 +290,56 @@ describe('the spoken line lint', () => {
 			'Rare Champagne ‘Rare’ Brut 2013',
 			'Domaine du Pélican Vin Jaune Arbois 2016',
 			'Château d’Yquem Sauternes 2007'
+		];
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
+		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));
+		expect(wines.map((w) => w.name).sort()).toEqual([...BOTTLES].sort());
+		for (const w of wines) expect(w.lines, w.name).toBeTruthy();
+		expect(engine.spokenLineProblems({ ...h, wines })).toEqual([]);
+	});
+
+	it('finds none of the nine in the fourth 40 bottles written to the tableside standard (bottles-4, December 2026)', () => {
+		const BOTTLES = [
+			'Domaine Leflaive Puligny-Montrachet 2016',
+			'Domaine Leflaive Mâcon-Verzé 2021',
+			'Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017',
+			'Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009',
+			'Jean-Philippe Fichet Bourgogne Blanc 2023',
+			'Marcel Lapierre Morgon 2023',
+			'Château Haut-Brion Blanc Pessac-Léognan 2019',
+			'Domaine Saint Damien ‘La Louisianne’ Gigondas 2023',
+			'Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019',
+			'Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015',
+			'Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007',
+			'Domaine François Raveneau ‘Montée de Tonnerre’ Chablis Premier Cru 2022',
+			'Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)',
+			'Château Carbonnieux Pessac-Léognan Blanc 2016',
+			'Caymus Napa Valley Cabernet Sauvignon 2023',
+			'Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)',
+			'Taittinger ‘La Francaise’ Brut NV (3 L double magnum)',
+			'Château Rayas Châteauneuf-du-Pape 2011',
+			'Harlan Estate Oakville 2006',
+			'Domaine Leflaive Chevalier-Montrachet Grand Cru 2015',
+			'Château Latour Pauillac Premier Cru Classé 1946',
+			'Billecart-Salmon ‘Réserve’ Brut NV (15 L Nebuchadnezzar)',
+			'Mirabelle Brut Rosé North Coast NV',
+			'Tribaut-Schloesser ‘Origine’ Brut NV (375 ml)',
+			'Ferrari Brut Trento NV (375 ml)',
+			'Duckhorn Merlot Napa Valley 2020 (375 ml)',
+			'Drappier ‘Carte d’Or’ Brut NV (375 ml)',
+			'Chartogne-Taillet Rosé Brut NV',
+			'Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015',
+			'Tenuta San Guido ‘Guidalberto’ Toscana 2022',
+			'Veuve Clicquot ‘Yellow Label’ Brut NV',
+			'Charles Heidsieck ‘Réserve’ Brut NV',
+			'Dominio de Pingus ‘Flor de Pingus’ Ribera del Duero 2022',
+			'Kosta Browne Sonoma Coast Pinot Noir 2021',
+			'Joseph Phelps ‘Insignia’ Napa Valley 2011 (375 ml)',
+			'Duckhorn ‘Three Palms Vineyard’ Napa Valley Merlot 2020',
+			'Shafer ‘One Point Five’ Stags Leap District Cabernet Sauvignon 2023',
+			'Inglenook ‘Rubicon’ Rutherford 2010',
+			'Silver Oak Napa Valley Cabernet Sauvignon 2020',
+			'F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007'
 		];
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { name: string; section: string; lines?: unknown }[]; dishes: unknown[] };
 		const wines = h.wines.filter((w) => BOTTLES.includes(w.name));

@@ -326,7 +326,13 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    La Crau 2014 line s45 no longer says the wine was raised in large oak foudres, which its card does
    not state; it says La Crau is the estate's main red. No record joins or leaves. Stamped at the minute
    of its build (the latest tombstone is 2026-12-01T02:25:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-05T04:09:00.000Z';
+/* The 13:25 edition of 5 December 2026 is the fourth bottles edition: the staged chunks bottles4-a and
+   bottles4-b of bottles-4 merged into overrides.json. Forty more served bottles, ranked by
+   tools/house/rank-bottles.mjs --by-lint (the served wines with the most spoken line findings first), are
+   said to the tableside standard (PLAN section 3), each bridged to one served everyday dish. No record
+   joins or leaves, so the counts stand as the 04:09 edition had them. Stamped at the minute of its build,
+   never ahead of the clock and later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-05T13:25:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a

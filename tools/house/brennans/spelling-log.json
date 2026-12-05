@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1047,
+	"count": 1036,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -790,14 +790,6 @@
 			]
 		},
 		{
-			"path": "model.wines[27].lines.s45",
-			"before": "Taittinger's La Francaise, here in a double magnum, is the house's non-vintage Brut, its bubbles from a second fermentation in the bottle: rich in Chardonnay, about four parts in ten, with Pinot Noir and Meunier, the source of its elegance. It's dry and fresh, with fine bubbles, and at three litres, four bottles in one, it carries a party of eight or more from raw oysters and crab to eggs and fish. We ice it well ahead and pour at 43 to 46°F in a tulip, opened by the sommelier or a second server. Taittinger's Reims house dates to 1734, with the family name since 1932.",
-			"after": "Taittinger's La Francaise, here in a double magnum, is the house's non-vintage Brut, its bubbles from a second fermentation in the bottle: rich in Chardonnay, about four parts in ten, with Pinot Noir and Meunier, the source of its elegance. It's dry and fresh, with fine bubbles, and at three liters, four bottles in one, it carries a party of eight or more from raw oysters and crab to eggs and fish. We ice it well ahead and pour at 43 to 46°F in a tulip, opened by the sommelier or a second server. Taittinger's Reims house dates to 1734, with the family name since 1932.",
-			"words": [
-				"litres"
-			]
-		},
-		{
 			"path": "model.wines[27].lines.sale",
 			"before": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three litres it is four bottles in one. Offer it to a party of eight or more with raw oysters and crab: the double magnum, iced ahead and opened by the sommelier.",
 			"after": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three liters it is four bottles in one. Offer it to a party of eight or more with raw oysters and crab: the double magnum, iced ahead and opened by the sommelier.",
@@ -870,23 +862,6 @@
 			"after": "Charles Heidsieck Réserve is a rich, toasty Brut from Reims, deep in reserve wines: roasted nuts, brioche, dried apricot and a creamy texture. With roasted, nutty flavors at the table, offer it by the bottle.",
 			"words": [
 				"flavours"
-			]
-		},
-		{
-			"path": "model.wines[54].lines.s20",
-			"before": "The Elisabeth Salmon is the prestige rosé of Billecart-Salmon in Mareuil-sur-Aÿ, Pinot Noir and Chardonnay from 2009 with more than a decade on its lees: wild strawberry, blood orange and a savoury, toasty depth, lovely with the Steak Tartare Cannoli.",
-			"after": "The Elisabeth Salmon is the prestige rosé of Billecart-Salmon in Mareuil-sur-Aÿ, Pinot Noir and Chardonnay from 2009 with more than a decade on its lees: wild strawberry, blood orange and a savory, toasty depth, lovely with the Steak Tartare Cannoli.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[54].lines.s45",
-			"before": "Billecart-Salmon Cuvée Elisabeth Salmon Rosé 2009 is the prestige vintage rosé of the family house in Mareuil-sur-Aÿ: Pinot Noir with Chardonnay from the Côte des Blancs, and about ten percent still red Pinot Noir for its colour, aged more than a decade on its lees. It is silky and dry: wild strawberry, blood orange, rose petal and a savoury, toasty depth. It is our celebration bottle for the Steak Tartare Cannoli, that depth meeting the raw beef and the bottarga. We pour it at 46 to 50°F in a white-wine glass, so its age shows. It is named for Elisabeth Salmon, whose marriage founded the house in 1818.",
-			"after": "Billecart-Salmon Cuvée Elisabeth Salmon Rosé 2009 is the prestige vintage rosé of the family house in Mareuil-sur-Aÿ: Pinot Noir with Chardonnay from the Côte des Blancs, and about ten percent still red Pinot Noir for its color, aged more than a decade on its lees. It is silky and dry: wild strawberry, blood orange, rose petal and a savory, toasty depth. It is our celebration bottle for the Steak Tartare Cannoli, that depth meeting the raw beef and the bottarga. We pour it at 46 to 50°F in a white-wine glass, so its age shows. It is named for Elisabeth Salmon, whose marriage founded the house in 1818.",
-			"words": [
-				"colour",
-				"savoury"
 			]
 		},
 		{
@@ -978,31 +953,6 @@
 			]
 		},
 		{
-			"path": "model.wines[96].lines.s10",
-			"before": "A half-bottle of Joseph Phelps Insignia 2011 from the Napa Valley: savoury, aged Cabernet blend for the Roasted Chateaubriand.",
-			"after": "A half-bottle of Joseph Phelps Insignia 2011 from the Napa Valley: savory, aged Cabernet blend for the Roasted Chateaubriand.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[96].lines.s20",
-			"before": "Insignia is Joseph Phelps’s Napa Valley blend, Cabernet Sauvignon-led with other Bordeaux grapes, and the 2011 has softened with age: blackcurrant, cedar, tobacco and dried herbs, savoury and long, for the Roasted Chateaubriand, which serves two.",
-			"after": "Insignia is Joseph Phelps’s Napa Valley blend, Cabernet Sauvignon-led with other Bordeaux grapes, and the 2011 has softened with age: blackcurrant, cedar, tobacco and dried herbs, savory and long, for the Roasted Chateaubriand, which serves two.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[96].lines.s45",
-			"before": "Joseph Phelps ‘Insignia’ Napa Valley 2011 leads with Cabernet Sauvignon, blended with other Bordeaux grapes in a mix that changes each vintage, and is sold under its own name rather than a grape’s. More than a decade in bottle has softened its tannin: blackcurrant, cedar, tobacco and dried herbs, with a long, savoury finish and some bricking at the rim. It suits beef and roasted meat, where aged Cabernet shows its savoury side. We stand it upright, then decant it gently off any sediment or pour slowly, at 60 to 64°F in a large Bordeaux glass. Insignia was first made in 1974, one of California’s first proprietary Bordeaux-style blends.",
-			"after": "Joseph Phelps ‘Insignia’ Napa Valley 2011 leads with Cabernet Sauvignon, blended with other Bordeaux grapes in a mix that changes each vintage, and is sold under its own name rather than a grape’s. More than a decade in bottle has softened its tannin: blackcurrant, cedar, tobacco and dried herbs, with a long, savory finish and some bricking at the rim. It suits beef and roasted meat, where aged Cabernet shows its savory side. We stand it upright, then decant it gently off any sediment or pour slowly, at 60 to 64°F in a large Bordeaux glass. Insignia was first made in 1974, one of California’s first proprietary Bordeaux-style blends.",
-			"words": [
-				"savoury",
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[98].lines.s45",
 			"before": "Opus One Napa Valley 2015 is one grand vin from Oakville, blended from Cabernet Sauvignon and the other Bordeaux grapes, with Cabernet in the lead. It shows blackcurrant, black cherry, cocoa, violet and graphite, with polished tannin, a long finish and the first savoury notes of age. Its tannin wants protein, so it suits beef and a celebration for two. We pour it at 60 to 64°F in a large Bordeaux glass, decanted briefly or swirled well: two or three glasses. Opus One began as a partnership of Napa and Château Mouton Rothschild, and its first vintage was 1979, the first such venture between Bordeaux and California.",
 			"after": "Opus One Napa Valley 2015 is one grand vin from Oakville, blended from Cabernet Sauvignon and the other Bordeaux grapes, with Cabernet in the lead. It shows blackcurrant, black cherry, cocoa, violet and graphite, with polished tannin, a long finish and the first savory notes of age. Its tannin wants protein, so it suits beef and a celebration for two. We pour it at 60 to 64°F in a large Bordeaux glass, decanted briefly or swirled well: two or three glasses. Opus One began as a partnership of Napa and Château Mouton Rothschild, and its first vintage was 1979, the first such venture between Bordeaux and California.",
@@ -1024,22 +974,6 @@
 			"after": "Jean Foillard Côte du Py Morgon 2023, in magnum, is Gamay from old vines on the Côte du Py, the schist hill at the heart of Morgon, a Beaujolais cru. Made with whole bunches, native yeasts and little sulfur, then aged in old Burgundy barrels, it gives dark cherry, raspberry, violet and an earthy depth, with silky tannin and lively acidity. Light enough for fish and deep enough for duck, mushrooms or cheese, it suits a table of mixed plates. We serve it slightly cool, 55 to 58°F, in a Burgundy bowl. The Gang of Four of Morgon followed the oenologist Jules Chauvet back to these old ways.",
 			"words": [
 				"sulphur"
-			]
-		},
-		{
-			"path": "model.wines[107].lines.s20",
-			"before": "Billecart-Salmon Réserve is Meunier, Chardonnay and Pinot Noir from a family house in Mareuil-sur-Aÿ: fresh pear, citrus and a light brioche, with fine bubbles. Fifteen litres pour a hundred glasses or more, with the Grande Isle Jewel Oysters, the Louisiana Crab Claws and the Crawfish Meat Pies.",
-			"after": "Billecart-Salmon Réserve is Meunier, Chardonnay and Pinot Noir from a family house in Mareuil-sur-Aÿ: fresh pear, citrus and a light brioche, with fine bubbles. Fifteen liters pour a hundred glasses or more, with the Grande Isle Jewel Oysters, the Louisiana Crab Claws and the Crawfish Meat Pies.",
-			"words": [
-				"litres"
-			]
-		},
-		{
-			"path": "model.wines[107].lines.s45",
-			"before": "Billecart-Salmon Réserve Brut NV, in a Nebuchadnezzar, is the non-vintage Brut of the family house at Mareuil-sur-Aÿ in Champagne: Meunier, Chardonnay and Pinot Noir, blended with reserve wines. Pear, citrus and a light brioche ride on fine bubbles to a clean finish. Fifteen litres, twenty standard bottles, pour a hundred glasses or more for a private event with oysters and crab. It is ordered ahead and chilled for hours in a tub of ice and water, served at 43 to 46°F in tulips, and poured from a cradle or by two staff. The house was founded in 1818 on the marriage of Nicolas François Billecart and Elisabeth Salmon.",
-			"after": "Billecart-Salmon Réserve Brut NV, in a Nebuchadnezzar, is the non-vintage Brut of the family house at Mareuil-sur-Aÿ in Champagne: Meunier, Chardonnay and Pinot Noir, blended with reserve wines. Pear, citrus and a light brioche ride on fine bubbles to a clean finish. Fifteen liters, twenty standard bottles, pour a hundred glasses or more for a private event with oysters and crab. It is ordered ahead and chilled for hours in a tub of ice and water, served at 43 to 46°F in tulips, and poured from a cradle or by two staff. The house was founded in 1818 on the marriage of Nicolas François Billecart and Elisabeth Salmon.",
-			"words": [
-				"litres"
 			]
 		},
 		{
@@ -1072,14 +1006,6 @@
 			"after": "Cepas Vellas is Albariño from vines older than the appellation, on the Galician coast: lemon, white peach and sea spray with a savory, stony depth. It is the classic bottle for the Creole Caesar, poured by the bottle.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[161].lines.s45",
-			"before": "Marcel Lapierre Morgon 2023 is cru Beaujolais, Gamay from the family’s old vines at Villié-Morgon. It ferments in whole bunches with native yeasts and little or no added sulphur, giving crushed strawberry, cherry and a floral lift, silky, with very low tannin and bright acidity. With so little tannin, the soft-boiled egg and hollandaise of the Eggs Owen stay sweet while the fruit meets the red wine-braised short rib débris: our value bottle for that plate. We pour it lightly chilled, 55 to 59°F, in a Burgundy bowl, never decanted. The late Marcel Lapierre led Beaujolais back to natural winemaking, and his children run the estate now.",
-			"after": "Marcel Lapierre Morgon 2023 is cru Beaujolais, Gamay from the family’s old vines at Villié-Morgon. It ferments in whole bunches with native yeasts and little or no added sulfur, giving crushed strawberry, cherry and a floral lift, silky, with very low tannin and bright acidity. With so little tannin, the soft-boiled egg and hollandaise of the Eggs Owen stay sweet while the fruit meets the red wine-braised short rib débris: our value bottle for that plate. We pour it lightly chilled, 55 to 59°F, in a Burgundy bowl, never decanted. The late Marcel Lapierre led Beaujolais back to natural winemaking, and his children run the estate now.",
-			"words": [
-				"sulphur"
 			]
 		},
 		{
@@ -1131,14 +1057,6 @@
 			]
 		},
 		{
-			"path": "model.wines[195].lines.s10",
-			"before": "Château de Beaucastel’s Oenothèque 2007: mature, savoury Châteauneuf-du-Pape from the château’s own cellar, for a celebration with the Petite Filet Mignon.",
-			"after": "Château de Beaucastel’s Oenothèque 2007: mature, savory Châteauneuf-du-Pape from the château’s own cellar, for a celebration with the Petite Filet Mignon.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[199].lines.sale",
 			"before": "La Mouline is Guigal’s Côte-Rôtie from one terraced amphitheatre, Syrah fermented with a little Viognier: violet, raspberry, bacon and spice, silky and perfumed. Offer it by the bottle with lamb, duck or game birds, decanted by the sommelier an hour or so ahead.",
 			"after": "La Mouline is Guigal’s Côte-Rôtie from one terraced amphitheater, Syrah fermented with a little Viognier: violet, raspberry, bacon and spice, silky and perfumed. Offer it by the bottle with lamb, duck or game birds, decanted by the sommelier an hour or so ahead.",
@@ -1184,14 +1102,6 @@
 			"after": "Organically grown and dry farmed in Rutherford, this Cabernet is fresh rather than heavy: red and black currant, cherry, dusty earth and dried herbs. For steak, roast beef or lamb with savory sides, it comes by the bottle, decanted thirty minutes ahead.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[227].lines.s45",
-			"before": "Inglenook Rubicon Rutherford 2010 is the estate’s flagship from Rutherford, recorded as 86 per cent Cabernet Sauvignon with Cabernet Franc, Petit Verdot and Merlot, given 20 months in barrel. Blackcurrant, cedar, tobacco and earth are the cues, but each mature bottle shows its own way, so the sommelier judges its condition and its air. It suits beef for two with a deep brown sauce, the Roasted Chateaubriand and its sauce Espagnole above all. We serve it at 60 to 64°F in a large Bordeaux glass, the bottle settled upright and poured steadily until sediment nears the neck. Gustave Niebaum, a Finnish sea captain, founded the estate in 1879.",
-			"after": "Inglenook Rubicon Rutherford 2010 is the estate’s flagship from Rutherford, recorded as 86 percent Cabernet Sauvignon with Cabernet Franc, Petit Verdot and Merlot, given 20 months in barrel. Blackcurrant, cedar, tobacco and earth are the cues, but each mature bottle shows its own way, so the sommelier judges its condition and its air. It suits beef for two with a deep brown sauce, the Roasted Chateaubriand and its sauce Espagnole above all. We serve it at 60 to 64°F in a large Bordeaux glass, the bottle settled upright and poured steadily until sediment nears the neck. Gustave Niebaum, a Finnish sea captain, founded the estate in 1879.",
-			"words": [
-				"per cent"
 			]
 		},
 		{
