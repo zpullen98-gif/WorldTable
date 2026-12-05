@@ -1,0 +1,448 @@
+{
+ "about": "Served wines not poured by the glass or in a tasting, ranked by the served dishes whose pairing names them; ties by bottle price.",
+ "candidates": 80,
+ "top": [
+  {
+   "rank": 1,
+   "id": "w-keh5glpa",
+   "name": "Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+   "section": "Bordeaux",
+   "bottle": "$295",
+   "dishes": 2,
+   "named": [
+    "Creole-Spiced Hanger Steak",
+    "Roasted Chateaubriand"
+   ]
+  },
+  {
+   "rank": 2,
+   "id": "w-0o7zf915",
+   "name": "Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022",
+   "section": "White Burgundy",
+   "bottle": "$425",
+   "dishes": 2,
+   "named": [
+    "Crab & Corn Omelette",
+    "Swordfish Grenobloise"
+   ]
+  },
+  {
+   "rank": 3,
+   "id": "w-29h9ciun",
+   "name": "Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$30",
+   "dishes": 1,
+   "named": [
+    "Pecan Redfish"
+   ]
+  },
+  {
+   "rank": 4,
+   "id": "w-u1x47wmo",
+   "name": "Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$35",
+   "dishes": 1,
+   "named": [
+    "Creole Caesar"
+   ]
+  },
+  {
+   "rank": 5,
+   "id": "w-3wkj2yfj",
+   "name": "Thierry et Pascale Matrot Bourgogne Blanc 2022 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$45",
+   "dishes": 1,
+   "named": [
+    "Louisiana Crab Claws"
+   ]
+  },
+  {
+   "rank": 6,
+   "id": "w-ev1wdpea",
+   "name": "Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$50",
+   "dishes": 1,
+   "named": [
+    "Louisiana Oysters"
+   ]
+  },
+  {
+   "rank": 7,
+   "id": "w-atwx0lgo",
+   "name": "Loimer ‘Lois’ Grüner Veltliner 2022",
+   "section": "Other whites",
+   "bottle": "$55",
+   "dishes": 1,
+   "named": [
+    "Eggs Sardou"
+   ]
+  },
+  {
+   "rank": 8,
+   "id": "w-qv76ehtx",
+   "name": "Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+   "section": "Bordeaux",
+   "bottle": "$60",
+   "dishes": 1,
+   "named": [
+    "Roasted Chateaubriand"
+   ]
+  },
+  {
+   "rank": 9,
+   "id": "w-b3giqesx",
+   "name": "Ridge ‘Three Valleys’ Sonoma County 2023",
+   "section": "Other reds",
+   "bottle": "$60",
+   "dishes": 1,
+   "named": [
+    "Creole Hanger Steak"
+   ]
+  },
+  {
+   "rank": 10,
+   "id": "w-dv66g929",
+   "name": "Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014",
+   "section": "Other whites",
+   "bottle": "$62",
+   "dishes": 1,
+   "named": [
+    "Duck Confit Waffle"
+   ]
+  },
+  {
+   "rank": 11,
+   "id": "w-3cacxqdn",
+   "name": "Nicolas Feuillatte ‘Réserve’ Brut NV (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$65",
+   "dishes": 1,
+   "named": [
+    "Eggs Hussarde"
+   ]
+  },
+  {
+   "rank": 12,
+   "id": "w-sore7fcc",
+   "name": "Bergstrom ‘Reserve’ Pinot Noir Willamette Valley 2022 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$65",
+   "dishes": 1,
+   "named": [
+    "Blackened Tofu"
+   ]
+  },
+  {
+   "rank": 13,
+   "id": "w-ytf0l182",
+   "name": "Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$70",
+   "dishes": 1,
+   "named": [
+    "Poussin à la Moutarde"
+   ]
+  },
+  {
+   "rank": 14,
+   "id": "w-85j58cq6",
+   "name": "Raúl Pérez ‘Ultreia’ Godello Bierzo 2021",
+   "section": "Other whites",
+   "bottle": "$70",
+   "dishes": 1,
+   "named": [
+    "Redfish en Papillote"
+   ]
+  },
+  {
+   "rank": 15,
+   "id": "w-r1nhi2j3",
+   "name": "López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+   "section": "Italy and Spain",
+   "bottle": "$70",
+   "dishes": 1,
+   "named": [
+    "Lamb Shank en Croûte"
+   ]
+  },
+  {
+   "rank": 16,
+   "id": "w-zowerxpq",
+   "name": "Ridgeview ‘Bloomsbury’ Brut Sussex NV",
+   "section": "Champagne bottles",
+   "bottle": "$75",
+   "dishes": 1,
+   "named": [
+    "Eggs Hussarde"
+   ]
+  },
+  {
+   "rank": 17,
+   "id": "w-rorbor4s",
+   "name": "Damien Laureau ‘L’Alliance’ Savennières 2022",
+   "section": "Other whites",
+   "bottle": "$75",
+   "dishes": 1,
+   "named": [
+    "Turtle Soup"
+   ]
+  },
+  {
+   "rank": 18,
+   "id": "w-lf80okbz",
+   "name": "Sandhi Chardonnay Sta. Rita Hills 2021",
+   "section": "Other whites",
+   "bottle": "$75",
+   "dishes": 1,
+   "named": [
+    "Pecan Redfish"
+   ]
+  },
+  {
+   "rank": 19,
+   "id": "w-aqp3w3g7",
+   "name": "Bründlmayer ‘Heiligenstein’ Riesling 2022 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$80",
+   "dishes": 1,
+   "named": [
+    "Seafood Gumbo"
+   ]
+  },
+  {
+   "rank": 20,
+   "id": "w-4m9i8mgh",
+   "name": "Lemelson ‘Thea’s Selection’ Willamette Valley Pinot Noir 2022",
+   "section": "Other reds",
+   "bottle": "$80",
+   "dishes": 1,
+   "named": [
+    "Blackened Tofu"
+   ]
+  },
+  {
+   "rank": 21,
+   "id": "w-hzb9h1a4",
+   "name": "Domaine Faiveley Bourgogne Rouge 2022",
+   "section": "Red Burgundy",
+   "bottle": "$90",
+   "dishes": 1,
+   "named": [
+    "Roasted Rohan Duck Breast"
+   ]
+  },
+  {
+   "rank": 22,
+   "id": "w-yqw6v9mb",
+   "name": "Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021",
+   "section": "Other whites",
+   "bottle": "$95",
+   "dishes": 1,
+   "named": [
+    "Poussin à la Moutarde"
+   ]
+  },
+  {
+   "rank": 23,
+   "id": "w-2du7ckrz",
+   "name": "Kumeu River ‘Estate’ Chardonnay Auckland 2022",
+   "section": "Other whites",
+   "bottle": "$95",
+   "dishes": 1,
+   "named": [
+    "Crab & Corn Omelette"
+   ]
+  },
+  {
+   "rank": 24,
+   "id": "w-bgxsfruk",
+   "name": "Produttori del Barbaresco Barbaresco 2020",
+   "section": "Italy and Spain",
+   "bottle": "$95",
+   "dishes": 1,
+   "named": [
+    "Agnolotti del Plin"
+   ]
+  },
+  {
+   "rank": 25,
+   "id": "w-7s3464mp",
+   "name": "Les Héritiers du Comte Lafon Mâcon-Milly-Lamartine 2023",
+   "section": "White Burgundy",
+   "bottle": "$100",
+   "dishes": 1,
+   "named": [
+    "Crab & Corn Omelette"
+   ]
+  },
+  {
+   "rank": 26,
+   "id": "w-kn6eo364",
+   "name": "Ridge Vineyards ‘Essence’ Zinfandel Sonoma 2014 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$105",
+   "dishes": 1,
+   "named": [
+    "Cherries Jubilee"
+   ]
+  },
+  {
+   "rank": 27,
+   "id": "w-uwpmn81x",
+   "name": "Albert Boxler Pinot Gris 2020",
+   "section": "Other whites",
+   "bottle": "$110",
+   "dishes": 1,
+   "named": [
+    "Duck Confit Waffle"
+   ]
+  },
+  {
+   "rank": 28,
+   "id": "w-p5wqkz9i",
+   "name": "Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023",
+   "section": "Other whites",
+   "bottle": "$110",
+   "dishes": 1,
+   "named": [
+    "Redfish en Papillote"
+   ]
+  },
+  {
+   "rank": 29,
+   "id": "w-cwd97m10",
+   "name": "Billecart-Salmon ‘Réserve’ Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$115",
+   "dishes": 1,
+   "named": [
+    "Montreal Spiced Steak Tartare"
+   ]
+  },
+  {
+   "rank": 30,
+   "id": "w-g8r9sffh",
+   "name": "Jean Foillard ‘Côte du Py’ Morgon 2022",
+   "section": "Red Burgundy",
+   "bottle": "$115",
+   "dishes": 1,
+   "named": [
+    "New Orleans Shrimp & Grits"
+   ]
+  },
+  {
+   "rank": 31,
+   "id": "w-52frrp7w",
+   "name": "Pierre Paillard Grand Cru ‘Les Parcelles XVIII’ Extra Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$120",
+   "dishes": 1,
+   "named": [
+    "Louisiana Oysters"
+   ]
+  },
+  {
+   "rank": 32,
+   "id": "w-dx8217nz",
+   "name": "La Cigarrera Manzanilla Sanlúcar de Barrameda NV (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$120",
+   "dishes": 1,
+   "named": [
+    "Turtle Soup"
+   ]
+  },
+  {
+   "rank": 33,
+   "id": "w-cj4ys25v",
+   "name": "Ridge ‘Lytton Springs’ Dry Creek Valley 2022",
+   "section": "Other reds",
+   "bottle": "$120",
+   "dishes": 1,
+   "named": [
+    "Creole Hanger Steak"
+   ]
+  },
+  {
+   "rank": 34,
+   "id": "w-zxu9f2du",
+   "name": "Domaine Henri Gouges Nuits-Saint-Georges 2021 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$130",
+   "dishes": 1,
+   "named": [
+    "Roasted Rohan Duck Breast"
+   ]
+  },
+  {
+   "rank": 35,
+   "id": "w-t9fmw7g4",
+   "name": "Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$135",
+   "dishes": 1,
+   "named": [
+    "Grande Isle Jewel Oysters"
+   ]
+  },
+  {
+   "rank": 36,
+   "id": "w-ypkxmw07",
+   "name": "Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+   "section": "Bordeaux",
+   "bottle": "$135",
+   "dishes": 1,
+   "named": [
+    "Roasted Chateaubriand"
+   ]
+  },
+  {
+   "rank": 37,
+   "id": "w-jixeyrd6",
+   "name": "Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+   "section": "Red Burgundy",
+   "bottle": "$138",
+   "dishes": 1,
+   "named": [
+    "Blackened Tofu"
+   ]
+  },
+  {
+   "rank": 38,
+   "id": "w-8t8kp5ey",
+   "name": "Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+   "section": "Champagne bottles",
+   "bottle": "$140",
+   "dishes": 1,
+   "named": [
+    "Eggs Hussarde"
+   ]
+  },
+  {
+   "rank": 39,
+   "id": "w-gk3enjif",
+   "name": "Grgich Hills ‘Violetta’ Late Harvest Napa Valley 2012 (375 ml)",
+   "section": "Half-bottles",
+   "bottle": "$145",
+   "dishes": 1,
+   "named": [
+    "World Famous Bananas Foster"
+   ]
+  },
+  {
+   "rank": 40,
+   "id": "w-81yad5pp",
+   "name": "Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023",
+   "section": "Other whites",
+   "bottle": "$150",
+   "dishes": 1,
+   "named": [
+    "Eggs Sardou"
+   ]
+  }
+ ]
+}
