@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 260,
+	"count": 245,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -135,11 +135,6 @@
 			"after": "cane syrup-glazed peaches"
 		},
 		{
-			"path": "model.dishes[3].lines.s20",
-			"before": "Our fourth course is roasted Rohan duck breast with peaches glazed in Louisiana cane syrup and candied hazelnuts — rich duck, sweet fruit and a little crunch.",
-			"after": "Our fourth course is roasted Rohan duck breast with peaches glazed in Louisiana cane syrup and candied hazelnuts, rich duck, sweet fruit and a little crunch."
-		},
-		{
 			"path": "model.dishes[3].serviceNote",
 			"before": "Duck is usually served medium-rare to medium — confirm the kitchen’s standard and mention it. Tree nuts (hazelnuts). Dinner Tasting Menu, Fourth Course.",
 			"after": "Duck is usually served medium-rare to medium, confirm the kitchen’s standard and mention it. Tree nuts (hazelnuts). Dinner Tasting Menu, Fourth Course.",
@@ -177,16 +172,6 @@
 			"override": 1509
 		},
 		{
-			"path": "model.dishes[5].lines.s10",
-			"before": "Framboise French Toast — our citrus brioche with mascarpone mousse, raspberry coulis and local raspberries.",
-			"after": "Framboise French Toast, our citrus brioche with mascarpone mousse, raspberry coulis and local raspberries."
-		},
-		{
-			"path": "model.dishes[5].lines.s20",
-			"before": "Framboise is French for raspberry. We make French toast from our housemade citrus brioche and finish it with mascarpone mousse, a raspberry coulis and fresh local raspberries — soft, rich and bright.",
-			"after": "Framboise is French for raspberry. We make French toast from our housemade citrus brioche and finish it with mascarpone mousse, a raspberry coulis and fresh local raspberries, soft, rich and bright."
-		},
-		{
 			"path": "model.dishes[5].serviceNote",
 			"before": "Gluten, eggs, dairy (brioche, custard, mascarpone). Listed as a starter — upsell it for the table to share. Pronounce framboise frahm-BWAHZ.",
 			"after": "Gluten, eggs, dairy (brioche, custard, mascarpone). Listed as a starter, upsell it for the table to share. Pronounce framboise frahm-BWAHZ."
@@ -211,11 +196,6 @@
 			"path": "model.dishes[5].pairing.zeroProofText",
 			"before": "Our New Orleans–style coffee with chicory: roast and gentle bitterness balance the sweet mousse and berries.",
 			"after": "Our New Orleans-style coffee with chicory: roast and gentle bitterness balance the sweet mousse and berries."
-		},
-		{
-			"path": "model.dishes[6].lines.s10",
-			"before": "Our Café Brûlot Coffee Cake — chicory coffee and bittersweet chocolate, pecans, spiced citrus glaze and whipped crème fraîche.",
-			"after": "Our Café Brûlot Coffee Cake: chicory coffee and bittersweet chocolate, pecans, spiced citrus glaze and whipped crème fraîche."
 		},
 		{
 			"path": "model.dishes[6].pairing.sayIt",
@@ -370,16 +350,6 @@
 			"after": "Café Glacé de la Maison, chicory cold brew’s roast mirrors the Sherry’s nuttiness, or the Catalina Island for a bright, bubbly reset."
 		},
 		{
-			"path": "model.dishes[13].lines.s10",
-			"before": "Our Seafood Gumbo — shrimp, crab and oysters with smoky andouille, over Louisiana popcorn rice.",
-			"after": "Our Seafood Gumbo: shrimp, crab and oysters with smoky andouille, over Louisiana popcorn rice."
-		},
-		{
-			"path": "model.dishes[13].lines.s20",
-			"before": "Our Seafood Gumbo is loaded with shrimp, crab and oysters, with andouille sausage for smoke and a little spice, over popcorn rice — a fragrant Louisiana long-grain that really does smell a little like popcorn.",
-			"after": "Our Seafood Gumbo is loaded with shrimp, crab and oysters, with andouille sausage for smoke and a little spice, over popcorn rice, a fragrant Louisiana long-grain that really does smell a little like popcorn."
-		},
-		{
 			"path": "model.dishes[13].serviceNote",
 			"before": "Shellfish (shrimp, crab, oysters) and pork (andouille). Gumbo is usually built on a roux — ask the kitchen about gluten. Mild to moderate spice. Breakfast tasting guests choose this or the turtle soup.",
 			"after": "Shellfish (shrimp, crab, oysters) and pork (andouille). Gumbo is usually built on a roux, ask the kitchen about gluten. Mild to moderate spice. Breakfast tasting guests choose this or the turtle soup."
@@ -398,11 +368,6 @@
 			"path": "model.dishes[14].parts.sides",
 			"before": "Leidenheimer crisps — from New Orleans’ classic French-bread bakery",
 			"after": "Leidenheimer crisps, from New Orleans’ classic French-bread bakery"
-		},
-		{
-			"path": "model.dishes[14].lines.s10",
-			"before": "Our Creole Caesar — crisp gem lettuce in a smoked oyster dressing, with Grana Padano and Leidenheimer crisps.",
-			"after": "Our Creole Caesar, crisp gem lettuce in a smoked oyster dressing, with Grana Padano and Leidenheimer crisps."
 		},
 		{
 			"path": "model.dishes[14].serviceNote",
@@ -429,11 +394,6 @@
 			"path": "model.dishes[14].pairing.secondWhy",
 			"before": "Dry Champagne if the table is already drinking bubbles — salt and cream love bubbles.",
 			"after": "Dry Champagne if the table is already drinking bubbles, salt and cream love bubbles."
-		},
-		{
-			"path": "model.dishes[15].lines.s10",
-			"before": "Eggs Hussarde — poached eggs, coffee-cured Canadian bacon and our own English muffins, with hollandaise and marchand de vin.",
-			"after": "Eggs Hussarde: poached eggs, coffee-cured Canadian bacon and our own English muffins, with hollandaise and marchand de vin."
 		},
 		{
 			"path": "model.dishes[15].pairing.sayIt",
@@ -466,11 +426,6 @@
 			"path": "model.dishes[16].parts.sauce",
 			"before": "Choron sauce — béarnaise with tomato",
 			"after": "Choron sauce, béarnaise with tomato"
-		},
-		{
-			"path": "model.dishes[16].lines.s10",
-			"before": "Eggs Sardou — poached eggs, crispy artichokes and Parmesan creamed spinach, finished with Choron sauce.",
-			"after": "Eggs Sardou: poached eggs, crispy artichokes and Parmesan creamed spinach, finished with Choron sauce."
 		},
 		{
 			"path": "model.dishes[16].serviceNote",
@@ -594,11 +549,6 @@
 			"after": "Avoid tannic reds, tannin turns metallic with fish and crab, and lean, green whites that the pecan butter flattens."
 		},
 		{
-			"path": "model.dishes[21].lines.s10",
-			"before": "Our Crab & Corn Omelette — lump crab, roasted sweet corn, miso butter, lemon, basil and a Marcona almond gremolata.",
-			"after": "Our Crab & Corn Omelette: lump crab, roasted sweet corn, miso butter, lemon, basil and a Marcona almond gremolata."
-		},
-		{
 			"path": "model.dishes[21].pairing.avoid",
 			"before": "Avoid tannic reds — miso and egg yolk make tannin taste bitter and metallic — and heavy, buttery Chardonnay that smothers the crab.",
 			"after": "Avoid tannic reds, miso and egg yolk make tannin taste bitter and metallic, and heavy, buttery Chardonnay that smothers the crab."
@@ -717,11 +667,6 @@
 			"after": "Sweet tea-brined and fried Cornish hen, turnips & shallots, mustard cream sauce"
 		},
 		{
-			"path": "model.dishes[26].lines.s10",
-			"before": "Our Poussin à la Moutarde — a sweet tea–brined, fried Cornish hen with turnips, shallots and mustard cream sauce.",
-			"after": "Our Poussin à la Moutarde: a sweet tea-brined, fried Cornish hen with turnips, shallots and mustard cream sauce."
-		},
-		{
 			"path": "model.dishes[26].serviceNote",
 			"before": "Poultry; dairy (cream sauce), mustard; likely gluten (fried coating) — confirm. Whole small bird; may have bones.",
 			"after": "Poultry; dairy (cream sauce), mustard; likely gluten (fried coating), confirm. Whole small bird; may have bones."
@@ -807,19 +752,9 @@
 			"after": "Pork (bacon), not vegetarian. Seasonal; confirm tonight’s vegetables."
 		},
 		{
-			"path": "model.dishes[37].lines.s10",
-			"before": "Smoked cauliflower with preserved lemon and harissa — smoky, bright and a little spicy.",
-			"after": "Smoked cauliflower with preserved lemon and harissa, smoky, bright and a little spicy."
-		},
-		{
 			"path": "model.dishes[37].serviceNote",
 			"before": "Moderate heat (harissa). Likely vegetarian — confirm.",
 			"after": "Moderate heat (harissa). Likely vegetarian, confirm."
-		},
-		{
-			"path": "model.dishes[38].lines.s10",
-			"before": "Shells & Cheese — pasta shells in a Mimolette and Abita Amber fondue with Grana Padano.",
-			"after": "Shells & Cheese, pasta shells in a Mimolette and Abita Amber fondue with Grana Padano."
 		},
 		{
 			"path": "model.dishes[38].serviceNote",
@@ -868,11 +803,6 @@
 			"path": "model.dishes[42].parts.sauce",
 			"before": "Luxardo sauce — Luxardo is the Italian house famous for maraschino cherries",
 			"after": "Luxardo sauce, Luxardo is the Italian house famous for maraschino cherries"
-		},
-		{
-			"path": "model.dishes[42].lines.s10",
-			"before": "Cherries Jubilee — tart black cherries in a Luxardo sauce, flambéed at your table over vanilla ice cream.",
-			"after": "Cherries Jubilee, tart black cherries in a Luxardo sauce, flambéed at your table over vanilla ice cream."
 		},
 		{
 			"path": "model.dishes[42].pairing.sayIt",
@@ -953,11 +883,6 @@
 			"path": "model.dishes[46].parts.technique",
 			"before": "charred and caramelized, tarte Tatin–style",
 			"after": "charred and caramelized, tarte Tatin-style"
-		},
-		{
-			"path": "model.dishes[46].lines.s10",
-			"before": "Pineapple Tarte Tatin — charred pineapple on puff pastry, with sweetened condensed anglaise and whipped vanilla mousse.",
-			"after": "Pineapple Tarte Tatin, charred pineapple on puff pastry, with sweetened condensed anglaise and whipped vanilla mousse."
 		},
 		{
 			"path": "model.dishes[46].pairing.sayIt",

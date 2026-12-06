@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 1014,
+	"count": 963,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -8,47 +8,6 @@
 			"after": "The fourth course is the steak, the last savory course before the Bananas Foster, and the one a grand New Orleans breakfast has always included. It is a petite filet mignon, the most tender cut, cooked to the temperature you chose with your order, beside a potato rösti, RUHSH-tee, a Swiss-style cake of shredded potato fried golden and crisp, and garlic spinach. The plate is simple: tender, beefy and clean, with crunch from the rösti and garlic from the spinach. We pour a four-ounce glass of Domaine de Châteaumar ‘Cuvée Vincent’ Côtes du Rhône with it, juicy, soft and just right for red meat in the morning.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[3].lines.s45",
-			"before": "Our fourth course on the Dinner Tasting Menu is Roasted Rohan Duck Breast, and duck with fruit is a French classic done the Louisiana way. Rohan, ROH-han, is a special cross raised in New York for its tender, rosy meat, and the breast is roasted so the skin renders and the meat stays rosy. The peaches are glazed with cane syrup, Louisiana’s own sugarcane syrup, lighter and more buttery than molasses, so they are sweet with a deep caramel note, and candied hazelnuts add crunch. It tastes rich and savoury against the sweet fruit. On the pairing we pour a Napa Cabernet from Coombsville with it.",
-			"after": "Our fourth course on the Dinner Tasting Menu is Roasted Rohan Duck Breast, and duck with fruit is a French classic done the Louisiana way. Rohan, ROH-han, is a special cross raised in New York for its tender, rosy meat, and the breast is roasted so the skin renders and the meat stays rosy. The peaches are glazed with cane syrup, Louisiana’s own sugarcane syrup, lighter and more buttery than molasses, so they are sweet with a deep caramel note, and candied hazelnuts add crunch. It tastes rich and savory against the sweet fruit. On the pairing we pour a Napa Cabernet from Coombsville with it.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[6].lines.s45",
-			"before": "Our Café Brûlot Coffee Cake is a sweet starter on the breakfast and lunch menu, named for café brûlot, ka-FAY broo-LOH, the classic New Orleans coffee flamed with brandy, orange and lemon peel, cinnamon and clove. The cake borrows those flavours: it’s baked with chicory coffee and bittersweet chocolate, then finished with a spiced citrus glaze, which carries the brûlot’s spice, pecans for crunch, and whipped crème fraîche, krem FRESH, a slightly tangy cream that keeps it from being too sweet. It tastes dark, moist and roasty, with orange and warm spice. Share it at the start, or save it for a cup of our coffee with chicory.",
-			"after": "Our Café Brûlot Coffee Cake is a sweet starter on the breakfast and lunch menu, named for café brûlot, ka-FAY broo-LOH, the classic New Orleans coffee flamed with brandy, orange and lemon peel, cinnamon and clove. The cake borrows those flavors: it’s baked with chicory coffee and bittersweet chocolate, then finished with a spiced citrus glaze, which carries the brûlot’s spice, pecans for crunch, and whipped crème fraîche, krem FRESH, a slightly tangy cream that keeps it from being too sweet. It tastes dark, moist and roasty, with orange and warm spice. Share it at the start, or save it for a cup of our coffee with chicory.",
-			"words": [
-				"flavours"
-			]
-		},
-		{
-			"path": "model.dishes[7].lines.s45",
-			"before": "Our Louisiana Oysters come in New Orleans BBQ sauce, and in New Orleans barbecue doesn’t mean a smoker or a tomato sauce: it’s the style made famous by barbecue shrimp at Pascal’s Manale, Uptown, in the mid-1950s, a rich, buttery sauce with lots of black pepper and savoury Worcestershire. The oysters come warm in that sauce, then we add pickled collard greens for a sharp, bright bite, shallots, and a fried saltine crumble for crunch. It’s rich and peppery, not hot, with a pickled tang and crunch in every bite: a real New Orleans flavour, and a lovely one to share before your eggs.",
-			"after": "Our Louisiana Oysters come in New Orleans BBQ sauce, and in New Orleans barbecue doesn’t mean a smoker or a tomato sauce: it’s the style made famous by barbecue shrimp at Pascal’s Manale, Uptown, in the mid-1950s, a rich, buttery sauce with lots of black pepper and savory Worcestershire. The oysters come warm in that sauce, then we add pickled collard greens for a sharp, bright bite, shallots, and a fried saltine crumble for crunch. It’s rich and peppery, not hot, with a pickled tang and crunch in every bite: a real New Orleans flavor, and a lovely one to share before your eggs.",
-			"words": [
-				"savoury",
-				"flavour"
-			]
-		},
-		{
-			"path": "model.dishes[8].lines.s45",
-			"before": "Our Creole Tomato Tostada celebrates Louisiana tomato season. Creole tomatoes are Louisiana’s summer tomato, juicy, sweet and a little tart; we mix them with heirlooms and serve them raw and simply, with creamy burrata, boo-RAH-tuh, fresh mozzarella with a soft, cream-filled centre, cool and rich against the acidity. They sit on a housemade okra tostada, a crisp flat shell made here with okra, and smoked tomato water, a clear, intensely tomatoey broth, is poured around for a whisper of smoke. It’s juicy, sweet-tart and creamy, with crunch and a hint of smoke: light, seasonal and gone when the tomatoes are, so order it while it’s here.",
-			"after": "Our Creole Tomato Tostada celebrates Louisiana tomato season. Creole tomatoes are Louisiana’s summer tomato, juicy, sweet and a little tart; we mix them with heirlooms and serve them raw and simply, with creamy burrata, boo-RAH-tuh, fresh mozzarella with a soft, cream-filled center, cool and rich against the acidity. They sit on a housemade okra tostada, a crisp flat shell made here with okra, and smoked tomato water, a clear, intensely tomatoey broth, is poured around for a whisper of smoke. It’s juicy, sweet-tart and creamy, with crunch and a hint of smoke: light, seasonal and gone when the tomatoes are, so order it while it’s here.",
-			"words": [
-				"centre"
-			]
-		},
-		{
-			"path": "model.dishes[9].lines.s45",
-			"before": "Our Louisiana Crab Claws are a local favourite: sweet, delicate crab meat you pick up and eat off the claw. They come warm, dressed in a brown butter vinaigrette, butter cooked until it turns nutty and toasty, then balanced with acidity so it’s rich but bright. Fines herbes, feen ZAIRB, the classic French mix of parsley, chives, tarragon and chervil, finish them with a soft, fresh green note. Use the pincer as a handle, bite, and slide the cartilage out; we bring a plate for the shells and napkins. It tastes of sweet crab, nutty butter, bright acid and soft herbs: simple, elegant and lovely to share.",
-			"after": "Our Louisiana Crab Claws are a local favorite: sweet, delicate crab meat you pick up and eat off the claw. They come warm, dressed in a brown butter vinaigrette, butter cooked until it turns nutty and toasty, then balanced with acidity so it’s rich but bright. Fines herbes, feen ZAIRB, the classic French mix of parsley, chives, tarragon and chervil, finish them with a soft, fresh green note. Use the pincer as a handle, bite, and slide the cartilage out; we bring a plate for the shells and napkins. It tastes of sweet crab, nutty butter, bright acid and soft herbs: simple, elegant and lovely to share.",
-			"words": [
-				"favourite"
 			]
 		},
 		{
@@ -68,50 +27,6 @@
 			]
 		},
 		{
-			"path": "model.dishes[13].lines.s45",
-			"before": "Our Seafood Gumbo is a Brennan’s signature, and gumbo, GUM-boh, is the dish that says Louisiana: a Creole stew built on a roux. Ours is all about the seafood, shrimp, crab and oysters, so you get sweetness and a little brine in every spoonful. Andouille, ahn-DOO-ee, a coarse, smoked Cajun pork sausage, gives it a savoury, smoky backbone and a gentle warmth. It’s served over popcorn rice, a Louisiana long-grain with a nutty, toasty aroma that really does smell a little like popcorn. It’s hearty, so it’s a great start before one of the egg dishes, and it’s the other soup choice on our Traditional Breakfast.",
-			"after": "Our Seafood Gumbo is a Brennan’s signature, and gumbo, GUM-boh, is the dish that says Louisiana: a Creole stew built on a roux. Ours is all about the seafood, shrimp, crab and oysters, so you get sweetness and a little brine in every spoonful. Andouille, ahn-DOO-ee, a coarse, smoked Cajun pork sausage, gives it a savory, smoky backbone and a gentle warmth. It’s served over popcorn rice, a Louisiana long-grain with a nutty, toasty aroma that really does smell a little like popcorn. It’s hearty, so it’s a great start before one of the egg dishes, and it’s the other soup choice on our Traditional Breakfast.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[14].lines.s20",
-			"before": "Our Creole Caesar is crisp gem lettuce tossed in a smoked oyster dressing, with Grana Padano for salt and richness and crisps made from Leidenheimer, New Orleans’ classic French bread: the smoked oysters give it that deep, savoury Caesar flavour with a smoky edge.",
-			"after": "Our Creole Caesar is crisp gem lettuce tossed in a smoked oyster dressing, with Grana Padano for salt and richness and crisps made from Leidenheimer, New Orleans’ classic French bread: the smoked oysters give it that deep, savory Caesar flavor with a smoky edge.",
-			"words": [
-				"savoury",
-				"flavour"
-			]
-		},
-		{
-			"path": "model.dishes[14].lines.s45",
-			"before": "Our Creole Caesar is a Louisiana take on a Caesar. Gem lettuce is small, sweet and very crisp, so it holds up to a creamy dressing, and ours is a smoked oyster dressing: the smoked oysters bring the deep, savoury flavour a Caesar is known for, with a smoky edge. Grana Padano, GRAH-nah pah-DAH-noh, a nutty Italian hard cheese much like Parmesan, adds salt and richness, and the crisps are made from bread by Leidenheimer, LY-den-hy-mer, the bakery behind New Orleans’ po-boy loaf since 1896. It tastes crisp, creamy, smoky and savoury. It’s a great, lighter start before an egg dish or the redfish.",
-			"after": "Our Creole Caesar is a Louisiana take on a Caesar. Gem lettuce is small, sweet and very crisp, so it holds up to a creamy dressing, and ours is a smoked oyster dressing: the smoked oysters bring the deep, savory flavor a Caesar is known for, with a smoky edge. Grana Padano, GRAH-nah pah-DAH-noh, a nutty Italian hard cheese much like Parmesan, adds salt and richness, and the crisps are made from bread by Leidenheimer, LY-den-hy-mer, the bakery behind New Orleans’ po-boy loaf since 1896. It tastes crisp, creamy, smoky and savory. It’s a great, lighter start before an egg dish or the redfish.",
-			"words": [
-				"savoury",
-				"flavour",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[15].lines.s20",
-			"before": "Eggs Hussarde is our signature egg dish: poached eggs and coffee-cured Canadian bacon on housemade English muffins, with two sauces, hollandaise and marchand de vin, a savoury red wine and mushroom sauce. Rich and buttery, with a bright, lemony edge and a deep, winey note.",
-			"after": "Eggs Hussarde is our signature egg dish: poached eggs and coffee-cured Canadian bacon on housemade English muffins, with two sauces, hollandaise and marchand de vin, a savory red wine and mushroom sauce. Rich and buttery, with a bright, lemony edge and a deep, winey note.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[15].lines.s45",
-			"before": "Eggs Hussarde is our signature egg dish, the New Orleans cousin of Eggs Benedict. We make our own English muffins, and the Canadian bacon is cured with coffee, so it's smoky and a little roasty; the poached eggs go on top with two sauces, marchand de vin, the wine merchant's sauce, a savoury red wine and mushroom sauce, and hollandaise, the buttery, lemony one. The dish is older than the restaurant, but we made it famous from about 1950. Rich, savoury and bright, and the heart of our Traditional Breakfast: if it's your first breakfast with us, this is the one.",
-			"after": "Eggs Hussarde is our signature egg dish, the New Orleans cousin of Eggs Benedict. We make our own English muffins, and the Canadian bacon is cured with coffee, so it's smoky and a little roasty; the poached eggs go on top with two sauces, marchand de vin, the wine merchant's sauce, a savory red wine and mushroom sauce, and hollandaise, the buttery, lemony one. The dish is older than the restaurant, but we made it famous from about 1950. Rich, savory and bright, and the heart of our Traditional Breakfast: if it's your first breakfast with us, this is the one.",
-			"words": [
-				"savoury",
-				"savoury"
-			]
-		},
-		{
 			"path": "model.dishes[17].lines.s20",
 			"before": "Eggs Owen is our heartiest egg dish: short rib braised in red wine until it falls apart, over a Creole-spiced potato, with a soft-boiled egg, hollandaise and marchand de vin, our savoury red wine and mushroom sauce. Meaty, rich and saucy, with mild spice and a silky yolk.",
 			"after": "Eggs Owen is our heartiest egg dish: short rib braised in red wine until it falls apart, over a Creole-spiced potato, with a soft-boiled egg, hollandaise and marchand de vin, our savory red wine and mushroom sauce. Meaty, rich and saucy, with mild spice and a silky yolk.",
@@ -125,56 +40,6 @@
 			"after": "Eggs Owen is our heartiest egg dish. Débris, DAY-bree, is the New Orleans word for slow-cooked meat that falls apart into its own gravy, and ours is short rib braised in red wine until it pulls apart. It sits over a Creole-spiced potato with a soft-boiled egg, so the yolk runs into everything, under the same two sauces as our Hussarde: hollandaise for richness, and marchand de vin, a savory red wine and mushroom sauce that echoes the braise. Meaty, rich and saucy, with mild spice and a silky yolk: steak and eggs, New Orleans style. If you'd like red wine with breakfast, this is the plate.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[18].lines.s20",
-			"before": "Our Duck Confit Waffle is a Rohan duck leg, slow-cooked in its own fat until it's tender, on a cornbread and chive waffle with foie gras butter, mustard maple syrup and a sunny-side-up egg. Crisp, rich and savoury-sweet.",
-			"after": "Our Duck Confit Waffle is a Rohan duck leg, slow-cooked in its own fat until it's tender, on a cornbread and chive waffle with foie gras butter, mustard maple syrup and a sunny-side-up egg. Crisp, rich and savory-sweet.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[18].lines.s45",
-			"before": "Our Duck Confit Waffle is chicken and waffles gone luxurious. The duck is a Rohan duck leg made as confit, kohn-FEE: cured and cooked slowly in its own fat until it's tender, with crisp skin. It sits on a savoury cornbread and chive waffle, and foie gras butter melts in for extra richness. Mustard maple syrup brings sweetness with a little tang to balance all that, and a sunny-side-up egg ties it together. Crisp, rich and savoury-sweet, the maple and mustard cutting the duck and the butter. It's a rich plate, so I'd keep the starter light: a showstopper for a brunch guest who wants something different.",
-			"after": "Our Duck Confit Waffle is chicken and waffles gone luxurious. The duck is a Rohan duck leg made as confit, kohn-FEE: cured and cooked slowly in its own fat until it's tender, with crisp skin. It sits on a savory cornbread and chive waffle, and foie gras butter melts in for extra richness. Mustard maple syrup brings sweetness with a little tang to balance all that, and a sunny-side-up egg ties it together. Crisp, rich and savory-sweet, the maple and mustard cutting the duck and the butter. It's a rich plate, so I'd keep the starter light: a showstopper for a brunch guest who wants something different.",
-			"words": [
-				"savoury",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[20].lines.s45",
-			"before": "Our Pecan Redfish is the day's catch from the Gulf, cooked to order; the fish changes with what the boats bring, and I can tell you what it is today. It's topped with Louisiana lump crab, the sweet, meaty pieces from the body of the blue crab, and Louisiana lands more blue crab than any other state. The sauce is a pecan bordelaise, bor-duh-LAYZ, nutty and savoury. Underneath sit a silky cauliflower purée and wilted collard greens, which bring a little earthiness. Nutty and buttery, sweet from the crab: lighter than the egg dishes but still satisfying, the plate for a guest who wants fish at midday.",
-			"after": "Our Pecan Redfish is the day's catch from the Gulf, cooked to order; the fish changes with what the boats bring, and I can tell you what it is today. It's topped with Louisiana lump crab, the sweet, meaty pieces from the body of the blue crab, and Louisiana lands more blue crab than any other state. The sauce is a pecan bordelaise, bor-duh-LAYZ, nutty and savory. Underneath sit a silky cauliflower purée and wilted collard greens, which bring a little earthiness. Nutty and buttery, sweet from the crab: lighter than the egg dishes but still satisfying, the plate for a guest who wants fish at midday.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[21].lines.s20",
-			"before": "Our Crab & Corn Omelette is filled with Louisiana lump crab and roasted sweet corn, finished with house-made miso butter, lemon and basil, with a Marcona almond gremolata on top: sweet, buttery and savoury, with a bright, herbal crunch.",
-			"after": "Our Crab & Corn Omelette is filled with Louisiana lump crab and roasted sweet corn, finished with house-made miso butter, lemon and basil, with a Marcona almond gremolata on top: sweet, buttery and savory, with a bright, herbal crunch.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[21].lines.s45",
-			"before": "Our Crab & Corn Omelette is a summer-in-Louisiana omelette, and the egg dish for a guest who doesn't want hollandaise. Louisiana lump crab and roasted sweet corn are both naturally sweet, so they belong together, folded into the eggs. Our house-made miso butter adds a savoury, almost nutty depth, and lemon and basil keep it fresh. On top goes a gremolata, greh-moh-LAH-tah, an Italian mix of herbs and citrus zest, made with Marcona almonds, the rich, tender Spanish almonds. Sweet, buttery and savoury, with a bright, herbal crunch. If you love crab, this is the one: the lighter choice that still feels special.",
-			"after": "Our Crab & Corn Omelette is a summer-in-Louisiana omelette, and the egg dish for a guest who doesn't want hollandaise. Louisiana lump crab and roasted sweet corn are both naturally sweet, so they belong together, folded into the eggs. Our house-made miso butter adds a savory, almost nutty depth, and lemon and basil keep it fresh. On top goes a gremolata, greh-moh-LAH-tah, an Italian mix of herbs and citrus zest, made with Marcona almonds, the rich, tender Spanish almonds. Sweet, buttery and savory, with a bright, herbal crunch. If you love crab, this is the one: the lighter choice that still feels special.",
-			"words": [
-				"savoury",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[22].lines.s45",
-			"before": "This is steak and eggs done properly, our breakfast and lunch steak. Hanger is the butcher's favourite cut, loose-grained and beefy; ours is Black Angus from Creekstone Farms in Kansas, graded Prime, which is unusual for a hanger, and seasoned with Creole spice. The smoked potato pavé is thin potato slices layered, pressed and crisped, with a smoky note. A sunny-side-up Vital Farms egg, pasture-raised, gives you a runny yolk, and French béarnaise, the tarragon butter sauce, is the classic match for steak. Beefy and spiced, with crisp layered potato and a rich sauce. It's at its best medium-rare to medium, so tell me how you'd like it cooked.",
-			"after": "This is steak and eggs done properly, our breakfast and lunch steak. Hanger is the butcher's favorite cut, loose-grained and beefy; ours is Black Angus from Creekstone Farms in Kansas, graded Prime, which is unusual for a hanger, and seasoned with Creole spice. The smoked potato pavé is thin potato slices layered, pressed and crisped, with a smoky note. A sunny-side-up Vital Farms egg, pasture-raised, gives you a runny yolk, and French béarnaise, the tarragon butter sauce, is the classic match for steak. Beefy and spiced, with crisp layered potato and a rich sauce. It's at its best medium-rare to medium, so tell me how you'd like it cooked.",
-			"words": [
-				"favourite"
 			]
 		},
 		{
@@ -196,77 +61,9 @@
 			]
 		},
 		{
-			"path": "model.dishes[26].lines.s45",
-			"before": "It's where a French bistro meets a Southern kitchen. Poussin, poo-SAN, is a young, small chicken; ours is a Cornish hen, and it comes whole, so it may have bones. We brine it in sweet tea, a Southern fried chicken trick that seasons it and keeps it juicy, then fry it until the skin is crisp. The sauce is the French half: poulet à la moutarde is a Burgundian bistro classic, and our mustard cream sauce is tangy and rich, with turnips and shallots for a gentle sweetness. Crisp, juicy and savoury, with a tangy, creamy sauce. If you love fried chicken, you'll love this.",
-			"after": "It's where a French bistro meets a Southern kitchen. Poussin, poo-SAN, is a young, small chicken; ours is a Cornish hen, and it comes whole, so it may have bones. We brine it in sweet tea, a Southern fried chicken trick that seasons it and keeps it juicy, then fry it until the skin is crisp. The sauce is the French half: poulet à la moutarde is a Burgundian bistro classic, and our mustard cream sauce is tangy and rich, with turnips and shallots for a gentle sweetness. Crisp, juicy and savory, with a tangy, creamy sauce. If you love fried chicken, you'll love this.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[27].lines.s20",
-			"before": "Our Blackened Tofu is local Tien Dat tofu, crusted with blackening spices and seared, over creamy Two Brooks Farm rice grits with preserved shiitake mushrooms. Spiced and crusty outside, soft inside, with earthy, savoury mushrooms.",
-			"after": "Our Blackened Tofu is local Tien Dat tofu, crusted with blackening spices and seared, over creamy Two Brooks Farm rice grits with preserved shiitake mushrooms. Spiced and crusty outside, soft inside, with earthy, savory mushrooms.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[27].lines.s45",
-			"before": "There's no meat on its menu line, and it's full of flavour. The tofu is Tien Dat, the menu's New Orleans tofu, made fresh across the river by a local Vietnamese American maker. We blacken it, the Louisiana technique Paul Prudhomme made famous around 1980: coated in spices and seared in a very hot pan, so it gets a dark, spiced crust. Under it, rice grits from Two Brooks Farm in the Mississippi Delta, broken rice cooked creamy like grits, and preserved shiitake mushrooms, shee-TAH-kee, for deep, savoury flavour. Spiced and crusty outside, soft inside, with earthy, savoury mushrooms and moderate spice; you won't miss the meat.",
-			"after": "There's no meat on its menu line, and it's full of flavor. The tofu is Tien Dat, the menu's New Orleans tofu, made fresh across the river by a local Vietnamese American maker. We blacken it, the Louisiana technique Paul Prudhomme made famous around 1980: coated in spices and seared in a very hot pan, so it gets a dark, spiced crust. Under it, rice grits from Two Brooks Farm in the Mississippi Delta, broken rice cooked creamy like grits, and preserved shiitake mushrooms, shee-TAH-kee, for deep, savory flavor. Spiced and crusty outside, soft inside, with earthy, savory mushrooms and moderate spice; you won't miss the meat.",
-			"words": [
-				"flavour",
-				"savoury",
-				"flavour",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[28].lines.s45",
-			"before": "Hanger is the butcher's favourite, loose-grained and beefy, and ours is Creekstone Farms Black Angus seasoned with our own housemade Creole spice. Broccolini is glazed with Madeira, the fortified wine, so it's a little sweet and nutty. Persillade, pair-see-YAHD, is chopped parsley and garlic, and we add pepitas, pumpkin seeds, for crunch. Chili crisp, the crunchy Chinese chili oil, brings real heat. A French garnish, a Mexican seed and a Chinese condiment on a Creole-spiced steak: that mix is the modern Brennan's style. Beefy and spiced, with crunch, heat and a sweet-savoury glaze. It's at its best medium-rare to medium; how do you like your steak?",
-			"after": "Hanger is the butcher's favorite, loose-grained and beefy, and ours is Creekstone Farms Black Angus seasoned with our own housemade Creole spice. Broccolini is glazed with Madeira, the fortified wine, so it's a little sweet and nutty. Persillade, pair-see-YAHD, is chopped parsley and garlic, and we add pepitas, pumpkin seeds, for crunch. Chili crisp, the crunchy Chinese chili oil, brings real heat. A French garnish, a Mexican seed and a Chinese condiment on a Creole-spiced steak: that mix is the modern Brennan's style. Beefy and spiced, with crunch, heat and a sweet-savory glaze. It's at its best medium-rare to medium; how do you like your steak?",
-			"words": [
-				"favourite",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[29].lines.s20",
-			"before": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty beside the eggs, the classic Southern breakfast side: savoury, well seasoned and satisfying.",
-			"after": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty beside the eggs, the classic Southern breakfast side: savory, well seasoned and satisfying.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[29].lines.s45",
-			"before": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty, the classic Southern breakfast way: savoury, well seasoned and satisfying. Breakfast is the meal Owen Brennan made the event here, and the sides are how you build yours: the Eggs Sardou and the Crab & Corn Omelette carry no meat, so the sausage is the natural add, and it sits just as well beside the cheddar grits, the Brabant potatoes or an egg any style. How much heat it carries is a question I will put to the kitchen for you.",
-			"after": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty, the classic Southern breakfast way: savory, well seasoned and satisfying. Breakfast is the meal Owen Brennan made the event here, and the sides are how you build yours: the Eggs Sardou and the Crab & Corn Omelette carry no meat, so the sausage is the natural add, and it sits just as well beside the cheddar grits, the Brabant potatoes or an egg any style. How much heat it carries is a question I will put to the kitchen for you.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.dishes[29].guest",
 			"before": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty beside the eggs, the classic Southern breakfast side: savoury, well seasoned and satisfying.",
 			"after": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty beside the eggs, the classic Southern breakfast side: savory, well seasoned and satisfying.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[35].lines.s20",
-			"before": "Our creamed spinach is spinach cooked down in a rich cream sauce until it is spoonable, a New Orleans and steakhouse classic beside the hanger steak or the eggs: rich, silky and green, with a savoury depth.",
-			"after": "Our creamed spinach is spinach cooked down in a rich cream sauce until it is spoonable, a New Orleans and steakhouse classic beside the hanger steak or the eggs: rich, silky and green, with a savory depth.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[35].lines.s45",
-			"before": "Creamed spinach is a New Orleans and steakhouse classic: spinach cooked down in a rich cream sauce until it is spoonable, so it comes to the table deep green in its cream, rich, silky and savoury. The menu prints nothing more than creamed spinach, so if it matters to you whether ours carries Parmesan, like the spinach under our Eggs Sardou, or how the sauce is thickened, I will check with the kitchen. It is the natural partner for the Creole-Spiced Hanger Steak, something green and creamy beside the beef and the béarnaise, and it sits comfortably beside any of our egg dishes.",
-			"after": "Creamed spinach is a New Orleans and steakhouse classic: spinach cooked down in a rich cream sauce until it is spoonable, so it comes to the table deep green in its cream, rich, silky and savory. The menu prints nothing more than creamed spinach, so if it matters to you whether ours carries Parmesan, like the spinach under our Eggs Sardou, or how the sauce is thickened, I will check with the kitchen. It is the natural partner for the Creole-Spiced Hanger Steak, something green and creamy beside the beef and the béarnaise, and it sits comfortably beside any of our egg dishes.",
 			"words": [
 				"savoury"
 			]
@@ -296,40 +93,6 @@
 			]
 		},
 		{
-			"path": "model.dishes[37].lines.s45",
-			"before": "We smoke the cauliflower so it picks up a deep, savoury flavour, then finish it with preserved lemon, lemons cured in salt, which taste intensely citrusy and a little floral, and harissa, huh-REE-suh, the North African hot pepper paste with warm spice. So it is smoky and savoury first, then bright and citrusy, with a moderate warmth from the harissa, worth knowing if you are shy of spice. It is the vegetable side with the most going on, a good partner for the Blackened Tofu or the Redfish en Papillote. If you are keeping to a vegetarian meal, I will confirm it with the kitchen.",
-			"after": "We smoke the cauliflower so it picks up a deep, savory flavor, then finish it with preserved lemon, lemons cured in salt, which taste intensely citrusy and a little floral, and harissa, huh-REE-suh, the North African hot pepper paste with warm spice. So it is smoky and savory first, then bright and citrusy, with a moderate warmth from the harissa, worth knowing if you are shy of spice. It is the vegetable side with the most going on, a good partner for the Blackened Tofu or the Redfish en Papillote. If you are keeping to a vegetarian meal, I will confirm it with the kitchen.",
-			"words": [
-				"savoury",
-				"flavour",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[39].lines.s10",
-			"before": "Maggie’s Mushrooms, our mushroom side, earthy and savoury, the natural partner for the steaks and the Chateaubriand.",
-			"after": "Maggie’s Mushrooms, our mushroom side, earthy and savory, the natural partner for the steaks and the Chateaubriand.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[39].lines.s20",
-			"before": "Maggie’s Mushrooms is our mushroom side, and I can tell you which mushrooms they are tonight and how the kitchen is cooking them. They are a natural with the Roasted Chateaubriand or the hanger steak: earthy and savoury.",
-			"after": "Maggie’s Mushrooms is our mushroom side, and I can tell you which mushrooms they are tonight and how the kitchen is cooking them. They are a natural with the Roasted Chateaubriand or the hanger steak: earthy and savory.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[39].lines.s45",
-			"before": "Maggie’s Mushrooms is our mushroom side. The menu prints only the name, and I can tell you exactly which mushrooms the kitchen has tonight and how they are cooked. They taste earthy and savoury, and mushrooms are one of the best things you can put next to beef, because that depth makes a steak taste even beefier, so they are the side for the Roasted Chateaubriand and the Creole Hanger Steak, and for the Blackened Tofu, where I will check with the kitchen how they are cooked. Everyone asks who Maggie is, and I would rather give you the kitchen’s answer than a guess.",
-			"after": "Maggie’s Mushrooms is our mushroom side. The menu prints only the name, and I can tell you exactly which mushrooms the kitchen has tonight and how they are cooked. They taste earthy and savory, and mushrooms are one of the best things you can put next to beef, because that depth makes a steak taste even beefier, so they are the side for the Roasted Chateaubriand and the Creole Hanger Steak, and for the Blackened Tofu, where I will check with the kitchen how they are cooked. Everyone asks who Maggie is, and I would rather give you the kitchen’s answer than a guess.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.dishes[39].guest",
 			"before": "Maggie’s Mushrooms is our mushroom side, and I can tell you which mushrooms they are tonight and how the kitchen is cooking them. They are a natural with the Roasted Chateaubriand or the hanger steak: earthy and savoury.",
 			"after": "Maggie’s Mushrooms is our mushroom side, and I can tell you which mushrooms they are tonight and how the kitchen is cooking them. They are a natural with the Roasted Chateaubriand or the hanger steak: earthy and savory.",
@@ -338,62 +101,11 @@
 			]
 		},
 		{
-			"path": "model.dishes[40].lines.s20",
-			"before": "Rice dressing is a South Louisiana classic, traditionally rice cooked with well-seasoned meat and the holy trinity of onion, celery and bell pepper, the Cajun cousin of dirty rice: savoury and hearty.",
-			"after": "Rice dressing is a South Louisiana classic, traditionally rice cooked with well-seasoned meat and the holy trinity of onion, celery and bell pepper, the Cajun cousin of dirty rice: savory and hearty.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[40].lines.s45",
-			"before": "Rice dressing is what South Louisiana families serve at Sunday dinners and holidays. Traditionally it is rice cooked with well-seasoned ground meat, often with a little liver for depth, and the holy trinity of onion, celery and bell pepper, so it tastes savoury and hearty, a lot like dirty rice, its Cajun cousin. The menu prints no more than the name, so which meats go into ours tonight is a question I will put to the kitchen for you, and it is not the side to choose if you want only vegetables. It is a great partner for the Poussin à la Moutarde or the Creole Hanger Steak.",
-			"after": "Rice dressing is what South Louisiana families serve at Sunday dinners and holidays. Traditionally it is rice cooked with well-seasoned ground meat, often with a little liver for depth, and the holy trinity of onion, celery and bell pepper, so it tastes savory and hearty, a lot like dirty rice, its Cajun cousin. The menu prints no more than the name, so which meats go into ours tonight is a question I will put to the kitchen for you, and it is not the side to choose if you want only vegetables. It is a great partner for the Poussin à la Moutarde or the Creole Hanger Steak.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[44].lines.s20",
-			"before": "The Snickers is our grown-up candy bar, done as a plated dessert: a milk chocolate Bavarian cream, silky caramel custard, nougat ice cream and roasted peanuts for salt and crunch. It tastes creamy, chocolatey and caramel-sweet, with salty, crunchy peanut: every flavour you know, refined.",
-			"after": "The Snickers is our grown-up candy bar, done as a plated dessert: a milk chocolate Bavarian cream, silky caramel custard, nougat ice cream and roasted peanuts for salt and crunch. It tastes creamy, chocolatey and caramel-sweet, with salty, crunchy peanut: every flavor you know, refined.",
-			"words": [
-				"flavour"
-			]
-		},
-		{
-			"path": "model.dishes[46].lines.s20",
-			"before": "Our Pineapple Tarte Tatin is the French upside-down caramelised tart made with charred pineapple on puff pastry, with a sweetened condensed milk anglaise, a pourable vanilla custard, and a whipped vanilla mousse: tropical, tangy and flaky, with creamy vanilla.",
-			"after": "Our Pineapple Tarte Tatin is the French upside-down caramelized tart made with charred pineapple on puff pastry, with a sweetened condensed milk anglaise, a pourable vanilla custard, and a whipped vanilla mousse: tropical, tangy and flaky, with creamy vanilla.",
-			"words": [
-				"caramelised"
-			]
-		},
-		{
-			"path": "model.dishes[46].lines.s45",
-			"before": "Tarte Tatin, tart tah-TAN, is the French upside-down tart, usually apples caramelised in butter and sugar on crisp pastry, and ours gives it a tropical twist. We make it with pineapple, charred so it browns deeply with a little smoky edge, on puff pastry for flaky layers. The anglaise, a pourable vanilla custard, is made with sweetened condensed milk for a rich, caramel-milk flavour, and a whipped vanilla mousse keeps it light. It tastes caramelised, tangy and flaky, with creamy vanilla, tropical and bright. It is the lighter choice beside the flambés, so if you love a fruit dessert or know the French classic, this is the one.",
-			"after": "Tarte Tatin, tart tah-TAN, is the French upside-down tart, usually apples caramelized in butter and sugar on crisp pastry, and ours gives it a tropical twist. We make it with pineapple, charred so it browns deeply with a little smoky edge, on puff pastry for flaky layers. The anglaise, a pourable vanilla custard, is made with sweetened condensed milk for a rich, caramel-milk flavor, and a whipped vanilla mousse keeps it light. It tastes caramelized, tangy and flaky, with creamy vanilla, tropical and bright. It is the lighter choice beside the flambés, so if you love a fruit dessert or know the French classic, this is the one.",
-			"words": [
-				"caramelised",
-				"flavour",
-				"caramelised"
-			]
-		},
-		{
 			"path": "model.dishes[49].parts.technique",
 			"before": "made as French toast, flavoured with vanilla",
 			"after": "made as French toast, flavored with vanilla",
 			"words": [
 				"flavoured"
-			]
-		},
-		{
-			"path": "model.dishes[49].lines.s45",
-			"before": "Vanilla French Toast with Fresh Berries and Whipped Cream is the sweet plate on our children's breakfast menu, for ten and under. It is French toast flavoured with vanilla, soft and golden, with fresh berries for brightness and whipped cream for richness: the children's answer to the grown-ups' Framboise French Toast, though it is its own dish. The plate sits in a three-course set at one price, with a kid's drink: sliced fresh fruit first, then the French toast, then a scoop of vanilla ice cream, so the meal is sweet from start to finish. Sweet, soft and vanilla-scented, the favourite of a child with a sweet tooth.",
-			"after": "Vanilla French Toast with Fresh Berries and Whipped Cream is the sweet plate on our children's breakfast menu, for ten and under. It is French toast flavored with vanilla, soft and golden, with fresh berries for brightness and whipped cream for richness: the children's answer to the grown-ups' Framboise French Toast, though it is its own dish. The plate sits in a three-course set at one price, with a kid's drink: sliced fresh fruit first, then the French toast, then a scoop of vanilla ice cream, so the meal is sweet from start to finish. Sweet, soft and vanilla-scented, the favorite of a child with a sweet tooth.",
-			"words": [
-				"flavoured",
-				"favourite"
 			]
 		},
 		{
@@ -412,22 +124,6 @@
 			"words": [
 				"savoury",
 				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[57].lines.s45",
-			"before": "French Fries are the easy add on the Bubbles at Brennan's list: a basket of French fries, crisp and salty, with our pink sauce for dipping. The menu prints the sauce only by its colour, so if you would like to know what goes into it, I will ask the kitchen. Salt and fried food go with a glass of bubbles, because the fizz and the acidity clean the palate after every bite, so have them with the house Champagne, a Chandon Garden Spritz, or a bottle of the Mirabelle sparkling rosé for the table. Crisp, salty and easy to share.",
-			"after": "French Fries are the easy add on the Bubbles at Brennan's list: a basket of French fries, crisp and salty, with our pink sauce for dipping. The menu prints the sauce only by its color, so if you would like to know what goes into it, I will ask the kitchen. Salt and fried food go with a glass of bubbles, because the fizz and the acidity clean the palate after every bite, so have them with the house Champagne, a Chandon Garden Spritz, or a bottle of the Mirabelle sparkling rosé for the table. Crisp, salty and easy to share.",
-			"words": [
-				"colour"
-			]
-		},
-		{
-			"path": "model.dishes[62].lines.s45",
-			"before": "Steak tartare is raw beef, chopped and dressed, never cooked, and ours is tenderloin, the most tender cut. The dressing is the classic one: egg yolk, Dijon mustard, capers, shallot, parsley, black pepper and a touch of hot sauce. Then Montreal seasoning, from the city's deli tradition: black pepper, caraway, coriander, chili flake and mustard seed, a warm, aromatic spice behind the mustard. A Vital Farms egg yolk brings richness, and a rye tuile, TWEEL, a thin crisp wafer, gives the crunch; caraway is the seed behind the flavour of a rye loaf. With it I'd pour the Damien Martin Pinot Noir, light and bright, served cool.",
-			"after": "Steak tartare is raw beef, chopped and dressed, never cooked, and ours is tenderloin, the most tender cut. The dressing is the classic one: egg yolk, Dijon mustard, capers, shallot, parsley, black pepper and a touch of hot sauce. Then Montreal seasoning, from the city's deli tradition: black pepper, caraway, coriander, chili flake and mustard seed, a warm, aromatic spice behind the mustard. A Vital Farms egg yolk brings richness, and a rye tuile, TWEEL, a thin crisp wafer, gives the crunch; caraway is the seed behind the flavor of a rye loaf. With it I'd pour the Damien Martin Pinot Noir, light and bright, served cool.",
-			"words": [
-				"flavour"
 			]
 		},
 		{
@@ -475,32 +171,6 @@
 			"before": "tender, lean beef under a deep, savoury, glossy brown sauce, with soft, buttery pasta for comfort",
 			"after": "tender, lean beef under a deep, savory, glossy brown sauce, with soft, buttery pasta for comfort",
 			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[64].lines.s10",
-			"before": "Our Roasted Chateaubriand for two: Creekstone Farms beef tenderloin, the centre cut, with butter-finished frascarelli and a classical brown Espagnole sauce.",
-			"after": "Our Roasted Chateaubriand for two: Creekstone Farms beef tenderloin, the center cut, with butter-finished frascarelli and a classical brown Espagnole sauce.",
-			"words": [
-				"centre"
-			]
-		},
-		{
-			"path": "model.dishes[64].lines.s20",
-			"before": "Our Roasted Chateaubriand serves two: Creekstone Farms beef tenderloin, the thick centre cut, with frascarelli, small rustic pasta pieces finished in butter, and sauce Espagnole, the classical French brown sauce. Tender, lean beef, a deep savoury sauce and soft buttery pasta for comfort.",
-			"after": "Our Roasted Chateaubriand serves two: Creekstone Farms beef tenderloin, the thick center cut, with frascarelli, small rustic pasta pieces finished in butter, and sauce Espagnole, the classical French brown sauce. Tender, lean beef, a deep savory sauce and soft buttery pasta for comfort.",
-			"words": [
-				"centre",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[64].lines.s45",
-			"before": "Chateaubriand, shah-toh-bree-AHN, is the thick centre cut of the beef tenderloin, the most tender cut there is, and ours is Creekstone Farms beef, for two to share. The sauce is Espagnole, ess-pan-YOL, one of the classical French mother sauces: brown stock, a brown roux and tomato, simmered long, so it tastes deep and savoury rather than tomatoey. Beside it come frascarelli, frah-skah-REL-lee, small rustic pasta pieces with roots in the Marche in central Italy, finished in butter, so you get soft, buttery comfort against the lean beef. If you want a steak with a proper sauce this fall, this is it. I'd pour the Moulin d'Issan Bordeaux with it.",
-			"after": "Chateaubriand, shah-toh-bree-AHN, is the thick center cut of the beef tenderloin, the most tender cut there is, and ours is Creekstone Farms beef, for two to share. The sauce is Espagnole, ess-pan-YOL, one of the classical French mother sauces: brown stock, a brown roux and tomato, simmered long, so it tastes deep and savory rather than tomatoey. Beside it come frascarelli, frah-skah-REL-lee, small rustic pasta pieces with roots in the Marche in central Italy, finished in butter, so you get soft, buttery comfort against the lean beef. If you want a steak with a proper sauce this fall, this is it. I'd pour the Moulin d'Issan Bordeaux with it.",
-			"words": [
-				"centre",
 				"savoury"
 			]
 		},
@@ -580,22 +250,6 @@
 			]
 		},
 		{
-			"path": "model.dishes[65].lines.s20",
-			"before": "Our Agnolotti del Plin are small pinched pasta parcels from Piedmont, in northern Italy, served with pork, braised collards, ricotta and Parmesan and finished with lemon pangrattato, crisp lemon breadcrumbs. Tender pasta, savoury pork, soft greens, two cheeses and a bright, crunchy finish.",
-			"after": "Our Agnolotti del Plin are small pinched pasta parcels from Piedmont, in northern Italy, served with pork, braised collards, ricotta and Parmesan and finished with lemon pangrattato, crisp lemon breadcrumbs. Tender pasta, savory pork, soft greens, two cheeses and a bright, crunchy finish.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[65].lines.s45",
-			"before": "Agnolotti del plin, ah-nyoh-LOT-tee del PLEEN, are the little pinched pasta parcels of Piedmont, from the hills around Alba. Plin means a pinch in the local dialect, and that pinch is what closes each parcel around its filling. Ours bring that tradition to a Southern table: pork, braised collards, ricotta and Parmesan, finished with lemon pangrattato, pahn-graht-TAH-toh, crisp breadcrumbs with lemon for a bright crunch. Tender pasta, savoury pork, soft greens, creamy ricotta and salty Parmesan, then the lemon to finish. If you like a pasta with real depth, this is the one. I'd pour the Barbera d'Asti with it, a Piedmont red for a Piedmont pasta.",
-			"after": "Agnolotti del plin, ah-nyoh-LOT-tee del PLEEN, are the little pinched pasta parcels of Piedmont, from the hills around Alba. Plin means a pinch in the local dialect, and that pinch is what closes each parcel around its filling. Ours bring that tradition to a Southern table: pork, braised collards, ricotta and Parmesan, finished with lemon pangrattato, pahn-graht-TAH-toh, crisp breadcrumbs with lemon for a bright crunch. Tender pasta, savory pork, soft greens, creamy ricotta and salty Parmesan, then the lemon to finish. If you like a pasta with real depth, this is the one. I'd pour the Barbera d'Asti with it, a Piedmont red for a Piedmont pasta.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.dishes[65].kept[0].a",
 			"before": "The Agnolotti del Plin is the pasta on the Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nAgnolotti del plin, ah-nyoh-LOT-tee del PLEEN, are the small pinched pasta parcels of Piedmont, from the Langhe hills around Alba. Plin means a pinch in the local dialect: a sheet of pasta is folded over small portions of filling and pinched shut between them, so each parcel carries the mark of a thumb and a finger. In Piedmont the fillings vary, meat and vegetable both. Ours sets the parcels with pork, braised collards, ricotta and Parmesan, and finishes the plate with lemon pangrattato, pahn-graht-TAH-toh, crisp breadcrumbs with lemon. The sheet lists the six parts and does not say which sit inside the pasta and which around it, so learn the build at lineup before you describe the filling.\n\nIt eats tender and savoury: soft pasta, pork, sweet and earthy greens, creamy ricotta and salty Parmesan, then the lemon crunch. The Barbera d'Asti is the pour, a Piedmont red with the acidity for the cheese and the fruit for the pork.",
 			"after": "The Agnolotti del Plin is the pasta on the Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nAgnolotti del plin, ah-nyoh-LOT-tee del PLEEN, are the small pinched pasta parcels of Piedmont, from the Langhe hills around Alba. Plin means a pinch in the local dialect: a sheet of pasta is folded over small portions of filling and pinched shut between them, so each parcel carries the mark of a thumb and a finger. In Piedmont the fillings vary, meat and vegetable both. Ours sets the parcels with pork, braised collards, ricotta and Parmesan, and finishes the plate with lemon pangrattato, pahn-graht-TAH-toh, crisp breadcrumbs with lemon. The sheet lists the six parts and does not say which sit inside the pasta and which around it, so learn the build at lineup before you describe the filling.\n\nIt eats tender and savory: soft pasta, pork, sweet and earthy greens, creamy ricotta and salty Parmesan, then the lemon crunch. The Barbera d'Asti is the pour, a Piedmont red with the acidity for the cheese and the fruit for the pork.",
@@ -628,14 +282,6 @@
 			]
 		},
 		{
-			"path": "model.dishes[66].lines.s45",
-			"before": "En croûte, ahn KROOT, means baked in a crust, and daube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until it gives up. We start with lamb shank, a working cut from the lower leg that needs slow cooking and rewards it with deep flavour and a tender, spoonable texture. The daube is wrapped in puff pastry and baked, so you get a crisp, flaky crust around the soft lamb. The jus, ZHOO, is spiced with star anise, orange and a touch of cinnamon, so it tastes warm and aromatic, a fall plate through and through. I'd pour the Durban Beaumes-de-Venise with it.",
-			"after": "En croûte, ahn KROOT, means baked in a crust, and daube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until it gives up. We start with lamb shank, a working cut from the lower leg that needs slow cooking and rewards it with deep flavor and a tender, spoonable texture. The daube is wrapped in puff pastry and baked, so you get a crisp, flaky crust around the soft lamb. The jus, ZHOO, is spiced with star anise, orange and a touch of cinnamon, so it tastes warm and aromatic, a fall plate through and through. I'd pour the Durban Beaumes-de-Venise with it.",
-			"words": [
-				"flavour"
-			]
-		},
-		{
 			"path": "model.dishes[66].kept[0].a",
 			"before": "Lamb Shank en Croûte is the lamb on our Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nDaube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until a fork turns it. Lamb shank is a working cut from the lower leg, full of connective tissue, and hours of slow, moist heat melt that sinew into gelatin, so the meat turns tender and deeply flavoured. En croûte, ahn KROOT, means in a crust, and here it is puff pastry, which bakes up flaky and crisp around the lamb. With it comes the jus, ZHOO, a spiced lamb jus scented with star anise, orange and a touch of cinnamon.\n\nWhat the guest gets is soft, savoury lamb inside a crisp shell, and a sauce that smells of fall without heat. The sheet does not say whether the bone comes to the table inside the pastry or how the meat is arranged, so learn the build at lineup before you explain how to eat it. I'd pour the Durban Beaumes-de-Venise, a Southern Rhône red with ripe fruit and warm spice for the jus.",
 			"after": "Lamb Shank en Croûte is the lamb on our Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nDaube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until a fork turns it. Lamb shank is a working cut from the lower leg, full of connective tissue, and hours of slow, moist heat melt that sinew into gelatin, so the meat turns tender and deeply flavored. En croûte, ahn KROOT, means in a crust, and here it is puff pastry, which bakes up flaky and crisp around the lamb. With it comes the jus, ZHOO, a spiced lamb jus scented with star anise, orange and a touch of cinnamon.\n\nWhat the guest gets is soft, savory lamb inside a crisp shell, and a sauce that smells of fall without heat. The sheet does not say whether the bone comes to the table inside the pastry or how the meat is arranged, so learn the build at lineup before you explain how to eat it. I'd pour the Durban Beaumes-de-Venise, a Southern Rhône red with ripe fruit and warm spice for the jus.",
@@ -658,14 +304,6 @@
 			"after": "With the lamb, the López de Heredia Viña Cubillo: mellow, savory old-school Rioja, dried cherry and spice, a classic with slow-cooked lamb.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[67].lines.s20",
-			"before": "Our Redfish Bouillabaisse is a tasting course built on the flavours of the Marseille fish soup: a stuffed fish terrine and a shrimp mousse with a bouillabaisse sauce, chickpea panisse for crunch, confit fennel for sweetness, and a preserved lemon aioli and fennel fronds to finish it bright and aromatic.",
-			"after": "Our Redfish Bouillabaisse is a tasting course built on the flavors of the Marseille fish soup: a stuffed fish terrine and a shrimp mousse with a bouillabaisse sauce, chickpea panisse for crunch, confit fennel for sweetness, and a preserved lemon aioli and fennel fronds to finish it bright and aromatic.",
-			"words": [
-				"flavours"
 			]
 		},
 		{
@@ -824,27 +462,11 @@
 			]
 		},
 		{
-			"path": "model.wines[44].lines.sale",
-			"before": "The Chartogne-Taillet rosé is grower Champagne from Merfy, north-west of Reims: dry, with red currant, wild strawberry and a savoury, chalky finish. It is the classic bottle for the Steak Tartare Cannoli, real red fruit for the raw beef, by the bottle.",
-			"after": "The Chartogne-Taillet rosé is grower Champagne from Merfy, north-west of Reims: dry, with red currant, wild strawberry and a savory, chalky finish. It is the classic bottle for the Steak Tartare Cannoli, real red fruit for the raw beef, by the bottle.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[49].lines.sale",
 			"before": "Charles Heidsieck Réserve is a rich, toasty Brut from Reims, deep in reserve wines: roasted nuts, brioche, dried apricot and a creamy texture. With roasted, nutty flavours at the table, offer it by the bottle.",
 			"after": "Charles Heidsieck Réserve is a rich, toasty Brut from Reims, deep in reserve wines: roasted nuts, brioche, dried apricot and a creamy texture. With roasted, nutty flavors at the table, offer it by the bottle.",
 			"words": [
 				"flavours"
-			]
-		},
-		{
-			"path": "model.wines[54].lines.sale",
-			"before": "Cuvée Elisabeth Salmon 2009 is Billecart-Salmon's prestige rosé, aged more than a decade: wild strawberry, blood orange, rose petal and a savoury, toasty depth. It is the celebration bottle for the Steak Tartare Cannoli, depth for raw beef and bottarga, by the bottle.",
-			"after": "Cuvée Elisabeth Salmon 2009 is Billecart-Salmon's prestige rosé, aged more than a decade: wild strawberry, blood orange, rose petal and a savory, toasty depth. It is the celebration bottle for the Steak Tartare Cannoli, depth for raw beef and bottarga, by the bottle.",
-			"words": [
-				"savoury"
 			]
 		},
 		{
@@ -936,35 +558,11 @@
 			]
 		},
 		{
-			"path": "model.wines[165].lines.sale",
-			"before": "Les Pruliers is firm, earthy Nuits-Saint-Georges with ten years on it, dark cherry, plum and spice softening into a long, savoury finish. It is our classic bottle for the Roasted Rohan Duck Breast, opened ahead by the bottle.",
-			"after": "Les Pruliers is firm, earthy Nuits-Saint-Georges with ten years on it, dark cherry, plum and spice softening into a long, savory finish. It is our classic bottle for the Roasted Rohan Duck Breast, opened ahead by the bottle.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[173].lines.sale",
 			"before": "La Tâche is the Grand Cru the Domaine de la Romanée-Conti owns entire, black cherry, rose and exotic spice, savoury and silky. It is the centrepiece of an evening with squab, game or beef tenderloin, opened by the sommelier and poured by the bottle.",
 			"after": "La Tâche is the Grand Cru the Domaine de la Romanée-Conti owns entire, black cherry, rose and exotic spice, savory and silky. It is the centrepiece of an evening with squab, game or beef tenderloin, opened by the sommelier and poured by the bottle.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[176].lines.sale",
-			"before": "La Chapelle de Meyney is firm, savoury Saint-Estèphe, Cabernet Sauvignon with Merlot: blackcurrant, cedar and tobacco with fine tannin at eight years. It is our value bottle for the Creole-Spiced Hanger Steak, by the bottle, decanted thirty minutes ahead when the table can wait.",
-			"after": "La Chapelle de Meyney is firm, savory Saint-Estèphe, Cabernet Sauvignon with Merlot: blackcurrant, cedar and tobacco with fine tannin at eight years. It is our value bottle for the Creole-Spiced Hanger Steak, by the bottle, decanted thirty minutes ahead when the table can wait.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[181].lines.sale",
-			"before": "Pichon Lalande 2004 is silky Pauillac with more Merlot than its neighbours: cassis, cedar, tobacco and dried rose at twenty-two years. It is a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole, by the bottle, decanted gently off its sediment.",
-			"after": "Pichon Lalande 2004 is silky Pauillac with more Merlot than its neighbors: cassis, cedar, tobacco and dried rose at twenty-two years. It is a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole, by the bottle, decanted gently off its sediment.",
-			"words": [
-				"neighbours"
 			]
 		},
 		{
@@ -1057,15 +655,6 @@
 			]
 		},
 		{
-			"path": "model.cocktails[1].lines.s45",
-			"before": "The Bloody Bull is a Brennan’s breakfast classic: our housemade Bloody Mary mix, vodka and beef bouillon, a clear, savoury beef broth. The bouillon gives it a rich, meaty depth, almost like a spicy, chilled consommé, with the spice of our house mix behind it. We pour it with the soup course on our Traditional Breakfast, beside the Turtle Soup or the Seafood Gumbo, and it is wonderful with the Turtle Soup. It joins two classics, the Bloody Mary and the Bull Shot, vodka and cold beef bouillon, credited to the Caucus Club in Detroit in 1952. At breakfast or lunch it is a savoury eye opener.",
-			"after": "The Bloody Bull is a Brennan’s breakfast classic: our housemade Bloody Mary mix, vodka and beef bouillon, a clear, savory beef broth. The bouillon gives it a rich, meaty depth, almost like a spicy, chilled consommé, with the spice of our house mix behind it. We pour it with the soup course on our Traditional Breakfast, beside the Turtle Soup or the Seafood Gumbo, and it is wonderful with the Turtle Soup. It joins two classics, the Bloody Mary and the Bull Shot, vodka and cold beef bouillon, credited to the Caucus Club in Detroit in 1952. At breakfast or lunch it is a savory eye opener.",
-			"words": [
-				"savoury",
-				"savoury"
-			]
-		},
-		{
 			"path": "model.cocktails[1].guest",
 			"before": "The Bloody Bull is a Bloody Mary with beef bouillon added: vodka, our housemade Bloody Mary mix and a clear, savoury beef broth. Rich, meaty and spiced, a Brennan’s breakfast classic, and lovely with the Turtle Soup.",
 			"after": "The Bloody Bull is a Bloody Mary with beef bouillon added: vodka, our housemade Bloody Mary mix and a clear, savory beef broth. Rich, meaty and spiced, a Brennan’s breakfast classic, and lovely with the Turtle Soup.",
@@ -1096,22 +685,6 @@
 			"after": "The Spoonbill: Hendrick’s gin and Cap Corse Mattei Blanc quinquina with chive oil, and a spoon of caviar. Cool and savory.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.cocktails[14].lines.s45",
-			"before": "The Spoonbill is our Roost’s answer to the martini, poured only in the Roost Bar and Lounge. Hendrick’s is a Scottish gin from Girvan, launched in 1999 and finished with rose and cucumber. Cap Corse Mattei Blanc is a quinquina from a Bastia house founded in 1872, Muscat and Vermentinu with cinchona bark and Corsican citron, and it plays the vermouth’s part. Chive oil adds a savoury green note, and the drink comes with a spoon of caviar. Cool cucumber and rose, a gentle bitterness, green chive, then the salt of the caviar: one for a gin lover, and a fine start to a celebration.",
-			"after": "The Spoonbill is our Roost’s answer to the martini, poured only in the Roost Bar and Lounge. Hendrick’s is a Scottish gin from Girvan, launched in 1999 and finished with rose and cucumber. Cap Corse Mattei Blanc is a quinquina from a Bastia house founded in 1872, Muscat and Vermentinu with cinchona bark and Corsican citron, and it plays the vermouth’s part. Chive oil adds a savory green note, and the drink comes with a spoon of caviar. Cool cucumber and rose, a gentle bitterness, green chive, then the salt of the caviar: one for a gin lover, and a fine start to a celebration.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.cocktails[16].lines.s45",
-			"before": "Origin Story is our Cognac interpretation of the Sazerac. By the Sazerac Company’s account, the name goes back to Sazerac de Forge et Fils Cognac, poured at the Sazerac Coffee House in the 1850s before rye took over; ours honours that story without claiming to recreate it. The Cognac is Dudognon, a family estate in Grande Champagne growing its own grapes since 1776 and adding nothing but water. With it go barrel-aged Peychaud’s and Jade Nouvelle-Orléans, a French absinthe distilled in Saumur as a tribute to New Orleans’ nineteenth-century absinthe houses. Grape, dried fruit and oak under anise: lovely after the dinner tasting or with the Roasted Chateaubriand.",
-			"after": "Origin Story is our Cognac interpretation of the Sazerac. By the Sazerac Company’s account, the name goes back to Sazerac de Forge et Fils Cognac, poured at the Sazerac Coffee House in the 1850s before rye took over; ours honors that story without claiming to recreate it. The Cognac is Dudognon, a family estate in Grande Champagne growing its own grapes since 1776 and adding nothing but water. With it go barrel-aged Peychaud’s and Jade Nouvelle-Orléans, a French absinthe distilled in Saumur as a tribute to New Orleans’ nineteenth-century absinthe houses. Grape, dried fruit and oak under anise: lovely after the dinner tasting or with the Roasted Chateaubriand.",
-			"words": [
-				"honours"
 			]
 		},
 		{

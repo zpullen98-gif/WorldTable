@@ -221,7 +221,7 @@ describe("the Brennan's pack", () => {
 			for (const [k, v] of Object.entries(w.parts!.value)) expect(words(v), `${w.name} parts.${k}`).toBeLessThanOrEqual(14);
 			expect(/\$\d/.test(w.profile!.value), `${w.name} profile carries a price`).toBe(false);
 		}
-		expect(h.dishes.find((d) => d.name === 'Thick-Cut Bacon')!.lines!.value.s10).toBe('Thick-cut bacon, meaty in the middle and crisp at the edges, a great add to any breakfast.');
+		expect(h.dishes.find((d) => d.name === 'Thick-Cut Bacon')!.lines!.value.s10).toBe('Add our thick-cut bacon to any breakfast: meaty in the middle, crisp at the edges, smoky and salty.');
 	});
 
 	it('retires the summer list with a tombstone for each drink, a millisecond after the edition that last carried it', () => {

@@ -134,8 +134,12 @@ describe('the rows on the Brennan’s pack', () => {
 		]);
 	});
 	it('takes a leading copy of the name off the short line', () => {
+		/* The lines-7 edition of 6 December says the served dishes in his voice, so none opens on its name; a past one still does. */
+		expect(rows.find((r) => r.name === 'Eggs Owen')!.line).toBe(
+			'Red wine-braised short rib débris, Creole-spiced potato and a soft-boiled egg, with hollandaise and marchand de vin.'
+		);
 		expect(rows.find((r) => r.name === 'Eggs Hussarde')!.line).toBe(
-			'Poached eggs, coffee-cured Canadian bacon and our own English muffins, with hollandaise and marchand de vin.'
+			'I would bring you our signature eggs Hussarde: poached eggs and coffee-cured Canadian bacon on our own English muffins, with two sauces.'
 		);
 		expect(shortLine(byName(PACK, 'Classic Sazerac'))).toBe(
 			'New Orleans’ own cocktail: Sazerac rye whiskey and Peychaud’s bitters in a Herbsaint-rinsed glass, spicy and aromatic.'

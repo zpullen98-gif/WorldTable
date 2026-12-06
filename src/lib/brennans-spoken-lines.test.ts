@@ -516,8 +516,12 @@ describe('the dish side of the spoken line lint', () => {
 		expect(dcodes(dh([past], [], [sale('With the Eggs Owen.', 'Past menu items')]))).toEqual([]);
 	});
 
-	it('finds the long sentence in the shipped pack until the dish side is written (a count, never a gate)', () => {
-		const pack = JSON.parse(readFileSync(PACK, 'utf8'));
-		expect(Array.isArray(engine.dishLineProblems(pack.house))).toBe(true);
+	it('finds none on any served dish, cocktail or wine sale line in the shipped pack (lines-7, December 2026)', () => {
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { dishes: { section: string }[]; cocktails: { section: string }[] };
+		const served = (r: { section: string }) => !String(r.section || '').startsWith('Past ');
+		expect(h.dishes.filter(served).length).toBeGreaterThan(70);
+		expect(h.cocktails.filter(served).length).toBeGreaterThan(30);
+		expect(engine.dishLineProblems(h)).toEqual([]);
+		expect(engine.spokenLineProblems(h)).toEqual([]);
 	});
 });
