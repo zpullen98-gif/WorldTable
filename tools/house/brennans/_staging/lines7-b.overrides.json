@@ -142,5 +142,149 @@
 		"value": "I’d start you with the Turtle Soup, a Brennan’s signature and the soup on our Traditional Breakfast. It is a rich Creole soup made with 100% turtle meat, farm raised Louisiana freshwater turtle. Many New Orleans turtle soups stretch the turtle with veal and beef, and ours is all turtle. It is finished with brown butter spinach, grated egg and a splash of aged Sherry. You taste savory, meaty depth with a nutty, dry lift from the Sherry. I would pour the house Champagne beside it, very dry, to clean your palate between spoonfuls.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Eggs Hussarde",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "I would bring you our signature eggs Hussarde: poached eggs and coffee-cured Canadian bacon on our own English muffins, with two sauces.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Eggs Hussarde",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would bring you eggs Hussarde, our signature egg dish. Poached eggs and coffee-cured Canadian bacon sit on housemade English muffins, under hollandaise and marchand de vin, a savory red wine and mushroom sauce. It is rich and buttery, with a bright, lemony edge.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Eggs Hussarde",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Eggs Hussarde, hoo-SARD, is our signature egg dish, the New Orleans cousin of Eggs Benedict. We make our own English muffins, and the Canadian bacon is cured with coffee, so it is smoky and a little roasty. On top go poached eggs and two sauces. Hollandaise is the buttery, lemony egg-yolk sauce, and marchand de vin is the wine merchant’s sauce, a savory red wine and mushroom sauce. The dish is older than the restaurant, but we made it famous from about 1950. It is rich, buttery and savory, and our house Champagne, very dry, keeps the hollandaise light.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:New Orleans Shrimp & Grits",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "Our shrimp and grits: Louisiana shrimp in Creole sauce with tasso over a fried pimento cheese grit cake, with fried okra chips.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:New Orleans Shrimp & Grits",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would suggest our shrimp and grits, a Creole take on the Southern classic. Louisiana shrimp in tomato Creole sauce with tasso sit over a fried pimento cheese grit cake, with fried okra chips for crunch. It is creamy and crisp, smoky and tangy.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:New Orleans Shrimp & Grits",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Our Shrimp & Grits is the Southern classic with a Creole twist. Our grits are made with pimento cheese, set into a cake and fried, so they are crisp outside and creamy inside. Louisiana shrimp go on top in Creole sauce, a tomato sauce built on the holy trinity of onion, celery and bell pepper. It has tasso, TAH-so, the spiced, smoked Cajun pork. Fried okra chips add crunch. Shrimp and grits began in Charleston, and ours is Creole, a tomato sauce rather than a bacon gravy. You taste creamy and crisp, smoky and tangy. I would pour the Minuty rosé from Provence beside it.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Creole-Spiced Hanger Steak",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "I would bring you our steak and eggs: Creole-spiced Prime hanger steak, smoked potato pavé, a sunny-side-up egg and béarnaise.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Creole-Spiced Hanger Steak",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "For steak and eggs done properly, I would suggest our hanger steak. It is a Creekstone Farms Prime hanger seasoned with Creole spice, with a smoked potato pavé, a sunny-side-up Vital Farms egg and French béarnaise. It is beefy and spiced, with a rich sauce.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Creole-Spiced Hanger Steak",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "This is steak and eggs done properly, our breakfast and lunch steak. Hanger is the butcher’s favorite cut, loose-grained and beefy. Ours is Black Angus from Creekstone Farms in Kansas, graded Prime, which is unusual for a hanger, and seasoned with Creole spice. The smoked potato pavé is thin potato slices layered, pressed and crisped, with a smoky note. It is at its best medium-rare to medium, so I will ask how you would like it cooked. A sunny-side-up Vital Farms egg gives you a runny yolk, and French béarnaise, the tarragon butter sauce, is the classic match for steak. I would pour the Moulin d’Issan Bordeaux Supérieur with it.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Redfish en Papillote",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "I would offer the redfish en papillote: today’s Gulf fish baked in a banana leaf, with Louisiana crab, olives and tomato.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Redfish en Papillote",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would offer the redfish en papillote, a lighter plate that is still full of flavor. The fish is wrapped in a banana leaf and baked, so it steams in its own juices, with Louisiana crab, olives and tomato. It is moist and delicate.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Redfish en Papillote",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "En papillote, ahn pah-pee-YOHT, means in paper: fish sealed in a parcel and baked, so it steams in its own juices. New Orleans knows it from Antoine’s pompano. Ours swaps paper for a banana leaf, which adds a faint grassy aroma. The Gulf fish changes with what is fresh, so I will tell you today’s. Inside, Louisiana crab adds sweetness, and tomato and Castelvetrano olives, bright green, mild and buttery, give it a Mediterranean feel. Marcona almonds and sorghum, a chewy, nutty grain, add texture. I would pour the Pazo das Bruxas Albariño with it, citrusy with a salty edge.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Blackened Tofu",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "I would offer the blackened tofu: local Tien Dat tofu with a dark, spiced crust, over Two Brooks Farm rice grits with preserved shiitakes.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Blackened Tofu",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "I would offer our blackened tofu, local Tien Dat tofu crusted with blackening spices and seared, over creamy Two Brooks Farm rice grits. Preserved shiitake mushrooms add earthy depth. It is spiced and crusty outside, soft inside, with earthy, savory mushrooms.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Blackened Tofu",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "This is our meatless entrée, and it is full of flavor. The tofu is Tien Dat, from a Vietnamese family co-op across the river that presses it fresh every week. We blacken it, the Louisiana technique Paul Prudhomme made famous around 1980. It is coated in spices and seared in a very hot pan, so it gets a dark, spiced crust. Under it are rice grits from Two Brooks Farm in the Mississippi Delta, broken rice cooked creamy like grits. Preserved shiitake mushrooms, shee-TAH-kee, add deep, savory flavor. I would pour the Damien Martin Pinot Noir with it, whose earthiness meets the mushrooms.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Shells & Cheese",
+		"field": "lines.s10",
+		"op": "set",
+		"value": "I would add our shells and cheese: pasta shells in a Mimolette and Abita Amber fondue with Grana Padano.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Shells & Cheese",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "Our shells and cheese is a grown-up mac and cheese: pasta shells in a fondue of Mimolette, a bright orange aged French cheese. It is made with Abita Amber, the Louisiana beer, and finished with Grana Padano for a salty finish.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "dish:Shells & Cheese",
+		"field": "lines.s45",
+		"op": "set",
+		"value": "Shells & Cheese is our take on mac and cheese. The shells hold the sauce in every curve. The sauce is a fondue of Mimolette, mee-mo-LET, a bright orange French cheese from Lille that is nutty and a little sweet as it ages. It is made with Abita Amber, uh-BEE-tuh, the Louisiana lager, for a malty depth. Grana Padano, the hard Italian cheese, finishes it with a salty edge. The beer goes into the sauce, and cooking takes most of its alcohol but not all of it. You get a bowl of shells in an orange cheese sauce, rich, nutty and malty.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, the dish said plainly in lower case in the ten and the twenty, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (description, parts, guest, why, origin, pairs, pairing, service note) and PLAN section 3, the tableside standard"
 	}
 ]
