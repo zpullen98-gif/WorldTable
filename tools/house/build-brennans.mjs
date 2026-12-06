@@ -510,7 +510,7 @@ function findTarget(target, n) {
 	const at = target.indexOf(':');
 	if (at < 0) fail(`${REL(OVERRIDES)} entry ${n}: the target ${target} has no list`);
 	const list = LISTS[target.slice(0, at)];
-	const name = target.slice(at + 1);
+	let name = target.slice(at + 1);
 	if (!list) fail(`${REL(OVERRIDES)} entry ${n}: unknown list in ${target}`);
 	if (name === '+') return { rec: null, list };
 	if (list === 'videos') fail(`${REL(OVERRIDES)} entry ${n}: a video is filed whole with video:+; there is no video to change by name`);
@@ -529,7 +529,10 @@ function findTarget(target, n) {
 		return { rec: m, list };
 	}
 	const key = KEY[list];
-	const rec = model[list].find((r) => !r.retired && (slug(r[key]) === slug(name) || (r.idName && slug(r.idName) === slug(name))))
+	/* Two records can share a name when one is a past menu item: dish:<name> @<section> picks the one filed under that section. */
+	const sec = name.indexOf(' @') >= 0 ? name.slice(name.indexOf(' @') + 2).trim() : null;
+	if (sec !== null) name = name.slice(0, name.indexOf(' @'));
+	const rec = model[list].find((r) => !r.retired && (sec === null || r.section === sec) && (slug(r[key]) === slug(name) || (r.idName && slug(r.idName) === slug(name))))
 		|| model[list].find((r) => !r.retired && Array.isArray(r.formerNames) && r.formerNames.some((f) => slug(f) === slug(name)));
 	if (!rec) fail(`${REL(OVERRIDES)} entry ${n}: ${target} names nothing in the model${model[list].some((r) => r.retired && slug(r[key]) === slug(name)) ? ' (it is retired)' : ''}`);
 	return { rec, list };

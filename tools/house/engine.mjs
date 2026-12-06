@@ -1466,7 +1466,9 @@ export function guestLineProblems(house, isPast) {
    house policy are the wine director's and are drawn as a lineup check in his voice. Each as
    "<list> <name>: defers: kept "<q>" names the sommelier; he is the sommelier". A report. */
 export const KEPT_CODES = ['defers'];
-export const KEPT_DEFERS = /(?<!\p{L})sommeliers?(?![\p{L}\u2019'])/iu;
+/* Singular only, and not before a capitalised name: "the sommelier Rajat Parr" is a job title in a
+   history line and "master sommeliers" is a body of people; neither sends anyone to him. */
+export const KEPT_DEFERS = /(?<!\p{L})[Ss]ommelier(?![\p{L}\u2019']|\s+\p{Lu})/u;
 export function keptProblems(house, isPast) {
 	const out = [];
 	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;

@@ -566,6 +566,7 @@ describe('the guest line lint and the kept answer lint (lines 8)', () => {
 	it('kept: an answer that names the sommelier defers', () => {
 		const kept = (a: string, extra: Record<string, unknown> = {}) => rec({ kept: [{ q: 'How do I sell it?', a }], ...extra });
 		const run = (h: Record<string, unknown[]>) => engine.keptProblems({ wines: [], dishes: [], cocktails: [], ...h });
+		expect(run({ wines: [kept('Sandhi was founded by the sommelier Rajat Parr, and the court of master sommeliers met.')] })).toEqual([]);
 		expect(run({ wines: [kept('Ask the sommelier about decanting.')] })).toEqual(['wines Test: defers: kept "How do I sell it?" names the sommelier; he is the sommelier']);
 		expect(run({ dishes: [kept('Say: “May I bring our sommelier?”')] }).length).toBe(1);
 		expect(run({ wines: [kept('Whether it needs decanting is a sommelier question.')] }).length).toBe(1);
