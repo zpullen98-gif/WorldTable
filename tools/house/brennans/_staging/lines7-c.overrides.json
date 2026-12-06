@@ -358,5 +358,453 @@
 		"value": "Since you are skipping the eye openers this morning, I would bring you the Sunrise, one of our two pressed juices. It is mango and orange with turmeric, made locally, and the fruit is cold pressed, so it tastes bright and fresh. The mango makes it round and tropical, the orange keeps it tangy, and the turmeric adds an earthy note and a golden color. It has no alcohol and no caffeine. It is tart enough to sit beside a sweet plate, so it is a good first glass.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Pink bubbles made like Champagne from all Pinot Noir, the Pierre Sparr pours dry, with strawberry and red currant over a creamy mousse. It is our first pick with the Montreal Spiced Steak Tartare and a festive way to open brunch, by the glass.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Chapel Down Rosé Brut Kent NV",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Chapel Down's sparkling rosé from Kent is dry and light, with strawberry and red currant over bright English acidity and fine bubbles. It is the value bottle for the Montreal Spiced Steak Tartare, red fruit for the raw beef, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Chartogne-Taillet Rosé Brut NV",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The Chartogne-Taillet rosé is grower Champagne from Merfy, north-west of Reims: dry, with red currant, wild strawberry and a savory, chalky finish. It is the classic bottle for the Montreal Spiced Steak Tartare, real red fruit for the raw beef, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Cuvée Elisabeth Salmon 2009 is Billecart-Salmon's prestige rosé, aged more than a decade: wild strawberry, blood orange, rose petal and a savory, toasty depth. It is the celebration bottle for the Montreal Spiced Steak Tartare, depth for the raw beef, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Raspail-Ay Gigondas is Grenache with Syrah from under the Dentelles de Montmirail: ripe red and black cherry, garrigue herbs and pepper. Offer the half bottle with the Creole-Spiced Hanger Steak at lunch or the Lamb Shank en Croûte at dinner.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Clos de la Mousse is silky Premier Cru Pinot Noir from a walled Beaune vineyard Bouchard owns alone: red cherry, raspberry and violet. It is the half bottle for the Blackened Tofu, a red that meets it without weighing it down.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Jadot’s village Meursault is barrel aged Chardonnay, ripe lemon, hazelnut and toast, round and buttery with fresh acidity. It is the half bottle for the Louisiana Crab Claws and for the Swordfish Grenobloise with its brown butter.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Veuve Fourny’s rosé is dry grower Champagne from Premier Cru Vertus, red currant, strawberry and a chalky freshness. It is the half bottle for the Montreal Spiced Steak Tartare, red fruit for the raw beef and bubbles to lift the egg yolk.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Dönnhoff’s Hermannshöhle Auslese is sweet Riesling from slate and volcanic rock, peach, honey and a stony, smoky edge with piercing acidity. It is the half bottle for the Lemon Tart, sweet enough for the yuzu mousse and bright enough for the lemon jelly.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The Fichet Bourgogne Blanc is Chardonnay from old Meursault vines, kept out of barrel: lemon, white peach and hazelnut, creamy yet bright. It is the value bottle for the Louisiana Crab Claws, texture for the brown butter, freshness for the herbs, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The Leflaive Mâcon-Verzé is Chardonnay from the Puligny estate’s own vines in the Mâconnais: lemon, white peach and hazelnut, silky and chalky. It is the classic bottle for the Louisiana Crab Claws, made for the brown butter, and we pour the 2021 by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Les Tillets is Meursault from a high, stony vineyard near the top of the village: lemon, hazelnut and toast, rich yet electric. It is the classic bottle for the Louisiana Crab Claws and the Swordfish Grenobloise, Meursault richness for the butter, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Leflaive’s village Puligny has years in bottle now: lemon curd, white flowers, hazelnut and gentle toast on a chalky backbone. It is the celebration bottle for the Louisiana Crab Claws, silk for the brown butter and freshness for the herbs, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Sous le Dos d’Ane is Meursault Premier Cru made by Leflaive of Puligny: layered and toasty, lemon, hazelnut, brioche and a little smoke. It is the celebration bottle for the Louisiana Crab Claws, its depth for the sweet crab and brown butter, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Marcel Lapierre Morgon 2023",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Lapierre’s Morgon is silky Gamay with crushed strawberry, cherry and almost no tannin, so egg and hollandaise stay sweet beside it. It is our value bottle for the Eggs Sardou, poured by the bottle with a light chill.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Les Lavières is Premier Cru Pinot Noir from Savigny-lès-Beaune, ripe red cherry and raspberry with a little spice and toast. It is our classic bottle for braised beef and red-wine sauces, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "La Louisianne is old-vine Gigondas, Grenache with Mourvèdre, a Louisiana name on a Southern Rhône red: ripe cherry, garrigue and spice, soft in tannin. It is the value bottle for the Creole-Spiced Hanger Steak, generous with beef and herbs, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The Pegau Cuvée Réservée is old-school Châteauneuf-du-Pape, mostly Grenache, made with whole bunches and old casks: kirsch, plum, leather and spice. It is the classic bottle for the Creole-Spiced Hanger Steak at lunch and the Lamb Shank en Croûte at dinner, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Beaucastel’s Oenothèque 2007 is Mourvèdre-rich Châteauneuf-du-Pape kept in the château’s own cellar until release: dried cherry, leather, truffle and garrigue, silky. It is the celebration bottle for the Creole-Spiced Hanger Steak, soft enough for tender beef, decanted off its sediment, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "This Mosel Riesling from red slate tastes of white peach, lime and spice, sweet and light, with an electric acidity that stands up to lemon. It is the value bottle for the Framboise French Toast and the Lemon Tart, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Pressed from Cabernet Franc frozen on the vine, this pale ruby icewine tastes of strawberry, raspberry, red cherry and rhubarb, intensely sweet and bright. It is the classic for berry desserts, poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Dried for months before pressing and left sweet, this Recioto pours dark cherry, blackberry, fig and chocolate, velvety and fresh. It is the celebration bottle for the Dark Chocolate Crémeux, decanted and poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The de Courcel Pommard 2007 is mature premier cru red Burgundy, dark cherry, plum and spice, its tannins softened with age. It is our first pick with the Roasted Chateaubriand, the red Burgundy we pour by Coravin.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Henri Gouges ‘Les Pruliers’ Nuits-Saint-Georges Premier Cru 2016",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Les Pruliers is firm, earthy Nuits-Saint-Georges with some age on it, dark cherry, plum and spice softening into a long, savory finish. It is our classic bottle for the Roasted Rohan Duck Breast, opened ahead by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Joseph Drouhin ‘Clos des Mouches’ Beaune Premier Cru 2015",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Clos des Mouches is the signature Beaune Premier Cru of the Drouhin house, red and black cherry, rose and spice, silky with age. It suits roast poultry, veal or mushrooms, opened at the table by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine Georges Roumier ‘Clos de la Bussière’ Morey-Saint-Denis Premier Cru 2014",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The Clos de la Bussière is a walled Premier Cru that Roumier owns alone, dark cherry, plum, earth and iron, firm yet silky with age. It is our celebration bottle for the Blackened Tofu, opened thirty minutes ahead by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The Clos des Ducs is the walled Volnay Premier Cru beside the d’Angerville house, red cherry, rose and violet, silky with age. It is our celebration bottle for the Montreal Spiced Steak Tartare, opened ahead by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:La Chapelle de Meyney Saint-Estèphe 2018",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "La Chapelle de Meyney is firm, savory Saint-Estèphe, Cabernet Sauvignon with Merlot: blackcurrant, cedar and tobacco with fine tannin now. It is our value bottle for the Creole-Spiced Hanger Steak, by the bottle, decanted thirty minutes ahead when the table can wait.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Grand-Puy-Lacoste 2008 is Pauillac Cabernet Sauvignon with age: cassis, cedar, tobacco and earth, its firm tannin now resolved. It is our celebration bottle for the Creole-Spiced Hanger Steak at lunch and the Roasted Chateaubriand at dinner, by the bottle, decanted off its sediment.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Pichon Lalande 2004 is silky Pauillac with more Merlot than its neighbors: cassis, cedar, tobacco and dried rose with age. It is a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole, by the bottle, decanted gently off its sediment.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Haut-Brion 2002 is first growth claret from the gravel of Pessac: cassis and plum, tobacco, smoke and warm gravel, silky with age. With roast beef, lamb or game as the heart of the dinner, the sommelier decants it by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Mouton-Rothschild Pauillac 1er Cru Classé 2005",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Mouton-Rothschild 2005 is opulent first growth Pauillac: cassis, blackberry, cedar and coffee, its firm tannin softening with age, under a label by an artist. With rich beef or lamb, the sommelier decants it by the bottle, an hour or more ahead.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Margaux 1er Cru Classé 2007",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Château Margaux 2007 is perfume before power: rose and violet over cassis and cedar, with silky, fine tannin with age. With lamb, beef tenderloin or roast veal, the sommelier decants it by the bottle shortly before serving.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Cheval Blanc 2008 is Saint-Émilion built on Cabernet Franc with Merlot: violet, mint and spice over red and black fruit, silky and fresh with age. With duck, lamb or veal, the sommelier decants it by the bottle shortly before serving.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Pétrus Pomerol 1980",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Pétrus 1980 is Merlot from the blue clay of Pomerol with age: truffle, leather and earth around dried plum and fig, soft as velvet. With a simple roast of squab, duck or beef, or alone, the sommelier opens and decants it by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Alain Graillot Crozes-Hermitage 2015",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "The Graillot Crozes-Hermitage is whole-bunch Northern Rhône Syrah with some age on it: black olive, blackberry, cracked pepper and smoke, fine in tannin. Offer it by the bottle with grilled beef, lamb or duck, where the pepper meets the char.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Ampodium is Côte-Rôtie with age: violet, blackberry, black olive and smoked meat, silky and fragrant. Offer it by the bottle with lamb, duck or game, the perfumed side of Syrah for a guest who loves Pinot Noir.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine du Vieux Télégraphe ‘La Crau’ Châteauneuf-du-Pape 2014",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "La Crau is Châteauneuf-du-Pape from a high plateau of large round stones, mature now: kirsch, garrigue, pepper and leather, warm and silky. It is the celebration bottle for the Creole Hanger Steak, soft tannin for the chili crisp, by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Auguste Clape Cornas 2016",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Clape’s Cornas is traditional Syrah from steep granite: black cherry, violet, pepper and earth, firm tannin just opening. Offer it by the bottle with lamb, venison or a peppery steak, decanted about an hour ahead.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Rayas Châteauneuf-du-Pape 2011",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Château Rayas is Châteauneuf-du-Pape from Grenache alone, grown on sand among pine woods: raspberry, kirsch and rose, pale, translucent and silky. Offer it by the bottle with duck, game birds or mushrooms, and let the sommelier decide on decanting.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Still lively, Viña Cubillo is old school Rioja from Haro: dried cherry, strawberry, leather and soft spice, light in tannin. It is the value bottle for the Lamb Shank en Croûte, poured by the bottle for the table.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Gaja Barbaresco 2012",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "With age on it, Gaja’s Barbaresco is polished Nebbiolo: red cherry, rose, dried orange peel, tobacco and spice, refined and fresh. For a celebration dinner of beef or earthy, buttery plates, it comes by the bottle, decanted forty-five minutes ahead.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Biondi Santi Tenuta Greppo Brunello di Montalcino 2012",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "From the estate credited with creating Brunello, this Annata is mature: sour cherry, dried rose, leather, tobacco and earth, elegant rather than big. For roast beef, lamb or a long, slow dinner, it comes by the bottle, decanted forty-five minutes ahead.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Tignanello, one of the first Super Tuscans, is Sangiovese with the two Cabernets, now mature: dried cherry, plum, cedar, tobacco and leather. For roast beef, lamb or a slow celebration dinner, it comes by the bottle, decanted thirty minutes ahead.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Ridge ‘Monte Bello’ Santa Cruz Mountains 2012",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Monte Bello is mountain Cabernet from a high limestone ridge south of San Francisco, now mature: blackcurrant, cedar, graphite, mint and earth, fresh and firm. For roast beef or lamb, it comes by the bottle, decanted forty-five minutes ahead.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2013",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Insignia is Joseph Phelps’s Cabernet led Bordeaux blend, rich and polished with age: blackcurrant, black cherry, cocoa, cedar and violet. For prime steaks or lamb at a celebration, it comes by the bottle, decanted forty-five minutes ahead.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Martha’s Vineyard is Oakville Cabernet with a signature lift of mint and eucalyptus, with age: blackcurrant, cedar and earth, the tannin softened. For roast beef or rack of lamb, it comes by the bottle, stood upright a day and decanted off its sediment.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Harlan Estate Oakville 2006",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Harlan Estate is dense yet silky hillside Cabernet from above Oakville: blackcurrant, black cherry, cedar, graphite, tobacco and violet. For a great steak at a great occasion, it comes by the bottle, stood upright and decanted by the sommelier just before pouring.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Château Musar Bekaa Valley 2003",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Château Musar is Lebanon’s famous red, released late and here with age: dried cherry, fig, leather and incense, silky and wild. It is our celebration bottle for the Lamb Shank en Croûte, decanted off its sediment and poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "This sweet Loire Chenin tastes of quince, baked apple, honey and a little ginger, kept bright by its acidity. It is the value bottle for the Baked Apple, the New Orleans Bread Pudding and the Pineapple Tarte Tatin, poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Trimbach Gewurztraminer Vendanges Tardives 2007",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "With age on it, this late harvest Alsace Gewurztraminer is lychee, rose, candied ginger and cinnamon, rich and sweet. It is the celebration bottle for the Baked Apple, poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Feist Late Bottled Vintage Port 2006",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Supple, this Late Bottled Vintage Port tastes of black cherry, plum, raisin and cocoa, sweet with softened tannin. It’s the value bottle for the Café Brûlot Coffee Cake, The Snickers and the Dark Chocolate Crémeux, poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Sandeman Late Bottled Vintage Port 1999",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "This mellow Port pours dark cherry, plum, fig and spice, sweet with softened tannin and a long finish. It is the value bottle for the Cherries Jubilee, poured by the bottle after the flambé.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "This single estate Vintage Port tastes of dried cherry, plum, violet and fig, its tannin softened by age. It is the classic with the Cherries Jubilee, decanted by the sommelier and poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Dow’s Vintage Port 1985",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "This drier finishing Vintage Port tastes of dried plum, fig, raisin and cedar, mellow and long. For a table ending on cheese and walnuts, it is the Port to order by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+	},
+	{
+		"target": "wine:Niepoort Vintage Port 1987",
+		"field": "lines.sale",
+		"op": "set",
+		"value": "Elegant, this Vintage Port tastes of dried cherry, fig, cocoa and coffee, sweet and mellow. It is the celebration bottle for the Café Brûlot Coffee Cake, decanted by the sommelier and poured by the bottle.",
+		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
+		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
 	}
 ]
