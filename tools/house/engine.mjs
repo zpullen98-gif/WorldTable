@@ -1325,7 +1325,8 @@ export function thinLines(house) {
      my, we, our, and no you or your.
    - past-dish: a dish the house no longer serves (isPast), named whole.
    - age-in-words: the wine's age said aloud ("ten years old", "at twelve years", "with fourteen
-     years", "twelve years on", "eighty years", "thirteen years have", "a decade in bottle", "more than a decade", "forty-nine years in bottle", "fifty-one years in old casks"); a time in cask, on the lees or before release is
+     years", "twelve years on", "eighty years", "thirteen years have", "a decade in bottle", "more than a decade", "forty-nine years in bottle", "fifty-one years in old casks"); an unnumbered age counts too ("years in bottle", "time in bottle", "decades in old casks", "for many years");
+     a time in cask, on the lees or before release is
      the making, not the age, and a sentence about the vines is the vineyard's age: neither is read.
    - long-sentence: a sentence over SPOKEN_SENTENCE_CAP words.
    - unsaid-sweetness: the card says the wine is off dry (or keeps a touch of sweetness) and its s10
@@ -1342,7 +1343,7 @@ export const SPOKEN_RULES = {
 	'tier-word': /\b(?:first pick|value bottle|classic bottle|celebration bottle|sweet spot)\b/i,
 	sommelier: /(?<!\p{L})sommeliers?(?!\p{L})/iu,
 	person: /(?<!\p{L})(?:I|me|my|you|your|yours|we|us|our)(?!\p{L})/iu,
-	'age-in-words': new RegExp(`\\b${NUM_WORD}[- ]years?[- ]old\\b|\\b(?:at|with|after|now) ${NUM_WORD} years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak)\\b)|\\b${NUM_WORD} years on\\b(?! (?:the |its |their )?(?:lees|yeast|skins?|cork)\\b)|\\b(?:eighty|seventy|ninety|sixty|fifty|forty|thirty|twenty|a hundred) years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak|ago)\\b)|\\b(?:${NUM_WORD}|a|an) (?:years?|decades?) (?:in|of) (?:bottle|old casks?)\\b|\\b${NUM_WORD} years (?:have|had|has|of age|behind|since)\\b|\\b(?:a|one) decade\\b(?!(?: at the \\w+)? (?:on|before|under|ago|of vines)\\b|[^.]*\\bbefore release\\b)|\\b(?:${NUM_WORD}|a) years? in (?:bottle|old casks?)\\b|\\b(?:over|more than|well over|nearly|almost) (?:a|${NUM_WORD}) (?:decades?|years)\\b(?!(?: at the \\w+)? (?:on|before|under|ago|of vines)\\b|[^.]*\\bbefore release\\b)`, 'i'),
+	'age-in-words': new RegExp(`\\b${NUM_WORD}[- ]years?[- ]old\\b|\\b(?:at|with|after|now) ${NUM_WORD} years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak)\\b)|\\b${NUM_WORD} years on\\b(?! (?:the |its |their )?(?:lees|yeast|skins?|cork)\\b)|\\b(?:eighty|seventy|ninety|sixty|fifty|forty|thirty|twenty|a hundred) years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak|ago)\\b)|\\b(?:${NUM_WORD}|a|an) (?:years?|decades?) (?:in|of) (?:bottle|old casks?)\\b|\\b${NUM_WORD} years (?:have|had|has|of age|behind|since)\\b|\\b(?:a|one) decade\\b(?!(?: at the \\w+)? (?:on|before|under|ago|of vines)\\b|[^.]*\\bbefore release\\b)|\\b(?:${NUM_WORD}|a) years? in (?:bottle|old casks?)\\b|\\b(?:over|more than|well over|nearly|almost) (?:a|${NUM_WORD}) (?:decades?|years)\\b(?!(?: at the \\w+)? (?:on|before|under|ago|of vines)\\b|[^.]*\\bbefore release\\b)|\\b(?:(?:many|several|some|a few|more|plenty of) )?(?:years?|decades?) (?:in|of) (?:bottle|old casks?|concrete vats?)\\b|\\b(?:time in bottle|bottle age|long in bottle|the years have|at this age)\\b|\\bfor (?:many|several) (?:years|decades)\\b|\\blast for (?:decades|years)\\b`, 'i'),
 	offDry: /\boff[- ]dry\b|\bmedium[- ](?:dry|sweet)\b|\bdemi[- ]sec\b|\bsemi[- ]sweet\b|\bhalbtrocken\b|\bfeinherb\b|\b(?:a )?(?:touch|hint|kiss|trace) of (?:residual )?sweetness\b|\bresidual sugar\b/i,
 	saysSweet: /\bsweet\w*|\boff[- ]dry\b|\bdemi[- ]sec\b/i,
 };

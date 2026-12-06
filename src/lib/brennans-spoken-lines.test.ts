@@ -573,4 +573,10 @@ describe('the guest line lint and the kept answer lint (lines 8)', () => {
 		expect(run({ wines: [kept('Ask the sommelier.', { section: 'Past wines' })] })).toEqual([]);
 		expect(run({ cocktails: [kept('Presommeliers are fine.')] })).toEqual([]);
 	});
+
+	it('age-in-words: an unnumbered age in bottle or cask is read too', () => {
+		const c = (t: string) => engine.spokenLineProblems({ wines: [{ name: 'T', section: 'S', lines: { value: { ...GOOD, s45: GOOD.s45 + ' ' + t } } }], dishes: [], cocktails: [] }).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
+		for (const t of ['It has years in bottle.', 'Tannin softened by many years in bottle.', 'It has had time in bottle.', 'Decades in old casks turned it amber.', 'It keeps it in vats for many years.', 'The years have mellowed it.']) expect(c(t)).toEqual(['age-in-words']);
+		expect(c('It was aged in barrel and then in bottle before release.')).toEqual([]);
+	});
 });
