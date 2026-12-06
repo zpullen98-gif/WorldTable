@@ -27,7 +27,7 @@
 		"target": "cocktail:Chandon Garden Spritz",
 		"field": "lines.s45",
 		"op": "set",
-		"value": "I would pour you the Garden Spritz, Chandon’s own name for a spritz, to start dinner at Bubbles. Ours is a bitter orange liqueur with Chandon Brut sparkling wine, and Brut means dry. Chandon is the sparkling wine house the Moët group built beyond Champagne, in Argentina from 1959 and in California from 1973. So this is sparkling wine, not Champagne. The liqueur is bittersweet rather than sweet, orange peel with a gentle bitterness, made to wake the appetite. In the glass you taste bittersweet orange under fine, dry bubbles, and it goes well with the Cheese Board.",
+		"value": "I would pour you the Garden Spritz, Chandon’s own name for a spritz, before dinner at Bubbles. Ours is a bitter orange liqueur with Chandon Brut sparkling wine, and Brut means dry. Chandon is the sparkling wine house the Moët group built beyond Champagne, in Argentina from 1959 and in California from 1973. So this is sparkling wine, not Champagne. The liqueur is bittersweet rather than sweet, orange peel with a gentle bitterness, made to wake the appetite. In the glass you taste bittersweet orange under fine, dry bubbles, and it goes well with the Cheese Board.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
 	},
@@ -128,6 +128,14 @@
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
 	},
 	{
+		"target": "cocktail:Ralph’s Coffee",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "Ralph’s Coffee is our dark roast coffee with chicory, with Frangelico, a hazelnut liqueur, and Nocello, a walnut liqueur, under whipped cream. Roasty, nutty and comforting: lovely with the World Famous Bananas Foster.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
+	},
+	{
 		"target": "cocktail:Flamingo",
 		"field": "lines.s20",
 		"op": "set",
@@ -195,7 +203,7 @@
 		"target": "cocktail:Cousin Eddie",
 		"field": "lines.s20",
 		"op": "set",
-		"value": "If you would like a rich dessert drink, I would pour you the Cousin Eddie. It is Bumbu rum and Bumbu cream liqueur with banana liqueur and brown sugar syrup, topped with holiday sprinkles. It is creamy, rich and a little silly, and the sheet calls it a Brennan’s classic.",
+		"value": "If you would like a rich dessert drink, I would pour you the Cousin Eddie. It is Bumbu rum and Bumbu cream liqueur with banana liqueur and brown sugar syrup, topped with holiday sprinkles. It is creamy, rich and a little silly, and it is one of our Brennan’s classics.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
 	},
@@ -203,7 +211,7 @@
 		"target": "cocktail:Cousin Eddie",
 		"field": "lines.s45",
 		"op": "set",
-		"value": "If you would like a dessert in a glass, I would bring you the Cousin Eddie. It is named for the relative in the Christmas comedy Christmas Vacation. It is Bumbu rum and Bumbu cream liqueur with banana liqueur and brown sugar syrup, and the sprinkles make it fun. The sheet calls it a Brennan’s classic. The flavors will sound familiar, because rum, banana liqueur and brown sugar are what go into our Bananas Foster. It is creamy and rich, a drink for the end of the meal.",
+		"value": "If you would like a dessert in a glass, I would bring you the Cousin Eddie. It is named for the relative in the Christmas comedy Christmas Vacation. It is Bumbu rum and Bumbu cream liqueur with banana liqueur and brown sugar syrup, and the sprinkles make it fun. It is one of our Brennan’s classics. The flavors will sound familiar, because rum, banana liqueur and brown sugar are what go into our Bananas Foster. It is creamy and rich, a drink for the end of the meal.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
 	},
@@ -336,6 +344,14 @@
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
 	},
 	{
+		"target": "cocktail:New Orleans Style Coffee",
+		"field": "lines.s20",
+		"op": "set",
+		"value": "Our New Orleans-style coffee is a spirit-free blend of chicory and dark roast: dark, roasty and smooth, with a gentle bitterness that balances sweet things. Have it with the World Famous Bananas Foster.",
+		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
+		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
+	},
+	{
 		"target": "cocktail:Single Origin ~ Peru",
 		"field": "lines.s45",
 		"op": "set",
@@ -347,7 +363,7 @@
 		"target": "cocktail:Sunrise",
 		"field": "lines.s20",
 		"op": "set",
-		"value": "If you would like something fresh without alcohol, I would pour you the Sunrise. It is mango and orange, pressed fresh, with a little turmeric for an earthy note. It is tangy, tropical and spirit-free.",
+		"value": "If you would like something fresh without alcohol, I would pour you the Sunrise. It is mango and orange, pressed fresh, with a little turmeric. It is tangy, tropical and spirit-free.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
 	},
@@ -355,7 +371,7 @@
 		"target": "cocktail:Sunrise",
 		"field": "lines.s45",
 		"op": "set",
-		"value": "Since you are skipping the eye openers this morning, I would bring you the Sunrise, one of our two pressed juices. It is mango and orange with turmeric, made locally, and the fruit is cold pressed, so it tastes bright and fresh. The mango makes it round and tropical, the orange keeps it tangy, and the turmeric adds an earthy note and a golden color. It has no alcohol and no caffeine. It is tart enough to sit beside a sweet plate, so it is a good first glass.",
+		"value": "Since you are skipping the eye openers this morning, I would bring you the Sunrise, one of our two pressed juices. It is mango and orange with turmeric, made locally, and the fruit is cold pressed, so it tastes bright and fresh. The mango makes it tropical and the orange keeps it tangy. It is spirit-free. It is tart enough to sit beside a sweet plate, so it is a good first glass.",
 		"reason": "December 2026 tableside standard (lines 7): the line said in his voice to the guest, split into sentences of 25 words or fewer, first person, every fact the card gives and no picture it lacks; no price, temperature, glass, tier word, age in words or dash",
 		"source": "the record’s own card in the pack (spec, method, garnish, note, guest, why, origin, pairs) and PLAN section 3, the tableside standard"
 	},
@@ -475,7 +491,7 @@
 		"target": "wine:Marcel Lapierre Morgon 2023",
 		"field": "lines.sale",
 		"op": "set",
-		"value": "Lapierre’s Morgon is silky Gamay with crushed strawberry, cherry and almost no tannin, so egg and hollandaise stay sweet beside it. It is our value bottle for the Eggs Sardou, poured by the bottle with a light chill.",
+		"value": "Lapierre’s Morgon is silky Gamay with crushed strawberry, cherry and almost no tannin, so egg and hollandaise stay sweet beside it. It is our value bottle for the Eggs Hussarde, poured by the bottle with a light chill.",
 		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
 		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
 	},
@@ -507,7 +523,7 @@
 		"target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
 		"field": "lines.sale",
 		"op": "set",
-		"value": "Beaucastel’s Oenothèque 2007 is Mourvèdre-rich Châteauneuf-du-Pape kept in the château’s own cellar until release: dried cherry, leather, truffle and garrigue, silky. It is the celebration bottle for the Creole-Spiced Hanger Steak, soft enough for tender beef, decanted off its sediment, by the bottle.",
+		"value": "Beaucastel’s Oenothèque 2007 is Mourvèdre-rich Châteauneuf-du-Pape kept in the château’s own cellar until release: dried cherry, leather, truffle and garrigue, silky. It is the celebration bottle for the Roasted Chateaubriand, soft enough for tender beef, decanted off its sediment, by the bottle.",
 		"reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
 		"source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
 	},
