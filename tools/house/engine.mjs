@@ -1428,6 +1428,55 @@ export function dishLineProblems(house, isPast) {
 	}
 	return out;
 }
+/* THE GUEST LINE LINT (lines 8): the guest field is the large display line on the floor card, a
+   description the guest hears, so a served wine, dish or cocktail's guest is read for degree, glass,
+   tier-word, past-dish, age-in-words and long-sentence (never the person rule: third person is fine
+   there). A guest that is the record's own s10, s20 or s45 word for word is read already as that line
+   and is not read twice. Each as "<list> <name>: <code>: guest says ..." so spokenLineCounts counts it. */
+export function guestLineProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const kv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : undefined);
+	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
+	const pastDishes = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	for (const [list, label] of [[house.wines, 'wines'], [house.dishes, 'dishes'], [house.cocktails, 'cocktails']]) {
+		for (const r of list || []) {
+			if (past(r)) continue;
+			const g = kv(r.guest);
+			if (typeof g !== 'string' || !g.trim()) continue;
+			const L = kv(r.lines) || {};
+			if (SPOKEN_KEYS.some((k) => L[k] === g)) continue;
+			const at = `${label} ${r.name}`;
+			const hit = (re) => (g.match(re) || [])[0];
+			for (const code of ['degree', 'glass', 'tier-word']) { const m = hit(SPOKEN_RULES[code]); if (m) out.push(`${at}: ${code}: guest says "${m}"`); }
+			for (const sentence of spokenSentences(g)) { const m = /\bvines?\b/i.test(sentence) ? null : (sentence.match(SPOKEN_RULES['age-in-words']) || [])[0]; if (m) out.push(`${at}: age-in-words: guest says "${m}"`); }
+			const f = fold(g);
+			for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: guest names ${p.name}, which the house no longer serves`);
+			for (const sentence of spokenSentences(g)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: guest has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
+		}
+	}
+	return out;
+}
+/* THE KEPT ANSWER LINT (lines 8): the staff answers under a record's kept field are his own notes, and
+   he is the sommelier, so a served wine, dish or cocktail's kept answer that names the sommelier
+   ("the", "our" or "a sommelier question"; word bounded, Unicode aware; a sommelier's bottle, the
+   list's own category, is not read) defers to nobody but himself: code "defers". Stock, vintages, bins and
+   house policy are the wine director's and are drawn as a lineup check in his voice. Each as
+   "<list> <name>: defers: kept "<q>" names the sommelier; he is the sommelier". A report. */
+export const KEPT_CODES = ['defers'];
+export const KEPT_DEFERS = /(?<!\p{L})sommeliers?(?![\p{L}\u2019'])/iu;
+export function keptProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	for (const [list, label] of [[house.wines, 'wines'], [house.dishes, 'dishes'], [house.cocktails, 'cocktails']]) {
+		for (const r of list || []) {
+			if (past(r) || !Array.isArray(r.kept)) continue;
+			for (const n of r.kept) if (n && typeof n.a === 'string' && KEPT_DEFERS.test(n.a)) out.push(`${label} ${r.name}: defers: kept "${n.q}" names the sommelier; he is the sommelier`);
+		}
+	}
+	return out;
+}
 /* The counts by code, every code present (0 where nothing is found). */
 export function spokenLineCounts(problems) {
 	const out = Object.fromEntries(SPOKEN_CODES.map((c) => [c, 0]));

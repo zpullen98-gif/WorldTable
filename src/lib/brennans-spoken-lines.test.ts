@@ -18,6 +18,8 @@ const engine = (await import(/* @vite-ignore */ pathToFileURL(join(ROOT, 'tools'
 	spokenLineProblems: Lint;
 	spokenLineCounts: Counts;
 	dishLineProblems: Lint;
+	guestLineProblems: Lint;
+	keptProblems: Lint;
 	SPOKEN_CODES: string[];
 };
 
@@ -538,5 +540,37 @@ describe('the dish side of the spoken line lint', () => {
 		expect(h.cocktails.filter(served).length).toBeGreaterThan(30);
 		expect(engine.dishLineProblems(h)).toEqual([]);
 		expect(engine.spokenLineProblems(h)).toEqual([]);
+	});
+});
+
+describe('the guest line lint and the kept answer lint (lines 8)', () => {
+	const rec = (extra: Record<string, unknown>) => ({ name: 'Test', section: 'Dinner', ...extra });
+	const gl = (g: string, extra: Record<string, unknown> = {}) => rec({ guest: { value: g }, lines: { value: { s20: 'x' } }, ...extra });
+	const gcodes = (list: Record<string, unknown[]>) => engine.guestLineProblems({ wines: [], dishes: [], cocktails: [], ...list }).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
+
+	it('guest: degree, glass, tier word, age and a long sentence, never the person rule', () => {
+		expect(gcodes({ wines: [gl('A dry white, ten years old, served at 45°F in a flute, our first pick.')] })).toEqual(['degree', 'glass', 'tier-word', 'age-in-words']);
+		expect(gcodes({ dishes: [gl('Crisp and bright, with citrus and herbs.')] })).toEqual([]);
+		const long = 'Crab, ' + Array.from({ length: 26 }, (_, i) => 'w' + i).join(' ') + '.';
+		expect(engine.guestLineProblems({ wines: [], cocktails: [], dishes: [gl(long)] })).toEqual([`dishes Test: long-sentence: guest has a sentence of 27 words, the cap is 25`]);
+		expect(gcodes({ cocktails: [gl('It is a rye drink, the bar says, with no I or you.')] })).toEqual([]);
+	});
+
+	it('guest: a past dish is named, a guest that is its own s20 is read once, a past record is left alone', () => {
+		const past = { name: 'Eggs Owen', section: 'Past menu items' };
+		expect(gcodes({ dishes: [past, gl('Lovely after the Eggs Owen.')] })).toEqual(['past-dish']);
+		expect(gcodes({ dishes: [gl('At 45°F.', { lines: { value: { s20: 'At 45°F.' } } })] })).toEqual([]);
+		expect(gcodes({ dishes: [gl('At 45°F.', { section: 'Past menu items' })] })).toEqual([]);
+	});
+
+	it('kept: an answer that names the sommelier defers', () => {
+		const kept = (a: string, extra: Record<string, unknown> = {}) => rec({ kept: [{ q: 'How do I sell it?', a }], ...extra });
+		const run = (h: Record<string, unknown[]>) => engine.keptProblems({ wines: [], dishes: [], cocktails: [], ...h });
+		expect(run({ wines: [kept('Ask the sommelier about decanting.')] })).toEqual(['wines Test: defers: kept "How do I sell it?" names the sommelier; he is the sommelier']);
+		expect(run({ dishes: [kept('Say: “May I bring our sommelier?”')] }).length).toBe(1);
+		expect(run({ wines: [kept('Whether it needs decanting is a sommelier question.')] }).length).toBe(1);
+		expect(run({ wines: [kept('I decant it an hour ahead. It is on the list as a sommelier’s white.')] })).toEqual([]);
+		expect(run({ wines: [kept('Ask the sommelier.', { section: 'Past wines' })] })).toEqual([]);
+		expect(run({ cocktails: [kept('Presommeliers are fine.')] })).toEqual([]);
 	});
 });

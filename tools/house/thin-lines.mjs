@@ -12,7 +12,7 @@
    Runs from any directory. */
 
 import fs from 'node:fs';
-import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems } from './engine.mjs';
+import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems } from './engine.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
@@ -46,4 +46,12 @@ const dsc = spokenLineCounts(dishSide);
 const recs = (pre) => new Set(dishSide.filter((l) => l.startsWith(pre)).map((l) => l.split(': ')[0])).size;
 console.log(`dish side (a report): ${Object.entries(dsc).map(([c, n]) => `${c} ${n}`).join(', ')}; ${recs('dishes ')} dish(es), ${recs('cocktails ')} cocktail(s), ${recs('wines ')} wine sale line(s) with one`);
 if (args.includes('--spoken')) for (const l of dishSide) console.log('    ' + l);
+const guestSide = guestLineProblems(house, loadEngine(fail).isPast);
+const gsc = spokenLineCounts(guestSide);
+console.log(`guest lines (a report): ${Object.entries(gsc).filter(([c]) => c !== 'third-person' && c !== 'unsaid-sweetness' && c !== 'capital-today').map(([c, n]) => `${c} ${n}`).join(', ')}; ${new Set(guestSide.map((l) => l.split(': ')[0])).size} record(s) with one`);
+if (args.includes('--spoken')) for (const l of guestSide) console.log('    ' + l);
+const keptSide = keptProblems(house, loadEngine(fail).isPast);
+const kr = (pre) => new Set(keptSide.filter((l) => l.startsWith(pre)).map((l) => l.split(': ')[0])).size;
+console.log(`kept answers (a report): defers ${keptSide.length}; ${kr('wines ')} wine(s), ${kr('dishes ')} dish(es), ${kr('cocktails ')} cocktail(s) with one`);
+if (args.includes('--spoken')) for (const l of keptSide) console.log('    ' + l);
 console.log(`thin-lines: ${REL(FILE)}: ${fatal.length} thin line(s), ${report.length} item(s) with an empty part (a report; exit 0)`);
