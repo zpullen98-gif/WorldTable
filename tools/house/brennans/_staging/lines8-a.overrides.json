@@ -694,5 +694,440 @@
 		"value": "You have the World Famous Bananas Foster, flambéed tableside with butter, brown sugar, cinnamon and rum. Caramel and rum want a sweet wine with depth, so I would pour the Gilette, the Crème de Tête from 1989. It is Sémillon with a little Sauvignon Blanc from a tiny Preignac estate that keeps its Sauternes in small concrete vats before release. The wine is sweet and amber gold, with crème brûlée, caramel and dried apricot, and a surprising freshness. The caramel meets the brown sugar, and the freshness lifts the rum.",
 		"reason": "December 2026 tableside standard (lines 8): the wine’s age is computed from its vintage when shown, so an unnumbered age in bottle or cask is taken out; every other word kept",
 		"source": "the record’s own line in the published seventh lines edition"
+	},
+	{
+		"target": "wine:Billecart-Salmon ‘Réserve’ Brut NV (15 L Nebuchadnezzar)",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Billecart-Salmon Réserve in a Nebuchadnezzar is the largest bottle on our list, $4900 for 15 L, printed under Champagne, Grande Marques.\n\nA Nebuchadnezzar holds fifteen liters, the same as twenty standard bottles, and ours is filled with Billecart-Salmon Réserve, the house Brut of the family house in Mareuil-sur-Aÿ, founded in 1818: Meunier, Chardonnay and Pinot Noir with reserve wines, in a fresh, delicate style.\n\nThe guest sees a bottle taller than a child, opened and poured as a performance. It pours a hundred glasses or more. In the glass it is pale gold with fine bubbles and tastes of pear, citrus and a light brioche.\n\nIt is on the list for a private event, a wedding party or a very large celebration. It needs planning: it is ordered ahead, chilled for hours in a large tub of ice and water, and opened and poured by me with a second person, often from a cradle. The same wine comes in a 750 ml bottle and a magnum."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Mention the Nebuchadnezzar only to an event planner, a very large party or a host who wants a showpiece, and hand them to the manager to arrange it, and I open and pour it with a second person. Never promise it for tonight without checking. Say: “For a party this size, we have a Nebuchadnezzar of Billecart-Salmon: twenty bottles of Champagne in one, opened for you.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: How much is in it?\n\nAnswer: Fifteen liters, the same as twenty standard bottles, a hundred glasses or more.\n\nAsked: Can we have it tonight?\n\nAnswer: It needs hours to chill and two people to pour; I will check with the manager.\n\nAsked: Is it the same Champagne as the bottle?\n\nAnswer: Yes, Billecart-Salmon Réserve, the same wine we pour in a 750 ml bottle and a magnum."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "It is bin 29001, $4900, and an event bottle: never promise it without the manager, because it needs hours to chill and a cradle or two people to pour. Never lift or pour it alone. The same Réserve is bin 6020 in a 750 ml bottle. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I lead. Present it in its cradle and say Billecart-Salmon Réserve, in a Nebuchadnezzar. Serve it at 43 to 46°F in tulip or white-wine glasses, after hours on ice. Two people open it, cork and cage held firmly, and pour from the cradle. Say: “Twenty bottles of Billecart-Salmon in one. Cheers to you all.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Château Haut-Brion Blanc 2019 is one of the rarest white wines in the world, $2500, filed under France, Other White, Bordeaux.\n\nChâteau Haut-Brion is in Pessac, on the edge of the city of Bordeaux, in the appellation of Pessac-Léognan. In the 1855 classification it was the one estate outside the Médoc ranked a First Growth for its red. Its white is made in tiny amounts from Sémillon and Sauvignon Blanc and is counted among the greatest dry whites anywhere, built to age for decades.\n\nIn the glass it is gold. The 2019 tastes of lemon curd, white peach, beeswax and toasted almond with a smoky, stony depth, rich yet precise, with immense length.\n\nIt is on the list for the collector and the grandest occasion; I lead. It belongs with the BBQ lobster, the crab claws or the redfish, the richest seafood of the house."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer the Haut-Brion Blanc only to a guest who names it, a Bordeaux collector, or a milestone table, and I take it from there. For white Bordeaux with age at a sweet spot price, the Château Carbonnieux is beside it. Say: “Haut-Brion Blanc is the rare white of a First Growth: Sémillon and Sauvignon Blanc, rich, smoky and endless.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Haut-Brion makes a white?\n\nAnswer: Yes, in tiny amounts, from Sémillon and Sauvignon Blanc, and it is among the greatest dry whites in the world.\n\nAsked: Why so expensive?\n\nAnswer: Very little is made, collectors around the world seek it, and it ages for decades.\n\nAsked: Should it be decanted?\n\nAnswer: A young bottle can be; I decide how to open it."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "It is bin 29921, 2019, $2500, the white, printed under Other White, Bordeaux; do not confuse it with the red Haut-Brion. I confirm with the wine director at lineup that it is in the cellar, and I lead. Never serve it ice cold. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I present it. If I am at another table, show the label and say Château Haut-Brion Blanc, 2019, oh-bree-OHN. Serve it at 52 to 55°F in a large white Burgundy bowl, decanted if I judge it needs it on the night. Host last. Say: “Haut-Brion Blanc 2019: lemon curd, beeswax and smoke.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Château Haut-Brion 2002 is the gentlest priced first growth on our list: bin 26732, $700.\n\nHaut-Brion, oh bree-OHN, is one of the five first growths of Bordeaux and the only one of the 1855 classification outside the Médoc. It lies in Pessac on the edge of the city of Bordeaux, in what is now the Pessac-Léognan appellation of the Graves. The blend is Merlot and Cabernet Sauvignon with some Cabernet Franc, and its gravel soils give a smoky, earthy character the Médoc first growths do not share.\n\nAt twenty-four years it is a mature garnet. It tastes of cassis and plum with tobacco, smoke and gravel, silky and resolved, with a long, savory finish.\n\nIt is here because guests come to Brennan's for the first growths, and this is the way in: a famous name with real age at the friendliest price of the five. It suits the Chateaubriand or lamb, and I decant it."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer it when a guest asks for a first growth, for Haut-Brion by name, or for mature Bordeaux for a milestone, and I take it from there once they are interested. At $700 it is the gentlest first growth we print. Say: “Château Haut-Brion is the first growth of the Graves: smoky, silky and twenty-four years old.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: What is a first growth?\n\nAnswer: The top tier of the 1855 classification of Bordeaux: Lafite, Latour, Margaux, Haut-Brion, and Mouton since 1973.\n\nAsked: Why is Haut-Brion different?\n\nAnswer: It is the only first growth outside the Médoc, from gravel soils in Pessac, and it has a smoky, earthy side.\n\nAsked: Do you have La Mission Haut-Brion?\n\nAnswer: The list prints a La Mission Haut-Brion 2002; I check the bottle before I quote it."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "The list carries Haut-Brion in ten vintages from $700 to $2800, with its second wine, Bahans Haut-Brion, at $255 and La Mission Haut-Brion 2002 at $375 on the same page, so ring it in by bin 26732 and check the label reads Château Haut-Brion 2002. I decant it. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "Carry it upright, show the label and say Château Haut-Brion, 2002. Serve it at 61 to 64°F in a Bordeaux glass, decanted by me off its sediment. Pour a taste for the host, then the guests, the host last, and keep the bottle on the table beside the decanter. Say: “Château Haut-Brion, 2002: smoky, silky first growth.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Château Lafite-Rothschild Pauillac 1er Cru Classé 2004",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Château Lafite-Rothschild 2004 is one of the famous first growths on our list: bin 22274, $2100.\n\nLafite, lah-FEET, is perhaps the most famous name in Bordeaux. It was listed first among the first growths in the 1855 classification, it lies in the north of Pauillac by Saint-Estèphe, and it is owned by the Rothschild family. It is led by Cabernet Sauvignon with Merlot.\n\nOf the three Pauillac first growths, Lafite is the elegant one: Latour is power, Mouton opulence. At twenty-two years this is a garnet-edged ruby, and it tastes of cassis, cedar, graphite and pencil shavings, with fine, refined tannin and a long finish.\n\nIt is here because the name sells itself, and guests ask for it for the biggest occasions. The list carries Lafite in many vintages, so name the 2004. It suits lamb or the Chateaubriand, and I decant it."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer it when a guest asks for Lafite or the most famous Bordeaux we have, and I take it from there once they are interested. For a guest choosing among the first growths, the line is simple: Lafite elegant, Latour powerful, Mouton opulent. Say: “Château Lafite-Rothschild is the elegant first growth: cassis, cedar and graphite, twenty-two years old.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Is this the famous one?\n\nAnswer: Lafite was listed first among the first growths in 1855, and it is perhaps the best known name in Bordeaux.\n\nAsked: How is it different from Latour?\n\nAnswer: Lafite is elegance, cedar and graphite; Latour is power and depth.\n\nAsked: Is the 2004 ready?\n\nAnswer: At twenty-two years it is open; I decant it."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "The list carries Lafite in many vintages, from $1400 to $3000, and a 2007 magnum at $6450, so ring it in by bin 22274 and check the label reads 2004. Do not confuse Lafite with Mouton-Rothschild, the other Rothschild first growth. I open and decant it. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "Show the label and say Château Lafite-Rothschild, 2004. Serve it at 61 to 64°F in a Bordeaux glass, decanted by me. Pour a taste for the host, then the guests, the host last, and leave the bottle on the table beside the decanter. Say: “Château Lafite-Rothschild, 2004: elegant first growth Pauillac.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Château Mouton-Rothschild Pauillac 1er Cru Classé 2005",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Château Mouton-Rothschild 2005 is one of the famous first growths on our list: bin 27232, $1400.\n\nMouton, moo-TOHN, is in Pauillac and was promoted from second to first growth in 1973, the only promotion ever made in the 1855 classification. Since the 1940s every vintage has carried a label by a different artist, which makes every bottle a talking point; I check which artist made the 2005 label before I quote it. The wine is led by Cabernet Sauvignon with Merlot and Cabernet Franc.\n\nAt twenty-one years it is a deep garnet-ruby. It tastes of cassis, blackberry, cedar and coffee, with Mouton's famous opulence, the firm tannin softening and a very long finish.\n\nIt is here because guests ask for the first growths by name, and Mouton is the one with a story to tell. It suits the Chateaubriand, lamb or prime beef, and it wants a long decant, which I do."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer it when a guest asks for Mouton, for a first growth, or for a bottle with a story for a milestone, and I take it from there once they are interested. The label is your opening. Say: “Château Mouton-Rothschild, first growth Pauillac: opulent and long, with a different artist's label every year.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Why does the label look like art?\n\nAnswer: Every Mouton vintage carries a label by a different artist; I check who made the 2005 label before I quote it.\n\nAsked: Was it always a first growth?\n\nAnswer: No, it was promoted in 1973, the only promotion ever made in the 1855 classification.\n\nAsked: Is the 2005 ready?\n\nAnswer: It is opening at twenty-one years; I decant it."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "The list carries Mouton in many vintages, from $1400 to $2325, and a 2004 half-bottle at $995, so ring it in by bin 27232 and check the label reads 2005. Do not confuse Mouton with Lafite-Rothschild, the other Rothschild first growth in Pauillac. I open and decant it. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "Show the label, which the guests will want to see, and say Château Mouton-Rothschild, 2005. Serve it at 61 to 64°F in a Bordeaux glass, decanted by me. Pour a taste for the host, then the guests, the host last, and leave the bottle facing the host. Say: “Mouton-Rothschild, 2005: opulent Pauillac, with this year's artist label.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Château Trotanoy Pomerol 1946",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Château Trotanoy 1946 is the Pomerol among our four Birth Year bottles, from the year Brennan’s opened: bin 27345, $3700.\n\nTrotanoy, troh-tah-NWAH, is a small estate in Pomerol, on the Right Bank of Bordeaux near Libourne. It belongs to the Moueix family, the merchants whose name also stands behind Dominus in Napa. Pomerol has no official classification, yet its best estates are among the most sought after in Bordeaux. The wine is mostly Merlot, with Cabernet Franc.\n\nMerlot gives a rounder, softer wine than the Cabernet of the Médoc, and at eighty years that softness has become something delicate. Expect a garnet color browning at the rim, and dried plum, truffle, earth and a faded sweetness. Each bottle has aged in its own way, so I judge it at the table.\n\nIt is here for the guest born in 1946, or the table celebrating with a wine as old as Brennan’s, who prefers the gentler Right Bank style."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Bring it up when a guest asks for a 1946 bottle or something truly old, and prefers a softer wine to the firm Cabernet of Pauillac. I take it straight away; I open every Birth Year bottle. If the guest knows Napa, the Moueix family link to Dominus is a good story. Say: “Our 1946 Trotanoy is eighty-year-old Pomerol Merlot, from the family behind Dominus, and as old as Brennan’s.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Is Pomerol the same as Saint-Émilion?\n\nAnswer: Neighbors on the Right Bank, both Merlot country, but different villages; Pomerol is the smaller, with no official ranking.\n\nAsked: How will an eighty-year-old wine taste?\n\nAnswer: Soft and delicate, more earth and dried fruit than fresh fruit; I taste it first and say how it is showing.\n\nAsked: Is it a first growth?\n\nAnswer: No, Pomerol is not classified at all; Trotanoy’s reputation comes from the wine itself."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "It is printed twice, under Birth Year and in the Bordeaux pages, both bin 27345 at $3700: one bottle. Never call it a first growth or a grand cru; Pomerol has no classification. I open and judge every old bottle, so promise nothing about how it shows. Its condition is a lineup question. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I present and open it. Cradle the bottle, show the label and say Château Trotanoy, Pomerol, 1946. After a day upright, the cork comes out with a two-prong opener, and the wine is decanted just before pouring to leave the sediment. Serve 60 to 64°F in large Bordeaux glasses, small pours, the host last. Say: “Château Trotanoy 1946: Pomerol from the year Brennan’s opened.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Domaine Armand Rousseau ‘Clos Saint Jacques’ Gevrey-Chambertin Premier Cru 2019",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Domaine Armand Rousseau's Clos Saint-Jacques Gevrey-Chambertin Premier Cru 2019 is one of the famous bottles on our list: bin 23651, $2300.\n\nRousseau, roo-SOH, is the family domaine at the head of nearly every list for Gevrey-Chambertin, with holdings in Chambertin and other Grand Crus. The Clos Saint-Jacques, kloh san ZHAHK, is a Premier Cru on the slope above the village that many rank beside the Grand Crus, and the market prices it that way.\n\nAt seven years it is still young. In the glass it is a deep ruby, and it tastes of dark cherry, raspberry and spice, deep but refined, with fine tannin and great length.\n\nIt is on the list because collectors ask for Rousseau by name, and bottles are hard to find. It suits beef and game, the Chateaubriand or lamb, and it shows best decanted by me. For most guests my move is to listen, confirm the bottle and take it from there."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer it only when a guest asks for Rousseau, for Gevrey-Chambertin at its best, or for the most sought-after red Burgundy we have, and I take it from there once they show interest. It suits the Chateaubriand for a milestone. Say: “Armand Rousseau's Clos Saint-Jacques is Gevrey's great Premier Cru, ranked with the Grand Crus; shall I talk you through the bottle?”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Why is a Premier Cru priced like this?\n\nAnswer: The Clos Saint-Jacques is ranked by many beside the Grand Crus, and Rousseau is the great name of Gevrey-Chambertin.\n\nAsked: Is the 2019 ready?\n\nAnswer: It is young; I decant it so it opens.\n\nAsked: Do you have Rousseau's Chambertin?\n\nAnswer: The Clos Saint-Jacques is the only Rousseau wine on our list; the Santenay Clos Rousseau is another producer's wine. I confirm with the wine director at lineup."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "Ring it in by bin 23651 and check the label reads Clos Saint-Jacques 2019; it is our only Rousseau wine, and the Santenay Clos Rousseau at $150 is another producer's wine. I confirm availability with the wine director at lineup before I promise it, and I open it. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I present and open it. Show the label and say Armand Rousseau, Gevrey-Chambertin Premier Cru Clos Saint-Jacques, 2019. Serve it at 60 to 63°F in a large Burgundy bowl, decanted as I judge on the night. Pour a taste for the host, then the guests, the host last. Say: “Rousseau's Clos Saint-Jacques: deep, refined Gevrey, still young.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes 2012",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Domaine Comte Georges de Vogüé's Musigny Grand Cru Vieilles Vignes 2012 is one of the famous bottles on our Burgundy pages: bin 22537, $1560.\n\nDe Vogüé, duh voh-GWAY, is a family domaine in Chambolle-Musigny and the largest owner of Musigny, mew-zee-NYEE, a Grand Cru often called the most silken in Burgundy. Vieilles Vignes means old vines: only the oldest go into this wine, and the younger ones are sold under a lesser name.\n\nThe wine is built for decades. At fourteen years it is a deep ruby, and it tastes of black cherry, violet and spice, deep, silky and long, still opening.\n\nIt is here because collectors ask for it by name. It is a bottle for the richest course of a celebration, squab, venison or the Chateaubriand, and it is best opened by me at the table. Selling it is about listening: the guest who asks for it usually knows it, and wants to be looked after."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer it only when a guest asks for Musigny, names de Vogüé, or asks for the best red Burgundy on the list, and I take it from there once they show interest. It suits a milestone dinner with the Chateaubriand. Say: “De Vogüé's Musigny Vieilles Vignes is Grand Cru from the oldest vines, deep and silky; may I talk you through the bottle?”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: What makes Musigny special?\n\nAnswer: A Grand Cru in Chambolle-Musigny often called the most silken in Burgundy, and de Vogüé is its largest owner.\n\nAsked: What does Vieilles Vignes mean?\n\nAnswer: Old vines: only the oldest vines go into this bottle.\n\nAsked: Is the 2012 ready?\n\nAnswer: It is opening but young for its kind; I can decant it and advise."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "Ring it in by bin 22537. De Vogüé also has Bonnes Mares and Chambolle-Musigny Premier Cru on the list, so check the label reads Musigny Vieilles Vignes 2012. I confirm with the wine director at lineup before promising the bottle, and I open and decant it. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "Show the label and say Comte Georges de Vogüé, Musigny Grand Cru Vieilles Vignes, 2012, with me beside you if I am free. Serve it at 60 to 63°F in a large Burgundy bowl, decanted as I judge on the night. Pour a taste for the host, then the guests, the host last. Say: “De Vogüé's Musigny: deep, silky Grand Cru from the oldest vines.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Domaine François Raveneau ‘Montée de Tonnerre’ Chablis Premier Cru 2022",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Domaine François Raveneau Montée de Tonnerre 2022 is a cult Chablis Premier Cru, $920, filed under Chablis Premier Cru.\n\nRaveneau is a family domaine in Chablis and, with Dauvissat, one of the two great reference estates of the region. Its wines are allocated and among the hardest to find in Burgundy. Montée de Tonnerre is one of the finest Premier Crus, on the right bank of the Serein beside the Grand Crus, and Raveneau ages it in old barrels.\n\nIn the glass it is pale gold. It tastes intense and taut: lemon, white flowers, oyster shell and a smoky, stony depth, with Grand Cru power in a Premier Cru.\n\nIt is on the list because collectors ask for it by name. Young Raveneau can be tight, so I may decant it. It is grand with the Grand Isle oysters, the crab claws and the redfish."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer the Raveneau only to a guest who asks for it or for the finest Chablis we have, and I take it from there. For Grand Cru Chablis with age at a lower price, the Dauvissat Les Preuses 2015 is beside it. Say: “Raveneau is the cult name of Chablis; the Montée de Tonnerre is intense and stony, Premier Cru with Grand Cru power.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Why does a Premier Cru cost this much?\n\nAnswer: Raveneau is one of the two great Chablis estates and makes very little; its Montée de Tonnerre drinks like a Grand Cru.\n\nAsked: Should it be decanted?\n\nAnswer: Young Raveneau can be tight; I may decant it briefly to open it.\n\nAsked: How does it compare with the Dauvissat?\n\nAnswer: Both are the reference estates of Chablis; the Dauvissat is a Grand Cru with age, this a young Premier Cru of great intensity."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "It is bin 223321, 2022, $920. It is scarce: I confirm with the wine director at lineup that it is in the cellar, and I decide on decanting on the night. Do not confuse Raveneau with Dauvissat, the other great Chablis name on our list. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "Present the bottle and say Raveneau, Chablis Premier Cru Montée de Tonnerre, rahv-NOH. Serve it at 50 to 54°F in a white Burgundy bowl, decanted briefly if I judge it needs it on the night. Pour the guests first, the host last. Say: “Raveneau Montée de Tonnerre: intense, stony and long.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Domaine Jean-Louis Chave Hermitage 2013",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Domaine Jean-Louis Chave's Hermitage 2013 is one of the famous bottles on our Rhône pages: bin 24442, $490.\n\nHermitage, air-mee-TAHZH, is a single granite hill above the Rhône at Tain, and its Syrah is among the most long-lived red wines in France. The Chave family, SHAHV, from Mauves across the river, is the grower most associated with the hill. Their Hermitage is blended from several plots, each with its own soil and character, which is what gives it its completeness.\n\nAt thirteen years it is a deep, dark ruby. It tastes of blackberry, cassis, violet, smoke and iron, deep and firm, with a very long finish, still young for its kind.\n\nIt is here because collectors ask for Chave by name, and bottles are hard to find. It suits the Chateaubriand, lamb and venison, and it wants a long decant, which I do. The list carries Chave in more than one vintage, so name the 2013."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer it when a guest asks for Chave, for Hermitage, or for the greatest Syrah we have, and with the Chateaubriand or lamb, and I take it from there once they are interested. Older vintages of Chave are scarce anywhere. Say: “Jean-Louis Chave's Hermitage is one of the great Syrah wines of the world: deep, smoky and long, thirteen years old.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: What is Hermitage?\n\nAnswer: A single granite hill above the Rhône, home of some of the longest-lived Syrah in the world.\n\nAsked: Who is Chave?\n\nAnswer: The family grower most associated with the hill; they blend several plots into one wine.\n\nAsked: Is the 2013 ready?\n\nAnswer: It is young for Hermitage; I decant it well ahead."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "The list prints Chave Hermitage three times: this 2013, and two 2008 bottles at $365 and $450, one of them filed with the whites, which may be the white Hermitage. Ring it in by bin 24442 and check the label reads 2013, red. I decant it. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "Show the label and say Domaine Jean-Louis Chave, Hermitage, 2013. Serve it at 61 to 64°F in a large red glass, decanted well ahead by me. Pour a taste for the host, then the guests, the host last, and leave the bottle beside the decanter. Say: “Chave's Hermitage, 2013: deep, smoky Syrah from the great hill.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Domaine Leflaive Chevalier-Montrachet 2015 is a Grand Cru at the top of white Burgundy, $1850, filed under Chevalier-Montrachet Grand Cru.\n\nChevalier-Montrachet is a Grand Cru in Puligny-Montrachet, on the steep, stony slope just above Le Montrachet, the most famous white wine vineyard in the world. Domaine Leflaive, the great estate of Puligny, is one of its most famous owners; our list also carries its village Puligny and its Mâcon-Verzé.\n\nIn the glass it is bright gold. The 2015 tastes stony and powerful: lemon curd, white flowers, hazelnut and a smoky mineral depth, with layers that keep unfolding long after each sip.\n\nIt is on the list for the collector and the grandest occasion. Serve it barely chilled in a large glass so it can open, and I lead. It belongs with the BBQ lobster or the crab claws."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer the Chevalier-Montrachet only to a guest who asks for the greatest white Burgundy we have, a collector, or a milestone table, and I take it from there. For Leflaive at a celebration price, the village Puligny 2016 is the step down. Say: “Leflaive’s Chevalier-Montrachet 2015 is a Grand Cru just above Le Montrachet: stony, powerful, and it keeps unfolding.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: What is Chevalier-Montrachet?\n\nAnswer: A Grand Cru on the stony slope just above Le Montrachet in Puligny, among the greatest white wine vineyards in the world.\n\nAsked: Why serve it so warm?\n\nAnswer: A great Grand Cru shows its layers best barely chilled; cold hides it.\n\nAsked: Is 2015 ready?\n\nAnswer: It is opening now; I judge how it is showing and whether to decant on the night."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "It is bin 21139, 2015, $1850. I confirm with the wine director at lineup that it is in the cellar, and I lead the service. Leflaive appears four times on our list, so check the bin and vintage. Never serve it ice cold. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I present it. If I am at another table, show the label and say Domaine Leflaive, Chevalier-Montrachet 2015, sheh-vah-LYAY mohn-rah-SHAY. Serve it at 54 to 57°F in a large white Burgundy bowl, decanted if I judge it needs it on the night. Host last. Say: “Chevalier-Montrachet 2015: stony, powerful and endless.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Domaine de la Romanée-Conti La Tâche Grand Cru 2012",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "La Tâche Grand Cru 2012 from the Domaine de la Romanée-Conti is one of the most famous bottles on our list: bin 28426, $3800.\n\nLa Tâche, lah TAHSH, is a Grand Cru in Vosne-Romanée, just across the narrow La Grande Rue from the Romanée-Conti vineyard, and the domaine owns it entire, a monopole. The Domaine de la Romanée-Conti, guests' DRC, makes its reds with whole bunches, and La Tâche is often called the spicier, more exuberant sibling of Romanée-Conti.\n\nAt fourteen years it is a deep, glowing ruby. It tastes of black cherry, rose, exotic spice and a savory depth, silky and very long.\n\nIt is here because collectors come to Brennan's for bottles like this, and our list carries La Tâche in several vintages. It is the centerpiece of an evening rather than a match for one dish; duck, squab or the Chateaubriand will sit happily beside it. My job is to recognize the request, confirm the bottle and take it from there."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Never push it: offer it when a guest asks for La Tâche, for DRC, or for the greatest red Burgundy we have, and I take it from there the moment they are interested. Say: “La Tâche from the Domaine de la Romanée-Conti: one of the world's great Grand Crus. May I talk you through the bottle?”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: How is La Tâche different from Romanée-Conti?\n\nAnswer: Both are monopoles of the domaine in Vosne-Romanée, with the narrow La Grande Rue between them; La Tâche is usually spicier and more exuberant.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; I confirm tonight’s with the wine director at lineup.\n\nAsked: Is the 2012 ready?\n\nAnswer: At fourteen years it is opening; I judge decanting on the night."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "On the list the producer line reads Domaine de la Romanée-Conti for the Echézeaux, the La Tâche and the Romanée-Conti alike, so ring it in by bin 28426 and check the label reads La Tâche 2012. La Tâche runs from $3000 to $5500 by vintage. I open it myself. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I present and open it. Show the label and say Domaine de la Romanée-Conti, La Tâche, 2012. Serve it at 60 to 63°F in a large Burgundy bowl, decanted only as I judge on the night. Pour a taste for the host, then the guests, the host last. Say: “La Tâche, from the Domaine de la Romanée-Conti: spicy, silky and profound.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Romanée-Conti Grand Cru 2014 from the Domaine de la Romanée-Conti is the most famous red wine in the world, and on our list: bin 28538, $12500.\n\nThe vineyard, roh-mah-NAY kohn-TEE, lies in Vosne-Romanée and covers under two hectares. The domaine owns all of it and takes its name from it; the other monopole, La Tâche, lies just across the narrow La Grande Rue. So little is made each year that a bottle is rare anywhere, and the domaine sells it in very small allocations.\n\nAt twelve years it is a medium, glowing ruby. It tastes of red and black fruit, rose, spice and earth, weightless and silky, with a finish that goes on and on: the benchmark every Pinot Noir is measured against.\n\nIt is on the list because Brennan's keeps a cellar that collectors travel for, and the list carries Romanée-Conti in several vintages. It is an evening in itself. If a guest asks, I take it seriously, confirm the bottle with the wine director at lineup and lead."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "You do not sell Romanée-Conti; you recognize the request and serve it well. When a guest asks for it, I confirm the vintage they want, take the table at once, and keep the rest of the meal simple around it. Say: “We do have Romanée-Conti. Let me talk you through the vintages.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Why does it cost so much?\n\nAnswer: The vineyard is under two hectares, so very little is made, and it is the most sought-after red wine in the world.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; I confirm with the wine director at lineup what is in the cellar tonight.\n\nAsked: What should we eat with it?\n\nAnswer: Something simple and fine, roast squab or duck; the kitchen and I can help."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "The producer line on the list reads Domaine de la Romanée-Conti for every DRC wine, so ring it in only by bin 28538 and check the label reads Romanée-Conti 2014 myself. Romanée-Conti runs from $12500 to $16000 by vintage. I open, decant and carry it myself. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I present and pour; a server clears the table space, sets fresh large Burgundy bowls and stays ready to help. If you are asked to pour, serve it at 60 to 63°F, a taste for the host, then the guests, the host last, slowly. Say: “Romanée-Conti, 2014, from the Domaine de la Romanée-Conti.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Henriques & Henriques Founder’s Solera 1894 is the oldest date on our printed list: bin 29088, $3200.\n\nMadeira is the fortified wine of a Portuguese Atlantic island. Its warm, oxidative maturation explains its resilient style. For Madeira Solera, the label date identifies the harvest of the original base wine. Subsequent additions mean the finished wine blends vintages; it is not a single vintage bottling, and 1894 does not prove the youngest component’s age or a century in cask for every component.\n\nThe producer describes a sweet, velvety wine with deep amber, gold and green tones, dried fruit, raisins, spice, honey and old wood, followed by an intense finish.\n\nI check the printed Verdelho and earlier Malvasia descriptions against the bottle before I quote them. Do not turn an unresolved grape or an unverified closure date into a guest promise."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "Offer it to a guest who loves Madeira or wants a historic wine for a special occasion. Explain that it carries the oldest date on our list, not a verified age for every component. I confirm the bottle, availability, format and price with the wine director at lineup before the guest decides. Say: “Founder’s Solera 1894: sweet Madeira with dried fruit, spice, honey and a long finish.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Is every drop from 1894?\n\nAnswer: No. For Madeira Solera, 1894 identifies the original base wine’s harvest; additions mean the finished wine blends vintages. The date alone does not establish the youngest component’s age.\n\nAsked: Is this the same system as Sherry?\n\nAnswer: Both use fractional blending, but Madeira’s protected Solera term has its own limits on withdrawals and additions. Do not assume an indefinitely replenished Sherry cascade.\n\nAsked: What grape is it, and was it closed in 1899?\n\nAnswer: The list prints Verdelho; earlier descriptions say Malvasia. The producer’s technical sheet does not settle the grape or closure, so I confirm the actual bottle and documentation before I quote it."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "Distinguish base harvest, single vintage and age: 1894 is the solera’s original base wine year, not proof that all the wine is from that harvest or has spent a century in cask. The grape remains unresolved; the list prints Verdelho, while earlier descriptions name Malvasia. Do not state that it closed in 1899 without bottle documentation. At $3200, I am at the table before the guest decides. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I present it. Show the label and say: “Henriques & Henriques, Founder’s Solera 1894: sweet Madeira with dried fruit, spice and honey.” Explain the base year if asked; do not call the whole bottle an 1894 vintage wine. The existing house service guide gives 55 to 60°F in a small Madeira glass with no decanting. Confirm the bottle’s condition, the house pour and the policy for storing it once opened before service."
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
+	},
+	{
+		"target": "wine:Pétrus Pomerol 1980",
+		"field": "kept",
+		"op": "set",
+		"value": [
+			{
+				"q": "Tell me about it.",
+				"a": "Pétrus 1980 is a mature Pétrus on our list: bin 21131, $7700.\n\nPétrus, pay-TROOS, is the most famous Merlot in the world. It comes from a small plateau of clay in Pomerol, on the Right Bank, almost entirely Merlot and made in tiny quantities. Pomerol has never had a classification, so Pétrus carries no rank: its name is enough.\n\nAt forty-six years this bottle has moved far from fruit. It is a brick-edged garnet, and it should taste of dried plum and fig, truffle, leather and earth, soft and velvety. At this age every bottle is its own, shaped by the cork and the cellar, so I open it with care and taste it before it is poured.\n\nIt is here for the collector who wants a mature Pétrus, a rare thing anywhere. Keep the food simple, roast squab or duck, and let the bottle be the event. The list also prints a Pétrus 1989 at $14000; La Fleur-Pétrus, a different Pomerol, appears in younger vintages."
+			},
+			{
+				"q": "How do I sell it?",
+				"a": "You do not sell a Pétrus 1980; you recognize the collector who asks for it and serve it well. I confirm the vintage, take the table at once, and suggest a simple course beside it. Say: “We do have Pétrus 1980. Let me open it myself; a bottle this old deserves careful opening.”"
+			},
+			{
+				"q": "What do guests ask?",
+				"a": "Asked: Why is Pétrus so famous?\n\nAnswer: It is the most celebrated Merlot in the world, from a small clay plateau in Pomerol, made in tiny quantities.\n\nAsked: Will a forty-six year old wine still be good?\n\nAnswer: Great wine can live that long, but every old bottle is its own; I open it with care and taste it first.\n\nAsked: Do you have other vintages?\n\nAnswer: The list also prints a Pétrus 1989; Château La Fleur-Pétrus, a different Pomerol estate, comes in younger vintages. I confirm with the wine director at lineup."
+			},
+			{
+				"q": "What should I watch for?",
+				"a": "The list prints Pétrus in two vintages, this 1980 and the 1989 at $14000, and Château La Fleur-Pétrus, a different estate, sits on the same page, so ring it in only by bin 21131 and check the label reads 1980 myself. Carry it upright and never shake it; an old cork can crumble, so I open it. Allergens: read the service note and confirm at lineup."
+			},
+			{
+				"q": "How do I pour it?",
+				"a": "I open, taste and decant it; a server sets fresh Bordeaux glasses and clears space. If asked to pour, serve it at 61 to 64°F, slowly, a taste for the host first, then the guests, the host last, and leave the bottle on the table. Say: “Pétrus, 1980: forty-six years in bottle, from Pomerol.”"
+			}
+		],
+		"reason": "December 2026 tableside standard (lines 8): the staff answers recast so he speaks as himself, he being the sommelier: what the card decides he decides (decanting, readiness, sweetness, oak), what it leaves to the night he judges, stock, vintages, bins and house policy are a lineup check with the wine director, and a blend or aging regime the card cannot answer is checked before it is quoted; every fact, figure, temperature and glass kept",
+		"source": "the record’s own kept answers in the published seventh lines edition; PLAN section 3, the added lines"
 	}
 ]
