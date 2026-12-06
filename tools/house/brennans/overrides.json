@@ -124195,6 +124195,35 @@
       "value": "You have the poussin, a sweet tea-brined, fried Cornish hen with a mustard cream sauce. Burgundy is the home of Dijon mustard, so I would pour the Bitouzet-Prieur. It is a village Meursault from Les Corbins, a named vineyard of the village, made by a family domaine on the Côte de Beaune. This is the 2020, rounder now. The wine is a deeper gold, creamy and nutty, with baked apple, hazelnut and butter, and fresh acidity. That cream mirrors the mustard sauce, and the acidity cuts the sweet, fried crust.",
       "reason": "December 2026 tableside standard (lines 8, recheck of 8820cd1): a repeated phrase and an awkward clause in the s45 line mended; every fact kept",
       "source": "RECHECK.md F4"
+    },
+    {
+      "target": "wine:Château Gloria Saint-Julien 2017",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Château Gloria, Saint-Julien, 2017, glor-YAH. Decant it about thirty minutes ahead at the side stand, off any sediment, and serve at 61 to 64°F in Bordeaux glasses. Pour a taste for the host, then the guests, the host last, and set the decanter and the bottle on the table. Say: “Gloria 2017: cassis and cedar, softened by nine years.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer Gloria to the Chateaubriand table that wants classic claret below the Talbot's $245, to the guest who asks for Saint-Julien, and to the guest who wants a Bordeaux with some age that drinks now. It suits the Roasted Chateaubriand and its brown sauce as well. For the classed growth step with the same beef, the Talbot 2019 at $245. Say: “Château Gloria 2017 is Saint-Julien from classed growth vines: cassis and cedar, ready for the Chateaubriand.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Château Gloria 2017 is a Saint-Julien, $155, bin 22522, filed under France, Bordeaux, Red, Saint-Julien, and our Saint-Julien under $200.\n\nSaint-Julien, san zhoo-LYAN, is the Médoc village just south of Pauillac, known for balance. Gloria was assembled from 1942 by Henri Martin, who bought parcels of vines from the classed growths around it; it came together long after 1855, so it is not a classed growth. The 2017 is 61 percent Cabernet Sauvignon, 26 percent Merlot, 8 percent Petit Verdot and 5 percent Cabernet Franc, 14 months in French oak, 40 percent new.\n\nIn 2017 an April frost hit much of Bordeaux, but Saint-Julien, close to the Gironde, largely escaped it. The wine tastes of cassis and plum, cedar and a touch of violet, medium bodied and fresh, and nine years in bottle have made its tannin supple.\n\nThe list prints two vintages at one price, the 2017 and the 2021. This card is the 2017, the one to open tonight: 2021 was a cool vintage of lighter, lower alcohol wines, and that Gloria is still young, while the 2017 is open after a short decant."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is it a classed growth?\n\nAnswer: No. It was put together after 1855 from vines bought off classed growths, so it stands outside the 1855 classification. The Talbot on our list is a classed growth of the same village.\n\nAsked: Why two vintages at one price?\n\nAnswer: The list prints the 2017 and the 2021, both $155. The 2017 has nine years in bottle and drinks now; the 2021 is from a cool year and is younger. I will confirm which is in tonight before you order.\n\nAsked: Does it need decanting?\n\nAnswer: Thirty minutes opens it and leaves any sediment behind; I decide on the night."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Two Glorias at one price: the 2017 at bin 22522 and the 2021 at bin 26724, both $155, so read the vintage on the label against the order. Bin 22522 is also printed for the Domaine Tempier Bandol 2023 on the Provence white page: pull by name and vintage, never by the bin alone. Do not confuse Gloria with the Château Lalande and Lalande Borie on the same Saint-Julien page. The blend and oak come from trade listings of the 2017; I check the château's own sheet before I quote it. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "December 2026 tableside standard (lines 8, recheck of 8820cd1): the age in words leaves the Say line, which the vines exemption of the lint had hidden; every fact kept",
+      "source": "RECHECK.md F1 (w-9vcq7far)"
     }
   ]
 }
