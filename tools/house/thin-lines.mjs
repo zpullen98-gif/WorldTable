@@ -12,7 +12,7 @@
    Runs from any directory. */
 
 import fs from 'node:fs';
-import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems } from './engine.mjs';
+import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems, KEPT_CODES } from './engine.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
@@ -52,6 +52,7 @@ console.log(`guest lines (a report): ${Object.entries(gsc).filter(([c]) => c !==
 if (args.includes('--spoken')) for (const l of guestSide) console.log('    ' + l);
 const keptSide = keptProblems(house, loadEngine(fail).isPast);
 const kr = (pre) => new Set(keptSide.filter((l) => l.startsWith(pre)).map((l) => l.split(': ')[0])).size;
-console.log(`kept answers (a report): defers ${keptSide.length}; ${kr('wines ')} wine(s), ${kr('dishes ')} dish(es), ${kr('cocktails ')} cocktail(s) with one`);
+const kc = Object.fromEntries(KEPT_CODES.map((c) => [c, keptSide.filter((l) => l.includes(`: ${c}: `)).length]));
+console.log(`kept answers (a report): ${Object.entries(kc).map(([c, n]) => `${c} ${n}`).join(', ')}; ${kr('wines ')} wine(s), ${kr('dishes ')} dish(es), ${kr('cocktails ')} cocktail(s) with one`);
 if (args.includes('--spoken')) for (const l of keptSide) console.log('    ' + l);
 console.log(`thin-lines: ${REL(FILE)}: ${fatal.length} thin line(s), ${report.length} item(s) with an empty part (a report; exit 0)`);

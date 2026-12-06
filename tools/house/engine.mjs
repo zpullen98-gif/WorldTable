@@ -356,7 +356,8 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
 /* The 02:26 edition of 6 December 2026 is the seventh lines edition recut after its recheck: Baked Apple speaks to the guest, the Little Harry Bailey makes no flat promise of no alcohol, three meat phrasings and the Sazerac, Spoonbill and Origin Story are corrected, the age-in-words and person rules are widened, and 19 wine sale lines lose an age clause or a tier word the ladder gives to another wine. No record joins or leaves. Stamped at the minute of its build. */
 /* The 03:52 edition of 6 December 2026 is the eighth lines edition: the staged chunks lines8-a, lines8-b and lines8-c of lines-8 merged into overrides.json. The served records' kept answers speak as the sommelier himself (stock, bins and house policy go to the wine director at lineup), and the guest lines and the spoken lines lose their ages in words and their long sentences (research/lines8-batch.json); keptProblems and guestLineProblems hold them at 0. No record joins or leaves, so the counts stand. Stamped at the minute of its build, never ahead of the clock and later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-06T03:52:00.000Z';
+/* The 04:48 edition of 6 December 2026 is the eighth lines edition recut after its recheck: age in words leaves the staff Say lines and the celebration tier sentences, a guest reply names no wine director and no lineup, the sommelier's call, choice and assessment are his own, and keptProblems reads all three (kept-age, kept-internal and the possessive defers). No record joins or leaves. Stamped at the minute of its build, never ahead of the clock. */
+export const EDITION_BUILT_AT = '2026-12-06T04:48:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1465,18 +1466,35 @@ export function guestLineProblems(house, isPast) {
    ("the", "our" or "a sommelier question"; word bounded, Unicode aware; a sommelier's bottle, the
    list's own category, is not read) defers to nobody but himself: code "defers". Stock, vintages, bins and
    house policy are the wine director's and are drawn as a lineup check in his voice. Each as
-   "<list> <name>: defers: kept "<q>" names the sommelier; he is the sommelier". A report. */
-export const KEPT_CODES = ['defers'];
+   "<list> <name>: defers: kept "<q>" names the sommelier; he is the sommelier". The recheck of the eighth edition
+   adds the possessive ("the sommelier's call"), kept-age and kept-internal below. A report. */
+export const KEPT_CODES = ['defers', 'kept-age', 'kept-internal'];
 /* Singular only, and not before a capitalised name: "the sommelier Rajat Parr" is a job title in a
    history line and "master sommeliers" is a body of people; neither sends anyone to him. */
 export const KEPT_DEFERS = /(?<!\p{L})[Ss]ommelier(?![\p{L}\u2019']|\s+\p{Lu})/u;
+/* The possessive that hands him a decision of his own ("the sommelier's call", "choice", "assessment");
+   "a sommelier's bottle", "the sommelier's pairing" and "a sommelier's white" are list categories. */
+export const KEPT_DEFERS_OWN = /(?<!\p{L})[Ss]ommelier[\u2019']s\s+(?:call|choice|assessment|judg(?:e)?ment|decision|word|opinion)(?!\p{L})/u;
+/* kept-age (lines 8, recheck): the age in words is read in his staff notes, "How do I pour it?", "How do I sell
+   it?" and "What should I watch for?", Say lines included. "What do guests ask?" is left alone (the guest's own
+   asked question may say an age) and so is "Tell me about it.", the card's tasting page. Same rule as the guest
+   and spoken lines; the sentence is the unit. */
+export const KEPT_AGE_SKIP = ['What do guests ask?', 'Tell me about it.'];
+/* kept-internal (lines 8, recheck): "What do guests ask?" is the reply spoken to a guest, so it names no
+   wine director and no lineup; the check is his own act. The staff notes may say both. */
+export const KEPT_INTERNAL = /\b(?:wine director|lineup)\b/i;
 export function keptProblems(house, isPast) {
 	const out = [];
 	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
 	for (const [list, label] of [[house.wines, 'wines'], [house.dishes, 'dishes'], [house.cocktails, 'cocktails']]) {
 		for (const r of list || []) {
 			if (past(r) || !Array.isArray(r.kept)) continue;
-			for (const n of r.kept) if (n && typeof n.a === 'string' && KEPT_DEFERS.test(n.a)) out.push(`${label} ${r.name}: defers: kept "${n.q}" names the sommelier; he is the sommelier`);
+			for (const n of r.kept) {
+				if (!n || typeof n.a !== 'string') continue;
+				if (KEPT_DEFERS.test(n.a) || KEPT_DEFERS_OWN.test(n.a)) out.push(`${label} ${r.name}: defers: kept "${n.q}" names the sommelier; he is the sommelier`);
+				if (!KEPT_AGE_SKIP.includes(n.q)) for (const sentence of spokenSentences(n.a)) { const m = /\bvines?\b/i.test(sentence) ? null : (sentence.match(SPOKEN_RULES['age-in-words']) || [])[0]; if (m) out.push(`${label} ${r.name}: kept-age: kept "${n.q}" says "${m}"`); }
+				if (n.q === 'What do guests ask?') { const m = n.a.match(KEPT_INTERNAL); if (m) out.push(`${label} ${r.name}: kept-internal: kept "${n.q}" names the ${m[0].toLowerCase()}, which is never said to a guest`); }
+			}
 		}
 	}
 	return out;

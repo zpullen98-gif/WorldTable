@@ -575,6 +575,30 @@ describe('the guest line lint and the kept answer lint (lines 8)', () => {
 		expect(run({ cocktails: [kept('Presommeliers are fine.')] })).toEqual([]);
 	});
 
+	it('kept: the possessive call, an age in his own staff words and an internal name in a guest reply are found', () => {
+		const q = (question: string, a: string, extra: Record<string, unknown> = {}) => rec({ kept: [{ q: question, a }], ...extra });
+		const run = (h: Record<string, unknown[]>) => engine.keptProblems({ wines: [], dishes: [], cocktails: [], ...h });
+		const codes = (h: Record<string, unknown[]>) => run(h).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
+		// the possessive call, choice or assessment is his own, never the sommelier's
+		expect(codes({ wines: [q('What should I watch for?', 'Decanting is the sommelier’s call.')] })).toEqual(['defers']);
+		expect(codes({ wines: [q('How do I sell it?', 'Follow the sommelier\'s assessment for air.')] })).toEqual(['defers']);
+		expect(codes({ wines: [q('How do I sell it?', 'It is on the list as a sommelier’s white at a gentle price; the sommelier’s pairing surprises people.')] })).toEqual([]);
+		// age in words in a staff note, a Say line included; the guest's asked question and the tasting page are left alone
+		expect(codes({ wines: [q('How do I sell it?', 'Say: “Heitz Martha’s Vineyard is a Napa legend: seventeen-year-old Oakville Cabernet.”')] })).toEqual(['kept-age']);
+		expect(codes({ wines: [q('How do I pour it?', 'Say: “Opus One 2010: silky with sixteen years.”')] })).toEqual(['kept-age']);
+		expect(codes({ wines: [q('What should I watch for?', 'A sixteen-year-old bottle can carry sediment.')] })).toEqual(['kept-age']);
+		expect(codes({ wines: [q('How do I sell it?', 'Say: “Heitz Martha’s Vineyard is a Napa legend: Oakville Cabernet.”')] })).toEqual([]);
+		expect(codes({ wines: [q('What do guests ask?', 'Asked: Is it twenty years old?\n\nAnswer: Yes, it is open.')] })).toEqual([]);
+		expect(codes({ wines: [q('Tell me about it.', 'At twenty years it is a deep garnet.')] })).toEqual([]);
+		expect(codes({ wines: [q('How do I sell it?', 'The vines are forty years old.')] })).toEqual([]);
+		expect(codes({ wines: [q('How do I sell it?', 'Say: “Sixteen-year-old Port.”', { section: 'Past wines' })] })).toEqual([]);
+		// a reply spoken to a guest names no wine director and no lineup; the staff notes may
+		expect(codes({ wines: [q('What do guests ask?', 'Asked: Do you have it?\n\nAnswer: I confirm with the wine director at lineup.')] })).toEqual(['kept-internal']);
+		expect(codes({ wines: [q('What do guests ask?', 'Asked: Do you have it?\n\nAnswer: Yes. I will confirm what is in tonight before you order.')] })).toEqual([]);
+		expect(codes({ wines: [q('How do I sell it?', 'I confirm with the wine director at lineup what is in tonight.')] })).toEqual([]);
+		expect(codes({ wines: [q('What should I watch for?', 'Stock is a lineup check with the wine director.')] })).toEqual([]);
+	});
+
 	it('age-in-words: an unnumbered age in bottle or cask is read too', () => {
 		const c = (t: string) => engine.spokenLineProblems({ wines: [{ name: 'T', section: 'S', lines: { value: { ...GOOD, s45: GOOD.s45 + ' ' + t } } }], dishes: [], cocktails: [] }).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
 		for (const t of ['It has years in bottle.', 'Tannin softened by many years in bottle.', 'It has had time in bottle.', 'Decades in old casks turned it amber.', 'It keeps it in vats for many years.', 'The years have mellowed it.']) expect(c(t)).toEqual(['age-in-words']);
