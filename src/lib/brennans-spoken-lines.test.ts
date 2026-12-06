@@ -88,6 +88,21 @@ describe('the spoken line lint', () => {
 		}
 	});
 
+	it('age-in-words: a number word or a before years or a decade, and years in bottle or old casks', () => {
+		for (const said of ['Thirteen years have turned it silky.', 'It has a decade in bottle.', 'It is aged more than a decade.', 'It has well over a decade behind it.', 'It spent fifty-one years in old casks.', 'It has forty-nine years in bottle.']) {
+			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual(['age-in-words']);
+		}
+		for (const said of ['It spends a decade on the lees.', 'It is aged about a decade at the estate before release.', 'It rests three years in cask.', 'The vines are over fifty years old.']) {
+			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual([]);
+		}
+	});
+
+	it('person: a boundary beside an accented letter is not a word edge', () => {
+		const said = 'Sweetened crème fraîche tops a warm baked apple, and it is easy to enjoy slowly.';
+		expect(engine.dishLineProblems({ dishes: [{ name: 'Test', section: 'Brunch', lines: { value: { s10: said, s20: said, s45: said } } }], wines: [], cocktails: [] }).map((p) => (p.match(/: ([a-z-]+): /) || [])[1])).toContain('third-person');
+		expect(codes(house([wine({ s20: GOOD.s20 })]))).toEqual([]);
+	});
+
 	it('long-sentence: a sentence over 25 words', () => {
 		const long = 'You have the oysters with the barbecue sauce and the fried crumble on top, so I would pour the Argyle, a sparkling wine from Oregon made the Champagne way.';
 		expect(codes(house([wine({ s45: long + ' ' + GOOD.s45 })]))).toEqual(['long-sentence']);

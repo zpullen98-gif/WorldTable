@@ -114558,6 +114558,422 @@
       "value": "Elegant, this Vintage Port tastes of dried cherry, fig, cocoa and coffee, sweet and mellow. It is the celebration bottle for the Café Brûlot Coffee Cake, decanted by the sommelier and poured by the bottle.",
       "reason": "December 2026 tableside standard (lines 7), the sale line kept as his note: only the sentence the lint flags is changed; a past dish is replaced by a served dish the card’s own pairing supports, or the clause is dropped, and an age in words is said without the age (it is computed from the vintage when shown)",
       "source": "the wine’s own card in the pack (pairs, goesWith, why) and PLAN section 3, the tableside standard"
+    },
+    {
+      "target": "dish:Baked Apple",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "Breakfast is the meal Owen Brennan made the event here, long and celebratory, and the Baked Apple is its gentle first course. A whole apple is peeled, cored and baked until soft under a crumble of oatmeal, pecans and raisins, then glazed with brown sugar. It comes with sweetened crème fraîche, krem FRESH, a slightly tangy cultured cream. It eats like a warm apple crisp: tender fruit, a little crunch from the crumble and cinnamon sweetness. I would bring it to you warm. The tang of the cream balances it, so you can enjoy it slowly.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "cocktail:Little Harry Bailey",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "If you are not drinking, I would bring you the Little Harry Bailey, named for George’s younger brother in the film It’s a Wonderful Life. It is Ritual zero proof rum, a spirit-free replacement made to stand in for dark rum. With it go butterscotch syrup and a gingerbread lollipop. It shares its butterscotch with the George Bailey, so it tastes like a brother to it. You taste caramelly and buttery, with spice from the rum alternative. It is spirit-free, and if you need none at all, I will ask the bar to read the label. It is the spirit-free brother of the George Bailey.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "dish:Eggs Sardou",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "Eggs Sardou is one of the classic New Orleans egg dishes. It began down the street at Antoine’s, and it is named for the French playwright Victorien Sardou. Ours sets poached eggs over crispy artichokes and Parmesan creamed spinach. Instead of hollandaise it is finished with Choron, sho-ROHN, a béarnaise with tomato folded in. A béarnaise is butter, egg yolk, shallot and tarragon, so it is tangy and herbal. It is creamy and rich, with real crunch from the artichokes. The menu lists no meat in it; if that matters to you, I will check with the kitchen. If you love artichokes or creamed spinach, this is your plate.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "dish:Housemade Pork Sausage Patty",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty. It is the classic Southern breakfast way: savory, well seasoned and satisfying. Breakfast is the meal Owen Brennan made the event here, and the sides are how you build yours. The Eggs Sardou and the Crab & Corn Omelette list no meat, so the sausage is the natural add. How much heat it carries is a question I will put to the kitchen for you. It sits just as well beside the cheddar grits, the Brabant potatoes or an egg any style.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "dish:Thick-Cut Bacon",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "Our bacon is cut thick, so it cooks up meaty in the middle while the edges crisp. It is smoky, salty and satisfying, with a real bite. It is not the chicory coffee-cured Canadian bacon on the Eggs Hussarde. That one belongs to its dish, and this is the plate of thick strips you add to anything. Tell me how crisp you like it and I will ask the kitchen. It is the natural partner for an egg dish that lists no meat, the Eggs Sardou or the Crab & Corn Omelette. A table can also share it with the cheddar grits or the Brabant potatoes.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "cocktail:Classic Sazerac",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "I would pour you the Classic Sazerac before dinner, because it is New Orleans’ official cocktail. The classic is Sazerac rye whiskey stirred with Peychaud’s and served without ice in a glass rinsed with Herbsaint. Herbsaint is the anise liqueur created here in 1934. It is spicy, aromatic and spirit-forward.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "cocktail:Classic Sazerac",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "I would pour you the Sazerac before dinner, because it is New Orleans’ official cocktail. It is the city’s and not the state’s, named by the Louisiana Legislature in 2008. The classic stirs Sazerac rye with Peychaud’s, a bright red New Orleans bitters with anise and cherry notes. It is served without ice in a glass rinsed with Herbsaint, the anise liqueur created here in 1934. All three bottles belong to the Sazerac Company, named for the city’s old Sazerac Coffee House. It drinks spirit-forward, spicy and aromatic, with anise from the rinse, and it is good with the Creole Hanger Steak.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "cocktail:Spoonbill",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "To open a celebration, I would pour you the Spoonbill, our martini-style cocktail from the Roost Bar. It is Hendrick’s gin with Cap Corse Mattei Blanc, a Corsican quinquina, chive oil and a spoon of caviar. You taste cucumber and rose, then the salt of the caviar.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "cocktail:Spoonbill",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "If you are a gin lover, I would pour you the Spoonbill, our Roost’s answer to the martini. We pour it only in the Roost Bar and Lounge. Hendrick’s is a Scottish gin from Girvan, launched in 1999. It is finished with rose and cucumber. Cap Corse Mattei Blanc is a quinquina from a Bastia house founded in 1872. It is made with Muscat and Vermentinu, cinchona bark and Corsican citron, and it plays the vermouth’s part. Chive oil adds a savory green note. The drink comes with a spoon of caviar. You taste cucumber and rose, then the salt of the caviar.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "cocktail:Origin Story",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "I would pour you Origin Story, our Cognac interpretation of the Sazerac. By the Sazerac Company’s account, the name goes back to Sazerac de Forge et Fils Cognac. It was poured at the Sazerac Coffee House in the 1850s, before rye took over. Ours honors that story without claiming to recreate it. The Cognac is Dudognon, a family estate in Grande Champagne growing its own grapes since 1776 and adding nothing but water. With it go barrel-aged Peychaud’s and Jade Nouvelle-Orléans, a French absinthe distilled in Saumur as a tribute to New Orleans’ nineteenth-century absinthe houses. You taste grape and dried fruit under anise, lovely after the dinner tasting.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fix: the line reworded for the record (speaks to the guest, no flat promise, no menu term, three flavours at most), nothing else changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Pink bubbles made like Champagne from all Pinot Noir, the Pierre Sparr pours dry, with strawberry and red currant over a creamy mousse. It is a good glass with the Montreal Spiced Steak Tartare and a festive way to open brunch, by the glass.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Chapel Down Rosé Brut Kent NV",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Chapel Down’s sparkling rosé from Kent is dry and light, with strawberry and red currant over bright English acidity and fine bubbles. It is a good bottle for the Montreal Spiced Steak Tartare, red fruit for the raw beef, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Chartogne-Taillet Rosé Brut NV",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "The Chartogne-Taillet rosé is grower Champagne from Merfy, north-west of Reims: dry, with red currant, wild strawberry and a savory, chalky finish. It is a good bottle for the Montreal Spiced Steak Tartare, real red fruit for the raw beef, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Cuvée Elisabeth Salmon 2009 is Billecart-Salmon’s prestige rosé: wild strawberry, blood orange, rose petal and a savory, toasty depth. It is a good bottle for the Montreal Spiced Steak Tartare, depth for the raw beef, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "The Fichet Bourgogne Blanc is Chardonnay from old Meursault vines, kept out of barrel: lemon, white peach and hazelnut, creamy yet bright. It is a good bottle for the Louisiana Crab Claws, texture for the brown butter, freshness for the herbs, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "The Leflaive Mâcon-Verzé is Chardonnay from the Puligny estate’s own vines in the Mâconnais: lemon, white peach and hazelnut, silky and chalky. It is a good bottle for the Louisiana Crab Claws, made for the brown butter, and we pour the 2021 by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Les Tillets is Meursault from a high, stony vineyard near the top of the village: lemon, hazelnut and toast, rich yet electric. It is a good bottle for the Louisiana Crab Claws and the Swordfish Grenobloise, Meursault richness for the butter, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Leflaive’s village Puligny is drinking beautifully now: lemon curd, white flowers, hazelnut and gentle toast on a chalky backbone. It is a good bottle for the Louisiana Crab Claws, silk for the brown butter and freshness for the herbs, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Sous le Dos d’Ane is Meursault Premier Cru made by Leflaive of Puligny: layered and toasty, lemon, hazelnut, brioche and a little smoke. It is a good bottle for the Louisiana Crab Claws, its depth for the sweet crab and brown butter, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Marcel Lapierre Morgon 2023",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Lapierre’s Morgon is silky Gamay with crushed strawberry, cherry and almost no tannin, so egg and hollandaise stay sweet beside it. It is a good bottle for the Eggs Hussarde, poured by the bottle with a light chill.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Les Lavières is Premier Cru Pinot Noir from Savigny-lès-Beaune, ripe red cherry and raspberry with a little spice and toast. It is a good bottle for braised beef and red-wine sauces, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "La Louisianne is old-vine Gigondas, Grenache with Mourvèdre, a Louisiana name on a Southern Rhône red: ripe cherry, garrigue and spice, soft in tannin. It is a good bottle for the Creole-Spiced Hanger Steak, generous with beef and herbs, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "The Pegau Cuvée Réservée is old-school Châteauneuf-du-Pape, mostly Grenache, made with whole bunches and old casks: kirsch, plum, leather and spice. It is a good bottle for the Creole-Spiced Hanger Steak at lunch and the Lamb Shank en Croûte at dinner, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Beaucastel’s Oenothèque 2007 is Mourvèdre-rich Châteauneuf-du-Pape kept in the château’s own cellar until release: dried cherry, leather, truffle and garrigue, silky. It is a good bottle for the Roasted Chateaubriand, soft enough for tender beef, decanted off its sediment, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "The de Courcel Pommard 2007 is mature premier cru red Burgundy, dark cherry, plum and spice, its tannins softened with age. It is a good bottle for the Roasted Chateaubriand, the red Burgundy we pour by Coravin.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Huet Le Haut-Lieu Sec is dry Chenin Blanc from Vouvray: quince, pear, beeswax and bright acidity. It is the half bottle for the Louisiana Oysters, the acidity for the pickled greens and the texture for the barbecue sauce.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Ridge Vineyards ‘Essence’ Zinfandel Sonoma 2014 (375 ml)",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Ridge Essence is late harvest Zinfandel from Sonoma, sweet and dense, dark cherry, plum, spice and caramel. It is the half bottle for the Cherries Jubilee, its dark cherry echoing the black cherries in the pan.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Bitouzet-Prieur ‘Les Corbins’ Meursault 2020",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Les Corbins is village Meursault: creamy and nutty, baked apple, hazelnut and butter, held up by fresh acidity. It is the classic bottle for the Poussin à la Moutarde, mirroring the mustard cream, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Les Preuses is Grand Cru Chablis: lemon peel, oyster shell and a little honey, steely and saline. It is the celebration bottle for the Grande Isle Jewel Oysters, its steel meeting their brine, by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "This 2014 Mosel Riesling was picked late and finished just off dry: baked apple, apricot, honey and a petrol note. It is our value bottle for the Duck Confit Waffle, poured by the bottle, never too cold.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Clos du Bourg 2015 is demi-sec Vouvray: honey, quince, baked apple and beeswax, gently sweet and lifted by bright acidity. Offer it by the bottle with cheese, honey or baked fruit.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château Carbonnieux Pessac-Léognan Blanc 2016",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Carbonnieux 2016 is classified white Bordeaux, Sauvignon Blanc with Sémillon: grapefruit, beeswax and toast, round and fresh. Offer it by the bottle with fish, crab and fresh herbs.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Kongsgaard 2016 is rare Napa Chardonnay: lemon curd, baked pear, hazelnut and honey with a smoky depth, rich yet fresh. It is the celebration bottle for the Pecan Redfish, poured by the bottle, barely chilled.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:F.E. Trimbach Pinot Gris ‘Réserve Personnelle’ 2007",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Réserve Personnelle 2007 is Trimbach Pinot Gris: dried apricot, honey, smoke and ginger, deep and opulent. It is the celebration bottle for the Duck Confit Waffle, poured by the bottle, barely chilled.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "This village Nuits-Saint-Georges has turned to dried cherry, forest floor and mushroom, silky and still fresh. It is our classic bottle for the Blackened Tofu, poured slowly by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Jean Grivot Echézeaux Grand Cru 2011",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "This Grand Cru is silky and layered: dark cherry, rose and spice with forest floor coming in. It is our celebration bottle for the Roasted Rohan Duck Breast, decanted off its sediment if the sommelier advises and poured by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "This Nahe Riesling has turned to honey, baked apple and apricot, with a little petrol and an acidity that still cuts. It is the value bottle for the World Famous Bananas Foster, poured by the bottle after the flambé.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "This sweet Vouvray is golden: honeyed quince, baked apple, chamomile and beeswax, with a long, mineral finish. It is the classic with the Baked Apple, poured by the bottle for the table.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Riveyrac Rivesaltes 1975",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Aged in old casks, this Roussillon Grenache is amber: caramel, walnut, quince, marmalade and coffee, sweet with a delicate acidity. It is the classic with the World Famous Bananas Foster, poured by the bottle after the flambé.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Graham’s Vintage Port 1983",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "This rich Vintage Port has mellowed into dried cherry, fig, toffee and walnut, with a long, nutty finish. It is the celebration bottle for The Snickers, decanted by the sommelier and poured by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Taylor Fladgate Vintage Port 1977",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "From a declared year, this Vintage Port tastes of dried cherry, plum, violet, fig and cedar, refined and long. It is the celebration bottle for the Cherries Jubilee, decanted by the sommelier and poured by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château Gloria Saint-Julien 2017",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Château Gloria 2017 is Saint-Julien from vines bought off the classed growths, Cabernet Sauvignon with Merlot: cassis, plum and cedar, now softened. Offer it with the Roasted Chateaubriand, decanted thirty minutes ahead.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Martha’s Vineyard is Oakville Cabernet with a signature lift of mint and eucalyptus: blackcurrant, cedar and earth, the tannin softened. For roast beef or rack of lamb, it comes by the bottle, stood upright a day and decanted off its sediment.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château Margaux 1er Cru Classé 2007",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Château Margaux 2007 is perfume before power: rose and violet over cassis and cedar, with silky, fine tannin. With lamb, beef tenderloin or roast veal, the sommelier decants it by the bottle shortly before serving.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Cheval Blanc 2008 is Saint-Émilion built on Cabernet Franc with Merlot: violet, mint and spice over red and black fruit, silky and fresh. With duck, lamb or veal, the sommelier decants it by the bottle shortly before serving.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Pichon Lalande 2004 is silky Pauillac with more Merlot than its neighbors: cassis, cedar, tobacco and dried rose. It is a bottle for a celebration with the Roasted Chateaubriand and its sauce Espagnole, by the bottle, decanted gently off its sediment.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2011 (375 ml)",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Insignia is a Napa flagship: blackcurrant, cedar, tobacco and dried herbs, its tannin softened and its finish long. With beef or roasted meat for two, offer the half bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Grand-Puy-Lacoste 2008 is Pauillac Cabernet Sauvignon: cassis, cedar, tobacco and earth, its firm tannin now resolved. It is our celebration bottle for the Creole-Spiced Hanger Steak at lunch and the Roasted Chateaubriand at dinner, by the bottle, decanted off its sediment.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Pétrus Pomerol 1980",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Pétrus 1980 is Merlot from the blue clay of Pomerol: truffle, leather and earth around dried plum and fig, soft as velvet. With a simple roast of squab, duck or beef, or alone, the sommelier opens and decants it by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Ampodium is Côte-Rôtie: violet, blackberry, black olive and smoked meat, silky and fragrant. Offer it by the bottle with lamb, duck or game, the perfumed side of Syrah for a guest who loves Pinot Noir.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Château Musar Bekaa Valley 2003",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Château Musar is Lebanon’s famous red, released late: dried cherry, fig, leather and incense, silky and wild. It is our celebration bottle for the Lamb Shank en Croûte, decanted off its sediment and poured by the bottle.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
+    },
+    {
+      "target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2013",
+      "field": "lines.sale",
+      "op": "set",
+      "value": "Insignia is Joseph Phelps’s Cabernet led Bordeaux blend, rich and polished: blackcurrant, black cherry, cocoa, cedar and violet. For prime steaks or lamb at a celebration, it comes by the bottle, decanted forty-five minutes ahead.",
+      "reason": "December 2026 tableside standard (lines 7), recheck fixes: the age clause or the tier word that the ladder gives to another wine is dropped or reworded, nothing else in the sale line changes",
+      "source": "the record’s own card in the pack and the lines 7 recheck"
     }
   ]
 }

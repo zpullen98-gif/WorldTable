@@ -354,7 +354,8 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    past dish or an age in words (research/lines7-batch.json); dishLineProblems holds them at 0. No record
    joins or leaves, so the counts stand. Stamped at the minute of its build, never ahead of the clock and
    later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
-export const EDITION_BUILT_AT = '2026-12-06T01:25:00.000Z';
+/* The 02:26 edition of 6 December 2026 is the seventh lines edition recut after its recheck: Baked Apple speaks to the guest, the Little Harry Bailey makes no flat promise of no alcohol, three meat phrasings and the Sazerac, Spoonbill and Origin Story are corrected, the age-in-words and person rules are widened, and 19 wine sale lines lose an age clause or a tier word the ladder gives to another wine. No record joins or leaves. Stamped at the minute of its build. */
+export const EDITION_BUILT_AT = '2026-12-06T02:26:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1324,7 +1325,7 @@ export function thinLines(house) {
      my, we, our, and no you or your.
    - past-dish: a dish the house no longer serves (isPast), named whole.
    - age-in-words: the wine's age said aloud ("ten years old", "at twelve years", "with fourteen
-     years", "twelve years on", "eighty years"); a time in cask, on the lees or before release is
+     years", "twelve years on", "eighty years", "thirteen years have", "a decade in bottle", "more than a decade", "forty-nine years in bottle", "fifty-one years in old casks"); a time in cask, on the lees or before release is
      the making, not the age, and a sentence about the vines is the vineyard's age: neither is read.
    - long-sentence: a sentence over SPOKEN_SENTENCE_CAP words.
    - unsaid-sweetness: the card says the wine is off dry (or keeps a touch of sweetness) and its s10
@@ -1339,9 +1340,9 @@ export const SPOKEN_RULES = {
 	degree: /\d+\s*°|°\s*[FC]\b|\bdegrees?\b/i,
 	glass: /\b(?:flutes?|coupes?|tulips?|Zalto|Riedel|copitas?|stemware|(?:Burgundy|Bordeaux|white[- ]wine|red[- ]wine|universal|all[- ]purpose|dessert|port|sherry|aromatic|standard|wide|large|big|tasting)[- ](?:glass(?:es)?|bowls?|stems?))\b/i,
 	'tier-word': /\b(?:first pick|value bottle|classic bottle|celebration bottle|sweet spot)\b/i,
-	sommelier: /\bsommeliers?\b/i,
-	person: /\b(?:I|me|my|you|your|yours|we|us|our)\b/i,
-	'age-in-words': new RegExp(`\\b${NUM_WORD}[- ]years?[- ]old\\b|\\b(?:at|with|after|now) ${NUM_WORD} years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak)\\b)|\\b${NUM_WORD} years on\\b(?! (?:the |its |their )?(?:lees|yeast|skins?|cork)\\b)|\\b(?:eighty|seventy|ninety|sixty|fifty|forty|thirty|twenty|a hundred) years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak|ago)\\b)`, 'i'),
+	sommelier: /(?<!\p{L})sommeliers?(?!\p{L})/iu,
+	person: /(?<!\p{L})(?:I|me|my|you|your|yours|we|us|our)(?!\p{L})/iu,
+	'age-in-words': new RegExp(`\\b${NUM_WORD}[- ]years?[- ]old\\b|\\b(?:at|with|after|now) ${NUM_WORD} years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak)\\b)|\\b${NUM_WORD} years on\\b(?! (?:the |its |their )?(?:lees|yeast|skins?|cork)\\b)|\\b(?:eighty|seventy|ninety|sixty|fifty|forty|thirty|twenty|a hundred) years\\b(?! (?:in|on|of|under|before|aging|ageing|barrel|cask|wood|oak|ago)\\b)|\\b(?:${NUM_WORD}|a|an) (?:years?|decades?) (?:in|of) (?:bottle|old casks?)\\b|\\b${NUM_WORD} years (?:have|had|has|of age|behind|since)\\b|\\b(?:a|one) decade\\b(?!(?: at the \\w+)? (?:on|before|under|ago|of vines)\\b|[^.]*\\bbefore release\\b)|\\b(?:${NUM_WORD}|a) years? in (?:bottle|old casks?)\\b|\\b(?:over|more than|well over|nearly|almost) (?:a|${NUM_WORD}) (?:decades?|years)\\b(?!(?: at the \\w+)? (?:on|before|under|ago|of vines)\\b|[^.]*\\bbefore release\\b)`, 'i'),
 	offDry: /\boff[- ]dry\b|\bmedium[- ](?:dry|sweet)\b|\bdemi[- ]sec\b|\bsemi[- ]sweet\b|\bhalbtrocken\b|\bfeinherb\b|\b(?:a )?(?:touch|hint|kiss|trace) of (?:residual )?sweetness\b|\bresidual sugar\b/i,
 	saysSweet: /\bsweet\w*|\boff[- ]dry\b|\bdemi[- ]sec\b/i,
 };
