@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 245,
+	"count": 244,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -909,11 +909,6 @@
 			"path": "model.wines[0].serve",
 			"before": "Serve 43–46°F in a tulip or white-wine glass. Ice bucket, half ice and half water. Hold cork and cage together, turn the bottle, and ease the cork out with a quiet sigh.",
 			"after": "Serve 43 to 46°F in a tulip or white-wine glass. Ice bucket, half ice and half water. Hold cork and cage together, turn the bottle, and ease the cork out with a quiet sigh."
-		},
-		{
-			"path": "model.wines[1].sayIt",
-			"before": "If you’d like something pink and festive, the Pierre Sparr is a sparkling rosé from Alsace — made like Champagne, all Pinot Noir, dry with bright berry fruit.",
-			"after": "If you’d like something pink and festive, the Pierre Sparr is a sparkling rosé from Alsace: made like Champagne, all Pinot Noir, dry with bright berry fruit."
 		},
 		{
 			"path": "model.wines[1].serve",

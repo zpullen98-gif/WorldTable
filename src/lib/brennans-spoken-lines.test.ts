@@ -580,4 +580,13 @@ describe('the guest line lint and the kept answer lint (lines 8)', () => {
 		for (const t of ['It has years in bottle.', 'Tannin softened by many years in bottle.', 'It has had time in bottle.', 'Decades in old casks turned it amber.', 'It keeps it in vats for many years.', 'The years have mellowed it.']) expect(c(t)).toEqual(['age-in-words']);
 		expect(c('It was aged in barrel and then in bottle before release.')).toEqual([]);
 	});
+
+	it('finds none on any served guest line or kept answer in the shipped pack (lines-8, December 2026)', () => {
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { wines: { section: string; kept?: unknown[] }[]; dishes: { section: string }[]; cocktails: { section: string }[] };
+		const served = (r: { section: string }) => !String(r.section || '').startsWith('Past ');
+		expect(h.wines.filter(served).length).toBeGreaterThan(200);
+		expect(h.wines.filter((w) => served(w) && (w.kept || []).length).length).toBeGreaterThan(200);
+		expect(engine.guestLineProblems(h)).toEqual([]);
+		expect(engine.keptProblems(h)).toEqual([]);
+	});
 });

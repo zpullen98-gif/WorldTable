@@ -355,7 +355,8 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    joins or leaves, so the counts stand. Stamped at the minute of its build, never ahead of the clock and
    later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
 /* The 02:26 edition of 6 December 2026 is the seventh lines edition recut after its recheck: Baked Apple speaks to the guest, the Little Harry Bailey makes no flat promise of no alcohol, three meat phrasings and the Sazerac, Spoonbill and Origin Story are corrected, the age-in-words and person rules are widened, and 19 wine sale lines lose an age clause or a tier word the ladder gives to another wine. No record joins or leaves. Stamped at the minute of its build. */
-export const EDITION_BUILT_AT = '2026-12-06T02:26:00.000Z';
+/* The 03:52 edition of 6 December 2026 is the eighth lines edition: the staged chunks lines8-a, lines8-b and lines8-c of lines-8 merged into overrides.json. The served records' kept answers speak as the sommelier himself (stock, bins and house policy go to the wine director at lineup), and the guest lines and the spoken lines lose their ages in words and their long sentences (research/lines8-batch.json); keptProblems and guestLineProblems hold them at 0. No record joins or leaves, so the counts stand. Stamped at the minute of its build, never ahead of the clock and later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
+export const EDITION_BUILT_AT = '2026-12-06T03:52:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a

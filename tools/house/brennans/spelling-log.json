@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 963,
+	"count": 958,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -57,22 +57,6 @@
 			"after": "Chateaubriand, shah-toh-bree-AHN, is the classic French cut for two: the thick, tender center of the beef tenderloin, roasted whole so it stays juicy, and named, the story goes, for the Vicomte de Chateaubriand. Ours is Creekstone Farms Black Angus beef. Tenderloin is lean and mild, so the sauce does the work: Foyot, fwah-YO, is béarnaise, the tarragon butter sauce, made even richer with a reduced meat glaze. Roasted and glazed summer squash keeps it light. Very tender and buttery, with a rich, savory sauce. It's our celebration plate for two; a whole roast takes longer, and a side of Maggie's Mushrooms or Shells & Cheese makes it a feast.",
 			"words": [
 				"centre",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[29].guest",
-			"before": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty beside the eggs, the classic Southern breakfast side: savoury, well seasoned and satisfying.",
-			"after": "We make our own pork sausage here, the one side our menu prints as housemade, and serve it as a single browned patty beside the eggs, the classic Southern breakfast side: savory, well seasoned and satisfying.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[35].guest",
-			"before": "Our creamed spinach is spinach cooked down in a rich cream sauce until it is spoonable, a New Orleans and steakhouse classic beside the hanger steak or the eggs: rich, silky and green, with a savoury depth.",
-			"after": "Our creamed spinach is spinach cooked down in a rich cream sauce until it is spoonable, a New Orleans and steakhouse classic beside the hanger steak or the eggs: rich, silky and green, with a savory depth.",
-			"words": [
 				"savoury"
 			]
 		},
@@ -171,15 +155,6 @@
 			"before": "tender, lean beef under a deep, savoury, glossy brown sauce, with soft, buttery pasta for comfort",
 			"after": "tender, lean beef under a deep, savory, glossy brown sauce, with soft, buttery pasta for comfort",
 			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[64].guest",
-			"before": "Tender centre-cut Creekstone Farms beef tenderloin for two, under a deep, savoury classical brown sauce, with small rustic pasta pieces finished in butter for soft comfort beside the lean beef.",
-			"after": "Tender center-cut Creekstone Farms beef tenderloin for two, under a deep, savory classical brown sauce, with small rustic pasta pieces finished in butter for soft comfort beside the lean beef.",
-			"words": [
-				"centre",
 				"savoury"
 			]
 		},
@@ -304,14 +279,6 @@
 			"after": "With the lamb, the López de Heredia Viña Cubillo: mellow, savory old-school Rioja, dried cherry and spice, a classic with slow-cooked lamb.",
 			"words": [
 				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[67].guest",
-			"before": "A stuffed fish terrine and a shrimp mousse under a bouillabaisse sauce, the flavours of the Marseille fish soup rebuilt as one plate, with chickpea panisse for crunch, confit fennel, a preserved lemon aioli and fennel fronds.",
-			"after": "A stuffed fish terrine and a shrimp mousse under a bouillabaisse sauce, the flavors of the Marseille fish soup rebuilt as one plate, with chickpea panisse for crunch, confit fennel, a preserved lemon aioli and fennel fronds.",
-			"words": [
-				"flavours"
 			]
 		},
 		{
@@ -617,14 +584,6 @@
 			"path": "model.wines[252].kept[0].a",
 			"before": "Château Climens 2010 is the sweet spot bottle with the Lemon Tart: bin 192821, $200.\n\nBarsac is the village next to Sauternes in Bordeaux, on lower, limestone ground, and its sweet wines are known for a lifted freshness. Château Climens, klee-MAHNS, is a first growth of Barsac in the 1855 classification of sweet wines, farmed biodynamically. Unusually, it makes its wine from Sémillon alone. The grapes are picked by hand in several passes once noble rot has shrivelled and concentrated them, and the wine is aged in oak.\n\nAt sixteen years it is deep gold. It tastes of candied lemon, apricot, pineapple, honey and saffron, sweet and rich, but with a freshness that keeps it lively.\n\nIt is on the list as one of the great sweet wines of Bordeaux, and it suits the Lemon Tart because its citrus meets the yuzu and lemon jelly, and its honey loves the toasted meringue.",
 			"after": "Château Climens 2010 is the sweet spot bottle with the Lemon Tart: bin 192821, $200.\n\nBarsac is the village next to Sauternes in Bordeaux, on lower, limestone ground, and its sweet wines are known for a lifted freshness. Château Climens, klee-MAHNS, is a first growth of Barsac in the 1855 classification of sweet wines, farmed biodynamically. Unusually, it makes its wine from Sémillon alone. The grapes are picked by hand in several passes once noble rot has shriveled and concentrated them, and the wine is aged in oak.\n\nAt sixteen years it is deep gold. It tastes of candied lemon, apricot, pineapple, honey and saffron, sweet and rich, but with a freshness that keeps it lively.\n\nIt is on the list as one of the great sweet wines of Bordeaux, and it suits the Lemon Tart because its citrus meets the yuzu and lemon jelly, and its honey loves the toasted meringue.",
-			"words": [
-				"shrivelled"
-			]
-		},
-		{
-			"path": "model.wines[254].kept[2].a",
-			"before": "Asked: How is Sauternes made?\n\nAnswer: From grapes shrivelled by noble rot in misty autumns, which concentrates their sugar and flavor.\n\nAsked: Is it near Yquem?\n\nAnswer: Right beside it, at Preignac; both are first growths of Sauternes.\n\nAsked: How long does an open bottle last?\n\nAnswer: Sweet wine keeps longer than dry once open; the sommelier sets the house rule.",
-			"after": "Asked: How is Sauternes made?\n\nAnswer: From grapes shriveled by noble rot in misty autumns, which concentrates their sugar and flavor.\n\nAsked: Is it near Yquem?\n\nAnswer: Right beside it, at Preignac; both are first growths of Sauternes.\n\nAsked: How long does an open bottle last?\n\nAnswer: Sweet wine keeps longer than dry once open; the sommelier sets the house rule.",
 			"words": [
 				"shrivelled"
 			]
