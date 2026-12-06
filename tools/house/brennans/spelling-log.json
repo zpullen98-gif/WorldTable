@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 958,
+	"count": 956,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -220,14 +220,6 @@
 			"path": "model.dishes[65].parts.taste",
 			"before": "tender pasta, savoury pork, soft sweet and earthy greens, creamy ricotta and salty Parmesan, then a bright lemon crunch",
 			"after": "tender pasta, savory pork, soft sweet and earthy greens, creamy ricotta and salty Parmesan, then a bright lemon crunch",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[65].kept[0].a",
-			"before": "The Agnolotti del Plin is the pasta on the Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nAgnolotti del plin, ah-nyoh-LOT-tee del PLEEN, are the small pinched pasta parcels of Piedmont, from the Langhe hills around Alba. Plin means a pinch in the local dialect: a sheet of pasta is folded over small portions of filling and pinched shut between them, so each parcel carries the mark of a thumb and a finger. In Piedmont the fillings vary, meat and vegetable both. Ours sets the parcels with pork, braised collards, ricotta and Parmesan, and finishes the plate with lemon pangrattato, pahn-graht-TAH-toh, crisp breadcrumbs with lemon. The sheet lists the six parts and does not say which sit inside the pasta and which around it, so learn the build at lineup before you describe the filling.\n\nIt eats tender and savoury: soft pasta, pork, sweet and earthy greens, creamy ricotta and salty Parmesan, then the lemon crunch. The Barbera d'Asti is the pour, a Piedmont red with the acidity for the cheese and the fruit for the pork.",
-			"after": "The Agnolotti del Plin is the pasta on the Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nAgnolotti del plin, ah-nyoh-LOT-tee del PLEEN, are the small pinched pasta parcels of Piedmont, from the Langhe hills around Alba. Plin means a pinch in the local dialect: a sheet of pasta is folded over small portions of filling and pinched shut between them, so each parcel carries the mark of a thumb and a finger. In Piedmont the fillings vary, meat and vegetable both. Ours sets the parcels with pork, braised collards, ricotta and Parmesan, and finishes the plate with lemon pangrattato, pahn-graht-TAH-toh, crisp breadcrumbs with lemon. The sheet lists the six parts and does not say which sit inside the pasta and which around it, so learn the build at lineup before you describe the filling.\n\nIt eats tender and savory: soft pasta, pork, sweet and earthy greens, creamy ricotta and salty Parmesan, then the lemon crunch. The Barbera d'Asti is the pour, a Piedmont red with the acidity for the cheese and the fruit for the pork.",
 			"words": [
 				"savoury"
 			]
@@ -723,14 +715,6 @@
 			"path": "model.cocktails[38].lines.s45",
 			"before": "OBX is the common shorthand for the Outer Banks, the barrier islands off North Carolina, a beach name for the courtyard. The gin is Gentilly, from Seven Three Distilling in New Orleans, which names its spirits for the city’s neighbourhoods; its seventeen botanicals, persimmon and elderflower among them, were inspired by the traiteurs, Louisiana’s old folk healers. With it go peach and lemon, topped with Elio Perrone Bigaro, a softly sparkling pink wine from a family estate in Piedmont, half Brachetto and half Moscato. Ripe peach and lemon over the gin, with red berries, rose and a gentle sweetness: the gin drinker’s glass at Bubbles at Brennan’s.",
 			"after": "OBX is the common shorthand for the Outer Banks, the barrier islands off North Carolina, a beach name for the courtyard. The gin is Gentilly, from Seven Three Distilling in New Orleans, which names its spirits for the city’s neighborhoods; its seventeen botanicals, persimmon and elderflower among them, were inspired by the traiteurs, Louisiana’s old folk healers. With it go peach and lemon, topped with Elio Perrone Bigaro, a softly sparkling pink wine from a family estate in Piedmont, half Brachetto and half Moscato. Ripe peach and lemon over the gin, with red berries, rose and a gentle sweetness: the gin drinker’s glass at Bubbles at Brennan’s.",
-			"words": [
-				"neighbourhoods"
-			]
-		},
-		{
-			"path": "model.cocktails[38].kept[2].a",
-			"before": "Asked: What does OBX mean?\n\nAnswer: It is the common shorthand for the barrier islands of North Carolina; the menu says no more about the name.\n\nAsked: What is Bigaro?\n\nAnswer: Bee-gah-ROH: an Italian sparkling wine from Elio Perrone in Piedmont, gently sweet. I will ask the sommelier for more if you are curious.\n\nAsked: Who makes the gin?\n\nAnswer: Seven Three Distilling, a New Orleans distillery that names its spirits for the city's neighbourhoods; Gentilly is one of them.",
-			"after": "Asked: What does OBX mean?\n\nAnswer: It is the common shorthand for the barrier islands of North Carolina; the menu says no more about the name.\n\nAsked: What is Bigaro?\n\nAnswer: Bee-gah-ROH: an Italian sparkling wine from Elio Perrone in Piedmont, gently sweet. I will ask the sommelier for more if you are curious.\n\nAsked: Who makes the gin?\n\nAnswer: Seven Three Distilling, a New Orleans distillery that names its spirits for the city's neighborhoods; Gentilly is one of them.",
 			"words": [
 				"neighbourhoods"
 			]
