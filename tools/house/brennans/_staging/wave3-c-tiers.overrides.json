@@ -1,0 +1,1236 @@
+{
+	"entries": [
+		{
+			"target": "dish:Baked Apple",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For something special, the Huet Moelleux from Vouvray: honeyed, golden Chenin that tastes like the apple itself.",
+				"to": "I’d pour the Huet Moelleux from Vouvray: honeyed, golden Chenin that tastes like the apple itself."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Baked Apple",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, a Trimbach late harvest Gewürztraminer from Alsace: rich, spiced, and a natural match with warm apple and cinnamon.",
+				"to": "I’d pour a Trimbach late harvest Gewürztraminer from Alsace: rich, spiced, and a natural match with warm apple and cinnamon."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Framboise French Toast",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a festive brunch, Moët Nectar Imperial Rosé: a gently sweet pink Champagne, raspberries and cream in a glass.",
+				"to": "I’d pour Moët Nectar Imperial Rosé: a gently sweet pink Champagne, raspberries and cream in a glass."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Framboise French Toast",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, a half-bottle of Château d’Yquem: the one Sauternes ranked above all the others in 1855, honeyed and luminous.",
+				"to": "I’d pour a half-bottle of Château d’Yquem: the one Sauternes ranked above all the others in 1855, honeyed and luminous."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Café Brûlot Coffee Cake",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For something special, a single cask Malvasia Madeira: coffee, caramel and orange, just like a café brûlot.",
+				"to": "I’d pour a single cask Malvasia Madeira: coffee, caramel and orange, just like a café brûlot."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Café Brûlot Coffee Cake",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, a Niepoort vintage Port with real age: mellow, dried fruit and spice, gorgeous with chocolate.",
+				"to": "I’d pour a Niepoort vintage Port with real age: mellow, dried fruit and spice, gorgeous with chocolate."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Louisiana Oysters",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle of bubbles, the Pierre Paillard Grand Cru Extra Brut: very dry, crisp and a clean match with fried and buttery.",
+				"to": "I’d pour the Pierre Paillard Grand Cru Extra Brut: very dry, crisp and a clean match with fried and buttery."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Louisiana Oysters",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Bollinger PN: all Pinot Noir Champagne, full and powerful enough for barbecue oysters.",
+				"to": "I’d pour Bollinger PN: all Pinot Noir Champagne, full and powerful enough for barbecue oysters."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole Tomato Tostada",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a step up, the Tempier Bandol rosé: dry, savory and serious, one of the great rosés of France.",
+				"to": "I’d pour the Tempier Bandol rosé: dry, savory and serious, one of the great rosés of France."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole Tomato Tostada",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Pascal Cotat rosé from Sancerre country: rare, mineral and beautiful with the tomatoes.",
+				"to": "I’d pour Pascal Cotat rosé from Sancerre country: rare, mineral and beautiful with the tomatoes."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Louisiana Crab Claws",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Carillon Puligny-Montrachet: elegant white Burgundy, toasty and fresh, beautiful with the claws.",
+				"to": "I’d pour Carillon Puligny-Montrachet: elegant white Burgundy, toasty and fresh, beautiful with the claws."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Grande Isle Jewel Oysters",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Dauvissat Chablis Les Preuses: Grand Cru Chablis with age, mineral and precise with oysters.",
+				"to": "I’d pour Dauvissat Chablis Les Preuses: Grand Cru Chablis with age, mineral and precise with oysters."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Montreal Spiced Steak Tartare",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle of Champagne, Billecart-Salmon Réserve: the classic partner for steak tartare, fresh and fine against the yolk.",
+				"to": "I’d pour Billecart-Salmon Réserve: the classic partner for steak tartare, fresh and fine against the yolk."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Montreal Spiced Steak Tartare",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Clos des Ducs Volnay from Marquis d'Angerville: silky, perfumed red Burgundy with age, made for the tenderness of raw beef.",
+				"to": "I’d pour Clos des Ducs Volnay from Marquis d'Angerville: silky, perfumed red Burgundy with age, made for the tenderness of raw beef."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Brûléed Grapefruit",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Stein Riesling: a touch of sweetness for the crust, bright for the fruit.",
+				"to": "I’d open the Stein Riesling: a touch of sweetness for the crust, bright for the fruit."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Brûléed Grapefruit",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To make a morning of it, I’d pour the Moët Nectar rosé: Champagne with a little sweetness, so the grapefruit stays happy.",
+				"to": "I’d pour the Moët Nectar rosé: Champagne with a little sweetness, so the grapefruit stays happy."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Brûléed Grapefruit",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For something rare, I’d open the Egon Müller Kabinett: lightly sweet, crystal bright, lovely with the grapefruit.",
+				"to": "I’d open the Egon Müller Kabinett: lightly sweet, crystal bright, lovely with the grapefruit."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Brûléed Grapefruit",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Laurent-Perrier Harmony: Champagne with sweetness to match the sugar.",
+				"to": "I’d open a half bottle of Laurent-Perrier Harmony: Champagne with sweetness to match the sugar."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Roasted Rohan Duck Breast",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Grivot Echézeaux, a Grand Cru red Burgundy with age: silky, perfumed and wonderful with duck.",
+				"to": "I’d pour Grivot Echézeaux, a Grand Cru red Burgundy with age: silky, perfumed and wonderful with duck."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Redfish Bouillabaisse",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Domaine Tempier's Bandol rosé: wild strawberry, blood orange and garrigue herbs, the great rosé of the Provençal coast.",
+				"to": "I’d pour Domaine Tempier's Bandol rosé: wild strawberry, blood orange and garrigue herbs, the great rosé of the Provençal coast."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Redfish Bouillabaisse",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Trévallon's white from the Alpilles: apricot, honey, fennel and herbs, rich and stony, a rare Provençal white.",
+				"to": "I’d pour Trévallon's white from the Alpilles: apricot, honey, fennel and herbs, rich and stony, a rare Provençal white."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Tuna Crudo",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, J.J. Prüm's Kabinett from the Wehlener Sonnenuhr: light, lightly sweet and racy, made for ginger, chilli and raw tuna.",
+				"to": "I’d pour J.J. Prüm's Kabinett from the Wehlener Sonnenuhr: light, lightly sweet and racy, made for ginger, chilli and raw tuna."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Tuna Crudo",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Egon Müller's Scharzhofberger Kabinett: among the most sought after Rieslings in Germany, light, lightly sweet and electric with the crudo.",
+				"to": "I’d pour Egon Müller's Scharzhofberger Kabinett: among the most sought after Rieslings in Germany, light, lightly sweet and electric with the crudo."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Dark Chocolate Crémeux",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, the Broadbent Malvasia Madeira: rich coffee and toffee with a bright, tangy edge that loves the lemon oil.",
+				"to": "I’d pour the Broadbent Malvasia Madeira: rich coffee and toffee with a bright, tangy edge that loves the lemon oil."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Dark Chocolate Crémeux",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Quintarelli's 1997 Recioto: a rare sweet red from dried grapes, cherry, fig and chocolate, made for this cream.",
+				"to": "I’d pour Quintarelli's 1997 Recioto: a rare sweet red from dried grapes, cherry, fig and chocolate, made for this cream."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Turtle Soup",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle of Champagne, Bollinger Special Cuvée: rich and toasty, a beautiful match for turtle soup and sherry.",
+				"to": "I’d pour Bollinger Special Cuvée: rich and toasty, a beautiful match for turtle soup and sherry."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Turtle Soup",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For something truly special, Pélican Vin Jaune from the Jura: nutty and savory like fine sherry, made for turtle soup.",
+				"to": "I’d pour Pélican Vin Jaune from the Jura: nutty and savory like fine sherry, made for turtle soup."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Seafood Gumbo",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a step up, JJ Prüm Wehlener Sonnenuhr Kabinett: a classic Mosel Riesling, delicate, bright and lightly sweet, soothing with the gumbo.",
+				"to": "I’d pour JJ Prüm Wehlener Sonnenuhr Kabinett: a classic Mosel Riesling, delicate, bright and lightly sweet, soothing with the gumbo."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Seafood Gumbo",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Egon Müller Scharzhofberger Kabinett: light, lightly sweet and electric, and it tames the gumbo’s spice.",
+				"to": "I’d pour Egon Müller Scharzhofberger Kabinett: light, lightly sweet and electric, and it tames the gumbo’s spice."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole Caesar",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Do Ferreiro Cepas Vellas Albariño from Rías Baixas: citrus, sea spray and depth.",
+				"to": "I’d pour Do Ferreiro Cepas Vellas Albariño from Rías Baixas: citrus, sea spray and depth."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole Caesar",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Pascal Cotat Sancerre Les Monts Damnés: a rare, mineral Sauvignon Blanc, superb with the Caesar.",
+				"to": "I’d pour Pascal Cotat Sancerre Les Monts Damnés: a rare, mineral Sauvignon Blanc, superb with the Caesar."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Eggs Hussarde",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, a bottle of Rare: the prestige vintage Champagne born at Piper-Heidsieck, rich and elegant with eggs.",
+				"to": "I’d pour a bottle of Rare: the prestige vintage Champagne born at Piper-Heidsieck, rich and elegant with eggs."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Eggs Sardou",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Bründlmayer Alte Reben Grüner Veltliner: textured, peppery and lovely with the Sardou.",
+				"to": "I’d pour Bründlmayer Alte Reben Grüner Veltliner: textured, peppery and lovely with the Sardou."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Eggs Sardou",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Hirtzberger Honivogl Smaragd from the Wachau: a grand, rich Grüner Veltliner.",
+				"to": "I’d pour Hirtzberger Honivogl Smaragd from the Wachau: a grand, rich Grüner Veltliner."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Duck Confit Waffle",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Albert Boxler Pinot Gris from Alsace: rich and spicy, the classic wine for foie gras.",
+				"to": "I’d pour Albert Boxler Pinot Gris from Alsace: rich and spicy, the classic wine for foie gras."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Duck Confit Waffle",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Trimbach Pinot Gris Réserve Personnelle: deep, rich Alsace white, made for foie gras.",
+				"to": "I’d pour Trimbach Pinot Gris Réserve Personnelle: deep, rich Alsace white, made for foie gras."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:New Orleans Shrimp & Grits",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Jean Foillard Morgon Côte du Py: savory, juicy Gamay that loves the tasso and Creole sauce.",
+				"to": "I’d pour Jean Foillard Morgon Côte du Py: savory, juicy Gamay that loves the tasso and Creole sauce."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:New Orleans Shrimp & Grits",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Pascal Cotat rosé from Sancerre country: rare, mineral and savory, lovely with the Creole sauce.",
+				"to": "I’d pour Pascal Cotat rosé from Sancerre country: rare, mineral and savory, lovely with the Creole sauce."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pecan Redfish",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Kongsgaard Chardonnay from Napa: rich, layered, and a cult favorite, superb with the pecan fish.",
+				"to": "I’d pour Kongsgaard Chardonnay from Napa: rich, layered, and a cult favorite, superb with the pecan fish."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Crab & Corn Omelette",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, the Lafon Mâcon Milly-Lamartine: round, bright white Burgundy, lovely with corn and crab.",
+				"to": "I’d pour the Lafon Mâcon Milly-Lamartine: round, bright white Burgundy, lovely with corn and crab."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Crab & Corn Omelette",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Comtes Lafon Meursault Clos de la Baronne: rich, precise white Burgundy from a great name.",
+				"to": "I’d pour Comtes Lafon Meursault Clos de la Baronne: rich, precise white Burgundy from a great name."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole-Spiced Hanger Steak",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, La Rioja Alta 904 Gran Reserva: aged Rioja, savory and mellow, lovely with the smoked potato.",
+				"to": "I’d pour La Rioja Alta 904 Gran Reserva: aged Rioja, savory and mellow, lovely with the smoked potato."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole-Spiced Hanger Steak",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Château Grand-Puy-Lacoste from Pauillac: classic, aged Bordeaux with steak and béarnaise.",
+				"to": "I’d pour Château Grand-Puy-Lacoste from Pauillac: classic, aged Bordeaux with steak and béarnaise."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Redfish en Papillote",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Gai’a Assyrtiko from Santorini: bone dry, salty and lemony, a clean match with the fish and olives.",
+				"to": "I’d pour Gai’a Assyrtiko from Santorini: bone dry, salty and lemony, a clean match with the fish and olives."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Redfish en Papillote",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Domaine de Trévallon white from Provence: rare, herbal and rich, lovely with the papillote.",
+				"to": "I’d pour Domaine de Trévallon white from Provence: rare, herbal and rich, lovely with the papillote."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Poussin à la Moutarde",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Bitouzet-Prieur Meursault Les Corbins: creamy white Burgundy, classic with a mustard cream sauce.",
+				"to": "I’d pour Bitouzet-Prieur Meursault Les Corbins: creamy white Burgundy, classic with a mustard cream sauce."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Poussin à la Moutarde",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Pol Roger Blanc de Blancs: vintage Champagne with a fried hen, rich, crisp and celebratory.",
+				"to": "I’d pour Pol Roger Blanc de Blancs: vintage Champagne with a fried hen, rich, crisp and celebratory."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Blackened Tofu",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Grivot Nuits-Saint-Georges Les Charmois: savory red Burgundy with age, beautiful with shiitakes.",
+				"to": "I’d pour Grivot Nuits-Saint-Georges Les Charmois: savory red Burgundy with age, beautiful with shiitakes."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Blackened Tofu",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Georges Roumier Clos de la Bussière: a red Burgundy from a legendary grower, earthy and silky.",
+				"to": "I’d pour Georges Roumier Clos de la Bussière: a red Burgundy from a legendary grower, earthy and silky."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole Hanger Steak",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Ridge Lytton Springs: a Zinfandel blend, spicy and generous, made for this steak.",
+				"to": "I’d pour Ridge Lytton Springs: a Zinfandel blend, spicy and generous, made for this steak."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Creole Hanger Steak",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Vieux Télégraphe Châteauneuf-du-Pape with age: savory, spicy and silky with the steak.",
+				"to": "I’d pour Vieux Télégraphe Châteauneuf-du-Pape with age: savory, spicy and silky with the steak."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Swordfish Grenobloise",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, the Dupont-Fahn Meursault from Les Tillets: nutty and electric, made for brown butter and lemon.",
+				"to": "I’d pour the Dupont-Fahn Meursault from Les Tillets: nutty and electric, made for brown butter and lemon."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Swordfish Grenobloise",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Comtes Lafon's Clos de la Baronne Meursault: rich, precise and long, a great white Burgundy for the swordfish.",
+				"to": "I’d pour Comtes Lafon's Clos de la Baronne Meursault: rich, precise and long, a great white Burgundy for the swordfish."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Roasted Chateaubriand @Entrées",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, the Haut-Bages Libéral Pauillac: blackcurrant and cedar, ripe and polished, a classic with beef and a brown sauce.",
+				"to": "I’d pour the Haut-Bages Libéral Pauillac: blackcurrant and cedar, ripe and polished, a classic with beef and a brown sauce."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Roasted Chateaubriand @Entrées",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, the 2008 Grand-Puy-Lacoste: mature Pauillac, cedar and cassis, silky now, made for tenderloin and a classical brown sauce.",
+				"to": "I’d pour the 2008 Grand-Puy-Lacoste: mature Pauillac, cedar and cassis, silky now, made for tenderloin and a classical brown sauce."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Satsuma Pancakes",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Hexamer Spätlese: honeyed and bright, lovely with the satsuma syrup.",
+				"to": "I’d open the Hexamer Spätlese: honeyed and bright, lovely with the satsuma syrup."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Satsuma Pancakes",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Trimbach late harvest Gewurztraminer: honey and spice for the honeycomb and the satsuma.",
+				"to": "I’d pour the Trimbach late harvest Gewurztraminer: honey and spice for the honeycomb and the satsuma."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Satsuma Pancakes",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Huet Vouvray: honey and quince, sweet enough for the pancakes.",
+				"to": "I’d open a half bottle of Huet Vouvray: honey and quince, sweet enough for the pancakes."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Shrimp à la Plancha",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Whispering Angel: a pale, dry rosé, fresh with the tomato and the spice.",
+				"to": "I’d open the Whispering Angel: a pale, dry rosé, fresh with the tomato and the spice."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Shrimp à la Plancha",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Pascal Cotat rosé from Sancerre country: rare, mineral and lovely with the shrimp.",
+				"to": "I’d pour the Pascal Cotat rosé from Sancerre country: rare, mineral and lovely with the shrimp."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For something special, a 1975 Rivesaltes from Roussillon: an old sweet wine, caramel and nuts, made for Foster.",
+				"to": "I’d pour a 1975 Rivesaltes from Roussillon: an old sweet wine, caramel and nuts, made for Foster."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Château Gilette Crème de Tête: a rare, long aged Sauternes, caramel and apricot with the bananas.",
+				"to": "I’d pour Château Gilette Crème de Tête: a rare, long aged Sauternes, caramel and apricot with the bananas."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Cherries Jubilee",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For something special, Taylor Fladgate Quinta de Vargellas with age: mellow vintage Port, cherries and spice.",
+				"to": "I’d pour Taylor Fladgate Quinta de Vargellas with age: mellow vintage Port, cherries and spice."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Cherries Jubilee",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Taylor Fladgate 1977 vintage Port: almost fifty years old, silky and spiced, glorious with cherries.",
+				"to": "I’d pour Taylor Fladgate 1977 vintage Port: almost fifty years old, silky and spiced, glorious with cherries."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Château Suduiraut Sauternes: honey and apricot, classic with bread pudding.",
+				"to": "I’d pour Château Suduiraut Sauternes: honey and apricot, classic with bread pudding."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Château d’Yquem: the one Sauternes ranked above all the others in 1855, honeyed and luminous with bread pudding.",
+				"to": "I’d pour Château d’Yquem: the one Sauternes ranked above all the others in 1855, honeyed and luminous with bread pudding."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For something special, Graham’s 2000 vintage Port: rich, ripe and chocolatey, made for this dessert.",
+				"to": "I’d pour Graham’s 2000 vintage Port: rich, ripe and chocolatey, made for this dessert."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Graham’s 1983 vintage Port: over forty years old, mellow and nutty with chocolate.",
+				"to": "I’d pour Graham’s 1983 vintage Port: over forty years old, mellow and nutty with chocolate."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Château Climens from Barsac: sweet but fresh, with citrus notes, lovely with lemon and yuzu.",
+				"to": "I’d pour Château Climens from Barsac: sweet but fresh, with citrus notes, lovely with lemon and yuzu."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, a half-bottle of Château d’Yquem: honeyed and bright, extraordinary with the lemon tart.",
+				"to": "I’d pour a half-bottle of Château d’Yquem: honeyed and bright, extraordinary with the lemon tart."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, Alois Kracher Auslese from Austria: rich, honeyed and tropical, made for pineapple and caramel.",
+				"to": "I’d pour Alois Kracher Auslese from Austria: rich, honeyed and tropical, made for pineapple and caramel."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a table celebrating, a magnum of JJ Prüm Auslese: sweet, racy Mosel Riesling, gorgeous with pineapple.",
+				"to": "I’d pour a magnum of JJ Prüm Auslese: sweet, racy Mosel Riesling, gorgeous with pineapple."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Agnolotti del Plin",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, the Produttori's Asili: a single vineyard Barbaresco, cherry, rose and spice, silky and bright with the pasta.",
+				"to": "I’d pour the Produttori's Asili: a single vineyard Barbaresco, cherry, rose and spice, silky and bright with the pasta."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Agnolotti del Plin",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Bartolo Mascarello's Barolo: the great traditional Nebbiolo of the Langhe, made for a Piedmont pasta.",
+				"to": "I’d pour Bartolo Mascarello's Barolo: the great traditional Nebbiolo of the Langhe, made for a Piedmont pasta."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Lamb Shank en Croûte",
+			"field": "bottles.classic.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a bottle, the Pegau Châteauneuf-du-Pape: kirsch, garrigue and warm spice, the wine made for a daube.",
+				"to": "I’d pour the Pegau Châteauneuf-du-Pape: kirsch, garrigue and warm spice, the wine made for a daube."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Lamb Shank en Croûte",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For a celebration, Château Musar 2003 from Lebanon: aged, spiced and wild, dried fruit and incense, extraordinary with lamb and star anise.",
+				"to": "I’d pour Château Musar 2003 from Lebanon: aged, spiced and wild, dried fruit and incense, extraordinary with lamb and star anise."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:White Cheddar Gougères",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Huet Pétillant Vouvray: a gentle sparkle, apple and honey, lovely with the pear and the cheese.",
+				"to": "I’d open the Huet Pétillant Vouvray: a gentle sparkle, apple and honey, lovely with the pear and the cheese."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:White Cheddar Gougères",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Pol Roger Blanc de Blancs 2015: all Chardonnay, lemon and chalk, and the bubbles lift the foie gras.",
+				"to": "I’d pour the Pol Roger Blanc de Blancs 2015: all Chardonnay, lemon and chalk, and the bubbles lift the foie gras."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:White Cheddar Gougères",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Suduiraut Sauternes: the classic with foie gras, honey and apricot against the mousse.",
+				"to": "I’d open a half bottle of Suduiraut Sauternes: the classic with foie gras, honey and apricot against the mousse."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Crab and Avocado Salad",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Pépière Muscadet: bone dry, salty and crisp, and lovely with crab.",
+				"to": "I’d open the Pépière Muscadet: bone dry, salty and crisp, and lovely with crab."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Crab and Avocado Salad",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Cotat Sancerre Les Monts Damnés: rare, mineral Sauvignon Blanc, chalk and citrus, wonderful with crab and herbs.",
+				"to": "I’d pour the Cotat Sancerre Les Monts Damnés: rare, mineral Sauvignon Blanc, chalk and citrus, wonderful with crab and herbs."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Crab and Avocado Salad",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Louis Michel Chablis Montmains: crisp, mineral and great with crab.",
+				"to": "I’d open a half bottle of Louis Michel Chablis Montmains: crisp, mineral and great with crab."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Endive Waldorf Salad",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Huet Le Haut-Lieu: dry Chenin Blanc from Vouvray, textured and bright, with apple to match the salad.",
+				"to": "I’d open the Huet Le Haut-Lieu: dry Chenin Blanc from Vouvray, textured and bright, with apple to match the salad."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Endive Waldorf Salad",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Egon Müller Scharzhofberger: light, pure Riesling, lightly sweet, with all the bright acidity this salad loves.",
+				"to": "I’d pour the Egon Müller Scharzhofberger: light, pure Riesling, lightly sweet, with all the bright acidity this salad loves."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Endive Waldorf Salad",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Huet Le Mont: gently sweet Vouvray, apple and honey, just right with this salad.",
+				"to": "I’d open a half bottle of Huet Le Mont: gently sweet Vouvray, apple and honey, just right with this salad."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Sunchoke Risotto",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Fichet Bourgogne Blanc: creamy, bright white Burgundy, lemon and hazelnut, lovely with the sunchoke.",
+				"to": "I’d open the Fichet Bourgogne Blanc: creamy, bright white Burgundy, lemon and hazelnut, lovely with the sunchoke."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Sunchoke Risotto",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Leflaive Puligny-Montrachet 2016: silky white Burgundy with some age, beautiful with the mushrooms and the rice.",
+				"to": "I’d pour the Leflaive Puligny-Montrachet 2016: silky white Burgundy with some age, beautiful with the mushrooms and the rice."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Sunchoke Risotto",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Jadot Meursault: round white Burgundy with hazelnut, just right with the sunchoke.",
+				"to": "I’d open a half bottle of Jadot Meursault: round white Burgundy with hazelnut, just right with the sunchoke."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Cassoulet",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Morgon: juicy, silky Gamay that keeps every bite of the cassoulet fresh.",
+				"to": "I’d open the Morgon: juicy, silky Gamay that keeps every bite of the cassoulet fresh."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Cassoulet",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Beaucastel 2007 from the château’s own cellar: savory, silky Châteauneuf with the years to meet the duck.",
+				"to": "I’d pour the Beaucastel 2007 from the château’s own cellar: savory, silky Châteauneuf with the years to meet the duck."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Cassoulet",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Gigondas: ripe cherry, herbs and spice, plenty for the cassoulet.",
+				"to": "I’d open a half bottle of Gigondas: ripe cherry, herbs and spice, plenty for the cassoulet."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pomegranate Braised Short Ribs",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Crozes-Hermitage: Syrah with eleven years on it, blackberry and pepper, lovely with braised beef.",
+				"to": "I’d open the Crozes-Hermitage: Syrah with eleven years on it, blackberry and pepper, lovely with braised beef."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pomegranate Braised Short Ribs",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Cornas 2016: pure, peppery Syrah with ten years of age, ready for the short ribs.",
+				"to": "I’d pour the Cornas 2016: pure, peppery Syrah with ten years of age, ready for the short ribs."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pomegranate Braised Short Ribs",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Lytton Springs: Zinfandel, blackberry and pepper, lovely with the pomegranate.",
+				"to": "I’d open a half bottle of Lytton Springs: Zinfandel, blackberry and pepper, lovely with the pomegranate."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Butter Poached Halibut",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Muscadet from Domaine de l’Écu: stony and salty, from the home of beurre blanc.",
+				"to": "I’d open the Muscadet from Domaine de l’Écu: stony and salty, from the home of beurre blanc."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Butter Poached Halibut",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Pol Roger Blanc de Blancs 2015: all Chardonnay, crisp and creamy, lovely with the caviar.",
+				"to": "I’d pour the Pol Roger Blanc de Blancs 2015: all Chardonnay, crisp and creamy, lovely with the caviar."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Butter Poached Halibut",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Veuve Fourny: bone dry Chardonnay Champagne for the caviar and the butter.",
+				"to": "I’d open a half bottle of Veuve Fourny: bone dry Chardonnay Champagne for the caviar and the butter."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Seven Fishes",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Pépière Muscadet: lean and salty, with the sea in it, for the oysters and clams.",
+				"to": "I’d open the Pépière Muscadet: lean and salty, with the sea in it, for the oysters and clams."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Seven Fishes",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Pol Roger Blanc de Blancs 2015: all Chardonnay, crisp and creamy, lovely with shellfish.",
+				"to": "I’d pour the Pol Roger Blanc de Blancs 2015: all Chardonnay, crisp and creamy, lovely with shellfish."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Seven Fishes",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of Veuve Fourny: bone dry Chardonnay Champagne for the shellfish.",
+				"to": "I’d open a half bottle of Veuve Fourny: bone dry Chardonnay Champagne for the shellfish."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Beef Wellington",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For the table, I’d open the Chapelle de Meyney: Saint-Estèphe Bordeaux, firm and savory, for the beef.",
+				"to": "I’d open the Chapelle de Meyney: Saint-Estèphe Bordeaux, firm and savory, for the beef."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Beef Wellington",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d pour the Clos L’Église Pomerol 2019: plush Bordeaux, rich enough for the Wellington.",
+				"to": "I’d pour the Clos L’Église Pomerol 2019: plush Bordeaux, rich enough for the Wellington."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Beef Wellington",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of the Clos de la Mousse: Beaune Pinot Noir, red fruit and earth, for the Wellington.",
+				"to": "I’d open a half bottle of the Clos de la Mousse: Beaune Pinot Noir, red fruit and earth, for the Wellington."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Panettone Bread Pudding",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To share, I’d open the Baumard Coteaux du Layon: sweet Loire Chenin with bright acidity for the pudding.",
+				"to": "I’d open the Baumard Coteaux du Layon: sweet Loire Chenin with bright acidity for the pudding."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Panettone Bread Pudding",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d open the Graham’s 1983 Vintage Port: sweet, rich and long, for the caramel.",
+				"to": "I’d open the Graham’s 1983 Vintage Port: sweet, rich and long, for the caramel."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Panettone Bread Pudding",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the pudding.",
+				"to": "I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the pudding."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pecan Mont Blanc",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To share, I’d open the Sandeman Late Bottled Vintage Port: sweet and rich, a good match for pecan.",
+				"to": "I’d open the Sandeman Late Bottled Vintage Port: sweet and rich, a good match for pecan."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pecan Mont Blanc",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d open the Dow’s 1985 Vintage Port: sweet, rich and long, for the pecan and cream.",
+				"to": "I’d open the Dow’s 1985 Vintage Port: sweet, rich and long, for the pecan and cream."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Pecan Mont Blanc",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the Mont Blanc.",
+				"to": "I’d open a half bottle of the Suduiraut Sauternes: sweet and rich, for the Mont Blanc."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Mulled Wine Poached Pears",
+			"field": "bottles.value.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To share, I’d open the Dr. Hermann Spätlese: sweet Mosel Riesling with pear fruit and bright acidity.",
+				"to": "I’d open the Dr. Hermann Spätlese: sweet Mosel Riesling with pear fruit and bright acidity."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Mulled Wine Poached Pears",
+			"field": "bottles.splurge.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "To celebrate, I’d open the Trimbach Vendanges Tardives: sweet, rich Alsace Gewurztraminer with spice for the pears.",
+				"to": "I’d open the Trimbach Vendanges Tardives: sweet, rich Alsace Gewurztraminer with spice for the pears."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		},
+		{
+			"target": "dish:Mulled Wine Poached Pears",
+			"field": "bottles.half.sayIt",
+			"op": "replace",
+			"value": {
+				"from": "For two of you, I’d open a half bottle of the Dönnhoff Auslese: sweet Nahe Riesling, ripe pear, for the pears.",
+				"to": "I’d open a half bottle of the Dönnhoff Auslese: sweet Nahe Riesling, ripe pear, for the pears."
+			},
+			"reason": "Programme G (Wave 3, the pours edition): the dish side's bottle lines lose the tier opening (for a celebration, for a bottle, for the table, for two of you, to celebrate and the like) and keep the wine and the bridge to the plate, so the guest hears the bottle and the reason and never the rung of the ladder",
+			"source": "the pack: the served dishes' bottle tiers; the section 3 standard"
+		}
+	]
+}
