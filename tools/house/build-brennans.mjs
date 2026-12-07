@@ -599,6 +599,12 @@ const tastingPourNames = [];
    so a device drops the question nobody touched. It is the way a staged chunk retires an ask without
    editing the entry that filed it; the id must be an ask this build would otherwise file. */
 const answered = [];
+/* THE LINEUP SORT (the pours edition, Wave 3). Op route on the house, value { id, was, to, answer?, answeredOn? }:
+   the ask a lineup question files is sorted once. to is 'research' (the card answers it: the ask keeps its
+   askWhom and carries the engine's answer and answeredOn), 'director' (the wine director's: askWhom becomes
+   manager) or 'floor' (his own check in the room: askWhom is sommelier). Only the engine's own fields are
+   written, so the sort survives normalising; the id must be an ask this build files and is routed once. */
+const routed = [];
 /* THE DAY AFTER, IN ONE ENTRY (op past on a fixed price menu; the Christmas Eve edition, November 2026).
    A lineup ask may say until, the name of the fixed price menu its question is about (the hours of the
    night, the upcharge on a dessert): the builder's alone, never in the pack. When that menu is filed as
@@ -807,6 +813,15 @@ overrides.entries.forEach((e, n) => {
 		if (list !== 'house' || typeof v.id !== 'string' || !/^a-/.test(v.id) || typeof v.was !== 'string' || !v.was || !Number.isFinite(at)) fail(`${REL(OVERRIDES)} entry ${n}: an answer goes on the house with value { id, was, tombstone }, the id a lineup ask's (a-...)`);
 		if (answered.some((a) => a.id === v.id)) fail(`${REL(OVERRIDES)} entry ${n}: the ask ${v.id} is answered twice`);
 		answered.push({ id: v.id, was: v.was, at, n, found: false });
+		applied.push({ n, op, target: e.target });
+		return;
+	}
+	if (op === 'route') {
+		const v = e.value || {};
+		if (list !== 'house' || typeof v.id !== 'string' || !/^a-/.test(v.id) || typeof v.was !== 'string' || !v.was || !['research', 'director', 'floor'].includes(v.to)) fail(`${REL(OVERRIDES)} entry ${n}: a route goes on the house with value { id, was, to: research | director | floor }, the id a lineup ask's (a-...)`);
+		if (v.to === 'research' && !(typeof v.answer === 'string' && v.answer.trim() && /^\d{4}-\d{2}-\d{2}$/.test(v.answeredOn || ''))) fail(`${REL(OVERRIDES)} entry ${n}: a research route carries the answer and an answeredOn date (YYYY-MM-DD)`);
+		if (routed.some((a) => a.id === v.id)) fail(`${REL(OVERRIDES)} entry ${n}: the ask ${v.id} is routed twice`);
+		routed.push({ id: v.id, was: v.was, to: v.to, answer: v.answer, answeredOn: v.answeredOn, n, found: false });
 		applied.push({ n, op, target: e.target });
 		return;
 	}
@@ -1597,8 +1612,16 @@ for (const a of clean.asks) {
 	if (done) { done.found = true; house.removed[r.id] = done.at; continue; }
 	/* An ask about a past menu's day alone (op past) is left out the same way, under the menu's tombstone. */
 	if (a.moot) { house.removed[r.id] = a.moot; continue; }
+	const route = routed.find((x) => x.id === r.id);
+	if (route) {
+		route.found = true;
+		if (route.to === 'director') r.askWhom = 'manager';
+		else if (route.to === 'floor') r.askWhom = 'sommelier';
+		else { r.answer = route.answer; r.answeredOn = route.answeredOn; }
+	}
 	house.askAtLineup.push(r);
 }
+for (const a of routed) if (!a.found) fail(`${REL(OVERRIDES)} entry ${a.n}: the route for ${a.was} names ${a.id}, which is not an ask this build files`);
 for (const a of answered) if (!a.found) fail(`${REL(OVERRIDES)} entry ${a.n}: the answer for ${a.was} names ${a.id}, which is not an ask this build files (an ask already gone takes a tombstone on the house instead)`);
 for (const name of priceUnknownNames) {
 	if (!clean.asks.some((a) => a.blocksField === 'price' && a.items.some((i) => slug(i) === slug(name)))) fail(`the dish or wine ${name} is filed with priceUnknown and no ask:+ with blocksField price names it; add one so the card asks for the price rather than inventing it`);
