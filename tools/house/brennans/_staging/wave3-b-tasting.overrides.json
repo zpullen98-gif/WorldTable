@@ -1,0 +1,89 @@
+{
+	"entries": [
+		{
+			"target": "wine:Charles Lafitte Brut Champagne NV",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Say: “With this course, Charles Lafitte Brut: crisp and dry, to wake the palate up.”",
+				"to": "On the dinner tasting, say: “The Lafitte, a Brut Champagne with fine bubbles: dry and vibrant, with crisp apple and honey. Its acidity answers the mignonette on your oysters.” On the breakfast tasting, say: “The Lafitte, a Brut Champagne with fine bubbles: dry and fresh, with crisp apple and honey. Its acidity cuts through the hollandaise on your Hussarde.”"
+			},
+			"reason": "Programme D (Wave 3, the pours edition): the landing line of a tasting pour, written by hand to the section 3 standard (up to 30 words; the name once and short, one picture, the glass said honestly, one bridge to the plate in front of the guest, no close); it replaces the Say quotation in the pour note",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		},
+		{
+			"target": "wine:Pierre Sparr Pinot Gris Alsace 2023",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Say: “Pinot Gris from Pierre Sparr in Alsace: ripe pear and a little smoke for your shrimp and grits.”",
+				"to": "Say: “The Sparr, a Pinot Gris from Alsace: round and full, with ripe pear, peach and smoke, and it may keep a touch of sweetness. It meets your tasso and grits.”"
+			},
+			"reason": "Programme D (Wave 3, the pours edition): the landing line of a tasting pour, written by hand to the section 3 standard (up to 30 words; the name once and short, one picture, the glass said honestly, one bridge to the plate in front of the guest, no close); it replaces the Say quotation in the pour note",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		},
+		{
+			"target": "wine:Domaine Weinbach Sylvaner",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Say: “Sylvaner from Domaine Weinbach in Alsace: dry, ripe pear and green herbs for your tuna.”",
+				"to": "Say: “The Weinbach, a dry Sylvaner from old vines in Alsace: lush, with ripe pear and a green note over high acidity. Its pear meets the carrot on your tuna.”"
+			},
+			"reason": "Programme D (Wave 3, the pours edition): the landing line of a tasting pour, written by hand to the section 3 standard (up to 30 words; the name once and short, one picture, the glass said honestly, one bridge to the plate in front of the guest, no close); it replaces the Say quotation in the pour note",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		},
+		{
+			"target": "wine:Domaine du Vieux Lazaret Châteauneuf-du-Pape Blanc",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Say: “A white Châteauneuf-du-Pape from Domaine du Vieux Lazaret, for the bouillabaisse.”",
+				"to": "Say: “The Vieux Lazaret, a white Châteauneuf-du-Pape: full-bodied, with white flowers, lemon and apricot. Its weight holds up to your bouillabaisse, and the lemon lifts the fennel.”"
+			},
+			"reason": "Programme D (Wave 3, the pours edition): the landing line of a tasting pour, written by hand to the section 3 standard (up to 30 words; the name once and short, one picture, the glass said honestly, one bridge to the plate in front of the guest, no close); it replaces the Say quotation in the pour note",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		},
+		{
+			"target": "wine:Paul Hobbs Coombsville Cabernet Sauvignon 2021",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Say: “With the duck, Paul Hobbs Cabernet from Coombsville: blackberry, cassis and sage, with silky tannins.”",
+				"to": "Say: “The Paul Hobbs, a Coombsville Cabernet from a cool volcanic corner of Napa: full-bodied, aged in French oak, with blackberry, cassis and sage. Its silky tannin binds with your duck.”"
+			},
+			"reason": "Programme D (Wave 3, the pours edition): the landing line of a tasting pour, written by hand to the section 3 standard (up to 30 words; the name once and short, one picture, the glass said honestly, one bridge to the plate in front of the guest, no close); it replaces the Say quotation in the pour note",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		},
+		{
+			"target": "wine:Domaine La Tour Vieille Banyuls Reserva NV",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Say: “To close, Banyuls from La Tour Vieille: fig, caramel and coffee, the classic with chocolate.”",
+				"to": "Say: “The Banyuls, a sweet red from terraces above the sea: fig, caramel and coffee. Its sweetness stands up to the chocolate in your crémeux, so nothing turns bitter.”"
+			},
+			"reason": "Programme D (Wave 3, the pours edition): the landing line of a tasting pour, written by hand to the section 3 standard (up to 30 words; the name once and short, one picture, the glass said honestly, one bridge to the plate in front of the guest, no close); it replaces the Say quotation in the pour note",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		},
+		{
+			"target": "tasting:Dinner Tasting Menu",
+			"field": "note",
+			"op": "replace",
+			"value": {
+				"from": "The pairing climbs from light to rich: Champagne, a dry Alsace white, a full southern white, a Napa red and a sweet fortified red.",
+				"to": "The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, a full white Châteauneuf gives the fish its weight, a Napa Cabernet carries the duck, and the Banyuls closes with the chocolate."
+			},
+			"reason": "Programme D (Wave 3, the pours edition): the arc of the dinner pairing, in the words he says as the first pour lands, five pours in one shape, light to rich and then sweet; it replaces the one plain sentence the note held",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		},
+		{
+			"target": "tasting:Traditional Breakfast at Brennan’s",
+			"field": "note",
+			"op": "append",
+			"value": " The arc, said as the first drink lands: the morning runs from a cream cocktail to a coffee. A milk punch opens, a Bloody Bull brings spice with the second course, dry Champagne lifts the Hussarde, a round Pinot Gris meets the shrimp and grits, and chicory coffee closes.",
+			"reason": "Programme D (Wave 3, the pours edition): the arc of the breakfast tasting, said as the first drink lands, from the milk punch to the coffee in the order the courses pour them",
+			"source": "the wine's card; the dish's printed description; the Dinner Pairing Wines sheet of 22 November 2026; the menus of 29 November 2026"
+		}
+	]
+}
