@@ -124469,6 +124469,349 @@
       ],
       "reason": "Corrections 0c, row 9: Le Montrachet and Chevalier-Montrachet are grand crus, not villages; Puligny-Montrachet is the village",
       "source": "the Codex Burgundy record; standard Burgundy geography"
+    },
+    {
+      "target": "house",
+      "op": "answer",
+      "value": {
+        "id": "a-hi4neezo",
+        "was": "the ask whether the Gainey Chardonnay reads fresh and which appellation and tier is on the bottle",
+        "tombstone": "2026-12-06T05:19:00.001Z"
+      },
+      "reason": "Corrections 0c, row 13: the list of 28 November 2026 prints Sta. Rita Hills, so the appellation is settled and the note and the question that asked to confirm it are retired; the appellation half is answered by the list and the taste half is asked again in one new ask",
+      "source": "research/winelist-2026-11-28.json and pages/binwise-wine-list-2026-11-28.txt (CHARDONNAY - Gainey Estate Vineyards Sta. Rita Hills CA)"
+    },
+    {
+      "target": "house",
+      "op": "answer",
+      "value": {
+        "id": "a-9h0fritu",
+        "was": "the ask which Gainey Chardonnay is poured and what appellation its label prints",
+        "tombstone": "2026-12-06T05:19:00.001Z"
+      },
+      "reason": "Corrections 0c, row 13: the list of 28 November 2026 prints Sta. Rita Hills, so the appellation is settled and the note and the question that asked to confirm it are retired; the appellation half is answered by the list and the taste half is asked again in one new ask",
+      "source": "research/winelist-2026-11-28.json and pages/binwise-wine-list-2026-11-28.txt (CHARDONNAY - Gainey Estate Vineyards Sta. Rita Hills CA)"
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "Does the Gainey Chardonnay 2023 read fresh rather than oaky? If it does, it leads on both crab dishes and the Jadot Les Pucelles by Coravin stays the step up.",
+        "askWhom": "sommelier",
+        "items": [
+          "Gainey Estate Vineyards Chardonnay 2023",
+          "Louisiana Crab Claws",
+          "Crab & Corn Omelette"
+        ]
+      },
+      "reason": "Corrections 0c, row 13: the list of 28 November 2026 prints Sta. Rita Hills, so the appellation is settled and the note and the question that asked to confirm it are retired: the one question about the Gainey that the list does not answer",
+      "source": "research/winelist-2026-11-28.json and pages/binwise-wine-list-2026-11-28.txt (CHARDONNAY - Gainey Estate Vineyards Sta. Rita Hills CA)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "why",
+      "op": "set",
+      "value": "First pick for the Agnolotti del Plin; new on the current by-the-glass list, our one Italian glass.",
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine (La Miraja: the Agnolotti del Plin)",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your agnolotti del plin, the Miraja: a juicy Barbera from Piemonte, medium bodied, with dark cherry and plum.",
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "lines.s20",
+      "op": "set",
+      "value": "With your agnolotti del plin, I would pour the Miraja. It is a Barbera from the Asti hills of Piemonte, the pasta’s own region. It is juicy and medium bodied, with dark cherry, plum and soft tannin. Its bright acidity cuts the ricotta and Parmesan.",
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "lines.s45",
+      "op": "set",
+      "value": "You have the agnolotti del plin, small pinched pasta parcels of pork, braised collards, ricotta and Parmesan, finished with lemon pangrattato. That plate is rich and savory, so I would pour the Miraja, a Barbera from the Asti hills, the pasta’s own region. Its name, Le Masche, means the witches, for spirits said to guard the vineyard. It is juicy and medium bodied, with dark cherry, plum and soft tannin. The producer’s sheet says neutral oak, so the fruit leads and not the wood. Its bright acidity cuts the ricotta and Parmesan, and the soft tannin leaves the collards sweet.",
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "goesWith",
+      "op": "replace",
+      "value": {
+        "from": "Tomato, Creole sauce and cured pork: the shrimp and grits",
+        "to": "Piedmont pasta, tomato, Creole sauce and cured pork: the agnolotti del plin, the shrimp and grits"
+      },
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+      "field": "why",
+      "op": "set",
+      "value": "The value bottle for the Lamb Shank en Croûte: Rioja Crianza has soft tannin and savory fruit for braised lamb and a spiced jus, and anchors Spain under $100.",
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine (Viña Cubillo: the value bottle for the Lamb Shank en Croûte, no first pick)",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "dish:Seafood Gumbo",
+      "field": "pairing.sayIt",
+      "op": "set",
+      "value": "With gumbo I reach for Riesling: the C.H. Berres from the Mosel is light, bright and a touch sweet, and it plays beautifully with the spice and the seafood.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "dish:Seafood Gumbo",
+      "field": "bottles.classic.sayIt",
+      "op": "set",
+      "value": "For a step up, JJ Prüm Wehlener Sonnenuhr Kabinett: a classic Mosel Riesling, delicate, bright and lightly sweet, soothing with the gumbo.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "dish:Seafood Gumbo",
+      "field": "bottles.splurge.sayIt",
+      "op": "set",
+      "value": "For a celebration, Egon Müller Scharzhofberger Kabinett: light, lightly sweet and electric, and it tames the gumbo’s spice.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "dish:Duck Confit Waffle",
+      "field": "pairing.sayIt",
+      "op": "set",
+      "value": "With the duck and maple, the Berres Riesling is lovely: a touch sweet, with bright acidity for the richness and ripe fruit for the syrup.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+      "field": "sayIt",
+      "op": "set",
+      "value": "With anything spicy I love the Berres Riesling: light, off dry and a touch sweet, with bright acidity that cools the heat.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "wine:Egon Müller ‘Scharzhofberger’ Riesling Kabinett 2020",
+      "field": "sayIt",
+      "op": "set",
+      "value": "Egon Müller Scharzhofberger Kabinett: light, lightly sweet and electric, pure Saar Riesling.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your gumbo, the Berres, a light Riesling from the Mosel. It is off dry and a touch sweet, with green apple, peach and slate.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "wine:Stein ‘Weihwasser’ Riesling Feinherb 2023",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your gumbo, the Stein: an off dry Mosel Riesling, a touch sweet, with Asian pear, lime and lychee.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "wine:Stein ‘Palmberg-Terrassen’ Riesling Spätlese-Feinherb 2014",
+      "field": "lines.s10",
+      "op": "set",
+      "value": "With your duck waffle, the Stein: an off dry Mosel Riesling, a touch sweet, with apricot, honey and baked apple.",
+      "reason": "Corrections 0c, row 17: an off dry wine is offered with the word sweet; the cards own profiles say a touch of sweetness",
+      "source": "the cards' own profiles (Berres off-dry, Prüm lightly sweet, Egon Müller lightly sweet)"
+    },
+    {
+      "target": "scenario:Is the wine pairing worth it?",
+      "field": "principle",
+      "op": "replace",
+      "value": {
+        "from": "a little less than a bottle each, over five courses",
+        "to": "about four fifths of a bottle for each guest over five courses"
+      },
+      "reason": "Corrections 0c, row 18: five 4 oz pours are 20 oz, and a 750 ml bottle is about 25.4 oz, so four fifths of a bottle each",
+      "source": "arithmetic: 5 x 4 oz = 20 oz; 750 ml = 25.4 oz"
+    },
+    {
+      "target": "wine:Krug ‘Grande Cuvée 170th Edition’ Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle, show the edition number and say Krug Grande Cuvée, kroog grahnd koo-VAY. Serve it at 48 to 52°F in a white-wine glass from an ice bucket, half ice and half water. Hold the cork and cage together and ease it out with a quiet sigh. Host last. Say: “Krug Grande Cuvée, the 170th Edition: deep, nutty and long.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Krug for a milestone, when a guest asks for the best Champagne we have, or to a Krug lover who knows the edition numbers. A couple can have the Grande Cuvée in a half-bottle from the Birthday Bubbles list. Say: “Krug Grande Cuvée is blended from many years, deep and nutty with a very long finish, the grandest toast we pour.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Krug Grande Cuvée 170th Edition is Krug’s signature Champagne by the full bottle, $615 on our list, and a first pick for the Creole spiced nuts.\n\nKrug is a Champagne house in Reims, founded in 1843, that makes only prestige Champagne. Grande Cuvée is blended from wines of many years and many plots, often well over a hundred wines, each first fermented in small oak casks. Every blend carries an edition number on the label, and ours is the 170th, built on the 2014 harvest with 195 wines from twelve years, the oldest from 1998.\n\nIn the glass it is gold with very fine bubbles. It tastes deep and layered: toasted nuts, brioche, citrus peel and honey, with a very long finish.\n\nIt is on the list as one of the famous names a celebration asks for. Its toasted, nutty depth meets the spiced nuts, and it is grand with the turtle soup and the Chateaubriand."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Why is there no vintage?\n\nAnswer: Krug blends many years on purpose to make the same great wine every time; the edition number tells you which blend.\n\nAsked: What does the 170th Edition mean?\n\nAnswer: It is the 170th blend of Grande Cuvée, built on the 2014 harvest: 195 wines from twelve years, the oldest from 1998.\n\nAsked: Do you have a smaller bottle?\n\nAnswer: Yes, the Grande Cuvée comes in a half-bottle on our Birthday Bubbles list."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The full bottle is bin 31251, $615; the Birthday Bubbles half-bottle is $305.00 and printed there as Grand Cuvée. The list carries another edition as well, so check the number on the label. Do not mix it up with Krug Rosé. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 11: the card answered \"I check which harvest\" while Krug prints the base; the 170th Edition is built on the 2014 harvest, 195 wines from twelve years, the oldest from 1998",
+      "source": "krug.com/en-us/champagne/krug-grande-cuvee-170eme-edition"
+    },
+    {
+      "target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say GAY-nee. Serve it at 50 to 54°F in a larger white or Chardonnay glass, with no decanting; if it is too cold, let it rest out of the ice a few minutes so the creamy texture shows. Pour the guests first and the host last. Say: “The Gainey Chardonnay from Santa Barbara County: creamy, with lemon curd and baked apple, and fresh.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Gainey with butter sauces and cream: the BBQ oysters, the pecan fish and the poussin. It suits a guest who asks for Chardonnay or something rounder. The Jadot Les Pucelles by Coravin is the step up for a Burgundy lover. Say: “For something rounder, the Gainey Chardonnay from Santa Barbara County has a creamy texture but stays fresh.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "The Gainey Estate Vineyards Chardonnay 2023 is our California Chardonnay by the glass, $17 at breakfast and lunch and at dinner.\n\nGainey, GAY-nee, is a Santa Barbara County estate, and the list of 28 November 2026 prints this Chardonnay as Sta. Rita Hills. It is cool-climate Chardonnay: the ocean cools the vineyards, which keeps the acidity bright.\n\nIn the glass it is golden. It tastes of lemon curd and baked apple, with a creamy texture and bright acidity.\n\nThat pairing of creaminess and freshness makes it the first pick for butter and cream: the Louisiana Oysters in their BBQ butter sauce, the Pecan Redfish and the Poussin à la Moutarde with its mustard cream. It is also worth offering with the two crab dishes, keeping the Jadot Les Pucelles by Coravin as the step up, once I have tasted it and judged it fresh rather than oaky.\n\nIt is served a little warmer than the crisp whites, so the creamy texture shows."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is it oaky?\n\nAnswer: It is creamy, from a cool climate that keeps it fresh. Whether today’s bottle reads fresh rather than oaky is something I judge by tasting it, and I taste it first if a guest dislikes oak.\n\nAsked: Where in California?\n\nAnswer: The Sta. Rita Hills, in Santa Barbara County, where the ocean cools the vineyards.\n\nAsked: What goes with it?\n\nAnswer: Butter and cream: the BBQ oysters, the pecan Gulf fish and the poussin with mustard cream."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The list of 28 November 2026 prints it as Sta. Rita Hills. I taste it first to judge whether it reads fresh or oaky: the answer decides whether I offer it on the crab dishes. If it comes out too cold, rest it a few minutes out of the ice. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 13: the list of 28 November 2026 prints Sta. Rita Hills, so the appellation is settled and the note and the question that asked to confirm it are retired",
+      "source": "research/winelist-2026-11-28.json and pages/binwise-wine-list-2026-11-28.txt (CHARDONNAY - Gainey Estate Vineyards Sta. Rita Hills CA)"
+    },
+    {
+      "target": "wine:La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say lah mee-RAH-yah, leh MAHS-keh, Barbera d'Asti. Serve it at 58 to 62°F in a standard red glass, a touch cool so its acidity stays fresh, with no decanting by the glass. Pour the guests first and the host last. Say: “Our Barbera from Piemonte: dark cherry, bright and juicy, with soft tannin.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Barbera to a guest who wants red at lunch but nothing heavy, to anyone who asks for an Italian wine, and with the shrimp and grits, Maggie's mushrooms or a tomato dish. At $16 it sits with the Moulin d'Issan among our gentler priced reds. Say: “Our newest red is a Barbera from Piemonte: juicy dark cherry, bright and soft, lovely with tomato and spice.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "La Miraja Le Masche Barbera d'Asti 2023 is the newest red on our by-the-glass list, $16 at breakfast and lunch and at dinner, and our one Italian glass.\n\nBarbera, bar-BEAR-ah, is the grape, and Asti the hill country of Piemonte in northwest Italy where it grows; La Miraja is the producer and Le Masche the name of the wine. Le Masche, leh MAHS-keh, means the witches in Piemontese dialect, here the local spirits said to guard the vineyard; the producer's sheet, written for the Superiore, describes steel, then at least twelve months in neutral oak, so I check this bottle before I quote it.\n\nIn the glass it is deep ruby. Barbera is known for bright acidity and soft tannin, so it drinks juicy and medium-bodied: dark cherry and plum, fresh rather than heavy.\n\nThat acidity makes it a food red. It meets tomato, Creole sauce and cured pork, so it suits the shrimp and grits with their tasso and the Creole tomato tostada, and its soft tannin never fights a spicy plate. It is the first pick with the Agnolotti del Plin. On the list it sits between the light Damien Martin and the riper Durban."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What is Barbera like?\n\nAnswer: A medium-bodied Italian red with bright acidity and soft tannin: dark cherry and plum, juicy rather than heavy.\n\nAsked: Is it oaky?\n\nAnswer: Not noticeably: the producer describes steel, then neutral oak, which softens the wine without an oaky flavor; I check this bottle before I quote it.\n\nAsked: Can we have a bottle?\n\nAnswer: It is printed by the glass and is not on the bottle list I have, so I check the cellar before I promise one."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The Binwise list of 28 November 2026 prints it by the glass, the 2023 at $16; confirm at lineup that it is poured. Say Barbera d'Asti as bar-BEAR-ah DAHS-tee, La Miraja as lah mee-RAH-yah and Le Masche as leh MAHS-keh. Do not mix it up with the Massolino Barbera d'Alba on the bottle list. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say López de Heredia, Viña Cubillo, Rioja Crianza, 2016. Serve it at 60 to 63°F in a Bordeaux glass, with no decanting. Pour a taste for the host, then the guests, the host last, and leave the bottle on the table. Say: “Viña Cubillo: Rioja from Haro, mellow and savory.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Bring it up at the Roost when a table orders the burger and wants a red bottle to share, or when a guest asks for something Spanish or old-school. It suits a guest who likes savory, not fruity, reds. For a step up in Rioja, the La Rioja Alta 904 Gran Reserva is the grand version. Say: “Viña Cubillo is Rioja from a family bodega in Haro, mellow and savory, and lovely with the burger.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "López de Heredia’s Viña Cubillo Crianza 2016 is the value bottle for the Lamb Shank en Croûte and the Spanish anchor under $100: bin 1379, $70.\n\nR. López de Heredia is one of the oldest bodegas in Haro, the wine town of Rioja Alta, and still family run. They work the old way: grapes picked by hand, fermented in old wooden vats, then aged about three years in old American oak barrels from their own cooperage, and longer in bottle before release. Viña Cubillo is their youngest red, mostly Tempranillo with Garnacha, Graciano and Mazuelo.\n\nIn the glass it is a light garnet. It tastes of dried cherry, strawberry, leather and gentle spice, light in tannin, with lively acidity.\n\nIt is on the list because it gives real age and character for very little: a Crianza that drinks like a much older wine. With the burger, its soft tannin and savory fruit meet short rib, bacon and cheese."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What does Crianza mean?\n\nAnswer: A Rioja aged in oak and bottle before release. López de Heredia ages theirs far longer than the rule asks, about three years in barrel.\n\nAsked: Is it heavy?\n\nAnswer: No, it is light to medium bodied, with soft tannin and fresh acidity.\n\nAsked: Is it oaky?\n\nAnswer: Not in the sweet, vanilla way; the barrels are old, so the oak shows as mellow, savory spice."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The list spells it Lopez de Heredia; say LOH-peth deh eh-REH-dee-ah. Cubillo is the house’s youngest red; Tondonia is their older wine, a different label. Whether it is poured at the Roost as well as in the dining room is a lineup question. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say it as pee-AIR SHPAR. Serve it at 43 to 46°F in a flute or tulip, from an ice bucket half ice and half water. Hold the cork and cage together and ease the cork out quietly. Tilt the glass and pour in two stages so the creamy mousse does not overflow, guests first and the host last. Say: “The Pierre Sparr, a sparkling rosé from Alsace: all Pinot Noir, dry and berry-bright.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Pierre Sparr to a guest who wants something pink and festive, at brunch celebrations, and with the steak tartare cannoli, the fried hen and the Sardou or the Owen. It is the friendlier-priced bubbles beside the house Champagne. Say: “If you'd like something pink and festive, the Pierre Sparr is a sparkling rosé from Alsace, made like Champagne, dry with bright berry fruit.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "The Pierre Sparr Brut Rosé Crémant d'Alsace is our sparkling rosé by the glass, $18 at breakfast and lunch and at dinner.\n\nPierre Sparr, pee-AIR SHPAR, is an Alsace house. Crémant means the wine is made the same way as Champagne, with the second fermentation in the bottle, and in Alsace a rosé crémant must be all Pinot Noir.\n\nIn the glass it is pink and lively, with a creamy mousse. It tastes dry, with strawberry and red currant.\n\nIt is Champagne's method at a friendlier price, and the red fruit is what makes it useful at the table: it is the second choice with the Montreal Spiced Steak Tartare, where red fruit suits the raw beef and the bubbles lift the egg yolk and the crisp rye, and with the Eggs Sardou and the Poussin à la Moutarde, and a natural for a brunch celebration.\n\nFor a guest who wants bubbles but something pink with the Hussarde, it is all Pinot Noir and dry, with red fruit for the marchand de vin."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What is a crémant?\n\nAnswer: A sparkling wine made the same way as Champagne, with the second fermentation in the bottle, from outside Champagne. This one is from Alsace.\n\nAsked: Is it sweet?\n\nAnswer: No, it is a Brut: dry, with strawberry and red currant fruit.\n\nAsked: What grape is it?\n\nAnswer: All Pinot Noir: in Alsace a rosé crémant must be."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Say Pierre Sparr as pee-AIR SHPAR. It is a sparkling rosé, not Champagne: never call it Champagne. The creamy mousse foams quickly, so pour in two stages. It is not a match for the sweet starters: the curds and the coulis make it taste tart. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the why, the lines and the kept answers name the first pick the dishes give the wine (Pierre Sparr rosé: no first pick, and the Cannoli and the Eggs Owen are off the menu)",
+      "source": "the pack's own pairings (dish pairing wineId and bottle tiers)"
+    },
+    {
+      "target": "wine:Krug ‘Grand Cuvée’ Brut NV (375 ml)",
+      "field": "lines.sale",
+      "op": "replace",
+      "value": {
+        "from": "Grand Cuvée blends more than",
+        "to": "Grande Cuvée blends more than"
+      },
+      "reason": "Corrections 0c, row 10: Grande Cuvée throughout, as the label and the Binwise list print it (the menu print stays said as the menu print)",
+      "source": "the house (label and Binwise list of 28 November 2026)"
+    },
+    {
+      "target": "wine:Krug ‘Grand Cuvée’ Brut NV (375 ml)",
+      "field": "wine",
+      "op": "set",
+      "value": "Grande Cuvée Brut",
+      "reason": "Corrections 0c, row 10: Grande Cuvée throughout, as the label and the Binwise list print it (the menu print stays said as the menu print)",
+      "source": "the house (label and Binwise list of 28 November 2026)"
+    },
+    {
+      "target": "wine:Krug ‘Grand Cuvée’ Brut NV (375 ml)",
+      "field": "name",
+      "op": "set",
+      "value": "Krug ‘Grande Cuvée’ Brut NV (375 ml)",
+      "reason": "Corrections 0c, row 10: Grande Cuvée throughout, as the label and the Binwise list print it (the menu print stays said as the menu print)",
+      "source": "the house (label and Binwise list of 28 November 2026)"
     }
   ]
 }
