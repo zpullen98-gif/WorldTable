@@ -1,0 +1,545 @@
+{
+	"entries": [
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.wine",
+			"value": "M. Chapoutier Banyuls 2012",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.second",
+			"value": "Domaine La Tour Vieille Banyuls Reserva NV",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.secondWhy",
+			"value": "The Banyuls of the dinner tasting, deeper in fig, caramel and coffee; confirm at lineup that it is poured à la carte before offering it.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.why",
+			"value": "The Chapoutier is a sweet red with black cherry, fig and cocoa, sweet enough for milk chocolate and caramel without tasting bitter.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.sayIt",
+			"value": "With the Snickers, we pour the Chapoutier Banyuls, a sweet red from the south of France made like Port. With chocolate and caramel, it’s the classic.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.whyThisWine",
+			"value": "Chocolate makes most wines taste bitter, but this Banyuls is a sweet red with its own cocoa and black cherry. With caramel and peanuts, it suits a grown-up candy bar.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.palate",
+			"value": "Chocolate coats the palate and turns dry wine bitter. The Chapoutier’s sweetness matches the Bavarian cream and caramel, so the wine keeps its fruit and the chocolate tastes rounder. Its cocoa and fig echo the chocolate, black cherry adds lift, and its fine tannins cut through the peanuts. Salty peanuts make the wine taste sweeter still.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "pairing.serve",
+			"value": "The dessert menu’s pour: $18 the glass, about 3 oz, slightly cool, poured as the plate lands. The Binwise list of 28 November does not carry it: confirm the bottle and the year at lineup.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:The Snickers",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "I would pour the Banyuls with it,",
+				"to": "I would pour the Chapoutier Banyuls with it,"
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.wine",
+			"value": "Domaine de Durban Muscat de Beaumes-de-Venise 2021",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.second",
+			"value": "Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.secondWhy",
+			"value": "The Dr. Hermann Auslese half-bottle, honeyed, with the electric acidity to meet the yuzu; confirm at lineup that it is still offered.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.why",
+			"value": "A sweet Muscat is sweeter than the tart, and its orange blossom and apricot lift the lemon and the yuzu instead of smothering them.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.sayIt",
+			"value": "Citrus desserts are hard on wine, but a sweet Muscat from the southern Rhône loves them: orange blossom and apricot, light enough to lift the lemon.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.whyThisWine",
+			"value": "Citrus desserts are tough on wine. This sweet Muscat is light and fragrant, with orange blossom, honeysuckle and apricot that lift the lemon, and it keeps the tart bright.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.palate",
+			"value": "Lemon is the hardest dessert partner: its acidity makes most sweet wines taste flabby. The Durban Muscat is sweeter than the tart, so the citrus tastes brighter rather than sour, and its fragrance, orange blossom, honeysuckle and apricot, lifts the yuzu. Toasted meringue picks up the honeyed notes, and the pastry crumb softens the edges. It is light and perfumed, so it never weighs the tart down.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "pairing.serve",
+			"value": "The dessert menu’s pour: $13 the glass, about 3 oz, chilled, poured as the dessert lands. The Binwise list of 28 November does not carry it: confirm the bottle and the year at lineup.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "I would pour the Dr. Hermann Auslese with it.",
+				"to": "I would pour the Durban Muscat with it, a sweet, fragrant wine from the southern Rhône."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Confirmed: only sweet plus piercing acid survives the yuzu and lemon; the Banyuls avoid line is right.",
+				"to": "Confirmed: only a wine sweeter than the plate survives the yuzu and lemon, and the Banyuls avoid line is right. The house follows the dessert menu: the Durban Muscat is the first pick, its fragrance lifting the lemon, and the Auslese, with piercing acidity, is the second."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "the Dr. Hermann Auslese has the acidity to match the lemon, which is why it is the match, as a half-bottle, and why Banyuls is not.",
+				"to": "the Durban Muscat is sweeter than the tart and fragrant enough to lift the lemon, which is why it is the match the dessert menu prints, and why Banyuls is not. The Dr. Hermann Auslese half-bottle, with the acidity to match the lemon, is the second choice."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "Pour the Auslese half-bottle at $80 once you know it is still offered,",
+				"to": "Pour the Durban Muscat at $13 the glass once the bottle is confirmed at lineup, or the Auslese half-bottle at $80 for a table that wants more once you know it is still offered,"
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Lemon Tart",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "The Auslese comes only as the $80 half-bottle, 2 to 3 oz pours, unless a manager says it can be poured by the glass.",
+				"to": "Pour the Muscat about 3 oz as the tart lands. The Auslese, the second choice, comes only as the $80 half-bottle, 2 to 3 oz pours, unless a manager says it can be poured by the glass."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.wine",
+			"value": "Royal Tokaji ‘Late Harvest’ Tokaji 2019",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.second",
+			"value": "Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.secondWhy",
+			"value": "The Dr. Hermann Auslese half-bottle, which carries pineapple and honey of its own; confirm at lineup that it is still offered.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.why",
+			"value": "The Tokaji’s honey and apricot sit with the caramelized pineapple, and its bright acidity keeps pace with the caramel and pastry.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.sayIt",
+			"value": "With the pineapple, a sweet Tokaji from Hungary is lovely: honey and apricot, and bright enough to keep up with the tang.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.whyThisWine",
+			"value": "Tokaji is a sweet Hungarian wine, honey and apricot with the bright acidity of the Furmint grape. It is sweeter than the tart, so it meets the pineapple’s tang and keeps the caramel and pastry from feeling heavy.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.palate",
+			"value": "Pineapple’s tang needs sweetness with acidity: the Tokaji is sweeter than the tart, so nothing turns sour, and Furmint keeps it bright against the buttery pastry and condensed-milk anglaise. Honey, apricot and orange blossom echo the caramelized fruit, the char picks up its honeyed depth, and the vanilla mousse softens the finish.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "pairing.serve",
+			"value": "The dessert menu’s pour: $16 the glass, about 3 oz, chilled, poured as the dessert is fired. The Binwise list of 28 November does not carry it: confirm the bottle and the year at lineup.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "I would pour the Dr. Hermann Auslese with it, which carries pineapple and honey notes of its own.",
+				"to": "I would pour the Royal Tokaji with it, a sweet Hungarian wine with honey, apricot and bright acidity."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "The Dr. Hermann Auslese is the pour: it carries pineapple and honey notes of its own, so the wine mirrors the tart, and it stays bright enough to cut the pastry and the custard.",
+				"to": "The Royal Tokaji is the pour the dessert menu prints: honey and apricot with the bright acidity of Furmint, sweeter than the tart, so it cuts the pastry and the custard. The Dr. Hermann Auslese, which carries pineapple and honey notes of its own, is the second choice."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "Pour the Auslese half-bottle at $80, whose pineapple notes mirror the tart, when it is confirmed on the list,",
+				"to": "Pour the Royal Tokaji at $16 the glass once the bottle is confirmed at lineup, or the Auslese half-bottle at $80, whose pineapple notes mirror the tart, when it is confirmed on the list,"
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:Pineapple Tarte Tatin",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "Pour the Auslese 2 to 3 oz as the dessert fires.",
+				"to": "Pour the Tokaji about 3 oz as the dessert fires."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.wine",
+			"value": "Château Roumieu Sauternes 2024",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.second",
+			"value": "Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.secondWhy",
+			"value": "The Dr. Hermann Auslese half-bottle, honey and apricot with electric acidity; confirm at lineup that it is still offered.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.why",
+			"value": "Sauternes’ honey, apricot and candied orange meet the caramel and pralines, and its bright acidity lifts the custard.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.sayIt",
+			"value": "With the bread pudding, a Sauternes from Barsac, honeyed and sweet, with the freshness to keep the caramel bright.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.whyThisWine",
+			"value": "Bread pudding is rich and sweet, so I like a Sauternes, the great sweet wine of Bordeaux. It tastes of honey, apricot and candied orange, and it keeps this very rich dessert bright.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.palate",
+			"value": "The pudding is dense and sweet; the Roumieu is sweeter, so it holds its fruit, and its bright acidity cuts the custard so each bite feels lighter. Honey and apricot bridge to the caramel and pralines, and the buttermilk ice cream’s tang joins the wine’s freshness. It is a young Sauternes, so it tastes vivid rather than heavy beside the whiskey caramel.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "pairing.serve",
+			"value": "The dessert menu’s pour: $18 the glass, about 3 oz, chilled, poured as the dessert order fires. The Binwise list of 28 November does not carry it: confirm the bottle and the year at lineup.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "so the Banyuls would lead and the Auslese would be second. The Auslese stays first here until the Banyuls is confirmed a la carte.",
+				"to": "so the Banyuls would lead. The house follows the dessert menu: the Roumieu Sauternes is the first pick and the Auslese the second."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "The Dr. Hermann Auslese, honeyed with lively acidity, is the pour; the Banyuls may lead once a manager confirms it is poured outside the tasting.",
+				"to": "The Roumieu Sauternes is the pour the dessert menu prints: honey and apricot, fresh enough for the caramel. The Dr. Hermann Auslese, honeyed with lively acidity, is the second choice."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "Pour the Auslese half-bottle at $80 if it is confirmed at lineup,",
+				"to": "Pour the Roumieu Sauternes at $18 the glass, or the Auslese half-bottle at $80 if it is confirmed at lineup,"
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:New Orleans Bread Pudding",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Pour the Auslese 2 to 3 oz, as the dessert order fires.",
+				"to": "Pour the Sauternes about 3 oz, as the dessert order fires."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.wine",
+			"value": "Royal Tokaji ‘Late Harvest’ Tokaji 2019",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.second",
+			"value": "Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.secondWhy",
+			"value": "The Dr. Hermann Auslese half-bottle, honey and tropical fruit with electric acidity; confirm at lineup that it is still offered.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.why",
+			"value": "A sweet Tokaji brings honey and apricot for the bananas, and the bright acidity of Furmint cuts the butter-caramel.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.sayIt",
+			"value": "If you’d like a glass, a sweet Tokaji from Hungary is gorgeous with it, honeyed and apricot, but bright. Or it’s a natural match with our coffee and chicory.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.whyThisWine",
+			"value": "Bananas Foster is very sweet, so a sweet wine is essential. Royal Tokaji tastes of honey and apricot, and the bright acidity of Furmint keeps the rich caramel from feeling heavy.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.palate",
+			"value": "The caramel is intensely sweet, so the wine must match it: the Tokaji is sweeter than the plate and keeps its fruit. Furmint’s acidity cuts through the butter and melting ice cream so the dessert feels lighter. Honey and apricot bridge to the banana, and cold wine beside the warm pan sauce doubles the hot-cold contrast.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "pairing.serve",
+			"value": "The dessert menu’s pour: $16 the glass, about 3 oz, chilled, poured after the flame is out and never beside it, so no glass is set down near the cart. The Binwise list of 28 November does not carry it: confirm the bottle and the year at lineup. The breakfast tasting includes coffee and chicory here.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "so Banyuls Reserva would lead and the Auslese would be the bright second for contrast. The Auslese stays first in this pack because the Banyuls is a tasting pour and is not confirmed a la carte; nothing changes until that answer exists.",
+				"to": "so Banyuls Reserva would lead. The house follows the dessert menu: the Royal Tokaji is the first pick and the Auslese the second."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "dish:World Famous Bananas Foster",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "With it, the Dr. Hermann Auslese half-bottle at $80 when I confirm",
+				"to": "With it, the Royal Tokaji at $16 the glass once the bottle is confirmed at lineup, or the Dr. Hermann Auslese half-bottle at $80 when I confirm"
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "pairs",
+			"value": "Baked apple, the sweet breakfast starters (trifle, French toast), and a second choice for the Bananas Foster, bread pudding, lemon tart and pineapple tarte Tatin.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "goesWith",
+			"value": "Baked apple, the sweet breakfast starters (trifle, French toast), and a second choice for the Bananas Foster, bread pudding, lemon tart and pineapple tarte Tatin.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "lines.s10",
+			"value": "With your baked apple, the Prälat: a sweet Mosel Riesling, with apricot, honey and pineapple.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "lines.s20",
+			"value": "For your baked apple, I would pour the Prälat, a Riesling Auslese from a steep Mosel vineyard. It is sweet, with apricot, honey and pineapple. Its electric acidity keeps the cinnamon and the glaze from feeling heavy.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "lines.s45",
+			"value": "You have the baked apple, with its oat and pecan crumble and brown sugar glaze. A sweet wine must be sweeter than the plate, or it tastes sour, so I would pour the Prälat. It is a Riesling Auslese, a selected harvest from the steep Erdener Prälat vineyard, a tier above Spätlese. A red slate crag there throws heat back onto the vines. Dr. Hermann is a family estate at Erden. The wine is sweet, with apricot, honey and pineapple, and its electric acidity keeps it lively, so it carries you from the apple to dessert.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "lines.sale",
+			"value": "The Erdener Prälat is a sweet Mosel Riesling Auslese, apricot, honey and pineapple lifted by electric acidity. It goes with the baked apple and the sweet breakfast starters, and it is the second choice beside the dessert plates.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "so it is the first pick on seven plates: Bananas Foster, the bread pudding, the Lemon Tart, the Pineapple Tarte Tatin, and the sweet breakfast starters, the trifle, the Framboise French Toast and the baked apple.",
+				"to": "so it is the first pick on three sweet breakfast plates, the baked apple, the Framboise French Toast and the Satsuma Pancakes, and the second choice beside Bananas Foster, the bread pudding, the Lemon Tart and the Pineapple Tarte Tatin, where the dessert menu prints another pour."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "carries through to the Foster.",
+				"to": "carries through to dessert."
+			},
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Domaine La Tour Vieille Banyuls Reserva NV",
+			"field": "pairs",
+			"value": "Cherries Jubilee, the coffee cake and the chocolate crémeux, and a second choice for the Snickers.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Domaine La Tour Vieille Banyuls Reserva NV",
+			"field": "goesWith",
+			"value": "Cherries Jubilee, the coffee cake and the chocolate crémeux, and a second choice for the Snickers.",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
+			"field": "parts.sides",
+			"value": "the sweet starters, and the second choice beside the dessert plates",
+			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		}
+	]
+}
