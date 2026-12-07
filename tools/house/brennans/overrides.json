@@ -124224,6 +124224,251 @@
       ],
       "reason": "December 2026 tableside standard (lines 8, recheck of 8820cd1): the age in words leaves the Say line, which the vines exemption of the lint had hidden; every fact kept",
       "source": "RECHECK.md F1 (w-9vcq7far)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "style",
+      "op": "set",
+      "value": "Dry Alsace Riesling from a 1.67 hectare parcel in Grand Cru Rosacker",
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "origin",
+      "op": "replace",
+      "value": {
+        "from": "is a tiny walled Riesling vineyard in Hunawihr",
+        "to": "is a 1.67 hectare Riesling parcel inside Grand Cru Rosacker at Hunawihr"
+      },
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "profile",
+      "op": "replace",
+      "value": {
+        "from": "dry Riesling from a tiny walled vineyard in Hunawihr",
+        "to": "dry Riesling from a 1.67 hectare parcel inside Grand Cru Rosacker at Hunawihr"
+      },
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "parts.main",
+      "op": "replace",
+      "value": {
+        "from": "Riesling from the walled Clos Sainte Hune in Hunawihr",
+        "to": "Riesling from the Clos Sainte Hune parcel in Grand Cru Rosacker, Hunawihr"
+      },
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "lines.s20",
+      "op": "replace",
+      "value": {
+        "from": "a tiny walled vineyard in Hunawihr, Alsace",
+        "to": "a 1.67 hectare parcel in Rosacker, Hunawihr"
+      },
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "lines.s45",
+      "op": "replace",
+      "value": {
+        "from": "from a tiny walled vineyard in Hunawihr, Alsace, and this is",
+        "to": "from a 1.67 hectare parcel inside Grand Cru Rosacker in Hunawihr, Alsace, and this is"
+      },
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "lines.sale",
+      "op": "replace",
+      "value": {
+        "from": "own small walled plot of Riesling at Hunawihr",
+        "to": "own 1.67 hectare plot of Riesling in Rosacker at Hunawihr"
+      },
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:Domaine du Pélican Vin Jaune Arbois 2016",
+      "field": "profile",
+      "op": "replace",
+      "value": {
+        "from": "Savagnin aged at least six years in barrel under a veil of yeast, never topped up, like sherry.",
+        "to": "Savagnin aged in oak until December of the sixth year after the harvest, at least 60 months of it under a veil of yeast and never topped up, like sherry."
+      },
+      "reason": "Corrections 0c, row 7: the cahier des charges sets the vin jaune ageing in oak without topping up until 15 December of the sixth year after the harvest, at least 60 months of it under the veil, sale from 1 January of the seventh year, and the 62 cl clavelin; it does not say six years in barrel",
+      "source": "Cahier des charges de l AOC Arbois, homologated by decree 2011-1188 of 23 September 2011, section on the mention vin jaune (elevage minimum en fut de chene, sans ouillage, jusqu au 15 decembre de la 6eme annee, dont 60 mois au moins sous voile; mise en marche a partir du 1er janvier de la 7eme annee; bouteille clavelin de 62 centilitres)"
+    },
+    {
+      "target": "wine:Domaine du Pélican Vin Jaune Arbois 2016",
+      "field": "parts.technique",
+      "op": "replace",
+      "value": {
+        "from": "aged six years under a veil of yeast, never topped up",
+        "to": "oak aged, 60 months or more under a veil of yeast"
+      },
+      "reason": "Corrections 0c, row 7: the cahier des charges sets the vin jaune ageing in oak without topping up until 15 December of the sixth year after the harvest, at least 60 months of it under the veil, sale from 1 January of the seventh year, and the 62 cl clavelin; it does not say six years in barrel",
+      "source": "Cahier des charges de l AOC Arbois, homologated by decree 2011-1188 of 23 September 2011, section on the mention vin jaune (elevage minimum en fut de chene, sans ouillage, jusqu au 15 decembre de la 6eme annee, dont 60 mois au moins sous voile; mise en marche a partir du 1er janvier de la 7eme annee; bouteille clavelin de 62 centilitres)"
+    },
+    {
+      "target": "wine:Domaine du Pélican Vin Jaune Arbois 2016",
+      "field": "lines.s45",
+      "op": "replace",
+      "value": {
+        "from": "It spends at least six years in barrel under a veil of yeast, never topped up, like sherry.",
+        "to": "It ages in oak, never topped up, with at least 60 months under a veil of yeast, like sherry."
+      },
+      "reason": "Corrections 0c, row 7: the cahier des charges sets the vin jaune ageing in oak without topping up until 15 December of the sixth year after the harvest, at least 60 months of it under the veil, sale from 1 January of the seventh year, and the 62 cl clavelin; it does not say six years in barrel",
+      "source": "Cahier des charges de l AOC Arbois, homologated by decree 2011-1188 of 23 September 2011, section on the mention vin jaune (elevage minimum en fut de chene, sans ouillage, jusqu au 15 decembre de la 6eme annee, dont 60 mois au moins sous voile; mise en marche a partir du 1er janvier de la 7eme annee; bouteille clavelin de 62 centilitres)"
+    },
+    {
+      "target": "wine:Domaine du Pélican Vin Jaune Arbois 2016",
+      "field": "lines.sale",
+      "op": "replace",
+      "value": {
+        "from": "Savagnin aged over six years under a veil of yeast",
+        "to": "Savagnin aged at least 60 months under a veil of yeast"
+      },
+      "reason": "Corrections 0c, row 7: the cahier des charges sets the vin jaune ageing in oak without topping up until 15 December of the sixth year after the harvest, at least 60 months of it under the veil, sale from 1 January of the seventh year, and the 62 cl clavelin; it does not say six years in barrel",
+      "source": "Cahier des charges de l AOC Arbois, homologated by decree 2011-1188 of 23 September 2011, section on the mention vin jaune (elevage minimum en fut de chene, sans ouillage, jusqu au 15 decembre de la 6eme annee, dont 60 mois au moins sous voile; mise en marche a partir du 1er janvier de la 7eme annee; bouteille clavelin de 62 centilitres)"
+    },
+    {
+      "target": "house",
+      "op": "answer",
+      "value": {
+        "id": "a-1l2e0f0f",
+        "was": "the ask whether Clos Sainte Hune is a walled vineyard",
+        "tombstone": "2026-12-06T05:19:00.001Z"
+      },
+      "reason": "Corrections 0c, row 4: the card now says a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it, so the walled question no longer arises; the ask leaves under a tombstone one millisecond after the shipped edition of 05:19 on 6 December",
+      "source": "trimbach.fr/en/clos-sainte-hune"
+    },
+    {
+      "target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle, show the 2007 and say Trimbach Clos Sainte Hune, kloh sant OON. Serve it at 50 to 54°F in a white-wine glass or a white Burgundy bowl, letting it open. Pour the guests first, the host last. Say: “Clos Sainte Hune 2007: lime, smoke and stone, bone dry.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Clos Sainte Hune to a guest who names it, a Riesling collector, or a table that wants the greatest dry white we have outside Burgundy. For a younger taste of the house, the Trimbach Riesling Réserve is the anchor. Say: “Clos Sainte Hune is one of the great white wines of France: bone dry Riesling from a small Rosacker parcel, intense and endless.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "F.E. Trimbach Clos Sainte Hune 2007 is the legendary dry Riesling of Alsace, $390, filed under Alsace white, Riesling.\n\nClos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, at Hunawihr, owned by the Trimbach family of Ribeauvillé for generations. Its Riesling is counted among the great white wines of France, made in small amounts, bone dry, and built to age for decades. Our list also carries Trimbach’s Riesling Réserve and its Réserve Personnelle Pinot Gris.\n\nIn the glass it is gold. The 2007 has years in bottle and tastes of lime, white flowers, petrol, smoke and stone, bone dry, intense and precise, with a very long finish.\n\nIt is on the list because collectors ask for it by name. It shines with the purest seafood: the Grand Isle oysters, the crab claws and the redfish."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Why is it so famous?\n\nAnswer: It is a 1.67 hectare parcel inside Grand Cru Rosacker that the Trimbach family has owned for generations, and its dry Riesling is among the great white wines of France.\n\nAsked: Is it sweet?\n\nAnswer: No, it is bone dry, like all Trimbach Riesling.\n\nAsked: What is the petrol note?\n\nAnswer: A note aged Riesling develops naturally in bottle; it is a sign of age, not a fault."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is bin 22754, 2007, $390, printed as F.E. Trimbach \"Clos Ste Hune\". Confirm it is in the cellar before you describe it. Do not confuse it with the Trimbach Pinot Gris Réserve Personnelle 2007 beside it. Serve it cool, not cold. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 4: Clos Sainte Hune is a 1.67 hectare parcel inside Grand Cru Rosacker, true whether or not a wall surrounds it; the walled claim is unsettled",
+      "source": "trimbach.fr/en/clos-sainte-hune (the parcel covers 1.67 hectare at mid slope of the Grand Cru Rosacker)"
+    },
+    {
+      "target": "wine:Domaine du Pélican Vin Jaune Arbois 2016",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Domaine du Pélican, Vin Jaune, van ZHOHN, from Arbois. Serve it cool, 55 to 60°F, in a white Burgundy bowl, decanted ahead if I judge it needs it on the night. Pour small, as the soup is sauced with sherry. Host last. Say: “Vin Jaune from the Jura: walnut, spice and a savory tang.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Vin Jaune to a guest celebrating who orders the turtle soup and loves unusual wines, to a sherry lover, or with the cheese board. It is the sommelier’s most thrilling pairing on the menu; bring them over if you can. Say: “Vin Jaune from the Jura ages under yeast like sherry: walnut and spice, and it mirrors the sherry in the turtle soup.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Domaine du Pélican Vin Jaune 2016 is the great rarity of the Jura, $655, filed under France, Other White, Savoie and Jura, and the celebration bottle for the turtle soup.\n\nDomaine du Pélican is an estate in Arbois, in the Jura mountains of eastern France, founded by the d’Angerville family of Volnay in Burgundy. Vin Jaune, yellow wine, is made from the Savagnin grape and aged in oak without topping up until 15 December of the sixth year after the harvest, with at least 60 months of it under a veil of yeast that forms on the surface, much as fino sherry ages under flor. It goes on sale from 1 January of the seventh year after the harvest, and it traditionally comes in a 62 cl bottle called a clavelin.\n\nIn the glass it is a deep yellow gold. It tastes of walnut, curry spice, dried apple and almond, with a salty, savory tang, dry, powerful and endless.\n\nIt is on the list for the turtle soup. The soup is finished with aged sherry, and this wine mirrors that nutty, savory character exactly."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is it sherry?\n\nAnswer: No, it is a dry white from the Jura in France, but it ages under a veil of yeast like fino sherry, so it tastes nutty and savory.\n\nAsked: Why yellow wine?\n\nAnswer: Long years in oak, at least 60 months of them under that veil of yeast, turn it a deep yellow and give it walnut and spice.\n\nAsked: Will it keep if we do not finish it?\n\nAnswer: Yes, Vin Jaune keeps for days after opening; I can advise."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is bin 32816, 2016, $655. Vin Jaune is traditionally bottled in a 62 cl clavelin, smaller than a standard bottle, but the list records 750ml, so I confirm the size with the wine director at lineup before I describe it. Serve it cool, not cold. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 7: the cahier des charges sets the vin jaune ageing in oak without topping up until 15 December of the sixth year after the harvest, at least 60 months of it under the veil, sale from 1 January of the seventh year, and the 62 cl clavelin; it does not say six years in barrel",
+      "source": "Cahier des charges de l AOC Arbois, homologated by decree 2011-1188 of 23 September 2011, section on the mention vin jaune (elevage minimum en fut de chene, sans ouillage, jusqu au 15 decembre de la 6eme annee, dont 60 mois au moins sous voile; mise en marche a partir du 1er janvier de la 7eme annee; bouteille clavelin de 62 centilitres)"
+    },
+    {
+      "target": "wine:Antinori ‘Tignanello’ Toscana 2010",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say Antinori, Tignanello, 2010. Serve it at 60 to 64°F in a large Bordeaux glass, decanted thirty minutes ahead and leaving any sediment behind. A taste for the host first, then the guests, the host last. Say: “Tignanello 2010: a founding Super Tuscan, dried cherry and cedar.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is ready. For the coastal Cabernet style, Sassicaia is the other legend. Say: “Tignanello 2010 is a founding Super Tuscan: dried cherry, cedar and tobacco.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Antinori’s Tignanello 2010 is a famous name in our celebration tier: bin 17913, $720.\n\nThe Antinori family has made wine in Florence for centuries. Tignanello comes from the vineyard of that name on their estate in the Chianti Classico hills, and it was one of the wines that began the Super Tuscans: Sangiovese blended with Cabernet Sauvignon and Cabernet Franc and aged in small oak barrels. Antinori says it was among the first Chianti Classico reds made without white grapes, which the Chianti blend of the day called for, and it took in Cabernet, a non-traditional grape there. It left the Chianti name in 1971, and it carries the regional Toscana label for that reason.\n\nAt sixteen years the color is garnet turning brick. It tastes of dried cherry, plum, cedar, tobacco and leather, with polished tannin and the lively acidity of Sangiovese.\n\nIt is on the list for the guest who knows the name and wants a great Tuscan with age already on it, and for a slow celebration with roast lamb, aged cheese or the Chateaubriand."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What makes it a Super Tuscan?\n\nAnswer: Sangiovese blended with Cabernet and made without the white grapes the old Chianti blend called for; Tignanello was one of the first, and the first Sangiovese aged in small barrels.\n\nAsked: Is it still good at sixteen?\n\nAnswer: It is in a lovely place now; I check the bottle and decant it off any sediment.\n\nAsked: Is it Chianti?\n\nAnswer: It comes from the Chianti Classico hills, but carries the Toscana label."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The list prints it as Marchesi Antinori \"Tignanello\" Toscana Rosso 2010. Antinori’s Solaia magnum at $2230 sits on the same page; do not confuse the two. An older bottle can carry sediment, so I check it. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 8: Antinori says the 1970 wine already aged in small oak barrels, was among the first Chianti Classico reds made without white grapes, left the Chianti name in 1971 and dropped the white grapes for good in 1975; the Chianti blend of the day called for white grapes and Cabernet was a non-traditional variety; the old rules did not forbid small barrels",
+      "source": "antinori.it/en/vino/tignanello-en (Historical Data and The Wine), read 7 December 2026"
+    },
+    {
+      "target": "wine:François Carillon Puligny-Montrachet 2022",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say François Carillon, Puligny-Montrachet, kah-ree-YOHN. Serve it at 50 to 54°F in a white Burgundy bowl, with only a brief rest in the ice bucket. Pour as the claws land, guests first and the host last. Say: “Carillon Puligny: citrus, hazelnut and a little smoke.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Carillon to a couple celebrating at dinner who start with the crab claws, or to a guest who asks for Puligny-Montrachet. It carries on beautifully to the redfish. For a great name in Puligny, the Leflaive 2016 is beside it. Say: “For a celebration, Carillon Puligny-Montrachet: classic Puligny, toasty and fresh, and it mirrors the brown butter on the claws.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "François Carillon Puligny-Montrachet 2022 is a village Puligny, $275, filed under Burgundy white, Puligny-Montrachet, and the celebration bottle for the Louisiana crab claws.\n\nPuligny-Montrachet, in the Côte de Beaune, is a white Burgundy village whose grand crus include Le Montrachet and Chevalier-Montrachet. The Carillon family has farmed vines there for centuries; in 2010 the estate was divided between two brothers, and François Carillon set up his own domaine.\n\nIn the glass it is pale gold. It tastes of citrus, white peach, toasted hazelnut and a little smoke, elegant and precise, with Puligny’s fine, chalky tension and a long finish.\n\nIt is on the list as Puligny from a classic grower family. With the crab claws, its toasty, nutty depth mirrors the brown butter vinaigrette and lifts the fines herbes, while its tension keeps the sweet crab fresh."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What makes Puligny special?\n\nAnswer: It is the village many consider the purest white Burgundy, elegant and chalky, and home to Le Montrachet.\n\nAsked: Who is François Carillon?\n\nAnswer: A grower from a family that has farmed Puligny for centuries; he set up his own domaine in 2010.\n\nAsked: Is it oaky?\n\nAnswer: It is toasty and nutty but elegant; I check how long it spends in barrel before I quote it."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is bin 34233, 2022, $275, printed simply as François Carillon under Puligny-Montrachet. Do not confuse it with Domaine Jacques Carillon, the other brother’s estate, or with the Leflaive Puligny. Serve it cool, not cold. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 9: Le Montrachet and Chevalier-Montrachet are grand crus, not villages; Puligny-Montrachet is the village",
+      "source": "the Codex Burgundy record; standard Burgundy geography"
     }
   ]
 }
