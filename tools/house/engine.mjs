@@ -357,7 +357,8 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
 /* The 02:26 edition of 6 December 2026 is the seventh lines edition recut after its recheck: Baked Apple speaks to the guest, the Little Harry Bailey makes no flat promise of no alcohol, three meat phrasings and the Sazerac, Spoonbill and Origin Story are corrected, the age-in-words and person rules are widened, and 19 wine sale lines lose an age clause or a tier word the ladder gives to another wine. No record joins or leaves. Stamped at the minute of its build. */
 /* The 03:52 edition of 6 December 2026 is the eighth lines edition: the staged chunks lines8-a, lines8-b and lines8-c of lines-8 merged into overrides.json. The served records' kept answers speak as the sommelier himself (stock, bins and house policy go to the wine director at lineup), and the guest lines and the spoken lines lose their ages in words and their long sentences (research/lines8-batch.json); keptProblems and guestLineProblems hold them at 0. No record joins or leaves, so the counts stand. Stamped at the minute of its build, never ahead of the clock and later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
 /* The 05:19 edition of 6 December 2026 is the eighth lines edition recut after its recheck: age in words leaves the staff Say lines and the celebration tier sentences, a guest reply names no wine director and no lineup, the sommelier's call, choice and assessment are his own, and keptProblems reads all three (kept-age, kept-internal and the possessive defers). No record joins or leaves. Stamped at the minute of its build, never ahead of the clock. */
-export const EDITION_BUILT_AT = '2026-12-06T05:19:00.000Z';
+/* The 15:00 edition of 7 December 2026 is corrections 0c: Clos Sainte Hune a 1.67 hectare parcel in Rosacker, vin jaune ageing as its cahier des charges sets it, Tignanello's white grapes and Cabernet, Puligny's grand crus, Krug in Grande Cuvée throughout and the 170th built on 2014, Gainey settled as Sta. Rita Hills, first picks reconciled to the pairings, sweet said where the wine is off dry, the pairing scenario's arithmetic and Rare 2013 joined to Piper-Heidsieck. */
+export const EDITION_BUILT_AT = '2026-12-07T15:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1506,8 +1507,10 @@ export function keptProblems(house, isPast) {
    pick); and first-pick-split, the why or the lines naming a served dish the list does not hold, or the why
    and the forty-five naming different dishes (the why and the lines say the same first pick). A dish is
    named by its whole name, or by its name less the first or the last word when that leaves two words or more,
-   and in a line only after "the", "your", "with", "for" or "have" (a flavour that shares a dish's name is no dish).
-   A report, as the other line lints are. */
+   and in a line only after "the", "your", "with", "for" or "have" (a flavour that shares a dish's name is no dish);
+   the longest name is read first, so a dish whose name holds a shorter one is not read as both. A line may name
+   the dish a why names without the words first pick (the printed dessert menu's pair, said as that). A report,
+   as the other line lints are. */
 export const FIRST_PICK_CODES = ['first-pick-empty', 'first-pick-split'];
 export function firstPickProblems(house, isPast) {
 	const out = [];
@@ -1523,7 +1526,21 @@ export function firstPickProblems(house, isPast) {
 	};
 	const named = served.map((d) => ({ d, keys: keysOf(d.name) }));
 	const CUE = /(?:^| )(?:your|the|have|with|for|first pick for|first pick with) $/;
-	const dishesIn = (text, listed = false) => { const f = fold(text); return new Set(named.filter((n) => n.keys.some((k) => { let at = f.indexOf(k); while (at >= 0) { if (listed || CUE.test(f.slice(0, at + 1))) return true; at = f.indexOf(k, at + 1); } return false; })).map((n) => n.d.id)); };
+	/* The longest name is read first and its words are then blanked, so "New Orleans Shrimp & Grits" is
+	   that dish alone and never also the Gulf Shrimp & Grits its last words would name. */
+	const keyed = named.flatMap((n) => n.keys.map((k) => ({ id: n.d.id, k }))).sort((a, b) => b.k.length - a.k.length);
+	const dishesIn = (text, listed = false) => {
+		let f = fold(text);
+		const ids = new Set();
+		for (const { id, k } of keyed) {
+			let at = f.indexOf(k);
+			while (at >= 0) {
+				if (listed || CUE.test(f.slice(0, at + 1))) { ids.add(id); f = f.slice(0, at + 1) + '#'.repeat(k.length - 2) + f.slice(at + k.length - 1); }
+				at = f.indexOf(k, at + 1);
+			}
+		}
+		return ids;
+	};
 	const FIRST = /\bfirst pick\b/i;
 	for (const w of house.wines || []) {
 		if (past(w)) continue;
@@ -1544,7 +1561,7 @@ export function firstPickProblems(house, isPast) {
 		if (whyDishes.size && lineDishes.size && ![...whyDishes].some((id) => lineDishes.has(id))) out.push(`${at}: first-pick-split: why and lines.s45 name different dishes`);
 		for (const k of ['s10', 's20', 's45']) {
 			const ds = dishesIn(typeof L[k] === 'string' ? L[k] : '');
-			if (ds.size && ![...ds].some((id) => picks.has(id))) out.push(`${at}: first-pick-split: lines.${k} names ${[...ds].map((id) => served.find((d) => d.id === id).name).join(', ')}, which does not have this wine first`);
+			if (ds.size && ![...ds].some((id) => picks.has(id) || (!FIRST.test(why) && whyDishes.has(id)))) out.push(`${at}: first-pick-split: lines.${k} names ${[...ds].map((id) => served.find((d) => d.id === id).name).join(', ')}, which does not have this wine first`);
 		}
 	}
 	return out;

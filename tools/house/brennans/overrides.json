@@ -124812,6 +124812,969 @@
       "value": "Krug ‘Grande Cuvée’ Brut NV (375 ml)",
       "reason": "Corrections 0c, row 10: Grande Cuvée throughout, as the label and the Binwise list print it (the menu print stays said as the menu print)",
       "source": "the house (label and Binwise list of 28 November 2026)"
+    },
+    {
+      "target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the Roasted Chateaubriand; new on the glass list in November 2026, our red Burgundy by Coravin.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the label first and say koor-SELL, poh-MAR, premier cru, 2007. Serve it at 58 to 62°F in a Burgundy bowl. Pour through the Coravin needle, cork left in, slowly, so any sediment stays in the bottle. Guests first and the host last. Say: “A 2007 Pommard premier cru, poured by Coravin: dark cherry, plum and spice, soft with age.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the de Courcel Pommard to a red Burgundy lover, to a table sharing the Roasted Chateaubriand, and to anyone curious about an older wine by the glass. Sell the age: the tannins have softened. It is $55 a glass. Say: “For red Burgundy we pour a 2007 Pommard premier cru by Coravin: dark cherry, plum and spice, soft and earthy with age.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Domaine de Courcel Pommard Premier Cru 2007 is our red Burgundy by Coravin, new on the glass list from November 2026 in place of the Inglenook Rubicon. The Binwise list read 28 November 2026 prints it at $55 a glass.\n\nPommard, poh-MAR, is a village on the Côte de Beaune known for firm, full red Burgundy made from Pinot Noir. Domaine de Courcel, koor-SELL, has been in one family there since the seventeenth century. Its label reads Grand Clos des Épenots, the walled vineyard the domaine owns alone inside the premier cru Les Grands Épenots, which is the name our glass sheet prints.\n\nThis bottle is a 2007, almost twenty years old, so the tannins have softened and the fruit is mellow and earthy: dark cherry, plum and spice. The Coravin, a needle through the cork, is how one glass of a wine this old can be poured.\n\nIt is a pick for the Roasted Chateaubriand, and the step up with the Lamb Shank en Croûte."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is Pommard a grape?\n\nAnswer: It is a village in Burgundy; the grape is Pinot Noir. Pommard is known for firmer, fuller reds than the villages beside it.\n\nAsked: Is a 2007 past its best?\n\nAnswer: Our sheet describes softened tannins and mellow, earthy fruit, which is what age gives a Pommard. I taste the open bottle and say how it is showing.\n\nAsked: Is it Les Grands Épenots or Grand Clos des Épenots?\n\nAnswer: The label reads Grand Clos des Épenots, the domaine's own walled vineyard inside the premier cru Les Grands Épenots."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is poured by Coravin, needle through the cork: never pull the cork. An old red can throw sediment, so I pour gently and check how the bottle is kept. The Binwise list of 28 November 2026 prints it at $55 a glass under bin 23632, the bin of the bottle at $215, so ring the glass, never the bottle. The sheet prints Les Grands Épenots and the label Grand Clos des Épenots, so read the label at lineup. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Mirabelle Brut Rosé North Coast NV",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the French Fries; the friendliest of the five rosé bottles at Bubbles, $50.00 against an original $80.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Mirabelle Brut Rosé North Coast NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Mirabelle Brut Rosé is the friendliest of the five rosé bottles on the Bubbles at Brennan's list: $50.00 during Bubbles, originally $80, in the Roost Bar and the courtyard on weekday afternoons from 2 to 6.\n\nMirabelle, meer-ah-BELL, is Schramsberg's sparkling label from California's North Coast, made by the traditional method, the same way as Champagne; our wine list carries Schramsberg too. It is a sparkling rosé, not Champagne, so we say sparkling rosé. It is Pinot Noir and Chardonnay from cool North Coast vineyards.\n\nThe guest sees a bottle of pink sparkling wine opened at the table or the bar. It tastes dry, with red berry fruit and fresh bubbles.\n\nIt is the bottle for a group at Bubbles who want something pink to share without a big spend. Bubbles and salt are best friends, so it is a pick for the fries and pink sauce, and lovely with the popcorn shrimp."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Mirabelle to a group settling in at Bubbles, friends sharing snacks, or anyone who wants a pink bottle for the table without a big spend. Pair it with the fries and pink sauce or the popcorn shrimp. Mention the happy hour price. Say: “For the table, the Mirabelle is a dry California sparkling rosé, $50 during Bubbles instead of $80.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is it Champagne?\n\nAnswer: No, it is a California sparkling rosé from the North Coast, made the same way as Champagne.\n\nAsked: Who makes it?\n\nAnswer: Mirabelle is Schramsberg's sparkling label.\n\nAsked: Is it that price all night?\n\nAnswer: The $50 is the Bubbles price, weekdays from 2 to 6; I will check with the manager what it is outside those hours."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Never call it Champagne: it is a California sparkling rosé. The $50.00 is the Bubbles happy hour price, weekdays 2 to 6 in the Roost and the courtyard; the original $80 is printed beside it, and whether it is sold outside Bubbles is a lineup question. It is not on the Binwise list, so confirm it is in stock. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Mirabelle Brut Rosé, meer-ah-BELL, a sparkling rosé from California. Serve it at 43 to 46°F in a flute or tulip, from an ice bucket half ice and half water. Hold the cork and cage together, ease the cork out with a quiet sigh, and pour in two stages so the mousse does not overflow. Guests first and the host last. Say: “The Mirabelle, dry and berry bright. Enjoy Bubbles.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Jansz ‘Premier Cuvée’ Brut Tasmania 2022",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the Creole spiced nuts, and our one Tasmanian sparkling wine.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Jansz ‘Premier Cuvée’ Brut Tasmania 2022",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 31551 on the Binwise list read 28 November 2026, 750 ml, $65. A pick for the Creole Spiced Mixed Nuts. The paste prints the name with one opening quote mark only. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Jansz ‘Premier Cuvée’ Brut Tasmania 2022",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Jansz Premier Cuvée Brut 2022 is the only Tasmanian sparkling wine on our list, $65, under International Sparkling, Australia, and a pick for the Creole spiced nuts.\n\nJansz makes sparkling wine on Tasmania, the island south of mainland Australia. It is the coolest wine region in the country, and cool weather keeps the acidity high, which is what sparkling wine needs. Premier Cuvée is made by the traditional method, the Champagne method: a second fermentation in the bottle, then time on the lees before it is disgorged. I check the blend in this bottling before I quote it.\n\nIn the glass it is pale gold with fine bubbles. It tastes crisp and clean, citrus and green apple, with a touch of brioche from the lees and a salty snap at the finish.\n\nIt is here for the guest who wants a crisp bottle of bubbles at a friendly price. Salt and Creole spice make you thirsty, and its bubbles and acidity refresh after every handful."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Jansz to a group at the Roost Bar ordering the spiced nuts, the fried pickles or the cheese board, or to anyone curious about wines from far away. It reads as a fun find rather than a budget pick. If they would rather have Champagne with the nuts, the Charles Heidsieck Réserve is the step up. Say: “Something different: Jansz from Tasmania, crisp and clean bubbles that love salt and spice.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Where is Tasmania?\n\nAnswer: It is the island south of mainland Australia, the coolest part of the country, which keeps sparkling wine crisp.\n\nAsked: Is it made like Champagne?\n\nAnswer: Yes, by the traditional method, with the second fermentation in the bottle. It is not Champagne, because that name belongs to Champagne in France.\n\nAsked: Is it a vintage wine?\n\nAnswer: The list prints it as 2022. I check whether that is a single vintage or the base year before I quote it."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The Binwise paste prints this as Jansz \"Premier Cuvée Brut Tasmania with one quote mark; it is bin 31551, 2022, $65. Say Jansz as YANZ. I check the grape blend and whether 2022 is a vintage or a base year before I quote them. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Jansz Premier Cuvée, from Tasmania. Serve it at 43 to 46°F in a flute or tulip from an ice bucket, half ice and half water. Hold the cork and cage together and let it out with a quiet sigh. Pour the guests first and the host last, in two stages. Say: “Jansz, from Tasmania: crisp and clean, cheers.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Domaine Huet Pétillant Vouvray 2019",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the fried pickles, a lightly sparkling Chenin from a great Vouvray estate.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Domaine Huet Pétillant Vouvray 2019",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 32641 on the Binwise list read 28 November 2026, 750 ml, $90. A pick for the Fried Pickles. Not to be confused with the still Huet Vouvray bottles on the list. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Domaine Huet Pétillant Vouvray 2019",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "The Huet Pétillant 2019 is a lightly sparkling Vouvray, $90, filed under Selections Under $100, and a pick for the fried pickles.\n\nDomaine Huet is one of the great estates of Vouvray, on the Loire River near Tours, and it grows only Chenin Blanc, in three famous vineyards: Le Haut-Lieu, Le Mont and the Clos du Bourg. Our list carries all three as still wines. Pétillant means lightly sparkling: the wine is made by the traditional method, with a second fermentation in the bottle, but at a lower pressure than Champagne.\n\nIn the glass the bubbles are softer and creamier than Champagne’s. It tastes of quince, baked apple and honeysuckle, with the high, bright acidity Chenin keeps, and it is dry or very nearly so.\n\nIt is on the list as a sommelier’s bottle at a value price. Vinegar flattens most wines, but Chenin’s acidity stands up to the pickles, and the gentle bubbles lift the batter and the chive cream."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Suggest the Pétillant when a table orders the fried pickles and wants something more interesting than a beer, or to a guest who loves Loire whites or finds Champagne too sharp. It makes a gentle aperitif bottle at the Roost Bar. If they want full Champagne with the pickles, the JM Sélèque Solessence is next. Say: “The Huet Pétillant is a softly sparkling Chenin from Vouvray: apple and honeysuckle, and it loves the pickles.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What does pétillant mean?\n\nAnswer: Lightly sparkling. It is made the Champagne way, but with gentler pressure, so the bubbles are soft and creamy.\n\nAsked: Is it sweet?\n\nAnswer: It drinks dry or very nearly so, with bright acidity. If a guest needs it bone dry, I check the bottling before I answer.\n\nAsked: Who is Huet?\n\nAnswer: One of the great Vouvray estates. We also carry three of its still Chenin Blancs."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Huet appears several times on our list: this is the sparkling one, bin 32641, 2019, $90. The still wines are Le Haut-Lieu Sec (a full bottle and a half-bottle), the Le Mont demi-sec half-bottle and the Clos du Bourg demi-sec, so check the bin. Ease the cork out gently. Its exact sweetness is a lineup question. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Huet Pétillant, oo-ETT pay-tee-YAHN, from Vouvray. Serve it at 43 to 46°F in a tulip or white-wine glass, from an ice bucket half ice and half water. Hold cork and cage together; the pressure is gentle, so the cork comes easily. Pour the host last. Say: “Huet Pétillant: softly sparkling Chenin from Vouvray.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Ferrari Rosé Brut NV",
+      "field": "why",
+      "op": "set",
+      "value": "Sparkling rosé from the best known sparkling house in Trento.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Ferrari Rosé Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 31232 on the Binwise list read 28 November 2026, 750 ml, $95. The Ferrari Brut half-bottle is a different wine. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Ferrari Rosé Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Ferrari Rosé Brut is the Trento sparkling rosé on our list, $95, under International Sparkling, Italy.\n\nFerrari is the best known sparkling house of Trento, in the Italian Alps, and it is no relation to the cars. It is run by the Lunelli family and makes only traditional method wines, with the second fermentation in the bottle, under the Trento DOC.\n\nThe rosé is Pinot Noir-led with Chardonnay. In the glass it is a soft salmon pink with a fine, creamy mousse. It tastes of wild strawberry and raspberry over fresh mountain acidity, dry, with a little more body than most pink sparkling wines.\n\nIt is on the list as the fullest sparkling rosé under $100. That body stands beside sweet crawfish, while the bubbles and acidity clear the fried pastry and the chive rémoulade, so each bite tastes as good as the first."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Ferrari rosé at the Roost Bar when the meat pies or the popcorn shrimp go down, or to a guest who wants pink bubbles with a little more weight. People smile at the name, so use it. For Champagne with the pies, the Billecart-Salmon Réserve is the step up, and a Ferrari Brut half-bottle suits two. Say: “Ferrari rosé, from Trento in the Alps: wild strawberry and creamy bubbles, lovely with the meat pies.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is it the car company?\n\nAnswer: No relation. Ferrari is a sparkling wine house in Trento, in the Italian Alps, run by the Lunelli family.\n\nAsked: Is it Prosecco?\n\nAnswer: No. Prosecco is usually made in a tank; Ferrari is made the Champagne way, with the second fermentation in the bottle.\n\nAsked: Is it sweet?\n\nAnswer: No, it is Brut, dry, with strawberry and raspberry fruit."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The list carries Ferrari twice: this rosé, bin 31232, $95, and the Ferrari Brut Trento half-bottle, bin 32833, $60, which is white. Check the bin before you fetch it. I check the current blend before I quote it. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Ferrari Rosé, from Trento. Serve it at 43 to 46°F in a flute or tulip from an ice bucket, half ice and half water. Hold the cork and cage together, ease the cork out with a quiet sigh, and pour in two stages so the creamy mousse settles. Host last. Say: “Ferrari rosé from the Italian Alps: wild strawberry and fine bubbles.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the fried pickles, and the gentlest priced grower Champagne we feature.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 32252 on the Binwise list read 28 November 2026, 750 ml, $100. A pick for the Fried Pickles. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say JM Sélèque Solessence, say LECK soh leh SAHNSS. Serve it at 45 to 48°F in a tulip or white wine glass, from an ice bucket half ice and half water. Hold the cork and cage together and let it out with a quiet sigh. Pour the host last. Say: “Grower Champagne from Pierry: very dry, chalky and bright.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Solessence to a guest who asks for Champagne at the Roost Bar with the fried pickles or the oysters, and to anyone who likes their bubbles dry. A grower story plays well with curious drinkers. If they want a cult bottle with the pickles, the Jacques Selosse Initial is the celebration choice. Say: “Sélèque is a family grower near Épernay; the Solessence is very dry and chalky, made for something salty.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "JM Sélèque Solessence is a grower Champagne, $100, listed under Grower Producers, Vallée de la Marne, and a pick for the fried pickles.\n\nJM Sélèque is a family grower in Pierry, on the slopes just south of Épernay: they farm their own vines and make the wine themselves. Solessence blends Chardonnay and Meunier with a little Pinot Noir from seven villages, and part of it is fermented in oak barrels. Extra Brut means 0 to 6 grams of sugar per liter in the finished wine.\n\nIn the glass it is pale gold with fine bubbles. It tastes of white flowers, ripe citrus and almond paste, with a chalky, precise finish, very dry and very clean.\n\nIt is on the list as a door into grower Champagne at a sweet spot price. Its dryness stands up to vinegar and its freshness lifts fried batter, which turns a snack at the Roost Bar into a bottle worth remembering."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What is a grower Champagne?\n\nAnswer: One made by the family that grows the grapes, rather than by a big house that buys them. Sélèque farms its own vines in Pierry.\n\nAsked: What does Extra Brut mean?\n\nAnswer: Extra Brut means 0 to 6 grams of sugar per liter in the finished wine. Brut is less than 12; the ranges overlap, so the labels alone cannot rank two bottles by dryness.\n\nAsked: Is it a vintage Champagne?\n\nAnswer: No, it is non vintage, a blend across years; I check which harvest it is based on before I quote it."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is Extra Brut, as is our house Champagne. The label alone does not tell us which tastes drier; I ask the guest about their preferred style and confirm the current bottling with the wine director at lineup. It sits under Grower Producers, Vallée de la Marne, as JM Sélèque \"Solessence\" Extra Brut, bin 32252, $100. I check which harvest the current bottling is based on before I quote it. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "why",
+      "op": "set",
+      "value": "Our Champagne anchor from the house that made the anniversary cuvée.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 6020 on the Binwise list read 28 November 2026, 750 ml, $115. The list also carries the Réserve in a 6 liter Methuselah and a 15 liter Nebuchadnezzar. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Billecart-Salmon Réserve, bee-yeh-KAR sal-MOHN. Serve it at 43 to 46°F in a tulip or white-wine glass, from an ice bucket half ice and half water. Hold the cork and cage together, turn the bottle and ease the cork out with a quiet sigh. Host last. Say: “Billecart-Salmon Réserve: fresh, fine and elegant.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Billecart Réserve whenever a table asks for a good Champagne without naming one, with the meat pies at the Roost Bar, or to start a dinner. Mention that the same house made our anniversary cuvée. For a vintage bottle with the pies, step up to Bollinger La Grande Année. Say: “Billecart-Salmon is a family house from 1818, and their Réserve is fresh and elegant, lovely with the meat pies.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Billecart-Salmon Réserve Brut is a grande marque Champagne on our list, $115 the bottle.\n\nBillecart-Salmon is a family house in Mareuil-sur-Aÿ, in the Vallée de la Marne, founded in 1818 and still in the family. It is also the house that made our Brennan’s 80th Anniversary Sous Bois for the 80th year. The Réserve is its non-vintage Brut, blended from Meunier, Chardonnay and Pinot Noir with reserve wines from earlier years for depth.\n\nIn the glass it is pale gold with very fine bubbles. The house style is fresh and delicate rather than heavy: pear, citrus and a light brioche, then a clean, bright finish.\n\nIt is on the list as the Champagne a server can recommend to anyone. The same wine comes in a 6 liter Methuselah and a 15 liter Nebuchadnezzar for a party. With the meat pies, its freshness cuts the fried pastry and the creamy rémoulade."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is it a big house or a grower?\n\nAnswer: A family house, founded in 1818 in Mareuil-sur-Aÿ and still run by the family, which buys grapes as well as farming its own.\n\nAsked: Is it dry?\n\nAnswer: Yes, it is Brut, so dry, with fresh pear and citrus.\n\nAsked: Do you have it in a bigger bottle?\n\nAnswer: Yes, the list carries the Réserve in a 6 liter Methuselah and a 15 liter Nebuchadnezzar; I will confirm what is in tonight before you order."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The Réserve appears more than once on the list: this 750 ml bottle is bin 6020, $115, and there is a 6 liter Methuselah and a 15 liter Nebuchadnezzar of the same wine. Do not confuse it with the Brennan’s 80th Anniversary Sous Bois magnum, a different, oak-aged cuvée from the same house. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Collection 244’ Brut NV",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the popcorn shrimp, from the house of Cristal.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Collection 244’ Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 32621 on the Binwise list read 28 November 2026, 750 ml, $120. A pick for the Popcorn Shrimp. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Collection 244’ Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Louis Roederer Collection 244 is the house Brut of Roederer, $120 on our list among the grandes marques, and a pick for the popcorn shrimp.\n\nLouis Roederer is a family Champagne house in Reims, best known for Cristal, which is also on our list. Its non-vintage Brut is called Collection, and each blend carries a number. Collection 244 is built on the 2019 harvest and blended with wines from the house’s perpetual reserve, a store of older wine it tops up every year, with a small part of oak-aged reserve. The grapes are Chardonnay, Pinot Noir and Meunier.\n\nIn the glass it is pale gold with fine bubbles. It tastes fresh and precise: citrus, white peach and a light pastry note, crisp and long.\n\nIt is on the list as a great house’s Brut at a sweet spot price, and a quiet introduction to Cristal. With the popcorn shrimp, its bubbles cut the batter and its freshness cools the Crystal gastrique."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Collection 244 at the Roost Bar with the popcorn shrimp, to a guest who knows the Roederer name, or to a table that wants a classic Champagne at a fair price. If they lean toward a celebration, Cristal from the same house is the step up for the shrimp. Say: “From the house that makes Cristal, Roederer Collection 244 is fresh and fine, and it cools that hot sauce.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is this Cristal?\n\nAnswer: No, it is Roederer’s non-vintage Brut. Cristal is the prestige vintage wine of the same house, and we have it on the list.\n\nAsked: What does 244 mean?\n\nAnswer: Each Collection blend is numbered; 244 is built on the 2019 harvest with the house’s reserve wines.\n\nAsked: Is it dry?\n\nAnswer: Yes, it is Brut, dry and fresh."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Do not let a guest think this is Cristal: it is Roederer’s Brut, bin 32621, $120, and Cristal 2015 is bin 31943. Check the number on the label matches 244, because Roederer releases a new Collection number each year and the cellar may change over. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Louis Roederer Collection 244, loo-EE ROH-deh-rair. Serve it at 43 to 46°F in a tulip or white-wine glass, from an ice bucket half ice and half water. Hold the cork and cage together and ease the cork out with a quiet sigh. Host last. Say: “Roederer Collection 244: fresh, fine Champagne from the house of Cristal.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the Creole spiced nuts: toasty, nutty Champagne for roasted nuts.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 32362 on the Binwise list read 28 November 2026, 750 ml, $210. A pick for the Creole Spiced Mixed Nuts. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Charles Heidsieck Réserve Brut is one of the richest non-vintage Champagnes on our list, $210 among the grandes marques, and a pick for the Creole spiced nuts.\n\nCharles Heidsieck is a Champagne house in Reims, and its wines age in the chalk cellars dug beneath the city. The Réserve is known for a high share of reserve wines, older wines held back from earlier harvests, blended into the Pinot Noir, Chardonnay and Meunier of the new year, and for long aging on its lees.\n\nIn the glass it is a deeper gold than most, with fine bubbles. It tastes rich and toasty: roasted nuts, brioche and dried apricot, creamy in texture, dry, with a long finish.\n\nIt is on the list for the guest who loves a fuller Champagne. Its nutty, toasted flavors echo roasted nuts and soften Creole spice, and it is lovely with the sherry in the turtle soup."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Charles Heidsieck to a guest who says they like a rich or toasty Champagne, at the Roost Bar with the spiced nuts or the cheese board, or with the turtle soup. For the grandest version of that style with the nuts, Krug Grande Cuvée is the celebration bottle. Say: “Charles Heidsieck Réserve is rich and toasty, roasted nuts and brioche, and it was made for those spiced nuts.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is this the same as Piper-Heidsieck?\n\nAnswer: No. The houses share a family history and a name, but Charles Heidsieck is a separate house and wine; Piper-Heidsieck makes our house Champagne.\n\nAsked: Why is it so toasty?\n\nAnswer: It uses a lot of older reserve wine and ages a long time on its lees in the chalk cellars of Reims.\n\nAsked: Is it sweet?\n\nAnswer: No, it is Brut: dry, though rich and creamy."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Do not mix up Charles Heidsieck with Piper-Heidsieck, which makes our house Brennan’s Essential and Rare. This is bin 32362, $210. It drinks best a touch warmer than the house bubbles. I check the share of reserve wine in the current bottling before I quote it. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Charles Heidsieck Réserve, SHARL HIDE-sick. Serve it at 45 to 48°F in a tulip or white-wine glass, from an ice bucket half ice and half water. Hold the cork and cage together and ease the cork out with a quiet sigh. Host last. Say: “Charles Heidsieck Réserve: rich, toasty and creamy.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+      "field": "why",
+      "op": "set",
+      "value": "Oak fermented vintage depth with fresh acidity.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 29566 on the Binwise list read 28 November 2026, 750 ml, $495. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Bollinger La Grande Année 2015 is the vintage Champagne of Bollinger, $495 on our list.\n\nBollinger is the family house in Aÿ, a Grand Cru village famous for Pinot Noir. La Grande Année means the great year: it is made only from a harvest the house judges worthy, and this bottle is all 2015. It is Pinot Noir-led with Chardonnay, and every part of it is fermented in oak barrels, which is rare for Champagne and builds depth.\n\nIn the glass it is a deep gold with fine bubbles. It tastes rich and layered, baked apple, hazelnut, honey and spice, held together by firm acidity, with a long finish.\n\nIt is on the list as the vintage step up from the Special Cuvée. With the crawfish meat pies, its depth stands beside the sweet crawfish while its acidity cuts the pastry and the chive rémoulade."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer La Grande Année to a guest who loved the Special Cuvée and wants more, to a table celebrating at the Roost Bar with the meat pies, or with the turtle soup and the lobster at dinner. For an all Pinot Noir bottle from the same house, the PN TX20 is beside it. Say: “Bollinger’s vintage, La Grande Année 2015: fermented in oak, rich and nutty, and lovely with the meat pies.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: What does La Grande Année mean?\n\nAnswer: The great year. It is Bollinger’s vintage wine, made only in years the house thinks are great.\n\nAsked: How is it different from the Special Cuvée?\n\nAnswer: It comes from one harvest, 2015, and it is fermented entirely in oak, so it is deeper and more layered.\n\nAsked: Is it ready to drink?\n\nAnswer: It drinks well now; I check how long it could still age before I quote it."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Bollinger appears three times on the list: Special Cuvée, PN TX20 and this La Grande Année, bin 29566, 2015, $495. Check the bin and the vintage before you present it. Serve it warmer than the house bubbles. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle, show the 2015 and say Bollinger La Grande Année, lah grahnd ah-NAY. Serve it at 46 to 50°F in a white-wine glass from an ice bucket, half ice and half water. Hold the cork and cage together and ease it out with a quiet sigh. Host last. Say: “Bollinger La Grande Année 2015: rich, nutty and layered.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Jacques Selosse ‘Initial’ Blanc de Blancs Brut NV",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the fried pickles, and the cult grower Champagne collectors ask for.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Jacques Selosse ‘Initial’ Blanc de Blancs Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 31713 on the Binwise list read 28 November 2026, 750 ml, $560. A pick for the Fried Pickles. The list prints the disgorgement date as 10.16.23. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Jacques Selosse ‘Initial’ Blanc de Blancs Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Jacques Selosse Initial is the cult grower Champagne on our list, $560, under Grower Producers, Côtes de Blancs, and a pick for the fried pickles.\n\nJacques Selosse is a grower house in Avize, a Grand Cru village of the Côte des Blancs. Anselme Selosse, who took over from his father, made Champagne the way a great Burgundy domaine makes white wine, fermenting and aging in oak barrels, and inspired a generation of growers. Initial is a Blanc de Blancs, all Chardonnay, blended from several harvests, and the list prints its disgorgement date, 10.16.23, the day its yeast was removed.\n\nIn the glass it is a deep gold with fine bubbles. It tastes intense and vinous: ripe citrus, hazelnut, honey and a salty, mineral grip, with vivid acidity.\n\nIt is here because collectors ask for it and it is hard to find. Its acidity and salt meet the pickles head on and turn a snack into an occasion."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Selosse only when a guest asks for something special or names grower Champagne; it sells itself to people who know it. A table at the Roost Bar celebrating with the fried pickles or the oysters is the moment. For a dry grower at a lower price with the same pickles, the JM Sélèque Solessence is beside it. Say: “Jacques Selosse Initial is the cult grower Champagne from Avize: all Chardonnay, fermented in oak, intense and unforgettable.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Why is Selosse so famous?\n\nAnswer: Anselme Selosse made Champagne like great white Burgundy, in oak barrels from his own vines, and growers everywhere followed him.\n\nAsked: What is the date on the label?\n\nAnswer: The disgorgement date, when the yeast was removed: our list prints 10.16.23.\n\nAsked: Should we drink it from a flute?\n\nAnswer: A wine glass is better; it opens up like a white Burgundy."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is bin 31713, $560, and scarce, so confirm it is in the cellar before you describe it at length. Serve it in a white-wine glass, a touch warmer than other Champagnes. The list prints the disgorgement date, 10.16.23; check that the bottle matches. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle and say Jacques Selosse Initial, ZHAHK suh-LOHSS. Serve it at 48 to 52°F in a white-wine glass from an ice bucket, half ice and half water, lifting it out if it closes up. Hold the cork and cage together and ease it out gently. Host last. Say: “Jacques Selosse Initial: all Chardonnay from Avize, give it a moment.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Krug ‘Grande Cuvée 170th Edition’ Brut NV",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the Creole spiced nuts, and one of the famous names guests ask for.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Krug ‘Grande Cuvée 170th Edition’ Brut NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 31251 on the Binwise list read 28 November 2026, 750 ml, $615. A pick for the Creole Spiced Mixed Nuts. The Birthday Bubbles list pours the Grande Cuvée in a half-bottle at $305.00. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Krug ‘Grande Cuvée 170th Edition’ Brut NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle, show the edition number and say Krug Grande Cuvée, kroog grahnd koo-VAY. Serve it at 48 to 52°F in a white-wine glass from an ice bucket, half ice and half water. Hold the cork and cage together and ease it out with a quiet sigh. Host last. Say: “Krug Grande Cuvée, the 170th Edition: deep, nutty and long.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Krug for a milestone, when a guest asks for the best Champagne we have, or to a Krug lover who knows the edition numbers. A couple can have the Grande Cuvée in a half-bottle from the Birthday Bubbles list. Say: “Krug Grande Cuvée is blended from many years, deep and nutty with a very long finish, the grandest toast we pour.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Krug Grande Cuvée 170th Edition is Krug’s signature Champagne by the full bottle, $615 on our list, and a pick for the Creole spiced nuts.\n\nKrug is a Champagne house in Reims, founded in 1843, that makes only prestige Champagne. Grande Cuvée is blended from wines of many years and many plots, often well over a hundred wines, each first fermented in small oak casks. Every blend carries an edition number on the label, and ours is the 170th, built on the 2014 harvest with 195 wines from twelve years, the oldest from 1998.\n\nIn the glass it is gold with very fine bubbles. It tastes deep and layered: toasted nuts, brioche, citrus peel and honey, with a very long finish.\n\nIt is on the list as one of the famous names a celebration asks for. Its toasted, nutty depth meets the spiced nuts, and it is grand with the turtle soup and the Chateaubriand."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Why is there no vintage?\n\nAnswer: Krug blends many years on purpose to make the same great wine every time; the edition number tells you which blend.\n\nAsked: What does the 170th Edition mean?\n\nAnswer: It is the 170th blend of Grande Cuvée, built on the 2014 harvest: 195 wines from twelve years, the oldest from 1998.\n\nAsked: Do you have a smaller bottle?\n\nAnswer: Yes, the Grande Cuvée comes in a half-bottle on our Birthday Bubbles list."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The full bottle is bin 31251, $615; the Birthday Bubbles half-bottle is $305.00 and printed there as Grand Cuvée. The list carries another edition as well, so check the number on the label. Do not mix it up with Krug Rosé. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Cristal’ Brut 2015",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the popcorn shrimp, and one of the most famous names guests ask for.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Cristal’ Brut 2015",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 31943 on the Binwise list read 28 November 2026, 750 ml, $775. A pick for the Popcorn Shrimp. Keep the clear bottle out of the light. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Louis Roederer ‘Cristal’ Brut 2015",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Louis Roederer Cristal 2015 is one of the most famous Champagnes in the world, $775 on our list, and a pick for the popcorn shrimp.\n\nRoederer is a family house in Reims. Cristal was first made in 1876 for Tsar Alexander II of Russia, who asked for a clear bottle, and it has come in clear glass ever since. It is the house’s prestige vintage, made only in good years from Pinot Noir and Chardonnay, here the 2015 harvest. Because clear glass lets light in, each bottle travels wrapped.\n\nIn the glass it is pale gold with silky, very fine bubbles. It tastes precise and pure: citrus, white peach, chalk and a light toast, with a long finish.\n\nIt is on the list because guests ask for it by name. Its precision cuts fried batter and makes the popcorn shrimp an occasion, and it is grand with the oysters and the crab claws."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer Cristal when a guest asks for it, for a big celebration, or when a table wants the most famous bottle in the room. Roederer’s Collection 244 is the same house at a sweet spot price if they want the name without the occasion. Say: “Cristal 2015, from Louis Roederer: first made for a Russian tsar, precise and silky, a real celebration.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Why is the bottle clear?\n\nAnswer: It was first made in 1876 for Tsar Alexander II, who wanted to see the wine; it has stayed in clear glass ever since.\n\nAsked: Is 2015 a good year?\n\nAnswer: It is a vintage Roederer chose to make Cristal in, which it does only in good years; I check how it is drinking now before I quote it.\n\nAsked: Is it sweet?\n\nAnswer: No, it is Brut: dry, precise and silky."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Keep the clear bottle in its wrapper or box until you present it, because light can spoil Champagne in clear glass. It is bin 31943, 2015, $775. Do not confuse it with Roederer Collection 244, the house Brut. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Unwrap the bottle at the table, show the 2015 and say Louis Roederer Cristal, kree-STAHL. Serve it at 46 to 50°F in a white-wine glass from an ice bucket, half ice and half water. Hold the cork and cage together and ease it out with a quiet sigh. Host last. Say: “Cristal 2015: precise and silky. Congratulations.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+      "field": "why",
+      "op": "set",
+      "value": "The half-bottle for the Grand Isle Jewel oysters, and a pick for the fried pickles: dry, chalky bubbles for brine and vinegar.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 32921 on the Binwise list read 28 November 2026, 375 ml half-bottle, $120. The half-bottle for the Grande Isle Jewel Oysters, and a pick for the Fried Pickles. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Present the half bottle and say Veuve Fourny Blanc de Blancs, vuhv foor NEE. Serve it at 43 to 46°F in a tulip or white wine glass from an ice bucket, half ice and half water. Hold the cork and cage together and ease it out with a quiet sigh. Host last. Say: “Veuve Fourny: bone dry Chardonnay Champagne for the oysters.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Veuve Fourny half to two guests sharing the Grand Isle oysters at dinner or the fried pickles at the Roost Bar who want Champagne but not a full bottle. A guest who likes their bubbles very dry will love it. For a full bottle with the oysters, the Larmandier Bernier Longitude from the same village is the sweet spot. Say: “A half bottle of Veuve Fourny: bone dry grower Champagne, all Chardonnay, made for raw oysters.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Veuve Fourny et Fils Blanc de Blancs Extra Brut is a grower Champagne in a half bottle, $120 for 375 ml, filed under Grower Producers, Côtes de Blancs, the half bottle for the Grand Isle Jewel oysters and a pick for the fried pickles.\n\nVeuve Fourny et Fils is a family grower in Vertus, a Premier Cru village at the southern end of the Côte des Blancs, the chalk slope where Champagne’s Chardonnay grows. This is a Blanc de Blancs, all Chardonnay, and Extra Brut: 0 to 6 grams of sugar per liter in the finished wine.\n\nThe guest sees a half bottle, opened at the table, two or three glasses. In the glass it is pale with fine bubbles. It tastes of lemon, green apple and chalk, bone dry, with a saline finish.\n\nIt is on the list as the oyster Champagne for two. Its chalk and salt mirror the brine and the mignonette, and its acidity matches the vinegar in the pickles."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is this Veuve Clicquot?\n\nAnswer: No. Veuve means widow, and both houses were run by one, but Veuve Fourny is a family grower in Vertus.\n\nAsked: What is Extra Brut?\n\nAnswer: Extra Brut means 0 to 6 grams of sugar per liter in the finished wine. Brut is less than 12; the ranges overlap, so the labels alone cannot rank two bottles by dryness.\n\nAsked: What is Blanc de Blancs?\n\nAnswer: A Champagne made only from Chardonnay, crisp and citrusy."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Do not confuse Veuve Fourny with Veuve Clicquot, and do not confuse this white half, bin 32921, $120, with the Veuve Fourny rosé half beside it. It is Extra Brut, as is our house Champagne. Ask the guest about their preferred style; these labels alone do not rank the two bottles by dryness. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "why",
+      "op": "set",
+      "value": "The half-bottle for the blackberry trifle, and a pick for the cheese board: honeyed sweetness with piercing acidity.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 32843 on the Binwise list read 28 November 2026, 375 ml half-bottle, $145. The half-bottle for the Blackberry Trifle, and a pick for the Cheese Board. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Dönnhoff Niederhäuser Hermannshöhle Auslese Goldkapsel 2023 is a sweet Nahe Riesling in a half-bottle, $145 for 375 ml, filed under German Riesling, Nahe, the half-bottle for the blackberry trifle and a pick for the cheese board.\n\nThe Hermannshöhle, in the village of Niederhausen, is the most famous vineyard of the Nahe, a river valley west of the Rhine, and Dönnhoff, the family estate in neighboring Oberhausen, is its best known grower. Auslese means a selected, sweet harvest; the gold capsule marks an Auslese of richer fruit.\n\nThe guest sees a half-bottle, about four small dessert pours. In the glass it is pale gold. It tastes of peach and honey with a stony, slightly smoky edge, sweet and concentrated, with piercing acidity.\n\nIt is on the list for berries, lemon curd and cheese. Its sweetness meets the trifle, and with salty cheese and Brennan’s honey the sweet and salty contrast is a classic."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Hermannshöhle half when a table at brunch orders the blackberry trifle, or at the Roost Bar with the cheese board, to anyone who loves Riesling or a sweet and salty finish. For an aged, honeyed Chenin with the cheese, the Huet Clos du Bourg is the bottle to offer. Say: “Dönnhoff Hermannshöhle Auslese: honeyed Riesling from the Nahe’s greatest vineyard, lovely with cheese and Brennan’s honey.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Sweet wine with cheese?\n\nAnswer: Yes, a classic: the salt in the cheese makes the wine taste brighter and the sweetness rounds the cheese.\n\nAsked: What is the Hermannshöhle?\n\nAnswer: The most famous vineyard of the Nahe, in Germany; Dönnhoff is its best known grower.\n\nAsked: How much do we pour?\n\nAnswer: Small pours of 2 to 3 oz; the half-bottle gives about four."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Do not mix it up with the other Dönnhoff Auslese half, the Oberhäuser Brücke at $135: this is the Niederhäuser Hermannshöhle, bin 32843, 2023, $145. The list of 28 November 2026 prints bin 32843 also for the Gouges Nuits-Saint-Georges 2021 half, $130, so ring it by name. Check the vineyard on the label. Pour small; recork and chill the rest. The list spells it Dönhoff; the estate is Dönnhoff, with two n’s, so write and say Dönnhoff. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the half-bottle and say Dönnhoff Hermannshöhle Auslese, DURN-hoff, HAIR-mahns-hur-luh. Serve it at 45 to 50°F in a small white or dessert glass, 2 to 3 oz each. Host last; recork the rest and keep it cold. Say: “Dönnhoff Hermannshöhle Auslese: peach, honey and stone, sweet and bright.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the cheese board: aged demi-sec with honeyed sweetness for cheese and acidity to cut richness.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "Bin 25423 on the Binwise list read 28 November 2026, 750 ml, $145. A pick for the Cheese Board. Confirm at lineup that it is in stock.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Huet Clos du Bourg Demi-Sec 2015 is an aged, gently sweet Vouvray, $145, filed under Loire white, Vouvray and Touraine, and a pick for the cheese board.\n\nDomaine Huet is one of the great estates of Vouvray, on the Loire near Tours, and the Clos du Bourg is a walled vineyard in the heart of the village, one of its three. Demi-sec means half dry, gently sweet. Chenin Blanc ages beautifully, and the 2015 has a decade in bottle.\n\nIn the glass it is a deep gold. It tastes of honey, quince, baked apple, beeswax and chamomile, gently sweet, held up by bright acidity.\n\nIt is on the list for cheese and honey. Sweetness flatters salty cheese, the Brennan’s honey on the board echoes the wine, and the acidity cuts through the richness and the fruit and nut bread."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer the Clos du Bourg at the Roost Bar with the cheese board, at brunch with the baked apple or the duck confit waffle, or after dinner instead of dessert. A guest who likes aged wines will love it. For a sweeter half with the cheese, the Dönnhoff Hermannshöhle Auslese is beside it. Say: “Huet Clos du Bourg 2015 is aged demi-sec Chenin: honey and quince, and it was made for cheese and Brennan’s honey.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: How sweet is it?\n\nAnswer: Gently. Demi-sec means half dry, and the bright acidity keeps it fresh.\n\nAsked: Is 2015 old for a white?\n\nAnswer: Not for Vouvray: Chenin Blanc ages for decades, gaining honey and beeswax.\n\nAsked: Why with cheese?\n\nAnswer: Sweetness flatters salty cheese, the honey on our board echoes the wine, and the acidity cuts through the richness."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is bin 25423, 2015, $145, the gently sweet Huet; do not pour it for a guest who wants the dry Haut-Lieu. Serve it cool, not cold, so its age shows. Huet appears five times on our list, so check the bin. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Present the bottle, show the 2015 and say Huet Clos du Bourg Demi-Sec, oo-ETT kloh doo BOOR. Serve it at 48 to 52°F in a white-wine glass, not too cold. Pour the guests first, the host last. Say: “Huet Clos du Bourg 2015: honey, quince and beeswax.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Caymus Napa Valley Cabernet Sauvignon 2023",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the Roost Burger: ripe Napa Cabernet has plush fruit and structure for beef, cheese and tomato jam, and it is the Napa name guests ask for.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Caymus Napa Valley Cabernet Sauvignon 2023",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Caymus Napa Valley Cabernet Sauvignon 2023 is a pick for the Roost Burger, and the Napa name many guests ask for: bin 1726, $180.\n\nCaymus, KAY-mus, is the winery the Wagner family founded in Rutherford, in the middle of the Napa Valley. It is known for a ripe, plush style of Cabernet Sauvignon: the grapes are picked ripe and the wine is aged in oak and made to be soft and generous young. Caymus also makes the Special Selection, our celebration Caymus.\n\nAt three years it is deep purple, almost opaque. It tastes of black cherry, cassis, cocoa, vanilla and sweet spice, full bodied, with soft, velvety tannin.\n\nIt is on the list because guests love it and ask for it. With the burger, its ripe fruit meets the tomato jam and the sweetness of the short rib, and its body handles the bacon, cheese and special sauce."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer it when a guest asks for Caymus, wants a big, soft Napa Cabernet, or orders the Roost Burger and wants a bottle to celebrate with. It suits a guest who likes ripe, smooth reds. For the grandest Caymus, the Special Selection 2018 is the step up. Say: “Caymus is plush, ripe Napa Cabernet, black cherry, cocoa and vanilla, and it loves the burger.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Is it sweet?\n\nAnswer: No, it is dry; the ripe fruit and soft tannin can make it taste rich and round.\n\nAsked: What is the difference from the Special Selection?\n\nAnswer: Special Selection is the family’s top Cabernet, made from their best lots; this is their Napa Valley Cabernet.\n\nAsked: Does it need decanting?\n\nAnswer: No, it is soft and open young; it is ready to pour."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Two Caymus Cabernets are on the list: this Napa Valley at $180 and the Special Selection 2018 at $480. Ring by name and bin 1726. Do not call it sweet; it is a dry wine with ripe fruit. Whether it is poured at the Roost is a lineup question. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say Caymus, Napa Valley Cabernet Sauvignon, 2023. Serve it at 60 to 64°F in a Bordeaux glass, with no decanting. A taste for the host first, then the guests, the host last. Say: “Caymus Napa Cabernet: plush black cherry, cocoa and vanilla.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Silver Oak Napa Valley Cabernet Sauvignon 2020",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the Roost Burger: Silver Oak Napa Cabernet has ripe structure for double short rib patties and bacon, and a name guests love to toast with.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Silver Oak Napa Valley Cabernet Sauvignon 2020",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Silver Oak Napa Valley Cabernet Sauvignon 2020 is a pick for the Roost Burger: bin 1588, $360.\n\nSilver Oak Cellars was founded by Justin Meyer and Ray Duncan. It makes only Cabernet Sauvignon, in two bottlings, Napa Valley and Alexander Valley, and its signature is American oak: the wine is aged only in American oak barrels and then rested in bottle before release. American oak gives vanilla, dill and sweet spice in a way French oak does not, and guests often recognize it.\n\nAt six years it is deep ruby. It tastes of blackberry and black cherry with vanilla, dill and sweet spice, full bodied, smooth, with polished tannin.\n\nIt is on the list because it is a name people love to toast with. With the burger’s double short rib patties, bacon and cheese, it has the weight and ripeness to match; with a steak it is just as happy."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer it when a table at the Roost is celebrating over burgers, when a guest asks for Silver Oak by name, or for any steak where the guest wants a famous, smooth Napa Cabernet. The Alexander Valley bottling at $180 is the gentler price. Say: “Silver Oak is ripe Napa Cabernet aged in American oak: blackberry and vanilla, smooth and full with the burger.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Why American oak?\n\nAnswer: It is Silver Oak’s signature: aging only in American oak gives vanilla, dill and sweet spice.\n\nAsked: What is the difference between the Napa and the Alexander Valley?\n\nAnswer: Two Cabernets from two valleys; the Napa is fuller and firmer, the Alexander Valley softer and gentler priced.\n\nAsked: Is it ready to drink?\n\nAnswer: Yes, it is rested in bottle before release; twenty minutes of air helps."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Two Silver Oak Cabernets are printed: Napa Valley 2020 at $360 and Alexander Valley 2021 at $180. Ring by valley, vintage and bin 1588. Whether it is poured at the Roost as well as the dining room is a lineup question. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say Silver Oak, Napa Valley Cabernet Sauvignon, 2020. Serve it at 60 to 64°F in a Bordeaux glass, decanted twenty to thirty minutes ahead if the table can wait. A taste for the host first, then the guests, the host last. Say: “Silver Oak Napa Valley: ripe Cabernet, blackberry and vanilla.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Barbadillo ‘Pale Cream’ Sherry NV",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the cheese board and an easy aperitif: Pale Cream is a gently sweet sherry with a nutty, salty edge that suits cheese and nuts.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Barbadillo ‘Pale Cream’ Sherry NV",
+      "field": "serviceNote",
+      "op": "set",
+      "value": "On the Binwise bottle list of 28 November 2026: bin 31303, 750ml, $50. A pick for the Cheese Board and an aperitif; too light in sweetness for the bread pudding. Confirm at lineup that it is in the cellar tonight; anything the label or the sommelier says about allergens goes to the sommelier.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Barbadillo ‘Pale Cream’ Sherry NV",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "Tell me about it.",
+          "a": "Barbadillo Pale Cream is our gentlest priced sweet wine and a pick for the cheese board: bin 31303, $50.\n\nSherry comes from the southwest corner of Spain, around Jerez and the seaside town of Sanlúcar de Barrameda, where Bodegas Barbadillo, a family house best known for manzanilla, makes its wines. Most sherry starts dry, from the Palomino grape. A pale cream is a light, pale sherry made in the fino style and then gently sweetened, so it keeps a fresh, nutty edge.\n\nIn the glass it is pale gold. It tastes of apricot, honey, almond and vanilla with a faint salty, nutty note, medium sweet and silky, with a soft, long finish.\n\nIt is on the list as the friendly sweet sherry: lovely chilled before dinner, and with the cheese board its salty, nutty edge meets the cheese. It is too lightly sweet for the bread pudding, which wants a sweeter wine."
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer it as an aperitif to a guest who likes sherry or nutty flavors, or with the cheese board at the Roost Bar. For the bread pudding, offer the Baumard Coteaux du Layon instead: the dessert wants a sweeter wine. Say: “Barbadillo Pale Cream is a gently sweet sherry, apricot and almond, and its nuttiness loves cheese.”"
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Isn’t sherry dry?\n\nAnswer: Most sherry starts dry; a pale cream is a light, pale sherry that has been gently sweetened.\n\nAsked: Do I drink it cold?\n\nAnswer: Yes, chilled, which keeps it fresh and nutty; it is lovely as an aperitif before the meal.\n\nAsked: Is it strong?\n\nAnswer: Sherry is fortified, so it is a little stronger than table wine; small pours are the custom."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "It is non-vintage; the list prints NV. Pale Cream is sweet; Barbadillo’s manzanilla, if the guest asks for it, is dry and a different wine. Serve it chilled, never at room temperature. How long an open bottle keeps is a lineup question. Allergens: read the service note and confirm at lineup."
+        },
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label and say Barbadillo, Pale Cream sherry. Serve it chilled, 45 to 50°F, in a small white wine glass. Small pours, the guests first and the host last. Say: “Barbadillo Pale Cream: gently sweet sherry, apricot, honey and almond.”"
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Sandeman Late Bottled Vintage Port 1999",
+      "field": "why",
+      "op": "set",
+      "value": "Value pick for Cherries Jubilee, a pick for the Cheese Board, and a Port anchor: Late Bottled Vintage Port has dark cherry fruit and sweetness for the cherries and Luxardo sauce, and sweet fruit for salty cheese and chutney.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Sandeman Late Bottled Vintage Port 1999",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "Show the label, with the Don, and say Sandeman, Late Bottled Vintage Port, 1999. Stand it upright ahead and decant before pouring to leave any sediment. Serve it at 60 to 64°F in port or small red wine glasses, small pours, the host last. Say: “Sandeman 1999: mellow Port, dark cherry and fig.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer it when a table orders the Cherries Jubilee, flambéed tableside, or the cheese board at Bubbles, or to a guest who loves Port. Its age at this price is the selling point. For a grander Port with the cherries, the Taylor Fladgate Vargellas 1987 is the step up. Say: “Sandeman’s 1999 is mellow Port, dark cherry and fig, made for cherries and cheese.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Sandeman Late Bottled Vintage 1999 is the value bottle with the Cherries Jubilee, a pick for the Cheese Board, and an anchor for our Ports: bin 19243, $75.\n\nSandeman is one of the oldest Port houses, founded in London by George Sandeman, and its bottles carry the Don, a caped figure in a wide hat, one of the most famous labels in wine. Port is the sweet fortified red of the Douro Valley in Portugal. A Late Bottled Vintage comes from a single year and is aged several years in wood before bottling; this 1999 has since had more than two decades in bottle.\n\nAt twenty-seven years it is a mature garnet. It tastes of dark cherry, plum, fig, spice and a little chocolate, sweet, with softened tannin and a long finish.\n\nIt is on the list as mature Port at a friendly price. With the Cherries Jubilee its cherry fruit echoes the flambéed black cherries and Luxardo sauce, and with the cheese board its sweetness meets salty cheese and chutney."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Who is the man on the label?\n\nAnswer: The Don, Sandeman’s caped figure, one of the most famous labels in wine.\n\nAsked: Is it a vintage Port?\n\nAnswer: It is a Late Bottled Vintage: one year’s Port, aged longer in wood before bottling. With its age, it drinks beautifully now.\n\nAsked: Port with cheese?\n\nAnswer: A classic: sweet Port and salty cheese balance each other."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "The list prints Sandeman \"Late-Bottled\" Vintage 1999 at $75 and a Sandeman 1977, a vintage Port, at $275; ring by vintage and bin 19243. It may throw sediment; decant before pouring. Pour after the Cherries Jubilee flambé, never near the flame. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Dow’s Vintage Port 1985",
+      "field": "why",
+      "op": "set",
+      "value": "A pick for the Cheese Board: a 1985 Dow’s vintage Port has mellow sweetness for salty cheese and fruit and nut bread.",
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Dow’s Vintage Port 1985",
+      "field": "kept",
+      "op": "set",
+      "value": [
+        {
+          "q": "How do I pour it?",
+          "a": "I open it. Show the label and say Dow’s, Vintage Port, 1985. It stands upright ahead; an old cork comes out with a two-prong opener or port tongs, and it is decanted off the crust just before pouring. Serve it at 60 to 64°F in port glasses, small pours, the host last. Say: “Dow’s 1985: mellow vintage Port, dried plum and cedar.”"
+        },
+        {
+          "q": "How do I sell it?",
+          "a": "Offer it at Bubbles when a table orders the cheese board and is celebrating, to a Port lover, or to a guest marking a 1985 birthday. From the Sandeman LBV, it is the grand step. Say: “Dow’s 1985 is vintage Port, dried plum and cedar, mellow and long with the cheese.”"
+        },
+        {
+          "q": "Tell me about it.",
+          "a": "Dow’s 1985 Vintage Port is a pick for the Cheese Board: bin 19221, $260.\n\nDow’s, DOWZ, is a Port house owned by the Symington family, with Quinta do Bomfim as its home estate in the Douro Valley of Portugal. Among the great houses, Dow’s is known for a drier style of vintage Port. Vintage Port is made only in declared years, bottled young and aged in bottle, where it throws a crust; 1985 was a declared year.\n\nAt forty-one years it is a garnet turning tawny at the rim. It tastes of dried plum, fig, raisin, cedar and spice with a little chocolate, sweet but mellow, the tannin softened into a long finish.\n\nIt is on the list as mature vintage Port for a celebration, and the cheese board is its natural partner. The sweetness balances salty cheese, and its drier edge stays fresh beside the seasonal chutney, Brennan’s honey and the fruit and nut bread."
+        },
+        {
+          "q": "What do guests ask?",
+          "a": "Asked: Why Port with cheese?\n\nAnswer: Sweet Port balances salty cheese, and the fruit loves chutney and nut bread; it is a classic.\n\nAsked: Is Dow’s sweet?\n\nAnswer: Sweet, but Dow’s style is a little drier than other houses, so it stays fresh.\n\nAsked: Forty-one years old, is it still good?\n\nAnswer: Vintage Port is made to age for decades; I decant it off the crust."
+        },
+        {
+          "q": "What should I watch for?",
+          "a": "Dow’s has four vintage Ports printed: 1985 at $260, 1994 at $250, 2000 at $165 and a 2000 half at $120. Ring by vintage and bin 19221. The cheese board is a Bubbles snack, so whether this Port is poured there is a lineup question. Allergens: read the service note and confirm at lineup."
+        }
+      ],
+      "reason": "Corrections 0c, row 14: the words first pick are refused where no served dish names this wine first (the first pick lint); the dish keeps its place, said as a pick",
+      "source": "the pack"
+    },
+    {
+      "target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+      "field": "lines.s10",
+      "op": "replace",
+      "value": {
+        "from": "With your hanger steak",
+        "to": "With your Creole-spiced hanger steak"
+      },
+      "reason": "Corrections 0c, row 14: the Moulin d’Issan is the first pick for the daytime Creole-Spiced Hanger Steak, and its lines now say which hanger steak (the dinner Creole Hanger Steak has the Durban first)",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+      "field": "lines.s20",
+      "op": "replace",
+      "value": {
+        "from": "With your hanger steak",
+        "to": "With your Creole-spiced hanger steak"
+      },
+      "reason": "Corrections 0c, row 14: the Moulin d’Issan is the first pick for the daytime Creole-Spiced Hanger Steak, and its lines now say which hanger steak (the dinner Creole Hanger Steak has the Durban first)",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+      "field": "lines.s45",
+      "op": "replace",
+      "value": {
+        "from": "You have the hanger steak,",
+        "to": "You have the Creole-spiced hanger steak,"
+      },
+      "reason": "Corrections 0c, row 14: the Moulin d’Issan is the first pick for the daytime Creole-Spiced Hanger Steak, and its lines now say which hanger steak (the dinner Creole Hanger Steak has the Durban first)",
+      "source": "the pack: the served dishes pairing.wineId"
+    },
+    {
+      "target": "wine:Château Roumieu Sauternes 2024",
+      "field": "lines.s10",
+      "op": "replace",
+      "value": {
+        "from": "With your bread pudding",
+        "to": "With your New Orleans bread pudding"
+      },
+      "reason": "Corrections 0c, row 14: the Roumieu lines say which bread pudding, the New Orleans one the dessert menu prints it with, since the Christmas Eve Panettone Bread Pudding is served beside it",
+      "source": "the dessert menu of 29 November 2026; the pack: the served dishes"
+    },
+    {
+      "target": "wine:Château Roumieu Sauternes 2024",
+      "field": "lines.s20",
+      "op": "replace",
+      "value": {
+        "from": "With your bread pudding",
+        "to": "With your New Orleans bread pudding"
+      },
+      "reason": "Corrections 0c, row 14: the Roumieu lines say which bread pudding, the New Orleans one the dessert menu prints it with, since the Christmas Eve Panettone Bread Pudding is served beside it",
+      "source": "the dessert menu of 29 November 2026; the pack: the served dishes"
+    },
+    {
+      "target": "wine:Château Roumieu Sauternes 2024",
+      "field": "lines.s45",
+      "op": "replace",
+      "value": {
+        "from": "You have the bread pudding,",
+        "to": "You have the New Orleans bread pudding,"
+      },
+      "reason": "Corrections 0c, row 14: the Roumieu lines say which bread pudding, the New Orleans one the dessert menu prints it with, since the Christmas Eve Panettone Bread Pudding is served beside it",
+      "source": "the dessert menu of 29 November 2026; the pack: the served dishes"
     }
   ]
 }

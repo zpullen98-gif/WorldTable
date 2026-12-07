@@ -433,7 +433,7 @@ describe('the spoken line lint', () => {
 			'Dominus Estate Napa Valley 2014',
 			'Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)',
 			'Opus One Napa Valley 2015 (375 ml)',
-			'Krug ‘Grand Cuvée’ Brut NV (375 ml)',
+			'Krug ‘Grande Cuvée’ Brut NV (375 ml)',
 			'Clos L’Église Pomerol 2019',
 			'Billecart-Salmon ‘Brennan’s 80th Anniversary’ Brut Sous Bois NV (1.5 L magnum)',
 			'Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009',
@@ -650,6 +650,17 @@ describe('the first pick lint (corrections 0c)', () => {
 		const w = vino('w1', { why: { value: 'First pick for the Agnolotti del Plin.' }, lines: { value: { s10: 'With your agnolotti del plin, the Miraja, with dark cherry and baked apple.' } } });
 		expect(run([w], [...dishes, dish('d4', 'Baked Apple', undefined, 'Starters')])).toEqual([]);
 		expect(run([w], [...dishes, dish('d5', 'Creole Tomato Tostada', undefined, 'Past menu items')])).toEqual([]);
+	});
+
+	it('reads the longest dish name first, and lets a line name the printed pair a why gives without the words first pick', () => {
+		const grits = [dish('g1', 'New Orleans Shrimp & Grits', 'w1'), dish('g2', 'Gulf Shrimp & Grits', undefined, 'Tasting menus')];
+		const w = vino('w1', { why: { value: 'First pick for New Orleans Shrimp & Grits.' }, lines: { value: { s45: 'You have the New Orleans Shrimp & Grits.' } } });
+		expect(run([w], grits)).toEqual([]);
+		const pair = [dish('p1', 'Pecan Mont Blanc', 'w1'), dish('p2', 'The Snickers')];
+		const printed = vino('w1', { why: { value: 'The dessert menu prints it as the pair for The Snickers.' }, lines: { value: { s10: 'With your Snickers, the Banyuls.' } } });
+		expect(run([printed], pair)).toEqual([]);
+		const claimed = vino('w1', { why: { value: 'First pick for The Snickers.' }, lines: { value: { s10: 'With your Snickers, the Banyuls.' } } });
+		expect(codes([claimed], pair)).toContain('first-pick-split');
 	});
 
 	it('reads the shipped pack without throwing, each finding in the one form', () => {

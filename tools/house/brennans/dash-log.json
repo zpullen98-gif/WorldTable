@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 244,
+	"count": 241,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -355,11 +355,6 @@
 			"after": "Shellfish (shrimp, crab, oysters) and pork (andouille). Gumbo is usually built on a roux, ask the kitchen about gluten. Mild to moderate spice. Breakfast tasting guests choose this or the turtle soup."
 		},
 		{
-			"path": "model.dishes[13].pairing.sayIt",
-			"before": "With gumbo I reach for Riesling — the C.H. Berres from the Mosel is light and bright, and it plays beautifully with the spice and the seafood.",
-			"after": "With gumbo I reach for Riesling, the C.H. Berres from the Mosel is light and bright, and it plays beautifully with the spice and the seafood."
-		},
-		{
 			"path": "model.dishes[13].pairing.serve",
 			"before": "Pour as the gumbo is fired. Taste this bottle at lineup so you can tell the guest honestly whether it’s dry or off-dry. Keep it well chilled — heat reads hotter with warm wine.",
 			"after": "Pour as the gumbo is fired. Taste this bottle at lineup so you can tell the guest honestly whether it’s dry or off-dry. Keep it well chilled, heat reads hotter with warm wine."
@@ -486,11 +481,6 @@
 			"path": "model.dishes[18].serviceNote",
 			"before": "Foie gras (some guests avoid it — ask the kitchen if it can be left off). Eggs, dairy; the waffle likely contains wheat flour — confirm for gluten. Rich — suggest a lighter starter alongside.",
 			"after": "Foie gras (some guests avoid it, ask the kitchen if it can be left off). Eggs, dairy; the waffle likely contains wheat flour, confirm for gluten. Rich, suggest a lighter starter alongside."
-		},
-		{
-			"path": "model.dishes[18].pairing.sayIt",
-			"before": "With the duck and maple, the Berres Riesling is lovely — bright acidity for the richness, ripe fruit for the syrup.",
-			"after": "With the duck and maple, the Berres Riesling is lovely, bright acidity for the richness, ripe fruit for the syrup."
 		},
 		{
 			"path": "model.dishes[18].pairing.whyThisWine",
@@ -935,11 +925,6 @@
 			"path": "model.wines[3].serve",
 			"before": "Serve 43–46°F in a tulip for the tasting’s 4 oz pours. Keep the open bottle stoppered and iced between courses; pour just before the Hussarde or the oysters land.",
 			"after": "Serve 43 to 46°F in a tulip for the tasting’s 4 oz pours. Keep the open bottle stoppered and iced between courses; pour just before the Hussarde or the oysters land."
-		},
-		{
-			"path": "model.wines[4].sayIt",
-			"before": "With anything spicy I love the Berres Riesling from the Mosel — light, bright acidity with ripe stone fruit that cools the heat.",
-			"after": "With anything spicy I love the Berres Riesling from the Mosel, light, bright acidity with ripe stone fruit that cools the heat."
 		},
 		{
 			"path": "model.wines[4].serve",

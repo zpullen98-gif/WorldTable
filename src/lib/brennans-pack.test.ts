@@ -257,6 +257,11 @@ describe("the Brennan's pack", () => {
 		// 02:25 edition of 1 December, the last that carried them.
 		const winter = Date.parse('2026-12-01T02:25:00.000Z') + 1;
 		for (const id of ['a-pdwoyu8y', 'a-xnowtmgr', 'a-mjt007oj', 'a-15tdqraa', 'a-lze37uee', 'a-5zw4zhpb', 'a-h5sibygy', 'a-wyv2b6b2', 'a-3qnbmu6z', 'a-5m0vcbeb', 'a-lbik03aq', 'a-bt1zxz8v']) later[id] = winter;
+		// Corrections 0c (7 December) answered three asks: whether Clos Sainte Hune is walled (now said as its 1.67
+		// hectare parcel) and the two Gainey appellation asks (the list of 28 November prints Sta. Rita Hills), each
+		// tombstoned a millisecond after the 05:19 edition of 6 December, the last that carried them.
+		const corrections0c = Date.parse('2026-12-06T05:19:00.000Z') + 1;
+		for (const id of ['a-1l2e0f0f', 'a-hi4neezo', 'a-9h0fritu']) later[id] = corrections0c;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});
