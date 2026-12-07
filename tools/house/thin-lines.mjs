@@ -12,7 +12,7 @@
    Runs from any directory. */
 
 import fs from 'node:fs';
-import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems, KEPT_CODES } from './engine.mjs';
+import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems, firstPickProblems, FIRST_PICK_CODES, KEPT_CODES } from './engine.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
@@ -55,4 +55,8 @@ const kr = (pre) => new Set(keptSide.filter((l) => l.startsWith(pre)).map((l) =>
 const kc = Object.fromEntries(KEPT_CODES.map((c) => [c, keptSide.filter((l) => l.includes(`: ${c}: `)).length]));
 console.log(`kept answers (a report): ${Object.entries(kc).map(([c, n]) => `${c} ${n}`).join(', ')}; ${kr('wines ')} wine(s), ${kr('dishes ')} dish(es), ${kr('cocktails ')} cocktail(s) with one`);
 if (args.includes('--spoken')) for (const l of keptSide) console.log('    ' + l);
+const firstSide = firstPickProblems(house, loadEngine(fail).isPast);
+const fc = Object.fromEntries(FIRST_PICK_CODES.map((c) => [c, firstSide.filter((l) => l.includes(`: ${c}: `)).length]));
+console.log(`first picks (a report): ${Object.entries(fc).map(([c, n]) => `${c} ${n}`).join(', ')}; ${new Set(firstSide.map((l) => l.split(': ')[0])).size} wine(s) with one`);
+if (args.includes('--spoken')) for (const l of firstSide) console.log('    ' + l);
 console.log(`thin-lines: ${REL(FILE)}: ${fatal.length} thin line(s), ${report.length} item(s) with an empty part (a report; exit 0)`);

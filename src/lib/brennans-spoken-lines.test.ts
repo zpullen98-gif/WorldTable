@@ -20,6 +20,8 @@ const engine = (await import(/* @vite-ignore */ pathToFileURL(join(ROOT, 'tools'
 	dishLineProblems: Lint;
 	guestLineProblems: Lint;
 	keptProblems: Lint;
+	firstPickProblems: Lint;
+	FIRST_PICK_CODES: string[];
 	SPOKEN_CODES: string[];
 };
 
@@ -612,5 +614,46 @@ describe('the guest line lint and the kept answer lint (lines 8)', () => {
 		expect(h.wines.filter((w) => served(w) && (w.kept || []).length).length).toBeGreaterThan(200);
 		expect(engine.guestLineProblems(h)).toEqual([]);
 		expect(engine.keptProblems(h)).toEqual([]);
+	});
+});
+
+describe('the first pick lint (corrections 0c)', () => {
+	const dish = (id: string, name: string, wineId?: string, section = 'Entrées') => ({ id, name, section, ...(wineId ? { pairing: { value: { wineId } } } : {}) });
+	const vino = (id: string, extra: Record<string, unknown> = {}) => ({ id, name: `Wine ${id}`, section: 'Reds', ...extra });
+	const run = (wines: unknown[], dishes: unknown[]) => engine.firstPickProblems({ wines, dishes, cocktails: [] });
+	const codes = (wines: unknown[], dishes: unknown[]) => run(wines, dishes).map((p) => (p.match(/: ([a-z-]+): /) || [])[1]);
+	const dishes = [dish('d1', 'Agnolotti del Plin', 'w1'), dish('d2', 'Creole Tomato Tostada'), dish('d3', 'Lamb Shank en Croûte')];
+
+	it('names the two codes and passes a wine whose why and lines name the dish that has it first', () => {
+		expect(engine.FIRST_PICK_CODES).toEqual(['first-pick-empty', 'first-pick-split']);
+		const w = vino('w1', { why: { value: 'First pick for the Agnolotti del Plin.' }, lines: { value: { s10: 'With your agnolotti del plin, the Miraja.', s45: 'You have the agnolotti del plin, so I would pour it.' } } });
+		expect(run([w], dishes)).toEqual([]);
+	});
+
+	it('first-pick-empty: the words first pick where no served dish has the wine first', () => {
+		const w = vino('w2', { why: { value: 'A first pick for the Roost Burger.' }, kept: [{ q: 'Tell me about it.', a: 'It is a first pick for burgers.' }], serviceNote: 'Confirm at lineup.' });
+		expect(codes([w], dishes)).toEqual(['first-pick-empty', 'first-pick-empty']);
+		expect(codes([vino('w2', { why: { value: 'The value bottle for the Lamb Shank en Croûte.' } })], dishes)).toEqual([]);
+		expect(codes([vino('w2', { section: 'Past wines', why: { value: 'First pick for X.' } })], dishes)).toEqual([]);
+	});
+
+	it('first-pick-split: the why or a line names a dish the list does not hold, or they name different dishes', () => {
+		const split = vino('w1', { why: { value: 'First pick for the Creole Tomato Tostada.' }, lines: { value: { s45: 'You have the creole tomato tostada, so I would pour it.' } } });
+		expect(codes([split], dishes)).toContain('first-pick-split');
+		const lines = vino('w1', { why: { value: 'First pick for the Agnolotti del Plin.' }, lines: { value: { s10: 'With your creole tomato tostada, the Miraja.' } } });
+		expect(run([lines], dishes)).toEqual(['wines Wine w1: first-pick-split: lines.s10 names Creole Tomato Tostada, which does not have this wine first']);
+		const different = vino('w1', { why: { value: 'First pick for the Agnolotti del Plin.' }, lines: { value: { s45: 'You have the creole tomato tostada, so I would pour it.' } } });
+		expect(run([different], dishes)).toContain('wines Wine w1: first-pick-split: why and lines.s45 name different dishes');
+	});
+
+	it('a flavour that shares a dish name is no dish, and a past dish is never named', () => {
+		const w = vino('w1', { why: { value: 'First pick for the Agnolotti del Plin.' }, lines: { value: { s10: 'With your agnolotti del plin, the Miraja, with dark cherry and baked apple.' } } });
+		expect(run([w], [...dishes, dish('d4', 'Baked Apple', undefined, 'Starters')])).toEqual([]);
+		expect(run([w], [...dishes, dish('d5', 'Creole Tomato Tostada', undefined, 'Past menu items')])).toEqual([]);
+	});
+
+	it('reads the shipped pack without throwing, each finding in the one form', () => {
+		const pack = JSON.parse(readFileSync(PACK, 'utf8')).house;
+		for (const p of engine.firstPickProblems(pack)) expect(p).toMatch(/^wines .+: (first-pick-empty|first-pick-split): /);
 	});
 });

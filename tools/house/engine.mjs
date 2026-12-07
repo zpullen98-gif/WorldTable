@@ -1499,6 +1499,56 @@ export function keptProblems(house, isPast) {
 	}
 	return out;
 }
+/* THE FIRST PICK LINT (corrections 0c, row 14): a served wine's first pick list is the served dishes whose
+   pairing names it first (pairing.value.wineId). Two codes, each as "wines <name>: <code>: ...":
+   first-pick-empty, the words "first pick" in the wine's why, profile, guest, serviceNote, kept answers or
+   lines where that list is empty (a bottle tier is the value, classic or celebration bottle, never a first
+   pick); and first-pick-split, the why or the lines naming a served dish the list does not hold, or the why
+   and the forty-five naming different dishes (the why and the lines say the same first pick). A dish is
+   named by its whole name, or by its name less the first or the last word when that leaves two words or more,
+   and in a line only after "the", "your", "with", "for" or "have" (a flavour that shares a dish's name is no dish).
+   A report, as the other line lints are. */
+export const FIRST_PICK_CODES = ['first-pick-empty', 'first-pick-split'];
+export function firstPickProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const kv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : undefined);
+	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+	const served = (house.dishes || []).filter((d) => d && d.name && !past(d));
+	const keysOf = (name) => {
+		const w = fold(name).trim().split(' ').filter((x) => x && x !== 'the');
+		const keys = new Set([' ' + w.join(' ') + ' ']);
+		if (w.length >= 3) { keys.add(' ' + w.slice(1).join(' ') + ' '); keys.add(' ' + w.slice(0, -1).join(' ') + ' '); }
+		return [...keys];
+	};
+	const named = served.map((d) => ({ d, keys: keysOf(d.name) }));
+	const CUE = /(?:^| )(?:your|the|have|with|for|first pick for|first pick with) $/;
+	const dishesIn = (text, listed = false) => { const f = fold(text); return new Set(named.filter((n) => n.keys.some((k) => { let at = f.indexOf(k); while (at >= 0) { if (listed || CUE.test(f.slice(0, at + 1))) return true; at = f.indexOf(k, at + 1); } return false; })).map((n) => n.d.id)); };
+	const FIRST = /\bfirst pick\b/i;
+	for (const w of house.wines || []) {
+		if (past(w)) continue;
+		const at = `wines ${w.name}`;
+		const picks = new Set(served.filter((d) => { const p = kv(d.pairing); return p && p.wineId === w.id; }).map((d) => d.id));
+		const L = kv(w.lines) || {};
+		const fields = [['why', kv(w.why)], ['profile', kv(w.profile)], ['guest', kv(w.guest)], ['serviceNote', w.serviceNote], ['lines.s10', L.s10], ['lines.s20', L.s20], ['lines.s45', L.s45], ['lines.sale', L.sale]];
+		for (const n of w.kept || []) if (n && typeof n.a === 'string') fields.push([`kept "${n.q}"`, n.a]);
+		if (!picks.size) {
+			for (const [k, v] of fields) if (typeof v === 'string' && FIRST.test(v)) out.push(`${at}: first-pick-empty: ${k} says "first pick" but no served dish names this wine first`);
+			continue;
+		}
+		const why = typeof kv(w.why) === 'string' ? kv(w.why) : '';
+		const whyDishes = dishesIn(why, true);
+		for (const id of whyDishes) if (FIRST.test(why) && !picks.has(id)) out.push(`${at}: first-pick-split: why names ${served.find((d) => d.id === id).name}, which does not have this wine first`);
+		const s45 = typeof L.s45 === 'string' ? L.s45 : '';
+		const lineDishes = dishesIn(s45);
+		if (whyDishes.size && lineDishes.size && ![...whyDishes].some((id) => lineDishes.has(id))) out.push(`${at}: first-pick-split: why and lines.s45 name different dishes`);
+		for (const k of ['s10', 's20', 's45']) {
+			const ds = dishesIn(typeof L[k] === 'string' ? L[k] : '');
+			if (ds.size && ![...ds].some((id) => picks.has(id))) out.push(`${at}: first-pick-split: lines.${k} names ${[...ds].map((id) => served.find((d) => d.id === id).name).join(', ')}, which does not have this wine first`);
+		}
+	}
+	return out;
+}
 /* The counts by code, every code present (0 where nothing is found). */
 export function spokenLineCounts(problems) {
 	const out = Object.fromEntries(SPOKEN_CODES.map((c) => [c, 0]));
