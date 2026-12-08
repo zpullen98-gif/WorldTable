@@ -31,7 +31,7 @@
 		{
 			"target": "dish:The Snickers",
 			"field": "pairing.sayIt",
-			"value": "With the Snickers, we pour the Chapoutier Banyuls, a sweet red from the south of France made like Port. With chocolate and caramel, it’s the classic.",
+			"value": "With the Snickers, we pour the Chapoutier Banyuls, a sweet red from the south of France made like Port. Its sweetness keeps the chocolate and caramel from turning the wine bitter.",
 			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
 			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
 		},
@@ -251,7 +251,7 @@
 			"op": "replace",
 			"value": {
 				"from": "The Dr. Hermann Auslese is the pour: it carries pineapple and honey notes of its own, so the wine mirrors the tart, and it stays bright enough to cut the pastry and the custard.",
-				"to": "The Royal Tokaji is the pour the dessert menu prints: honey and apricot with the bright acidity of Furmint, sweeter than the tart, so it cuts the pastry and the custard. The Dr. Hermann Auslese, which carries pineapple and honey notes of its own, is the second choice."
+				"to": "The Royal Tokaji is the pour the dessert menu prints: honey and apricot with the bright acidity of Furmint, sweeter than the tart, and bright enough to cut the pastry and the custard. The Dr. Hermann Auslese, which carries pineapple and honey notes of its own, is the second choice."
 			},
 			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
 			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
@@ -316,7 +316,7 @@
 		{
 			"target": "dish:New Orleans Bread Pudding",
 			"field": "pairing.whyThisWine",
-			"value": "Bread pudding is rich and sweet, so I like a Sauternes, the great sweet wine of Bordeaux. It tastes of honey, apricot and candied orange, and it keeps this very rich dessert bright.",
+			"value": "Bread pudding is rich and sweet, so I like a Sauternes, the sweet white of Bordeaux. It tastes of honey, apricot and candied orange, and it keeps this very rich dessert bright.",
 			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
 			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
 		},
@@ -459,14 +459,14 @@
 		{
 			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
 			"field": "pairs",
-			"value": "Baked apple, the sweet breakfast starters (trifle, French toast), and a second choice for the Bananas Foster, bread pudding, lemon tart and pineapple tarte Tatin.",
+			"value": "Baked apple, French toast and Satsuma pancakes at breakfast, and a second choice for the Bananas Foster, bread pudding, lemon tart and pineapple tarte Tatin.",
 			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
 			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
 		},
 		{
 			"target": "wine:Dr. Hermann ‘Erdener Prälat’ Riesling Auslese 2014 (375 ml)",
 			"field": "goesWith",
-			"value": "Baked apple, the sweet breakfast starters (trifle, French toast), and a second choice for the Bananas Foster, bread pudding, lemon tart and pineapple tarte Tatin.",
+			"value": "Baked apple, French toast and Satsuma pancakes at breakfast, and a second choice for the Bananas Foster, bread pudding, lemon tart and pineapple tarte Tatin.",
 			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
 			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
 		},
@@ -539,6 +539,36 @@
 			"field": "parts.sides",
 			"value": "the sweet starters, and the second choice beside the dessert plates",
 			"reason": "The owner's ruling of 7 December 2026: where a served dessert's pair printed on the dessert menu of 29 November 2026 differs from the pack's first pick, the printed pair is the first pick and the pack's old pick the second choice",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-cv0xo7k4",
+				"was": "the ask whether the Banyuls and the Jadot Beaune are poured à la carte, which named the Snickers coffee only",
+				"tombstone": "2026-12-07T15:00:00.001Z"
+			},
+			"reason": "The owner's ruling of 7 December 2026 makes the dessert menu's printed pair the Snickers' first pick, so the Snickers is no longer coffee only and its pairing no longer waits on the La Tour Vieille Banyuls. The ask leaves under a tombstone one millisecond after the last edition that carried it, and the same question without the Snickers takes its place, the wine director's to answer.",
+			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Are the La Tour Vieille Banyuls and the Jadot Beaune poured à la carte, at breakfast and at dinner, and at what price per 2 to 3 oz? If not, the coffee cake and the Cherries Jubilee are coffee only, and the Chateaubriand's second choice becomes the Moulin d'Issan.",
+				"askWhom": "manager",
+				"items": [
+					"Domaine La Tour Vieille Banyuls Reserva NV",
+					"Louis Jadot Beaune 1er Cru 2023",
+					"Café Brûlot Coffee Cake",
+					"Cherries Jubilee",
+					"Roasted Chateaubriand",
+					"Redfish Véronique"
+				],
+				"blocksField": "pairing"
+			},
+			"reason": "The owner's ruling of 7 December 2026: the Snickers takes the Chapoutier Banyuls the dessert menu prints, so it leaves this question; a training guide must not teach a server to offer a wine the house may not sell by the glass, so the rest still blocks the pairing until answered, and a price and a policy are the wine director's.",
 			"source": "the dessert menu of 29 November 2026 (pages/brennansneworleans-dessert-2026-11-29.txt); the owner's ruling of 7 December 2026"
 		}
 	]
