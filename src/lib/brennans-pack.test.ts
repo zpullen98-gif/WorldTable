@@ -262,6 +262,10 @@ describe("the Brennan's pack", () => {
 		// tombstoned a millisecond after the 05:19 edition of 6 December, the last that carried them.
 		const corrections0c = Date.parse('2026-12-06T05:19:00.000Z') + 1;
 		for (const id of ['a-1l2e0f0f', 'a-hi4neezo', 'a-9h0fritu']) later[id] = corrections0c;
+		// The pours edition (Wave 3, 8 December) retired the ask that named the Snickers coffee only, since the owner's
+		// ruling gives the Snickers the dessert menu's Banyuls; tombstoned a millisecond after the 15:00 edition of
+		// 7 December, the last that carried it, and filed again without the Snickers.
+		later['a-cv0xo7k4'] = Date.parse('2026-12-07T15:00:00.000Z') + 1;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});

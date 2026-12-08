@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 241,
+	"count": 231,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -763,18 +763,6 @@
 			"override": 7153
 		},
 		{
-			"path": "model.dishes[41].pairing.sayIt",
-			"before": "If you’d like a glass, a Mosel Auslese is gorgeous with it — honeyed and tropical, but bright. Or it’s a natural match with our coffee and chicory.",
-			"after": "If you’d like a glass, a Mosel Auslese is gorgeous with it, honeyed and tropical, but bright. Or it’s a natural match with our coffee and chicory.",
-			"override": 5383
-		},
-		{
-			"path": "model.dishes[41].pairing.serve",
-			"before": "Pour before the flambé starts, so no glass is set down near the flame. 375 ml half-bottle, 2–3 oz pours in a small glass, 45–50°F. The breakfast tasting includes coffee and chicory here. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"after": "Pour before the flambé starts, so no glass is set down near the flame. 375 ml half-bottle, 2 to 3 oz pours in a small glass, 45 to 50°F. The breakfast tasting includes coffee and chicory here. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"override": 1511
-		},
-		{
 			"path": "model.dishes[41].pairing.zeroProofText",
 			"before": "Congregation Coffee & Chicory, as the breakfast tasting pours it — roast and bitterness balance the caramel.",
 			"after": "Congregation Coffee & Chicory, as the breakfast tasting pours it, roast and bitterness balance the caramel."
@@ -822,30 +810,9 @@
 			"after": "Bread pudding, bread baked in a sweet custard"
 		},
 		{
-			"path": "model.dishes[43].pairing.sayIt",
-			"before": "With the bread pudding, a glass of Mosel Auslese — honeyed and sweet, with enough acidity to keep it bright.",
-			"after": "With the bread pudding, a glass of Mosel Auslese, honeyed and sweet, with enough acidity to keep it bright."
-		},
-		{
-			"path": "model.dishes[43].pairing.serve",
-			"before": "375 ml half-bottle, 2–3 oz pours in a small dessert or white glass, 45–50°F. Pour as the dessert order fires. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"after": "375 ml half-bottle, 2 to 3 oz pours in a small dessert or white glass, 45 to 50°F. Pour as the dessert order fires. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"override": 1512
-		},
-		{
 			"path": "model.dishes[43].pairing.zeroProofText",
 			"before": "New Orleans–style coffee with chicory: roast and bitterness cut the caramel’s sweetness.",
 			"after": "New Orleans-style coffee with chicory: roast and bitterness cut the caramel’s sweetness."
-		},
-		{
-			"path": "model.dishes[44].pairing.sayIt",
-			"before": "With the Snickers, we pour Banyuls — a sweet fortified red from France. With chocolate and caramel, it’s the classic.",
-			"after": "With the Snickers, we pour Banyuls, a sweet fortified red from France. With chocolate and caramel, it’s the classic."
-		},
-		{
-			"path": "model.dishes[44].pairing.whyThisWine",
-			"before": "Chocolate makes most wines taste bitter, but Banyuls — a sweet red from the south of France — has its own cocoa and cherry flavors. With caramel and peanuts, it’s a grown-up candy bar.",
-			"after": "Chocolate makes most wines taste bitter, but Banyuls, a sweet red from the south of France, has its own cocoa and cherry flavors. With caramel and peanuts, it’s a grown-up candy bar."
 		},
 		{
 			"path": "model.dishes[44].pairing.zeroProofText",
@@ -859,31 +826,9 @@
 			"override": 7156
 		},
 		{
-			"path": "model.dishes[45].pairing.sayIt",
-			"before": "Citrus desserts are hard on wine, but a sweet Mosel Riesling loves them — the Auslese has the acidity to match.",
-			"after": "Citrus desserts are hard on wine, but a sweet Mosel Riesling loves them, the Auslese has the acidity to match."
-		},
-		{
-			"path": "model.dishes[45].pairing.serve",
-			"before": "375 ml half-bottle, 2–3 oz pours, 45–50°F in a small dessert or white glass. Pour as the dessert fires. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"after": "375 ml half-bottle, 2 to 3 oz pours, 45 to 50°F in a small dessert or white glass. Pour as the dessert fires. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"override": 1513
-		},
-		{
 			"path": "model.dishes[46].parts.technique",
 			"before": "charred and caramelized, tarte Tatin–style",
 			"after": "charred and caramelized, tarte Tatin-style"
-		},
-		{
-			"path": "model.dishes[46].pairing.sayIt",
-			"before": "With the pineapple, a Mosel Auslese is lovely — it has pineapple and honey notes of its own, and it stays bright.",
-			"after": "With the pineapple, a Mosel Auslese is lovely, it has pineapple and honey notes of its own, and it stays bright."
-		},
-		{
-			"path": "model.dishes[46].pairing.serve",
-			"before": "375 ml half-bottle, 2–3 oz pours, 45–50°F in a small dessert or white glass; pour as dessert is fired. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"after": "375 ml half-bottle, 2 to 3 oz pours, 45 to 50°F in a small dessert or white glass; pour as dessert is fired. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"override": 1514
 		},
 		{
 			"path": "model.wines[0].sayIt",
@@ -1069,11 +1014,6 @@
 			"override": 3959
 		},
 		{
-			"path": "model.wines[18].goesWith",
-			"before": "Bananas Foster, bread pudding, the lemon tart, pineapple tarte Tatin — and the sweet breakfast starters: trifle, French toast, baked apple.",
-			"after": "Bananas Foster, bread pudding, the lemon tart, pineapple tarte Tatin, and the sweet breakfast starters: trifle, French toast, baked apple."
-		},
-		{
 			"path": "model.wines[18].serve",
 			"before": "Serve 45–50°F in a small white or dessert glass, 2–3 oz pours — the 375 ml half-bottle gives about four. Recork and refrigerate; tartrate crystals in older Riesling are harmless.",
 			"after": "Serve 45 to 50°F in a small white or dessert glass, 2 to 3 oz pours, the 375 ml half-bottle gives about four. Recork and refrigerate; tartrate crystals in older Riesling are harmless."
@@ -1121,6 +1061,12 @@
 			"path": "model.cocktails[4].serviceNote",
 			"before": "Dairy; alcohol. Confirm the Blender’s Reserve story at lineup before telling it — the menu names it only as Brennan’s Blender’s Reserve Don Q Rum. Other dessert cocktails: Tiramisu ($11), Affogato ($16).",
 			"after": "Dairy; alcohol. Confirm the Blender’s Reserve story at lineup before telling it, the menu names it only as Brennan’s Blender’s Reserve Don Q Rum. Other dessert cocktails: Tiramisu ($11), Affogato ($16)."
+		},
+		{
+			"path": "model.tastings[0].note",
+			"before": "Tasting portions of each course and all listed drinks included. Do not double-pour the included Champagne. Watch the table's intake: a milk punch, a Bloody Bull, 4 oz of Champagne and 4 oz of Pinot Gris before a rum flambé is roughly four drinks in a morning, so offer a spirit-free drink, the Sunrise, in place of any pour without being asked; the tasting price does not change. The Champagne on the Hussarde course is Charles Lafitte Brut, 4 oz, as the guide and the menu of 29 November 2026 both print; confirm the bottle at lineup. The fourth course is Gulf Shrimp & Grits with 4 oz of Pierre Sparr Pinot Gris Alsace 2023; confirm the Pinot Gris at lineup, since the Binwise list carries none.  The arc, said as the first drink lands: the morning runs from a cream cocktail to a coffee. A milk punch opens, a Bloody Bull brings spice with the second course, and dry Champagne lifts the Hussarde. A round Pinot Gris meets the shrimp and grits, and chicory coffee closes.",
+			"after": "Tasting portions of each course and all listed drinks included. Do not double-pour the included Champagne. Watch the table's intake: a milk punch, a Bloody Bull, 4 oz of Champagne and 4 oz of Pinot Gris before a rum flambé is roughly four drinks in a morning, so offer a spirit-free drink, the Sunrise, in place of any pour without being asked; the tasting price does not change. The Champagne on the Hussarde course is Charles Lafitte Brut, 4 oz, as the guide and the menu of 29 November 2026 both print; confirm the bottle at lineup. The fourth course is Gulf Shrimp & Grits with 4 oz of Pierre Sparr Pinot Gris Alsace 2023; confirm the Pinot Gris at lineup, since the Binwise list carries none. The arc, said as the first drink lands: the morning runs from a cream cocktail to a coffee. A milk punch opens, a Bloody Bull brings spice with the second course, and dry Champagne lifts the Hussarde. A round Pinot Gris meets the shrimp and grits, and chicory coffee closes.",
+			"override": 10151
 		},
 		{
 			"path": "model.terms[0].toGuest",
