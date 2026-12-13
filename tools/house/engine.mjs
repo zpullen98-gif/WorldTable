@@ -1338,6 +1338,17 @@ export function thinLines(house) {
      age taken out of a line by a find and replace ("left Today its lees"). */
 export const SPOKEN_CODES = ['degree', 'glass', 'tier-word', 'third-person', 'past-dish', 'age-in-words', 'long-sentence', 'unsaid-sweetness', 'capital-today'];
 export const SPOKEN_SENTENCE_CAP = 25;
+/* The bare forms a past or changed plate leaves behind (the check of the menus of 13 December 2026):
+   a line can name an old plate without its whole name, "the tostada", "the raspberry French toast",
+   "the pecan bordelaise", "ricotta" on the agnolotti. Each form here is read as past-dish while no
+   served dish prints it in its name, description or ingredients, so a form comes back to life by
+   itself when a served plate prints it again. Lowercase, read on the folded text, word bounded. */
+export const PAST_FORMS = ['tostada', 'raspberry french toast', 'pecan bordelaise', 'ricotta', 'raspberry coulis', 'mascarpone mousse', 'cauliflower puree', 'cane syrup glazed peaches'];
+function pastFormsFor(house, past, fold) {
+	const kv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : m);
+	const printed = (house.dishes || []).filter((d) => !past(d)).map((d) => fold([d.name, kv(d.description), ...(Array.isArray(kv(d.ingredients)) ? kv(d.ingredients) : [])].filter((x) => typeof x === 'string').join(' '))).join(' ');
+	return PAST_FORMS.map((f) => ({ form: f, key: fold(f) })).filter((p) => !printed.includes(p.key));
+}
 const SPOKEN_KEYS = ['s10', 's20', 's45'];
 const NUM_WORD = '(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|a hundred)(?:[- ](?:one|two|three|four|five|six|seven|eight|nine))?';
 export const SPOKEN_RULES = {
@@ -1359,6 +1370,7 @@ export function spokenLineProblems(house, isPast) {
 	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
 	/* A past dish is named whole; a past name a served dish also bears (a dish carried over) is not read. */
 	const pastDishes = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	const pastForms = pastFormsFor(house, past, fold);
 	for (const w of house.wines || []) {
 		if (past(w)) continue;
 		const L = kv(w.lines);
@@ -1375,6 +1387,7 @@ export function spokenLineProblems(house, isPast) {
 			else if (k !== 's10' && !SPOKEN_RULES.person.test(s)) out.push(`${at}: third-person: lines.${k} speaks to nobody (no I, no you); he says "I" to the guest`);
 			const f = fold(s);
 			for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: lines.${k} names ${p.name}, which the house no longer serves`);
+			for (const p of pastForms) if (f.includes(p.key)) out.push(`${at}: past-dish: lines.${k} says "${p.form}", a plate the house no longer prints`);
 			for (const sentence of spokenSentences(s)) if (/\S\s+Today\b/.test(sentence)) out.push(`${at}: capital-today: lines.${k} has a capital Today in mid sentence`);
 			for (const sentence of spokenSentences(s)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: lines.${k} has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
 		}
@@ -1400,6 +1413,7 @@ export function dishLineProblems(house, isPast) {
 	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
 	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
 	const pastDishes = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	const pastForms = pastFormsFor(house, past, fold);
 	const read = (at, k, s, keys) => {
 		if (!s.trim()) return;
 		const hit = (re) => (s.match(re) || [])[0];
@@ -1412,6 +1426,7 @@ export function dishLineProblems(house, isPast) {
 		}
 		const f = fold(s);
 		for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: lines.${k} names ${p.name}, which the house no longer serves`);
+		for (const p of pastForms) if (f.includes(p.key)) out.push(`${at}: past-dish: lines.${k} says "${p.form}", a plate the house no longer prints`);
 		if (full) {
 			for (const sentence of spokenSentences(s)) if (/\S\s+Today\b/.test(sentence)) out.push(`${at}: capital-today: lines.${k} has a capital Today in mid sentence`);
 			for (const sentence of spokenSentences(s)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: lines.${k} has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
@@ -1444,6 +1459,7 @@ export function guestLineProblems(house, isPast) {
 	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
 	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
 	const pastDishes = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	const pastForms = pastFormsFor(house, past, fold);
 	for (const [list, label] of [[house.wines, 'wines'], [house.dishes, 'dishes'], [house.cocktails, 'cocktails']]) {
 		for (const r of list || []) {
 			if (past(r)) continue;
@@ -1457,6 +1473,7 @@ export function guestLineProblems(house, isPast) {
 			for (const sentence of spokenSentences(g)) { const m = /\bvines?\b/i.test(sentence) ? null : (sentence.match(SPOKEN_RULES['age-in-words']) || [])[0]; if (m) out.push(`${at}: age-in-words: guest says "${m}"`); }
 			const f = fold(g);
 			for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: guest names ${p.name}, which the house no longer serves`);
+			for (const p of pastForms) if (f.includes(p.key)) out.push(`${at}: past-dish: guest says "${p.form}", a plate the house no longer prints`);
 			for (const sentence of spokenSentences(g)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: guest has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
 		}
 	}

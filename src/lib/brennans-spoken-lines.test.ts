@@ -83,6 +83,14 @@ describe('the spoken line lint', () => {
 		expect(engine.spokenLineProblems(house([wine({ s20: GOOD.s20 + ' With the Eggs Owen.' })], dishes), () => false)).toEqual([]);
 	});
 
+	it('past-dish: a bare form of a plate the house no longer prints, until a served plate prints it again', () => {
+		const dishes = [{ name: 'Pecan Redfish', section: 'Entrées', description: 'Carrot Emulsion, Braised Chicory, Pecan Chermoula' }];
+		expect(codes(house([wine({ s20: GOOD.s20 + ' It meets the pecan bordelaise.' })], dishes))).toEqual(['past-dish']);
+		expect(codes(house([wine({ s45: GOOD.s45 + ' With your tostada, too.' })], dishes))).toEqual(['past-dish']);
+		const printed = [...dishes, { name: 'Ravioli', section: 'Entrées', description: 'Ricotta, Spinach' }];
+		expect(codes(house([wine({ s20: GOOD.s20 + ' It lifts the ricotta.' })], printed))).toEqual([]);
+	});
+
 	it("age-in-words: the wine's age said aloud, never the making or the vines", () => {
 		for (const said of ['It is ten years old today.', 'At twelve years it sings.', 'With fourteen years it has softened.', 'Twelve years on, it is round.', 'It has eighty years behind it.']) {
 			expect(codes(house([wine({ s45: GOOD.s45 + ' ' + said })])), said).toEqual(['age-in-words']);
