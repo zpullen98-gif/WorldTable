@@ -1,0 +1,181 @@
+{
+ "slug": "fried-artichokes",
+ "name": "Fried Artichokes",
+ "menu": "Dinner, Appetizers",
+ "printed": "Pumpkin Romesco, Pepita Crisp, Grana Padano $14.00",
+ "say": {
+  "Romesco": "roh-MESS-koh",
+  "Pepita": "peh-PEE-tah",
+  "Grana Padano": "GRAH-nah pah-DAH-noh"
+ },
+ "whatItIs": "Artichokes cooked by frying, with three companions the page prints: a pumpkin romesco, a pepita crisp and Grana Padano. It stands among the Dinner appetizers at $14.00 and is new on the page of 13 December 2026. The page prints no cut, coating, oil or method, so whether the artichokes are hearts or quarters, floured or battered, and whether the cheese is grated or shaved, is for the kitchen.",
+ "history": [
+  {
+   "claim": "Romesco is a Catalan sauce. Its classic version is built on tomato, dried or roasted peppers and nuts, most often almonds with hazelnuts, with garlic, bread and olive oil. Accounts of where in Catalonia it began differ, so the house says only that it is Catalan. The page prints a pumpkin romesco: what else is in it is not printed.",
+   "when": "as sources give it",
+   "sources": [
+    "El Nacional (Catalan newspaper), authentic romesco sauce",
+    "Wikipedia: Romesco"
+   ]
+  },
+  {
+   "claim": "Grana Padano is a protected cheese of the Po Valley, made from raw cow's milk, partly skimmed by natural surface skimming, with salt, calf rennet and lysozyme; it cannot be sold as Grana Padano before nine months of ageing, and may not leave the production zone before then.",
+   "when": "specification of October 2022",
+   "sources": [
+    "Consorzio Tutela Grana Padano: Production specification (October 2022)",
+    "Consorzio Tutela Grana Padano: Ingredients"
+   ]
+  },
+  {
+   "claim": "Artichokes are hard on wine: cynarin makes the next sip taste oddly sweet or flat, and oak and tannin turn metallic. The house's answer, already in the pack for the Eggs Sardou, is a bone dry, high acid, unoaked, herbal white such as a Loire Sauvignon Blanc.",
+   "when": "house research",
+   "sources": [
+    "the pack's component Pairing past the artichoke (Eggs Sardou record)"
+   ]
+  }
+ ],
+ "classicMethod": [],
+ "classicMethodSources": [],
+ "components": [
+  {
+   "name": "Artichokes, fried",
+   "say": "",
+   "what": "The fleshy base and inner leaves of the globe artichoke, fried until crisp.",
+   "how": "Not printed. The house's Crispy artichokes on the Eggs Sardou are described as trimmed hearts coated and fried; whether these are the same is a lineup question.",
+   "onThePlate": "The crisp, savory base of the dish.",
+   "background": "The house's Crispy artichokes component says the coating is likely flour or breading and asks servers to check with the kitchen."
+  },
+  {
+   "name": "Pumpkin romesco",
+   "say": "roh-MESS-koh",
+   "what": "A romesco sauce made with pumpkin, as the page prints it.",
+   "how": "Not printed. Classic romesco uses roasted peppers, tomato and nuts; which of those this one keeps is for lineup.",
+   "onThePlate": "A thick, sweet and nutty sauce for dipping.",
+   "background": "Romesco is Catalan; see history."
+  },
+  {
+   "name": "Pepita crisp",
+   "say": "peh-PEE-tah",
+   "what": "A crisp made with pepitas, the hulled pumpkin seed.",
+   "how": "Not printed: it may be a brittle, a crumb or toasted seeds.",
+   "onThePlate": "Crunch and a toasted seed flavor.",
+   "background": "The house's Pepitas component: pepita is Mexican Spanish for the pumpkin seed, hulled, flat and green."
+  },
+  {
+   "name": "Grana Padano",
+   "say": "GRAH-nah pah-DAH-noh",
+   "what": "A hard, grainy, salty cheese of the Po Valley, aged at least nine months, milder and sweeter than Parmigiano Reggiano.",
+   "how": "Not printed whether it is grated or shaved.",
+   "onThePlate": "Salt and a savory finish.",
+   "background": "The Consorzio lists milk, salt, calf rennet and lysozyme; the lysozyme is extracted from hen egg whites. The Consorzio calls reactions in people with an egg allergy extremely rare but does not exclude them."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Romesco",
+   "say": "roh-MESS-koh",
+   "definition": "A Catalan sauce, classically tomato, peppers and nuts.",
+   "guest": "Romesco is a Catalan sauce, usually peppers, tomato and nuts. Ours is made with pumpkin.",
+   "kitchen": "Which peppers, which nuts and how smooth: ask the chef.",
+   "compare": "Not a mayonnaise or a salsa: it is thick, nutty and cooked or roasted."
+  },
+  {
+   "term": "Pepita",
+   "say": "peh-PEE-tah",
+   "definition": "The hulled pumpkin seed.",
+   "guest": "A pepita is a pumpkin seed, hulled and green.",
+   "kitchen": "Toasted dry or in a film of oil until it puffs and crackles.",
+   "compare": "Not the white-hulled seed of a jack-o'-lantern pumpkin."
+  }
+ ],
+ "taste": {
+  "richness": "medium: fried coating and cheese",
+  "fat": "medium: frying oil, cheese, nuts",
+  "acid": "low to medium: the artichoke itself is not sharp",
+  "salt": "medium to high: Grana Padano",
+  "sweetness": "medium: pumpkin",
+  "spice": "none printed",
+  "bitterness": "low: the artichoke",
+  "texture": "crisp outside, tender inside, a thick sauce and a crunch of seed",
+  "intensity": "medium"
+ },
+ "hardOnWine": "Artichoke makes a wine taste sweet or flat, and the pumpkin adds sweetness of its own, so a fruity or oaked wine tastes soft or bitter beside it.",
+ "pairingLogic": {
+  "styles": [
+   "Dry, high acid, unoaked, herbal white: a Loire Sauvignon Blanc, the house's rule for artichokes.",
+   "Very dry sparkling: bubbles and acid cut the fry and the salty cheese.",
+   "Dry Chenin Blanc, such as a Vouvray Sec: acidity for the artichoke, orchard fruit for the pumpkin."
+  ],
+  "avoid": "Oaked whites, tannic reds and sweet wines."
+ },
+ "guestQuestions": [
+  {
+   "q": "What is romesco?",
+   "a": "A Catalan sauce, usually peppers, tomato and nuts. Ours is made with pumpkin, and I can ask the kitchen what else is in it."
+  },
+  {
+   "q": "Is it vegetarian?",
+   "a": "No meat is printed, but Grana Padano is made with calf rennet, so a strict vegetarian should know. I will check the rest with the kitchen."
+  }
+ ],
+ "mixUps": [
+  {
+   "mixUp": "Crispy artichokes (Eggs Sardou)",
+   "tell": "Those sit under the eggs at breakfast and lunch; these are a dinner appetizer with a pumpkin romesco."
+  }
+ ],
+ "tableside": {
+  "s10": "I'd start with the Fried Artichokes: crisp and golden, with a sweet pumpkin romesco, a crunch of pumpkin seed and salty Grana Padano.",
+  "s20": "",
+  "s45": ""
+ },
+ "lineupAsks": [
+  "Are the artichokes hearts or quarters, and are they floured, battered or breaded?",
+  "What is in the pumpkin romesco: peppers, tomato, which nuts?",
+  "What is the pepita crisp: a brittle, a crumb or toasted seeds?",
+  "Is the Grana Padano shaved or grated, and is anything else on the plate?"
+ ],
+ "sources": [
+  {
+   "title": "Brennan's, Dinner menu (read 13 December 2026)",
+   "url": "https://www.brennansneworleans.com/menus/dinner/",
+   "kind": "primary: the restaurant's own menu",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "Consorzio Tutela Grana Padano, Ingredients (milk, salt, calf rennet, lysozyme from hen egg white; allergen note)",
+   "url": "https://www.granapadano.it/en-en/the-art-of-craftsmanship/the-iconic-product/ingredients/",
+   "kind": "primary: the protection consortium",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "Consorzio Tutela Grana Padano, Production specification (raw cow's milk, nine months minimum ageing, production zone)",
+   "url": "https://www.granapadano.it/public/file/SpecificationsGBOct2022-50252.pdf",
+   "kind": "primary: the appellation rules",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "El Nacional, Catalan dishes: authentic romesco sauce",
+   "url": "https://www.elnacional.cat/en/gastronomy/catalan-dishes-recipe-authentic-romesco-sauce_388780_102.html",
+   "kind": "secondary: a Catalan newspaper, used only for the word Catalan and the classic ingredients",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "The pack's components: Crispy artichokes, Pairing past the artichoke, Pepitas, Grana Padano",
+   "url": "",
+   "kind": "the house's own pack record (shipped edition of 8 December 2026)",
+   "read": "2026-12-13"
+  }
+ ],
+ "doubts": [
+  "No primary source describes this plate beyond the page: the coating, the cut and the romesco's makings are the kitchen's.",
+  "The origin of romesco inside Catalonia is told differently by different sources, so it is not said.",
+  "Whether the pepita crisp holds any gluten or tree nut is unconfirmed."
+ ],
+ "checked": {
+  "by": "the dishes writer; not yet read by the fact checker",
+  "date": "2026-12-13",
+  "verdict": "Unchecked: every claim below is sourced as listed; the method, the cut, the coating, the counts and the bread are the kitchen's and are filed as lineup asks.",
+  "sources": []
+ }
+}
