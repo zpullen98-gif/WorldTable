@@ -1,0 +1,159 @@
+{
+ "slug": "fig-and-prosciutto-french-toast",
+ "name": "Fig & Prosciutto French Toast",
+ "menu": "Breakfast and Lunch, Appetizers",
+ "printed": "Whipped Mascarpone Cheese, Crispy Prosciutto, Dried Fig Compote $21.00",
+ "say": {
+  "Mascarpone": "mas-kar-POH-nay",
+  "Prosciutto": "proh-SHOO-toh",
+  "Compote": "KOM-poht"
+ },
+ "whatItIs": "French toast with three companions the page prints: whipped mascarpone cheese, crispy prosciutto and a dried fig compote, at $21.00 among the Breakfast and Lunch appetizers. It replaces the Framboise French Toast on the page of 13 December 2026. The page names no bread: the Framboise was built on housemade citrus brioche, and the house does not assume the same here. It is sweet and salty at once, so it sits between the sweet starters and the savory ones.",
+ "history": [
+  {
+   "claim": "A compote is fruit cooked gently in sugar and a little liquid until soft; dried figs are first plumped in the liquid. The page prints a dried fig compote, not fresh figs.",
+   "when": "general",
+   "sources": [
+    "the page itself (Dried Fig Compote)"
+   ]
+  },
+  {
+   "claim": "The house already serves prosciutto on the Eggs Hussarde, where the page prints it beside housemade English muffins; the page does not name the prosciutto's origin or say how it is crisped.",
+   "when": "house record",
+   "sources": [
+    "Brennan's, Breakfast and Lunch menu (read 13 December 2026), Eggs Hussarde"
+   ]
+  },
+  {
+   "claim": "Mascarpone is a fresh cheese from Lombardy, made by setting cream with acid and draining it: rich, mild and spoonable.",
+   "when": "house research",
+   "sources": [
+    "the pack's component Mascarpone mousse (Framboise French Toast record)"
+   ]
+  }
+ ],
+ "classicMethod": [],
+ "classicMethodSources": [],
+ "components": [
+  {
+   "name": "French toast",
+   "say": "",
+   "what": "Bread soaked in a custard of eggs and milk or cream and cooked.",
+   "how": "Not printed: the bread, the soak and how it is cooked are for lineup.",
+   "onThePlate": "The soft, custardy base.",
+   "background": "The Framboise it replaces was made from housemade citrus brioche; this one is not confirmed."
+  },
+  {
+   "name": "Whipped mascarpone cheese",
+   "say": "mas-kar-POH-nay",
+   "what": "A rich Italian cream cheese, whipped.",
+   "how": "Not printed whether sweetened.",
+   "onThePlate": "A cool, creamy layer.",
+   "background": "See history."
+  },
+  {
+   "name": "Crispy prosciutto",
+   "say": "proh-SHOO-toh",
+   "what": "Dry cured ham, cooked until crisp.",
+   "how": "Not printed how it is crisped or its origin.",
+   "onThePlate": "Salt and crunch.",
+   "background": "The house serves prosciutto on the Eggs Hussarde."
+  },
+  {
+   "name": "Dried fig compote",
+   "say": "KOM-poht",
+   "what": "Dried figs cooked into a soft, sweet fruit sauce.",
+   "how": "Not printed.",
+   "onThePlate": "The sweet, jammy fruit.",
+   "background": "See history."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Compote",
+   "say": "KOM-poht",
+   "definition": "Fruit cooked slowly in sugar and liquid until soft.",
+   "guest": "A compote is fruit cooked gently in sugar until soft and spoonable, like a chunky jam.",
+   "kitchen": "Ask what the figs are cooked in and whether anything is added.",
+   "compare": "Softer and looser than jam."
+  },
+  {
+   "term": "Prosciutto",
+   "say": "proh-SHOO-toh",
+   "definition": "Italian dry cured ham.",
+   "guest": "Prosciutto is Italian ham, salted and cured, here cooked until crisp.",
+   "kitchen": "Ask the origin and how it is crisped.",
+   "compare": "Not cooked ham: it is cured raw."
+  }
+ ],
+ "taste": {
+  "richness": "high: custard, mascarpone",
+  "fat": "high",
+  "acid": "low",
+  "salt": "medium: prosciutto",
+  "sweetness": "medium high: compote, any sweetness in the cheese",
+  "spice": "none printed",
+  "bitterness": "low",
+  "texture": "soft toast, cool cream, jammy fruit, brittle ham",
+  "intensity": "medium high"
+ },
+ "hardOnWine": "Sweet and salty on one plate: a dry wine tastes tart against the compote, and a very sweet one is cloying against the ham.",
+ "pairingLogic": {
+  "styles": [
+   "Off dry Mosel Riesling: a little sweetness for the compote, acid for the cream, low alcohol for the morning; the house's glass pick for sweet and sharp plates.",
+   "Off dry or demi-sec bubbles for a celebration.",
+   "Chicory coffee without alcohol: the roast answers the sweetness."
+  ],
+  "avoid": "Dry Champagne and oaked whites: the compote leaves dry wine tart."
+ },
+ "guestQuestions": [
+  {
+   "q": "Is it sweet or savory?",
+   "a": "Both: sweet toast and fig, with crispy salty prosciutto."
+  },
+  {
+   "q": "Is it a dessert?",
+   "a": "It is on the starters, sweet and salty together, so it eats like a brunch plate."
+  }
+ ],
+ "mixUps": [
+  {
+   "mixUp": "Framboise French Toast",
+   "tell": "That was the raspberry and brioche starter at $16; this is the fig and prosciutto, at $21."
+  }
+ ],
+ "tableside": {
+  "s10": "",
+  "s20": "",
+  "s45": ""
+ },
+ "lineupAsks": [
+  "What is the bread: housemade brioche or another?",
+  "Is the mascarpone sweetened, and how is the prosciutto crisped and from where?",
+  "What are the dried figs cooked in, and is there alcohol in the compote?"
+ ],
+ "sources": [
+  {
+   "title": "Brennan's, Breakfast and Lunch menu (read 13 December 2026)",
+   "url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
+   "kind": "primary: the restaurant's own menu",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "The pack's components: Mascarpone mousse, Housemade citrus brioche; the Eggs Hussarde and Framboise French Toast records",
+   "url": "",
+   "kind": "the house's own pack record (shipped edition of 8 December 2026)",
+   "read": "2026-12-13"
+  }
+ ],
+ "doubts": [
+  "No primary source describes this plate beyond the page.",
+  "Nothing found from a producer on prosciutto or figs applies to this dish, so none is cited."
+ ],
+ "checked": {
+  "by": "the dishes writer; not yet read by the fact checker",
+  "date": "2026-12-13",
+  "verdict": "Unchecked: every claim below is sourced as listed; the method, the cut, the coating, the counts and the bread are the kitchen's and are filed as lineup asks.",
+  "sources": []
+ }
+}
