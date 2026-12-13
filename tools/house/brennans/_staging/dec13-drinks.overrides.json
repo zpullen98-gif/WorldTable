@@ -1,0 +1,656 @@
+{
+ "entries": [
+  {
+   "target": "cocktail:Little Mary",
+   "field": "spec",
+   "op": "set",
+   "value": [
+    "fig syrup",
+    "heavy cream",
+    "vanilla bean paste"
+   ],
+   "reason": "The page of 13 December 2026 prints Vanilla Bean Paste where the staff sheet printed Vanilla Bean",
+   "source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Winter Cocktails, Spirit-Free)"
+  },
+  {
+   "target": "cocktail:Little Mary",
+   "field": "ingredientsNamed",
+   "op": "set",
+   "value": [
+    "fig syrup",
+    "heavy cream",
+    "vanilla bean paste"
+   ],
+   "reason": "Follows the spec the page prints",
+   "source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Winter Cocktails, Spirit-Free)"
+  },
+  {
+   "target": "cocktail:George Bailey",
+   "field": "garnish",
+   "op": "set",
+   "value": "gingerbread Peep",
+   "reason": "The page prints one Gingerbread Peep; the staff sheet printed Peeps",
+   "source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Winter Cocktails, Spirit-Free)"
+  },
+  {
+   "target": "cocktail:Cousin Eddie",
+   "field": "serviceNote",
+   "op": "append",
+   "value": " The cocktails page of 13 December 2026 prints Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup and Holiday Sprinkles, without the banana liqueur the staff sheet of 1 December prints, and without the sheet’s asterisk. The spec here keeps the sheet’s banana liqueur until the bar says which is right: ask the bar whether banana liqueur is in the glass before you tell a guest with a banana allergy or dislike.",
+   "reason": "The page and the sheet disagree on one part; the pack keeps the fuller spec, says so, and asks the bar",
+   "source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Winter Cocktails, Spirit-Free); page:brennans-winter-cocktails-2026-sheet.txt"
+  },
+  {
+   "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+   "field": "meals",
+   "op": "set",
+   "value": [
+    "Breakfast & lunch",
+    "Dinner",
+    "Bubbles at Brennan's"
+   ],
+   "reason": "The Bubbles page of 13 December 2026 prints this bottle as a Bubbly Bottle at $95.00, originally $140; the card stays in its list section and gains the Bubbles meal",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+   "field": "prices",
+   "op": "set",
+   "value": [
+    {
+     "meal": "Bottle list",
+     "printed": "$140"
+    },
+    {
+     "meal": "Bubbles at Brennan's",
+     "printed": "$95.00"
+    },
+    {
+     "meal": "Originally",
+     "printed": "$140"
+    }
+   ],
+   "reason": "The Bubbles price and the original as the page prints them, beside the list price",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+   "field": "serviceNote",
+   "op": "append",
+   "value": " Bubbles at Brennan's price $95.00, originally $140, as the Bubbles page of 13 December 2026 prints it (Piper-Heidsieck \"Brennan's Essential\" Extra Brut Champagne FR NV); Monday to Friday, 2 to 6 pm, Roost Bar and courtyard. The list price of $140 is the page's original. Whether the $95.00 is sold outside Bubbles is a lineup question.",
+   "reason": "New on the Bubbles page of 13 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "Is there a Bubbles price?",
+    "a": "Yes. During Bubbles at Brennan's, weekdays from 2 to 6 in the Roost Bar and the courtyard, the bottle is $95.00 on the Bubbles page, against $140 originally. The glass stays $30. I check with the manager what the bottle costs outside those hours. Say: “Our own house Champagne, a very dry Extra Brut, and it is at the Bubbles price this afternoon.”"
+   },
+   "reason": "A server asked about the Bubbles price needs the figure, the hours and the line",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "section",
+   "op": "set",
+   "value": "Bubbles at Brennan's: Champagne bottles",
+   "reason": "Printed again on the Bubbles page of 13 December 2026 (Originally $150, $100.00): out of Past menu items",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "price",
+   "op": "set",
+   "value": "$100.00",
+   "reason": "The Bubbles price as printed; the original is carried beside it",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "bottle",
+   "op": "set",
+   "value": "$100.00",
+   "reason": "The Bubbles price as printed",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "prices",
+   "op": "set",
+   "value": [
+    {
+     "meal": "Bubbles at Brennan's",
+     "printed": "$100.00"
+    },
+    {
+     "meal": "Originally",
+     "printed": "$150"
+    }
+   ],
+   "reason": "The Bubbles price and the original as the page prints them",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "why",
+   "op": "set",
+   "value": "Pink Champagne from Reims at the Bubbles price, $100.00 against an original $150.",
+   "reason": "The standing line sells it again",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "guest",
+   "op": "set",
+   "value": "At Bubbles, a pink Champagne from Reims: dry and crisp with red berries, for a real celebration.",
+   "reason": "The old line called it the top rosé bottle; the page now prints two rosés and the Mirabelle is the other",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "serviceNote",
+   "op": "set",
+   "value": "Bubbles at Brennan's price $100.00, originally $150, as the Bubbles page of 13 December 2026 prints them; Monday to Friday, 2 to 6 pm, Roost Bar and courtyard. It left the page on 29 November 2026 (then $125, originally $165) and is printed again. Not on the Binwise list of 28 November 2026, so the $100.00 stands on the page alone. Whether it is sold outside Bubbles is a lineup question.",
+   "reason": "Replaces the figures of the first printing",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "goesWith",
+   "op": "set",
+   "value": "Salt and cheese at the bar: the Cheese Board, the French Fries and the Creole Spiced Nuts.",
+   "reason": "The crawfish meat pies and the popcorn shrimp of the old line: the meat pies are not on the current Bubbles snacks, so the bridge names the three snacks the page prints",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "pairs",
+   "op": "set",
+   "value": "Salt and cheese at the bar: the Cheese Board, the French Fries and the Creole Spiced Nuts.",
+   "reason": "Same",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "parts.sauce",
+   "op": "set",
+   "value": "pink Champagne from Reims at the Bubbles price",
+   "reason": "The old line said top rosé bottle",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "parts.sides",
+   "op": "set",
+   "value": "the Cheese Board, French Fries, spiced nuts",
+   "reason": "The meat pies are not on the Bubbles snacks",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "lines.s10",
+   "op": "set",
+   "value": "With your Cheese Board, the Pommery Rosé: a dry pink Champagne from Reims with red berries and fine bubbles.",
+   "reason": "Served again: a dish bridge on a dish the page prints",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "lines.s20",
+   "op": "set",
+   "value": "For your Cheese Board, I would open the Pommery Rosé, a dry pink Champagne from Reims. It has red berry fruit, fine bubbles and a crisp finish. That crisp finish suits the salty cheeses and the honey.",
+   "reason": "One dish, the dry said",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "lines.s45",
+   "op": "set",
+   "value": "You have the Cheese Board, three cheeses with a seasonal chutney, honey and fruit and nut bread. For a celebration at Bubbles, I would open the Pommery Rosé, pink Champagne from the house in Reims founded in 1858. It is a non-vintage Brut, dry, with red berry fruit, fine bubbles and a crisp finish. The bubbles come from a second fermentation in the bottle. That crisp finish suits the salty cheeses, and the honey and the chutney meet the red fruit.",
+   "reason": "One dish, the dry said, the making inside the picture",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "lines.sale",
+   "op": "set",
+   "value": "The Pommery Rosé is dry, crisp pink Champagne from Reims, from the house that launched a dry brut in 1874: red berry fruit and fine bubbles. Offer it for a celebration at Bubbles, with the Cheese Board.",
+   "reason": "Meat pies out, Cheese Board in",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Pommery Rosé Brut NV",
+   "field": "kept",
+   "op": "set",
+   "value": [
+    {
+     "q": "Tell me about it.",
+     "a": "Pommery Rosé Brut is one of the two rosé bottles on the Bubbles at Brennan's list, with the Mirabelle: $100.00 during Bubbles, originally $150, in the Roost Bar and the courtyard on weekday afternoons from 2 to 6.\n\nPommery, POM-er-ee, is a Champagne house in Reims, dating from 1858 and now part of Vranken-Pommery, the same group as the Charles Lafitte we pour on the tastings. Its rosé is a non-vintage Brut rosé Champagne. I check the blend before I quote it.\n\nThe guest sees a bottle of pink Champagne opened at the table or the bar. It tastes dry and crisp, with red berry fruit and fine bubbles.\n\nIt is the bottle for a celebration at Bubbles, for a group that wants pink Champagne rather than California sparkling. It suits the Cheese Board, the French Fries and a bowl of the Creole Spiced Nuts."
+    },
+    {
+     "q": "How do I sell it?",
+     "a": "Offer the Pommery to a group celebrating at Bubbles who want pink Champagne, a birthday or an engagement in the courtyard, or a guest who knows Pommery. It suits the Cheese Board, the fries and the spiced nuts. Say: “For a real celebration, pink Champagne from Reims, Pommery, at the Bubbles price this afternoon.”"
+    },
+    {
+     "q": "What do guests ask?",
+     "a": "Asked: Is it the same as the Louis Pommery?\n\nAnswer: No: this is Champagne from the Pommery house in Reims, and the Louis Pommery was the California bottle, which is no longer on the Bubbles page.\n\nAsked: Is it sweet?\n\nAnswer: No, it is a Brut rosé: dry and crisp, with red berry fruit.\n\nAsked: Is that the price all night?\n\nAnswer: The $100 is the Bubbles price, weekdays from 2 to 6; I will check with the manager what it is outside those hours."
+    },
+    {
+     "q": "What should I watch for?",
+     "a": "Do not mix it up with the Louis Pommery, the California sparkling rosé that left the Bubbles page. The $100.00 is the Bubbles price, weekdays 2 to 6; the original $150 is printed beside it, and whether it is sold outside Bubbles is a lineup question. It was off the page on 29 November at $125 and is back at $100, so quote the page in hand. It is not on the Binwise list, so confirm it is in stock. Allergens: read the service note and confirm at lineup."
+    },
+    {
+     "q": "How do I pour it?",
+     "a": "Present the bottle and say Pommery Rosé, POM-er-ee, Champagne from Reims. Serve it at 43 to 46°F in a flute or tulip, from an ice bucket half ice and half water. Hold the cork and cage together, ease the cork out with a quiet sigh, and pour in two stages so the mousse does not overflow. Guests first and the host last. Say: “Pommery Rosé from Reims, pink Champagne. Cheers.”"
+    }
+   ],
+   "reason": "Restored to the Bubbles specials: the figures, the two-rosé count and the snacks follow the page of 13 December 2026; the answers of the first printing no longer fit",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+   "field": "section",
+   "op": "set",
+   "value": "Past menu items",
+   "reason": "Not printed on the Bubbles page of 13 December 2026 (it is not on the Binwise list either): filed under Past menu items, id and notes kept",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+   "field": "why",
+   "op": "set",
+   "value": "No longer on the Bubbles at Brennan’s offer, from the page of 13 December 2026; kept here to be read.",
+   "reason": "Not printed on the Bubbles page of 13 December 2026 (it is not on the Binwise list either): filed under Past menu items, id and notes kept",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+   "field": "price",
+   "op": "set",
+   "value": "",
+   "reason": "Not printed on the Bubbles page of 13 December 2026 (it is not on the Binwise list either): filed under Past menu items, id and notes kept",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+   "field": "prices",
+   "op": "set",
+   "value": [],
+   "reason": "Not printed on the Bubbles page of 13 December 2026 (it is not on the Binwise list either): filed under Past menu items, id and notes kept",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+   "field": "serviceNote",
+   "op": "set",
+   "value": "Was a Bubbles at Brennan's bottle at $140.00, originally $240, on the page of 29 November 2026; not printed on the page of 13 December 2026 and not on the Binwise list of 28 November 2026. Kept to be read, not offered.",
+   "reason": "A past record says why it is past",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Eric Rodez ‘Cuvée des Crayères’ Extra Brut NV",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "Why did it leave the menu?",
+    "a": "The Bubbly Bottles of 13 December 2026 do not print it, and it is not on the wine list. It is kept here to be read, not offered."
+   },
+   "reason": "A past record says why it is past, under the question every past record carries",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "section",
+   "op": "set",
+   "value": "Champagne bottles",
+   "reason": "The Bubbles price left the page of 13 December 2026; the bottle stays as the list prints it, $280 (bin 4061)",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "meals",
+   "op": "set",
+   "value": [
+    "Breakfast & lunch",
+    "Dinner"
+   ],
+   "reason": "No longer a Bubbles special",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "price",
+   "op": "set",
+   "value": "$280",
+   "reason": "The list price",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "bottle",
+   "op": "set",
+   "value": "$280",
+   "reason": "The list price",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "prices",
+   "op": "set",
+   "value": [
+    {
+     "meal": "Bottle list",
+     "printed": "$280"
+    }
+   ],
+   "reason": "The list price alone",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "list",
+   "op": "set",
+   "value": "bottle",
+   "reason": "A list bottle",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "bin",
+   "op": "set",
+   "value": "4061",
+   "reason": "Binwise bin of the 2009",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "size",
+   "op": "set",
+   "value": "750ml",
+   "reason": "Binwise",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "why",
+   "op": "set",
+   "value": "A vintage Blanc de Blancs for a table marking something, from the list.",
+   "reason": "The Bubbles price line leaves",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "guest",
+   "op": "set",
+   "value": "For a celebration, a 2009 vintage Blanc de Blancs from Billecart-Salmon: all Chardonnay from the Côte des Blancs, crisp and fine.",
+   "reason": "The Bubbles price leaves",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "serviceNote",
+   "op": "set",
+   "value": "Bin 4061 on the Binwise list read 28 November 2026, 750 ml, $280, beside the 2007 at $325 and the 2008 at $360. It was a Bubbles special at $150.00 until the page of 13 December 2026, which no longer prints it. Confirm at lineup that it is in stock.",
+   "reason": "The special is dated and gone; the list figure stands",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Cuvée Louis Salmon’ Blanc de Blancs Brut 2009",
+   "field": "kept",
+   "op": "set",
+   "value": [
+    {
+     "q": "Tell me about it.",
+     "a": "The Billecart-Salmon Louis Salmon 2009 is a Champagne bottle on our list, $280, bin 4061.\n\nBillecart-Salmon, bee-yeh-KAR sal-MOHN, is a family Champagne house at Mareuil-sur-Aÿ, founded in 1818. Cuvée Louis Salmon is its Blanc de Blancs, which means all Chardonnay, from Grand Cru sites on the Côte des Blancs; the house's own note names Chouilly, Cramant and Le Mesnil-sur-Oger, though retailers differ on the list. This is the 2009 vintage, a single harvest. It was vinified in stainless steel with malolactic fermentation largely blocked, which keeps it crisp.\n\nThe guest sees a bottle of Champagne opened at the table or the bar and poured into flutes or tulips. It tastes dry and fine, with a crisp, taut fizz and no buttery note.\n\nIt is the bottle for a table marking something: a vintage Blanc de Blancs. Offer it with the Cheese Board, or the fries and pink sauce, since a crisp Champagne meets salt well."
+    },
+    {
+     "q": "How do I sell it?",
+     "a": "Offer the Billecart-Salmon Louis Salmon 2009 to a table marking something who want a vintage Champagne that is crisp rather than rich. Offer it with the Cheese Board, or the fries and pink sauce, since a crisp Champagne meets salt well. Say: “For a celebration, a 2009 vintage Blanc de Blancs from Billecart-Salmon: all Chardonnay from the Côte des Blancs, crisp and fine.”"
+    },
+    {
+     "q": "What do guests ask?",
+     "a": "Asked: What is a Blanc de Blancs?\n\nAnswer: A Champagne made only from white grapes, here all Chardonnay.\n\nAsked: Why 2009?\n\nAnswer: It is a vintage Champagne, made from the grapes of a single harvest, 2009, rather than a blend of years.\n\nAsked: Is it sweet?\n\nAnswer: No, it is a Brut: dry and crisp, and with the malolactic fermentation largely blocked there is no buttery note."
+    },
+    {
+     "q": "What should I watch for?",
+     "a": "It was a Bubbles special at $150.00 on the page of 29 November, and the page of 13 December no longer prints it, so the price is the list's $280. The list also prints the 2007 and 2008 at other prices, so ring the 2009 by its year. I check dosage before I quote it. Allergens: read the service note and confirm at lineup."
+    },
+    {
+     "q": "How do I pour it?",
+     "a": "Present the bottle and say Billecart-Salmon, Cuvée Louis Salmon, Blanc de Blancs, 2009. Serve it at 43 to 46°F in a tulip or white-wine glass, from an ice bucket half ice and half water. Hold the cork and cage together, ease the cork out with a quiet sigh, and pour in two stages. Guests first and the host last. Say: “The 2009 Blanc de Blancs, all Chardonnay.”"
+    }
+   ],
+   "reason": "The Bubbles price and its answers leave; the list bottle stays as the list prints it",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Louis Salmon no longer printed); page:binwise-wine-list-2026-11-28.txt (bin 4061, $280)"
+  },
+  {
+   "target": "wine:+",
+   "op": "add",
+   "value": {
+    "name": "Louis Roederer ‘Cristal’ Brut 2016",
+    "section": "Bubbles at Brennan's: Champagne bottles",
+    "meals": [
+     "Bubbles at Brennan's"
+    ],
+    "price": "$400.00",
+    "prices": [
+     {
+      "meal": "Bubbles at Brennan's",
+      "printed": "$400.00"
+     },
+     {
+      "meal": "Originally",
+      "printed": "$750"
+     }
+    ],
+    "glass": "",
+    "bottle": "$400.00",
+    "pours": [],
+    "producer": "Louis Roederer",
+    "wine": "Cristal Brut",
+    "vintage": "2016",
+    "region": "Reims, Champagne, France",
+    "grapes": [
+     "Pinot Noir",
+     "Chardonnay"
+    ],
+    "style": "Prestige vintage Brut Champagne in a clear bottle",
+    "profile": "Louis Roederer's Cristal from the 2016 harvest, 58 percent Pinot Noir and 42 percent Chardonnay, dosed at 7 grams a liter: a dry Brut. The house describes a year of a cool, late spring and a warm, dry summer, and a wine with roasted lemon, ripe peach and later oyster shell, a chalky, salty finish and tactile bubbles.",
+    "guest": "Cristal 2016 at the Bubbles price: Roederer's vintage Champagne in its clear bottle, dry, with roasted lemon, ripe peach and a chalky finish.",
+    "goesWith": "Salt and crunch: the Popcorn Shrimp, with the French Fries for the table.",
+    "serve": "Serve 46 to 50°F in a white-wine glass. Ice bucket, half ice and half water. Keep the clear bottle in its wrapper or box until you present it, out of bright light. Hold cork and cage together and ease the cork out with a quiet sigh.",
+    "say": "Cristal 2016: kree-STAHL; the house, Roederer: ROH-deh-rair.",
+    "why": "Roederer's vintage Cristal at the Bubbles price, $400.00 against an original $750.",
+    "origin": "Cristal is the prestige vintage of Louis Roederer in Reims, first made in 1876 for Tsar Alexander II of Russia, who wanted a clear bottle.",
+    "parts": {
+     "main": "Pinot Noir and Chardonnay, Roederer’s 2016 prestige vintage",
+     "technique": "vintage Brut, part oak aged, no malolactic, dosage 7 g/l",
+     "sauce": "dry, chalky and saline in the finish",
+     "sides": "Popcorn Shrimp, French Fries",
+     "taste": "roasted lemon, ripe peach, chalk, oyster shell"
+    },
+    "lines": {
+     "s10": "With your Popcorn Shrimp, I would pour the Cristal 2016: a dry Champagne with roasted lemon, ripe peach and a chalky, salty finish.",
+     "s20": "For your Popcorn Shrimp, I would open the Cristal, Roederer's vintage Champagne from Reims, from the 2016 harvest. It is dry, with roasted lemon, ripe peach and a chalky finish. Salt suits a dry Champagne, and that chalk keeps the fried shrimp tasting clean.",
+     "s45": "You have the Popcorn Shrimp, fried Louisiana shrimp with a Crystal gastrique. For a celebration at Bubbles, I would open the Cristal 2016, Louis Roederer's vintage Champagne from Reims. It was first made in 1876 for a Russian tsar who wanted a clear bottle. It is Pinot Noir and Chardonnay from a year with a warm, dry summer. It is dry, with roasted lemon, ripe peach and a chalky, salty finish. The fine bubbles lift the fried batter, and the salt in the finish meets the salt in the shrimp.",
+     "sale": "Cristal 2016 is Roederer's prestige vintage in its clear bottle: dry, with roasted lemon, ripe peach and a chalky, salty finish. For a celebration at Bubbles, with the Popcorn Shrimp, offer it by the bottle."
+    },
+    "kept": [],
+    "serviceNote": "Bubbles at Brennan's price $400.00, originally $750, as the Bubbles page of 13 December 2026 prints them; Monday to Friday, 2 to 6 pm, Roost Bar and courtyard. Not on the Binwise list of 28 November 2026, which prints the 2014 at $880 and the 2015 at $775, so the $400.00 stands on the page alone. Confirm the vintage and the stock. Whether it is sold outside Bubbles is a lineup question."
+   },
+   "reason": "New on the Bubbles at Brennan's page of 13 December 2026: a Champagne bottle at its Bubbles price, with the original price as printed, carried as the Rodez and the Louis Salmon were. Binwise cross-check: the list of 28 November 2026 prints no such bottle, so the price stands on the page alone",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Louis Roederer Cristal 2016 technical sheet (louis-roederer.com/sites/default/files/pdf/ft_cristal_2016_en.pdf); Louis Roederer Cristal page (louis-roederer.com/en/wine/cristal)"
+  },
+  {
+   "target": "wine:Louis Roederer ‘Cristal’ Brut 2016",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "Tell me about it.",
+    "a": "Louis Roederer Cristal 2016 is a Champagne bottle on the Bubbles at Brennan's list, $400.00 during Bubbles, originally $750, in the Roost Bar and the courtyard on weekday afternoons from 2 to 6.\n\nRoederer is a family house in Reims. Cristal was first made in 1876 for Tsar Alexander II of Russia, who asked for a clear bottle, and it has come in clear glass ever since. It is the house's prestige vintage, made only in the best years. The 2016 is 58 percent Pinot Noir and 42 percent Chardonnay; the house describes a cool, late spring, a warm, dry summer with a heatwave in late August and a dry, sunny harvest from 15 September to 1 October. Part of the wine was aged in oak, and it is dosed at 7 grams a liter, which makes it a dry Brut.\n\nIn the glass it is bright yellow with fine bubbles. The house describes roasted lemon and ripe yellow fruit, then oyster shell, and a salty, chalky finish.\n\nIt suits a table marking something at Bubbles. Salt and fried crunch are what a dry Champagne loves, so the Popcorn Shrimp and the fries are the natural snacks."
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Louis Roederer Cristal 2016 technical sheet (louis-roederer.com/sites/default/files/pdf/ft_cristal_2016_en.pdf); Louis Roederer Cristal page (louis-roederer.com/en/wine/cristal)"
+  },
+  {
+   "target": "wine:Louis Roederer ‘Cristal’ Brut 2016",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "How do I sell it?",
+    "a": "Offer Cristal to a table celebrating at Bubbles, or when a guest asks for it by name. Say it is at the Bubbles price this afternoon and show the clear bottle. Salt suits it, so the Popcorn Shrimp and the fries come with it. Say: “Cristal 2016, from Louis Roederer: first made for a Russian tsar, dry, with lemon and peach and a chalky finish, at the Bubbles price.”"
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Louis Roederer Cristal 2016 technical sheet (louis-roederer.com/sites/default/files/pdf/ft_cristal_2016_en.pdf); Louis Roederer Cristal page (louis-roederer.com/en/wine/cristal)"
+  },
+  {
+   "target": "wine:Louis Roederer ‘Cristal’ Brut 2016",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "What do guests ask?",
+    "a": "Asked: Why is the bottle clear?\n\nAnswer: It was first made in 1876 for Tsar Alexander II, who wanted a clear bottle, and it has stayed in clear glass ever since.\n\nAsked: Is it sweet?\n\nAnswer: No, it is a Brut, dosed at 7 grams a liter: dry, with a chalky, salty finish.\n\nAsked: Is that the price all night?\n\nAnswer: The $400 is the Bubbles price, weekdays from 2 to 6; I will check with the manager what it is outside those hours."
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Louis Roederer Cristal 2016 technical sheet (louis-roederer.com/sites/default/files/pdf/ft_cristal_2016_en.pdf); Louis Roederer Cristal page (louis-roederer.com/en/wine/cristal)"
+  },
+  {
+   "target": "wine:Louis Roederer ‘Cristal’ Brut 2016",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "What should I watch for?",
+    "a": "The $400.00 is the Bubbles price, weekdays 2 to 6 in the Roost and the courtyard, against an original $750 printed beside it. The Binwise list of 28 November prints the Cristal 2014 and 2015 but no 2016, so confirm the vintage in the cellar and that it is in stock before you offer it. Keep the clear bottle in its wrapper until you present it. Do not confuse it with the Collection 244. Allergens: read the service note and confirm at lineup."
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Louis Roederer Cristal 2016 technical sheet (louis-roederer.com/sites/default/files/pdf/ft_cristal_2016_en.pdf); Louis Roederer Cristal page (louis-roederer.com/en/wine/cristal)"
+  },
+  {
+   "target": "wine:Louis Roederer ‘Cristal’ Brut 2016",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "How do I pour it?",
+    "a": "Unwrap the bottle at the table, show the 2016 and say Louis Roederer Cristal, kree-STAHL. Serve it at 46 to 50°F in a white-wine glass from an ice bucket, half ice and half water. Hold the cork and cage together and ease it out with a quiet sigh. Host last. Say: “Cristal 2016: dry, chalky and fine. Congratulations.”"
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Louis Roederer Cristal 2016 technical sheet (louis-roederer.com/sites/default/files/pdf/ft_cristal_2016_en.pdf); Louis Roederer Cristal page (louis-roederer.com/en/wine/cristal)"
+  },
+  {
+   "target": "wine:+",
+   "op": "add",
+   "value": {
+    "name": "Dom Pérignon Brut 2015",
+    "section": "Bubbles at Brennan's: Champagne bottles",
+    "meals": [
+     "Bubbles at Brennan's"
+    ],
+    "price": "$275.00",
+    "prices": [
+     {
+      "meal": "Bubbles at Brennan's",
+      "printed": "$275.00"
+     },
+     {
+      "meal": "Originally",
+      "printed": "$500"
+     }
+    ],
+    "glass": "",
+    "bottle": "$275.00",
+    "pours": [],
+    "producer": "Dom Pérignon",
+    "wine": "Brut",
+    "vintage": "2015",
+    "region": "Épernay, Champagne, France",
+    "grapes": [
+     "Chardonnay",
+     "Pinot Noir"
+    ],
+    "style": "Prestige vintage Brut Champagne",
+    "profile": "Dom Pérignon from the 2015 harvest, the first release of the vintage, Chardonnay and Pinot Noir: a dry Brut. The house makes only vintage Champagne. Press and retail notes on this year describe citrus, white flowers and a toasty edge; the house's own page for the 2015 could not be read, so I taste it before I describe it further.",
+    "guest": "Dom Pérignon 2015 at the Bubbles price: the prestige vintage Champagne of Moët & Chandon, dry, with citrus, white flowers and a toasty edge.",
+    "goesWith": "Salt and crunch: the French Fries with pink sauce, or the Cheese Board for the table.",
+    "serve": "Serve 48 to 52°F in a white-wine glass. Ice bucket, half ice and half water. Hold cork and cage together and ease the cork out with a quiet sigh.",
+    "say": "Dom Pérignon: dohm pay-ree-NYOHN.",
+    "why": "The prestige vintage of Moët & Chandon at the Bubbles price, $275.00 against an original $500.",
+    "origin": "Dom Pérignon is the prestige Champagne of Moët & Chandon in Épernay, named for the Benedictine monk of Hautvillers abbey.",
+    "parts": {
+     "main": "Chardonnay and Pinot Noir, Moët’s prestige 2015 vintage",
+     "technique": "vintage Brut, a single harvest, the house makes only vintages",
+     "sauce": "dry, with a toasty edge",
+     "sides": "French Fries, Cheese Board",
+     "taste": "citrus, white flowers, a toasty edge"
+    },
+    "lines": {
+     "s10": "With your fries, I would pour the Dom Pérignon 2015: a dry vintage Champagne with citrus, white flowers and a toasty edge.",
+     "s20": "For your fries, I would open the Dom Pérignon 2015, the vintage Champagne of Moët and Chandon at Épernay, made from Chardonnay and Pinot Noir. It is dry, with citrus, white flowers and a toasty edge. Salty, crisp fries make a dry Champagne taste richer.",
+     "s45": "You have the French Fries with pink sauce. For a celebration at Bubbles, I would open the Dom Pérignon 2015, the prestige Champagne of Moët and Chandon at Épernay. It is always a vintage, Chardonnay and Pinot Noir from a single harvest, never blended with another year. It is named for the Benedictine monk of Hautvillers. It is a dry Brut, with citrus, white flowers and a toasty edge. Salt and a crisp fry flatter a dry Champagne, and the fine bubbles clear the pink sauce between bites.",
+     "sale": "Dom Pérignon 2015 is the prestige vintage Champagne of Moët and Chandon: dry, with citrus, white flowers and a toasty edge. For a celebration at Bubbles, with the fries, offer it by the bottle."
+    },
+    "kept": [],
+    "serviceNote": "Bubbles at Brennan's price $275.00, originally $500, as the Bubbles page of 13 December 2026 prints them; Monday to Friday, 2 to 6 pm, Roost Bar and courtyard. Not on the Binwise list of 28 November 2026, which prints the P2 2006 at $1260, so the $275.00 stands on the page alone. Confirm the vintage and the stock. Whether it is sold outside Bubbles is a lineup question."
+   },
+   "reason": "New on the Bubbles at Brennan's page of 13 December 2026: a Champagne bottle at its Bubbles price, with the original price as printed, carried as the Rodez and the Louis Salmon were. Binwise cross-check: the list of 28 November 2026 prints no such bottle, so the price stands on the page alone",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
+  },
+  {
+   "target": "wine:Dom Pérignon Brut 2015",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "Tell me about it.",
+    "a": "Dom Pérignon 2015 is a Champagne bottle on the Bubbles at Brennan's list, $275.00 during Bubbles, originally $500, in the Roost Bar and the courtyard on weekday afternoons from 2 to 6.\n\nDom Pérignon is the prestige Champagne of Moët & Chandon in Épernay, named for the Benedictine monk at the abbey of Hautvillers who helped shape the making of Champagne. It is always a vintage, Chardonnay and Pinot Noir from a single harvest, and this is the 2015. The house's own page for the vintage was closed to me, so the tasting words are from press and retail notes and are a question for the wine director: citrus, white flowers and a toasty edge. It is a Brut, so it is dry.\n\nThe guest sees a bottle opened at the table or the bar and poured into flutes or tulips.\n\nIt suits a table celebrating at Bubbles who want the name they know. Salt and crunch suit a dry Champagne, so the French Fries with pink sauce are the natural snack, and the Cheese Board for a table that wants more."
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
+  },
+  {
+   "target": "wine:Dom Pérignon Brut 2015",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "How do I sell it?",
+    "a": "Offer Dom Pérignon to a table celebrating at Bubbles, or to a guest who asks for it by name, at the Bubbles price this afternoon. Salt suits it, so the fries come with it. Say: “Dom Pérignon 2015, the prestige vintage of Moët & Chandon: dry, with citrus and white flowers, at the Bubbles price.”"
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
+  },
+  {
+   "target": "wine:Dom Pérignon Brut 2015",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "What do guests ask?",
+    "a": "Asked: Is it sweet?\n\nAnswer: No, it is a Brut: dry.\n\nAsked: How is the 2015 tasting?\n\nAnswer: I taste it before I describe it; press notes say citrus, white flowers and a toasty edge.\n\nAsked: Is that the price all night?\n\nAnswer: The $275 is the Bubbles price, weekdays from 2 to 6; I will check with the manager what it is outside those hours."
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
+  },
+  {
+   "target": "wine:Dom Pérignon Brut 2015",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "What should I watch for?",
+    "a": "The $275.00 is the Bubbles price, weekdays 2 to 6 in the Roost and the courtyard, against an original $500 printed beside it. The Binwise list of 28 November prints the P2 2006 and the Rosé but no Dom Pérignon 2015, so confirm the vintage and that it is in stock before you offer it. Do not confuse it with the P2, a different release at $1260 on the list. The house's page for the 2015 could not be read, so keep the tasting words short. Allergens: read the service note and confirm at lineup."
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
+  },
+  {
+   "target": "wine:Dom Pérignon Brut 2015",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "How do I pour it?",
+    "a": "Present the bottle and say Dom Pérignon 2015, dohm pay-ree-NYOHN. Serve it at 48 to 52°F in a white-wine glass from an ice bucket, half ice and half water. Hold the cork and cage together and ease it out with a quiet sigh. Host last. Say: “Dom Pérignon 2015: dry, with citrus and a toasty edge. Cheers.”"
+   },
+   "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
+  }
+ ]
+}
