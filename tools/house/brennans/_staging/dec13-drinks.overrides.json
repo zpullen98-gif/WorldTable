@@ -36,7 +36,7 @@
    "target": "cocktail:Cousin Eddie",
    "field": "serviceNote",
    "op": "append",
-   "value": " The cocktails page of 13 December 2026 prints Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup and Holiday Sprinkles, without the banana liqueur the staff sheet of 1 December prints, and without the sheet’s asterisk. The spec here keeps the sheet’s banana liqueur until the bar says which is right: ask the bar whether banana liqueur is in the glass before you tell a guest with a banana allergy or dislike.",
+   "value": "The cocktails page of 13 December 2026 prints Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup and Holiday Sprinkles, without the banana liqueur the staff sheet of 1 December prints, and without the sheet’s asterisk. The spec here keeps the sheet’s banana liqueur until the bar says which is right: ask the bar whether banana liqueur is in the glass before you tell a guest with a banana allergy or dislike.",
    "reason": "The page and the sheet disagree on one part; the pack keeps the fuller spec, says so, and asks the bar",
    "source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Winter Cocktails, Spirit-Free); page:brennans-winter-cocktails-2026-sheet.txt"
   },
@@ -77,7 +77,7 @@
    "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
    "field": "serviceNote",
    "op": "append",
-   "value": " Bubbles at Brennan's price $95.00, originally $140, as the Bubbles page of 13 December 2026 prints it (Piper-Heidsieck \"Brennan's Essential\" Extra Brut Champagne FR NV); Monday to Friday, 2 to 6 pm, Roost Bar and courtyard. The list price of $140 is the page's original. Whether the $95.00 is sold outside Bubbles is a lineup question.",
+   "value": "Bubbles at Brennan's price $95.00, originally $140, as the Bubbles page of 13 December 2026 prints it (Piper-Heidsieck \"Brennan's Essential\" Extra Brut Champagne FR NV); Monday to Friday, 2 to 6 pm, Roost Bar and courtyard. The list price of $140 is the page's original. Whether the $95.00 is sold outside Bubbles is a lineup question.",
    "reason": "New on the Bubbles page of 13 December 2026",
    "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json"
   },
@@ -651,6 +651,270 @@
    },
    "reason": "Study notes: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
    "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
+  },
+  {
+   "target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Fried Artichokes with the pumpkin romesco, the first pick.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+   "field": "pairs",
+   "op": "append",
+   "value": "Fried Artichokes with the pumpkin romesco, the first pick.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Argyle Brut Willamette Valley 2022",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Fried Artichokes, for a guest who wants bubbles.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Argyle Brut Willamette Valley 2022",
+   "field": "pairs",
+   "op": "append",
+   "value": "Fried Artichokes, for a guest who wants bubbles.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Domaine Daulny Sancerre 2024",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Fried Artichokes: a classic Sancerre for artichoke.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Domaine Daulny Sancerre 2024",
+   "field": "pairs",
+   "op": "append",
+   "value": "Fried Artichokes: a classic Sancerre for artichoke.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Fried Artichokes, for a table that wants bubbles by the bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+   "field": "pairs",
+   "op": "append",
+   "value": "Fried Artichokes, for a table that wants bubbles by the bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Fried Artichokes, with the steely depth for the pumpkin romesco.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022",
+   "field": "pairs",
+   "op": "append",
+   "value": "Fried Artichokes, with the steely depth for the pumpkin romesco.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Fried Artichokes, by the half bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+   "field": "pairs",
+   "op": "append",
+   "value": "Fried Artichokes, by the half bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Brennan’s Essential by Piper-Heidsieck Extra Brut NV",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Bloody Bull Oysters, the first pick.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Brennan’s Essential by Piper-Heidsieck Extra Brut NV",
+   "field": "pairs",
+   "op": "append",
+   "value": "Bloody Bull Oysters, the first pick.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Bloody Bull Oysters, where its touch of sweetness cools the togarashi (off dry), and the Fig & Prosciutto French Toast, the first pick.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+   "field": "pairs",
+   "op": "append",
+   "value": "Bloody Bull Oysters, where its touch of sweetness cools the togarashi (off dry), and the Fig & Prosciutto French Toast, the first pick.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Bloody Bull Oysters, the classic oyster wine.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+   "field": "pairs",
+   "op": "append",
+   "value": "Bloody Bull Oysters, the classic oyster wine.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Bloody Bull Oysters, by the bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+   "field": "pairs",
+   "op": "append",
+   "value": "Bloody Bull Oysters, by the bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Fig & Prosciutto French Toast, for a guest set on bubbles (dry, so say so).",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+   "field": "pairs",
+   "op": "append",
+   "value": "Fig & Prosciutto French Toast, for a guest set on bubbles (dry, so say so).",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+   "field": "pairs",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+   "field": "pairs",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+   "field": "pairs",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+   "field": "pairs",
+   "op": "replace",
+   "value": {
+    "from": "the fig French toast",
+    "to": "the Fig & Prosciutto French Toast"
+   },
+   "reason": "The printed name of the dish",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
   }
  ]
 }
