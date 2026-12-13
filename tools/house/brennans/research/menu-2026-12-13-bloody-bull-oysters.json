@@ -1,0 +1,169 @@
+{
+ "slug": "bloody-bull-oysters",
+ "name": "Bloody Bull Oysters",
+ "menu": "Dinner, Appetizers",
+ "printed": "Grand Isle Jewels, Nueske's Bacon Crumb, Togarashi $24.00",
+ "say": {
+  "Togarashi": "toh-gah-RAH-shee",
+  "Nueske's": "NOO-skeez"
+ },
+ "whatItIs": "Grand Isle Jewels, the Louisiana oysters, with a crumb of Nueske's bacon and togarashi, at $24.00 among the Dinner appetizers. It replaces the raw Grand Isle Jewel oysters on the dinner page of 13 December 2026. The page prints no method: it does not say raw or cooked, prints no asterisk, and does not say what answers to the Bloody Bull in the name. The house's Bloody Bull is a Bloody Mary with beef bouillon; the dish shares its name, and the page says no more.",
+ "history": [
+  {
+   "claim": "Grand Isle Jewels is a regional brand for off-bottom farmed oysters from Grand Isle, Louisiana, sponsored by JEDCO with Louisiana Economic Development, Louisiana Sea Grant, the Grand Isle Port Commission and the Town of Grand Isle. Growers keep oyster seed in cages just below the surface in aquaparks. The method was adopted after Hurricane Ida in 2021 destroyed most of the island's wild oyster habitat. The name honors Jules Melancon, who in 2012 was the first to farm off-bottom oysters commercially there and who died in 2023.",
+   "when": "2012 to 2025",
+   "sources": [
+    "JEDCO: Grand Isle Jewels off-bottom oyster brand"
+   ]
+  },
+  {
+   "claim": "Nueske's of Wittenberg, Wisconsin, says it starts with carefully picked pork bellies and smokes them slowly over sweet applewood embers, by Old World European methods passed down in the Nueske family.",
+   "when": "company statement",
+   "sources": [
+    "Nueske's: Our Award-Winning Applewood Smoked Bacon"
+   ]
+  },
+  {
+   "claim": "Togarashi is a Japanese chili pepper seasoning. S&B's export blend, Nanami Togarashi, is a seven spice blend led by red chili with orange peel, black and white sesame, Japanese pepper, ginger and seaweed. Which blend the kitchen uses, or whether it is plain chili, is not printed.",
+   "when": "producer's listing",
+   "sources": [
+    "S&B Foods: Assorted Chili Pepper (Nanami Togarashi)"
+   ]
+  },
+  {
+   "claim": "The house's Bloody Bull is a Bloody Mary with beef bouillon, a Brennan's breakfast classic; the house does not tell where it was first made.",
+   "when": "house record",
+   "sources": [
+    "the pack's Bloody Bull record"
+   ]
+  }
+ ],
+ "classicMethod": [],
+ "classicMethodSources": [],
+ "components": [
+  {
+   "name": "Grand Isle Jewel oysters",
+   "say": "",
+   "what": "Off-bottom farmed oysters from Grand Isle, Louisiana, sold under one regional brand.",
+   "how": "Not printed whether they come raw, roasted, broiled or fried.",
+   "onThePlate": "The base: briny, clean oyster.",
+   "background": "See history."
+  },
+  {
+   "name": "Nueske's bacon crumb",
+   "say": "NOO-skeez",
+   "what": "Applewood smoked bacon from Wittenberg, Wisconsin, crumbled.",
+   "how": "Crumbled, as the page prints it; whether it is crisp and scattered or folded into a topping is for lineup.",
+   "onThePlate": "Smoke, salt and crunch.",
+   "background": "The maker smokes over applewood embers; the pack's Nueske's component adds that it smokes for about a day."
+  },
+  {
+   "name": "Togarashi",
+   "say": "toh-gah-RAH-shee",
+   "what": "A Japanese chili seasoning.",
+   "how": "Not printed whether dusted over or mixed in.",
+   "onThePlate": "A gentle, warming heat.",
+   "background": "If the seven spice blend, it also carries sesame, citrus peel and seaweed."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Togarashi",
+   "say": "toh-gah-RAH-shee",
+   "definition": "Japanese chili pepper; usually the seven spice blend, shichimi togarashi.",
+   "guest": "Togarashi is a Japanese chili seasoning, warm rather than fiery, sometimes with orange peel and sesame.",
+   "kitchen": "Ask whether it is the seven spice blend or plain chili.",
+   "compare": "Not a hot sauce: it is a dry seasoning."
+  }
+ ],
+ "taste": {
+  "richness": "medium to high if the bacon is rendered into the plate",
+  "fat": "medium: bacon",
+  "acid": "unknown: the Bloody Bull element is unconfirmed",
+  "salt": "high: oyster brine and bacon",
+  "sweetness": "low",
+  "spice": "gentle to medium: togarashi",
+  "bitterness": "low",
+  "texture": "soft oyster with a crumbled crunch",
+  "intensity": "medium high"
+ },
+ "hardOnWine": "Smoke, salt and chili heat together make an oaked or sweet wine taste heavy or hot. Off dry wine cools chili; dry bubbles cut salt and fat.",
+ "pairingLogic": {
+  "styles": [
+   "Dry Champagne, extra brut: bubbles and acid for the brine, the bacon fat and the heat. The house's first pick with the raw oysters it replaces.",
+   "Muscadet: bone dry and saline, the classic oyster white.",
+   "A little sweetness, such as an off dry Mosel Riesling: it cools togarashi heat."
+  ],
+  "avoid": "Oaked whites and tannic reds: oak turns bitter with brine and smoke."
+ },
+ "guestQuestions": [
+  {
+   "q": "Are they raw?",
+   "a": "I will check with the kitchen how they are served before I say."
+  },
+  {
+   "q": "Why Bloody Bull?",
+   "a": "It shares its name with our Bloody Bull, a Bloody Mary with beef bouillon. I will ask the kitchen what in the dish answers to it."
+  }
+ ],
+ "mixUps": [
+  {
+   "mixUp": "Bloody Bull (the drink)",
+   "tell": "The Bloody Bull is a brunch cocktail with vodka; the oysters are a dinner appetizer and the page prints no vodka."
+  }
+ ],
+ "tableside": {
+  "s10": "",
+  "s20": "",
+  "s45": ""
+ },
+ "lineupAsks": [
+  "Are the oysters raw, roasted, broiled or fried, and how many to an order?",
+  "What answers to the Bloody Bull: a tomato sauce, a beef consomme, a mix on the oyster?",
+  "Is the togarashi the seven spice blend, and does the bacon crumb come on the oyster hot or cold?",
+  "Does the dish carry the consumer advisory on the printed menu?"
+ ],
+ "sources": [
+  {
+   "title": "Brennan's, Dinner menu (read 13 December 2026)",
+   "url": "https://www.brennansneworleans.com/menus/dinner/",
+   "kind": "primary: the restaurant's own menu",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "JEDCO, Grand Isle Jewels off-bottom oyster brand",
+   "url": "https://www.jedco.org/?p=17310",
+   "kind": "primary: the brand's sponsor (Jefferson Parish Economic Development Commission)",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "Nueske's, Our Award-Winning Applewood Smoked Bacon",
+   "url": "https://www.nueskes.com/bacon",
+   "kind": "primary: the maker's own site",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "S&B Foods, Assorted Chili Pepper (Nanami Togarashi)",
+   "url": "https://www.sbfoods-worldwide.com/products/search/027.html",
+   "kind": "primary: a producer's own site",
+   "read": "2026-12-13"
+  },
+  {
+   "title": "The pack's records: Bloody Bull, Grand Isle Jewel oysters, Nueske's bacon",
+   "url": "",
+   "kind": "the house's own pack record (shipped edition of 8 December 2026)",
+   "read": "2026-12-13"
+  }
+ ],
+ "doubts": [
+  "The page prints no asterisk on this line, though it printed one on the raw oysters it replaces; that is not read as proof either way.",
+  "Whether the Bloody Bull in the name is a flavor on the plate is not printed.",
+  "The month the brand launched is taken from the pack's earlier research (April 2025); the JEDCO page read today does not state the date."
+ ],
+ "checked": {
+  "by": "the dishes writer; not yet read by the fact checker",
+  "date": "2026-12-13",
+  "verdict": "Unchecked: every claim below is sourced as listed; the method, the cut, the coating, the counts and the bread are the kitchen's and are filed as lineup asks.",
+  "sources": []
+ }
+}
