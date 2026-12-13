@@ -653,6 +653,38 @@
    "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Bubbly Bottles); research:menu-2026-12-13-bubbles-specials.json; web: Dom Pérignon official site, 2015 vintage page (domperignon.com/fr/produit/vintage/2015, gated, no text read); Decanter, First taste: Dom Pérignon 2015; Sotheby’s Wine, Dom Pérignon 2015, the year of contrasts (secondary)"
   },
   {
+   "target": "wine:Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Bloody Bull Oysters, with the steel for brine and smoke.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015",
+   "field": "pairs",
+   "op": "append",
+   "value": "Bloody Bull Oysters, with the steel for brine and smoke.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+   "field": "goesWith",
+   "op": "append",
+   "value": "Bloody Bull Oysters, by the half bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
+   "target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+   "field": "pairs",
+   "op": "append",
+   "value": "Bloody Bull Oysters, by the half bottle.",
+   "reason": "The new dish is named back on the wine its pairing calls for",
+   "source": "research:menu-2026-12-13-bubbles-specials.json"
+  },
+  {
    "target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
    "field": "goesWith",
    "op": "append",
