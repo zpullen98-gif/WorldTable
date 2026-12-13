@@ -1,0 +1,2141 @@
+{
+	"entries": [
+		{
+			"target": "dish:Pecan Redfish",
+			"field": "pairing.secondWhy",
+			"op": "replace",
+			"value": {
+				"from": " The earlier crab and purée are gone, so it is the second pour.",
+				"to": ""
+			},
+			"reason": "Menus of 13 December 2026, the check: the spoken pairing note gives the wine its own reason, not the history of the plate",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "dish:Redfish en Papillote",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Do not confuse it with the Pecan Redfish, the $38 daytime plate with pecan bordelaise.",
+				"to": "Do not confuse it with the Pecan Redfish, the $41.00 daytime plate with a carrot emulsion, braised chicory and a pecan chermoula."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Those roasted nuts meet the pecans on your fish and the crab.",
+				"to": "Those roasted nuts meet the pecans on your fish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Pecan Redfish, with lump crab, pecan bordelaise and cauliflower purée.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "The nutty depth meets the pecan bordelaise, and the bubbles keep the crab and the purée light, fresh and lively.",
+				"to": "The nutty depth meets the pecan chermoula, and the bubbles keep the carrot emulsion light, fresh and lively."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "why",
+			"op": "set",
+			"value": "The half-bottle for the Pecan Redfish: a creamy Sonoma Chardonnay for a guest who wants a richer white with the pecans.",
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "pecans, carrot emulsion, omelette",
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "That cream mirrors the cauliflower purée, and the freshness keeps the crab bright.",
+				"to": "That cream meets the pecans and the sweet carrot, and the freshness keeps the fish bright."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the redfish, with lump crab, pecan bordelaise and cauliflower purée. A creamy plate wants a creamy wine, so I would pour the Chalk Hill.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a richer white with the pecans, I would pour the Chalk Hill."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "That cream mirrors the purée, and the freshness keeps the crab and the bordelaise from feeling heavy.",
+				"to": "That cream meets the pecans and the silky carrot, and the freshness keeps the fish and the herbs bright."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "made for the lump crab and cauliflower purée.",
+				"to": "for a guest who wants a richer white with the pecans."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "A creamy wine mirrors a creamy plate, so it suits the lump crab and the cauliflower purée of the pecan fish, and the crab and corn omelette.",
+				"to": "With the Pecan Redfish it is the richer white for a guest who wants one with the pecans and the carrot emulsion, and it suits the crab and corn omelette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "creamy, round Chardonnay that loves the crab on the pecan fish.”",
+				"to": "creamy, round Chardonnay, lovely with the pecans on the redfish.”"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "Sta. Rita Hills texture for crab and cauliflower purée, acidity for the fish.",
+				"to": "Sta. Rita Hills texture for the pecans and the carrot emulsion, acidity for the fish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "pecan fish, carrot emulsion, pecan chermoula",
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "That texture meets the crab and purée, and the acidity keeps the fish light.",
+				"to": "That texture meets the pecans and the carrot, and the acidity keeps the fish light."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the redfish, with lump crab, pecan bordelaise and cauliflower purée. A creamy plate wants a Chardonnay with texture and enough acidity to keep it light, so I would pour the Sandhi.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a richer white with the pecans, one with texture and enough acidity to keep it light, I would pour the Sandhi."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "That texture meets the lump crab and the purée, and the acidity keeps the flaky fish light against the bordelaise.",
+				"to": "That texture meets the pecans and the silky carrot, and the acidity keeps the flaky fish light against the herbs."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the pecan Gulf fish, its texture meets the lump crab and the cauliflower purée, and its acidity keeps the flaky fish light against the pecan bordelaise.",
+				"to": "With the Pecan Redfish it is the richer white for a guest who wants one with the pecans: its texture meets the carrot emulsion, and its acidity keeps the flaky fish light against the pecan chermoula."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "lovely with the crab and pecans.”",
+				"to": "lovely with the pecans on the redfish.”"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "beautiful with pecans and crab.",
+				"to": "beautiful with the pecans on the redfish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Pecans and crab: the pecan Gulf fish first",
+				"to": "Pecans and richness: the pecan Gulf fish first"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your pecan redfish, with its lump crab, I would pour",
+				"to": "For a richer white with your Pecan Redfish, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "It has the freshness for the crab and the balance for the pecan bordelaise.",
+				"to": "It has the freshness for the herbs and the balance for the pecans."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the pecan redfish, with lump crab and a pecan bordelaise. Pecans and crab want a bright, balanced Chardonnay, so I would pour the Montelena.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a richer white with the pecans, a bright, balanced Chardonnay, I would pour the Montelena."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Its bright acidity freshens the crab, and its balance suits the pecan bordelaise and the lump crab.",
+				"to": "Its bright acidity freshens the herbs, and its balance suits the pecans and the sweet carrot."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the pecan fish, it has the richness for the pecan bordelaise and the freshness for the lump crab.",
+				"to": "With the Pecan Redfish it is the richer white for a guest who wants one: the richness for the pecans and the freshness for the herbs."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "beautiful with the pecans and crab.”",
+				"to": "beautiful with the pecans on the redfish.”"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "the power for pecan bordelaise and crab.",
+				"to": "the weight for the pecans."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Pecan bordelaise and lump crab: the pecan Gulf fish first",
+				"to": "Pecans and richness: the pecan Gulf fish first"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your pecan redfish, with its lump crab, I would pour",
+				"to": "For your Pecan Redfish, if you would like a richer white with the pecans, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its power stands up to the pecan bordelaise and the crab.",
+				"to": "Its weight meets the pecans and the sweet carrot."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the pecan redfish, with lump crab and a pecan bordelaise. Pecans and crab want weight, so I would pour the Kongsgaard.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a richer white with the pecans, one with weight, I would pour the Kongsgaard."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "That power stands up to the pecan bordelaise and the lump crab.",
+				"to": "That weight meets the pecans and the silky carrot."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the pecan fish, its power stands up to the pecan bordelaise and the lump crab, and it is grand with the BBQ lobster.",
+				"to": "With the Pecan Redfish it is the richer white for a guest who wants one with the pecans."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your pecan redfish with its lump crab, I would pour",
+				"to": "For a richer white with your Pecan Redfish, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your pecan redfish with its lump crab, I would pour",
+				"to": "For a richer white with your Pecan Redfish, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its acidity cuts the bordelaise, and its hazelnut echoes the pecan.",
+				"to": "Its acidity meets the herbs, and its hazelnut echoes the pecan."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the pecan redfish, with lump crab, pecan bordelaise, cauliflower purée and wilted collard greens. Crab and a rich sauce want silk and precise acidity, so I would pour the Leflaive Mâcon-Verzé.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a richer white with the pecans, one with silk and precise acidity, I would pour the Leflaive Mâcon-Verzé."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "That precise acidity cuts the bordelaise, and the hazelnut echoes the pecan.",
+				"to": "That precise acidity meets the herbs and the bitter chicory, and the hazelnut echoes the pecan."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "That hazelnut echoes the pecan, and the power holds up to the bordelaise.",
+				"to": "That hazelnut echoes the pecan, and the power holds up to the herbs."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the pecan redfish, with lump crab, pecan bordelaise, cauliflower purée and wilted collard greens. Rich seafood in a rich sauce wants a white with real power and depth, so I would pour",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a richer white with the pecans, one with real power and depth, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "That hazelnut echoes the pecan, and the power holds up to the bordelaise.",
+				"to": "That hazelnut echoes the pecan, and the power holds up to the herbs and the sweet carrot."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its fresh acidity keeps the crab and the pecan bordelaise bright.",
+				"to": "Its fresh acidity keeps the pecans and the herbs bright."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Pecan Redfish, with Louisiana lump crab, pecan bordelaise and cauliflower purée and wilted collard greens. Crab and a rich sauce call for a round white, so I would pour the Cakebread.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a round, richer white with the pecans, I would pour the Cakebread."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Its fresh acidity keeps it balanced against the pecan bordelaise, and the round fruit suits the crab.",
+				"to": "Its fresh acidity keeps it balanced against the herbs, and the round fruit suits the pecans and the sweet carrot."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:André Perret Condrieu 2019",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "That richness suits the lump crab and the pecan bordelaise.",
+				"to": "That richness suits the pecans and the sweet carrot."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:André Perret Condrieu 2019",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Pecan Redfish, with Louisiana lump crab, pecan bordelaise, cauliflower purée and wilted collard greens. That is rich seafood, so I would pour the Perret Condrieu.",
+				"to": "You have the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula. If you would like a rich, round white with the pecans, I would pour the Perret Condrieu."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:André Perret Condrieu 2019",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "That richness stands up to the crab and the sauce, and the freshness keeps each bite clean.",
+				"to": "That richness meets the pecans and the sweet carrot, and the freshness keeps each bite clean."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "scenario:What is the fish today?",
+			"field": "you",
+			"op": "replace",
+			"value": {
+				"from": "At lunch it comes as the Pecan Redfish, topped with lump crab with a pecan bordelaise;",
+				"to": "At lunch it comes as the Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula;"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "mixup:Pecan Gulf Fish vs Gulf Fish en Papillote",
+			"field": "difference",
+			"op": "replace",
+			"value": {
+				"from": "The Pecan Redfish is the breakfast and lunch entrée, $38, with lump crab, pecan bordelaise, cauliflower purée and collards.",
+				"to": "The Pecan Redfish is the breakfast and lunch entrée, $41.00, with a carrot emulsion, braised chicory and a pecan chermoula."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "mixup:Pecan Gulf Fish vs Gulf Fish en Papillote",
+			"field": "ask",
+			"op": "replace",
+			"value": {
+				"from": "A rich pecan butter sauce, or the lighter banana leaf parcel with olives and tomato?",
+				"to": "The lunch plate with carrot, chicory and a pecan herb sauce, or the dinner banana leaf parcel with olives and tomato?"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "mustknow:The sauces on our menus",
+			"field": "body",
+			"op": "replace",
+			"value": {
+				"from": "Bordelaise is red wine in France and often garlic butter in New Orleans; ask at lineup which the pecan bordelaise on the Pecan Gulf Fish is.",
+				"to": "Chermoula is a North African sauce of herbs and spices, on the Pecan Redfish as a pecan chermoula; ask at lineup which herbs and spices go into it."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-esnsibyz",
+				"was": "Is tonight's pecan bordelaise garlic butter or red wine based? It decides white versus Pinot on the Pecan Gulf Fish.",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-5xg09sn4",
+				"was": "The menu prints Pecan Redfish at $38: is it always redfish now, or does it still change with the catch?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Pecan Redfish now prints Carrot Emulsion, Braised Chicory, Pecan Chermoula at $41.00, so no served line describes the lump crab, pecan bordelaise and cauliflower purée of the earlier plate; a Chardonnay stays the richer white for a guest who wants one with the pecans",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "with acidity for raw tomato and delicacy for burrata.",
+				"to": "with acidity for the sweet crab and delicacy beside the brown butter."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "crab claws, brown butter, Caesar",
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your crab claws, the Whispering Angel: a pale, dry Provence rosé, with white peach, wild strawberry and citrus zest.",
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your tostada, I would pour",
+				"to": "For your crab claws, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "That freshness suits the tomatoes and the creamy burrata.",
+				"to": "That freshness suits the sweet crab and the warm brown butter."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "That freshness lifts the tomatoes, and the citrus meets the burrata.",
+				"to": "That freshness lifts the brown butter, and the citrus meets the sweet crab."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "For a more serious rosé with the tostada, the Tempier Bandol is the sweet spot.",
+				"to": "For a rosé with more body with the crab claws, the Tempier Bandol is the sweet spot."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "and it is lovely with Creole tomatoes and burrata.”",
+				"to": "and it is lovely with the crab claws.”"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "crab claws, brown butter, fines herbes",
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your crab claws, the Tempier: a dry Bandol rosé with body, with wild strawberry, blood orange and herbs.",
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your tomato tostada, I would pour",
+				"to": "For your crab claws, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its body stands up to the smoked tomato water and the okra.",
+				"to": "Its body stands up to the brown butter, and its herbs meet the fines herbes."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the tostada, its body stands up to the smoked tomato water and the housemade okra tostada, and its acidity matches the heirloom tomatoes and burrata.",
+				"to": "With the crab claws, its body stands up to the warm brown butter vinaigrette, and its acidity meets the sweet crab."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "For a rare rosé from Sancerre country with the tostada,",
+				"to": "For a rare rosé from Sancerre country with the crab claws,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "and it has the body for smoked tomato.”",
+				"to": "and it has the body for brown butter.”"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "with chalky acidity and red fruit for heirloom tomatoes.",
+				"to": "with chalky acidity for the sweet crab and red fruit beside the brown butter."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "crab claws, brown butter, tartare",
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "lines.s10",
+			"op": "set",
+			"value": "With your crab claws, the Cotat: a dry Pinot Noir rosé, with wild strawberry, red currant and chalk.",
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your tomato tostada, I would pour",
+				"to": "For your crab claws, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its chalky acidity meets the heirloom tomatoes, and the red fruit sits beside the burrata.",
+				"to": "Its chalky acidity meets the sweet crab, and the red fruit sits beside the brown butter."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the tomato tostada, with heirloom and Creole tomatoes, creamy burrata and a smoked tomato water. Tomatoes want acidity, so I would pour the Cotat.",
+				"to": "You have the Louisiana Crab Claws, with a warm brown butter vinaigrette and fines herbes. Sweet crab and butter want acidity, so I would pour the Cotat."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Its chalky acidity meets the tomatoes, and the red fruit sits beside the burrata.",
+				"to": "Its chalky acidity meets the sweet crab, and the red fruit sits beside the brown butter."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the tostada, its chalky acidity meets the heirloom and Creole tomatoes, and its red fruit sits beside the burrata.",
+				"to": "With the crab claws, its chalky acidity meets the sweet crab, and its red fruit sits beside the brown butter."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Pour as the tostada lands,",
+				"to": "Pour as the crab claws land,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Lucien Crochet Sancerre Rosé 2024 (1.5 L magnum)",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "crisp for the crudo and the tostada.",
+				"to": "crisp for the crudo and the crab claws."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Lucien Crochet Sancerre Rosé 2024 (1.5 L magnum)",
+			"field": "lines.s10",
+			"op": "replace",
+			"value": {
+				"from": "With your tostada, the Crochet rosé:",
+				"to": "With your crab claws, the Crochet rosé:"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "the shrimp and grits and the bouillabaisse",
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "with the tomato tostada, the shrimp and grits and the papillote,",
+				"to": "with the shrimp and grits, the bouillabaisse and the papillote,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "lovely with tomatoes and shrimp.”",
+				"to": "lovely with shrimp.”"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "and with the tomato tostada, the crab claws and anything herbal.",
+				"to": "and with the Fried Artichokes, the crab claws and anything herbal."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the crab and corn omelette and the tostada.",
+				"to": "the crab and corn omelette and the fried artichokes."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Bründlmayer ‘Terrassen’ Grüner Veltliner 2023 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the Creole Caesar, the tostada and the redfish.",
+				"to": "the Creole Caesar, the fried artichokes and the redfish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Loimer ‘Lois’ Grüner Veltliner 2022",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the Eggs Sardou first, then the Caesar, the tostada and the oysters.",
+				"to": "the Eggs Sardou first, then the Pecan Redfish, the Caesar and the fried artichokes."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-uoxrejvp",
+				"was": "Who grows tonight's Creole and heirloom tomatoes, and from which parish? When does the tostada come off?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Creole Tomato Tostada is filed past, so the rosés and whites that bridged to it bridge to a served dish (the Louisiana Crab Claws or the Fried Artichokes) in every field, not only the ones the dishes chunk set",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "French toast, figs, mascarpone, trifle",
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its berries echo the raspberry coulis, and the bubbles lift the mascarpone mousse.",
+				"to": "Its sweetness meets the fig compote, and the bubbles lift the whipped mascarpone and the crisp prosciutto."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the raspberry French toast, with citrus brioche, mascarpone mousse and raspberry coulis.",
+				"to": "You have the Fig & Prosciutto French Toast, with whipped mascarpone, crispy prosciutto and a dried fig compote."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Its berries echo the raspberry coulis, and the bubbles keep it from feeling heavy against the mascarpone.",
+				"to": "Its sweetness meets the fig compote, and the bubbles keep it from feeling heavy against the mascarpone and lift the salty prosciutto."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the French toast, its berries echo the raspberry coulis and its bubbles lift the whipped mascarpone mousse.",
+				"to": "With the French toast, its sweetness meets the fig compote and its bubbles lift the whipped mascarpone and the crispy prosciutto."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "lovely with brioche and berries.",
+				"to": "lovely with the fig French toast."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "French toast, figs, trifle, fruit tarts",
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "That sweetness matches the plate, and the bubbles lift the mascarpone mousse.",
+				"to": "That sweetness matches the fig compote, and the bubbles lift the whipped mascarpone."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the raspberry French toast, with citrus brioche, mascarpone mousse and raspberry coulis.",
+				"to": "You have the Fig & Prosciutto French Toast, with whipped mascarpone, crispy prosciutto and a dried fig compote."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Its honey meets the citrus brioche, and the bubbles lift the mascarpone mousse and the raspberry coulis.",
+				"to": "Its honey meets the fig compote, and the bubbles lift the whipped mascarpone and the salty prosciutto."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the French toast, its honey meets the citrus brioche and its bubbles lift the whipped mascarpone mousse and the raspberry coulis.",
+				"to": "With the French toast, its honey meets the fig compote and its bubbles lift the whipped mascarpone and the crispy prosciutto."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "Yquem’s richness for mascarpone and coulis.",
+				"to": "Yquem’s richness for mascarpone and fig compote."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Brioche, cream and fruit:",
+				"to": "Toast, cream and fruit:"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "Brioche, cream and fruit:",
+				"to": "Toast, cream and fruit:"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "French toast, mascarpone, figs, cheese",
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the French toast, its richness meets the mascarpone and the raspberry coulis.",
+				"to": "With the French toast, its richness meets the mascarpone and the fig compote, and its sweetness sits well beside the salty prosciutto."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Château d’Yquem Sauternes 2015 (375 ml)",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "with French toast and berries it is a celebration.",
+				"to": "with the fig French toast it is a celebration."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "sweet enough for coulis, curd and meringue,",
+				"to": "sweet enough for fig compote, curd and meringue,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "fig compote, mascarpone, yuzu, meringue",
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its electric acidity meets the raspberry.",
+				"to": "Its electric acidity cuts the mascarpone, and its sweetness meets the figs."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "and with the French toast it cuts the mascarpone and meets the raspberry coulis.",
+				"to": "and with the French toast it cuts the mascarpone and meets the fig compote."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "dish:Vanilla French Toast with Fresh Berries and Whipped Cream",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "that one is made from our citrus brioche, with mascarpone mousse and raspberry coulis.",
+				"to": "that one is the Fig & Prosciutto French Toast, with whipped mascarpone, crispy prosciutto and dried fig compote."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Framboise French Toast is filed past, so the lines that described its citrus brioche, mascarpone mousse and raspberry coulis describe the Fig & Prosciutto French Toast that replaced it",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Produttori del Barbaresco Barbaresco 2020",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the agnolotti, with pork, braised collards, ricotta and Parmesan.",
+				"to": "You have the Agnolotti del Plin, with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato."
+			},
+			"reason": "Menus of 13 December 2026, the check: the dinner page prints the Agnolotti del Plin with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato, and no ricotta or Parmesan",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Produttori del Barbaresco ‘Asili’ Barbaresco 2019",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "For your agnolotti, with its pork and ricotta, I would pour",
+				"to": "For your agnolotti, with its pork and short rib, I would pour"
+			},
+			"reason": "Menus of 13 December 2026, the check: the dinner page prints the Agnolotti del Plin with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato, and no ricotta or Parmesan",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Produttori del Barbaresco ‘Asili’ Barbaresco 2019",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Silky tannin suits the pork, and lifting acidity answers the Parmesan.",
+				"to": "Silky tannin suits the pork, and lifting acidity answers the smoked bacon and the lemon."
+			},
+			"reason": "Menus of 13 December 2026, the check: the dinner page prints the Agnolotti del Plin with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato, and no ricotta or Parmesan",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Produttori del Barbaresco ‘Asili’ Barbaresco 2019",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "Its silky tannin suits the pork, and its acidity lifts the ricotta and Parmesan.",
+				"to": "Its silky tannin suits the pork, and its acidity lifts the bacon and the braised collards."
+			},
+			"reason": "Menus of 13 December 2026, the check: the dinner page prints the Agnolotti del Plin with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato, and no ricotta or Parmesan",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Bartolo Mascarello Barolo 2017",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "The acidity cuts the ricotta, and the grip holds the pork.",
+				"to": "The acidity cuts the smoked bacon, and the grip holds the pork and short rib."
+			},
+			"reason": "Menus of 13 December 2026, the check: the dinner page prints the Agnolotti del Plin with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato, and no ricotta or Parmesan",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Nicchia Lambrusco di Modena NV",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "Its bubbles suit the pork and ricotta, and a little sweetness answers the salt of the Parmesan.",
+				"to": "Its bubbles suit the pork and short rib, and a little sweetness answers the salt of the smoked bacon."
+			},
+			"reason": "Menus of 13 December 2026, the check: the dinner page prints the Agnolotti del Plin with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato, and no ricotta or Parmesan",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Nicchia Lambrusco di Modena NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pork agnolotti and Parmesan,",
+				"to": "pork agnolotti and bacon,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the dinner page prints the Agnolotti del Plin with a pork shoulder and short rib filling, smoked bacon, braised collards and lemon pangrattato, and no ricotta or Parmesan",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Paul Hobbs Coombsville Cabernet Sauvignon 2021",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "dark fruit to meet the peaches",
+				"to": "dark fruit to meet the glazed satsuma"
+			},
+			"reason": "Menus of 13 December 2026, the check: the fourth course of the dinner tasting prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts; no peaches, and the page does not say whose cane syrup",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "dish:Roasted Rohan Duck Breast",
+			"field": "guest",
+			"op": "replace",
+			"value": {
+				"from": "glazed in Louisiana cane syrup",
+				"to": "glazed in cane syrup"
+			},
+			"reason": "Menus of 13 December 2026, the check: the fourth course of the dinner tasting prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts; no peaches, and the page does not say whose cane syrup",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "dish:Roasted Rohan Duck Breast",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "glazed in Louisiana cane syrup",
+				"to": "glazed in cane syrup"
+			},
+			"reason": "Menus of 13 December 2026, the check: the fourth course of the dinner tasting prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts; no peaches, and the page does not say whose cane syrup",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "dish:Roasted Rohan Duck Breast",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "It is glazed with Louisiana cane syrup, lighter and milder than molasses.",
+				"to": "It is glazed with cane syrup, lighter and milder than molasses."
+			},
+			"reason": "Menus of 13 December 2026, the check: the fourth course of the dinner tasting prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts; no peaches, and the page does not say whose cane syrup",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "dispute:Roasted Rohan Duck Breast description",
+			"field": "resolution",
+			"op": "set",
+			"value": "Settled for the printed menu, and since moved on: the Dinner Tasting Menu of 13 December 2026 prints Roasted Rohan Duck Breast with Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts. The peaches the guide and the paste of 3 October 2026 printed are gone, and the hazelnut crusted duck came from an indexed copy, not the page as printed.",
+			"reason": "Menus of 13 December 2026, the check: the fourth course of the dinner tasting prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts; no peaches, and the page does not say whose cane syrup",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "mustknow:Season & dates",
+			"field": "body",
+			"op": "replace",
+			"value": {
+				"from": "Dinner is a late-summer menu (Creole tomatoes, summer squash, glazed summer vegetables, peaches), and the cocktail list is now the fall list, Billboard Songs from 1946, which replaced Summer Vacations of 1946.",
+				"to": "The pages were read again on 13 December 2026: dinner prints winter produce (satsuma on the duck of the dinner tasting, braised collards, pumpkin romesco), and the cocktails page prints the winter cocktails that launched on 3 December 2026."
+			},
+			"reason": "Menus of 13 December 2026, the check: the fourth course of the dinner tasting prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts; no peaches, and the page does not say whose cane syrup",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:JM Sélèque ‘Solessence’ Extra Brut NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, served raw with a preserved Fresno chile mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Jacques Selosse ‘Initial’ Blanc de Blancs Brut NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, served raw with a preserved Fresno chile mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Salon ‘Le Mesnil’ Blanc de Blancs Brut 2013",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, served raw with a preserved Fresno chile mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, served raw with a preserved Fresno chile mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Louis Michel Chablis 2023",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, served raw with a preserved Fresno chile mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Grande Isle Jewel Oysters, served raw with a preserved Fresno chile mignonette.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, served raw with a preserved Fresno chile mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Billecart-Salmon ‘Réserve’ Brut NV (15 L Nebuchadnezzar)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the Grande Isle Jewel Oysters, raw with a chile mignonette.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, raw with a chile mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the oysters, served raw with a preserved Fresno chile mignonette and parsley.",
+				"to": "You have the Grande Isle Jewel Oysters, the first course of the dinner tasting, served raw with a preserved Fresno chile mignonette and parsley."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "You have the raw oysters, with a preserved Fresno chile mignonette and parsley.",
+				"to": "You have the raw oysters of the dinner tasting, with a preserved Fresno chile mignonette and parsley."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "The sweet spot bottle for the Grand Isle Jewel oysters: chalky Chardonnay for raw brine.",
+				"to": "The sweet spot bottle for the Fried Artichokes and for the Grand Isle Jewel oysters of the dinner tasting: chalky Chardonnay for brine and crunch."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "It is the classic bottle for the Grande Isle Jewel Oysters, chalk for raw brine, by the bottle.",
+				"to": "It is the classic bottle for the Fried Artichokes and the raw oysters of the tasting."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "Offer the Longitude to a table at dinner ordering a dozen of the Grand Isle oysters,",
+				"to": "Offer the Longitude to a table at dinner ordering the Fried Artichokes, to a guest at the dinner tasting who wants a bottle with the raw oysters,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "Dauvissat Les Preuses Chablis is the celebration bottle with those oysters.",
+				"to": "Dauvissat Les Preuses Chablis is the celebration bottle with the Bloody Bull Oysters."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "and the sweet spot bottle for the Grand Isle Jewel oysters.",
+				"to": "and the sweet spot bottle for the Fried Artichokes and the Grand Isle Jewel oysters of the dinner tasting."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "The half-bottle for the Grand Isle Jewel oysters, and",
+				"to": "The half-bottle for the Grand Isle Jewel oysters of the dinner tasting, and"
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "Offer the Veuve Fourny half to two guests sharing the Grand Isle oysters at dinner or the fried pickles at the Roost Bar who want Champagne but not a full bottle.",
+				"to": "Offer the Veuve Fourny half to two guests at the dinner tasting who want Champagne with the raw oysters, or sharing the fried pickles at the Roost Bar, who want Champagne but not a full bottle."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "then the Louisiana Crab Claws and the Grande Isle Jewel Oysters.",
+				"to": "then the Louisiana Crab Claws and the Pecan Redfish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the Grande Isle Jewel Oysters, the Louisiana Crab Claws and the Swordfish Grenobloise at dinner,",
+				"to": "the Bloody Bull Oysters, the Louisiana Crab Claws and the Swordfish Grenobloise at dinner,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Louis Michel Chablis 2023",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the Grande Isle Jewel Oysters first, then the Swordfish Grenobloise and the Louisiana Crab Claws.",
+				"to": "the Swordfish Grenobloise first, then the Louisiana Crab Claws and the raw oysters of the dinner tasting."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "then the Louisiana Crab Claws and the Grande Isle Jewel Oysters.",
+				"to": "then the Louisiana Crab Claws and the Pecan Redfish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Louis Michel Chablis 2023",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "the Grande Isle Jewel Oysters first, then the Swordfish Grenobloise and the Louisiana Crab Claws.",
+				"to": "the Swordfish Grenobloise first, then the Louisiana Crab Claws and the raw oysters of the dinner tasting."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "for a table sharing the Grande Isle Jewel Oysters and the Louisiana Crab Claws.",
+				"to": "for a table sharing the Bloody Bull Oysters and the Louisiana Crab Claws."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "oysters, bacon crumb, crab claws, brown butter, lemon, capers",
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Offer it to a table of six sharing the Grande Isle Jewel Oysters and the Louisiana Crab Claws.",
+				"to": "Offer it to a table of six sharing the Bloody Bull Oysters and the Louisiana Crab Claws."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Diebolt-Vallois ‘Blanc de Blancs’ Extra Brut NV (1.5 L magnum)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "starting with the Grande Isle Jewel Oysters or the Louisiana Crab Claws,",
+				"to": "starting with the Bloody Bull Oysters or the Louisiana Crab Claws,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Louis Michel Chablis 2023",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Offer the bottle with the Grande Isle Jewel Oysters for the chili mignonette, or with the Swordfish Grenobloise for the lemon and capers.",
+				"to": "Offer the bottle with the Swordfish Grenobloise for the lemon and capers, or with the raw oysters of the dinner tasting for the chili mignonette."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Louis Michel Chablis 2023",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "to a guest ordering the Grande Isle Jewel Oysters, the Swordfish Grenobloise or the Louisiana Crab Claws,",
+				"to": "to a guest ordering the Swordfish Grenobloise or the Louisiana Crab Claws,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Louis Michel Chablis 2023",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "For the Grande Isle Jewel Oysters and the Swordfish Grenobloise.",
+				"to": "For the Swordfish Grenobloise and the raw oysters of the dinner tasting."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "dish:Louisiana Oysters",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Do not confuse these with the Grande Isle Jewel Oysters: the Louisiana Oysters are the daytime starter, $19, in the buttery BBQ sauce; the Grand Isle Jewels are the dinner starter, $22, raw with a mignonette.",
+				"to": "Do not confuse these with the Bloody Bull Oysters: the Louisiana Oysters are the daytime starter, $19, in the buttery BBQ sauce; the Bloody Bull Oysters are the dinner starter, $24.00, Grand Isle Jewels with a bacon crumb and togarashi. The raw Grand Isle Jewels with a mignonette are the first course of the dinner tasting."
+			},
+			"reason": "Menus of 13 December 2026, the check: the raw Grande Isle Jewel Oysters are no longer on the dinner page and stay only as the first course of the dinner tasting, so no line offers them as a dinner starter; the dinner starter is the Bloody Bull Oysters at $24.00",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Larmandier-Bernier Premier Cru ‘Longitude’ Extra Brut NV",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The sweet spot tier for the Grande Isle Jewel Oysters.",
+				"to": "The sweet spot tier for the Fried Artichokes and the Grande Isle Jewel Oysters."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The celebration tier for the Creole Caesar.",
+				"to": "The celebration tier for the Fried Artichokes, the Creole Caesar and the Crab and Avocado Salad."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Huet ‘Le Haut-Lieu’ Vouvray Sec 2019 (375 ml)",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The half-bottle for the Louisiana Oysters.",
+				"to": "The half-bottle for the Louisiana Oysters and the Fried Artichokes."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The value tier for the Grande Isle Jewel Oysters.",
+				"to": "The value tier for the Bloody Bull Oysters, the Grande Isle Jewel Oysters, the Crab and Avocado Salad and the Seven Fishes."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The sweet spot tier for the Eggs Hussarde.",
+				"to": "The sweet spot tier for the Bloody Bull Oysters and the Eggs Hussarde."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The celebration tier for the Grande Isle Jewel Oysters.",
+				"to": "The celebration tier for the Bloody Bull Oysters and the Grande Isle Jewel Oysters."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The half-bottle for the Poussin à la Moutarde.",
+				"to": "The half-bottle for the Bloody Bull Oysters and the Poussin à la Moutarde."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (pages/brennansneworleans-dinner-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Loimer ‘Lois’ Grüner Veltliner 2022",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The value tier for the Eggs Sardou.",
+				"to": "The value tier for the Eggs Sardou and the Pecan Redfish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Franz Hirtzberger ‘Honivogl’ Grüner Veltliner Smaragd 2022",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The celebration tier for the Eggs Sardou.",
+				"to": "The celebration tier for the Eggs Sardou and the Pecan Redfish."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The half-bottle for the Crab & Corn Omelette and the Redfish Bouillabaisse.",
+				"to": "The half-bottle for the Crab & Corn Omelette, the Pecan Redfish, the Redfish Bouillabaisse and the Crab and Avocado Salad."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/brennansneworleans-breakfast-and-lunch-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The half-bottle for the Grande Isle Jewel Oysters, and a pick for the Fried Pickles.",
+				"to": "The half-bottle for the Grande Isle Jewel Oysters, the Butter Poached Halibut and the Seven Fishes, and a pick for the Fried Pickles."
+			},
+			"reason": "Menus of 13 December 2026, the check: the service note names every served dish whose bottle ladder now carries this bottle",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/brennansneworleans-dinner-tasting-menu-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "spec",
+			"op": "set",
+			"value": [
+				"Bumbu Rum",
+				"Bumbu Crème Liqueur",
+				"brown sugar simple syrup"
+			],
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "family",
+			"op": "set",
+			"value": "Creamy rum drink",
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "guest",
+			"op": "set",
+			"value": "Bumbu rum and Bumbu Crème, a rum cream liqueur, with brown sugar syrup, topped with holiday sprinkles: creamy, rich and fun.",
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "parts.technique",
+			"op": "replace",
+			"value": {
+				"from": "with banana liqueur and brown sugar simple syrup",
+				"to": "with brown sugar simple syrup"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "parts.taste",
+			"op": "replace",
+			"value": {
+				"from": "rum and banana with brown sugar sweetness",
+				"to": "rum with brown sugar sweetness"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "lines.s10",
+			"op": "replace",
+			"value": {
+				"from": "Bumbu rum and cream with banana liqueur and brown sugar, with sprinkles.",
+				"to": "Bumbu rum and rum cream with brown sugar, with sprinkles."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "It is Bumbu rum and Bumbu cream liqueur with banana liqueur and brown sugar syrup, topped with holiday sprinkles.",
+				"to": "It is Bumbu rum and Bumbu Crème, a rum cream liqueur, with brown sugar syrup, topped with holiday sprinkles."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "It is Bumbu rum and Bumbu cream liqueur with banana liqueur and brown sugar syrup, and the sprinkles make it fun.",
+				"to": "It is Bumbu rum and Bumbu Crème, a rum cream liqueur, with brown sugar syrup, and the sprinkles make it fun."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "The flavors will sound familiar, because rum, banana liqueur and brown sugar are what go into our Bananas Foster.",
+				"to": "Rum and brown sugar will sound familiar, because they go into our Bananas Foster too."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Lead with Bananas Foster in a glass.",
+				"to": "Lead with rum, cream and brown sugar for dessert."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Bumbu rum and cream with banana and brown sugar, topped with sprinkles.”",
+				"to": "Bumbu rum and rum cream with brown sugar, topped with sprinkles.”"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "The sheet prints Bumbu Rum, Bumbu Crème Liqueur, banana liqueur and brown sugar simple syrup, with holiday sprinkles; the sheet’s own descriptors are on the card above.",
+				"to": "The cocktails page of 13 December 2026 prints Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup and Holiday Sprinkles; the staff sheet of 1 December also printed banana liqueur, so the bar says which is in the glass. The sheet’s own descriptors are on the card above."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "The flavors are the house’s own: rum, banana liqueur and brown sugar are the heart of World Famous Bananas Foster, which Brennan’s invented in 1951.",
+				"to": "Rum and brown sugar are also in World Famous Bananas Foster, which Brennan’s invented in 1951."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "It uses the same flavors, rum, banana liqueur and brown sugar, but it is a creamy drink, not the flambéed dessert.",
+				"to": "It shares the rum and brown sugar, but it is a creamy drink, not the flambéed dessert, and the menu prints no banana in it."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "Bananas Foster, drunk: rum, banana liqueur and brown sugar. Our published Bananas Foster recipe uses banana liqueur and rum in equal measure.",
+				"to": "Rum, cream and brown sugar, a dessert in a glass. The menu prints no banana liqueur in it, so it is not Bananas Foster in a glass."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": ", and the Ledger’s Dirty Banana, with banana liqueur and cream.",
+				"to": "."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Cousin Eddie",
+			"field": "serviceNote",
+			"op": "replace",
+			"value": {
+				"from": "The spec here keeps the sheet’s banana liqueur until the bar says which is right: ask the bar whether banana liqueur is in the glass before you tell a guest with a banana allergy or dislike.",
+				"to": "The spec here follows the page; the staff sheet of 1 December printed banana liqueur, so ask the bar whether banana liqueur is in the glass before you tell a guest with a banana allergy or dislike."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "mixup:Cousin Eddie vs World Famous Bananas Foster",
+			"field": "difference",
+			"op": "replace",
+			"value": {
+				"from": "Both are rum, banana liqueur and brown sugar. Cousin Eddie, $25, is a creamy drink of Bumbu rum and cream liqueur with banana liqueur and brown sugar syrup, with sprinkles.",
+				"to": "Both carry rum and brown sugar. Cousin Eddie, $25, is a creamy drink of Bumbu rum and Bumbu Crème, a rum cream liqueur, with brown sugar syrup and sprinkles; the cocktails page prints no banana in it."
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page (the newer source) prints Cousin Eddie as Bumbu Rum, Bumbu Crème Liqueur, Brown Sugar Simple Syrup, Holiday Sprinkles, with no banana liqueur; the card follows the page and keeps one service note line on the staff sheet of 1 December",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "guest",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "parts.technique",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "parts.sauce",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "lines.s10",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:Little Mary",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"fromRe": "vanilla bean(?! paste)",
+				"to": "vanilla bean paste"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints Vanilla Bean Paste, and every line now says it as the spec does",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:George Bailey",
+			"field": "parts.sides",
+			"op": "set",
+			"value": "a gingerbread Peep",
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints one Gingerbread Peep",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "cocktail:George Bailey",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "with a gingerbread Peeps garnish,",
+				"to": "with a gingerbread Peeps garnish (the cocktails page of 13 December 2026 prints one Gingerbread Peep),"
+			},
+			"reason": "Menus of 13 December 2026, the check: the cocktails page prints one Gingerbread Peep",
+			"source": "the live page https://www.brennansneworleans.com/menus/cocktails/ read 13 December 2026 (pages/brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Mirabelle Brut Rosé North Coast NV",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "the friendliest of the five rosé bottles at Bubbles,",
+				"to": "the lower priced of the two rosé bottles at Bubbles,"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Bubbles page now prints two rosé bottles, the Mirabelle at $50.00 and the Pommery at $100.00 (originally $150)",
+			"source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ read 13 December 2026 (pages/brennansneworleans-bubbles-at-brennans-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Mirabelle Brut Rosé North Coast NV",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "is the friendliest of the five rosé bottles on the Bubbles at Brennan's list:",
+				"to": "is the lower priced of the two rosé bottles on the Bubbles at Brennan's list:"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Bubbles page now prints two rosé bottles, the Mirabelle at $50.00 and the Pommery at $100.00 (originally $150)",
+			"source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ read 13 December 2026 (pages/brennansneworleans-bubbles-at-brennans-2026-12-13.txt)"
+		},
+		{
+			"target": "scenario:The sabering",
+			"field": "you",
+			"op": "replace",
+			"value": {
+				"from": "Rosé bottles run from $50 to $125",
+				"to": "Rosé bottles run from $50 to $100"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Bubbles page now prints two rosé bottles, the Mirabelle at $50.00 and the Pommery at $100.00 (originally $150)",
+			"source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ read 13 December 2026 (pages/brennansneworleans-bubbles-at-brennans-2026-12-13.txt)"
+		},
+		{
+			"target": "mixup:Louis Pommery Rosé Brut NV vs Pommery Rosé Brut NV",
+			"field": "difference",
+			"op": "replace",
+			"value": {
+				"from": "Pommery Rosé Brut is true Champagne from Reims, the top bottle at Bubbles: $125.00, originally $165. Same family of names, different country, twice the price.",
+				"to": "The Louis Pommery is no longer on the Bubbles page. Pommery Rosé Brut is true Champagne from Reims, a rosé bottle at Bubbles: $100.00, originally $150. Same family of names, different country."
+			},
+			"reason": "Menus of 13 December 2026, the check: the Bubbles page now prints two rosé bottles, the Mirabelle at $50.00 and the Pommery at $100.00 (originally $150)",
+			"source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ read 13 December 2026 (pages/brennansneworleans-bubbles-at-brennans-2026-12-13.txt)"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-nh54uu3y",
+				"was": "The five rosé bottles on the Bubbles at Brennan's page print a happy hour price beside the original:",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the check: the Bubbles page now prints two rosé bottles, the Mirabelle at $50.00 and the Pommery at $100.00 (originally $150)",
+			"source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ read 13 December 2026 (pages/brennansneworleans-bubbles-at-brennans-2026-12-13.txt)"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "The two rosé bottles on the Bubbles at Brennan's page of 13 December 2026, the Mirabelle at $50.00 and the Pommery at $100.00, print a happy hour price beside the original: are they sold outside Bubbles hours, and at the original price? Which are in stock?",
+				"askWhom": "manager",
+				"items": [
+					"Mirabelle Brut Rosé North Coast NV",
+					"Pommery Rosé Brut NV"
+				],
+				"blocksField": ""
+			},
+			"reason": "Menus of 13 December 2026, the check: the Bubbles page now prints two rosé bottles, the Mirabelle at $50.00 and the Pommery at $100.00 (originally $150)",
+			"source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ read 13 December 2026 (pages/brennansneworleans-bubbles-at-brennans-2026-12-13.txt)"
+		},
+		{
+			"target": "wine:Dom Pérignon Brut 2015",
+			"field": "profile",
+			"op": "replace",
+			"value": {
+				"from": ", the first release of the vintage,",
+				"to": ","
+			},
+			"reason": "Menus of 13 December 2026, the check: no source we hold says this is the first release of the 2015; the phrase leaves",
+			"source": "the live page https://www.brennansneworleans.com/menus/bubbles-at-brennans/ read 13 December 2026 (pages/brennansneworleans-bubbles-at-brennans-2026-12-13.txt)"
+		}
+	]
+}
