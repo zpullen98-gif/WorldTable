@@ -266,6 +266,10 @@ describe("the Brennan's pack", () => {
 		// ruling gives the Snickers the dessert menu's Banyuls; tombstoned a millisecond after the 15:00 edition of
 		// 7 December, the last that carried it, and filed again without the Snickers.
 		later['a-cv0xo7k4'] = Date.parse('2026-12-07T15:00:00.000Z') + 1;
+		// The menus edition (13 December) retired the asks and mix-ups that named a plate the pages of 13 December no longer
+		// print (the tostada, the peaches, the old Pecan Redfish, the five Bubbles rosés, the raw dinner oysters); tombstoned a
+		// millisecond after the 00:00 edition of 8 December, the last that carried them.
+		for (const id of ['a-112fnowt', 'a-esnsibyz', 'a-nh54uu3y', 'a-uoxrejvp', 'a-nxvvi7yi', 'a-9ti1pre2', 'a-oz14w170', 'a-2v7yukoh', 'a-s360t1kn', 'a-5xg09sn4', 'm-129yijrd', 'm-fz7i0ar7']) later[id] = Date.parse('2026-12-08T00:00:00.000Z') + 1;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});

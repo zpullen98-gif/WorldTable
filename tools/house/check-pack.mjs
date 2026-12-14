@@ -146,7 +146,7 @@ for (const c of house.cocktails) {
 const coffees = house.dishes.filter((d) => d.pairing && d.pairing.value.zeroProofId && /coffee/i.test((drinkIds.get(d.pairing.value.zeroProofId) || {}).family || '')).length;
 /* The guide's 9 coffee picks and, from the 12:30 edition of 17 October 2026, the Chocolate Crémeux's chicory coffee (the sommelier's pick for the chocolate course, on the Snickers' precedent).
    From the 22:12 edition of 30 November 2026: the Café Glacé is past, so the Baked Apple, the Turtle Soup and the Duck Confit Waffle take the Personality, and the new Brûléed Grapefruit takes the chicory coffee: 8. */
-if (coffees !== 8) F(`${coffees} pairings take a coffee as their zero-proof pick, expected 8: the guide's 9 less the three the Café Glacé left, the Dark Chocolate Crémeux's chicory coffee and the Brûléed Grapefruit's`);
+if (coffees !== 9) F(`${coffees} pairings take a coffee as their zero-proof pick, expected 9: the guide's 9 less the three the Café Glacé left, the Dark Chocolate Crémeux's chicory coffee, the Brûléed Grapefruit's and the Fig & Prosciutto French Toast's chicory coffee (13 December 2026)`);
 
 /* The edition rule: one stamp, Date.parse(house.pack.builtAt), on every mark, kept note and record. */
 const EDITION = house.pack ? Date.parse(house.pack.builtAt) : NaN;
