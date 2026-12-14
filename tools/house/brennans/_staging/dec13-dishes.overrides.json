@@ -1356,46 +1356,51 @@
 			"target": "dish:Grande Isle Jewel Oysters",
 			"field": "section",
 			"op": "set",
-			"value": "Tasting menus",
-			"reason": "Menus of 13 December 2026: the raw Grand Isle Jewel oysters leave the dinner page and stay on the dinner tasting menu as its first course, so they are served at the tasting only, not filed past",
-			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (First Course: Grande Isle Jewel Oysters, Served Raw, Preserved Fresno Chile Mignonette, Parsley, still printed)"
+			"value": "Past menu items",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (“I would like that set go to past and the new one published”): the raw Grand Isle Jewel oysters are filed to Past menu items like every other gone dish, the id kept and nothing deleted; the Bloody Bull Oysters are the served oyster dish, at dinner and as the first course of the dinner tasting",
+			"source": "the owner's ruling of 14 December 2026; the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the dinner page of 29 November 2026 (Grande Isle Jewel Oysters, $22)"
 		},
 		{
 			"target": "dish:Grande Isle Jewel Oysters",
 			"field": "meals",
 			"op": "set",
 			"value": [
-				"Dinner tasting"
+				"Dinner"
 			],
-			"reason": "Menus of 13 December 2026: the raw Grand Isle Jewel oysters leave the dinner page and stay on the dinner tasting menu as its first course, so they are served at the tasting only, not filed past",
-			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (First Course: Grande Isle Jewel Oysters, Served Raw, Preserved Fresno Chile Mignonette, Parsley, still printed)"
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (“I would like that set go to past and the new one published”): the raw Grand Isle Jewel oysters are filed to Past menu items like every other gone dish, the id kept and nothing deleted; the Bloody Bull Oysters are the served oyster dish, at dinner and as the first course of the dinner tasting",
+			"source": "the owner's ruling of 14 December 2026; the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the dinner page of 29 November 2026 (Grande Isle Jewel Oysters, $22)"
 		},
 		{
 			"target": "dish:Grande Isle Jewel Oysters",
 			"field": "price",
 			"op": "set",
-			"value": "",
-			"reason": "Menus of 13 December 2026: the raw Grand Isle Jewel oysters leave the dinner page and stay on the dinner tasting menu as its first course, so they are served at the tasting only, not filed past",
-			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (First Course: Grande Isle Jewel Oysters, Served Raw, Preserved Fresno Chile Mignonette, Parsley, still printed)"
+			"value": "$22",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (“I would like that set go to past and the new one published”): the raw Grand Isle Jewel oysters are filed to Past menu items like every other gone dish, the id kept and nothing deleted; the Bloody Bull Oysters are the served oyster dish, at dinner and as the first course of the dinner tasting",
+			"source": "the owner's ruling of 14 December 2026; the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the dinner page of 29 November 2026 (Grande Isle Jewel Oysters, $22)"
 		},
 		{
 			"target": "dish:Grande Isle Jewel Oysters",
 			"field": "prices",
 			"op": "set",
-			"value": [],
-			"reason": "Menus of 13 December 2026: the raw Grand Isle Jewel oysters leave the dinner page and stay on the dinner tasting menu as its first course, so they are served at the tasting only, not filed past",
-			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (First Course: Grande Isle Jewel Oysters, Served Raw, Preserved Fresno Chile Mignonette, Parsley, still printed)"
+			"value": [
+				{
+					"meal": "Dinner",
+					"printed": "$22"
+				}
+			],
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (“I would like that set go to past and the new one published”): the raw Grand Isle Jewel oysters are filed to Past menu items like every other gone dish, the id kept and nothing deleted; the Bloody Bull Oysters are the served oyster dish, at dinner and as the first course of the dinner tasting",
+			"source": "the owner's ruling of 14 December 2026; the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the dinner page of 29 November 2026 (Grande Isle Jewel Oysters, $22)"
 		},
 		{
 			"target": "dish:Grande Isle Jewel Oysters",
 			"field": "kept",
 			"op": "add",
 			"value": {
-				"q": "Why did it leave the dinner page?",
-				"a": "It is not printed among the Appetizers of the dinner menu of 13 December 2026, where the Bloody Bull Oysters now stand at $24.00. It is still the first course of the dinner tasting menu, so it is served there and nowhere else: a guest who asks for the raw oysters at dinner is offered the Bloody Bull Oysters, and the tasting menu if they want these."
+				"q": "Why did it leave the menu?",
+				"a": "It is not printed among the Appetizers of the dinner menu of 13 December 2026, where the Bloody Bull Oysters now stand at $24.00, and the owner ruled on 14 December 2026 that the raw oysters are gone from the dinner tasting too, where the Bloody Bull Oysters are now the first course. The raw oysters are kept here to be read, not sold."
 			},
-			"reason": "Menus of 13 December 2026: the raw Grand Isle Jewel oysters leave the dinner page and stay on the dinner tasting menu as its first course, so they are served at the tasting only, not filed past",
-			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the live page https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (First Course: Grande Isle Jewel Oysters, Served Raw, Preserved Fresno Chile Mignonette, Parsley, still printed)"
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (“I would like that set go to past and the new one published”): the raw Grand Isle Jewel oysters are filed to Past menu items like every other gone dish, the id kept and nothing deleted; the Bloody Bull Oysters are the served oyster dish, at dinner and as the first course of the dinner tasting",
+			"source": "the owner's ruling of 14 December 2026; the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026 (the dinner page of 13 December 2026 no longer prints Grande Isle Jewel Oysters; Bloody Bull Oysters stand at $24.00 among the Appetizers); the dinner page of 29 November 2026 (Grande Isle Jewel Oysters, $22)"
 		},
 		{
 			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
