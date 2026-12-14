@@ -123,6 +123,9 @@ describe("the Brennan's pack rules: the menu rules and the sides", () => {
 		/* A fall dish priced by ask, with the ask gone: nobody would know to ask. */
 		const noAsk = JSON.parse(JSON.stringify(h));
 		const tartare = noAsk.dishes.find((d: Entry) => d.name === 'Agnolotti del Plin');
+		/* The page of 13 December 2026 prints the Agnolotti at $24.00, so the test takes its price off first. */
+		tartare.price = '';
+		tartare.prices = [];
 		noAsk.askAtLineup = noAsk.askAtLineup.filter((a: Entry) => !(a.blocksField === 'price' && a.itemIds.includes(tartare.id)));
 		expect(e.menuProblems(noAsk, isPast)).toEqual([expect.stringMatching(/^unpriced-dish: dish Agnolotti del Plin:/)]);
 		/* The same dish on a course of a menu is priced by the menu. */

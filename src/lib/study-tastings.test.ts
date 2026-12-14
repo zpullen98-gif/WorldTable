@@ -87,7 +87,8 @@ describe('the two tasting menus as printed', () => {
 	it('print the dinner courses in their exact order, each with its printed line and a Suggested Pairing', () => {
 		expect(dinner.courses.map((c) => c.label)).toEqual(['First Course', 'Second Course', 'Third Course', 'Fourth Course', 'Fifth Course']);
 		expect(dinner.courses.map((c) => c.dishes.map((d) => d.name))).toEqual([
-			['Grande Isle Jewel Oysters'],
+			/* The owner's ruling of 14 December 2026: the raw oysters are past and the Bloody Bull Oysters open the dinner tasting. */
+			['Bloody Bull Oysters'],
 			['Tuna Crudo'],
 			['Redfish Bouillabaisse'],
 			['Roasted Rohan Duck Breast'],
@@ -103,10 +104,10 @@ describe('the two tasting menus as printed', () => {
 			'Domaine La Tour Vieille Banyuls Reserva NV'
 		]);
 		expect(dinner.courses.map((c) => c.printed)).toEqual([
-			['Served Raw, Preserved Fresno Chile Mignonette, Parsley'],
+			['Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi'],
 			['Carrot-ginger Aguachile, Salsa Seca, Burnt Orange'],
 			['Fried Chickpea Panisse, Confit Fennel'],
-			['Cane Syrup-glazed Peaches, Candied Hazelnuts'],
+			['Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts'],
 			['Lemon Olive Oil, Cocoa Nib Soil, Pistachios']
 		]);
 	});
@@ -169,7 +170,7 @@ describe('the meal filter, the section and the rows', () => {
 
 	it('say on a card where the tastings serve an item, the course as printed and the pour under its words', () => {
 		expect(tastingPlaces(PACK, idOf('Eggs Hussarde'))).toEqual([`On the ${BREAKFAST}: Third Course. Paired with Charles Lafitte Brut Champagne FR NV [4oz]`]);
-		expect(tastingPlaces(PACK, idOf('Grande Isle Jewel Oysters'))).toEqual([`On the ${DINNER}: First Course. Suggested Pairing: Charles Lafitte Brut Champagne FR NV`]);
+		expect(tastingPlaces(PACK, idOf('Bloody Bull Oysters'))).toEqual([`On the ${DINNER}: First Course. Suggested Pairing: Charles Lafitte Brut Champagne FR NV`]);
 		expect(tastingPlaces(PACK, idOf('Baked Apple'))).toEqual([`On the ${BREAKFAST}: First Course`]);
 		expect(tastingPlaces(PACK, idOf('Charles Lafitte Brut Champagne NV'))).toEqual([`Poured on the ${BREAKFAST}: Third Course`, `Poured on the ${DINNER}: First Course`]);
 		expect(tastingPlaces(PACK, idOf('Brandy Milk Punch'))).toEqual([`Poured on the ${BREAKFAST}: Eye Opener Cocktail`]);
@@ -191,7 +192,7 @@ describe('the meal filter, the section and the rows', () => {
 		expect(at(BREAKFAST, 'Baked Apple')!.lines).toEqual(['First Course. The menu prints no pairing for this course.']);
 		expect(at(BREAKFAST, 'Turtle Soup')!.lines).toEqual(['Second Course, choice of Turtle Soup or Seafood Gumbo. Paired with Bloody Bull Cocktail']);
 		expect(at(BREAKFAST, 'World Famous Bananas Foster')!.lines).toEqual(['Fifth Course. Paired with Brennan’s Private Blend Congregation Coffee & Chicory']);
-		const oysters = at(DINNER, 'Grande Isle Jewel Oysters')!;
+		const oysters = at(DINNER, 'Bloody Bull Oysters')!;
 		/* The dinner pours read as the Dinner Pairing Wines sheet of 22 November 2026 names them. */
 		expect(oysters.lines).toEqual(['First Course. Suggested Pairing: Charles Lafitte Brut Champagne FR NV']);
 		expect(oysters.terms).toBe('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
@@ -199,7 +200,7 @@ describe('the meal filter, the section and the rows', () => {
 		expect(at(BREAKFAST, 'Brandy Milk Punch')!.lines).toEqual(['Eye Opener Cocktail']);
 		expect(at(BREAKFAST, 'Bloody Bull')!.lines).toEqual(['Second Course, poured with Turtle Soup or Seafood Gumbo']);
 		expect(at(BREAKFAST, 'Charles Lafitte Brut Champagne NV')!.lines).toEqual(['Third Course, poured with Eggs Hussarde']);
-		expect(at(DINNER, 'Charles Lafitte Brut Champagne NV')!.lines).toEqual(['First Course, poured with Grande Isle Jewel Oysters']);
+		expect(at(DINNER, 'Charles Lafitte Brut Champagne NV')!.lines).toEqual(['First Course, poured with Bloody Bull Oysters']);
 		/* A list row's section names no tasting; a tasting that does not name the item gives nothing. */
 		expect(at('Entrées', 'Eggs Hussarde')).toBeNull();
 		expect(at('Tasting menus', 'Baked Apple')).toBeNull();

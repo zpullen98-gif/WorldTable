@@ -128,7 +128,7 @@ describe('the rows on the Brennan’s pack', () => {
 			{ section: 'Tasting menus', count: 5 },
 			{ section: 'Soups', count: 2 },
 			{ section: 'Salads', count: 1 },
-			{ section: 'Entrées', count: 15 },
+			{ section: 'Entrées', count: 16 },
 			{ section: 'Sides', count: 11 },
 			{ section: 'Desserts', count: 6 }
 		]);

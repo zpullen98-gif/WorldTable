@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 231,
+	"count": 222,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -125,30 +125,10 @@
 			"after": "Included 4 oz pour on the $120 dinner-tasting pairing, pour just before the course lands. 50 to 53°F in a white-wine glass."
 		},
 		{
-			"path": "model.dishes[3].description",
-			"before": "Cane syrup–glazed peaches, candied hazelnuts",
-			"after": "Cane syrup-glazed peaches, candied hazelnuts"
-		},
-		{
-			"path": "model.dishes[3].parts.sauce",
-			"before": "cane syrup–glazed peaches",
-			"after": "cane syrup-glazed peaches"
-		},
-		{
 			"path": "model.dishes[3].serviceNote",
 			"before": "Duck is usually served medium-rare to medium — confirm the kitchen’s standard and mention it. Tree nuts (hazelnuts). Dinner Tasting Menu, Fourth Course.",
 			"after": "Duck is usually served medium-rare to medium, confirm the kitchen’s standard and mention it. Tree nuts (hazelnuts). Dinner Tasting Menu, Fourth Course.",
 			"override": 3437
-		},
-		{
-			"path": "model.dishes[3].pairing.sayIt",
-			"before": "With the duck, the Paul Hobbs Coombsville Cabernet — dark fruit for the peaches and structure for the rich meat.",
-			"after": "With the duck, the Paul Hobbs Coombsville Cabernet, dark fruit for the peaches and structure for the rich meat."
-		},
-		{
-			"path": "model.dishes[3].pairing.palate",
-			"before": "Duck breast is red and fatty enough to carry Cabernet: the tannin binds with fat and protein, and the wine tastes rounder. Ripe dark fruit keeps pace with the cane-syrup peaches, and Coombsville freshness stops it turning jammy. The glaze’s sweetness can firm up tannin, so let the fruit lead — duck and peach in the same bite. The candied hazelnuts echo the cocoa.",
-			"after": "Duck breast is red and fatty enough to carry Cabernet: the tannin binds with fat and protein, and the wine tastes rounder. Ripe dark fruit keeps pace with the cane-syrup peaches, and Coombsville freshness stops it turning jammy. The glaze’s sweetness can firm up tannin, so let the fruit lead, duck and peach in the same bite. The candied hazelnuts echo the cocoa."
 		},
 		{
 			"path": "model.dishes[3].pairing.serve",
@@ -504,41 +484,6 @@
 			"after": "Avoid oaky Chardonnay, oak and smoke pile up, and tannic reds, which turn metallic with shrimp and hotter with tasso."
 		},
 		{
-			"path": "model.dishes[20].parts.technique",
-			"before": "cooked to order — know today’s fish and preparation",
-			"after": "cooked to order, know today’s fish and preparation"
-		},
-		{
-			"path": "model.dishes[20].serviceNote",
-			"before": "Know today’s fish. Fish, shellfish (crab), tree nuts (pecans); likely dairy. Confirm what the kitchen means by bordelaise — the classic French sauce is red wine–based; in New Orleans the word often means garlic butter.",
-			"after": "Know today’s fish. Fish, shellfish (crab), tree nuts (pecans); likely dairy. Confirm what the kitchen means by bordelaise, the classic French sauce is red wine-based; in New Orleans the word often means garlic butter."
-		},
-		{
-			"path": "model.dishes[20].pairing.sayIt",
-			"before": "I’d pour the Gainey Chardonnay — creamy enough for the pecans and crab, fresh enough for the fish.",
-			"after": "I’d pour the Gainey Chardonnay, creamy enough for the pecans and crab, fresh enough for the fish."
-		},
-		{
-			"path": "model.dishes[20].pairing.whyThisWine",
-			"before": "The pecan sauce and cauliflower purée are rich and nutty, so I’d pour a white with some body. This California Chardonnay is creamy but fresh — it keeps the fish and crab tasting delicate.",
-			"after": "The pecan sauce and cauliflower purée are rich and nutty, so I’d pour a white with some body. This California Chardonnay is creamy but fresh, it keeps the fish and crab tasting delicate."
-		},
-		{
-			"path": "model.dishes[20].pairing.palate",
-			"before": "Pecans and butter need a white with texture; the Chardonnay’s creaminess meets the purée and sauce at the same weight, so the dish doesn’t make the wine taste thin. Its acidity keeps the delicate fish in focus and brightens the sweet crab. Against the collards’ mild bitterness, the wine’s ripe fruit rounds the edges, and the finish lands on citrus rather than butter — rich but lifted.",
-			"after": "Pecans and butter need a white with texture; the Chardonnay’s creaminess meets the purée and sauce at the same weight, so the dish doesn’t make the wine taste thin. Its acidity keeps the delicate fish in focus and brightens the sweet crab. Against the collards’ mild bitterness, the wine’s ripe fruit rounds the edges, and the finish lands on citrus rather than butter, rich but lifted."
-		},
-		{
-			"path": "model.dishes[20].pairing.secondWhy",
-			"before": "A light red Burgundy if the guest prefers red — low tannin keeps it friendly to fish.",
-			"after": "A light red Burgundy if the guest prefers red, low tannin keeps it friendly to fish."
-		},
-		{
-			"path": "model.dishes[20].pairing.avoid",
-			"before": "Avoid tannic reds — tannin turns metallic with fish and crab — and lean, green whites that the pecan butter flattens.",
-			"after": "Avoid tannic reds, tannin turns metallic with fish and crab, and lean, green whites that the pecan butter flattens."
-		},
-		{
 			"path": "model.dishes[21].pairing.avoid",
 			"before": "Avoid tannic reds — miso and egg yolk make tannin taste bitter and metallic — and heavy, buttery Chardonnay that smothers the crab.",
 			"after": "Avoid tannic reds, miso and egg yolk make tannin taste bitter and metallic, and heavy, buttery Chardonnay that smothers the crab."
@@ -831,14 +776,21 @@
 			"after": "charred and caramelized, tarte Tatin-style"
 		},
 		{
+			"path": "model.dishes[103].serviceNote",
+			"before": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question.  On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
+			"after": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question. On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
+			"override": 11262
+		},
+		{
 			"path": "model.wines[0].sayIt",
 			"before": "Our house Champagne is from Piper-Heidsieck and carries the Brennan’s name — it’s Extra Brut, so it’s very dry and crisp, a beautiful way to start.",
 			"after": "Our house Champagne is from Piper-Heidsieck and carries the Brennan’s name: it’s Extra Brut, so it’s very dry and crisp, a beautiful way to start."
 		},
 		{
 			"path": "model.wines[0].goesWith",
-			"before": "Turtle soup, raw oysters, Eggs Hussarde, the Creole Caesar, anything fried or salty — the house bubbles morning and night.",
-			"after": "Turtle soup, raw oysters, Eggs Hussarde, the Creole Caesar, anything fried or salty, the house bubbles morning and night."
+			"before": "Turtle soup, Eggs Hussarde, the Creole Caesar, anything fried or salty — the house bubbles morning and night. Bloody Bull Oysters, the first pick.",
+			"after": "Turtle soup, Eggs Hussarde, the Creole Caesar, anything fried or salty, the house bubbles morning and night. Bloody Bull Oysters, the first pick.",
+			"override": 11267
 		},
 		{
 			"path": "model.wines[0].serve",
@@ -999,8 +951,9 @@
 		},
 		{
 			"path": "model.wines[17].sayIt",
-			"before": "With the duck we pour Paul Hobbs Cabernet from Coombsville — dark fruit to meet the peaches and structure for the rich meat.",
-			"after": "With the duck we pour Paul Hobbs Cabernet from Coombsville, dark fruit to meet the peaches and structure for the rich meat."
+			"before": "With the duck we pour Paul Hobbs Cabernet from Coombsville — dark fruit to meet the glazed satsuma and structure for the rich meat.",
+			"after": "With the duck we pour Paul Hobbs Cabernet from Coombsville, dark fruit to meet the glazed satsuma and structure for the rich meat.",
+			"override": 11175
 		},
 		{
 			"path": "model.wines[17].serve",
@@ -1067,6 +1020,12 @@
 			"before": "Tasting portions of each course and all listed drinks included. Do not double-pour the included Champagne. Watch the table's intake: a milk punch, a Bloody Bull, 4 oz of Champagne and 4 oz of Pinot Gris before a rum flambé is roughly four drinks in a morning, so offer a spirit-free drink, the Sunrise, in place of any pour without being asked; the tasting price does not change. The Champagne on the Hussarde course is Charles Lafitte Brut, 4 oz, as the guide and the menu of 29 November 2026 both print; confirm the bottle at lineup. The fourth course is Gulf Shrimp & Grits with 4 oz of Pierre Sparr Pinot Gris Alsace 2023; confirm the Pinot Gris at lineup, since the Binwise list carries none.  The arc, said as the first drink lands: the morning runs from a cream cocktail to a coffee. A milk punch opens, a Bloody Bull brings spice with the second course, and dry Champagne lifts the Hussarde. A round Pinot Gris meets the shrimp and grits, and chicory coffee closes.",
 			"after": "Tasting portions of each course and all listed drinks included. Do not double-pour the included Champagne. Watch the table's intake: a milk punch, a Bloody Bull, 4 oz of Champagne and 4 oz of Pinot Gris before a rum flambé is roughly four drinks in a morning, so offer a spirit-free drink, the Sunrise, in place of any pour without being asked; the tasting price does not change. The Champagne on the Hussarde course is Charles Lafitte Brut, 4 oz, as the guide and the menu of 29 November 2026 both print; confirm the bottle at lineup. The fourth course is Gulf Shrimp & Grits with 4 oz of Pierre Sparr Pinot Gris Alsace 2023; confirm the Pinot Gris at lineup, since the Binwise list carries none. The arc, said as the first drink lands: the morning runs from a cream cocktail to a coffee. A milk punch opens, a Bloody Bull brings spice with the second course, and dry Champagne lifts the Hussarde. A round Pinot Gris meets the shrimp and grits, and chicory coffee closes.",
 			"override": 10151
+		},
+		{
+			"path": "model.tastings[1].note",
+			"before": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged.  On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
+			"after": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged. On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
+			"override": 11260
 		},
 		{
 			"path": "model.terms[0].toGuest",

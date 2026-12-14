@@ -358,7 +358,23 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
 /* The 03:52 edition of 6 December 2026 is the eighth lines edition: the staged chunks lines8-a, lines8-b and lines8-c of lines-8 merged into overrides.json. The served records' kept answers speak as the sommelier himself (stock, bins and house policy go to the wine director at lineup), and the guest lines and the spoken lines lose their ages in words and their long sentences (research/lines8-batch.json); keptProblems and guestLineProblems hold them at 0. No record joins or leaves, so the counts stand. Stamped at the minute of its build, never ahead of the clock and later than every tombstone (the latest is 2026-12-01T02:25:00.001Z). */
 /* The 05:19 edition of 6 December 2026 is the eighth lines edition recut after its recheck: age in words leaves the staff Say lines and the celebration tier sentences, a guest reply names no wine director and no lineup, the sommelier's call, choice and assessment are his own, and keptProblems reads all three (kept-age, kept-internal and the possessive defers). No record joins or leaves. Stamped at the minute of its build, never ahead of the clock. */
 /* The 15:00 edition of 7 December 2026 is corrections 0c: Clos Sainte Hune a 1.67 hectare parcel in Rosacker, vin jaune ageing as its cahier des charges sets it, Tignanello's white grapes and Cabernet, Puligny's grand crus, Krug in Grande Cuvée throughout and the 170th built on 2014, Gainey settled as Sta. Rita Hills, first picks reconciled to the pairings, sweet said where the wine is off dry, the pairing scenario's arithmetic and Rare 2013 joined to Piper-Heidsieck. */
-export const EDITION_BUILT_AT = '2026-12-08T00:00:00.000Z';
+/* The 00:00 edition of 8 December 2026 is the pours edition of Wave 3 (the dessert ruling, the landing lines, the tier openings and the lineup sort). */
+/* The menus edition of 13 December 2026: the staged chunks dec13-dishes, dec13-drinks
+   and dec13-fix merged into overrides.json, with the pages read on 13 December 2026 as the twenty-second
+   source. Three dishes join (Fried Artichokes, Bloody Bull Oysters, Fig & Prosciutto French Toast), the
+   Creole Tomato Tostada and the Framboise French Toast are filed past, the raw Grande Isle Jewel Oysters
+   go past by the ruling below, the Pecan Redfish, the duck's satsuma and the Agnolotti
+   del Plin follow their printed lines, the Bubbles specials and two new Champagnes are filed, and every
+   served line that still described an old plate says the printed one. The counts move with it: 105 dishes,
+   148 dishes and cocktails, 51 wines on the menus, 74 pairings, 22 sources. Stamped at the minute of its
+   build, never ahead of the clock and later than every tombstone (the latest is 2026-12-08T00:00:00.001Z). */
+/* The 09:00 edition of 14 December 2026 is that menus edition cut after the owner's ruling of 14 December
+   ("I would like that set go to past and the new one published"): the staged chunk dec14-ruling merged
+   too. The raw Grande Isle Jewel Oysters are filed to Past menu items like every other gone dish, the id
+   kept; the Bloody Bull Oysters are the served oyster dish and the first course of the dinner tasting,
+   the Lafitte kept as its pour; no served line names the raw oysters as served. The counts: 105 dishes,
+   148 dishes and cocktails, 51 wines on the menus, 74 pairings (past dishes keep theirs), 22 sources. */
+export const EDITION_BUILT_AT = '2026-12-14T09:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -480,16 +496,21 @@ export const LEFT_Q = 'Why did it leave the menu?';
    wine:+ add whose value says list "bottle", and every dish a 'bottles' entry names. A count passed
    in `expect` stands instead (a test, or an integrator holding the edition to a figure it states). */
 export const OVERRIDES = path.join(DIR, 'overrides.json');
-export const MENU_WINES = 50;
+export const MENU_WINES = 51;
 export function overrideCounts(file = OVERRIDES) {
 	const out = { bottles: 0, tiered: 0 };
 	if (!fs.existsSync(file)) return out;
 	const entries = (JSON.parse(fs.readFileSync(file, 'utf8')).entries || []);
 	const dishes = new Set();
+	/* A wine filed by a wine:+ add is a floor bottle when the add says list bottle; a later set of its list
+	   field (a Bubbles special that goes back to its list price, 13 December 2026) moves it either way. */
+	const list = new Map();
 	for (const e of entries) {
-		if (e.target === 'wine:+' && (e.op || 'set') === 'add' && e.value && e.value.list === 'bottle') out.bottles++;
+		if (e.target === 'wine:+' && (e.op || 'set') === 'add' && e.value && typeof e.value.name === 'string') list.set(e.value.name.toLowerCase(), e.value.list === 'bottle');
+		else if (typeof e.target === 'string' && e.target.startsWith('wine:') && e.field === 'list' && (e.op || 'set') === 'set' && list.has(e.target.slice(5).toLowerCase())) list.set(e.target.slice(5).toLowerCase(), e.value === 'bottle');
 		if (e.op === 'bottles' && typeof e.target === 'string') dishes.add(e.target.toLowerCase());
 	}
+	out.bottles = [...list.values()].filter(Boolean).length;
 	out.tiered = dishes.size;
 	return out;
 }
@@ -568,12 +589,12 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	const eq = (what, got, want) => { if (got !== want) out.push(`${what}: ${got}, expected ${want}`); };
 	const ge = (what, got, want) => { if (got < want) out.push(`${what}: ${got}, expected at least ${want}`); };
 	const inSection = (names) => (house.dishes || []).filter((d) => names.includes(d.section)).length;
-	eq('dishes', n('dishes'), 102);
+	eq('dishes', n('dishes'), 105);
 	eq("children's plates", inSection(CHILD_SECTIONS), 8);
 	eq('Bubbles snacks', inSection([SNACK_SECTION]), 6);
 	eq('cocktails', n('cocktails'), 43);
 	eq('spirit-free cocktails', zero, 10);
-	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 145);
+	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 148);
 	const bottles = (house.wines || []).filter((w) => w.list === 'bottle');
 	eq('wines on the menus (list glass)', n('wines') - bottles.length, MENU_WINES);
 	eq("the floor's bottles (list bottle, from the overrides' wine:+ adds)", bottles.length, expect.bottles);
@@ -582,14 +603,14 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	const tiered = (house.dishes || []).filter((d) => d.pairing && d.pairing.value && d.pairing.value.bottles).length;
 	eq("dishes with bottle tiers (from the overrides' bottles entries)", tiered, expect.tiered);
 	eq('tastings', n('tastings'), 3);
-	eq('sources', (house.sources || []).length, 21);
+	eq('sources', (house.sources || []).length, 22);
 	ge('terms', n('lexicon'), 115);
 	ge('scenarios', n('scenarios'), 33);
 	ge('mix-ups', n('mixUps'), 4);
 	ge('must-knows', n('mustKnows'), 12);
 	ge('askAtLineup', n('askAtLineup'), 60);
 	const pairings = (house.dishes || []).filter((d) => d.pairing && d.pairing.value && d.pairing.value.wineId).length;
-	eq('pairings', pairings, 71);
+	eq('pairings', pairings, 74);
 	const disputeText = JSON.stringify(house.disputes || []).toLowerCase();
 	for (const [name, re] of [
 		['the Hussarde Champagne', /lafitte/],
@@ -1342,8 +1363,10 @@ export const SPOKEN_SENTENCE_CAP = 25;
    a line can name an old plate without its whole name, "the tostada", "the raspberry French toast",
    "the pecan bordelaise", "ricotta" on the agnolotti. Each form here is read as past-dish while no
    served dish prints it in its name, description or ingredients, so a form comes back to life by
-   itself when a served plate prints it again. Lowercase, read on the folded text, word bounded. */
-export const PAST_FORMS = ['tostada', 'raspberry french toast', 'pecan bordelaise', 'ricotta', 'raspberry coulis', 'mascarpone mousse', 'cauliflower puree', 'cane syrup glazed peaches'];
+   itself when a served plate prints it again. Lowercase, read on the folded text, word bounded.
+   The owner's ruling of 14 December 2026 files the raw Grande Isle Jewel Oysters past, so their bare forms
+   join: "raw oysters", "oysters served raw" and the "mignonette" they were served with. */
+export const PAST_FORMS = ['tostada', 'raspberry french toast', 'pecan bordelaise', 'ricotta', 'raspberry coulis', 'mascarpone mousse', 'cauliflower puree', 'cane syrup glazed peaches', 'raw oysters', 'oysters served raw', 'mignonette'];
 function pastFormsFor(house, past, fold) {
 	const kv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : m);
 	const printed = (house.dishes || []).filter((d) => !past(d)).map((d) => fold([d.name, kv(d.description), ...(Array.isArray(kv(d.ingredients)) ? kv(d.ingredients) : [])].filter((x) => typeof x === 'string').join(' '))).join(' ');

@@ -58,7 +58,7 @@ function tree(extra: Entry[]): string {
 	const o = JSON.parse(readFileSync(file, 'utf8'));
 	/* The edition's own tiers are taken out, so a test tiers Eggs Hussarde from nothing; its bottles stay.
 	   An entry that edits one tier's field (bottles.value.sayIt) leaves with the tiers it edits. */
-	o.entries = o.entries.filter((e: Entry) => e.op !== 'bottles' && !String(e.field ?? '').startsWith('bottles.'));
+	o.entries = o.entries.filter((e: Entry) => e.op !== 'bottles' && !String(e.field ?? '').startsWith('bottles'));
 	o.entries.push(...extra);
 	writeFileSync(file, JSON.stringify(o, null, '\t'));
 	return dir;
@@ -76,7 +76,17 @@ function bottle(name: string, price: string, bin: string, size: string, list: st
 
 const tier = (wine: string) => ({ wine, why: 'Bright enough for the hollandaise.', sayIt: 'A bright bottle that loves the ham.' });
 /* The bottles the edition itself files, so a figure the builder prints is read against them. */
-const OWN = (JSON.parse(readFileSync(join(ROOT, 'tools', 'house', 'brennans', 'overrides.json'), 'utf8')).entries as Entry[]).filter((e) => e.target === 'wine:+' && (e.value as Entry).list === 'bottle').length;
+/* A later set of a filed wine's list moves it either way (a Bubbles special back to its list price, 13 December 2026), as engine.overrideCounts reads it. */
+const OWN = (() => {
+	const list = new Map<string, boolean>();
+	for (const e of JSON.parse(readFileSync(join(ROOT, 'tools', 'house', 'brennans', 'overrides.json'), 'utf8')).entries as Entry[]) {
+		const v = e.value as Entry;
+		const op = (e.op as string) || 'set';
+		if (e.target === 'wine:+' && op === 'add' && v && typeof v.name === 'string') list.set(v.name.toLowerCase(), v.list === 'bottle');
+		else if (typeof e.target === 'string' && e.target.startsWith('wine:') && e.field === 'list' && op === 'set' && list.has(e.target.slice(5).toLowerCase())) list.set(e.target.slice(5).toLowerCase(), e.value === 'bottle');
+	}
+	return [...list.values()].filter(Boolean).length;
+})();
 const FOUR = [bottle('Test Value Red 2020', '$68', '9001', '750ml'), bottle('Test Classic Red 2019', '$140', '9002', '750ml'), bottle('Test Grand Red 2015', '$1,250', '9003', '1.5L'), bottle('Test Half White 2021', '$54', '9004', '375ml')];
 
 function build(dir: string) {
@@ -92,8 +102,8 @@ describe("the Brennan's builder: the bottle list and the tiers", () => {
 		]);
 		const r = build(dir);
 		expect(r.status, r.stderr).toBe(0);
-		/* The four test bottles over the floor's own, and the menus' 40 wines beside them. */
-		expect(r.stdout).toContain(`${OWN + 4} of ${OWN + 4 + 50} wines are on the bottle list; 1 dishes carry bottle tiers`);
+		/* The four test bottles over the floor's own, and the menus' 51 wines beside them (13 December 2026). */
+		expect(r.stdout).toContain(`${OWN + 4} of ${OWN + 4 + 51} wines are on the bottle list; 1 dishes carry bottle tiers`);
 		const h = JSON.parse(readFileSync(join(dir, 'tools', 'house', 'brennans', 'house.json'), 'utf8'));
 		const byName = new Map(h.wines.map((w: Entry) => [w.name, w]));
 		expect(byName.get('Test Half White 2021')).toMatchObject({ list: 'bottle', bin: '9004', size: '375ml', bottle: '$54' });
@@ -130,7 +140,7 @@ describe("the Brennan's builder: the bottle list and the tiers", () => {
 		const h = JSON.parse(readFileSync(join(ROOT, 'static', 'shared', 'packs', 'brennans-new-orleans.v1.oothouse.json'), 'utf8')).house;
 		/* The shipped pack against the shipped fragments' figures (none when the directory is absent). */
 		expect(engine.countProblems(h)).toEqual([]);
-		expect(engine.MENU_WINES).toBe(50);
+		expect(engine.MENU_WINES).toBe(51);
 		const more = JSON.parse(JSON.stringify(h));
 		more.wines.push({ ...more.wines[0], id: 'w-testbot1', name: 'A bottle', list: 'bottle', bin: '1', size: '750ml', bottle: '$90' });
 		/* The clone is a new bottle, not a compared item: the first wine's comparison stays with it. */

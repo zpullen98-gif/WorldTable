@@ -87,11 +87,13 @@ describe("the Brennan's pack", () => {
 		/* The Thanksgiving edition of 22 November files the sixteen dishes of the Thanksgiving Day menu (70 to 86); none of their pairings takes a coffee. */
 		/* The menus and Christmas Eve edition of 30 November: 102 dishes (the three new regular dishes, the breakfast tasting's fourth course and the twelve Christmas Eve dishes), 35 cocktails (Everything's Peachy and the two cold pressed juices, spirit-free); the Café Glacé is past, so 8 pairings take a coffee. */
 		/* The winter cocktails edition of 1 December (05:17): the eight drinks of the Winter Cocktails 2026 sheet join, Little Mary and Little Harry Bailey spirit-free, 43 cocktails; the eight 1946 drinks go past, still counted. */
-		expect(r.stdout).toContain('102 dishes, 43 cocktails (10 spirit-free, 8 pairings on a coffee)');
+		/* The menus edition of 13 December (cut 14 December): three dishes join, 105, and the Fig & Prosciutto French Toast's chicory coffee makes 9 coffee picks. */
+		expect(r.stdout).toContain('105 dishes, 43 cocktails (10 spirit-free, 9 pairings on a coffee)');
 		/* The five-star card edition of 2 November gave all 271 wines a sale and the November edition's four new glass wines carry one too (275), as do the two new pours of the Dinner Pairing Wines sheet of 22 November (277) and the sixteen bottle cards written for the wine list of 28 November (293), and the five glass wines the menus of 29 November first print (298), so the gate runs with --require-sale and a wine without one fails it. */
 		const withSale = h.wines.filter((w) => typeof w.lines?.value.sale === 'string' && w.lines.value.sale.trim()).length;
 		expect(withSale).toBe(h.wines.length);
-		expect(r.stdout).toContain(`${h.wines.length} wines (${timed} with timed lines, 303 with a sale, required)`);
+		/* The menus edition of 13 December files the Dom Pérignon 2015 and the Cristal 2016, each with a sale: every wine carries one. */
+		expect(r.stdout).toContain(`${h.wines.length} wines (${timed} with timed lines, ${h.wines.length} with a sale, required)`);
 		expect(r.stdout).toContain('0 banned lines');
 		expect(timed).toBe(h.wines.length);
 		expect(r.stdout).toContain(`${h.lexicon.length} terms, ${h.scenarios.length} scenarios, ${h.mixUps.length} mix-ups, ${h.mustKnows.length} must-knows`);
@@ -266,6 +268,10 @@ describe("the Brennan's pack", () => {
 		// ruling gives the Snickers the dessert menu's Banyuls; tombstoned a millisecond after the 15:00 edition of
 		// 7 December, the last that carried it, and filed again without the Snickers.
 		later['a-cv0xo7k4'] = Date.parse('2026-12-07T15:00:00.000Z') + 1;
+		// The menus edition (13 December) retired the asks and mix-ups that named a plate the pages of 13 December no longer
+		// print (the tostada, the peaches, the old Pecan Redfish, the five Bubbles rosés, the raw dinner oysters); tombstoned a
+		// millisecond after the 00:00 edition of 8 December, the last that carried them.
+		for (const id of ['a-112fnowt', 'a-esnsibyz', 'a-nh54uu3y', 'a-uoxrejvp', 'a-nxvvi7yi', 'a-9ti1pre2', 'a-oz14w170', 'a-2v7yukoh', 'a-s360t1kn', 'a-5xg09sn4', 'm-129yijrd', 'm-fz7i0ar7']) later[id] = Date.parse('2026-12-08T00:00:00.000Z') + 1;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});

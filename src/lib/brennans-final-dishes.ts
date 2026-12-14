@@ -34,11 +34,13 @@ export const UNPLATED_SECTIONS: readonly string[] = ['Thanksgiving Day', 'Thanks
 /**
  * The everyday dishes with no final presentation: the four the regular menus of
  * 29 November 2026 first print (the Brûléed Grapefruit, the Gulf Shrimp & Grits,
- * the Satsuma Pancakes and the Shrimp à la Plancha), filed from the pages alone.
+ * the Satsuma Pancakes and the Shrimp à la Plancha), filed from the pages alone,
+ * and the three the menus of 13 December 2026 first print (the Fried Artichokes,
+ * the Bloody Bull Oysters and the Fig & Prosciutto French Toast).
  * Nothing was plated for them and nothing invents a plate; a dish leaves this
  * list in the commit that adds its plate.
  */
-export const UNPLATED_DISHES: readonly string[] = ['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c'];
+export const UNPLATED_DISHES: readonly string[] = ['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c', 'd-st0joi28', 'd-zglricjh', 'd-yjlwebtn'];
 export const isUnplated = (dish: { id?: string; section?: string }) => UNPLATED_SECTIONS.includes((dish.section ?? '').trim()) || UNPLATED_DISHES.includes(dish.id ?? '');
 export const finalDishKey = (art: Pick<BrennanFinalDish, 'collection' | 'itemId'>) => `${art.collection}:${art.itemId}`;
 const byKey = new Map(brennansFinalDishes.map(art => [finalDishKey(art), art]));

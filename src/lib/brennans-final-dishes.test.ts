@@ -49,10 +49,10 @@ describe('Brennan final presentations', () => {
 
 	it('draws no plate for the holiday menus, filed from their pages alone: Thanksgiving Day’s sixteen dishes, then Christmas Eve’s twelve', () => {
 		expect(UNPLATED_SECTIONS).toEqual(['Thanksgiving Day', 'Thanksgiving Day sides', 'Past Thanksgiving Day 2026', 'Past Thanksgiving Day 2026 sides', 'Christmas Eve', 'Past Christmas Eve 2026']);
-		expect(UNPLATED_DISHES).toEqual(['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c']);
+		expect(UNPLATED_DISHES).toEqual(['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c', 'd-st0joi28', 'd-zglricjh', 'd-yjlwebtn']);
 		for (const id of UNPLATED_DISHES) expect(house.dishes.some((dish: { id: string }) => dish.id === id), id).toBe(true);
 		expect([16, 28]).toContain(unplated.filter((dish: { id: string }) => !UNPLATED_DISHES.includes(dish.id)).length);
-		expect(unplated.filter((dish: { id: string }) => UNPLATED_DISHES.includes(dish.id))).toHaveLength(4);
+		expect(unplated.filter((dish: { id: string }) => UNPLATED_DISHES.includes(dish.id))).toHaveLength(7);
 		for (const dish of unplated) {
 			expect(finalDishFor(house.id, dish.id), dish.name).toBeUndefined();
 			expect(FINAL_DISH_HOUSE_TO_FALL[dish.id], dish.name).toBeUndefined();

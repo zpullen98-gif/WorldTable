@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 956,
+	"count": 948,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -217,30 +217,6 @@
 			]
 		},
 		{
-			"path": "model.dishes[65].parts.taste",
-			"before": "tender pasta, savoury pork, soft sweet and earthy greens, creamy ricotta and salty Parmesan, then a bright lemon crunch",
-			"after": "tender pasta, savory pork, soft sweet and earthy greens, creamy ricotta and salty Parmesan, then a bright lemon crunch",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[65].pairing.whyThisWine",
-			"before": "The plate is savoury and rich, with pork, two cheeses and braised greens, and the lemon pangrattato keeps it bright. The Barbera brings the same brightness: high acidity, soft tannin and juicy dark cherry and plum, from Piedmont, the plin's own region.",
-			"after": "The plate is savory and rich, with pork, two cheeses and braised greens, and the lemon pangrattato keeps it bright. The Barbera brings the same brightness: high acidity, soft tannin and juicy dark cherry and plum, from Piedmont, the plin's own region.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
-			"path": "model.dishes[65].pairing.palate",
-			"before": "The ricotta and Parmesan coat the palate, and the Barbera's acidity cuts through, so the next bite tastes fresh again. The soft tannin never fights the braised collards, which keep their sweetness instead of turning bitter. The dark cherry fruit meets the pork and the pasta's savoury depth, and the wine's own brightness lines up with the lemon in the crumb, so the plate and the glass finish together, juicy and clean.",
-			"after": "The ricotta and Parmesan coat the palate, and the Barbera's acidity cuts through, so the next bite tastes fresh again. The soft tannin never fights the braised collards, which keep their sweetness instead of turning bitter. The dark cherry fruit meets the pork and the pasta's savory depth, and the wine's own brightness lines up with the lemon in the crumb, so the plate and the glass finish together, juicy and clean.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.dishes[66].parts.taste",
 			"before": "tender, deeply savoury lamb under crisp, flaky pastry, with a warm, aromatic jus of star anise, orange and cinnamon",
 			"after": "tender, deeply savory lamb under crisp, flaky pastry, with a warm, aromatic jus of star anise, orange and cinnamon",
@@ -315,8 +291,8 @@
 		},
 		{
 			"path": "model.wines[0].lines.sale",
-			"before": "Our house Champagne is an Extra Brut from Piper-Heidsieck labelled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Grande Isle Jewel Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
-			"after": "Our house Champagne is an Extra Brut from Piper-Heidsieck labeled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Grande Isle Jewel Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
+			"before": "Our house Champagne is an Extra Brut from Piper-Heidsieck labelled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Bloody Bull Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
+			"after": "Our house Champagne is an Extra Brut from Piper-Heidsieck labeled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Bloody Bull Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
 			"words": [
 				"labelled"
 			]
@@ -363,8 +339,8 @@
 		},
 		{
 			"path": "model.wines[27].lines.sale",
-			"before": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three litres it is four bottles in one. Offer it to a party of eight or more with raw oysters and crab: the double magnum, iced ahead and opened by the sommelier.",
-			"after": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three liters it is four bottles in one. Offer it to a party of eight or more with raw oysters and crab: the double magnum, iced ahead and opened by the sommelier.",
+			"before": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three litres it is four bottles in one. Offer it to a party of eight or more with the Bloody Bull Oysters: the double magnum, iced ahead and opened by the sommelier.",
+			"after": "Taittinger's La Francaise is dry, elegant Champagne, rich in Chardonnay, and at three liters it is four bottles in one. Offer it to a party of eight or more with the Bloody Bull Oysters: the double magnum, iced ahead and opened by the sommelier.",
 			"words": [
 				"litres"
 			]
@@ -401,14 +377,6 @@
 			"after": "The Taittinger Prestige Rosé is the Reims house's non-vintage Brut rosé, blending all three grapes, Pinot Noir, Chardonnay and Meunier, with its color from a little still red Pinot Noir, the usual way rosé Champagne is made. It's dry and elegant, with red berry fruit, fine bubbles and a fresh, lighter touch. Red fruit and acidity are a friend to cheese, chutney and honey, so it suits a cheese plate, savory pastry and a toast at sunset in the courtyard. We pour it at 43 to 46°F in a flute or tulip, in two stages. Taittinger's house dates to 1734, with the family name since 1932.",
 			"words": [
 				"colour",
-				"savoury"
-			]
-		},
-		{
-			"path": "model.wines[32].lines.s45",
-			"before": "The Pommery Rosé Brut is non-vintage rosé Champagne from Pommery of Reims, its bubbles from a second fermentation in the bottle: dry and crisp, with red berry fruit and fine bubbles. It's the Champagne for a big celebration at Bubbles, with cheese, savoury pastry and fried, salty bites. We pour it at 43 to 46°F in a flute or tulip, easing the cork out with a quiet sigh and pouring in two stages. The house was founded in 1858 as Pommery & Greno; widowed, Louise Pommery cellared it in Gallo-Roman chalk pits beneath the city, and in 1874 launched Pommery Nature, a dry brut, when Champagne was usually very sweet.",
-			"after": "The Pommery Rosé Brut is non-vintage rosé Champagne from Pommery of Reims, its bubbles from a second fermentation in the bottle: dry and crisp, with red berry fruit and fine bubbles. It's the Champagne for a big celebration at Bubbles, with cheese, savory pastry and fried, salty bites. We pour it at 43 to 46°F in a flute or tulip, easing the cork out with a quiet sigh and pouring in two stages. The house was founded in 1858 as Pommery & Greno; widowed, Louise Pommery cellared it in Gallo-Roman chalk pits beneath the city, and in 1874 launched Pommery Nature, a dry brut, when Champagne was usually very sweet.",
-			"words": [
 				"savoury"
 			]
 		},
@@ -453,14 +421,6 @@
 			]
 		},
 		{
-			"path": "model.wines[90].lines.sale",
-			"before": "Gouges’ Nuits-Saint-Georges is sturdy, savoury Pinot Noir, dark cherry, plum and earth with an iron note and firm tannin. It is the half bottle for the Roasted Rohan Duck Breast, its acidity cutting the duck and its fruit meeting the glazed peaches.",
-			"after": "Gouges’ Nuits-Saint-Georges is sturdy, savory Pinot Noir, dark cherry, plum and earth with an iron note and firm tannin. It is the half bottle for the Roasted Rohan Duck Breast, its acidity cutting the duck and its fruit meeting the glazed peaches.",
-			"words": [
-				"savoury"
-			]
-		},
-		{
 			"path": "model.wines[92].lines.sale",
 			"before": "Suduiraut is Sauternes from Yquem’s neighbour, honey, apricot, candied orange and vanilla, luscious but fresh. It is the half bottle for the New Orleans Bread Pudding, sweet enough for the whiskey caramel and the pralines.",
 			"after": "Suduiraut is Sauternes from Yquem’s neighbor, honey, apricot, candied orange and vanilla, luscious but fresh. It is the half bottle for the New Orleans Bread Pudding, sweet enough for the whiskey caramel and the pralines.",
@@ -490,14 +450,6 @@
 			"after": "Billecart-Salmon Réserve is fresh, elegant Champagne, pear, citrus and a light brioche with fine bubbles, here fifteen liters, twenty bottles in one. For a private party with oysters and crab, the Nebuchadnezzar is ordered ahead, chilled for hours and poured by two of us.",
 			"words": [
 				"litres"
-			]
-		},
-		{
-			"path": "model.wines[142].lines.sale",
-			"before": "Tempier is the reference estate of Bandol, and its rosé is Mourvèdre-led, dry and savoury, with wild strawberry, blood orange and garrigue herbs. It is the classic bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse, poured by the bottle.",
-			"after": "Tempier is the reference estate of Bandol, and its rosé is Mourvèdre-led, dry and savory, with wild strawberry, blood orange and garrigue herbs. It is the classic bottle for the Creole Tomato Tostada and the Redfish Bouillabaisse, poured by the bottle.",
-			"words": [
-				"savoury"
 			]
 		},
 		{
@@ -725,14 +677,6 @@
 			"after": "The sheet says rhum on the first rum and rum on the second: do not call the Oxbow a cane juice agricole until the bar confirms it, because a rum labeled rhum is not always made from cane juice. The sheet prints no build: the measures, the method, whether it is stirred, the ice and the glass are lineup questions, and it is not said to be served hot. The garnish is a gingerbread Peep. Ring the full name, George Bailey. Allergens: read the service note and confirm at lineup.",
 			"words": [
 				"labelled"
-			]
-		},
-		{
-			"path": "model.terms[32].toGuest",
-			"before": "Burrata is fresh mozzarella with a creamy centre, on the Creole tomato tostada.",
-			"after": "Burrata is fresh mozzarella with a creamy center, on the Creole tomato tostada.",
-			"words": [
-				"centre"
 			]
 		},
 		{
@@ -7692,14 +7636,6 @@
 			"path": "cocktails:Espresso Martini.compare[1].same",
 			"before": "Frangelico's hazelnut with coffee flavours after dinner.",
 			"after": "Frangelico's hazelnut with coffee flavors after dinner.",
-			"words": [
-				"flavours"
-			]
-		},
-		{
-			"path": "cocktails:Cousin Eddie.compare[1].different",
-			"before": "The dessert is bananas flambéed in a pan at the table; ours is the same flavours as a creamy drink, with Bumbu rum and cream liqueur.",
-			"after": "The dessert is bananas flambéed in a pan at the table; ours is the same flavors as a creamy drink, with Bumbu rum and cream liqueur.",
 			"words": [
 				"flavours"
 			]
