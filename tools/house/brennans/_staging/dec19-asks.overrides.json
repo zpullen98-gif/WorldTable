@@ -1,0 +1,54 @@
+{
+	"entries": [
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-vhls9z2g",
+				"was": "How many Grand Isle Jewel oysters come per order, and which Grand Isle farm or",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "How many Grand Isle Jewel oysters come in an order of the Bloody Bull Oysters, and which Grand Isle farm or farms supply them tonight?",
+				"askWhom": "chef",
+				"items": [
+					"Bloody Bull Oysters"
+				],
+				"blocksField": ""
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-8ux7pgky",
+				"was": "Dinner Tasting Menu, first course: the Dinner Pairing Wines sheet of 22 Novembe",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it; its route to the wine director is dropped with it and the new ask is addressed to him",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "First course of the Dinner Tasting Menu, the Bloody Bull Oysters: the Dinner Pairing Wines sheet of 22 November 2026 prints Charles Lafitte Champagne with no vintage. Confirm the cuvée and that the non-vintage Brut is the bottle open.",
+				"askWhom": "manager",
+				"items": [
+					"Charles Lafitte Brut Champagne NV",
+					"Bloody Bull Oysters"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
+		}
+	]
+}

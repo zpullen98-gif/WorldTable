@@ -51311,7 +51311,7 @@
         "question": "How many Grand Isle Jewel oysters come per order, and which Grand Isle farm or farms supply them tonight?",
         "askWhom": "chef",
         "items": [
-          "Bloody Bull Oysters"
+          "Grand Isle Jewel Oysters"
         ],
         "blocksField": ""
       },
@@ -80187,7 +80187,7 @@
         "askWhom": "sommelier",
         "items": [
           "Charles Lafitte Brut Champagne NV",
-          "Bloody Bull Oysters"
+          "Grand Isle Jewel Oysters"
         ]
       },
       "reason": "The sheet answers which wine is poured and prints no vintage; the record keeps NV and the floor confirms the bottle.",
@@ -131720,17 +131720,6 @@
       "target": "house",
       "op": "route",
       "value": {
-        "id": "a-8ux7pgky",
-        "was": "Dinner Tasting Menu, first course: the Dinner Pairing Wines sheet of 22 November 2026 prin",
-        "to": "director"
-      },
-      "reason": "Wave 3, the pours edition: the lineup questions addressed to the sommelier are sorted once, as section 3 of the review sets it, into research answered (the card carries the answer), the wine director's (stock, the vintage or bottle in tonight, a price, a policy, a house wording or a fact only the producer or the distributor can give: askWhom manager, drawn as a lineup check) and the floor's (his own call in the room: whether it is ready, the decanting, how sweet or how oaky it tastes: askWhom sommelier); a question that asks both goes to the wine director, and a blend ask on a wine with no grapes stays a sommelier ask for the pack gate",
-      "source": "the pack: askAtLineup after the eighth lines edition; the cards of the wines they name"
-    },
-    {
-      "target": "house",
-      "op": "route",
-      "value": {
         "id": "a-df13xtmh",
         "was": "Dinner Tasting Menu, second course: the Dinner Pairing Wines sheet of 22 November 2026 pri",
         "to": "director"
@@ -141263,6 +141252,56 @@
       "value": "Rare Millésime Brut 2012 (Coravin)",
       "reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the name the page prints",
       "source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Sparkling, Rare Millésime Brut Champagne 2012 (Coravin) $75.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+    },
+    {
+      "target": "house",
+      "op": "answer",
+      "value": {
+        "id": "a-vhls9z2g",
+        "was": "How many Grand Isle Jewel oysters come per order, and which Grand Isle farm or",
+        "tombstone": "2026-12-08T00:00:00.001Z"
+      },
+      "reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it",
+      "source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "How many Grand Isle Jewel oysters come in an order of the Bloody Bull Oysters, and which Grand Isle farm or farms supply them tonight?",
+        "askWhom": "chef",
+        "items": [
+          "Bloody Bull Oysters"
+        ],
+        "blocksField": ""
+      },
+      "reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it",
+      "source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
+    },
+    {
+      "target": "house",
+      "op": "answer",
+      "value": {
+        "id": "a-8ux7pgky",
+        "was": "Dinner Tasting Menu, first course: the Dinner Pairing Wines sheet of 22 Novembe",
+        "tombstone": "2026-12-08T00:00:00.001Z"
+      },
+      "reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it; its route to the wine director is dropped with it and the new ask is addressed to him",
+      "source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "First course of the Dinner Tasting Menu, the Bloody Bull Oysters: the Dinner Pairing Wines sheet of 22 November 2026 prints Charles Lafitte Champagne with no vintage. Confirm the cuvée and that the non-vintage Brut is the bottle open.",
+        "askWhom": "manager",
+        "items": [
+          "Charles Lafitte Brut Champagne NV",
+          "Bloody Bull Oysters"
+        ]
+      },
+      "reason": "Menus of 13 December 2026, the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish and the dinner tasting's first course): the ask pointed at the raw Grande Isle Jewel Oysters, now a past menu item, so a new ask on the Bloody Bull Oysters replaces it",
+      "source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/dinnertastingmenu/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026 (F1)"
     }
   ]
 }

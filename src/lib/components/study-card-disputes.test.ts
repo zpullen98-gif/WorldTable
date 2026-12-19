@@ -37,11 +37,11 @@ const settled = disputed.filter((d) => d.resolution?.trim());
 const open = disputed.filter((d) => !d.resolution?.trim());
 
 describe('the study card on every disputed item of the shipped pack', () => {
-	it('holds nine settled disputes and two open ones on an item, the three dishes among the settled and the Rare vintage settled by the pages of 29 November', () => {
+	it('holds ten settled disputes and one open one on an item, the three dishes among the settled, the Rare vintage settled by the pages of 29 November and the glasses settled for the page of 13 December', () => {
 		expect(settled.map((d) => d.id).sort()).toEqual(
-			['u-7z3wdwop', 'u-dtedaglr', 'u-jha10xh0', 'u-mj4whzqq', 'u-rerivon9', 'u-s7tjkcg5', 'u-sdexoyjl', 'u-ve1fnzpp', 'u-wtrfoxb5'].sort()
+			['u-7z3wdwop', 'u-94yjueao', 'u-dtedaglr', 'u-jha10xh0', 'u-mj4whzqq', 'u-rerivon9', 'u-s7tjkcg5', 'u-sdexoyjl', 'u-ve1fnzpp', 'u-wtrfoxb5'].sort()
 		);
-		expect(open.map((d) => d.id).sort()).toEqual(['u-94yjueao', 'u-gdp0zlse']);
+		expect(open.map((d) => d.id).sort()).toEqual(['u-gdp0zlse']);
 	});
 
 	for (const d of settled) {

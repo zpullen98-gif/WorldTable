@@ -779,7 +779,7 @@
 			"path": "model.dishes[103].serviceNote",
 			"before": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question.  On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
 			"after": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question. On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
-			"override": 11262
+			"override": 11261
 		},
 		{
 			"path": "model.wines[0].sayIt",
@@ -790,7 +790,7 @@
 			"path": "model.wines[0].goesWith",
 			"before": "Turtle soup, Eggs Hussarde, the Creole Caesar, anything fried or salty — the house bubbles morning and night. Bloody Bull Oysters, the first pick.",
 			"after": "Turtle soup, Eggs Hussarde, the Creole Caesar, anything fried or salty, the house bubbles morning and night. Bloody Bull Oysters, the first pick.",
-			"override": 11267
+			"override": 11266
 		},
 		{
 			"path": "model.wines[0].serve",
@@ -953,7 +953,7 @@
 			"path": "model.wines[17].sayIt",
 			"before": "With the duck we pour Paul Hobbs Cabernet from Coombsville — dark fruit to meet the glazed satsuma and structure for the rich meat.",
 			"after": "With the duck we pour Paul Hobbs Cabernet from Coombsville, dark fruit to meet the glazed satsuma and structure for the rich meat.",
-			"override": 11175
+			"override": 11174
 		},
 		{
 			"path": "model.wines[17].serve",
@@ -1025,7 +1025,7 @@
 			"path": "model.tastings[1].note",
 			"before": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged.  On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
 			"after": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged. On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
-			"override": 11260
+			"override": 11259
 		},
 		{
 			"path": "model.terms[0].toGuest",

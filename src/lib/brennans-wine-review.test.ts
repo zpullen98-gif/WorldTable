@@ -29,8 +29,8 @@ describe('Brennan’s reviewed wine labels and service', () => {
 		const minuty = wine('w-fesbm1v5');
 		expect(minuty.grapes).toEqual([]);
 		expect(minuty.serviceNote).toContain('Grenache, Syrah, Rolle and Cinsault');
-		/* The Binwise list of 28 November 2026 prints the rosé at 2025, so the note keeps the cuvée apart from that vintage's recipe. */
-		expect(minuty.serviceNote).toContain('not a verified recipe for the 2025 the Binwise list of 28 November 2026 prints');
+		/* The page of 13 December 2026 prints the rosé at 2024 (the owner's ruling of 19 December 2026), so the note keeps the cuvée apart from that vintage's recipe. */
+		expect(minuty.serviceNote).toContain('not a verified recipe for the 2024 the Wines by the Glass page of 13 December 2026 prints');
 		expect(house.components!.find(c => c.name === 'Grenache')!.itemIds).not.toContain(minuty.id);
 		expect(text(minuty.compare)).not.toContain('Whispering Angel adds');
 		const banyuls = wine('w-69pqytkm');
@@ -61,7 +61,7 @@ describe('Brennan’s reviewed wine labels and service', () => {
 	});
 	it('leaves Rare’s saved vintage intact and confirms the open bottle before making a guest promise', () => {
 		const glass = wine('w-t1pktzym');
-		expect(glass.name).toBe('Rare Brut 2012 (Coravin)');
+		expect(glass.name).toBe('Rare Millésime Brut 2012 (Coravin)');
 		expect(glass.vintage).toBe('2012');
 		expect(glass.price).toBe('$75 glass');
 		// No line promises a vintage. The pages of 29 November print the 2012 as the open bottle, which

@@ -73410,15 +73410,6 @@
 				"ts": 1797710400000
 			},
 			{
-				"id": "a-vhls9z2g",
-				"question": "How many Grand Isle Jewel oysters come per order, and which Grand Isle farm or farms supply them tonight?",
-				"askWhom": "chef",
-				"itemIds": [
-					"d-zglricjh"
-				],
-				"ts": 1797710400000
-			},
-			{
 				"id": "a-94tmk5y3",
 				"question": "Where are the cooked Louisiana oysters on the BBQ plate and in the gumbo from?",
 				"askWhom": "chef",
@@ -76658,16 +76649,6 @@
 				"ts": 1797710400000
 			},
 			{
-				"id": "a-8ux7pgky",
-				"question": "Dinner Tasting Menu, first course: the Dinner Pairing Wines sheet of 22 November 2026 prints Charles Lafitte Champagne with no vintage. Confirm the cuvée and that the non-vintage Brut is the bottle open.",
-				"askWhom": "manager",
-				"itemIds": [
-					"w-3yaps1gt",
-					"d-zglricjh"
-				],
-				"ts": 1797710400000
-			},
-			{
 				"id": "a-df13xtmh",
 				"question": "Dinner Tasting Menu, second course: the Dinner Pairing Wines sheet of 22 November 2026 prints Domaine Weinbach Sylvaner, Alsace, with no vintage. Which vintage is open, and does its label read Sylvaner or Sylvaner Réserve?",
 				"askWhom": "manager",
@@ -77823,6 +77804,25 @@
 					"w-bhlh412d"
 				],
 				"ts": 1797710400000
+			},
+			{
+				"id": "a-l9mbcyhb",
+				"question": "How many Grand Isle Jewel oysters come in an order of the Bloody Bull Oysters, and which Grand Isle farm or farms supply them tonight?",
+				"askWhom": "chef",
+				"itemIds": [
+					"d-zglricjh"
+				],
+				"ts": 1797710400000
+			},
+			{
+				"id": "a-t2wqngic",
+				"question": "First course of the Dinner Tasting Menu, the Bloody Bull Oysters: the Dinner Pairing Wines sheet of 22 November 2026 prints Charles Lafitte Champagne with no vintage. Confirm the cuvée and that the non-vintage Brut is the bottle open.",
+				"askWhom": "manager",
+				"itemIds": [
+					"w-3yaps1gt",
+					"d-zglricjh"
+				],
+				"ts": 1797710400000
 			}
 		],
 		"disputes": [
@@ -78076,6 +78076,7 @@
 			"a-djqe3aza": 1795824060001,
 			"a-t933x7lw": 1795897440001,
 			"a-99ymwvih": 1796688000001,
+			"a-vhls9z2g": 1796688000001,
 			"a-uoxrejvp": 1796688000001,
 			"a-nxvvi7yi": 1796688000001,
 			"a-xx75xzw7": 1795897440001,
@@ -78162,6 +78163,7 @@
 			"a-hjd6lkfm": 1795343040001,
 			"a-nw3a38tw": 1795343040001,
 			"a-5sqed13r": 1795343040001,
+			"a-8ux7pgky": 1796688000001,
 			"a-5xg09sn4": 1796688000001,
 			"a-efqxwbnb": 1796688000001,
 			"x-6y2s3fia": 1791064800001,
@@ -80456,6 +80458,7 @@
 					"ts": 1797710400000
 				},
 				"itemIds": [
+					"d-1gj8ji36",
 					"d-bqznncn6"
 				],
 				"termIds": [
@@ -83892,6 +83895,7 @@
 				},
 				"itemIds": [
 					"d-xdpmzd3t",
+					"d-1gj8ji36",
 					"d-4jee8o34",
 					"d-tdqej73i",
 					"d-9hgd79t8",
