@@ -271,7 +271,8 @@ describe("the Brennan's pack", () => {
 		// The menus edition (13 December) retired the asks and mix-ups that named a plate the pages of 13 December no longer
 		// print (the tostada, the peaches, the old Pecan Redfish, the five Bubbles rosés, the raw dinner oysters, and at the recheck of 14 December the Grande Isle spelling ask, the tostada's burrata ask and the two oyster asks re-pointed at the Bloody Bull Oysters); tombstoned a
 		// millisecond after the 00:00 edition of 8 December, the last that carried them.
-		for (const id of ['a-112fnowt', 'a-esnsibyz', 'a-nh54uu3y', 'a-uoxrejvp', 'a-nxvvi7yi', 'a-9ti1pre2', 'a-oz14w170', 'a-2v7yukoh', 'a-s360t1kn', 'a-5xg09sn4', 'm-129yijrd', 'm-fz7i0ar7', 'a-efqxwbnb', 'a-99ymwvih', 'a-vhls9z2g', 'a-8ux7pgky']) later[id] = Date.parse('2026-12-08T00:00:00.000Z') + 1;
+		// The recheck of 19 December (the glass ruling held across the pack) reworded six asks that named an old glass: the Minuty 2025, the Durban at $18, the Issan 2023 (two), the Pazo vintage pair and the Durand 2025; each leaves under the same tombstone.
+		for (const id of ['a-112fnowt', 'a-esnsibyz', 'a-nh54uu3y', 'a-uoxrejvp', 'a-nxvvi7yi', 'a-9ti1pre2', 'a-oz14w170', 'a-2v7yukoh', 'a-s360t1kn', 'a-5xg09sn4', 'm-129yijrd', 'm-fz7i0ar7', 'a-efqxwbnb', 'a-99ymwvih', 'a-vhls9z2g', 'a-8ux7pgky', 'a-rbqdxi4c', 'a-usrvzvde', 'a-kxkejg7v', 'a-c01328cc', 'a-p2bl8pv5', 'a-rajjyqhw']) later[id] = Date.parse('2026-12-08T00:00:00.000Z') + 1;
 		for (const k of Object.keys(h.removed)) expect(h.removed[k], k).toBe(later[k] ?? Date.parse('2026-10-03T22:00:00.000Z') + 1);
 		for (const name of ['Flamingo', 'Birdcage', 'Spoonbill', 'Personality', 'Oh! What It Seemed to Be']) expect(h.cocktails.some((c) => c.name === name), name).toBe(true);
 	});

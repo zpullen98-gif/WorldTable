@@ -381,7 +381,13 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    (componentPastProblems reads them), and the seven glasses the Cocktails and Wine by the Glass page of
    13 December 2026 prints differently follow the page (the Durban at $19.00, the Issan, Durand and Minuty
    vintages, Les Grands Épenots, Pazo das Brujas, Rare Millésime Brut). Counts unchanged. */
-export const EDITION_BUILT_AT = '2026-12-19T20:00:00.000Z';
+/* The 21:00 edition of 19 December 2026 is that recut after the second recheck: the ruling held across the
+   pack. The Minuty card tells the 2024 (no fact tied to the 2025), the Durban is $19 in every answer, the
+   Issan asks ask the 2021, the Albariño is the Pazo das Brujas in every pairing, answer, card, term and ask
+   (the Binwise Bruxas kept in the wine card's explanation alone), and no sentence tells the Courcel glass as
+   the Grand Clos des Épenots. glassDriftProblems holds it: a served sentence naming a glass wine with
+   another vintage or glass price is a finding, and the shipped pack carries none. */
+export const EDITION_BUILT_AT = '2026-12-19T21:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1555,6 +1561,92 @@ export function componentPastProblems(house, isPast) {
 				const f = fold(sentence);
 				for (const t of targets) if (f.includes(t.key)) out.push(`components ${c.name}: past-dish: ${field} names ${t.name} as served`);
 			}
+		}
+	}
+	return out;
+}
+/* THE GLASS DRIFT LINT (the recheck of 19 December 2026, after the owner's ruling "Follow the drinks page").
+   A wine poured by the glass has one vintage and one glass price, the record's own; a served sentence
+   anywhere in the pack (a dish's pairing or kept answer, a cocktail, a component, an ask, a scenario,
+   a lexicon entry, a tasting) that names the wine with another vintage, or another by-the-glass price,
+   tells a guest the wrong glass. The table is derived from the wine records (every wine not past that
+   carries a glass price): the names it answers to are the producer's distinctive words ("Issan",
+   "Durban", "Minuty"), and the record's name without its vintage and its brackets. A year within five words after a name, or immediately before it (the
+   nearest name taking it), must be a vintage of a wine that name reaches; a price within six words after a
+   name, in a sentence that says no bottle, must be a glass price of a wine that name reaches. A name two
+   wines share ("Durban", the red and the Muscat) accepts the vintages and prices of both. A sentence that
+   says the old figure is past (the same marks as the component lint) is history and passes; a record in a
+   past section, the disputes, the tombstones and the sources are history and are not read. Each as
+   "<list> <name>: glass-drift: <field> says <vintage|price> for <wine>". A report, held at 0. */
+export const GLASS_DRIFT_SKIP = ['disputes', 'removed', 'history', 'sources', 'build', 'pack', 'menusReadOn', 'format', 'version'];
+export function glassTable(house, isPast) {
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const fold = (s) => foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim();
+	const GENERIC = new Set(['domaine', 'chateau', 'de', 'd', 'du', 'des', 'la', 'le', 'les', 'winery', 'vineyards', 'vineyard', 'estate', 'estates', 'wines', 'champagne', 'family', 'familia']);
+	const price = (v) => { const m = String(v || '').match(/\$\s*(\d+(?:\.\d+)?)/); return m ? String(Number(m[1])) : ''; };
+	const byKey = new Map();
+	const add = (key, w) => {
+		if (!key || key.length < 4) return;
+		if (!byKey.has(key)) byKey.set(key, { key, wines: [], years: new Set(), prices: new Set() });
+		const e = byKey.get(key);
+		if (!e.wines.includes(w.name)) e.wines.push(w.name);
+		for (const y of String(w.vintage || '').match(/\b(?:19|20)\d\d\b/g) || []) e.years.add(y);
+		e.prices.add(price(w.glass));
+	};
+	for (const w of (house.wines || []).filter((x) => !past(x) && price(x.glass))) {
+		const name = String(w.name || '').replace(/\([^)]*\)/g, ' ').replace(/\b(?:19|20)\d\d\b/g, ' ');
+		add(fold(name), w);
+		const prod = fold(String(w.producer || '').replace(/\([^)]*\)/g, ' ')).split(' ').filter((t) => t && !GENERIC.has(t));
+		if (prod.length) add(prod.join(' '), w);
+	}
+	/* A name that also reaches a wine not poured by the glass (another Pierre Sparr, a Rare Brut bottle) may
+	   carry that wine's vintage, so only a name every served wine it reaches pours by the glass is read. */
+	const others = (house.wines || []).filter((x) => !past(x) && !price(x.glass)).map((x) => ' ' + fold(x.name) + ' ' + fold(String(x.producer || '').replace(/\([^)]*\)/g, ' ')) + ' ');
+	return [...byKey.values()].filter((e) => !others.some((o) => o.includes(' ' + e.key + ' ')));
+}
+export function glassDriftProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const keyed = glassTable(house, isPast).map((e) => ({ ...e, toks: e.key.split(' ') }));
+	if (!keyed.length) return out;
+	const tok = (s) => foldName(String(s)).replace(/[^a-z0-9$.]+/g, ' ').replace(/\.(?!\d)/g, ' ').trim().split(/\s+/).filter(Boolean);
+	const readSentence = (sentence, label, field) => {
+		if (COMPONENT_PAST_MARK.test(sentence)) return;
+		const t = tok(sentence);
+		const hits = [];
+		for (const e of keyed) for (let i = 0; i + e.toks.length <= t.length; i++) if (e.toks.every((x, j) => t[i + j] === x)) hits.push({ e, a: i, b: i + e.toks.length });
+		if (!hits.length) return;
+		const kept = hits.filter((h) => !hits.some((o) => o !== h && o.a <= h.a && o.b >= h.b && o.b - o.a > h.b - h.a));
+		const bottle = /\b(?:bottles?|magnums?|half|large formats?)\b/i.test(sentence);
+		const seen = new Set();
+		t.forEach((x, i) => {
+			const y = /^(?:19|20)\d\d$/.test(x) && !/^(?:january|february|march|april|may|june|july|august|september|october|november|december|in|since|from|until|by|of|after|before|around|founded|established|planted|bought|acquired|purchased)$/.test(t[i - 1] || '') ? x : '';
+			const p = /^\$\d+(?:\.\d+)?$/.test(x) ? String(Number(x.slice(1))) : '';
+			if (!y && !p) return;
+			let best = null;
+			for (const h of kept) {
+				const after = i - h.b + 1;
+				const before = h.a - i;
+				const near = y ? (after >= 1 && after <= 5 ? after : before === 1 ? before + 0.5 : 0) : (after >= 1 && after <= 6 ? after : 0);
+				if (near && (!best || near < best.near)) best = { h, near };
+			}
+			if (!best) return;
+			const e = best.h.e;
+			if (y && !e.years.has(y) && !seen.has(y + e.key)) { seen.add(y + e.key); out.push(`${label}: glass-drift: ${field} says ${y} for ${e.wines[0]}`); }
+			if (p && !bottle && !e.prices.has(p) && !seen.has(p + e.key)) { seen.add(p + e.key); out.push(`${label}: glass-drift: ${field} says $${p} a glass for ${e.wines[0]}`); }
+		});
+	};
+	const walk = (v, field, label) => {
+		if (typeof v === 'string') { for (const sentence of v.split(/(?<=[.!?])\s+|\n+/)) if (sentence.trim()) readSentence(sentence, label, field); }
+		else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${field}.${i}`, label));
+		else if (v && typeof v === 'object') for (const k of Object.keys(v)) if (k !== 'by' && k !== 'ts') walk(v[k], field ? `${field}.${k}` : k, label);
+	};
+	for (const list of Object.keys(house)) {
+		if (GLASS_DRIFT_SKIP.includes(list) || !Array.isArray(house[list])) continue;
+		for (const r of house[list]) {
+			if (!r || typeof r !== 'object' || past(r)) continue;
+			const label = `${list} ${r.name || r.title || r.term || r.question || r.id || ''}`.slice(0, 120);
+			for (const k of Object.keys(r)) if (!['id', 'house', 'ts', 'kind', 'itemIds', 'items', 'tombstone'].includes(k)) walk(r[k], k, label);
 		}
 	}
 	return out;

@@ -22,6 +22,8 @@ const engine = (await import(/* @vite-ignore */ pathToFileURL(join(ROOT, 'tools'
 	keptProblems: Lint;
 	firstPickProblems: Lint;
 	componentPastProblems: Lint;
+	glassDriftProblems: Lint;
+	glassTable: (house: unknown) => { key: string; years: Set<string>; prices: Set<string> }[];
 	FIRST_PICK_CODES: string[];
 	SPOKEN_CODES: string[];
 };
@@ -709,5 +711,85 @@ describe('the component past lint (the recheck of the menus of 13 December 2026)
 	it('finds none in the shipped pack', () => {
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house;
 		expect(engine.componentPastProblems(h)).toEqual([]);
+	});
+});
+
+describe('the glass drift lint (the recheck of 19 December 2026, "Follow the drinks page")', () => {
+	const glass = (id: string, name: string, producer: string, vintage: string, price: string, section = 'Medium-bodied reds') => ({ id, name, producer, vintage, glass: price, section });
+	const wines = [
+		glass('w1', 'Moulin d’Issan Bordeaux Supérieur 2021', "Château d'Issan", '2021', '$16'),
+		glass('w2', 'Domaine de Durban Beaumes-de-Venise Rouge 2024', 'Domaine de Durban', '2024', '$19.00'),
+		glass('w3', 'Domaine de Durban Muscat de Beaumes-de-Venise 2021', 'Domaine de Durban', '2021', '$13', 'Dessert wines'),
+		glass('w4', 'Minuty ‘Prestige’ Côtes de Provence Rosé 2024', 'Minuty', '2024', '$17', 'Dry rosé'),
+		glass('w5', 'Pazo das Brujas Albariño 2025', 'Pazo das Brujas (Familia Torres)', '2025', '$16', 'Dry & crisp whites'),
+		glass('w6', 'Old Glass 2010', 'Old House', '2010', '$70', 'Past wines by the glass'),
+		{ id: 'w7', name: 'Pierre Sparr Brut Rosé Crémant d’Alsace NV', producer: 'Pierre Sparr', vintage: 'NV', glass: '$18', section: 'Champagne & sparkling' },
+		{ id: 'w8', name: 'Pierre Sparr Pinot Gris Alsace 2023', producer: 'Pierre Sparr', vintage: '2023', glass: '', section: 'Other whites' }
+	];
+	const house = (over: Record<string, unknown> = {}) => ({
+		dishes: [{ id: 'd1', name: 'Hanger Steak', section: 'Entrées', kept: [{ q: 'How do I sell it?', a: 'Pour the Moulin d’Issan at $16 or the Durban at $19.' }] }],
+		wines,
+		cocktails: [],
+		askAtLineup: [],
+		components: [],
+		...over
+	});
+	const run = (over: Record<string, unknown>) => engine.glassDriftProblems(house(over));
+
+	it('derives its table from the wine records: the glass wines served, never a past one', () => {
+		const keys = engine.glassTable(house()).map((e) => e.key);
+		expect(keys).toContain('issan');
+		expect(keys).toContain('durban');
+		expect(keys).toContain('pazo das brujas');
+		expect(keys).not.toContain('old house');
+		expect(keys).not.toContain('pierre sparr');
+		const durban = engine.glassTable(house()).find((e) => e.key === 'durban')!;
+		expect([...durban.years].sort()).toEqual(['2021', '2024']);
+		expect([...durban.prices].sort()).toEqual(['13', '19']);
+	});
+
+	it('catches a served sentence that names a glass wine with another vintage or another glass price', () => {
+		expect(run({ askAtLineup: [{ id: 'a1', question: 'Moulin d’Issan Bordeaux Supérieur 2023 by the glass: is it Merlot led?' }] })).toEqual(['askAtLineup Moulin d’Issan Bordeaux Supérieur 2023 by the glass: is it Merlot led?: glass-drift: question says 2023 for Moulin d’Issan Bordeaux Supérieur 2021']);
+		expect(run({ dishes: [{ id: 'd1', name: 'Hanger Steak', section: 'Entrées', kept: [{ q: 'q', a: 'Pour the Durban at $18, served cool.' }] }] })).toEqual(['dishes Hanger Steak: glass-drift: kept.0.a says $18 a glass for Domaine de Durban Beaumes-de-Venise Rouge 2024']);
+		expect(run({ components: [{ id: 'c1', name: 'Minuty', explain: { value: 'Our glass is the Minuty Prestige 2025: pale and dry.' } }] })).toHaveLength(1);
+		expect(run({ dishes: [{ id: 'd2', name: 'Fried Pickles', section: 'Starters', pairs: { value: 'With the 2024 Pazo das Brujas Albariño.' } }] })).toHaveLength(1);
+	});
+
+	it('leaves the vintage and price the record carries, a name two wines share, a bottle and a date', () => {
+		expect(run({})).toEqual([]);
+		expect(run({ askAtLineup: [{ id: 'a1', question: 'The Durban Muscat 2021 at $13 and the Durban 2024 at $19.00, then the Issan 2021.' }] })).toEqual([]);
+		expect(run({ askAtLineup: [{ id: 'a1', question: 'The Binwise list of 28 November 2026 prints the Issan; read the label.' }] })).toEqual([]);
+		expect(run({ askAtLineup: [{ id: 'a1', question: 'The Pierre Sparr Pinot Gris 2023 is a bottle.' }] })).toEqual([]);
+		expect(run({ dishes: [{ id: 'd2', name: 'Lemon Tart', section: 'Desserts', kept: [{ q: 'q', a: 'For a bottle, the Durban at $120 is not on the list.' }] }] })).toEqual([]);
+	});
+
+	it('lets a sentence say the old figure is past, and reads no record the house files past', () => {
+		expect(run({ askAtLineup: [{ id: 'a1', question: 'The Binwise list printed the Issan 2023 once; the page prints the 2021.' }] })).toEqual([]);
+		expect(run({ dishes: [{ id: 'd2', name: 'Eggs Owen', section: 'Past menu items', kept: [{ q: 'q', a: 'Pour the Durban at $18.' }] }] })).toEqual([]);
+	});
+
+	it('finds none in the shipped pack, and the shipped glass table holds the seven glasses the drinks page prints', () => {
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house;
+		expect(engine.glassDriftProblems(h)).toEqual([]);
+		const t = engine.glassTable(h);
+		const has = (key: string, year: string, price: string) => { const e = t.find((x) => x.key === key); expect(e, key).toBeTruthy(); expect(e!.years.has(year), key + year).toBe(true); expect(e!.prices.has(price), key + price).toBe(true); };
+		has('durban', '2024', '19');
+		has('issan', '2021', '16');
+		has('famille durand', '2024', '14');
+		has('minuty', '2024', '17');
+		has('courcel', '2007', '55');
+		has('pazo das brujas albarino', '2025', '16');
+		has('rare millesime brut', '2012', '75');
+	});
+
+	it('catches a mutation of the shipped pack: the Durban at $18 and the Issan 2023 put back', () => {
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house;
+		const dish = h.dishes.find((d: { name: string }) => d.name === 'Creole Hanger Steak');
+		dish.kept[0].a = dish.kept[0].a.replace('$19', '$18');
+		const ask = h.askAtLineup.find((a: { question: string }) => a.question.startsWith('Moulin d’Issan Bordeaux Supérieur 2021'));
+		ask.question = ask.question.replace('2021', '2023');
+		const found = engine.glassDriftProblems(h);
+		expect(found.some((l) => l.startsWith('dishes Creole Hanger Steak') && l.includes('$18'))).toBe(true);
+		expect(found.some((l) => l.startsWith('askAtLineup Moulin d’Issan') && l.includes('2023'))).toBe(true);
 	});
 });
