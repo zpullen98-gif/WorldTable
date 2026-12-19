@@ -387,7 +387,7 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    (the Binwise Bruxas kept in the wine card's explanation alone), and no sentence tells the Courcel glass as
    the Grand Clos des Épenots. glassDriftProblems holds it: a served sentence naming a glass wine with
    another vintage or glass price is a finding, and the shipped pack carries none. */
-export const EDITION_BUILT_AT = '2026-12-19T21:00:00.000Z';
+export const EDITION_BUILT_AT = '2026-12-19T22:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
