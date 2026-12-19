@@ -394,7 +394,10 @@ const SPIRIT_FREE = [
 /* Names a scenario, a term or a mix-up may use for an item, so itemIds resolve from prose. From the
    November 2026 edition "tartare" is Steak Tartare with Rye, the dish on the menu, and the cannoli is
    reached by its own word: the lookahead keeps "Steak Tartare Cannoli" from linking both. The names of
-   the other past dishes (the lobster, the redfish, the Snickers) still reach their own records. */
+   the other past dishes (the lobster, the redfish, the Snickers) still reach their own records. Since the
+   menus of 13 December 2026 "oysters" and "French toast" in prose are the served Bloody Bull Oysters and
+   Fig & Prosciutto French Toast (the raw Grande Isle Jewel Oysters and the Framboise French Toast are past,
+   and a record that names them says so), and "Bloody Bull" is the cocktail unless the word Oysters follows. */
 const ALIASES = [
 	[/bananas foster|the foster\b/i, 'World Famous Bananas Foster'], [/turtle soup/i, 'Turtle Soup'], [/\bgumbo\b/i, 'Seafood Gumbo'],
 	[/eggs hussarde|\bhussarde\b/i, 'Eggs Hussarde'], [/eggs sardou|\bsardou\b/i, 'Eggs Sardou'], [/eggs owen/i, 'Eggs Owen'],
@@ -402,11 +405,11 @@ const ALIASES = [
 	[/piper-heidsieck|house champagne|house bubbles/i, 'Brennan’s Essential by Piper-Heidsieck Extra Brut NV'],
 	[/cherries jubilee|\bjubilee\b/i, 'Cherries Jubilee'], [/lemon tart/i, 'Lemon Tart'], [/tarte tatin/i, 'Pineapple Tarte Tatin'],
 	[/catalina island/i, 'Catalina Island'], [/black hills/i, 'Black Hills'], [/tomato tostada|\btostada\b/i, 'Creole Tomato Tostada'],
-	[/blackened tofu|\btofu\b/i, 'Blackened Tofu'], [/smoked cauliflower/i, 'Smoked Cauliflower'], [/french toast/i, 'Framboise French Toast'],
+	[/blackened tofu|\btofu\b/i, 'Blackened Tofu'], [/smoked cauliflower/i, 'Smoked Cauliflower'], [/french toast/i, 'Fig & Prosciutto French Toast'],
 	[/creole caesar|\bcaesar\b/i, 'Creole Caesar'], [/pecan (?:gulf )?fish|pecan redfish/i, 'Pecan Redfish'], [/crab & corn omelette|\bomelette\b/i, 'Crab & Corn Omelette'],
 	[/shrimp & grits|shrimp and grits/i, 'New Orleans Shrimp & Grits'], [/duck confit waffle|duck waffle/i, 'Duck Confit Waffle'],
-	[/louisiana oysters/i, 'Louisiana Oysters'], [/crab claws/i, 'Louisiana Crab Claws'], [/grande? isle|jewel oysters|raw oysters|\boysters\b/i, 'Grande Isle Jewel Oysters'],
-	[/milk punch/i, 'Brandy Milk Punch'], [/bloody bull/i, 'Bloody Bull'], [/dulce de leche/i, 'Dulce de Leche'], [/sazerac/i, 'Classic Sazerac'],
+	[/louisiana oysters/i, 'Louisiana Oysters'], [/crab claws/i, 'Louisiana Crab Claws'], [/grande? isle|jewel oysters|raw oysters|\boysters\b/i, 'Bloody Bull Oysters'],
+	[/milk punch/i, 'Brandy Milk Punch'], [/bloody bull(?! oysters)/i, 'Bloody Bull'], [/dulce de leche/i, 'Dulce de Leche'], [/sazerac/i, 'Classic Sazerac'],
 	[/irish coffee/i, 'Brennan’s Irish Coffee'], [/moulin d.issan/i, 'Moulin d’Issan Bordeaux Supérieur 2023'], [/\bdurban\b/i, 'Domaine de Durban Beaumes-de-Venise Rouge 2024'],
 	[/bread pudding/i, 'New Orleans Bread Pudding'], [/\bbiscuit\b/i, 'Buttermilk Biscuit'], [/cheddar grits|(?<!shrimp & |shrimp and )\bgrits\b/i, 'Cheddar Grits'],
 	[/brabant potatoes|\bpotatoes\b/i, 'Brabant Potatoes'], [/egg any style/i, 'Egg Any Style'], [/\bbacon\b/i, 'Thick-Cut Bacon'],
