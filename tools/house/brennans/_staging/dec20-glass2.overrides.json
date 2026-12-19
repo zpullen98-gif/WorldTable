@@ -133,14 +133,6 @@
 			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño - Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"); RECHECK2.md of 19 December 2026 (N4)"
 		},
 		{
-			"target": "wine:Pazo das Brujas Albariño 2025",
-			"field": "producer",
-			"op": "set",
-			"value": "Pazo das Brujas (Familia Torres)",
-			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"), the recheck of 19 December 2026 (N4): the glass is the Pazo das Brujas Albariño 2025 on the Wines by the Glass page, so a pairing, an answer or a term names it as the page does; the Binwise list's Bruxas stays only in the wine card's own explanation of the names",
-			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño - Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"); RECHECK2.md of 19 December 2026 (N4)"
-		},
-		{
 			"target": "term:Pazo das Bruxas",
 			"field": "term",
 			"op": "set",
