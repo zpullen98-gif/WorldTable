@@ -21,6 +21,7 @@ const engine = (await import(/* @vite-ignore */ pathToFileURL(join(ROOT, 'tools'
 	guestLineProblems: Lint;
 	keptProblems: Lint;
 	firstPickProblems: Lint;
+	componentPastProblems: Lint;
 	FIRST_PICK_CODES: string[];
 	SPOKEN_CODES: string[];
 };
@@ -674,5 +675,39 @@ describe('the first pick lint (corrections 0c)', () => {
 	it('reads the shipped pack without throwing, each finding in the one form', () => {
 		const pack = JSON.parse(readFileSync(PACK, 'utf8')).house;
 		for (const p of engine.firstPickProblems(pack)) expect(p).toMatch(/^wines .+: (first-pick-empty|first-pick-split): /);
+	});
+});
+
+describe('the component past lint (the recheck of the menus of 13 December 2026)', () => {
+	const dishes = [
+		{ id: 'd1', name: 'Creole Tomato Tostada', section: 'Past menu items' },
+		{ id: 'd2', name: 'Grande Isle Jewel Oysters', section: 'Past menu items' },
+		{ id: 'd3', name: 'Bloody Bull Oysters', section: 'Starters', description: 'Grand Isle Jewels, Nueske’s bacon crumb, togarashi' },
+		{ id: 'd4', name: 'Pecan Redfish', section: 'Entrées', description: 'Carrot Emulsion, Braised Chicory, Pecan Chermoula' }
+	];
+	const comp = (explain: string, extra: Record<string, unknown> = {}) => ({ name: 'Test card', itemIds: ['d3'], explain: { value: explain }, card: { value: { front: 'What is it?', back: 'A card.' } }, ...extra });
+	const run = (c: unknown[]) => engine.componentPastProblems({ dishes, wines: [], cocktails: [], components: c });
+
+	it('catches a component that names a past plate as served, in its explain, card or producer notes', () => {
+		expect(run([comp('We serve the Grande Isle Jewel Oysters raw at dinner.')])).toEqual(['components Test card: past-dish: explain names Grande Isle Jewel Oysters as served']);
+		expect(run([comp('Fine.', { card: { value: { front: 'Is the tostada on tonight?', back: 'Yes.' } } })])).toEqual(['components Test card: past-dish: card.front names tostada as served']);
+		expect(run([comp('Fine.', { producer: { value: { notes: ['Pour it with the pecan bordelaise.'] } } })])).toEqual(['components Test card: past-dish: producer.notes.0 names pecan bordelaise as served']);
+	});
+
+	it('lets a sentence say the plate is past, and leaves a card filed with past items only', () => {
+		expect(run([comp('The Grande Isle Jewel Oysters, now a past menu item, were served raw.')])).toEqual([]);
+		expect(run([comp('The Creole Tomato Tostada stood on a housemade okra one.', { itemIds: ['d1'] })])).toEqual([]);
+		expect(run([comp('The Bloody Bull Oysters are the dinner oyster dish.')])).toEqual([]);
+	});
+
+	it('reads a form again as served only until a served plate prints it, and a past dish is not read when the house files it served', () => {
+		const printed = [...dishes, { id: 'd5', name: 'Tostada Plate', section: 'Starters', description: 'tostada' }];
+		expect(engine.componentPastProblems({ dishes: printed, wines: [], cocktails: [], components: [comp('Ours is a crisp tostada.')] })).toEqual([]);
+		expect(engine.componentPastProblems({ dishes: dishes.map((d) => ({ ...d, section: 'Starters' })), wines: [], cocktails: [], components: [comp('We serve the Grande Isle Jewel Oysters raw.')] })).toEqual([]);
+	});
+
+	it('finds none in the shipped pack', () => {
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house;
+		expect(engine.componentPastProblems(h)).toEqual([]);
 	});
 });

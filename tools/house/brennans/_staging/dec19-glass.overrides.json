@@ -1,0 +1,426 @@
+{
+	"entries": [
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Binwise printed the 2023 on 28 November 2026; the menu page of 29 November prints the 2021, and the card follows the Binwise list, so read the label.",
+				"to": "The Wines by the Glass page of 13 December 2026 prints the 2021; the Binwise list of 28 November 2026 printed the 2023, and the card follows the page, so read the label."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Cabernet Sauvignon Blend, Moulin D'Issan Bordeaux Supérieur FR 2021 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "The card is the 2023 Binwise prints; the menu page of 29 November prints 2021, so read the label before you name it.",
+				"to": "The card is the 2021 the Wines by the Glass page of 13 December 2026 prints; the Binwise list of 28 November 2026 printed the 2023, so read the label before you name it."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Cabernet Sauvignon Blend, Moulin D'Issan Bordeaux Supérieur FR 2021 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "and I leave the 2023 mix until I have checked it: mildew hit Bordeaux Merlot hardest in 2023.",
+				"to": "and the mix of the 2021 is unconfirmed, so I leave it until I have checked it."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: a fact tied to the 2023 (its mildew year) is taken off for the 2021, which is unconfirmed",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Cabernet Sauvignon Blend, Moulin D'Issan Bordeaux Supérieur FR 2021 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "serviceNote",
+			"op": "set",
+			"value": "The Wines by the Glass page of 13 December 2026 prints Moulin d’Issan Bordeaux Supérieur 2021 at $16.00 a glass, and the card follows the page by the owner's ruling of 19 December 2026. The Binwise list read 28 November 2026 printed the 2023. What the château says of the blend and the cellar work is not confirmed for the 2021. Read the label at lineup before naming the vintage.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the note says the page and the date, and the 2021 facts as unconfirmed",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Cabernet Sauvignon Blend, Moulin D'Issan Bordeaux Supérieur FR 2021 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "dispute:Moulin d’Issan Bordeaux Supérieur 2023 vintage",
+			"field": "resolution",
+			"op": "set",
+			"value": "Settled by the owner on 19 December 2026: follow the drinks page. The Wines by the Glass page of 13 December 2026 prints Moulin d’Issan 2021, and the card moves to the 2021. The Binwise list of 28 November 2026 printed the 2023; which vintage is open is read from the label at lineup.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the dispute is settled for the page",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Cabernet Sauvignon Blend, Moulin D'Issan Bordeaux Supérieur FR 2021 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "vintage",
+			"op": "set",
+			"value": "2021",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Cabernet Sauvignon Blend, Moulin D'Issan Bordeaux Supérieur FR 2021 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Moulin d’Issan Bordeaux Supérieur 2023",
+			"field": "name",
+			"op": "set",
+			"value": "Moulin d’Issan Bordeaux Supérieur 2021",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the name carries the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Cabernet Sauvignon Blend, Moulin D'Issan Bordeaux Supérieur FR 2021 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "parts.technique",
+			"op": "replace",
+			"value": {
+				"from": "the 2025 cellar work",
+				"to": "the 2024 cellar work"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "The glass sheet of 15 November 2026 prints it as Famille Durand 2025, where the menu page of 29 November prints 2024, so the label is read at lineup.",
+				"to": "The Wines by the Glass page of 13 December 2026 prints it as Famille Durand 2024, where the glass sheet of 15 November 2026 printed 2025, so the label is read at lineup."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "The guide described the 2025 as fermented in steel with no oak; I confirm the bottle open now.",
+				"to": "The guide described the 2025 as fermented in steel with no oak; that is unconfirmed for the 2024, so I confirm the bottle open now."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: a fact tied to the 2025 is said as unconfirmed for the 2024",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "The November glass sheet prints 2025 and the menu page of 29 November prints 2024, so I read the label before I name it.",
+				"to": "The Wines by the Glass page of 13 December 2026 prints 2024 and the glass sheet of 15 November printed 2025, so I read the label before I name it."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "The November glass sheet prints Famille Durand 2025; the menu page of 29 November prints 2024, and the Binwise list of 28 November Domaine Durand 2025; the card follows the list.",
+				"to": "The Wines by the Glass page of 13 December 2026 prints Famille Durand 2024; the glass sheet of 15 November printed 2025, and the Binwise list of 28 November Domaine Durand 2025; the card follows the page."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "I check whether the 2025 is steel fermented with no oak before I quote it.",
+				"to": "I check whether the 2024 is steel fermented with no oak before I quote it; the guide's account was of the 2025."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: a fact tied to the 2025 is said as unconfirmed for the 2024",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "serviceNote",
+			"op": "set",
+			"value": "The Wines by the Glass page of 13 December 2026 prints Famille Durand, Val de Loire, 2024, at $14.00, and the card follows the page by the owner's ruling of 19 December 2026. The glass sheet of 15 November 2026 printed 2025, and the Binwise list of 28 November 2026 prints Domaine Durand, Loire Valley, 2025, at $14. Read the label at lineup before naming the vintage.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the note says the page and the date",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "dispute:Domaine Durand Sauvignon Blanc 2025 producer and vintage",
+			"field": "resolution",
+			"op": "set",
+			"value": "Settled by the owner on 19 December 2026: follow the drinks page. The Wines by the Glass page of 13 December 2026 prints Famille Durand, Val de Loire, 2024, and the card moves to the 2024. The Binwise list of 28 November 2026 keeps its own line, Domaine Durand 2025.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the dispute is settled for the page",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "vintage",
+			"op": "set",
+			"value": "2024",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Famille Durand Val de Loire Sauvignon Blanc 2025",
+			"field": "name",
+			"op": "set",
+			"value": "Famille Durand Val de Loire Sauvignon Blanc 2024",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the name carries the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Sauvignon Blanc, Famille Durand Val de Loire FR 2024 $14.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "The Minuty Prestige Côtes de Provence Rosé 2025 is our still rosé",
+				"to": "The Minuty Prestige Côtes de Provence Rosé 2024 is our still rosé"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Rosé, Grenache Blend, Minuty \"Prestige\" Côtes de Provence FR 2024 $17.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "Exact proportions for the 2025 are not confirmed",
+				"to": "Exact proportions for the 2024 are not confirmed"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: a fact tied to the 2025 is said as unconfirmed for the 2024",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Rosé, Grenache Blend, Minuty \"Prestige\" Côtes de Provence FR 2024 $17.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "The Binwise list of 28 November 2026 prints the 2025 as “Prestige” Côtes de Provence with no producer name, where the menu page of 29 November prints Minuty Prestige 2024 at $17, and the card follows the Binwise list; read the label at lineup and confirm it is Minuty’s 2025: ",
+				"to": "The Wines by the Glass page of 13 December 2026 prints Minuty Prestige 2024 at $17, and the card follows the page; the Binwise list of 28 November 2026 printed the 2025 as “Prestige” Côtes de Provence with no producer name. Read the label at lineup and confirm it is Minuty’s 2024: "
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Rosé, Grenache Blend, Minuty \"Prestige\" Côtes de Provence FR 2024 $17.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "serviceNote",
+			"op": "set",
+			"value": "The producer’s current Prestige Rosé description lists Grenache, Syrah, Rolle and Cinsault without percentages. This is cuvée information, not a verified recipe for the 2024 the Wines by the Glass page of 13 December 2026 prints, and the card follows the page by the owner's ruling of 19 December 2026. The Binwise list of 28 November 2026 printed the 2025, with no producer name. Confirm the open vintage and any exact blend at lineup.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the note says the page and the date",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Rosé, Grenache Blend, Minuty \"Prestige\" Côtes de Provence FR 2024 $17.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "vintage",
+			"op": "set",
+			"value": "2024",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Rosé, Grenache Blend, Minuty \"Prestige\" Côtes de Provence FR 2024 $17.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2025",
+			"field": "name",
+			"op": "set",
+			"value": "Minuty ‘Prestige’ Côtes de Provence Rosé 2024",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the name carries the vintage the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Rosé, Grenache Blend, Minuty \"Prestige\" Côtes de Provence FR 2024 $17.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "$18 a glass on the Binwise list read 28 November 2026, at breakfast and lunch and at dinner; the menu page of 29 November 2026 prints $19.00; the card follows the Binwise list where they differ.",
+				"to": "$19 a glass on the Wines by the Glass page of 13 December 2026, at breakfast and lunch and at dinner; the Binwise list of 28 November 2026 printed $18; the card follows the page."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the glass price the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Grenache, Domaine de Durban Beaumes-de-Venise FR 2024 $19.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "The glass is $18 on the Binwise list of 28 November 2026; the menu page of 29 November prints $19.00, and the card follows the Binwise list where they differ, so quote the list in hand.",
+				"to": "The glass is $19 on the Wines by the Glass page of 13 December 2026; the Binwise list of 28 November 2026 printed $18, and the card follows the page, so quote the page in hand."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the glass price the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Grenache, Domaine de Durban Beaumes-de-Venise FR 2024 $19.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "serviceNote",
+			"op": "set",
+			"value": "The Wines by the Glass page of 13 December 2026 prints $19.00 for the glass, and the card follows the page by the owner's ruling of 19 December 2026; the Binwise list of 28 November 2026 printed $18. Confirm the glass price at lineup.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the note says the page and the date",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Grenache, Domaine de Durban Beaumes-de-Venise FR 2024 $19.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "dispute:Domaine de Durban Beaumes-de-Venise Rouge 2024 glass",
+			"field": "resolution",
+			"op": "set",
+			"value": "Settled by the owner on 19 December 2026: follow the drinks page. The Wines by the Glass page of 13 December 2026 prints $19.00 a glass, and the card moves to $19.00. The Binwise list of 28 November 2026 printed $18.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the dispute is settled for the page",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Grenache, Domaine de Durban Beaumes-de-Venise FR 2024 $19.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "price",
+			"op": "set",
+			"value": "$19.00",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the glass price the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Grenache, Domaine de Durban Beaumes-de-Venise FR 2024 $19.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "prices",
+			"op": "set",
+			"value": [
+				{
+					"meal": "By the glass",
+					"printed": "$19.00"
+				}
+			],
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the glass price the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Grenache, Domaine de Durban Beaumes-de-Venise FR 2024 $19.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Durban Beaumes-de-Venise Rouge 2024",
+			"field": "glass",
+			"op": "set",
+			"value": "$19.00",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the glass price the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Grenache, Domaine de Durban Beaumes-de-Venise FR 2024 $19.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+			"field": "serviceNote",
+			"op": "set",
+			"value": "The Wines by the Glass page of 13 December 2026 prints Domaine de Courcel 1er Cru “Les Grands Épenots” Pommard 2007 (Coravin) at $55.00 a glass, and the card follows the page's name by the owner's ruling of 19 December 2026. $55 a glass on the Binwise list read 28 November 2026, which prints the glass line with bin 23632, the bin of the Grand Clos des Épenots bottle at $215. Ring the glass, never the bottle, and confirm at lineup that it is poured and that the 2007 is open. The label may read Grand Clos des Épenots, the domaine's walled vineyard inside Les Grands Épenots, so read the label at lineup.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the note says the page and the date",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Pinot Noir, Domaine de Courcel 1er Cru \"Les Grands Épenots\" Pommard FR 2007 (Coravin) $55.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "dispute:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin) name",
+			"field": "resolution",
+			"op": "set",
+			"value": "Settled by the owner on 19 December 2026: follow the drinks page. The Wines by the Glass page of 13 December 2026 prints Domaine de Courcel 1er Cru Les Grands Épenots Pommard 2007, and the card moves to that name. The bottle list of 28 November 2026 keeps its own line, Les Grand Clos des Épenots 2007 at $215, bin 23632, the domaine’s walled premier cru inside Les Grands Épenots; read the label.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the dispute is settled for the page",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Pinot Noir, Domaine de Courcel 1er Cru \"Les Grands Épenots\" Pommard FR 2007 (Coravin) $55.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+			"field": "wine",
+			"op": "set",
+			"value": "Les Grands Épenots Pommard Premier Cru",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the wine name the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Pinot Noir, Domaine de Courcel 1er Cru \"Les Grands Épenots\" Pommard FR 2007 (Coravin) $55.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Domaine de Courcel ‘Grand Clos des Épenots’ Pommard Premier Cru 2007 (Coravin)",
+			"field": "name",
+			"op": "set",
+			"value": "Domaine de Courcel ‘Les Grands Épenots’ Pommard Premier Cru 2007 (Coravin)",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the name the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Reds, Pinot Noir, Domaine de Courcel 1er Cru \"Les Grands Épenots\" Pommard FR 2007 (Coravin) $55.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "The Pazo das Bruxas Albariño 2025 is our Albariño by the glass",
+				"to": "The Pazo das Brujas Albariño 2025 is our Albariño by the glass"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the spelling the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "Pazo das Bruxas, PAH-tho dahs BROO-shas, means manor of the witches:",
+				"to": "Pazo das Brujas, PAH-tho dahs BROO-hahs, is the page's spelling of the Galician Pazo das Bruxas, BROO-shas, and means manor of the witches:"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the spelling the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "Asked: What does Pazo das Bruxas mean?\n\nAnswer: Manor of the witches.",
+				"to": "Asked: What does Pazo das Brujas mean?\n\nAnswer: Manor of the witches; the Galician spelling is Bruxas."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the spelling the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "Say Pazo das Bruxas as PAH-tho dahs BROO-shas.",
+				"to": "Say Pazo das Brujas as PAH-tho dahs BROO-hahs; the Galician Bruxas, BROO-shas, is heard too."
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the spelling the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "Pazo das Bruxas is Albariño",
+				"to": "Pazo das Brujas is Albariño"
+			},
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the spelling the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "say",
+			"op": "set",
+			"value": "Pazo das Brujas: PAH-tho dahs BROO-hahs (the Galician Bruxas is BROO-shas); Albariño: al-bah-REEN-yo.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the spelling the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "serviceNote",
+			"op": "set",
+			"value": "The Wines by the Glass page of 13 December 2026 prints Pazo das Brujas Albariño 2025 at $16.00, and the card follows the page's spelling by the owner's ruling of 19 December 2026. The Binwise list of 28 November 2026 prints Pazo das Bruxas, the Galician spelling. Read the label at lineup before naming the vintage.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the note says the page and the date",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Pazo das Bruxas Albariño 2025",
+			"field": "name",
+			"op": "set",
+			"value": "Pazo das Brujas Albariño 2025",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the spelling the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Whites, Albariño, Pazo das Brujas Rías Baixas ES 2025 $16.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Rare Brut 2012 (Coravin)",
+			"field": "serviceNote",
+			"op": "set",
+			"value": "The Wines by the Glass page of 13 December 2026 prints Rare Millésime Brut Champagne 2012 (Coravin) by the glass at $75.00, and the card follows the page's name by the owner's ruling of 19 December 2026; the Binwise list read 28 November 2026 and the Birthday Bubbles page print the 2012 at $75 as well. The bottle list carries both vintages. Read the label at lineup before naming the vintage.",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the note says the page and the date",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Sparkling, Rare Millésime Brut Champagne 2012 (Coravin) $75.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Rare Brut 2012 (Coravin)",
+			"field": "wine",
+			"op": "set",
+			"value": "Rare Millésime Brut",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the wine name the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Sparkling, Rare Millésime Brut Champagne 2012 (Coravin) $75.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		},
+		{
+			"target": "wine:Rare Brut 2012 (Coravin)",
+			"field": "name",
+			"op": "set",
+			"value": "Rare Millésime Brut 2012 (Coravin)",
+			"reason": "Menus of 13 December 2026, the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ: the name the page prints",
+			"source": "page:brennansneworleans-cocktails-and-wine-by-the-glass-2026-12-13.txt (Wines By The Glass, Sparkling, Rare Millésime Brut Champagne 2012 (Coravin) $75.00); the owner's ruling of 19 December 2026 (\"Follow the drinks page\"): the glasses on the Cocktails & Wine by the Glass page of 13 December 2026 win over the Binwise list of 28 November 2026 where they differ"
+		}
+	]
+}

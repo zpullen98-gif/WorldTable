@@ -12,7 +12,7 @@
    Runs from any directory. */
 
 import fs from 'node:fs';
-import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems, firstPickProblems, FIRST_PICK_CODES, KEPT_CODES } from './engine.mjs';
+import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems, firstPickProblems, componentPastProblems, FIRST_PICK_CODES, KEPT_CODES } from './engine.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
@@ -59,4 +59,7 @@ const firstSide = firstPickProblems(house, loadEngine(fail).isPast);
 const fc = Object.fromEntries(FIRST_PICK_CODES.map((c) => [c, firstSide.filter((l) => l.includes(`: ${c}: `)).length]));
 console.log(`first picks (a report): ${Object.entries(fc).map(([c, n]) => `${c} ${n}`).join(', ')}; ${new Set(firstSide.map((l) => l.split(': ')[0])).size} wine(s) with one`);
 if (args.includes('--spoken')) for (const l of firstSide) console.log('    ' + l);
+const compSide = componentPastProblems(house, loadEngine(fail).isPast);
+console.log(`component past lint (a report): past-dish ${compSide.length}; ${new Set(compSide.map((l) => l.split(': ')[0])).size} component(s) with one`);
+if (args.includes('--spoken')) for (const l of compSide) console.log('    ' + l);
 console.log(`thin-lines: ${REL(FILE)}: ${fatal.length} thin line(s), ${report.length} item(s) with an empty part (a report; exit 0)`);

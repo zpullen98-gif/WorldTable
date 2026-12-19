@@ -1,0 +1,835 @@
+{
+	"entries": [
+		{
+			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Charles Heidsieck ‘Réserve’ Brut NV",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Crab and creamy purées: the pecan Gulf fish first",
+				"to": "Carrot emulsion and pecans: the Pecan Redfish first"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Domaine du Roc des Boutires ‘En Bertilionne’ Pouilly-Fuissé 2020",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Domaine du Roc des Boutires ‘En Bertilionne’ Pouilly-Fuissé 2020",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Domaine du Roc des Boutires ‘En Bertilionne’ Pouilly-Fuissé 2020",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Bitouzet-Prieur ‘Les Corbins’ Meursault 2020",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Damien Laureau ‘L’Alliance’ Savennières 2022",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Crab and creamy purée: the pecan Gulf fish first",
+				"to": "Carrot emulsion and pecans: the Pecan Redfish first"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Au Bon Climat ‘Sanford & Benedict’ Chardonnay Sta. Rita Hills 2021",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Kumeu River ‘Estate’ Chardonnay Auckland 2022",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Albert Boxler Pinot Gris 2020",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Château Carbonnieux Pessac-Léognan Blanc 2016",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Château Carbonnieux Pessac-Léognan Blanc 2016",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:F.E. Trimbach Pinot Gris ‘Réserve Personnelle’ 2007",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "pecan fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:André Perret Condrieu 2019",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "pecan Gulf fish",
+				"to": "Pecan Redfish"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3): the page prints the Pecan Redfish with a carrot emulsion, braised chicory and a pecan chermoula, so the wine line says the plate by its printed name and no longer calls it the pecan Gulf fish or speaks of its crab and purée",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Damien Martin Bourgogne Pinot Noir 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the gumbo, the Eggs Hussarde, where it meets the red wine in the marchand de vin, and the Pecan Redfish if the bordelaise is red-wine based.",
+				"to": "the gumbo, and the Eggs Hussarde, where it meets the red wine in the marchand de vin."
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the pecan bordelaise is gone from the Pecan Redfish, and the wine is no longer a second choice for it (the dish side names the picks), so the line stops offering it with a bordelaise",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "wine:Damien Martin Bourgogne Pinot Noir 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "second choice on six plates",
+				"to": "second choice on five plates"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): five plates remain after the Pecan Redfish leaves the line",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "term:Bordelaise",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "so we confirm which the kitchen means on the Pecan Redfish.",
+				"to": "so we confirm which the kitchen means; the pecan bordelaise of the earlier Pecan Redfish is a past menu item."
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the term no longer points at a bordelaise the page prints",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "term:Lump crab",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "it tops the Pecan Redfish and fills the omelette.",
+				"to": "it fills the Crab & Corn Omelette; the earlier Pecan Redfish, which it topped, no longer prints it."
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the page of 13 December 2026 prints no crab on the Pecan Redfish",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "scenario:Shellfish allergy",
+			"field": "you",
+			"op": "replace",
+			"value": {
+				"from": "the Pecan Redfish with crab, ",
+				"to": ""
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the Pecan Redfish no longer prints crab, so it is not read out as a shellfish plate; the kitchen still clears every dish",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "scenario:Shellfish allergy",
+			"field": "items",
+			"op": "set",
+			"value": [
+				"Seafood Gumbo",
+				"Creole Caesar",
+				"Louisiana Oysters",
+				"Crab & Corn Omelette",
+				"New Orleans Shrimp & Grits",
+				"Bloody Bull Oysters",
+				"Louisiana Crab Claws",
+				"Redfish en Papillote",
+				"Louisiana BBQ Lobster",
+				"Crawfish Meat Pies",
+				"Popcorn Shrimp",
+				"Popcorn Shrimp with Brabant Potatoes",
+				"Fried Gulf Shrimp with French Fries"
+			],
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the list names the Bloody Bull Oysters, not the raw oysters the page no longer prints, and no longer the Pecan Redfish",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "scenario:Shellfish and nuts at one table",
+			"field": "items",
+			"op": "set",
+			"value": [
+				"Seafood Gumbo",
+				"Creole Caesar",
+				"Louisiana Oysters",
+				"Pecan Redfish",
+				"Crab & Corn Omelette",
+				"New Orleans Shrimp & Grits",
+				"Bloody Bull Oysters",
+				"Louisiana Crab Claws",
+				"Redfish en Papillote",
+				"Louisiana BBQ Lobster",
+				"Crawfish Meat Pies",
+				"Popcorn Shrimp",
+				"Popcorn Shrimp with Brabant Potatoes",
+				"Fried Gulf Shrimp with French Fries",
+				"Baked Apple",
+				"Blackberry Trifle",
+				"Café Brûlot Coffee Cake",
+				"Roasted Rohan Duck Breast",
+				"New Orleans Bread Pudding",
+				"The Snickers",
+				"Creole Spiced Mixed Nuts",
+				"Cheese Board"
+			],
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the scenario names the Bloody Bull Oysters, the served oyster dish, not the raw oysters filed past",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "scenario:Raw oysters at brunch",
+			"field": "items",
+			"op": "set",
+			"value": [
+				"Louisiana Oysters",
+				"Bloody Bull Oysters"
+			],
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the scenario names the Bloody Bull Oysters, the served oyster dish, not the raw oysters filed past",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "scenario:First dinner",
+			"field": "items",
+			"op": "set",
+			"value": [
+				"Turtle Soup",
+				"Bloody Bull Oysters",
+				"Roasted Chateaubriand",
+				"Redfish Véronique",
+				"World Famous Bananas Foster"
+			],
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the scenario names the Bloody Bull Oysters, the served oyster dish, not the raw oysters filed past",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "scenario:Is the wine pairing worth it?",
+			"field": "items",
+			"op": "set",
+			"value": [
+				"Charles Lafitte Brut Champagne NV",
+				"Domaine Weinbach Sylvaner",
+				"Domaine du Vieux Lazaret Châteauneuf-du-Pape Blanc",
+				"Paul Hobbs Coombsville Cabernet Sauvignon 2021",
+				"Domaine La Tour Vieille Banyuls Reserva NV",
+				"Bloody Bull Oysters",
+				"Tuna Crudo",
+				"Redfish Bouillabaisse",
+				"Roasted Rohan Duck Breast",
+				"Dark Chocolate Crémeux"
+			],
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 and the owner's ruling of 14 December 2026 (the Bloody Bull Oysters are the served oyster dish): the scenario names the Bloody Bull Oysters, the served oyster dish, not the raw oysters filed past",
+			"source": "the live page https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (Pecan Redfish, Carrot Emulsion, Braised Chicory, Pecan Chermoula, $41.00; pages/); RECHECK.md of 14 December 2026 (F3)"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-efqxwbnb",
+				"was": "The menu now prints \"Grande Isle\" and \"Fresno Chile\" for the oysters: is that the spelling for the cards?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F1): the ask is about the spelling of the raw Grande Isle Jewel Oysters and their Fresno chile, which the owner's ruling of 14 December 2026 files past and the page no longer prints; the Bloody Bull Oysters print Grand Isle Jewels",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026; RECHECK.md of 14 December 2026 (F1, F4); the owner's ruling of 14 December 2026"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-99ymwvih",
+				"was": "Where is our burrata made?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F4): the only burrata on the menus was on the Creole Tomato Tostada, now a past menu item, so the sourcing question has nothing to ask about",
+			"source": "the live page https://www.brennansneworleans.com/menus/dinner/ read 13 December 2026; RECHECK.md of 14 December 2026 (F1, F4); the owner's ruling of 14 December 2026"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "guest",
+			"op": "set",
+			"value": "Kongsgaard Chardonnay from Napa: rich, layered and a cult favorite, superb with the Pecan Redfish.",
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2022 (Coravin)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the Gainey with the oysters, the pecan fish and the poussin",
+				"to": "the Gainey with the Bloody Bull Oysters, the Pecan Redfish and the poussin"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "wine:Mas de Valériole ‘Vé’ Rosé Méditerranée 2025 (1.5 L magnum)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "it suits the tomato tostada, the crab claws and the Roost Bar snacks",
+				"to": "it suits the crab claws and the Roost Bar snacks"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "wine:Mas de Valériole ‘Vé’ Rosé Méditerranée 2025 (1.5 L magnum)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "tostada, crab claws",
+				"to": "crab claws"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "wine:Pierre Péters ‘Cuvée de Réserve’ Brut NV (1.5 L magnum)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the Grand Isle oysters",
+				"to": "the Bloody Bull Oysters"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "wine:Pierre Péters ‘Cuvée de Réserve’ Brut NV (1.5 L magnum)",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "the Grand Isle Jewel Oysters",
+				"to": "the Bloody Bull Oysters"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "cocktail:Personality",
+			"field": "lines.s20",
+			"op": "replace",
+			"value": {
+				"from": "the Grande Isle Jewel Oysters",
+				"to": "the Bloody Bull Oysters"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "cocktail:Personality",
+			"field": "lines.s45",
+			"op": "replace",
+			"value": {
+				"from": "the Grande Isle Jewel Oysters",
+				"to": "the Bloody Bull Oysters"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		},
+		{
+			"target": "dish:Louisiana BBQ Lobster",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "is the second course of our $80 dinner tasting, between the Grand Isle Jewel oysters and the Redfish Véronique",
+				"to": "was the second course of the $80 dinner tasting, between the oysters and the Redfish Véronique, and is now a past menu item"
+			},
+			"reason": "Menus of 13 December 2026, the recheck of 14 December 2026 (F3, F4 and the like found by grepping the built pack): the plate the line names is no longer on the page, so the line says what is printed or leaves it out",
+			"source": "the live pages https://www.brennansneworleans.com/menus/dinner/ and https://www.brennansneworleans.com/menus/breakfast-and-lunch/ read 13 December 2026 (pages/); RECHECK.md of 14 December 2026"
+		}
+	]
+}

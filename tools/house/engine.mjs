@@ -374,7 +374,14 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    kept; the Bloody Bull Oysters are the served oyster dish and the first course of the dinner tasting,
    the Lafitte kept as its pour; no served line names the raw oysters as served. The counts: 105 dishes,
    148 dishes and cocktails, 51 wines on the menus, 74 pairings (past dishes keep theirs), 22 sources. */
-export const EDITION_BUILT_AT = '2026-12-14T09:00:00.000Z';
+/* The 20:00 edition of 19 December 2026 is that menus edition recut after the recheck of 14 December and the
+   owner's ruling of 19 December ("Follow the drinks page"): the staged chunks dec14-recheck and dec19-glass
+   merged. The study components, the wine lines and the lexicon no longer speak the raw Grand Isle Jewel
+   oysters, the duck's peaches, the old Pecan Redfish, the tostada or the Framboise French Toast as served
+   (componentPastProblems reads them), and the seven glasses the Cocktails and Wine by the Glass page of
+   13 December 2026 prints differently follow the page (the Durban at $19.00, the Issan, Durand and Minuty
+   vintages, Les Grands Épenots, Pazo das Brujas, Rare Millésime Brut). Counts unchanged. */
+export const EDITION_BUILT_AT = '2026-12-19T20:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1498,6 +1505,56 @@ export function guestLineProblems(house, isPast) {
 			for (const p of pastDishes) if (f.includes(p.key)) out.push(`${at}: past-dish: guest names ${p.name}, which the house no longer serves`);
 			for (const p of pastForms) if (f.includes(p.key)) out.push(`${at}: past-dish: guest says "${p.form}", a plate the house no longer prints`);
 			for (const sentence of spokenSentences(g)) { const n = words(sentence); if (n > SPOKEN_SENTENCE_CAP) out.push(`${at}: long-sentence: guest has a sentence of ${n} words, the cap is ${SPOKEN_SENTENCE_CAP}`); }
+		}
+	}
+	return out;
+}
+/* THE COMPONENT PAST LINT (the recheck of the menus of 13 December 2026). A study component is a card, an
+   explanation and a producer profile the app serves as questions; one that names a past dish, or a plate
+   the house no longer prints, as if it were served is a fault the other lints never read. A sentence of a
+   served component's explain, card, producer facts, notes, say-it or kitchen questions that names a past
+   dish whole, or one of the plate-only forms below, passes only when it says the plate is past: past,
+   earlier, no longer, gone, filed, replaced, was or were, once, formerly, used to, carried, printed, until.
+   The plates read are those the menus of 13 December 2026 took off (COMPONENT_PAST_PLATES, while the
+   house still files them past) and the plate-only forms; the older past dishes of November 2026 are a
+   wider debt of the components, carried and not read here. The general words (mignonette, ricotta,
+   raspberry coulis, mascarpone mousse) are techniques and ingredients a card may teach, so they are not read. Each as "components <name>: past-dish:
+   <field> names <plate> as served" so spokenLineCounts counts it. A report, held at 0. */
+export const COMPONENT_PAST_PLATES = ['Creole Tomato Tostada', 'Framboise French Toast', 'Grande Isle Jewel Oysters'];
+export const COMPONENT_PAST_FORMS = ['tostada', 'raspberry french toast', 'pecan bordelaise', 'cauliflower puree', 'cane syrup glazed peaches'];
+export const COMPONENT_PAST_MARK = /\b(?:past|earlier|no longer|gone|filed|replac\w+|was|were|once|formerly|used to|carried|printed|until|before|had|did|left|ended|retired|replaces)\b/i;
+export function componentPastProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const kv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : m);
+	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
+	const pastDishes = (house.dishes || []).filter((d) => past(d) && COMPONENT_PAST_PLATES.includes(d.name)).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	const printed = (house.dishes || []).filter((d) => !past(d)).map((d) => fold([d.name, kv(d.description), ...(Array.isArray(kv(d.ingredients)) ? kv(d.ingredients) : [])].filter((x) => typeof x === 'string').join(' '))).join(' ');
+	const forms = COMPONENT_PAST_FORMS.map((f) => ({ name: f, key: fold(f) })).filter((p) => !printed.includes(p.key));
+	const targets = pastDishes.concat(forms);
+	const pieces = (c) => {
+		const list = [];
+		const add = (field, v) => { if (typeof v === 'string' && v.trim()) list.push([field, v]); };
+		add('explain', kv(c.explain));
+		const card = kv(c.card) || {};
+		add('card.front', card.front); add('card.back', card.back);
+		const pr = kv(c.producer) || {};
+		add('producer.who', pr.who); add('producer.sayIt', pr.sayIt);
+		for (const k of ['facts', 'notes', 'askKitchen']) if (Array.isArray(pr[k])) pr[k].forEach((t, i) => add(`producer.${k}.${i}`, t));
+		add('sayIt', kv(c.sayIt)); add('say', kv(c.say));
+		return list;
+	};
+	const pastIds = new Set([...(house.dishes || []), ...(house.wines || []), ...(house.cocktails || [])].filter((r) => past(r)).map((r) => r.id));
+	for (const c of house.components || []) {
+		/* A card filed with past items only is itself a card of the past, and teaches the plate by name. */
+		if ((c.itemIds || []).length && c.itemIds.every((id) => pastIds.has(id))) continue;
+		for (const [field, text] of pieces(c)) {
+			for (const sentence of text.split(/(?<=[.!?])\s+|\n+/)) {
+				if (!sentence.trim() || COMPONENT_PAST_MARK.test(sentence)) continue;
+				const f = fold(sentence);
+				for (const t of targets) if (f.includes(t.key)) out.push(`components ${c.name}: past-dish: ${field} names ${t.name} as served`);
+			}
 		}
 	}
 	return out;
