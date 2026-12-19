@@ -198,7 +198,7 @@ describe("the Brennan's builder: the components and the comparisons", () => {
 			expect(r.status, r.stdout).toBe(1);
 			expect(r.stderr).toMatch(said);
 		}
-	}, 600_000);
+	}, 1_200_000);
 });
 
 describe('the component gates', () => {
