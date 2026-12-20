@@ -25,7 +25,7 @@
 					"paras": [
 						"Kitchens teach five mother sauces: espagnole, velouté, béchamel, tomate and hollandaise. Escoffier's Le Guide Culinaire (1903) named four grandes sauces de base, the first four, and set hollandaise among the warm emulsified sauces, fat and liquid held as one smooth sauce. Carême, earlier, counted espagnole, velouté, allemande and béchamel.",
 						"The French classics. Hollandaise is egg yolk and butter, sharpened with lemon or a vinegar reduction. Built on a vinegar, shallot and tarragon reduction it becomes béarnaise; with tomato paste folded in, béarnaise becomes Choron; with glace de viande, a syrupy meat glaze, it becomes Foyot. The brown family gives marchand de vin, the wine merchant's sauce: red wine and brown stock, in New Orleans often bound with a roux, flour cooked in fat. The butter sauces give beurre blanc, cold butter whisked into a sharp wine and shallot reduction, with no yolk.",
-						"The Creole side. Creole sauce is the city's tomato sauce on the holy trinity of onion, celery and green pepper, carrying tasso on the shrimp and grits. New Orleans barbecue sauce is a buttery, peppery pan sauce in the barbecue shrimp style, not smoky and not tomato, on the Louisiana Oysters; the BBQ Lobster carries one in the same style, confirmed at lineup, the short staff meeting before each service. A chive rémoulade, a cold spiced sauce, comes with the Crawfish Meat Pies.",
+						"The Creole side. Creole sauce is the city's tomato sauce on the holy trinity of onion, celery and green pepper, carrying tasso on the shrimp and grits. New Orleans barbecue sauce is a buttery, peppery pan sauce in the barbecue shrimp style, not smoky and not tomato, on the Louisiana Oysters. The past BBQ Lobster carried one in the same style, and a chive rémoulade, a cold spiced sauce, came with the past Crawfish Meat Pies; see their past plates.",
 						"The bistro and the bar. A mustard cream sauce, shallot, wine and cream with mustard stirred in off the heat, on the Poussin; mignonette, shallot in vinegar with cracked pepper, on the Grand Isle Jewel Oysters; brown butter, cooked until its milk solids toast nutty, as a warm vinaigrette on the Crab Claws; a gastrique, caramel loosened with vinegar, made with Crystal hot sauce for the Popcorn Shrimp; and the Creole Caesar's dressing, an emulsion in the Caesar way with smoked oysters taking anchovy's usual briny role.",
 						"The sweet sauces. A crème anglaise, the stirred pouring custard, made with sweetened condensed milk for the Pineapple Tarte Tatin; a whiskey caramel on the bread pudding; and the Foster's blond caramel of butter and brown sugar, lit with rum at the table."
 					]
@@ -86,7 +86,7 @@
 				{
 					"fault": "Calling every yellow sauce hollandaise",
 					"cause": "The warm emulsions look alike at the pass.",
-					"fix": "Learn the plate: Choron on the Sardou, béarnaise on the breakfast hanger, Foyot on the Chateaubriand, hollandaise on the Hussarde and the Owen."
+					"fix": "Learn the plate: Choron on the Sardou, béarnaise on the breakfast hanger, hollandaise on the Hussarde; Foyot was on the past Chateaubriand and the Owen shared the Hussarde's hollandaise."
 				},
 				{
 					"fault": "Describing the barbecue sauce as smoky or tomato",
@@ -130,7 +130,7 @@
 					"components": [
 						"Sauce Foyot"
 					],
-					"how": "Foyot, béarnaise with glace de viande whisked in, brings tawny, savoury depth to the Roasted Chateaubriand, a lean, mild cut that needs a rich sauce."
+					"how": "Foyot, béarnaise with glace de viande whisked in, brought tawny, savoury depth to the past Roasted Chateaubriand, a lean, mild cut that needed a rich sauce; the plate now comes with Espagnole."
 				},
 				{
 					"dish": "d-4jee8o34",
@@ -144,7 +144,7 @@
 					"components": [
 						"Beurre blanc"
 					],
-					"how": "The Redfish Véronique carries a preserved lemon beurre blanc: cold butter whisked into a sharp reduction with no yolk, salty and perfumed over a firm, mild fish."
+					"how": "The past Redfish Véronique carried a preserved lemon beurre blanc: cold butter whisked into a sharp reduction with no yolk, salty and perfumed over a firm, mild fish."
 				},
 				{
 					"dish": "d-1bvercoh",
@@ -172,7 +172,7 @@
 					"components": [
 						"Mignonette"
 					],
-					"how": "The Grand Isle Jewel Oysters come with a preserved Fresno chilli mignonette with parsley: shallot, vinegar and cracked pepper, spooned on by the guest at the table."
+					"how": "The Grand Isle Jewel Oysters, a past dinner plate, came with a preserved Fresno chilli mignonette with parsley: shallot, vinegar and cracked pepper, spooned on by the guest at the table."
 				},
 				{
 					"dish": "d-5p5b1hjn",
@@ -186,7 +186,7 @@
 					"components": [
 						"Chive rémoulade"
 					],
-					"how": "The Crawfish Meat Pies at the Roost come with a chive rémoulade, cool, tangy and herby against hot pastry; which rémoulade style it follows, the kitchen can say."
+					"how": "The Crawfish Meat Pies at the Roost, past since November 2026, came with a chive rémoulade, cool, tangy and herby against hot pastry; which rémoulade style it followed, the kitchen could say."
 				},
 				{
 					"dish": "d-5f1lj940",
@@ -309,7 +309,7 @@
 				{
 					"stem": "warm-emulsions",
 					"front": "Which four menu sauces belong to the hollandaise family?",
-					"back": "Hollandaise on the Hussarde and the Owen, béarnaise on the breakfast hanger, Choron on the Sardou and Foyot on the Chateaubriand. Escoffier's 1903 Guide named four base sauces and set hollandaise among the warm emulsions; later teaching made it the fifth mother sauce."
+					"back": "Hollandaise on the Hussarde (and, until November 2026, the Owen), béarnaise on the breakfast hanger, Choron on the Sardou; Foyot, once on the Chateaubriand, has gone. Escoffier's 1903 Guide named four base sauces and set hollandaise among the warm emulsions; later teaching made it the fifth mother sauce."
 				},
 				{
 					"stem": "choron-foyot",
@@ -324,12 +324,12 @@
 				{
 					"stem": "beurre-blanc",
 					"front": "What holds a beurre blanc together when it has no egg yolk?",
-					"back": "Cold butter whisked piece by piece into a sharp wine, vinegar and shallot reduction over low heat. Ours is preserved lemon, on the Redfish Véronique."
+					"back": "Cold butter whisked piece by piece into a sharp wine, vinegar and shallot reduction over low heat. The house's was preserved lemon, on the past Redfish Véronique."
 				},
 				{
 					"stem": "bbq",
 					"front": "Is New Orleans barbecue sauce smoky or tomato-based?",
-					"back": "Neither: it is a buttery, peppery pan sauce in the barbecue shrimp style, on the Louisiana Oysters and the Louisiana BBQ Lobster."
+					"back": "Neither: it is a buttery, peppery pan sauce in the barbecue shrimp style, on the Louisiana Oysters and, until November 2026, the Louisiana BBQ Lobster."
 				},
 				{
 					"stem": "bordelaise",
@@ -537,7 +537,7 @@
 				{
 					"key": "service",
 					"paras": [
-						"Say it hoo-SARD, and the red wine sauce marchand de vin, mar-SHAHN duh VAN. Lead a guest's first breakfast with it, and offer it to anyone who loves Eggs Benedict. Describe it as rich, buttery and savoury, with a deep, winey note and a bright, lemony edge. The yolks come soft: check with the kitchen before promising firmer eggs, and send every allergen question to the kitchen and the service note. Do not confuse it with Eggs Owen, which shares the two sauces over short rib débris."
+						"Say it hoo-SARD, and the red wine sauce marchand de vin, mar-SHAHN duh VAN. Lead a guest's first breakfast with it, and offer it to anyone who loves Eggs Benedict. Describe it as rich, buttery and savoury, with a deep, winey note and a bright, lemony edge. The yolks come soft: check with the kitchen before promising firmer eggs, and send every allergen question to the kitchen and the service note. Do not confuse it with the past Eggs Owen, which shared the two sauces over short rib débris."
 					]
 				}
 			],
@@ -830,7 +830,7 @@
 					"key": "what",
 					"paras": [
 						"Eggs Sardou is poached eggs set on artichokes, usually with creamed spinach, under a warm butter sauce. It is one of the classic New Orleans egg dishes, and Brennan's serves it at breakfast and lunch as a signature. It is not a Brennan's invention: it was born at Antoine's, the French Quarter restaurant opened in 1840, and Brennan's serves it in its own style.",
-						"For a new cook the plate is a lesson in contrast: soft egg against crisp artichoke, rich spinach against a tangy sauce. For a server it is the only one of the three house egg dishes, with the Hussarde and the Owen, that has no meat printed on its menu line, a natural partner to a Hussarde across the table; a guest who asks whether it suits a particular diet goes to the kitchen."
+						"For a new cook the plate is a lesson in contrast: soft egg against crisp artichoke, rich spinach against a tangy sauce. For a server it is the one house egg dish that has no meat printed on its menu line, unlike the Hussarde and, until November 2026, the Owen, a natural partner to a Hussarde across the table; a guest who asks whether it suits a particular diet goes to the kitchen."
 					]
 				},
 				{
@@ -1052,7 +1052,7 @@
 						"Marchand de vin",
 						"Beurre blanc"
 					],
-					"why": "Choron, béarnaise finished with tomato, replaces hollandaise on our Sardou; Foyot goes with the Chateaubriand and marchand de vin with the Hussarde.",
+					"why": "Choron, béarnaise finished with tomato, replaces hollandaise on our Sardou; Foyot went with the past Chateaubriand and marchand de vin goes with the Hussarde.",
 					"teaches": "choron"
 				},
 				{
@@ -1132,18 +1132,18 @@
 		{
 			"stem": "eggs-owen",
 			"slug": "eggs-owen",
-			"title": "Eggs Owen",
+			"title": "Past plate: Eggs Owen",
 			"say": "As it reads: Eggs Owen.",
 			"level": 2,
 			"kind": "dish",
-			"summary": "Short rib débris braised in red wine and pulled, with a Creole-spiced potato and a soft-boiled egg, under the Hussarde's two sauces, hollandaise and marchand de vin. The hearty plate of the Brennan's breakfast and lunch menu: steak and eggs, New Orleans style.",
-			"guest": "Eggs Owen is short rib braised in red wine until it falls apart, with a Creole-spiced potato, a soft-boiled egg and our two sauces: steak and eggs, New Orleans style.",
+			"summary": "A past plate, served until the menu of 29 November 2026: short rib débris braised in red wine, a Creole-spiced potato and a soft-boiled egg under the Hussarde's two sauces, hollandaise and marchand de vin. Steak and eggs, New Orleans style, at $32.",
+			"guest": "Eggs Owen, no longer on the menu, was short rib braised in red wine until it fell apart, with a Creole-spiced potato, a soft-boiled egg and our two sauces: steak and eggs, New Orleans style.",
 			"sections": [
 				{
 					"key": "what",
 					"paras": [
-						"Eggs Owen is short rib débris, beef braised slowly in red wine and pulled into its own gravy, with a Creole-spiced potato and a soft-boiled egg, finished with the same two sauces as the Eggs Hussarde: hollandaise and marchand de vin. On the breakfast and lunch menu it is the heartier plate, steak and eggs in the New Orleans way, for the hungry guest or the table that wants red wine at breakfast.",
-						"Guests often guess the name honours Owen Brennan, who founded the restaurant in 1946. The menu does not say so and the house has not published that story, so it is confirmed at lineup before it is told. Until then, describe the plate and let the name wait."
+						"The past Eggs Owen was short rib débris, beef braised slowly in red wine and pulled into its own gravy, with a Creole-spiced potato and a soft-boiled egg, finished with the same two sauces as the Eggs Hussarde: hollandaise and marchand de vin. It was on the breakfast and lunch menu at $32 until the menu of 29 November 2026, the heartier plate, steak and eggs in the New Orleans way, for the hungry guest or a table wanting red wine at breakfast.",
+						"Guests often guessed that the name of the past Eggs Owen honoured Owen Brennan, who founded the restaurant in 1946. The menu never said so and the house has not published that story, so it was confirmed at lineup before it was told. Until then, the server described the plate and let the name wait."
 					]
 				},
 				{
@@ -1163,8 +1163,8 @@
 				{
 					"key": "family",
 					"paras": [
-						"Its foundations are three: the red wine braise, the warm emulsion of hollandaise, and the brown family's marchand de vin, often bound with a roux. Set it beside the Hussarde and the differences are the lesson: braised beef for the Canadian bacon, a potato for the English muffin, and a soft-boiled egg for a poached one. The sauces are the same, so the two plates taste of one kitchen, but the Owen is deeper and meatier.",
-						"The Hussarde illustration linked below is a comparison of components, not a picture of Eggs Owen. It shows the muffin, bacon and poached-egg arrangement that this dish replaces."
+						"The past Eggs Owen stood on three foundations: the red wine braise, the warm emulsion of hollandaise, and the brown family's marchand de vin, often bound with a roux. Beside the Hussarde the differences were the lesson: braised beef for the Canadian bacon, a potato for the English muffin, and a soft-boiled egg for a poached one. The sauces were the same, so the two plates tasted of one kitchen, but the past plate was deeper and meatier.",
+						"The Hussarde illustration linked below is a comparison of components, not a picture of the past Eggs Owen. It shows the muffin, bacon and poached-egg arrangement that the Owen replaced."
 					]
 				},
 				{
@@ -1176,13 +1176,13 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"The Brennan's Eggs Owen takes the Hussarde's two sauces, hollandaise for butter and lemon and marchand de vin for depth, over red wine-braised short rib débris and a Creole-spiced potato, topped with a soft-boiled egg. Older write-ups describe a poached egg and hash version that is gone, so use the current menu wording only. The house blend of Creole spice is not printed: describe it as warm and savoury rather than fiery, and send any question about a particular spice, or the heat, to the kitchen."
+						"The Brennan's Eggs Owen, a past plate, took the Hussarde's two sauces, hollandaise for butter and lemon and marchand de vin for depth, over red wine-braised short rib débris and a Creole-spiced potato, topped with a soft-boiled egg. Older write-ups described a poached egg and hash version that was gone even before the November 2026 menu, so the current menu wording was the only wording used. The house blend of Creole spice was never printed: the server described it as warm and savoury rather than fiery, and sent any question about a particular spice, or the heat, to the kitchen."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"Say débris DAY-bree, and describe it as slow-cooked beef that falls apart into its own gravy. Offer the Owen to a guest who wants steak and eggs, or who finds the Hussarde too delicate. The braise and the marchand de vin both carry red wine, so a soft red makes sense here even at breakfast. Never tell the Owen Brennan story unless lineup has confirmed it, and send allergen questions to the kitchen and the service note."
+						"The server said débris DAY-bree, and described it as slow-cooked beef that falls apart into its own gravy. The past plate was offered to a guest who wanted steak and eggs, or who found the Hussarde too delicate. The braise and the marchand de vin both carried red wine, so a soft red made sense even at breakfast. The founder's-name story was never told unless lineup had confirmed it, and allergen questions went to the kitchen and the service note. Now past: offer the Hussarde."
 					]
 				}
 			],
@@ -1229,7 +1229,7 @@
 					"components": [
 						"The Eggs Owen name, a past dish"
 					],
-					"how": "Guests guess it honours Owen Brennan, who founded the restaurant in 1946, but the menu does not say so and the house has not published it: confirm at lineup before telling it."
+					"how": "Guests guessed the past Eggs Owen honoured Owen Brennan, who founded the restaurant in 1946, but the menu never said so and the house has not published it: it was confirmed at lineup before it was told."
 				}
 			],
 			"seeAlso": {
@@ -1287,13 +1287,13 @@
 			"cards": [
 				{
 					"stem": "what-it-is",
-					"front": "What is Eggs Owen at Brennan's?",
-					"back": "Short rib débris braised in red wine, a Creole-spiced potato and a soft-boiled egg, under hollandaise and marchand de vin, the Hussarde's two sauces."
+					"front": "What was Eggs Owen, the past Brennan's plate?",
+					"back": "Once, short rib débris braised in red wine, a Creole-spiced potato and a soft-boiled egg, under hollandaise and marchand de vin, the Hussarde's two sauces. It was $32 on the breakfast and lunch menu until 29 November 2026, and is now past."
 				},
 				{
 					"stem": "name",
-					"front": "Is Eggs Owen named for Owen Brennan?",
-					"back": "The menu does not say so and the house has not published it, so confirm at lineup before you tell that story."
+					"front": "Was the past Eggs Owen named for Owen Brennan?",
+					"back": "The menu never said so and the house has not published it, so the story was confirmed at lineup before it was told."
 				},
 				{
 					"stem": "debris",
@@ -1317,8 +1317,8 @@
 				},
 				{
 					"stem": "differs",
-					"front": "How does Eggs Owen differ from Eggs Hussarde?",
-					"back": "Braised short rib for the Canadian bacon, a potato for the English muffin, and a soft-boiled egg for a poached one; the two sauces are the same."
+					"front": "How did the past Eggs Owen differ from Eggs Hussarde?",
+					"back": "Braised short rib for the Canadian bacon, a potato for the English muffin, and a soft-boiled egg for a poached one; the two sauces were the same."
 				},
 				{
 					"stem": "soft-boiled",
@@ -1327,13 +1327,13 @@
 				},
 				{
 					"stem": "foundations",
-					"front": "Name the three foundations of the Eggs Owen.",
+					"front": "Name the three foundations of the past Eggs Owen.",
 					"back": "The red wine braise, hollandaise as the warm emulsion, and marchand de vin from the brown family."
 				},
 				{
 					"stem": "red-wine",
-					"front": "Why does a red wine suit the Eggs Owen, even at breakfast?",
-					"back": "The braise and the marchand de vin both carry red wine, so a soft, ripe red meets the sauce rather than fighting it."
+					"front": "Why did a red wine suit the past Eggs Owen, even at breakfast?",
+					"back": "The braise and the marchand de vin both carried red wine, so a soft, ripe red met the sauce rather than fighting it."
 				},
 				{
 					"stem": "creole-spice",
@@ -1344,7 +1344,7 @@
 			"questions": [
 				{
 					"stem": "q-name",
-					"q": "A guest asks whether Eggs Owen is named for Owen Brennan. What is the right answer?",
+					"q": "A guest asks whether the past Eggs Owen was named for Owen Brennan. What was the right answer?",
 					"answer": "The menu does not say; confirm at lineup",
 					"distractors": [
 						"Yes, he created the dish himself",
@@ -1380,26 +1380,26 @@
 				},
 				{
 					"stem": "q-egg",
-					"q": "Which egg does Eggs Owen carry, where the Hussarde has a poached one?",
+					"q": "Which egg did the past Eggs Owen carry, where the Hussarde has a poached one?",
 					"answer": "A soft-boiled egg",
 					"distractors": [
 						"A fried egg",
 						"A scrambled egg",
 						"A raw yolk"
 					],
-					"why": "The Owen swaps the poached egg for a soft-boiled one, the bacon for braised short rib and the muffin for a Creole-spiced potato.",
+					"why": "The past Owen swapped the poached egg for a soft-boiled one, the bacon for braised short rib and the muffin for a Creole-spiced potato.",
 					"teaches": "differs"
 				},
 				{
 					"stem": "q-sauces",
-					"q": "Which two sauces does Eggs Owen share with Eggs Hussarde?",
+					"q": "Which two sauces did the past Eggs Owen share with Eggs Hussarde?",
 					"answer": "Hollandaise and marchand de vin",
 					"distractors": [
 						"Béarnaise and Choron",
 						"Creole sauce and rémoulade",
 						"Beurre blanc and mignonette"
 					],
-					"why": "The Owen takes the Hussarde's pair: hollandaise for butter and lemon, marchand de vin for a deep red wine note that echoes the braise.",
+					"why": "The past Owen took the Hussarde's pair: hollandaise for butter and lemon, marchand de vin for a deep red wine note that echoed the braise.",
 					"teaches": "foundations"
 				},
 				{
@@ -2160,24 +2160,24 @@
 		{
 			"stem": "redfish-veronique",
 			"slug": "redfish-veronique",
-			"title": "Redfish Véronique",
+			"title": "Past plate: Redfish Véronique",
 			"say": "RED-fish vay-ro-NEEK",
 			"level": 1,
 			"kind": "dish",
-			"summary": "The dinner menu's French classic with a Gulf fish: redfish with hibiscus-pickled grapes, braised leeks, fingerling potatoes and a preserved lemon beurre blanc. It is Brennan's take on Sole Véronique and the third course of the dinner tasting.",
-			"guest": "Our Redfish Véronique is the French classic of fish with grapes: redfish with hibiscus-pickled grapes, braised leeks, fingerling potatoes and a preserved lemon beurre blanc.",
+			"summary": "A past plate, served until the menu of 29 November 2026: the dinner menu's French classic with a Gulf fish, redfish with hibiscus-pickled grapes, braised leeks, fingerling potatoes and a preserved lemon beurre blanc. Brennan's take on Sole Véronique, at $36.",
+			"guest": "The Redfish Véronique, no longer on the menu, was the French classic of fish with grapes: redfish with hibiscus-pickled grapes, braised leeks, fingerling potatoes and a preserved lemon beurre blanc.",
 			"sections": [
 				{
 					"key": "what",
 					"paras": [
 						"À la Véronique, vay-ro-NEEK, means served with grapes. The classic is Sole Véronique: poached sole in a creamy white wine sauce with peeled green muscat grapes, glazed under the grill. Tradition credits it to Escoffier and names it for André Messager's operetta Véronique, first staged in Paris in 1898, but the chef and the date vary between tellings, so tell it as a story rather than a fact.",
-						"Brennan's keeps the idea and makes three changes: redfish for sole, a preserved lemon beurre blanc for the creamy sauce, and grapes pickled with hibiscus for fresh ones, over braised leeks and fingerling potatoes. It is a dinner main course and the third course of the dinner tasting, and it teaches three foundations at once: cooking a fillet, mounting a butter sauce and balancing acid."
+						"The past Redfish Véronique kept the idea and made three changes, all now past: redfish for sole, a preserved lemon beurre blanc for the creamy sauce, and grapes pickled with hibiscus for fresh ones; it was served over braised leeks and fingerling potatoes. It was a dinner main course at $36 and it taught three foundations at once: cooking a fillet, mounting a butter sauce and balancing acid."
 					]
 				},
 				{
 					"key": "how",
 					"paras": [
-						"Redfish, the red drum, has firm, mild, slightly sweet white flesh that holds together in a hot pan. A firm fillet like this is usually sautéed or pan-roasted: the pan and a little fat hot, the presentation side down first and left alone to colour, turned once and finished gently, in the oven if thick. FDA guidance cooks fish to 63°C (145°F), when the flesh turns opaque and flakes at a touch. How our kitchen cooks it is learned at lineup, the short staff meeting before each service.",
+						"Redfish, the red drum, has firm, mild, slightly sweet white flesh that holds together in a hot pan. A firm fillet like this is usually sautéed or pan-roasted: the pan and a little fat hot, the presentation side down first and left alone to colour, turned once and finished gently, in the oven if thick. FDA guidance cooks fish to 63°C (145°F), when the flesh turns opaque and flakes at a touch. How the kitchen cooked it was learned at lineup, the short staff meeting before each service.",
 						"A beurre blanc, burr BLAHN, starts as a reduction: about 100 ml (about 7 tbsp) of white wine and 50 ml (about 3 tbsp) of white wine vinegar with a finely chopped shallot, reduced to roughly 30 ml (2 tbsp). Over low heat, about 225 g (8 oz) of cold, diced butter is whisked in a few pieces at a time, so it softens into a creamy emulsion rather than melting into oil. Finely chopped preserved lemon rind, salty and perfumed, goes in at the end.",
 						"The sauce is held warm, about 55 to 60°C (131 to 140°F), off direct heat: much hotter and the butter oils out, much cooler and it sets. The low end sits below 57°C (135°F), the FDA Food Code line for hot holding, so the kitchen makes it in small batches and replaces it on a schedule the chef sets rather than holding it all service.",
 						"Pickled grapes are steeped in a sweet and sour brine; a common kitchen method pours hot vinegar, water and sugar over halved grapes, and dried hibiscus in the brine turns them ruby and adds a tart, cranberry-like note. The balance is the lesson: butter and leek bring richness and sweetness, preserved lemon brings salt and perfume, the grapes bring sharpness and fruit. Taste the sauce and a grape together before the plate goes."
@@ -2192,13 +2192,13 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"On our plate: redfish, a firm, mild fish that lets the grapes and sauce speak; hibiscus-pickled grapes, sweet, tart and floral, in place of fresh muscat; braised leeks, soft and gently sweet, and fingerling potatoes, small and waxy, as the quiet base; and a preserved lemon beurre blanc. Where our redfish comes from is a question for the chef. Louisiana has barred the commercial catch of wild redfish since the late 1980s, after the blackened redfish craze, so restaurant redfish is farmed or comes from other sources."
+						"The past plate was redfish, a firm, mild fish that let the grapes and sauce speak; its hibiscus-pickled grapes, sweet, tart and floral, were served in place of fresh muscat; its braised leeks, once soft and gently sweet, and fingerling potatoes, small and waxy, were the quiet base; and its preserved lemon beurre blanc was served over all. Where the redfish came from was a question for the chef. Louisiana has barred the commercial catch of wild redfish since the late 1980s, after the blackened redfish craze, so restaurant redfish is farmed or comes from other sources."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"Offer it to a guest who wants fish at dinner, something elegant and light, or a French classic with a local fish. If a guest is wary of fruit with fish, describe the grapes as a sharp relish rather than a sweet garnish. The plate is fish in a butter sauce, so every allergen question goes to the service note and the kitchen. On the dinner tasting the course is paired with a light red Burgundy, the printed Beaune Premier Cru; confirm the open bottle at lineup, and be ready to say why a light, low-tannin red suits the hibiscus grapes."
+						"The plate was offered to a guest who wanted fish at dinner, something elegant and light, or a French classic with a local fish. If a guest was wary of fruit with fish, the past plate's grapes were described as a sharp relish rather than a sweet garnish. The plate was fish in a butter sauce, so every allergen question went to the service note and the kitchen. It was also the third course of the dinner tasting, paired with a light red Burgundy, the printed Beaune Premier Cru; the open bottle was confirmed at lineup, and the server was ready to say why a light, low-tannin red suited the hibiscus grapes."
 					]
 				}
 			],
@@ -2257,28 +2257,28 @@
 					"components": [
 						"Véronique"
 					],
-					"how": "À la Véronique means with grapes; ours puts redfish, the red drum, where the classic has sole. Where our redfish comes from, farmed or another state's catch, is a question for the chef."
+					"how": "À la Véronique means with grapes; the past plate put redfish, the red drum, where the classic has sole. Where the redfish came from, farmed or another state's catch, was a question for the chef."
 				},
 				{
 					"dish": "d-s1bqzuks",
 					"components": [
 						"Beurre blanc"
 					],
-					"how": "Cold butter mounted into a wine, vinegar and shallot reduction, brightened with preserved lemon, salty and perfumed; it replaces the creamy glazed sauce of Sole Véronique."
+					"how": "Cold butter mounted into a wine, vinegar and shallot reduction, brightened with preserved lemon, salty and perfumed; on the past plate it replaced the creamy glazed sauce of Sole Véronique."
 				},
 				{
 					"dish": "d-s1bqzuks",
 					"components": [
 						"Hibiscus-pickled grapes"
 					],
-					"how": "Grapes steeped in a sweet and sour brine with hibiscus, ruby, tart and floral, stand in for fresh muscat grapes; describe them to a wary guest as a sharp relish."
+					"how": "Grapes steeped in a sweet and sour brine with hibiscus, ruby, tart and floral, stood in for fresh muscat grapes on the past plate; a wary guest heard them described as a sharp relish."
 				},
 				{
 					"dish": "d-s1bqzuks",
 					"components": [
 						"Braised leeks and fingerling potatoes"
 					],
-					"how": "Leeks braised slowly in butter and stock until silky, with small waxy fingerling potatoes, make the gentle base under the fish, grapes and sauce."
+					"how": "Leeks braised slowly in butter and stock until silky, with small waxy fingerling potatoes, made the gentle base under the fish, grapes and sauce of the past plate."
 				}
 			],
 			"seeAlso": {
@@ -2374,8 +2374,8 @@
 				},
 				{
 					"stem": "three-changes",
-					"front": "What three changes does Brennan's make to Sole Véronique?",
-					"back": "Redfish for sole, a preserved lemon beurre blanc for the creamy sauce, and hibiscus-pickled grapes for fresh ones."
+					"front": "What three changes did the past Redfish Véronique make to Sole Véronique?",
+					"back": "Redfish replaced sole; a preserved lemon beurre blanc replaced the creamy sauce; and hibiscus-pickled grapes replaced fresh ones."
 				},
 				{
 					"stem": "redfish",
@@ -2399,28 +2399,28 @@
 				},
 				{
 					"stem": "grapes",
-					"front": "What are hibiscus-pickled grapes?",
+					"front": "What were the hibiscus-pickled grapes of the past Redfish Véronique?",
 					"back": "Grapes steeped in a sweet and sour brine with dried hibiscus: ruby, tart and floral, like a sharp relish against rich fish."
 				},
 				{
 					"stem": "fish-temp",
-					"front": "How do you know the redfish is done?",
+					"front": "How do you know a redfish fillet is done?",
 					"back": "At 63°C (145°F) in the centre the flesh turns opaque and flakes at a touch; well past that it dries and tightens."
 				},
 				{
 					"stem": "source",
-					"front": "Why is the source of our redfish a question for the chef?",
+					"front": "Why was the source of the past plate's redfish a question for the chef?",
 					"back": "Louisiana closed its commercial redfish fishery in the late 1980s, so restaurant redfish is farmed or legally caught elsewhere."
 				},
 				{
 					"stem": "tasting",
-					"front": "Which wine meets the Véronique on the dinner tasting?",
-					"back": "A light red Burgundy, the printed Beaune Premier Cru, whose red fruit meets the hibiscus grapes; confirm the open bottle at lineup."
+					"front": "Which wine met the past Véronique on the dinner tasting?",
+					"back": "A light red Burgundy, the printed Beaune Premier Cru, whose red fruit met the hibiscus grapes; the open bottle was confirmed at lineup."
 				},
 				{
 					"stem": "sides",
-					"front": "What sits beneath the fish on the Redfish Véronique?",
-					"back": "Braised leeks, soft and gently sweet, and fingerling potatoes, small and waxy: the quiet base under the bright grapes and sauce."
+					"front": "What sat beneath the fish on the past Redfish Véronique?",
+					"back": "Once: braised leeks, soft and gently sweet, and fingerling potatoes, small and waxy, the quiet base under the bright grapes and sauce."
 				}
 			],
 			"questions": [
@@ -2438,19 +2438,19 @@
 				},
 				{
 					"stem": "q-changes",
-					"q": "Which of these is one of Brennan's three changes to Sole Véronique?",
-					"answer": "Hibiscus-pickled grapes for fresh ones",
+					"q": "Which of these was one of the past Redfish Véronique's three changes to Sole Véronique?",
+					"answer": "Hibiscus-pickled grapes in place of fresh ones",
 					"distractors": [
 						"Pompano for the sole",
 						"A béarnaise in place of the cream sauce",
 						"Raisins for the fresh grapes"
 					],
-					"why": "The three changes are redfish for sole, a preserved lemon beurre blanc for the creamy sauce, and hibiscus-pickled grapes for fresh muscat.",
+					"why": "In the past plate, the three changes were redfish for sole, a preserved lemon beurre blanc for the creamy sauce; and, in place of fresh muscat, hibiscus-pickled grapes.",
 					"teaches": "three-changes"
 				},
 				{
 					"stem": "q-beurre-blanc",
-					"q": "What does preserved lemon rind bring to the Véronique's beurre blanc?",
+					"q": "What did preserved lemon rind bring to the past Véronique's beurre blanc?",
 					"answer": "A salty, perfumed lemon note",
 					"distractors": [
 						"A sharp, sour bite like fresh juice",
@@ -2498,14 +2498,14 @@
 				},
 				{
 					"stem": "q-source",
-					"q": "A guest asks whether the redfish is wild Louisiana catch. What is the honest answer?",
-					"answer": "I will ask the chef where ours comes from",
+					"q": "A guest asked whether the past Redfish Véronique's redfish was wild Louisiana catch. What was the honest answer?",
+					"answer": "I will ask the chef where it came from",
 					"distractors": [
 						"Yes, caught off Grand Isle this morning",
 						"Yes, all our fish is wild Louisiana",
 						"No, redfish only lives in Texas"
 					],
-					"why": "Louisiana has had no commercial redfish fishery since the late 1980s; ours is farmed or legally caught elsewhere, and the chef knows which.",
+					"why": "Louisiana has had no commercial redfish fishery since the late 1980s; the past plate's redfish was farmed or legally caught elsewhere, and the chef knew which.",
 					"teaches": "source"
 				},
 				{
@@ -2877,18 +2877,18 @@
 		{
 			"stem": "chateaubriand-foyot",
 			"slug": "chateaubriand-foyot",
-			"title": "The Chateaubriand with Foyot",
+			"title": "Past plate: the Chateaubriand with Foyot",
 			"say": "shah-toh-bree-AHN with fwah-YO",
 			"level": 2,
 			"kind": "dish",
-			"summary": "The thick centre of the beef tenderloin, roasted whole and carved for two, with sauce Foyot, a béarnaise deepened with meat glaze. The cut brings tenderness; the sauce brings the depth the mild meat lacks.",
-			"guest": "The Chateaubriand serves two: the thick centre of a Creekstone Farms tenderloin, roasted whole, with glazed summer squash and sauce Foyot, a béarnaise made richer with a reduced meat glaze.",
+			"summary": "A past plate, served until the menu of 29 November 2026: the thick centre of the beef tenderloin, roasted whole and carved for two at $120, with sauce Foyot, a béarnaise deepened with meat glaze. The sauce brought the depth the mild meat lacked.",
+			"guest": "The past Chateaubriand served two: the thick centre of a Creekstone Farms tenderloin, roasted whole, with glazed summer squash and sauce Foyot, a béarnaise once made richer with a reduced meat glaze.",
 			"sections": [
 				{
 					"key": "what",
 					"paras": [
 						"A Chateaubriand is the thick centre of the beef tenderloin, the long, slender muscle under the spine that does almost no work. Because it barely moves, it is the tenderest meat on the animal and also the mildest, with little fat running through it. The centre is the even, round stretch between the tapering tail and the knobbly head, so it roasts evenly and carves into neat slices. Cooked whole, it feeds two: a celebration plate, roasted, rested and carved for the table.",
-						"Sauce Foyot (fwah-YO) does the other half of the work: béarnaise, the tarragon butter sauce, with glace de viande, meat glaze, whisked in. The glaze, brown stock reduced until thick and syrupy, turns a pale, sharp béarnaise tawny and savoury, which is exactly what the mildest cut lacks. Making the sauce, and the story of its name, belong to Choron and Foyot."
+						"Sauce Foyot (fwah-YO) did the other half of the work on the past plate: béarnaise, the tarragon butter sauce, with glace de viande, meat glaze, whisked in. The glaze, brown stock reduced until thick and syrupy, turned a pale, sharp béarnaise tawny and savoury, which is exactly what the mildest cut lacks. Making the sauce, and the story of its name, belong to Choron and Foyot."
 					]
 				},
 				{
@@ -2914,14 +2914,14 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"At Brennan's the Roasted Chateaubriand is on the dinner menu: Creekstone Farms beef tenderloin, roasted whole, with roasted and glazed summer squash and sauce Foyot, printed to serve two. Creekstone Farms is a Black Angus producer in Arkansas City, Kansas; never call this tenderloin Prime unless the kitchen confirms it.",
-						"The squash are young summer kinds, such as courgette, yellow squash and pattypan, roasted until their edges brown and glossed with a glaze, usually butter with a little stock or honey: a light, seasonal partner that changes with the market. Whether the roast is carved at the table or in the kitchen, and tonight's cooking time, are lineup questions."
+						"The Roasted Chateaubriand was on the dinner menu until the menu of 29 November 2026: Creekstone Farms beef tenderloin, roasted whole, with roasted and glazed summer squash and sauce Foyot, printed to serve two, at $120. Creekstone Farms is a Black Angus producer in Arkansas City, Kansas; the tenderloin was never called Prime unless the kitchen confirmed it. The plate today is a different one, with frascarelli and sauce Espagnole: see The Roasted Chateaubriand.",
+						"The squash were young summer kinds, such as courgette, yellow squash and pattypan, roasted until their edges browned and glossed with a glaze, usually butter with a little stock or honey: a light, seasonal partner that changed with the market. Whether the roast was carved at the table or in the kitchen, and that night's cooking time, were lineup questions."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"Offer it early, to a couple celebrating or two guests who both want beef, because a whole roast takes longer than a steak; confirm the timing with the kitchen and tell the table honestly. Say plainly that it serves two, ask the temperature once and write it on the ticket. Describe it simply: the centre of the tenderloin, very tender and mild, roasted whole, with béarnaise made richer with a reduced beef glaze. The house guide suggests a shared side, Maggie's Mushrooms or the Shells & Cheese; questions about the sauce go to the kitchen."
+						"While it was on, the server offered it early, to a couple celebrating or two guests who both wanted beef, because a whole roast takes longer than a steak; the timing was confirmed with the kitchen and told to the table honestly. The server said plainly that it served two, asked the temperature once and wrote it on the ticket. It was described simply: the centre of the tenderloin, very tender and mild, roasted whole, with béarnaise made richer with a reduced beef glaze. The house guide suggested a shared side, Maggie's Mushrooms or the Shells & Cheese; questions about the sauce went to the kitchen."
 					]
 				}
 			],
@@ -3011,7 +3011,7 @@
 						"Creekstone Farms beef",
 						"Roasted and glazed summer squash"
 					],
-					"how": "The Roasted Chateaubriand is Creekstone Farms tenderloin, the thick centre cut, roasted whole for two with roasted and glazed summer squash and sauce Foyot, béarnaise deepened with meat glaze to give the mild, lean cut its savour. Carving and timing are confirmed at lineup."
+					"how": "The past Roasted Chateaubriand was Creekstone Farms tenderloin, the thick centre cut, roasted whole for two with roasted and glazed summer squash and sauce Foyot, béarnaise deepened with meat glaze to give the mild, lean cut its savour. Carving and timing were confirmed at lineup."
 				}
 			],
 			"seeAlso": {
@@ -3019,7 +3019,8 @@
 					"choron-and-foyot",
 					"roast-and-baste",
 					"bearnaise",
-					"holding-warm-emulsions"
+					"holding-warm-emulsions",
+					"roasted-chateaubriand"
 				],
 				"techniques": [
 					"resting-meat-and-slicing-against-the-grain"
@@ -3074,12 +3075,12 @@
 				},
 				{
 					"stem": "why-foyot",
-					"front": "Why does a Chateaubriand want a rich sauce such as Foyot?",
-					"back": "Tenderloin is the tenderest cut but also the leanest and mildest, so a savoury, buttery sauce brings the depth the meat lacks."
+					"front": "Why did the past Chateaubriand want a rich sauce such as Foyot?",
+					"back": "Tenderloin is the tenderest cut but also the leanest and mildest, so a savoury, buttery sauce brought the depth the meat lacks."
 				},
 				{
 					"stem": "foyot",
-					"front": "What is sauce Foyot?",
+					"front": "What was sauce Foyot, on the past Chateaubriand?",
 					"back": "Béarnaise with glace de viande, a reduced meat glaze, whisked in: tawny, deeper and more savoury than plain béarnaise. Say fwah-YO."
 				},
 				{
@@ -3114,13 +3115,13 @@
 				},
 				{
 					"stem": "squash",
-					"front": "What is the side on the Roasted Chateaubriand?",
-					"back": "Roasted and glazed summer squash: young, tender squash browned in the oven and glossed, a light seasonal partner that changes with the market."
+					"front": "What was the side on the past Roasted Chateaubriand?",
+					"back": "Once, roasted and glazed summer squash: young, tender squash browned in the oven and glossed, a light seasonal partner that changed with the market."
 				},
 				{
 					"stem": "lineup",
-					"front": "What must a server confirm at lineup about the Chateaubriand?",
-					"back": "Whether it is carved at the table or in the kitchen, tonight's cooking time, and whether the tenderloin is Prime before ever saying so."
+					"front": "What did a server confirm at lineup about the past Chateaubriand?",
+					"back": "Whether it was carved at the table or in the kitchen, that night's cooking time, and whether the tenderloin was Prime before ever saying so."
 				}
 			],
 			"questions": [
@@ -3138,7 +3139,7 @@
 				},
 				{
 					"stem": "q-why-foyot",
-					"q": "Why does the Chateaubriand come with a rich, savoury sauce like Foyot?",
+					"q": "Why did the past Chateaubriand come with a rich, savoury sauce like Foyot?",
 					"answer": "Tenderloin is tender but lean and mild",
 					"distractors": [
 						"Tenderloin is tough and needs softening",
@@ -3210,15 +3211,213 @@
 				},
 				{
 					"stem": "q-lineup",
-					"q": "Which detail of the Chateaubriand is a lineup question rather than something to say from memory?",
+					"q": "Which detail of the past Chateaubriand was a lineup question rather than something to say from memory?",
 					"answer": "Whether it is carved at the table",
 					"distractors": [
 						"That it serves two",
 						"That the sauce is Foyot",
 						"That it comes with summer squash"
 					],
-					"why": "The menu prints the two guests, the Foyot and the squash; whether the roast is carved at the table or in the kitchen is confirmed at lineup.",
+					"why": "The menu printed the two guests, the Foyot and the squash; whether the roast was carved at the table or in the kitchen was confirmed at lineup.",
 					"teaches": "lineup"
+				}
+			]
+		},
+		{
+			"stem": "roasted-chateaubriand",
+			"slug": "roasted-chateaubriand",
+			"title": "The Roasted Chateaubriand",
+			"say": "shah-toh-bree-AHN ess-pan-YOL frah-skah-REL-lee",
+			"level": 2,
+			"kind": "dish",
+			"summary": "Creekstone Farms beef tenderloin, the thick centre cut, for two at $120 at dinner, with frascarelli, small rustic pasta finished in butter, under sauce Espagnole, the French brown mother sauce. Since November 2026 it has replaced the plate with Foyot.",
+			"guest": "Tender centre-cut Creekstone Farms beef tenderloin for two, under a deep, savoury classical brown sauce, with small rustic pasta pieces finished in butter beside the lean beef.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The Roasted Chateaubriand is printed as Creekstone Farms beef tenderloin, frascarelli, sauce Espagnole, serves two, at $120 on the dinner menu. Chateaubriand is the name butchers now use for the thick centre cut of the beef tenderloin, the muscle along the spine that does almost no work. That is why it is the most tender cut on the animal and also why it is comparatively lean: tenderness and heavy marbling are different qualities, and a tenderloin has the first without much of the second. Lean beef has a mild flavour, so it leans on its sauce for savour, which is exactly what the Espagnole is for.",
+						"Offer it to the guest who wants beef and a rich, savoury plate rather than a bare steak: a Chateaubriand for two under the classical brown mother sauce, with buttered frascarelli. It is the fall steak with a proper sauce. Until November 2026 the Roasted Chateaubriand was a different plate, with summer squash and sauce Foyot, told whole in Past plate: the Chateaubriand with Foyot."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"Sauce Espagnole, ess-pan-YOL, is the classical French brown sauce and one of the mother sauces every kitchen teaches: brown stock thickened with a brown roux, with tomato and aromatic vegetables, simmered for hours and skimmed until it is glossy and deep. Its job is savoury depth, not a fresh tomato character; the tomato is a small part, there for colour and a little acidity. Reduced by half with more stock it becomes demi-glace, and from it come the classical brown daughter sauces. The sheet names the sauce family only, not the stock, the fat in the roux, the vegetables or how it is finished, so a question about any of those goes to the kitchen.",
+						"Frascarelli, frah-skah-REL-lee, are small, rustic pasta pieces with roots in the Marche, the region in central Italy, where the traditional version is flour and water, wetted so the flour gathers into irregular little lumps that are boiled like pasta. The sheet describes the house's as flour and egg loosely combined into irregular pieces, boiled and finished in butter. The egg and the butter are this house's own treatment, not a rule of every Marche kitchen. To finish pasta in butter, the cook drains it a moment early and tosses it in a pan with butter and a splash of its starchy cooking water until starch and fat make a glossy coat on every piece; the Italian word is mantecare.",
+						"The menu prints no cooking method, no temperatures and no carving for the plate, so what the kitchen does is learned at lineup. In general a thick centre cut is cooked like a small roast rather than a thin steak: seared hard for a crust, finished gently to the guest's temperature, rested several minutes and carved across the grain. One roast comes to one temperature, so ask once for the table, and confirm the timing, because a roast takes longer than a steak."
+					]
+				},
+				{
+					"key": "history",
+					"paras": [
+						"The cut is said to be named for the writer and diplomat François-René, Vicomte de Chateaubriand, whose chef, Montmireil, is said to have created it in 1822; tell it as tradition rather than record. Espagnole means Spanish in French, and the name has puzzled cooks for generations, since the sauce is as French as any: the stories told to explain it are tales, none of them proven, so tell none as fact. What is documented is its place in the canon: Carême grouped the French sauces under four, espagnole among them, and Escoffier built Le Guide Culinaire of 1903 on four base sauces, espagnole among them. The name alone does not make this plate Spanish."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"Say it as shah-toh-bree-AHN, ess-pan-YOL and frah-skah-REL-lee. Describe it simply: the tender centre cut of the tenderloin for two, under a deep, savoury French brown sauce, with small rustic pasta pieces finished in butter. The fall training sheet called the plate the Chateau Espagnole and printed a 340 g (12 oz) cut; the menu prints no weight. The pairing is the Moulin d'Issan Bordeaux Supérieur 2021, polished and cedary, at $16 the glass; without alcohol, ask the bar. Questions about the stock, the roux, the egg in the pasta or anything else in the pan go to the kitchen."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-8onx3lq1",
+					"components": [
+						"Chateaubriand, the center cut",
+						"Sauce Espagnole",
+						"Frascarelli"
+					],
+					"how": "Creekstone Farms beef tenderloin, the thick centre cut, for two, under sauce Espagnole, the French brown mother sauce, with frascarelli finished in butter: the plate that replaced the Foyot Chateaubriand."
+				},
+				{
+					"dish": "d-8onx3lq1",
+					"components": [
+						"Espagnole, the Spanish name on a French sauce"
+					],
+					"how": "Espagnole means Spanish, but it is the French brown mother sauce, one of Carême's four and one of Escoffier's four base sauces of 1903, so the name alone does not make the plate Spanish."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"espagnole",
+					"chateaubriand-foyot",
+					"roast-and-baste",
+					"demi-glace"
+				],
+				"components": [
+					"Sauce Espagnole",
+					"Frascarelli",
+					"Finishing pasta in butter"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Dinner menu",
+					"url": "https://www.brennansneworleans.com/menus/dinner/",
+					"asOf": "2026-09-26"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-is",
+					"front": "What is the Roasted Chateaubriand at Brennan’s?",
+					"back": "Creekstone Farms beef tenderloin, the thick centre cut, with frascarelli and sauce Espagnole, for two at $120 at dinner."
+				},
+				{
+					"stem": "cut",
+					"front": "What cut is a Chateaubriand?",
+					"back": "The thick centre cut of the beef tenderloin: the most tender cut, lean and mild, so it leans on its sauce for savour."
+				},
+				{
+					"stem": "espagnole",
+					"front": "What is sauce Espagnole?",
+					"back": "The classical French brown mother sauce: brown stock thickened with brown roux, tomato and aromatic vegetables, simmered long and skimmed. Deep and savoury, not tomatoey; the formula is the kitchen’s."
+				},
+				{
+					"stem": "spanish",
+					"front": "Is sauce Espagnole Spanish?",
+					"back": "No: Espagnole means Spanish, but it is the French brown mother sauce, one of Carême’s four and one of Escoffier’s four base sauces of 1903."
+				},
+				{
+					"stem": "frascarelli",
+					"front": "What are frascarelli, the pasta pieces?",
+					"back": "Small, rustic pasta pieces with roots in the Marche in central Italy. The sheet says the house’s are flour and egg loosely combined into irregular pieces, boiled and finished in butter."
+				},
+				{
+					"stem": "butter",
+					"front": "What does finished in butter mean for the frascarelli?",
+					"back": "In general, the boiled pasta is tossed in a pan with butter and often a splash of cooking water until starch and fat make a glossy coat; anything else in the pan is the kitchen’s answer."
+				},
+				{
+					"stem": "method",
+					"front": "What does the menu print about how the Chateaubriand is cooked?",
+					"back": "No method, no temperatures and no carving. Learn the kitchen’s at lineup, ask one temperature for the table and confirm the timing."
+				},
+				{
+					"stem": "replaced",
+					"front": "What did the Roasted Chateaubriand look like until November 2026?",
+					"back": "It came with summer squash and sauce Foyot; that plate is told whole in the past plate entry. The served plate has frascarelli and Espagnole."
+				},
+				{
+					"stem": "pairing",
+					"front": "Which wine is the first pick with the Roasted Chateaubriand?",
+					"back": "Moulin d’Issan Bordeaux Supérieur 2021, $16 the glass: polished and cedary, a classic match for lean tenderloin and a brown sauce."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-cut",
+					"q": "Which part of the beef is a Chateaubriand?",
+					"answer": "The thick centre of the tenderloin",
+					"distractors": [
+						"The thin tail of the tenderloin",
+						"A boned rib from the forequarter",
+						"The flank, sliced thin"
+					],
+					"why": "It is the thick centre cut of the tenderloin, the muscle along the spine that does almost no work, so it is the most tender cut.",
+					"teaches": "cut"
+				},
+				{
+					"stem": "q-sauce",
+					"q": "Which sauce does the Roasted Chateaubriand carry today?",
+					"answer": "Sauce Espagnole",
+					"distractors": [
+						"Sauce Foyot",
+						"Béarnaise",
+						"Marchand de vin"
+					],
+					"why": "The menu prints sauce Espagnole, the brown mother sauce; the Foyot belonged to the plate until November 2026.",
+					"teaches": "espagnole"
+				},
+				{
+					"stem": "q-spanish",
+					"q": "A guest asks whether the Espagnole is a Spanish sauce. What is the answer?",
+					"answer": "No, it is the French brown mother sauce",
+					"distractors": [
+						"Yes, it came from Spain with Carême",
+						"Yes, it is made with Spanish sherry",
+						"No, it is a béarnaise with tomato"
+					],
+					"why": "Espagnole means Spanish, but it is one of the French mother sauces; the stories explaining the name are tales, so tell none as fact.",
+					"teaches": "spanish"
+				},
+				{
+					"stem": "q-frascarelli",
+					"q": "What are the frascarelli beside the beef?",
+					"answer": "Small pasta pieces in butter",
+					"distractors": [
+						"A potato gratin in cream",
+						"Buttered egg noodles",
+						"Fried polenta cakes"
+					],
+					"why": "Frascarelli are small, rustic pasta pieces from the Marche, boiled and finished in butter for soft comfort against the lean beef.",
+					"teaches": "frascarelli"
+				},
+				{
+					"stem": "q-method",
+					"q": "A guest asks how the Chateaubriand is cooked and at what temperature. What do you do?",
+					"answer": "Say the menu prints no method, and ask the kitchen",
+					"distractors": [
+						"Promise medium-rare from the sheet",
+						"Say it is always carved at the table",
+						"Quote the roasting time of a general recipe"
+					],
+					"why": "The menu prints no method, temperatures or carving; learn the kitchen’s at lineup and ask one temperature for the table.",
+					"teaches": "method"
+				},
+				{
+					"stem": "q-replaced",
+					"q": "What came with the Roasted Chateaubriand until November 2026?",
+					"answer": "Summer squash and sauce Foyot",
+					"distractors": [
+						"Frascarelli and sauce Espagnole",
+						"Maggie’s Mushrooms and béarnaise",
+						"Creamed spinach and Choron"
+					],
+					"why": "The plate was different then: summer squash and sauce Foyot, told whole in the past plate entry; today it has frascarelli and Espagnole.",
+					"teaches": "replaced"
 				}
 			]
 		},
@@ -4224,13 +4423,13 @@
 					"key": "how",
 					"paras": [
 						"The Traditional Breakfast at Brennan's walks a guest through the whole ritual, with tasting portions of each course and every listed drink in the one price. It opens with the eye opener, a Brandy Milk Punch of brandy, cream, vanilla and nutmeg. A baked apple with an oat and pecan crumble follows, then turtle soup or seafood gumbo with a Bloody Bull, a Bloody Mary made with beef bouillon.",
-						"Next come the Eggs Hussarde with 120 ml (4 oz) of Champagne, a petite filet mignon with 120 ml (4 oz) of Côtes du Rhône, and Bananas Foster flamed at the table with chicory coffee. That is roughly four drinks in a morning, so offer a spirit-free drink in place of any pour without being asked; the price does not change. Read the printed card on shift, since courses and pours can change."
+						"Next come the Eggs Hussarde with 120 ml (4 oz) of Champagne and Bananas Foster flamed at the table with chicory coffee; until November 2026 a petite filet mignon with 120 ml (4 oz) of Côtes du Rhône came between them. That was roughly four drinks in a morning, so offer a spirit-free drink in place of any pour without being asked; the price does not change. Read the printed card on shift, since courses and pours can change."
 					]
 				},
 				{
 					"key": "family",
 					"paras": [
-						"The other plates stand on classical foundations. The Framboise French Toast is pain perdu, lost bread: housemade citrus brioche soaked in custard and fried, classically in butter. The Crab & Corn Omelette starts from the omelette, eggs cooked fast in a buttered pan; whether it is rolled the French way or folded is a question for lineup, the short staff meeting before each service. The Duck Confit Waffle carries a Rohan duck leg cooked slowly in fat, which is confit, then crisped. The Café Brûlot Coffee Cake borrows the flavours of the flaming spiced coffee without the flame.",
+						"The other plates stand on classical foundations, and so did the past Framboise French Toast, which was pain perdu, lost bread: housemade citrus brioche soaked in custard and fried, classically in butter. The Crab & Corn Omelette starts from the omelette, eggs cooked fast in a buttered pan; whether it is rolled the French way or folded is a question for lineup, the short staff meeting before each service. The Duck Confit Waffle carries a Rohan duck leg cooked slowly in fat, which is confit, then crisped. The Café Brûlot Coffee Cake borrows the flavours of the flaming spiced coffee without the flame.",
 						"The sides round out an egg dish: Brabant potatoes (bra-BAHNT), cubes fried crisp and, in the old Creole way, tossed in butter, garlic and parsley, with the house finish confirmed at lineup; creamed spinach, squeezed dry and bound with cream; Cheddar Grits; and an Egg Any Style. Children ten and under have their own breakfast at one set price covering fruit, the plate, ice cream and a drink: eggs any style with toast and bacon, vanilla French toast with berries, popcorn shrimp or a grilled cheese, the last two with Brabant potatoes."
 					]
 				},
@@ -4271,7 +4470,7 @@
 						"French toast, pain perdu",
 						"Breakfast at Brennan’s"
 					],
-					"how": "The Framboise French Toast is pain perdu made with housemade citrus brioche, mascarpone mousse, raspberry coulis and local raspberries; it sits among the starters, so offer it for the table to share before the egg dishes."
+					"how": "The past Framboise French Toast was pain perdu made with housemade citrus brioche, mascarpone mousse, raspberry coulis and local raspberries; it sat among the starters, so it was offered for the table to share before the egg dishes, until the Fig & Prosciutto French Toast replaced it."
 				},
 				{
 					"dish": "d-k84u864v",
@@ -4429,7 +4628,7 @@
 				{
 					"stem": "the-shape",
 					"front": "What are the four parts of the Brennan's breakfast?",
-					"back": "An eye opener, a soup, an egg dish and a flamed dessert; the Traditional Breakfast keeps that order, with a baked apple before the soup and a petite filet after the eggs."
+					"back": "An eye opener, a soup, an egg dish and a flamed dessert; the Traditional Breakfast keeps that order, with a baked apple before the soup and, until November 2026, a petite filet after the eggs."
 				},
 				{
 					"stem": "eye-opener",
@@ -4439,11 +4638,11 @@
 				{
 					"stem": "the-tasting",
 					"front": "What does the Traditional Breakfast include?",
-					"back": "Tasting portions and every listed drink: milk punch, baked apple, soup with a Bloody Bull, Eggs Hussarde with Champagne, petite filet with red, Foster with chicory coffee."
+					"back": "Tasting portions and every listed drink: milk punch, baked apple, soup with a Bloody Bull, Eggs Hussarde with Champagne, Foster with chicory coffee, and, until November 2026, petite filet with red."
 				},
 				{
 					"stem": "pain-perdu",
-					"front": "What foundation stands under the Framboise French Toast?",
+					"front": "What foundation stood under the past Framboise French Toast?",
 					"back": "Pain perdu, lost bread: stale bread soaked in egg and milk and fried in butter, here made with housemade citrus brioche."
 				},
 				{
@@ -4528,7 +4727,7 @@
 				},
 				{
 					"stem": "q-pain-perdu",
-					"q": "Which classical foundation stands under the Framboise French Toast?",
+					"q": "Which classical foundation stood under the past Framboise French Toast?",
 					"answer": "Pain perdu",
 					"distractors": [
 						"Crème brûlée",
@@ -4945,7 +5144,7 @@
 						"Fat, fast and slow. The Poussin à la Moutarde is a Cornish hen soaked in a sweet tea brine of strong black tea, sugar and salt, coated and fried until the skin is crisp and the thickest part of the thigh reads 74°C (165°F), then sauced with a Burgundian mustard cream, the mustard stirred in off the heat so it keeps its bite; how long it brines and how it is fried are chef questions. The Rohan (ROH-han) duck leg is confit, cooked slowly under fat and crisped for the Duck Confit Waffle: describe the method, and promise no house times.",
 						"The roasting pan and the spice shelf. The Rohan breast is scored and started skin down in a cold or moderate pan so its fat renders slowly and the skin crisps, then finished in the oven, rested and sliced pink, with cane syrup-glazed peaches. The Creole Hanger Steak carries the housemade Creole spice, a pepita persillade of parsley, garlic and toasted pumpkin seeds, and Madeira-glazed broccolini. South Louisiana Rice Dressing folds rice into seasoned minced meat browned with the trinity, often bound with a little roux or gravy, cousin to dirty rice.",
 						"The pastry kitchen. The New Orleans Bread Pudding is bread baked in custard, under a whiskey caramel. The Snickers is a milk chocolate Bavarian cream, crème anglaise usually set with gelatine and lightened with whipped cream, with a caramel custard; for a guest who avoids gelatine, the kitchen confirms. The Lemon Tart wears a cooked meringue, Italian or Swiss, toasted with a torch. The Pineapple Tarte Tatin is the upside-down tart: classically the fruit is caramelised in butter and sugar in the pan, covered with puff pastry, baked and turned out so the pastry sits beneath. The puff pastry is laminated, raised by steam from its butter; the sweetened condensed anglaise is a pouring custard, never boiled.",
-						"Smaller touches carry methods too: steak tartare, seasoned raw beef, in the fried potato cannoli; brown butter in the financiers of the Blackberry Trifle; the raw Creole tomatoes of the tostada, where the method is restraint; and the children's Gulf fish, simply sautéed and turned once."
+						"Smaller touches carry methods too: the children's Gulf fish, simply sautéed and turned once. The past tartare cannoli, Blackberry Trifle and Creole Tomato Tostada are told whole in their own entries."
 					]
 				},
 				{
@@ -5134,14 +5333,14 @@
 					"components": [
 						"Financiers"
 					],
-					"how": "The blackberry financier biscuits in the trifle are made with brown butter, which gives them their nutty, buttery taste; financiers are traditionally made with almond flour, so confirm with the kitchen."
+					"how": "The blackberry financier biscuits in the past Blackberry Trifle were made with brown butter, which gave them their nutty, buttery taste; financiers are traditionally made with almond flour, so the kitchen was asked."
 				},
 				{
 					"dish": "d-1gj8ji36",
 					"components": [
 						"Creole tomatoes"
 					],
-					"how": "Louisiana heirloom and Creole tomatoes are served raw with burrata, an okra tostada and smoked tomato water; the dish follows the season, so expect it to change when the tomatoes finish."
+					"how": "The past Creole Tomato Tostada served Louisiana heirloom and Creole tomatoes raw with burrata, an okra tostada and smoked tomato water; the dish followed the season, so it changed when the tomatoes finished."
 				},
 				{
 					"dish": "d-zzpgkxbr",
@@ -5289,7 +5488,7 @@
 				{
 					"stem": "small-touches",
 					"front": "Name the smaller touches on the menu read by method.",
-					"back": "Raw steak tartare in the fried potato cannoli, brown butter financiers in the Blackberry Trifle, raw Creole tomatoes on the tostada and the children's sautéed Gulf fish."
+					"back": "Past plates: raw steak tartare in the fried potato cannoli, brown butter financiers in the Blackberry Trifle, and raw Creole tomatoes on the tostada. Still served: the children's sautéed Gulf fish."
 				},
 				{
 					"stem": "the-ticket",
@@ -5486,14 +5685,9 @@
 					"pecan-gulf-fish"
 				],
 				[
-					"Redfish Véronique",
-					"Hibiscus-pickled grapes, braised leeks and fingerling potatoes",
-					"redfish-veronique"
-				],
-				[
 					"Roasted Chateaubriand",
-					"Roasted and glazed summer squash, served for two",
-					"chateaubriand-foyot"
+					"Frascarelli and sauce Espagnole, served for two",
+					"roasted-chateaubriand"
 				]
 			]
 		},
@@ -5528,16 +5722,6 @@
 					"Roasted Rohan Duck Breast",
 					"Started skin down so the fat renders, finished in the oven, served pink",
 					"roast-and-baste"
-				],
-				[
-					"Eggs Owen",
-					"Short rib braised slowly in red wine, then pulled",
-					"braise-and-daube"
-				],
-				[
-					"Steak Tartare Cannoli",
-					"No heat at all: seasoned raw, piped into a fried potato shell",
-					"brennans-menu-by-method"
 				],
 				[
 					"New Orleans Bread Pudding",

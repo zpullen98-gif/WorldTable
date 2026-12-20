@@ -124,6 +124,21 @@ export const WORDS = {
 	prompt: [3, 30]
 };
 
+/**
+ * A PAST PLATE: an entry titled "Past plate: <name>" keeps, whole and told in the past tense, everything the
+ * chapters once taught about a plate the house no longer serves. A move, never a cut. Because some plates were
+ * only ever a line in a larger lesson, such an entry may be shorter than a served one: the body, the cards and the
+ * questions have lower floors, and every other rule holds.
+ */
+export const PAST_PLATE_PREFIX = 'Past plate: ';
+export const PAST_PLATE_LIMITS = { body: [60, 900], cards: [3, 12], questions: [3, 10] };
+/** The pack's past dishes the chapters taught before the November 2026 recut, each owed a past plate entry. */
+export const PAST_PLATES_OWED = [
+	'Eggs Owen', 'Roasted Chateaubriand', 'Redfish Véronique', 'Crawfish Meat Pies', 'Louisiana BBQ Lobster', 'Blackberry Trifle',
+	'Framboise French Toast', 'Creole Tomato Tostada', 'Grande Isle Jewel Oysters', 'Steak Tartare Cannoli', 'Petite Filet Mignon'
+];
+const isPastPlateTitle = (/** @type {unknown} */ t) => typeof t === 'string' && t.startsWith(PAST_PLATE_PREFIX);
+
 /** Counts, [min, max] or a single figure. */
 export const LIMITS = {
 	sections: [3, SECTION_KEYS.length],
@@ -670,7 +685,8 @@ export function checkEntry(e, at, chapter, ctx) {
 				if (n > WORDS.paragraph[1]) ctx.push(`${sat}.paras[${j}]`, `a paragraph of ${n} words; none runs past ${WORDS.paragraph[1]}`);
 			});
 		});
-		if (!within(body, WORDS.body)) ctx.push(`${at}.sections`, `the body is ${body} words; the limits are ${WORDS.body[0]} to ${WORDS.body[1]}`);
+		const bodyLimit = isPastPlateTitle(e.title) ? PAST_PLATE_LIMITS.body : WORDS.body;
+		if (!within(body, bodyLimit)) ctx.push(`${at}.sections`, `the body is ${body} words; the limits are ${bodyLimit[0]} to ${bodyLimit[1]}`);
 	}
 
 	// ratios, temperatures, faults
@@ -819,7 +835,8 @@ export function checkEntry(e, at, chapter, ctx) {
 	// cards
 	/** @type {Set<string>} */
 	const cardStems = new Set();
-	if (!Array.isArray(e.cards) || !within(e.cards.length, LIMITS.cards)) ctx.push(`${at}.cards`, `${LIMITS.cards[0]} to ${LIMITS.cards[1]} cards`);
+	const cardLimit = isPastPlateTitle(e.title) ? PAST_PLATE_LIMITS.cards : LIMITS.cards;
+	if (!Array.isArray(e.cards) || !within(e.cards.length, cardLimit)) ctx.push(`${at}.cards`, `${cardLimit[0]} to ${cardLimit[1]} cards`);
 	for (const [c, cat] of list('cards', CARD_KEYS)) {
 		if (typeof c.stem !== 'string' || !SLUG_RE.test(c.stem)) ctx.push(cat, `stem ${JSON.stringify(c.stem)} is a slug`);
 		else if (cardStems.has(c.stem)) ctx.push(cat, `the card stem "${c.stem}" is used twice in this entry`);
@@ -831,7 +848,8 @@ export function checkEntry(e, at, chapter, ctx) {
 	// questions
 	/** @type {Set<string>} */
 	const qStems = new Set();
-	if (!Array.isArray(e.questions) || !within(e.questions.length, LIMITS.questions)) ctx.push(`${at}.questions`, `${LIMITS.questions[0]} to ${LIMITS.questions[1]} questions`);
+	const questionLimit = isPastPlateTitle(e.title) ? PAST_PLATE_LIMITS.questions : LIMITS.questions;
+	if (!Array.isArray(e.questions) || !within(e.questions.length, questionLimit)) ctx.push(`${at}.questions`, `${questionLimit[0]} to ${questionLimit[1]} questions`);
 	for (const [q, qat] of list('questions', QUESTION_KEYS)) {
 		if (typeof q.stem !== 'string' || !SLUG_RE.test(q.stem)) ctx.push(qat, `stem ${JSON.stringify(q.stem)} is a slug`);
 		else if (qStems.has(q.stem)) ctx.push(qat, `the question stem "${q.stem}" is used twice in this entry`);
@@ -1461,6 +1479,8 @@ export function checkSet(set, refs, options = {}) {
 
 	// a past plate told as served
 	for (const p of pastToldProblems(set, refs)) problems.push(p);
+	// a past plate cannot vanish: each one the chapters taught keeps its own entry
+	for (const p of pastPlateEntryProblems(set, refs)) problems.push(p);
 
 	// the tree and the ladder
 	if (set.tree !== null) checkTree(set.tree, ctx);
@@ -1481,6 +1501,30 @@ export function checkSet(set, refs, options = {}) {
 		}
 	}
 	return { problems, generated };
+}
+
+/**
+ * A PAST PLATE CANNOT VANISH. For each plate in PAST_PLATES_OWED that the pack carries as past, the brennans chapter
+ * holds an entry titled "Past plate: ..." that links that past record. Moving a plate out of the served chapters is
+ * a move into this entry, never a cut.
+ *
+ * @param {CuisineSet} set
+ * @param {Refs} refs
+ * @returns {Problem[]}
+ */
+export function pastPlateEntryProblems(set, refs) {
+	/** @type {Problem[]} */
+	const out = [];
+	const pastRows = (refs.house?.dishes ?? []).filter(isPastRecord);
+	const entries = allEntries(set).filter(({ chapter, e }) => chapter === 'brennans' && isPastPlateTitle(e.title));
+	for (const name of PAST_PLATES_OWED) {
+		const rows = pastRows.filter((/** @type {Loose} */ r) => r.name === name);
+		if (!rows.length) continue;
+		const ids = new Set(rows.map((/** @type {Loose} */ r) => String(r.id)));
+		const held = entries.some(({ e }) => (Array.isArray(e.brennans) ? e.brennans : []).some((/** @type {Loose} */ b) => isObj(b) && ids.has(b.dish)));
+		if (!held) out.push({ path: `brennans/past-plate:${name}`, message: `past-plate: no entry titled "${PAST_PLATE_PREFIX}..." links the past plate ${name}; a plate told in the past keeps its own entry, whole` });
+	}
+	return out;
 }
 
 /**
