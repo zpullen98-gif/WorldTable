@@ -1565,6 +1565,53 @@ export function componentPastProblems(house, isPast) {
 	}
 	return out;
 }
+/* THE PAST NAME LINT (nov-past, December 2026). A dish that left the menus in November, or earlier, and that
+   no served dish shares a name with, is a past dish; a served record that speaks of it as if it were served
+   tells a guest a plate the house no longer cooks. The targets are derived from the pack, never listed: every
+   dish whose section starts "Past " and whose folded name no served dish's name contains (so the Agnolotti del
+   Plin, the Lamb Shank en Croute, Cherries Jubilee and The Snickers, which the house serves, are never
+   targets, and the Christmas Eve dishes are filed served until their day is over). Every served record of
+   every kind (components, wines, dishes, cocktails, scenarios, mixUps, mustKnows, askAtLineup, lexicon) is
+   read string by string; a record in a past section, the
+   disputes, the tombstones, the sources and every id or item-id field are history and are not read. A
+   sentence passes when it says the plate is past or says what changed (PAST_NAME_MARK), or when it speaks of
+   a course and a served tasting's own printed lines carry that dish as one of its courses. Each as
+   "<kind> <name>: past-name: <field> names <dish> as served" so spokenLineCounts counts it. A report, held at 0
+   once the writers of nov-past are done. */
+export const PAST_NAME_KINDS = ['components', 'wines', 'dishes', 'cocktails', 'scenarios', 'mixUps', 'mustKnows', 'askAtLineup', 'lexicon'];
+export const PAST_NAME_MARK = /\b(?:past|earlier|no longer|gone|filed|replac\w+|formerly|used to|retired|off the menu|left the menu|has left|have left|came off|taken off|took off|was on|were on|was served|were served|was cut|were cut)\b/i;
+export function pastNameProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
+	const targets = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	const printedByTasting = (house.tastings || []).map((t) => fold((t.courses || []).map((c) => (c.printed || []).join(' ')).join(' ')));
+	const tasted = (t) => printedByTasting.some((p) => p.includes(t.key));
+	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes', 'disputes', 'removed', 'history']);
+	const sentences = (text) => String(text).split(/(?<=[.!?])\s+|\n+/);
+	const walk = (kind, rec, label, path, v) => {
+		if (typeof v === 'string') {
+			for (const sentence of sentences(v)) {
+				if (!sentence.trim() || PAST_NAME_MARK.test(sentence)) continue;
+				const f = fold(sentence);
+				for (const t of targets) {
+					if (!f.includes(t.key)) continue;
+					if (/\b(?:course|tasting)\b/i.test(sentence) && tasted(t)) continue;
+					out.push(`${kind} ${label}: past-name: ${path} names ${t.name} as served`);
+				}
+			}
+		} else if (Array.isArray(v)) v.forEach((x, i) => walk(kind, rec, label, `${path}.${i}`, x));
+		else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (!SKIP.has(k) && !/Ids?$/.test(k)) walk(kind, rec, label, path ? `${path}.${k}` : k, x);
+	};
+	for (const kind of PAST_NAME_KINDS) {
+		for (const r of house[kind] || []) {
+			if (past(r)) continue;
+			walk(kind, r, String(r.name || r.term || r.id || r.question || '').slice(0, 80), '', r);
+		}
+	}
+	return out;
+}
 /* THE GLASS DRIFT LINT (the recheck of 19 December 2026, after the owner's ruling "Follow the drinks page").
    A wine poured by the glass has one vintage and one glass price, the record's own; a served sentence
    anywhere in the pack (a dish's pairing or kept answer, a cocktail, a component, an ask, a scenario,

@@ -12,7 +12,7 @@
    Runs from any directory. */
 
 import fs from 'node:fs';
-import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems, firstPickProblems, componentPastProblems, glassDriftProblems, FIRST_PICK_CODES, KEPT_CODES } from './engine.mjs';
+import { HOUSE_JSON, REL, checkArgs, thinLines, noteCounts, loadEngine, spokenLineProblems, spokenLineCounts, dishLineProblems, guestLineProblems, keptProblems, firstPickProblems, componentPastProblems, pastNameProblems, glassDriftProblems, FIRST_PICK_CODES, KEPT_CODES } from './engine.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
@@ -62,6 +62,11 @@ if (args.includes('--spoken')) for (const l of firstSide) console.log('    ' + l
 const compSide = componentPastProblems(house, loadEngine(fail).isPast);
 console.log(`component past lint (a report): past-dish ${compSide.length}; ${new Set(compSide.map((l) => l.split(': ')[0])).size} component(s) with one`);
 if (args.includes('--spoken')) for (const l of compSide) console.log('    ' + l);
+const pastNameSide = pastNameProblems(house, loadEngine(fail).isPast);
+const pnKinds = {};
+for (const l of pastNameSide) { const k = l.split(' ')[0]; pnKinds[k] = (pnKinds[k] || 0) + 1; }
+console.log(`past name lint (a report): past-name ${pastNameSide.length} (${Object.entries(pnKinds).map(([k, n]) => `${k} ${n}`).join(', ') || 'none'}); ${new Set(pastNameSide.map((l) => l.split(': ')[0])).size} record(s) with one`);
+if (args.includes('--spoken')) for (const l of pastNameSide) console.log('    ' + l);
 const glassSide = glassDriftProblems(house, loadEngine(fail).isPast);
 console.log(`glass drift lint (a report): glass-drift ${glassSide.length}; ${new Set(glassSide.map((l) => l.split(': ')[0])).size} record(s) with one`);
 if (args.includes('--spoken')) for (const l of glassSide) console.log('    ' + l);
