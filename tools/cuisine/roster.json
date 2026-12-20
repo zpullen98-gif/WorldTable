@@ -6340,7 +6340,7 @@
 				{
 					"stem": "eggs-owen",
 					"slug": "eggs-owen",
-					"title": "Eggs Owen",
+					"title": "Past plate: Eggs Owen",
 					"kind": "dish",
 					"level": 2,
 					"covers": [
@@ -6349,7 +6349,8 @@
 						"Débris: the New Orleans word for the shreds of a slow braise in its own gravy, best known on the roast beef po-boy",
 						"Foundations: the red wine braise, hollandaise, marchand de vin",
 						"How it differs from the Hussarde: braised beef for bacon, a potato for the muffin, a soft-boiled egg for a poached one",
-						"Say débris as DAY-bree"
+						"Say débris as DAY-bree",
+						"A past plate: the full old telling, in the past tense, with the dates it was served"
 					],
 					"leaves": [
 						"braising belongs to braise-and-daube",
@@ -6489,7 +6490,7 @@
 				{
 					"stem": "redfish-veronique",
 					"slug": "redfish-veronique",
-					"title": "Redfish Véronique",
+					"title": "Past plate: Redfish Véronique",
 					"kind": "dish",
 					"level": 1,
 					"covers": [
@@ -6498,7 +6499,8 @@
 						"The sides: braised leeks and fingerling potatoes",
 						"Foundations: cooking the fish, mounting the beurre blanc, balancing the acid of pickled grape and preserved lemon",
 						"The third course of the dinner tasting",
-						"Say vay-ro-NEEK"
+						"Say vay-ro-NEEK",
+						"A past plate: the full old telling, in the past tense, with the dates it was served"
 					],
 					"leaves": [
 						"beurre blanc belongs to beurre-blanc",
@@ -6587,7 +6589,7 @@
 				{
 					"stem": "chateaubriand-foyot",
 					"slug": "chateaubriand-foyot",
-					"title": "The Chateaubriand with Foyot",
+					"title": "Past plate: the Chateaubriand with Foyot",
 					"kind": "dish",
 					"level": 2,
 					"covers": [
@@ -6595,7 +6597,8 @@
 						"Sauce Foyot: béarnaise with meat glaze, rich and savoury, bringing depth to the leanest, mildest cut",
 						"The name honours François-René de Chateaubriand, writer and diplomat; butchers define the cut in different ways",
 						"Roasting, resting and carving across the grain; doneness agreed with both guests",
-						"The side: roasted and glazed summer squash"
+						"The side: roasted and glazed summer squash",
+						"A past plate: the full old telling, in the past tense, with the dates it was served"
 					],
 					"leaves": [
 						"Foyot belongs to choron-and-foyot",
@@ -6632,6 +6635,49 @@
 							"fd_0315",
 							"fd_0093"
 						]
+					}
+				},
+				{
+					"stem": "roasted-chateaubriand",
+					"slug": "roasted-chateaubriand",
+					"title": "The Roasted Chateaubriand",
+					"kind": "dish",
+					"level": 2,
+					"covers": [
+						"The served Roasted Chateaubriand: Creekstone Farms beef tenderloin, frascarelli and sauce Espagnole, for two at $120",
+						"Espagnole as the French brown mother sauce, and why the name is not Spanish",
+						"The frascarelli of the Marche, finished in butter",
+						"No printed method: learn the kitchen's at lineup",
+						"A pointer to the past Chateaubriand with Foyot"
+					],
+					"leaves": [
+						"Espagnole belongs to espagnole",
+						"the past plate belongs to chateaubriand-foyot"
+					],
+					"brennans": [
+						{
+							"dish": "d-8onx3lq1",
+							"components": [
+								"Chateaubriand, the center cut",
+								"Sauce Espagnole",
+								"Frascarelli"
+							]
+						},
+						{
+							"dish": "d-8onx3lq1",
+							"components": [
+								"Espagnole, the Spanish name on a French sauce"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
 					}
 				},
 				{
@@ -7095,6 +7141,278 @@
 							"fd_0048",
 							"fd_0407"
 						]
+					}
+				},
+				{
+					"stem": "past-crawfish-meat-pies",
+					"slug": "past-crawfish-meat-pies",
+					"title": "Past plate: Crawfish Meat Pies",
+					"kind": "dish",
+					"level": 1,
+					"covers": [
+						"The past Crawfish Meat Pies and their chive rémoulade",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-vovhoagi",
+							"components": [
+								"Louisiana meat pies",
+								"Chive rémoulade",
+								"Crawfish"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-louisiana-bbq-lobster",
+					"slug": "past-louisiana-bbq-lobster",
+					"title": "Past plate: Louisiana BBQ Lobster",
+					"kind": "dish",
+					"level": 2,
+					"covers": [
+						"The past Louisiana BBQ Lobster on the dinner tasting",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-5e4ptrq8",
+							"components": [
+								"Lobster",
+								"’Nduja",
+								"White bean stew"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-blackberry-trifle",
+					"slug": "past-blackberry-trifle",
+					"title": "Past plate: Blackberry Trifle",
+					"kind": "dish",
+					"level": 1,
+					"covers": [
+						"The past Blackberry Trifle and its brown butter financiers",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-rb7t1xzq",
+							"components": [
+								"The English trifle",
+								"Blackberry and lemon curds",
+								"Coconut chia pudding",
+								"Financiers"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-framboise-french-toast",
+					"slug": "past-framboise-french-toast",
+					"title": "Past plate: Framboise French Toast",
+					"kind": "dish",
+					"level": 1,
+					"covers": [
+						"The past Framboise French Toast",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-1qto9uk9",
+							"components": [
+								"French toast, pain perdu",
+								"Housemade citrus brioche",
+								"Mascarpone mousse",
+								"Raspberry coulis and framboise",
+								"Local raspberries"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-creole-tomato-tostada",
+					"slug": "past-creole-tomato-tostada",
+					"title": "Past plate: Creole Tomato Tostada",
+					"kind": "dish",
+					"level": 1,
+					"covers": [
+						"The past Creole Tomato Tostada",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-1gj8ji36",
+							"components": [
+								"Creole tomatoes",
+								"Okra",
+								"Burrata",
+								"Okra tostada and smoked tomato water",
+								"Smoking"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-grand-isle-jewel-oysters",
+					"slug": "past-grand-isle-jewel-oysters",
+					"title": "Past plate: Grand Isle Jewel Oysters",
+					"kind": "dish",
+					"level": 1,
+					"covers": [
+						"The past Grand Isle Jewel Oysters",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-nd0d2czb",
+							"components": [
+								"Mignonette",
+								"Grand Isle Jewel oysters",
+								"Raw on the half shell",
+								"Fresno chilli",
+								"Vinegar"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-steak-tartare-cannoli",
+					"slug": "past-steak-tartare-cannoli",
+					"title": "Past plate: Steak Tartare Cannoli",
+					"kind": "dish",
+					"level": 2,
+					"covers": [
+						"The past Steak Tartare Cannoli",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-0w2k5cdm",
+							"components": [
+								"The potato cannoli shell",
+								"Egg yolk bottarga",
+								"Frying, golden and crisp"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-petite-filet-mignon",
+					"slug": "past-petite-filet-mignon",
+					"title": "Past plate: Petite Filet Mignon",
+					"kind": "dish",
+					"level": 1,
+					"covers": [
+						"The past Petite Filet Mignon",
+						"Every fact, step and note the chapters once taught about it, told in the past tense"
+					],
+					"leaves": [
+						"classical technique belongs to its own chapter"
+					],
+					"brennans": [
+						{
+							"dish": "d-w718yap8",
+							"components": [
+								"Filet mignon",
+								"Potato rösti",
+								"Garlic spinach",
+								"Steak temperatures, rare to well done"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
+						"deck": []
 					}
 				}
 			],

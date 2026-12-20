@@ -1582,7 +1582,9 @@ export function pastToldProblems(set, refs) {
 	const gather = (chapter, at, v) => {
 		if (typeof v === 'string') {
 			const text = chapter === 'brennans' ? v : sentencesOf(v).filter((s) => OURS.test(s)).join(' ');
-			records.push({ id: at, text, open: v });
+			/* The pack spells the past dish Grande Isle; the chapters and the menus spell the island Grand Isle. */
+			const spelt = (/** @type {string} */ x) => x.replace(/\bGrand Isle Jewel/gi, 'Grande Isle Jewel');
+			records.push({ id: at, text: spelt(text), open: spelt(v) });
 		} else if (Array.isArray(v)) v.forEach((x, i) => gather(chapter, `${at}[${i}]`, x));
 		else if (isObj(v)) for (const [k, x] of Object.entries(v)) if (k !== 'stem' && k !== 'teaches') gather(chapter, `${at}.${k}`, x);
 	};

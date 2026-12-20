@@ -26,7 +26,7 @@
 						"Kitchens teach five mother sauces: espagnole, velouté, béchamel, tomate and hollandaise. Escoffier's Le Guide Culinaire (1903) named four grandes sauces de base, the first four, and set hollandaise among the warm emulsified sauces, fat and liquid held as one smooth sauce. Carême, earlier, counted espagnole, velouté, allemande and béchamel.",
 						"The French classics. Hollandaise is egg yolk and butter, sharpened with lemon or a vinegar reduction. Built on a vinegar, shallot and tarragon reduction it becomes béarnaise; with tomato paste folded in, béarnaise becomes Choron; with glace de viande, a syrupy meat glaze, it becomes Foyot. The brown family gives marchand de vin, the wine merchant's sauce: red wine and brown stock, in New Orleans often bound with a roux, flour cooked in fat. The butter sauces give beurre blanc, cold butter whisked into a sharp wine and shallot reduction, with no yolk.",
 						"The Creole side. Creole sauce is the city's tomato sauce on the holy trinity of onion, celery and green pepper, carrying tasso on the shrimp and grits. New Orleans barbecue sauce is a buttery, peppery pan sauce in the barbecue shrimp style, not smoky and not tomato, on the Louisiana Oysters. The past BBQ Lobster carried one in the same style, and a chive rémoulade, a cold spiced sauce, came with the past Crawfish Meat Pies; see their past plates.",
-						"The bistro and the bar. A mustard cream sauce, shallot, wine and cream with mustard stirred in off the heat, on the Poussin; mignonette, shallot in vinegar with cracked pepper, on the Grand Isle Jewel Oysters; brown butter, cooked until its milk solids toast nutty, as a warm vinaigrette on the Crab Claws; a gastrique, caramel loosened with vinegar, made with Crystal hot sauce for the Popcorn Shrimp; and the Creole Caesar's dressing, an emulsion in the Caesar way with smoked oysters taking anchovy's usual briny role.",
+						"The bistro and the bar. A mustard cream sauce, shallot, wine and cream with mustard stirred in off the heat, on the Poussin; brown butter, cooked until its milk solids toast nutty, as a warm vinaigrette on the Crab Claws; a gastrique, caramel loosened with vinegar, made with Crystal hot sauce for the Popcorn Shrimp; and the Creole Caesar's dressing, an emulsion in the Caesar way with smoked oysters taking anchovy's usual briny role. Mignonette, shallot in vinegar with cracked pepper, was once on the past Grand Isle Jewel Oysters.",
 						"The sweet sauces. A crème anglaise, the stirred pouring custard, made with sweetened condensed milk for the Pineapple Tarte Tatin; a whiskey caramel on the bread pudding; and the Foster's blond caramel of butter and brown sugar, lit with rum at the table."
 					]
 				},
@@ -344,7 +344,7 @@
 				{
 					"stem": "raw-bar",
 					"front": "What is a mignonette, and which oysters carry ours?",
-					"back": "Shallot in vinegar with cracked pepper, spooned on raw oysters. Ours adds preserved Fresno chilli and parsley, on the Grand Isle Jewel Oysters, which are served raw: give the consumer advisory the service note carries."
+					"back": "Shallot in vinegar with cracked pepper, spooned on raw oysters. The house's added preserved Fresno chilli and parsley, on the past Grand Isle Jewel Oysters, which were served raw: the service note carried the consumer advisory."
 				},
 				{
 					"stem": "sweet",
@@ -5604,6 +5604,981 @@
 					],
 					"why": "Puff pastry is laminated: the water in its butter turns to steam in the oven and pushes the layers apart, with no yeast at all.",
 					"teaches": "tatin"
+				}
+			]
+		},
+		{
+			"stem": "past-crawfish-meat-pies",
+			"slug": "past-crawfish-meat-pies",
+			"title": "Past plate: Crawfish Meat Pies",
+			"say": "As it reads: Crawfish Meat Pies.",
+			"level": 1,
+			"kind": "dish",
+			"summary": "A past snack, off the Bubbles at Brennan's list since the menu of 29 November 2026: savoury meat pies filled with crawfish, served in the Roost Bar with a chive rémoulade for dipping, at $16, a Louisiana bar snack made for bubbles.",
+			"guest": "The Crawfish Meat Pies, now past, were savoury crawfish in pastry with a cool, tangy chive rémoulade for dipping, a Louisiana snack made for bubbles.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The past Crawfish Meat Pies were the most Louisiana snack on the Bubbles at Brennan's list: savoury meat pies filled with crawfish, served with a chive rémoulade for dipping, in the Roost Bar and the courtyard, at $16. They were off the menu from 29 November 2026. They were the house's crawfish dish, since the menu carried no étouffée, and no crawfish plate is on the menu now.",
+						"They followed Louisiana's meat pie tradition, best known from Natchitoches, said NAK-uh-tish, where a fried half-moon of pastry holds seasoned meat, and crawfish pie is the one Hank Williams sang about in Jambalaya in 1952. The menu never printed Louisiana for the crawfish, nor the pastry, the filling or the number in an order, so each was a question for the kitchen; whether they were fried or baked was a lineup question."
+					]
+				},
+				{
+					"key": "family",
+					"paras": [
+						"The past dip was a chive rémoulade, cool, tangy and herby against the hot pastry. The menu never printed the recipe, so whether it leaned French, white and herby, or New Orleans, pink with paprika and hot, was the kitchen's to say, as was anything about egg, mustard, shellfish or heat in it. Rémoulade is also one of the five New Orleans sauces the courtyard turtles are named for, beside Ravigote, Bordelaise, Mignonette and Cocktail."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"While they were on, the server said cool, tangy and herby for the dip, and sent every question about the filling, the crawfish or the sauce to the kitchen, because how the filling was made was never printed and the menu did not say Louisiana. The pairing was the Pierre Sparr rosé or the house Champagne, bubbles and acid for pastry and rémoulade. If a guest asks for the pies now, say they have left the menu, and ask the kitchen before describing any crawfish dish."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-vovhoagi",
+					"components": [
+						"Louisiana meat pies",
+						"Chive rémoulade",
+						"Crawfish"
+					],
+					"how": "Crawfish filled the Roost's Crawfish Meat Pies, savoury pies in Louisiana's meat pie tradition, served with a chive rémoulade until the snack left the menu in November 2026; whether the tail meat was Louisiana crawfish was a question for the kitchen."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"creole-remoulade",
+					"aioli-and-french-remoulade",
+					"crawfish",
+					"brennans-sauce-family"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Bubbles at Brennan's menu",
+					"url": "https://www.brennansneworleans.com/menus/bubbles-at-brennans/",
+					"asOf": "2026-10-23"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What were the past Crawfish Meat Pies at Brennan's?",
+					"back": "A past Roost Bar snack: savoury crawfish pies with a chive rémoulade for dipping, $16 on the Bubbles at Brennan's list until 29 November 2026."
+				},
+				{
+					"stem": "remoulade",
+					"front": "What dip came with the past Crawfish Meat Pies?",
+					"back": "Once, a chive rémoulade, cool, tangy and herby against the hot pastry; the recipe was never printed, so the kitchen said which style it was."
+				},
+				{
+					"stem": "tradition",
+					"front": "Which tradition did the past meat pies follow?",
+					"back": "Louisiana's meat pies, best known from Natchitoches, where a fried half-moon of pastry holds seasoned meat."
+				},
+				{
+					"stem": "kitchen",
+					"front": "What did the menu never print about the past Crawfish Meat Pies?",
+					"back": "Louisiana for the crawfish, the pastry, the filling and the number in an order, so each was a question for the kitchen."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-dip",
+					"q": "Which sauce once came with the Crawfish Meat Pies at Brennan's?",
+					"answer": "Once, a chive rémoulade",
+					"distractors": [
+						"A Crystal gastrique",
+						"A tarragon béarnaise",
+						"A smoked oyster dressing"
+					],
+					"why": "The pies, past since November 2026, were served with a chive rémoulade for dipping; the gastrique belongs to the Popcorn Shrimp.",
+					"teaches": "remoulade"
+				},
+				{
+					"stem": "q-tradition",
+					"q": "Which town's fried half-moon pies is Louisiana's meat pie tradition best known from?",
+					"answer": "Natchitoches",
+					"distractors": [
+						"Lafayette",
+						"Grand Isle",
+						"Plaquemines"
+					],
+					"why": "The meat pie tradition is best known from Natchitoches, said NAK-uh-tish, where a fried half-moon of pastry holds seasoned meat.",
+					"teaches": "tradition"
+				},
+				{
+					"stem": "q-kitchen",
+					"q": "A guest asks where the crawfish in the past pies came from. What was the honest answer?",
+					"answer": "The menu did not say; ask the kitchen",
+					"distractors": [
+						"Always Louisiana tails",
+						"Imported tails only",
+						"Farmed in Texas"
+					],
+					"why": "The menu never printed Louisiana for the crawfish, so the origin was a question for the kitchen.",
+					"teaches": "kitchen"
+				}
+			]
+		},
+		{
+			"stem": "past-louisiana-bbq-lobster",
+			"slug": "past-louisiana-bbq-lobster",
+			"title": "Past plate: Louisiana BBQ Lobster",
+			"say": "As it reads: Louisiana BBQ Lobster.",
+			"level": 2,
+			"kind": "dish",
+			"summary": "A past plate, the second course of the dinner tasting until November 2026, when Tuna Crudo took its place: lobster in the New Orleans barbecue style, a buttery, peppery sauce rather than smoke, over a white bean stew with 'nduja.",
+			"guest": "The Louisiana BBQ Lobster, now past, was lobster in a buttery, peppery sauce over creamy white beans with 'nduja, a soft, spicy sausage: sweet, rich and slowly hot.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The past Louisiana BBQ Lobster was lobster given the New Orleans barbecue treatment, a buttery, peppery pan sauce rather than smoke, over a white bean stew with 'nduja, en-DOO-yah, a soft, spicy pork sausage from Calabria that melts into the beans. It was the second course of the dinner tasting until November 2026, when Tuna Crudo took its place: sweet, buttery lobster over creamy beans with a slow red-pepper heat.",
+						"New Orleans barbecue shrimp was born at Pascal's Manale, Uptown, in the mid-1950s, usually dated 1954, and the name is usually explained by the brick colour of the sauce: a buttery, peppery pan sauce, no smoker and no tomato. The kitchen once gave lobster that treatment. The house recipe was never published, so the sauce was described as a buttery, peppery New Orleans BBQ sauce, and questions about the Worcestershire, traditionally made with anchovy, or anything else in it went to the kitchen."
+					]
+				},
+				{
+					"key": "family",
+					"paras": [
+						"There is no red beans dish on the menus studied, but the idea once sat under the lobster. Its white bean stew, creamy beans of the same family as a Louisiana pot, carried 'nduja, which played the part andouille plays in red beans. Whether the 'nduja was cooked in or spooned on was the chef's to say. The same sauce style is still served on the Louisiana Oysters at breakfast and lunch."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"The server said buttery, peppery and rich, never smoky, and confirmed the sauce at lineup, the short staff meeting before each service. The tasting pour was the Fichet 'Château London' Mâcon-Igé 2024; without alcohol, Oh! What It Seemed to Be. The course is past, so offer the Louisiana Oysters for the sauce."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-5e4ptrq8",
+					"components": [
+						"Lobster",
+						"’Nduja",
+						"White bean stew"
+					],
+					"how": "Under the past Louisiana BBQ Lobster on the dinner tasting, a creamy white bean stew carried 'nduja, which played the part andouille plays in red beans. Whether it was cooked in or spooned on was a question for the chef."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"barbecue-shrimp",
+					"red-beans-and-rice",
+					"brennans-sauce-family"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Dinner menu",
+					"url": "https://www.brennansneworleans.com/menus/dinner/",
+					"asOf": "2026-10-23"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What was the past Louisiana BBQ Lobster?",
+					"back": "A past dinner tasting course: lobster in a buttery, peppery New Orleans barbecue sauce over a white bean stew with 'nduja, until Tuna Crudo took its place in November 2026."
+				},
+				{
+					"stem": "nduja",
+					"front": "What was 'nduja on the past lobster course?",
+					"back": "En-DOO-yah, a soft, spicy Calabrian pork sausage that melted into the white beans, playing the part andouille plays in red beans."
+				},
+				{
+					"stem": "origin",
+					"front": "Where was New Orleans barbecue shrimp born?",
+					"back": "At Pascal's Manale, Uptown, in the mid-1950s, usually dated 1954; the name comes from the brick colour of the sauce, with no smoker and no tomato."
+				},
+				{
+					"stem": "sauce",
+					"front": "How was the past lobster sauce described?",
+					"back": "As a buttery, peppery New Orleans BBQ sauce; the house recipe was never published, so Worcestershire and the rest went to the kitchen."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-sauce",
+					"q": "What kind of barbecue was the past Louisiana BBQ Lobster?",
+					"answer": "A buttery, peppery pan sauce",
+					"distractors": [
+						"Smoked over wood",
+						"A sweet tomato glaze",
+						"A dry spice rub"
+					],
+					"why": "New Orleans barbecue is a buttery, peppery pan sauce, not smoky and not tomato, the barbecue shrimp style.",
+					"teaches": "sauce"
+				},
+				{
+					"stem": "q-nduja",
+					"q": "What did 'nduja do in the white bean stew under the past lobster?",
+					"answer": "Played the part andouille plays in red beans",
+					"distractors": [
+						"Thickened the sauce as a roux",
+						"Gave the beans a sweet glaze",
+						"Replaced the butter entirely"
+					],
+					"why": "The soft Calabrian sausage melted into the beans and gave the heat and pork depth that andouille gives red beans.",
+					"teaches": "nduja"
+				},
+				{
+					"stem": "q-origin",
+					"q": "Where was New Orleans barbecue shrimp born?",
+					"answer": "Pascal's Manale",
+					"distractors": [
+						"Antoine's",
+						"Commander's Palace",
+						"Galatoire's"
+					],
+					"why": "It was born at Pascal's Manale, Uptown, in the mid-1950s, usually dated 1954.",
+					"teaches": "origin"
+				}
+			]
+		},
+		{
+			"stem": "past-blackberry-trifle",
+			"slug": "past-blackberry-trifle",
+			"title": "Past plate: Blackberry Trifle",
+			"say": "As it reads: Blackberry Trifle.",
+			"level": 1,
+			"kind": "dish",
+			"summary": "A past plate, on the breakfast and lunch menu at $14 until the menu of 29 November 2026: blackberry curd and lemon curd layered like a trifle with coconut chia pudding and blackberry financier biscuits, bright, tart and creamy.",
+			"guest": "The Blackberry Trifle, now past, layered blackberry and lemon curds with coconut chia pudding and small blackberry financier biscuits: bright, tart and creamy, fruity more than sugary.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The past Blackberry Trifle layered blackberry curd and lemon curd with coconut chia pudding and little blackberry financier biscuits for texture, a lovely lighter way to begin breakfast. It was $14 on the breakfast and lunch menu until the menu of 29 November 2026, and it tasted bright, tart and creamy, fruity more than sugary, a sweet start to share.",
+						"A trifle is an English layered pudding with centuries of history: sponge or biscuits soaked in sherry or juice, fruit, custard and whipped cream, built in a glass bowl so the layers show. The past plate rebuilt it in French pastry terms: fruit curds replaced custard and small financiers replaced the sponge, while the modern layer, once, was a coconut chia pudding. It was built in a glass so the guest saw the colours, and it was served as a starter, suiting the middle of the table while the eggs cooked."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"A financier is a small French cake of ground almonds, egg whites, sugar, a little flour and brown butter, baked in a small mould; the standard account credits a Paris pâtissier named Lasne, whose shop stood near the stock exchange around 1890, and says he shaped them like little gold bars for the traders.",
+						"The financiers of the past trifle were blackberry financier biscuits, the trifle's answer to sponge, and they were made with brown butter, butter cooked until its milk solids toast, which gave them their rich, nutty, buttery taste. Brown butter therefore once worked in a fourth place at Brennan's, beside the vinaigrette on the Louisiana Crab Claws, the spinach in the Turtle Soup and the Swordfish Grenobloise. Financiers are traditionally made with almond flour, so a question about nuts was confirmed with the kitchen."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"While it was on, the server offered it as a sweet start to share. The pairing was the Dr. Hermann 'Erdener Prälat' Riesling Auslese 2014, a 375 ml half-bottle at $80; without alcohol, Personality. The plate is past: offer the Café Brûlot Coffee Cake or another sweet from the breakfast menu instead."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-rb7t1xzq",
+					"components": [
+						"The English trifle",
+						"Blackberry and lemon curds",
+						"Coconut chia pudding",
+						"Financiers"
+					],
+					"how": "The blackberry financier biscuits in the past Blackberry Trifle were made with brown butter, which gave them their nutty, buttery taste; financiers are traditionally made with almond flour, so the kitchen was asked."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"butter",
+					"brennans-menu-by-method"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Breakfast & Lunch menu",
+					"url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
+					"asOf": "2026-10-23"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What was the past Blackberry Trifle at Brennan's?",
+					"back": "A past breakfast and lunch plate, $14: blackberry and lemon curds layered with coconut chia pudding and blackberry financier biscuits, until 29 November 2026."
+				},
+				{
+					"stem": "financier",
+					"front": "What was a financier in the past trifle?",
+					"back": "A small, buttery French cake, traditionally made with almond flour, that the guide called a biscuit; these were made with brown butter."
+				},
+				{
+					"stem": "brown-butter",
+					"front": "Where did brown butter once work besides the crab claws and turtle soup?",
+					"back": "In the financiers of the past Blackberry Trifle, where it gave a rich, nutty flavour; the plate has left the menu."
+				},
+				{
+					"stem": "taste",
+					"front": "How was the past trifle described to a guest?",
+					"back": "Bright, tart and creamy, fruity more than sugary: a lighter way to begin breakfast and a sweet start to share."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-butter",
+					"q": "What gave the financiers of the past Blackberry Trifle their nutty taste?",
+					"answer": "Brown butter",
+					"distractors": [
+						"Toasted coconut",
+						"Roasted almonds ground in",
+						"Caramelised sugar"
+					],
+					"why": "The financiers were made with brown butter, butter cooked until its milk solids toast, which gave them a rich, nutty flavour.",
+					"teaches": "brown-butter"
+				},
+				{
+					"stem": "q-financier",
+					"q": "What exactly is a financier in pastry?",
+					"answer": "A small French cake with brown butter",
+					"distractors": [
+						"A set custard in a glass",
+						"A chilled fruit jelly",
+						"A flaky pastry shell"
+					],
+					"why": "A financier is a small French cake of ground almonds and brown butter, which the house guide called a biscuit.",
+					"teaches": "financier"
+				},
+				{
+					"stem": "q-layers",
+					"q": "Which layers made up the past Blackberry Trifle?",
+					"answer": "Once, curds and a coconut chia pudding",
+					"distractors": [
+						"Custard and sponge only",
+						"Ice cream and meringue",
+						"Chocolate and caramel"
+					],
+					"why": "It once layered blackberry curd, lemon curd and coconut chia pudding, with the financier biscuits for texture, in place of custard and sponge.",
+					"teaches": "what-it-was"
+				}
+			]
+		},
+		{
+			"stem": "past-framboise-french-toast",
+			"slug": "past-framboise-french-toast",
+			"title": "Past plate: Framboise French Toast",
+			"say": "As it reads: Framboise French Toast.",
+			"level": 1,
+			"kind": "dish",
+			"summary": "A past plate, a $16 starter on the breakfast and lunch menu until the Fig & Prosciutto French Toast replaced it: housemade citrus brioche as pain perdu with mascarpone mousse, raspberry coulis and fresh local raspberries.",
+			"guest": "The Framboise French Toast, now past, was soft, rich and bright: housemade citrus brioche with mascarpone mousse, raspberry coulis and fresh local raspberries.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The past Framboise French Toast was the pain perdu of the breakfast and lunch menu, framboise being French for raspberry, said frahm-BWAHZ. The kitchen baked its own citrus brioche, a bread rich with egg and butter and scented with zest, and sliced it thick so it soaked up custard without falling apart. It was finished with a mascarpone mousse, mascarpone (mas-kar-POH-nay) being a rich, mild Italian fresh cheese, here whipped light; a raspberry coulis (koo-LEE), a smooth fruit sauce pushed through a sieve; and fresh local raspberries. It was $16, and it was replaced by the Fig & Prosciutto French Toast."
+					]
+				},
+				{
+					"key": "family",
+					"paras": [
+						"It stood on a classical foundation: pain perdu, lost bread, housemade citrus brioche soaked in custard and fried, classically in butter. The children's breakfast offers a simpler vanilla French toast with fresh berries and whipped cream, and the set breakfast also opens with fruit and ends with ice cream."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"The plate sat among the starters, so a guest might not have expected a sweet plate: the server said sweet when describing it, and offered it for the table to share or as a sweet course to finish, before the egg dishes. The guide's pairing was the Dr. Hermann 'Erdener Prälat' Riesling Auslese 2014, a 375 ml half-bottle at $80. For a guest who wanted no wine, the guide's pairing was New Orleans-style coffee with chicory, which balanced the sweetness. Questions about what went into the plate went to the service note and the kitchen. Now the plate is past, offer the Fig & Prosciutto French Toast."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-1qto9uk9",
+					"components": [
+						"French toast, pain perdu",
+						"Housemade citrus brioche",
+						"Mascarpone mousse",
+						"Raspberry coulis and framboise",
+						"Local raspberries"
+					],
+					"how": "The past Framboise French Toast was pain perdu made with housemade citrus brioche, mascarpone mousse, raspberry coulis and local raspberries; it sat among the starters, so it was offered for the table to share before the egg dishes."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"pain-perdu",
+					"breakfast-at-brennans"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Breakfast & Lunch menu",
+					"url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
+					"asOf": "2026-10-23"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What was the past Framboise French Toast at Brennan's?",
+					"back": "A past $16 starter: pain perdu of housemade citrus brioche with mascarpone mousse, raspberry coulis and fresh local raspberries, replaced by the Fig & Prosciutto French Toast."
+				},
+				{
+					"stem": "say",
+					"front": "What did framboise mean, and how is it said?",
+					"back": "Raspberry in French, frahm-BWAHZ: the past plate was named for its raspberry coulis and fresh raspberries."
+				},
+				{
+					"stem": "brioche",
+					"front": "What bread did the past plate use?",
+					"back": "Housemade citrus brioche, rich with egg and butter and scented with zest, sliced thick so it soaked up custard without falling apart."
+				},
+				{
+					"stem": "coulis",
+					"front": "What were mascarpone mousse and raspberry coulis?",
+					"back": "Mascarpone is a rich, mild Italian fresh cheese, whipped light; a coulis (koo-LEE) is a smooth fruit sauce pushed through a sieve."
+				},
+				{
+					"stem": "service",
+					"front": "How was the past plate described, and what was paired?",
+					"back": "As sweet, for the table to share or as a sweet course; the guide paired a Riesling Auslese, or New Orleans-style coffee with chicory with no wine."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-bread",
+					"q": "What bread did Brennan's use for the past Framboise French Toast?",
+					"answer": "Housemade citrus brioche",
+					"distractors": [
+						"Sliced French bread",
+						"Cornbread",
+						"A sourdough boule"
+					],
+					"why": "The kitchen baked its own citrus brioche and sliced it thick, so it soaked up custard and stayed rich inside.",
+					"teaches": "brioche"
+				},
+				{
+					"stem": "q-meaning",
+					"q": "What does the word framboise mean in French?",
+					"answer": "Raspberry",
+					"distractors": [
+						"Brioche",
+						"Lost bread",
+						"Whipped cream"
+					],
+					"why": "Framboise is French for raspberry, said frahm-BWAHZ; the past plate was finished with a raspberry coulis and fresh raspberries.",
+					"teaches": "say"
+				},
+				{
+					"stem": "q-coulis",
+					"q": "What is a raspberry coulis in the kitchen?",
+					"answer": "A smooth fruit sauce pushed through a sieve",
+					"distractors": [
+						"A set fruit jelly",
+						"Whipped cream with fruit",
+						"A dried fruit crumb"
+					],
+					"why": "A coulis, said koo-LEE, is a smooth fruit sauce pushed through a sieve.",
+					"teaches": "coulis"
+				},
+				{
+					"stem": "q-replaced",
+					"q": "Which plate replaced the Framboise French Toast?",
+					"answer": "The Fig & Prosciutto French Toast",
+					"distractors": [
+						"The Café Brûlot Coffee Cake",
+						"The children's vanilla French toast",
+						"The Duck Confit Waffle"
+					],
+					"why": "The Fig & Prosciutto French Toast, a starter on the breakfast and lunch menu, replaced the past plate.",
+					"teaches": "what-it-was"
+				}
+			]
+		},
+		{
+			"stem": "past-creole-tomato-tostada",
+			"slug": "past-creole-tomato-tostada",
+			"title": "Past plate: Creole Tomato Tostada",
+			"say": "As it reads: Creole Tomato Tostada.",
+			"level": 1,
+			"kind": "dish",
+			"summary": "A past plate, an $18 dinner starter that left the menu in November 2026: Louisiana heirloom and Creole tomatoes served raw with creamy burrata on a crisp housemade okra tostada, with smoked tomato water poured around.",
+			"guest": "The Creole Tomato Tostada, now past, was juicy, sweet-tart tomatoes and creamy burrata on a crisp okra tostada, with smoked tomato water poured around: crunch and a hint of smoke.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"On the past Creole Tomato Tostada, a dinner starter at $18, Creole tomatoes were mixed with Louisiana heirloom tomatoes and served raw and simply, with creamy burrata on a crisp okra tostada the kitchen made in house. The smoked tomato water of the past plate, the clear juice of strained tomatoes with a gentle smoke, was poured around last so the shell stayed crisp for the first bites. The dish followed the season and changed when the tomatoes finished, and it has left the menu.",
+						"A Creole tomato is a vine-ripened tomato from the river parishes below New Orleans, Plaquemines and St Bernard above all; LSU released a cultivar named Creole in 1969, and the season runs late May to early July. Guests asked whether Creole is a breed: the honest answer was that the word is older than the 1969 variety and means local and vine-ripened. The server never named a farm or a parish for that night's tomatoes unless the kitchen said so at lineup."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"The tostada itself, a flat, crisp shell, was housemade with okra, and okra there thickened nothing. Tomato water is the clear juice of salted, puréed tomatoes hung overnight; it was smoked for a gentle campfire note and poured on last, so the okra tostada of the past dish stayed crisp for the first bites. The menu never said whether the past plate's okra tostada was made on masa or wheat, so a gluten question went to the kitchen, as did any question about what the tostada was made with. Burrata is mozzarella filled with cream, and the dish was raw, restraint being the method."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"The server sold the plate as a light first course while the season lasted, and told the guest to eat it soon after it landed, because the crunch faded within minutes. A guest who feared slime was told that okra there was crisp, never slippery. The pairing was the Minuty 'Prestige' Côtes de Provence Rosé 2024, $17 the glass; without alcohol, ask the bar."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-1gj8ji36",
+					"components": [
+						"Creole tomatoes",
+						"Okra",
+						"Burrata",
+						"Okra tostada and smoked tomato water",
+						"Smoking"
+					],
+					"how": "The past Creole Tomato Tostada served Louisiana heirloom and Creole tomatoes raw with burrata, an okra tostada and smoked tomato water; the dish followed the season, so it changed when the tomatoes finished."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"creole-tomato",
+					"okra",
+					"smoking",
+					"brennans-menu-by-method"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Dinner menu",
+					"url": "https://www.brennansneworleans.com/menus/dinner/",
+					"asOf": "2026-10-23"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What was the past Creole Tomato Tostada at Brennan's?",
+					"back": "A past $18 dinner starter: raw Creole and heirloom tomatoes, burrata and smoked tomato water on a housemade okra tostada, off the menu since November 2026."
+				},
+				{
+					"stem": "water",
+					"front": "Why was the smoked tomato water poured last on the past tostada?",
+					"back": "So the shell stayed crisp for the first bites; the plate was eaten soon after it landed, as the crunch faded within minutes."
+				},
+				{
+					"stem": "creole",
+					"front": "What does Creole mean for a tomato?",
+					"back": "Vine-ripened and local, from the river parishes below New Orleans; the word is older than LSU's 1969 cultivar named Creole, and the season runs late May to early July."
+				},
+				{
+					"stem": "tostada",
+					"front": "What was the tostada under the tomatoes?",
+					"back": "A flat, crisp shell, housemade with okra; whether it was masa or wheat was a question for the kitchen."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-water",
+					"q": "On the past Creole Tomato Tostada, why was the smoked tomato water poured on last?",
+					"answer": "So the shell of the past dish stayed crisp",
+					"distractors": [
+						"So the burrata melted into the tomatoes",
+						"So the smoke burned off first",
+						"So the tomatoes cooked through"
+					],
+					"why": "Poured last, the water left the okra shell crisp for the first bites.",
+					"teaches": "water"
+				},
+				{
+					"stem": "q-creole",
+					"q": "What does the word Creole tell a guest about a tomato?",
+					"answer": "It is local and vine-ripened",
+					"distractors": [
+						"It is a single named breed",
+						"It is canned",
+						"It is grown in a greenhouse"
+					],
+					"why": "The word is older than the 1969 variety and means local and vine-ripened.",
+					"teaches": "creole"
+				},
+				{
+					"stem": "q-season",
+					"q": "When did the past tostada change?",
+					"answer": "When the tomatoes finished",
+					"distractors": [
+						"Every Friday",
+						"When burrata ran out",
+						"At each new moon"
+					],
+					"why": "The dish followed the season and changed when the Creole tomatoes finished.",
+					"teaches": "what-it-was"
+				}
+			]
+		},
+		{
+			"stem": "past-grand-isle-jewel-oysters",
+			"slug": "past-grand-isle-jewel-oysters",
+			"title": "Past plate: Grand Isle Jewel Oysters",
+			"say": "As it reads: Grand Isle Jewel Oysters.",
+			"level": 1,
+			"kind": "dish",
+			"summary": "A past plate, a $22 dinner starter and first course of the dinner tasting until the dinner menu of 13 December 2026: Grand Isle Jewel oysters served raw on the half shell with a preserved Fresno chilli mignonette and parsley.",
+			"guest": "The Grand Isle Jewel Oysters, now past, were clean, briny and cold, served raw with parsley and a mignonette made with preserved Fresno chilli for a bright, gentle kick.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"At Brennan's the past Grand Isle Jewel oysters, a dinner starter at $22 and the first course of the dinner tasting, were served raw on the half shell with a preserved Fresno chilli mignonette and parsley, briny and bright. They were shucked to order and served raw on crushed ice with their liquor, the salty juice in the shell. The Bloody Bull Oysters have taken their place as the first course of the dinner tasting.",
+						"Grand Isle Jewels are farmed oysters from Grand Isle on the Louisiana coast, raised in floating cages above the seabed and tumbled so they grow a deep cup and a clean shell. Grand Isle is a barrier island at the southern edge of Jefferson Parish, where ocean and estuary water mix. The brand was launched in April 2025 by JEDCO, the Jefferson Parish economic development commission, with the island's off-bottom oyster farmers, and it honours the late Jules Melancon, the first permitted to farm off bottom in 2012; the menu's singular Jewel is the plural brand Jewels."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"Off-bottom farming raises oysters in cages that float or hang above the seabed. Kept off the mud and moved by the tide, they grow cleaner, more even shells, and the farmer can choose saltier water for a brinier oyster. Live oysters arrive tightly closed, heavy and smelling of clean sea; a gaping shell that will not close when tapped is dead. The mignonette was shallot, vinegar and cracked pepper, with a preserved Fresno chilli and parsley, spooned on by the guest at the table.",
+						"The Fresno is a red chilli about as hot as a jalapeño but fruitier; preserved, salted or pickled, and diluted in the vinegar, it read as a gentle, fruity warmth rather than real heat, which is why the service note called it mild. How the chilli was preserved, and which vinegar the kitchen used, were questions for the chef. One of the ten courtyard turtles is named Mignonette."
+					]
+				},
+				{
+					"key": "safety",
+					"paras": [
+						"The oysters were served raw, so the service note asked for the consumer advisory: raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease. Raw shellfish questions went to the manager or the kitchen. Brennan's served oysters four ways: these raw Jewels, the cooked Louisiana Oysters at breakfast and lunch in New Orleans barbecue sauce, oysters in the Seafood Gumbo, and smoked oysters in the Creole Caesar's dressing. A guest who wanted a briny raw oyster was steered to the Jewels, and the count per order was a lineup question."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"The pairing was Brennan's Essential by Piper-Heidsieck Extra Brut NV, $30 the glass; without alcohol, ask the bar. The raw plate is past: offer the Bloody Bull Oysters or the Louisiana Oysters, and read the service note first."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-nd0d2czb",
+					"components": [
+						"Mignonette",
+						"Grand Isle Jewel oysters",
+						"Raw on the half shell",
+						"Fresno chilli",
+						"Vinegar"
+					],
+					"how": "The Grand Isle Jewel Oysters, a past dinner plate, were farmed in floating cages off Grand Isle and came with a preserved Fresno chilli mignonette and parsley, shallot, vinegar and cracked pepper, spooned on by the guest at the table."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"mignonette",
+					"gulf-oysters",
+					"raw-and-cooked-oysters"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Dinner menu",
+					"url": "https://www.brennansneworleans.com/menus/dinner/",
+					"asOf": "2026-10-23"
+				},
+				{
+					"title": "JEDCO reveals Grand Isle Jewels off-bottom oyster brand",
+					"url": "https://jedco.org/jedco-reveals-grand-isle-jewels-off-bottom-oyster-brand/",
+					"asOf": "2026-10-12"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What were the past Grand Isle Jewel Oysters at Brennan's?",
+					"back": "A past $22 dinner starter and tasting course: farmed oysters served raw on the half shell with a preserved Fresno chilli mignonette and parsley; the Bloody Bull Oysters replaced them."
+				},
+				{
+					"stem": "farm",
+					"front": "How were the past Grand Isle Jewels farmed?",
+					"back": "Off bottom, in floating cages off Grand Isle, a barrier island at the southern edge of Jefferson Parish, so the shells grew cleaner and more even."
+				},
+				{
+					"stem": "mignonette",
+					"front": "What was in the past Jewels' mignonette?",
+					"back": "Shallot, vinegar and cracked pepper, with preserved Fresno chilli and parsley: a gentle, fruity warmth rather than real heat."
+				},
+				{
+					"stem": "advisory",
+					"front": "What did the service note ask a server to give with the past raw Jewels?",
+					"back": "The consumer advisory: raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease."
+				},
+				{
+					"stem": "brand",
+					"front": "What is the Grand Isle Jewels brand?",
+					"back": "A brand launched in April 2025 by JEDCO with the island's off-bottom farmers; it honours the late Jules Melancon, first permitted to farm off bottom in 2012."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-heat",
+					"q": "What gave the mignonette of the past Jewels its gentle warmth?",
+					"answer": "Preserved Fresno chilli",
+					"distractors": [
+						"Horseradish",
+						"Hot sauce",
+						"Black pepper alone"
+					],
+					"why": "The preserved Fresno chilli, diluted in the vinegar, read as a gentle, fruity warmth rather than real heat.",
+					"teaches": "mignonette"
+				},
+				{
+					"stem": "q-advisory",
+					"q": "What did the service note tell a server to give with the raw Jewels?",
+					"answer": "The consumer advisory",
+					"distractors": [
+						"A cooking time",
+						"A pairing card",
+						"A count of the day's oysters"
+					],
+					"why": "Raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease.",
+					"teaches": "advisory"
+				},
+				{
+					"stem": "q-farm",
+					"q": "How were Grand Isle Jewels farmed?",
+					"answer": "Off bottom, in floating cages",
+					"distractors": [
+						"Dredged from natural reefs",
+						"Raised in inland ponds",
+						"Hung from ropes in fresh water"
+					],
+					"why": "They were raised in cages that float or hang above the seabed, off the mud, and moved by the tide.",
+					"teaches": "farm"
+				}
+			]
+		},
+		{
+			"stem": "past-steak-tartare-cannoli",
+			"slug": "past-steak-tartare-cannoli",
+			"title": "Past plate: Steak Tartare Cannoli",
+			"say": "As it reads: Steak Tartare Cannoli.",
+			"level": 2,
+			"kind": "dish",
+			"summary": "A past plate, a $17 dinner starter until November 2026: raw, finely chopped beef piped into a crisp potato cannoli shell, with crème fraîche and a cured egg yolk grated over like bottarga.",
+			"guest": "The Steak Tartare Cannoli, now past, was raw, finely chopped beef in a crisp potato shell with crème fraîche and cured egg yolk grated over: cool, silky and savoury, with crunch.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The past Steak Tartare Cannoli was raw, finely chopped beef, steak tartare, piped into a crisp potato shell shaped like a cannoli, with crème fraîche and a cured egg yolk grated over the top like bottarga: cool, silky and savoury in a crunchy shell. It was $17 on the dinner menu until November 2026, and the Montreal Spiced Steak Tartare is the tartare now. Say tartare as tar-TAR. Its method was restraint: the beef was seasoned raw, with no heat at all."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"A cannoli is a Sicilian pastry: a fried tube of dough filled with sweet ricotta. The past plate borrowed the shape and made the shell from potato instead, a thin potato sheet wrapped around a mould and fried until it held a crisp tube. The shells were fried ahead and kept dry and warm; an hour in humid air and they softened. Piped end to end with tartare and crème fraîche, the shell gave a crunch that replaced the toast or fries of a brasserie tartare. How the shell was made, and whether it shared a fryer, were questions for the kitchen.",
+						"Egg yolk bottarga borrows the idea of bottarga, salted, pressed and dried fish roe, grated over pasta like a savoury cheese: yolks cured in salt and sugar, buried for a day or more, rinsed and dried at low heat until firm enough to grate. The result was rich, salty and deeply savoury, a golden snow on the plate, grated over the top in place of the raw yolk of a classic tartare. It was once the only dish on the menus with cured yolk, so it was never a standing house preparation, and crème fraîche was the cool, silky layer in the cannoli."
+					]
+				},
+				{
+					"key": "safety",
+					"paras": [
+						"The past cannoli was raw beef with a grated cured egg yolk, so its service note marked it for the consumer advisory, given before the order was taken. A guest who asked whether it was risky for her was given the advisory, and any further question went to the kitchen."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"The pairing was the Pierre Sparr Brut Rosé Crémant d'Alsace NV, $18 the glass; without alcohol, Personality. The plate is past: offer the Montreal Spiced Steak Tartare, and give the advisory for it as well."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-0w2k5cdm",
+					"components": [
+						"The potato cannoli shell",
+						"Egg yolk bottarga",
+						"Frying, golden and crisp"
+					],
+					"how": "The past Steak Tartare Cannoli was raw tartare in a fried potato shell, with crème fraîche and yolk cured in salt and sugar, dried firm and grated over it in place of a raw yolk, the only cured yolk on the menus."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"beef-tenderloin",
+					"eggs-and-yolks",
+					"brennans-menu-by-method"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Dinner menu",
+					"url": "https://www.brennansneworleans.com/menus/dinner/",
+					"asOf": "2026-10-23"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What was the past Steak Tartare Cannoli at Brennan's?",
+					"back": "A past $17 dinner starter: raw chopped beef piped into a crisp potato shell, with crème fraîche and cured egg yolk grated over like bottarga."
+				},
+				{
+					"stem": "shell",
+					"front": "What was the cannoli shell made of?",
+					"back": "A thin potato sheet wrapped around a mould and fried into a crisp tube, borrowing the shape of the Sicilian pastry; it was fried ahead and kept dry."
+				},
+				{
+					"stem": "yolk",
+					"front": "How was the egg yolk bottarga made?",
+					"back": "Yolks buried in salt and sugar for a day or more, rinsed and dried at low heat until firm enough to grate, in place of a raw yolk."
+				},
+				{
+					"stem": "advisory",
+					"front": "What did the service note require for the past cannoli?",
+					"back": "The consumer advisory, because the beef was raw and the yolk cured; further questions went to the kitchen."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-shell",
+					"q": "What was the shell of the past Steak Tartare Cannoli made of?",
+					"answer": "Fried potato",
+					"distractors": [
+						"Fried flour dough",
+						"Baked puff pastry",
+						"A rye tuile"
+					],
+					"why": "The shell was a thin potato sheet wrapped around a mould and fried until crisp, in place of the toast or fries of a brasserie tartare.",
+					"teaches": "shell"
+				},
+				{
+					"stem": "q-yolk",
+					"q": "How was the cured egg yolk of the past cannoli made?",
+					"answer": "Cured in salt and sugar",
+					"distractors": [
+						"Poached and chilled",
+						"Fried in butter",
+						"Pickled in vinegar"
+					],
+					"why": "Yolks were buried in salt and sugar for a day or more, rinsed and dried until firm enough to grate like bottarga.",
+					"teaches": "yolk"
+				},
+				{
+					"stem": "q-advisory",
+					"q": "A guest asked whether the past cannoli was risky for her. What did the server give?",
+					"answer": "The consumer advisory",
+					"distractors": [
+						"A cooked substitute from the kitchen",
+						"A promise it was fully cooked",
+						"A discount on the dish"
+					],
+					"why": "The beef was raw and the yolk cured, so the service note marked it for the consumer advisory and questions went to the kitchen.",
+					"teaches": "advisory"
+				}
+			]
+		},
+		{
+			"stem": "past-petite-filet-mignon",
+			"slug": "past-petite-filet-mignon",
+			"title": "Past plate: Petite Filet Mignon",
+			"say": "As it reads: Petite Filet Mignon.",
+			"level": 1,
+			"kind": "dish",
+			"summary": "A past course of the Traditional Breakfast until the menu of 29 November 2026: a petite filet mignon cooked to the guest's temperature, with a potato rösti, garlic spinach and a 120 ml (4 oz) pour of Côtes du Rhône.",
+			"guest": "The Petite Filet Mignon, now past, was the fourth course of the Traditional Breakfast: tender, beefy filet with a crisp rösti, garlic spinach and a Côtes du Rhône.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The past Petite Filet Mignon was the fourth course of the Traditional Breakfast, the $80 tasting: a small filet cooked to the temperature the guest chose, with a potato rösti, a crisp Swiss-style potato cake, and garlic spinach, poured with a 120 ml (4 oz) pour of Domaine de Châteaumar 'Cuvée Vincent' Côtes du Rhône. It was tender, beefy and clean, with crunch from the rösti and garlic from the spinach. It left the tasting with the menu of 29 November 2026, and Gulf Shrimp & Grits has the course now."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"Filet mignon is a small steak cut from the narrow end of the beef tenderloin, the muscle along the spine that does almost no work. That makes it the most tender cut on the animal and also one of the mildest, so it relies on its sauce and garnish for savour. A small filet cooks quickly: seared hard, finished gently and rested for a few minutes so the juices settle. The filet temperature was taken with the order, at the start, so the course could be cooked as the guest wanted it.",
+						"Rösti is the Swiss potato cake from the Bern region: potato grated, pressed into a hot pan with butter or fat, and cooked slowly on both sides into a thick, golden disc, crisp outside and soft within; the Bernese say it with a soft sh, RUHSH-tee. Under the filet it did the job of the classic steak potato: crisp texture and starch to catch the meat's juices. The garlic spinach was fresh spinach wilted quickly in a hot pan with oil or butter and sliced garlic, squeezed of its water and seasoned at the last moment; it brought the savour a mild filet lacks, and it differed from the Sardou's spinach, which is creamed with Parmesan."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"The breakfast tasting is roughly four drinks in a morning, so a spirit-free drink was offered in place of any pour without being asked; the price did not change. First pick with the course was the Domaine de Châteaumar 'Cuvée Vincent' Côtes du Rhône 2023, a tasting pour; without alcohol, Personality. The course is past, so read the printed card on shift."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-w718yap8",
+					"components": [
+						"Filet mignon",
+						"Potato rösti",
+						"Garlic spinach",
+						"Steak temperatures, rare to well done"
+					],
+					"how": "The past Petite Filet Mignon was the fourth course of the Traditional Breakfast, cooked to the guest's temperature taken with the order, with a potato rösti, garlic spinach and a Côtes du Rhône, until November 2026."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"beef-tenderloin",
+					"breakfast-at-brennans"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan's, Traditional Breakfast tasting menu",
+					"url": "https://www.brennansneworleans.com/menus/breakfasttastingmenu/",
+					"asOf": "2026-10-23"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What was the past Petite Filet Mignon at Brennan's?",
+					"back": "A past course, the fourth of the $80 Traditional Breakfast: a small filet with potato rösti, garlic spinach and a 120 ml (4 oz) Côtes du Rhône pour."
+				},
+				{
+					"stem": "temp",
+					"front": "When was the filet temperature taken for the past course?",
+					"back": "With the order, at the start, so the past Petite Filet Mignon course could be cooked as the guest wanted it."
+				},
+				{
+					"stem": "rosti",
+					"front": "What was the rösti under the past filet?",
+					"back": "A Swiss potato cake from the Bern region, grated potato cooked slowly into a golden disc, crisp outside and soft within; it did the job of the classic steak potato."
+				},
+				{
+					"stem": "replaced",
+					"front": "What took the course's place on the Traditional Breakfast?",
+					"back": "The Gulf Shrimp & Grits has the fourth course now; the filet left with the menu of 29 November 2026."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-temp",
+					"q": "When did the server take the past filet's temperature on the Traditional Breakfast?",
+					"answer": "With the order, at the start",
+					"distractors": [
+						"Just before it was plated",
+						"Never, it was always medium",
+						"When the soup was cleared"
+					],
+					"why": "The guidance was to take the temperature with the order, so the course was cooked as the guest wanted it.",
+					"teaches": "temp"
+				},
+				{
+					"stem": "q-rosti",
+					"q": "What exactly was the rösti on that plate?",
+					"answer": "A crisp grated potato cake",
+					"distractors": [
+						"A mashed potato purée",
+						"A boiled potato salad",
+						"A fried potato wedge"
+					],
+					"why": "Rösti is the Swiss potato cake from Bern: grated potato pressed into a hot pan and cooked slowly into a golden disc.",
+					"teaches": "rosti"
+				},
+				{
+					"stem": "q-spinach",
+					"q": "How did the garlic spinach differ from the Sardou's spinach?",
+					"answer": "Wilted with garlic, not creamed with Parmesan",
+					"distractors": [
+						"Creamed with Parmesan, not wilted",
+						"Baked in a gratin",
+						"Puréed with potato"
+					],
+					"why": "The past filet's spinach was wilted quickly with garlic, while the Sardou's is creamed with Parmesan.",
+					"teaches": "what-it-was"
 				}
 			]
 		}

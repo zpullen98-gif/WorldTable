@@ -34,6 +34,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PAST_NAME_MARK } from '../house/engine.mjs';
+import { PAST_PLATES_OWED } from '../derive/cuisine-contract.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DATA = path.join(ROOT, 'src', 'lib', 'data');
@@ -101,6 +103,15 @@ const house = readJson(PACK).house;
 /** @type {string[]} */
 const packNames = [...house.dishes, ...house.cocktails, ...house.wines].map((/** @type {{name: string}} */ x) => x.name);
 const packNameSet = new Set(packNames);
+
+/* Past plates: the pack dishes the chapters taught before the November 2026 recut (Cuisine's PAST_PLATES_OWED) that are
+   filed in a "Past " section. Moving a plate to
+   the past is a move, never a cut: a training line may keep every detail of it, but a sentence that names one must say it
+   is past (the engine's own PAST_NAME_MARK). */
+const foldName = (/** @type {string} */ s) => ' ' + s.normalize('NFD').replace(/[\u0300-\u036F]/g, '').replace(/[\u2018\u2019]/g, "'").toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+const servedNames = new Set((house.dishes ?? []).filter((/** @type {any} */ r) => !(typeof r.section === 'string' && r.section.trim().startsWith('Past '))).map((/** @type {any} */ r) => foldName(r.name)));
+const pastOnlyNames = [...new Set((house.dishes ?? []).filter((/** @type {any} */ r) => typeof r.section === 'string' && r.section.trim().startsWith('Past ')).map((/** @type {any} */ r) => String(r.name)))]
+	.map((n) => ({ name: n, key: foldName(n) })).filter((n) => PAST_PLATES_OWED.includes(n.name) && !servedNames.has(n.key));
 
 /** @type {string[]} */
 const problems = [];
@@ -239,6 +250,12 @@ for (const file of files) {
 			collect(x, !['title', 'cuisine'].includes(k));
 		}
 		if (p && typeof p.brennans === 'string' && p.brennans) prose.push(p.brennans.split(': ').slice(1).join(': '));
+		for (const s of all) {
+			for (const sentence of s.split(/(?<=[.!?;])\s+/)) {
+				const folded = foldName(sentence.replace(/\bGrand Isle Jewel/gi, 'Grande Isle Jewel'));
+				for (const n of pastOnlyNames) if (folded.includes(n.key) && !PAST_NAME_MARK.test(sentence)) fail(d, `past plate ${n.name} told as served in "${sentence.slice(0, 90)}"`);
+			}
+		}
 		for (const s of all) {
 			if (DASH_RE.test(s)) fail(d, `dash in "${s.slice(0, 80)}"`);
 			if (NUMERAL_RE.test(s)) fail(d, `level by number in "${s.slice(0, 80)}"`);

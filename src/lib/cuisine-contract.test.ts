@@ -32,7 +32,10 @@ import {
 	type CuisineSet,
 	type Loose,
 	type Problem,
-	type Refs
+	type Refs,
+	PAST_PLATE_PREFIX,
+	PAST_PLATES_OWED,
+	pastPlateEntryProblems
 } from '../../tools/derive/cuisine-contract.mjs';
 import {
 	ID_RE,
@@ -536,7 +539,9 @@ describe('a past plate told as served', () => {
 		// the controls: the served plate alone, a past mark in the clause, and history with no Brennan's in the sentence
 		expect(withPara("At Brennan's the hollandaise goes over the Eggs Hussarde.")).toEqual([]);
 		expect(withPara("At Brennan's the hollandaise went over the Eggs Owen, which is no longer on the menu.")).toEqual([]);
-		expect(withPara('Eggs Owen takes its name from a story the menu never printed.')).toEqual([]);
+		expect(withPara('Escoffier named his sauces for the houses and the people that made them famous.')).toEqual([]);
+		// the open reading: a clause that names a past plate by its own name is caught even with no Brennan's in the sentence
+		expect(text(withPara('Eggs Owen takes its name from a story the menu never printed.'))).toMatch(/names Eggs Owen/);
 	});
 
 	it('the past mark must stand in the same clause as the name', () => {
@@ -586,6 +591,56 @@ describe('a past plate told as served', () => {
 				}
 			}
 		}
+	});
+});
+
+/**
+ * A past plate cannot vanish. Telling a plate as past is a move into its own entry, never a cut: each past dish the
+ * chapters taught before the November 2026 recut keeps an entry titled "Past plate: ..." that links its record.
+ */
+describe('a past plate keeps its entry', () => {
+	const brennans = () => seed.files.get('brennans') as Loose;
+	const problems = (set: CuisineSet) => pastPlateEntryProblems(set, refs);
+
+	it('every owed past plate has its entry, and the shipped set has no finding', () => {
+		expect(problems(seed)).toEqual([]);
+		for (const name of PAST_PLATES_OWED) {
+			const ids = (refs.house.dishes as Loose[]).filter((r) => r.name === name && refs.past.has(r.id)).map((r) => r.id);
+			expect(ids.length, name).toBeGreaterThan(0);
+			const held = (brennans().entries as Loose[]).some((e) => String(e.title).startsWith(PAST_PLATE_PREFIX) && (e.brennans ?? []).some((b: Loose) => ids.includes(b.dish)));
+			expect(held, name).toBe(true);
+		}
+	});
+
+	it('the served Chateaubriand and the past Chateaubriand with Foyot are two entries that point at each other', () => {
+		const entries = brennans().entries as Loose[];
+		const served = entries.find((e) => e.stem === 'roasted-chateaubriand') as Loose;
+		const past = entries.find((e) => e.stem === 'chateaubriand-foyot') as Loose;
+		expect(past.title).toBe('Past plate: the Chateaubriand with Foyot');
+		expect(served.title).toBe('The Roasted Chateaubriand');
+		expect(served.brennans.every((b: Loose) => b.dish === 'd-8onx3lq1')).toBe(true);
+		expect(past.brennans.every((b: Loose) => b.dish === 'd-5wcuejdy')).toBe(true);
+		expect(served.seeAlso.entries).toContain('chateaubriand-foyot');
+		expect(past.seeAlso.entries).toContain('roasted-chateaubriand');
+	});
+
+	it('a past plate that loses its entry is a finding', () => {
+		const set = clone(seed);
+		const file = set.files.get('brennans') as Loose;
+		file.entries = file.entries.filter((e: Loose) => e.stem !== 'past-crawfish-meat-pies');
+		expect(text(problems(set))).toMatch(/past-plate: no entry titled "Past plate: \.\.\." links the past plate Crawfish Meat Pies/);
+	});
+
+	it('a past plate entry may be short, and a served entry may not', () => {
+		const shortBody = (title: string) => {
+			const set = clone(seed);
+			const e = ((set.files.get('brennans') as Loose).entries as Loose[]).find((x) => x.stem === 'past-petite-filet-mignon') as Loose;
+			e.title = title;
+			e.sections = e.sections.slice(0, 3).map((s: Loose) => ({ ...s, paras: [s.paras[0].split(' ').slice(0, 25).join(' ') + '.'] }));
+			return text(run(set));
+		};
+		expect(shortBody('Past plate: Petite Filet Mignon')).not.toMatch(/the body is \d+ words/);
+		expect(shortBody('Petite Filet Mignon, a served plate')).toMatch(/the body is \d+ words; the limits are 300 to 750/);
 	});
 });
 
