@@ -1588,7 +1588,7 @@ export function pastNameProblems(house, isPast) {
 	const targets = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
 	const printedByTasting = (house.tastings || []).map((t) => fold((t.courses || []).map((c) => (c.printed || []).join(' ')).join(' ')));
 	const tasted = (t) => printedByTasting.some((p) => p.includes(t.key));
-	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes', 'disputes', 'removed', 'history']);
+	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes']);
 	const sentences = (text) => String(text).split(/(?<=[.!?])\s+|\n+/);
 	const walk = (kind, rec, label, path, v) => {
 		if (typeof v === 'string') {
