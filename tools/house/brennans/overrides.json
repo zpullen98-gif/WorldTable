@@ -145799,6 +145799,116 @@
       },
       "reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the old ask named the short rib débris of Eggs Owen, a past dish",
       "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+      "field": "goesWith",
+      "op": "replace",
+      "value": {
+        "from": "the turtle soup, the Swordfish Grenobloise and the Chateaubriand",
+        "to": "the turtle soup and the Chateaubriand"
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, item 3b): the card's own words (toasted brioche, candied citrus, hazelnut, smoke, creamy bubbles; no butter, no fish) do not support a pairing with the Swordfish Grenobloise, which the integrator's bridge had put in place of the old BBQ Lobster; the pairing leaves and the oysters, the turtle soup and the beef the card does rest on stay",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+      "field": "parts.sides",
+      "op": "replace",
+      "value": {
+        "from": "oysters, turtle soup, swordfish, beef",
+        "to": "oysters, turtle soup, beef"
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, item 3b): the card's own words (toasted brioche, candied citrus, hazelnut, smoke, creamy bubbles; no butter, no fish) do not support a pairing with the Swordfish Grenobloise, which the integrator's bridge had put in place of the old BBQ Lobster; the pairing leaves and the oysters, the turtle soup and the beef the card does rest on stay",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+      "field": "kept.0.a",
+      "op": "replace",
+      "value": {
+        "from": "the oysters, the turtle soup and the Swordfish Grenobloise.",
+        "to": "the oysters and the turtle soup."
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, item 3b): the card's own words (toasted brioche, candied citrus, hazelnut, smoke, creamy bubbles; no butter, no fish) do not support a pairing with the Swordfish Grenobloise, which the integrator's bridge had put in place of the old BBQ Lobster; the pairing leaves and the oysters, the turtle soup and the beef the card does rest on stay",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "sayIt",
+      "op": "replace",
+      "value": {
+        "from": "just enough for two with the Chateaubriand.",
+        "to": "just enough for two with the Chateaubriand at dinner."
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, item 3a): the Roasted Chateaubriand is a dinner plate only, so the Gigondas half is offered with it at dinner and a lunch or brunch answer names the Creole-Spiced Hanger Steak, which is served at lunch",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "kept.1.a",
+      "op": "replace",
+      "value": {
+        "from": "Offer the Gigondas half to a guest at lunch who asks for more red with the beef, or to anyone ordering steak who wants two or three glasses of a fuller red.",
+        "to": "Offer the Gigondas half at dinner to a guest who asks for more red with the Roasted Chateaubriand, or at lunch to anyone ordering the Creole-Spiced Hanger Steak who wants two or three glasses of a fuller red."
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, item 3a): the Roasted Chateaubriand is a dinner plate only, so the Gigondas half is offered with it at dinner and a lunch or brunch answer names the Creole-Spiced Hanger Steak, which is served at lunch",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "kept.1.a",
+      "op": "replace",
+      "value": {
+        "from": "If you are enjoying the Rhône with the Chateaubriand,",
+        "to": "If you are enjoying the Rhône with the Chateaubriand tonight,"
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, item 3a): the Roasted Chateaubriand is a dinner plate only, so the Gigondas half is offered with it at dinner and a lunch or brunch answer names the Creole-Spiced Hanger Steak, which is served at lunch",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "kept.2.a",
+      "op": "replace",
+      "value": {
+        "from": "Asked: Will it be too heavy at breakfast?\n\nAnswer: A half-bottle is two or three glasses, so it suits a long brunch for two.",
+        "to": "Asked: Will it be too heavy at lunch?\n\nAnswer: A half-bottle is two or three glasses, so it suits a long lunch of the Creole-Spiced Hanger Steak for two; at dinner it is the half for the Roasted Chateaubriand."
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, item 3a): the Roasted Chateaubriand is a dinner plate only, so the Gigondas half is offered with it at dinner and a lunch or brunch answer names the Creole-Spiced Hanger Steak, which is served at lunch",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+      "field": "goesWith",
+      "op": "replace",
+      "value": {
+        "from": "the Roasted Chateaubriand for two, a plain filet, or nothing at all",
+        "to": "the Roasted Chateaubriand for two, or nothing at all"
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, the second search by short name): a plain filet was the old Petite Filet Mignon told without its name; no filet is on the menu, so the card names the served Roasted Chateaubriand, the beef the card already pairs first",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+      "field": "parts.sides",
+      "op": "replace",
+      "value": {
+        "from": "a plain filet, the Chateaubriand, a slow toast",
+        "to": "the Chateaubriand, a slow toast"
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, the second search by short name): a plain filet was the old Petite Filet Mignon told without its name; no filet is on the menu, so the card names the served Roasted Chateaubriand, the beef the card already pairs first",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+      "field": "lines.sale",
+      "op": "replace",
+      "value": {
+        "from": "With a plain filet or nothing at all,",
+        "to": "With the Roasted Chateaubriand or nothing at all,"
+      },
+      "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck, the second search by short name): a plain filet was the old Petite Filet Mignon told without its name; no filet is on the menu, so the card names the served Roasted Chateaubriand, the beef the card already pairs first",
+      "source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
     }
   ]
 }

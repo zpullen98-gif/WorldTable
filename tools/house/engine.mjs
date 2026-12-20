@@ -392,7 +392,14 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    earlier as served: the wine lines rest on one served dish each, the components tell the old plate as past,
    and the asks whose answer changed leave under tombstones and are filed again (700 to ask becomes 698).
    pastNameProblems holds it, and "gone" is no longer a past mark. */
-export const EDITION_BUILT_AT = '2026-12-20T07:00:00.000Z';
+/* The 09:00 edition of 20 December 2026 is the recheck of that recut: a past dish told by its short name or a
+   paraphrase (the Owen, the BBQ lobster, the trifle, the Thanksgiving agnolotti, the meat pies, the Véronique,
+   the breakfast tasting's red with the petite filet) is now read by pastNameProblems through PAST_NAME_ALIASES,
+   and every served sentence it found tells the plate as past or names a served plate: the breakfast tasting
+   pours its Pierre Sparr Pinot Gris with the Gulf Shrimp & Grits and no red, the Lobster card tells the old
+   plate as past throughout, the Gigondas half offers the Chateaubriand at dinner only, the Dom Pérignon P2 no
+   longer pairs with the Swordfish Grenobloise, and no card names a plain filet. */
+export const EDITION_BUILT_AT = '2026-12-20T09:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1584,13 +1591,70 @@ export function componentPastProblems(house, isPast) {
    "<kind> <name>: past-name: <field> names <dish> as served" so spokenLineCounts counts it. A report, held at 0
    once the writers of nov-past are done. */
 export const PAST_NAME_KINDS = ['components', 'wines', 'dishes', 'cocktails', 'scenarios', 'mixUps', 'mustKnows', 'askAtLineup', 'lexicon'];
-export const PAST_NAME_MARK = /\b(?:past|earlier|no longer|filed|replac\w+|formerly|used to|retired|off the menu|left the menu|has left|have left|came off|taken off|took off|was on|were on|was served|were served|was cut|were cut)\b/i;
+export const PAST_NAME_MARK = /\b(?:past|earlier|no longer|filed|replac\w+|formerly|used to|retired|off the menu|left the menu|has left|have left|came off|taken off|took off|was on|were on|was served|were served|was cut|were cut|once|in place of|in the place|until (?:the menu of )?november|since november|do you mean)\b/i;
+/* The short names and paraphrases a server says for a past dish (the recheck of 20 December 2026: the full
+   name is rarely what is said at a table). Each is tied to its past dish by name, folded as the lint folds
+   (lower case, no accents, no punctuation: "the Owen's potato" reads "the owen s potato"), and may carry
+   `with`, words one of which the sentence must also hold ("petite filet" needs no more, a bare "filet" needs
+   "breakfast" or "tasting"). An alias is dropped when a served dish's name, description or ingredients print
+   it, so "agnolotti" or "lobster" alone is never one (the Agnolotti del Plin is served) and "sauce piquante"
+   is not once the Shrimp à la Plancha prints it. Past marks and the printed course of a served tasting pass
+   as for a full name. The table sits beside the targets the lint derives, and derives more of its own below:
+   "the Owen" from "Eggs Owen", "BBQ Lobster" from "Louisiana BBQ Lobster". */
+export const PAST_NAME_ALIASES = [
+	{ dish: 'Petite Filet Mignon', alias: 'petite filet' },
+	{ dish: 'Petite Filet Mignon', alias: 'filet', with: ['breakfast', 'tasting'] },
+	{ dish: 'Petite Filet Mignon', alias: 'chateaumar', with: ['breakfast'] },
+	{ dish: 'Petite Filet Mignon', alias: 'breakfast tasting s red' },
+	{ dish: 'Eggs Owen', alias: 'the owen' },
+	{ dish: 'Eggs Owen', alias: 'owen s short rib' },
+	{ dish: 'Eggs Owen', alias: 'owen s potato' },
+	{ dish: 'Eggs Owen', alias: 'owen s creole' },
+	{ dish: 'Eggs Owen', alias: 'hussarde and owen' },
+	{ dish: 'Eggs Owen', alias: 'sardou or owen' },
+	{ dish: 'Eggs Owen', alias: 'hussarde sardou owen' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'bbq lobster' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'the lobster' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'our lobster' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'tonight s lobster' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'with lobster' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'for lobster' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'and lobster' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'or lobster' },
+	{ dish: 'Blackberry Trifle', alias: 'the trifle' },
+	{ dish: 'Sweet Potato Agnolotti', alias: 'thanksgiving agnolotti' },
+	{ dish: 'Sweet Potato Agnolotti', alias: 'agnolotti' },
+	{ dish: 'Crawfish Meat Pies', alias: 'the meat pies' },
+	{ dish: 'Crawfish Meat Pies', alias: 'our meat pies' },
+	{ dish: 'Redfish Véronique', alias: 'the veronique' },
+	{ dish: 'Redfish Véronique', alias: 'redfish on the veronique' },
+	{ dish: 'Steak Tartare Cannoli', alias: 'tartare cannoli' }
+];
 export function pastNameProblems(house, isPast) {
 	const out = [];
 	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
 	const fold = (s) => ' ' + foldName(String(s || '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
 	const served = (house.dishes || []).filter((d) => !past(d)).map((d) => fold(d.name));
 	const targets = (house.dishes || []).filter((d) => past(d) && d.name).map((d) => ({ name: d.name, key: fold(d.name) })).filter((p) => p.key.trim() && !served.some((s) => s.includes(p.key)));
+	const kvv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : m);
+	const printedText = (house.dishes || []).filter((d) => !past(d)).map((d) => fold([d.name, kvv(d.description), ...(Array.isArray(kvv(d.ingredients)) ? kvv(d.ingredients) : [])].filter((x) => typeof x === 'string').join(' '))).join(' ');
+	const pastNames = new Map(targets.map((t) => [t.name, t]));
+	const words = (n) => fold(n).trim().split(' ').filter(Boolean);
+	const candidates = [];
+	for (const a of PAST_NAME_ALIASES) if (pastNames.has(a.dish)) candidates.push({ name: a.dish, key: fold(a.alias), with: a.with });
+	for (const t of targets) {
+		const w = words(t.name);
+		if (w[0] === 'eggs' && w.length === 2) candidates.push({ name: t.name, key: ' the ' + w[1] + ' ' });
+		if (w[0] === 'louisiana' && w.length >= 3) candidates.push({ name: t.name, key: ' ' + w.slice(1).join(' ') + ' ' });
+	}
+	const seenAlias = new Set();
+	const aliases = candidates.filter((c) => {
+		const id = c.name + '|' + c.key;
+		if (seenAlias.has(id) || !c.key.trim() || targets.some((t) => t.key === c.key)) return false;
+		seenAlias.add(id);
+		return !served.some((s) => s.includes(c.key)) && !printedText.includes(c.key);
+	}).map((c) => ({ ...c, alias: true }));
+	const allTargets = targets.concat(aliases);
 	const printedByTasting = (house.tastings || []).map((t) => fold((t.courses || []).map((c) => (c.printed || []).join(' ')).join(' ')));
 	const tasted = (t) => printedByTasting.some((p) => p.includes(t.key));
 	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes']);
@@ -1600,19 +1664,25 @@ export function pastNameProblems(house, isPast) {
 			for (const sentence of sentences(v)) {
 				if (!sentence.trim() || PAST_NAME_MARK.test(sentence)) continue;
 				const f = fold(sentence);
-				for (const t of targets) {
-					if (!f.includes(t.key)) continue;
-					if (/\b(?:course|tasting)\b/i.test(sentence) && tasted(t)) continue;
+				const said = new Set();
+				for (const t of allTargets) {
+					if (!f.includes(t.key) || said.has(t.name)) continue;
+					if (t.with && !t.with.some((w) => f.includes(' ' + w))) continue;
+					if (/\b(?:course|tasting)\b/i.test(sentence) && tasted(pastNames.get(t.name))) continue;
+					said.add(t.name);
 					out.push(`${kind} ${label}: past-name: ${path} names ${t.name} as served`);
 				}
 			}
 		} else if (Array.isArray(v)) v.forEach((x, i) => walk(kind, rec, label, `${path}.${i}`, x));
 		else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (!SKIP.has(k) && !/Ids?$/.test(k)) walk(kind, rec, label, path ? `${path}.${k}` : k, x);
 	};
+	const pastIds = new Set([...(house.dishes || []), ...(house.wines || []), ...(house.cocktails || [])].filter((r) => past(r)).map((r) => r.id));
 	for (const kind of PAST_NAME_KINDS) {
 		for (const r of house[kind] || []) {
 			if (past(r)) continue;
-			walk(kind, r, String(r.name || r.term || r.id || r.question || '').slice(0, 80), '', r);
+			/* A card filed with past items only is a card of the past: its title is its topic, not a claim. */
+			const titled = kind === 'components' && (r.itemIds || []).length && r.itemIds.every((id) => pastIds.has(id));
+			walk(kind, r, String(r.name || r.term || r.id || r.question || '').slice(0, 80), '', titled ? { ...r, name: '' } : r);
 		}
 	}
 	return out;

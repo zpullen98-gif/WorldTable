@@ -722,7 +722,10 @@ describe('the past name lint (nov-past, December 2026)', () => {
 		{ id: 'd3', name: 'Eggs Hussarde', section: 'Starters', description: 'Marchand de vin' },
 		{ id: 'd4', name: 'Agnolotti del Plin', section: 'Entrées' },
 		{ id: 'd5', name: 'Sweet Potato Agnolotti', section: 'Past menu items' },
-		{ id: 'd6', name: 'Succotash', section: 'Past menu items' }
+		{ id: 'd6', name: 'Succotash', section: 'Past menu items' },
+		{ id: 'd7', name: 'Louisiana BBQ Lobster', section: 'Past menu items' },
+		{ id: 'd8', name: 'Petite Filet Mignon', section: 'Past menu items' },
+		{ id: 'd10', name: 'Crawfish Meat Pies', section: 'Past menu items' }
 	];
 	const tastings = [{ id: 't1', name: 'Dinner Tasting Menu', courses: [{ n: 1, printed: ['Succotash, Nueske’s Bacon'] }] }];
 	const base = { dishes, tastings, wines: [], cocktails: [], scenarios: [], mixUps: [], mustKnows: [], askAtLineup: [], lexicon: [], components: [] };
@@ -732,6 +735,37 @@ describe('the past name lint (nov-past, December 2026)', () => {
 	it('derives its targets from the pack: a past dish no served dish shares, and not the Agnolotti the house serves', () => {
 		expect(run({ components: [comp('Poured with the Agnolotti del Plin.')] })).toEqual([]);
 		expect(run({ components: [comp('Sweet Potato Agnolotti sit beside it.')] })).toEqual(['components Test card: past-name: explain.value names Sweet Potato Agnolotti as served']);
+	});
+
+	it('reads a short name or paraphrase of a past dish as the dish, from the alias table and the derived forms', () => {
+		const one = (text: string) => run({ components: [comp(text)] });
+		expect(one('It goes under the Owen as well.')).toEqual(['components Test card: past-name: explain.value names Eggs Owen as served']);
+		expect(one('Ask the chef how the Owen’s potato is cooked.')).toHaveLength(1);
+		expect(one('Pour it with the BBQ lobster.')).toEqual(['components Test card: past-name: explain.value names Louisiana BBQ Lobster as served']);
+		expect(one('Where does tonight’s lobster come from?')).toHaveLength(1);
+		expect(one('The breakfast tasting’s red with the petite filet.')).toEqual(['components Test card: past-name: explain.value names Petite Filet Mignon as served']);
+		expect(one('We poured the filet at breakfast.')).toHaveLength(1);
+		expect(one('Our Thanksgiving agnolotti hold sweet potato.')).toEqual(['components Test card: past-name: explain.value names Sweet Potato Agnolotti as served']);
+		expect(one('Offer the trifle.')).toEqual(['components Test card: past-name: explain.value names Blackberry Trifle as served']);
+		expect(one('Is the crawfish tail meat in the meat pies from Louisiana?')).toEqual(['components Test card: past-name: explain.value names Crawfish Meat Pies as served']);
+	});
+
+	it('does not read what is only the word: a bare lobster, a bare filet, Owen Brennan, an English trifle, the agnolotti the house serves', () => {
+		for (const text of ['Lobster is a clawed crustacean.', 'Restaurants buy live lobsters by air.', 'A filet is a cut of beef.', 'Owen Brennan opened the house in 1946.', 'A trifle is an English pudding.', 'Agnolotti are a filled pasta of Piedmont.', 'Pour it with the agnolotti.', 'Natchitoches meat pies are fried.']) {
+			expect(run({ components: [comp(text)] })).toEqual([]);
+		}
+	});
+
+	it('drops an alias a served dish prints, whole, so a served Trifle Cup frees "the trifle"', () => {
+		const served = [...dishes, { id: 'd9', name: 'The Trifle Cup', section: 'Desserts' }];
+		expect(run({ dishes: served, components: [comp('Offer the trifle.')] })).toEqual([]);
+		expect(run({ dishes: served, components: [comp('Pour it with the BBQ lobster.')] })).toHaveLength(1);
+	});
+
+	it('lets a short name pass when the sentence says the plate is past or what changed', () => {
+		expect(run({ components: [comp('The Owen’s potato was on the plate until November, now a past dish.')] })).toEqual([]);
+		expect(run({ components: [comp('Gulf Shrimp & Grits took the course in place of the petite filet.')] })).toEqual([]);
+		expect(run({ components: [comp('Do you mean the Owen?')] })).toEqual([]);
 	});
 
 	it('reads every served kind, string by string', () => {

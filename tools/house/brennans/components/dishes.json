@@ -99,10 +99,10 @@
       "kind": "story",
       "name": "The 80th year and the $80 tastings",
       "say": "",
-      "explain": "2026 is Brennan's eightieth year, and the house marks it with two tasting menus at $80 through the year. The Traditional Breakfast includes tasting portions and every listed drink: a Brandy Milk Punch, the Baked Apple, turtle soup or gumbo with a Bloody Bull, Eggs Hussarde with Champagne, the Petite Filet with a red, and Bananas Foster at the table.\n\nThe dinner tasting runs from the Bloody Bull Oysters through the Tuna Crudo, the Redfish Bouillabaisse and the Rohan duck with brûléed satsuma to the Dark Chocolate Crémeux, with a $120 wine pairing in four ounce pours.\n\nRead the printed card at lineup: the guide and the live pages disagree on some pours and on the duck course, so quote only what is in your hand that day.",
+      "explain": "2026 is Brennan's eightieth year, and the house marks it with two tasting menus at $80 through the year. The Traditional Breakfast includes tasting portions and every listed drink: a Brandy Milk Punch, the Baked Apple, turtle soup or gumbo with a Bloody Bull, Eggs Hussarde with Champagne, Gulf Shrimp & Grits with Pinot Gris, and Bananas Foster at the table.\n\nThe dinner tasting runs from the Bloody Bull Oysters through the Tuna Crudo, the Redfish Bouillabaisse and the Rohan duck with brûléed satsuma to the Dark Chocolate Crémeux, with a $120 wine pairing in four ounce pours.\n\nRead the printed card at lineup: the guide and the live pages disagree on some pours and on the duck course, so quote only what is in your hand that day.",
       "card": {
         "front": "What does the $80 Traditional Breakfast include?",
-        "back": "Tasting portions of every course and all its listed drinks: milk punch, Baked Apple, soup with a Bloody Bull, Hussarde with Champagne, filet with red, Bananas Foster."
+        "back": "Tasting portions of every course and all its listed drinks: milk punch, Baked Apple, soup with a Bloody Bull, Hussarde with Champagne, shrimp and grits with Pinot Gris, Bananas Foster."
       },
       "items": [
         "Baked Apple",
@@ -204,7 +204,7 @@
       "kind": "story",
       "name": "Escoffier and the mother sauces",
       "say": "",
-      "explain": "Auguste Escoffier, the chef who codified French restaurant cooking in Le Guide Culinaire (1903), organised sauces into families built on four base sauces: espagnole, velouté, béchamel and tomate. Kitchens now add hollandaise and teach five mother sauces; every other classical sauce is a daughter, built by adding to one of them.\n\nBrennan's menus read like a lesson in the hollandaise family: plain hollandaise on the Hussarde and Owen, béarnaise on the breakfast hanger, Choron on the Sardou, Foyot on the Chateaubriand. The marchand de vin and bordelaise come from the brown side.\n\nThe guide's own advice is that the sauce usually matters more than the protein, for the guest and for the wine. Learn the sauce on each plate first and the rest of the description follows.",
+      "explain": "Auguste Escoffier, the chef who codified French restaurant cooking in Le Guide Culinaire (1903), organised sauces into families built on four base sauces: espagnole, velouté, béchamel and tomate. Kitchens now add hollandaise and teach five mother sauces; every other classical sauce is a daughter, built by adding to one of them.\n\nBrennan's menus read like a lesson in the hollandaise family: plain hollandaise on the Hussarde, béarnaise on the breakfast hanger, Choron on the Sardou, Foyot on the Chateaubriand. The marchand de vin and bordelaise come from the brown side.\n\nThe guide's own advice is that the sauce usually matters more than the protein, for the guest and for the wine. Learn the sauce on each plate first and the rest of the description follows.",
       "card": {
         "front": "Name the five French mother sauces.",
         "back": "Espagnole, velouté, béchamel, tomate and hollandaise. Our egg dishes and steaks use the hollandaise family: hollandaise, béarnaise, Choron and Foyot."
@@ -314,7 +314,7 @@
       "explain": "Marchand de vin means wine merchant. In classical French cooking it is shallots reduced in red wine with a brown stock or demi-glace. New Orleans made its own version: onion and plenty of garlic in place of the shallot, often ham and mushrooms, beef stock and red wine, frequently bound with a roux into a glossy brown sauce. Antoine's made it famous in the city.\n\nThe guide's best wording is a savoury red wine and mushroom sauce; calling it a bare reduction undersells it.\n\nOn the Eggs Hussarde it is the dark, winey half of the two sauces, under the egg; the Eggs Owen, now a past dish, carried it as well. Whether tonight's sauce carries ham or mushroom is a question for the chef before you promise either.",
       "card": {
         "front": "What is marchand de vin sauce?",
-        "back": "The wine merchant’s sauce: a savoury red wine and mushroom brown sauce, New Orleans style, under the egg on the Hussarde and Owen. Confirm ham with the chef."
+        "back": "The wine merchant’s sauce: a savoury red wine and mushroom brown sauce, New Orleans style, under the egg on the Hussarde. Confirm ham with the chef."
       },
       "items": [
         "Eggs Hussarde"
@@ -982,7 +982,7 @@
       "explain": "Brown butter, beurre noisette in French, is butter cooked past melting until its milk solids toast to the colour of hazelnuts and it smells nutty and sweet. It must be stopped at that moment, often with lemon or vinegar, because a few seconds more and it burns bitter.\n\nThat nutty depth is why it appears across our menus in different forms.\n\nOn the Louisiana Crab Claws it becomes a warm brown butter vinaigrette, sharpened with acid; the spinach in the Turtle Soup is wilted in brown butter; and the financiers in the Blackberry Trifle, now a past dish, were made with it, which is what made them taste buttery rather than cakey.",
       "card": {
         "front": "What is brown butter, and where do we use it?",
-        "back": "Butter cooked until its milk solids toast nutty, beurre noisette, stopped with acid: the crab claws’ vinaigrette, the turtle soup’s spinach, the trifle’s financiers."
+        "back": "Butter cooked until its milk solids toast nutty, beurre noisette, stopped with acid: the crab claws’ vinaigrette, the turtle soup’s spinach and the financiers of the past Blackberry Trifle."
       },
       "items": [
         "Louisiana Crab Claws",
@@ -1152,7 +1152,7 @@
       "kind": "ingredient",
       "name": "Filet mignon",
       "say": "fee-LAY meen-YOHN",
-      "explain": "Filet mignon is a small steak cut from the narrow end of the beef tenderloin, the muscle along the spine that does almost no work. That makes it the most tender cut on the animal and also one of the mildest, so it relies on its sauce and garnish for savour.\n\nA petite filet is a small portion that cooks quickly: seared hard, finished gently and rested for a few minutes so the juices settle.\n\nOn the Traditional Breakfast it is the fourth course, with a crisp potato rösti, garlic spinach and a 4 oz pour of Côtes du Rhône. Take the guest's temperature when you take the tasting order, not when the course fires.",
+      "explain": "Filet mignon is a small steak cut from the narrow end of the beef tenderloin, the muscle along the spine that does almost no work. That makes it the most tender cut on the animal and also one of the mildest, so it relies on its sauce and garnish for savour.\n\nA small filet portion cooks quickly: seared hard, finished gently and rested for a few minutes so the juices settle.\n\nThe Petite Filet Mignon, now a past dish, was the fourth course of the Traditional Breakfast until November 2026, with a crisp potato rösti, garlic spinach and a 4 oz pour of Côtes du Rhône; Gulf Shrimp & Grits has the course now.",
       "card": {
         "front": "When was the temperature taken for the Petite Filet, now a past dish?",
         "back": "With the tasting order, at the start. Filet mignon is the tender, mild narrow end of the tenderloin; the Petite Filet Mignon, now a past dish, came with rösti, garlic spinach and Côtes du Rhône."
@@ -1211,7 +1211,7 @@
       "kind": "ingredient",
       "name": "Lobster",
       "say": "",
-      "explain": "Lobster on a New Orleans menu comes from the cold waters of the North Atlantic; the Gulf has spiny lobsters but no clawed lobster. The meat is sweet, firm and rich, and it toughens quickly if it boils, so kitchens usually blanch and shell it first, then finish it gently in a sauce.\n\nNew Orleans cooks have long dressed it in local styles, and here it wears the city's barbecue shrimp sauce.\n\nOn the dinner tasting's Louisiana BBQ Lobster, now a past dish, it sat on a white bean stew with 'nduja. The guide asks you to confirm the night's BBQ sauce at lineup, because the house's version has changed over the years.",
+      "explain": "Lobster on a New Orleans menu comes from the cold waters of the North Atlantic; the Gulf has spiny lobsters but no clawed lobster. The meat is sweet, firm and rich, and it toughens quickly if it boils, so kitchens usually blanch and shell it first, then finish it gently in a sauce.\n\nNew Orleans cooks have long dressed it in local styles, and on the dinner tasting's past dish it wore the city's barbecue shrimp sauce.\n\nOn the dinner tasting's Louisiana BBQ Lobster, now a past dish, it sat on a white bean stew with 'nduja. The guide asked for the night's BBQ sauce to be confirmed at lineup, because the house's version had changed over the years.",
       "card": {
         "front": "Where did the lobster on the past BBQ Lobster come from?",
         "back": "Clawed lobster comes from the cold North Atlantic, not the Gulf. The Louisiana BBQ Lobster, now a past dish, was finished gently in New Orleans BBQ sauce over a white bean and ’nduja stew."
@@ -1255,7 +1255,7 @@
       "explain": "A white bean stew is dried white beans soaked and simmered slowly with aromatics and stock until they are creamy but still whole, the idea behind a French cassoulet or a pot of Louisiana beans. The beans drink up fat and flavour, so they make a soft bed for something rich.\n\nKept loose and spoonable, the stew catches the sauce from whatever sits on top.\n\nUnder the Louisiana BBQ Lobster, now a past dish, it carried 'nduja, so the beans were creamy, porky and gently hot, and the buttery BBQ sauce ran into them. Whether the 'nduja is cooked into the beans or added as a finishing spoonful is a good question for the chef.",
       "card": {
         "front": "What sat under the Louisiana BBQ Lobster, now a past dish?",
-        "back": "A creamy white bean stew with ’nduja, like a spicy Calabrian cousin of Louisiana beans; it caught the buttery BBQ sauce from the lobster."
+        "back": "A creamy white bean stew with ’nduja, like a spicy Calabrian cousin of Louisiana beans; it caught the buttery BBQ sauce from the lobster of the past dish."
       },
       "items": [
         "Louisiana BBQ Lobster"
@@ -1371,7 +1371,7 @@
       "kind": "ingredient",
       "name": "Blackberry and lemon curds",
       "say": "",
-      "explain": "A fruit curd is a cooked spread of fruit juice, sugar, egg yolks and butter, stirred over gentle heat until it thickens to coat a spoon, then chilled until set. Lemon curd is the British classic; blackberry curd uses the purée of the fruit, which gives a deep purple colour and a tart, jammy taste.\n\nCurds are richer and sharper than jam and silkier than custard.\n\nIn the Blackberry Trifle, now a past dish, the two curds were the bright, tart layers, purple and yellow, that kept the dessert from tasting sugary. They are made ahead and set cold, so the trifle can be built quickly to order. The service note lists what the curds contain.",
+      "explain": "A fruit curd is a cooked spread of fruit juice, sugar, egg yolks and butter, stirred over gentle heat until it thickens to coat a spoon, then chilled until set. Lemon curd is the British classic; blackberry curd uses the purée of the fruit, which gives a deep purple colour and a tart, jammy taste.\n\nCurds are richer and sharper than jam and silkier than custard.\n\nIn the Blackberry Trifle, now a past dish, the two curds were the bright, tart layers, purple and yellow, that kept the dessert from tasting sugary. They are made ahead and set cold, so the past trifle could be built quickly to order. The service note lists what the curds contain.",
       "card": {
         "front": "What is a fruit curd?",
         "back": "Fruit juice, sugar, egg yolks and butter cooked until thick and set cold: tart, rich and silky. Blackberry and lemon curds were the bright layers of the Blackberry Trifle, now a past dish."
@@ -2501,7 +2501,7 @@
       "kind": "story",
       "name": "Véronique",
       "say": "vay-ro-NEEK",
-      "explain": "À la Véronique means served with grapes. The classic is Sole Véronique, traditionally credited to Auguste Escoffier at the Carlton in London and named for André Messager's comic opera Véronique: poached sole in a creamy sauce with peeled green muscat grapes, glazed under the grill.\n\nDates and the chef's name vary between tellings, so frame it as a story.\n\nOur Redfish Véronique, now a past dish, made three changes: Gulf redfish for sole, a preserved lemon beurre blanc for the creamy sauce, and grapes pickled in hibiscus instead of fresh. It is also the third course of the dinner tasting, with a red Burgundy pour.",
+      "explain": "À la Véronique means served with grapes. The classic is Sole Véronique, traditionally credited to Auguste Escoffier at the Carlton in London and named for André Messager's comic opera Véronique: poached sole in a creamy sauce with peeled green muscat grapes, glazed under the grill.\n\nDates and the chef's name vary between tellings, so frame it as a story.\n\nOur Redfish Véronique, now a past dish, made three changes: Gulf redfish for sole, a preserved lemon beurre blanc for the creamy sauce, and grapes pickled in hibiscus instead of fresh. It was the third course of the dinner tasting, with a red Burgundy pour, until November 2026.",
       "card": {
         "front": "What does Véronique mean on a menu?",
         "back": "With grapes, after Sole Véronique, credited to Escoffier and named for an opera. The Redfish Véronique, now a past dish, was redfish, hibiscus-pickled grapes and preserved lemon beurre blanc."
@@ -5065,7 +5065,7 @@
           "Its slow, warming heat comes from piperine; chilli heat comes from a different compound."
         ],
         "notes": [
-          "Say peppery, not hot, for the barbecue sauce on the Louisiana Oysters and the BBQ Lobster: black pepper warms, it does not burn.",
+          "Say peppery, not hot, for the barbecue sauce on the Louisiana Oysters, as it was on the past BBQ Lobster: black pepper warms, it does not burn.",
           "A mignonette is named for its cracked pepper; mignonnette is the French word for that coarse crack. We print none now.",
           "No grade or supplier is printed: never name Tellicherry or any brand as the house pepper."
         ],
@@ -5189,7 +5189,7 @@
         "who": "Worcestershire sauce, the Worcester original of Lea & Perrins (the menu names no brand)",
         "where": "Worcester, England; made on Midland Road since 1897",
         "founded": "1837 (the chemists' partnership dates from 1823)",
-        "history": "Worcestershire sauce began with two chemists of Broad Street, Worcester, John Wheeley Lea and William Henry Perrins, partners from 1823. The company's story says a governor of Bengal, Lord Sandys, brought a recipe home from India and asked them to make it up, and that the first batch was so harsh it was left in casks and forgotten until it had mellowed; the firm itself allows that the recipe's origin is unclear, and the story is tradition rather than record. The sauce went on sale in 1837, by some accounts reaching the public in 1838 once the casks had matured.\n\nIt has been made in a factory on Midland Road in Worcester since 1897. The company passed to HP Foods in 1930 and, with HP, to Heinz in 2005. The British bottle lists malt vinegar, spirit vinegar, molasses, sugar, salt, anchovies, tamarind extract, onion, garlic, spices and flavourings; the American bottle is built on distilled white vinegar and molasses and lists anchovies too.\n\nIn New Orleans it is the savoury depth of barbecue shrimp, the Pascal's Manale pan sauce of 1954, and so of the barbecue sauce on our Louisiana Oysters and BBQ Lobster. The menus print no brand, and whether the house sauce uses it at all is the chef's to confirm.",
+        "history": "Worcestershire sauce began with two chemists of Broad Street, Worcester, John Wheeley Lea and William Henry Perrins, partners from 1823. The company's story says a governor of Bengal, Lord Sandys, brought a recipe home from India and asked them to make it up, and that the first batch was so harsh it was left in casks and forgotten until it had mellowed; the firm itself allows that the recipe's origin is unclear, and the story is tradition rather than record. The sauce went on sale in 1837, by some accounts reaching the public in 1838 once the casks had matured.\n\nIt has been made in a factory on Midland Road in Worcester since 1897. The company passed to HP Foods in 1930 and, with HP, to Heinz in 2005. The British bottle lists malt vinegar, spirit vinegar, molasses, sugar, salt, anchovies, tamarind extract, onion, garlic, spices and flavourings; the American bottle is built on distilled white vinegar and molasses and lists anchovies too.\n\nIn New Orleans it is the savoury depth of barbecue shrimp, the Pascal's Manale pan sauce of 1954, and so of the barbecue sauce on our Louisiana Oysters and, until November 2026, the BBQ Lobster, now a past dish. The menus print no brand, and whether the house sauce uses it at all is the chef's to confirm.",
         "facts": [
           "First sold in 1837 by the Worcester chemists John Wheeley Lea and William Henry Perrins, partners since 1823.",
           "The Lord Sandys story, a recipe brought home from Bengal, is company tradition; the recipe's origin is unclear.",
@@ -5289,7 +5289,7 @@
       "kind": "ingredient",
       "name": "Eggs",
       "say": "",
-      "explain": "The egg is the breakfast kitchen's first ingredient: a white of water and protein around a yolk of fat, protein and lecithin, the emulsifier that lets a yolk hold butter in a hollandaise. The fresher the egg, the tighter the white holds when poached, and a hen that forages lays a deeper orange yolk.\n\nOur menus cook eggs many ways: soft poached on the Hussarde and the Sardou, soft-boiled on the Owen, sunny-side up on the waffle and the breakfast hanger, folded into the Crab & Corn Omelette, any style as a side, grated hard-boiled over the Turtle Soup, and cured and grated over the tartare cannoli. The yolk also makes the hollandaise, béarnaise, Choron and Foyot.\n\nThe menus name Vital Farms on the breakfast hanger and, on the fall sheet, the fall tartare's yolk; whose eggs go into the other plates is a question for the chef. Dietary questions go to the service note and the kitchen.",
+      "explain": "The egg is the breakfast kitchen's first ingredient: a white of water and protein around a yolk of fat, protein and lecithin, the emulsifier that lets a yolk hold butter in a hollandaise. The fresher the egg, the tighter the white holds when poached, and a hen that forages lays a deeper orange yolk.\n\nOur menus cook eggs many ways: soft poached on the Hussarde and the Sardou, sunny-side up on the waffle and the breakfast hanger, folded into the Crab & Corn Omelette, any style as a side, grated hard-boiled over the Turtle Soup. The yolk also makes the hollandaise, béarnaise, Choron and Foyot.\n\nThe menus name Vital Farms on the breakfast hanger and, on the fall sheet, the fall tartare's yolk; whose eggs go into the other plates is a question for the chef. Dietary questions go to the service note and the kitchen.",
       "card": {
         "front": "How many ways do we cook eggs, and whose eggs are they?",
         "back": "Poached, soft-boiled, sunny-side up, folded, any style, grated and cured, and the yolk makes four sauces. Vital Farms is printed on the breakfast hanger and the fall tartare's yolk; ask the chef about the rest."
@@ -5506,10 +5506,10 @@
       "kind": "ingredient",
       "name": "Red wine in the kitchen",
       "say": "",
-      "explain": "Red wine in a pan does three things: its acid brightens, its tannin and colour deepen a sauce, and as it reduces its fruit concentrates into something savoury and winey. Boiling drives off most of the alcohol but never all of it, and a sauce reduced by half carries the wine's character strongly, so a thin, sharp wine makes a thin, sharp sauce.\n\nTwo of our plates are built on it. The marchand de vin, the wine merchant's sauce under the eggs on the Hussarde and the Owen, is red wine cooked with aromatics and beef stock into a glossy brown sauce. The short rib on the Eggs Owen, now a past dish, was braised in red wine for hours, and the braising liquid, skimmed and reduced, became the gravy the débris fell into.\n\nWhich wine the kitchen cooks with is not printed. A guest who avoids alcohol should know both plates carry it, as the service note says.",
+      "explain": "Red wine in a pan does three things: its acid brightens, its tannin and colour deepen a sauce, and as it reduces its fruit concentrates into something savoury and winey. Boiling drives off most of the alcohol but never all of it, and a sauce reduced by half carries the wine's character strongly, so a thin, sharp wine makes a thin, sharp sauce.\n\nTwo of our plates were built on it. The marchand de vin, the wine merchant's sauce under the eggs on the Hussarde, is red wine cooked with aromatics and beef stock into a glossy brown sauce. The short rib on the Eggs Owen, now a past dish, was braised in red wine for hours, and the braising liquid, skimmed and reduced, became the gravy the débris fell into.\n\nWhich wine the kitchen cooks with is not printed. A guest who avoids alcohol should know both plates carry it, as the service note says.",
       "card": {
         "front": "Which plates carry red wine, and where is it?",
-        "back": "Eggs Hussarde: the marchand de vin is a red wine and mushroom sauce; the Owen's short rib, a past dish, was braised in red wine. Tell a guest who avoids alcohol."
+        "back": "Eggs Hussarde: the marchand de vin is a red wine and mushroom sauce; the short rib of the past Eggs Owen was braised in red wine. Tell a guest who avoids alcohol."
       },
       "items": [
         "Eggs Hussarde"
@@ -5532,7 +5532,7 @@
       "explain": "Mushrooms give a kitchen savour without meat: their glutamates are the same source of depth that aged cheese and cured ham carry, and cooking concentrates it. Sweated in butter they give up their water and brown; sliced into a brown sauce they deepen its flavour.\n\nThe marchand de vin on the Eggs Hussarde (and on the Eggs Owen, now a past dish) is, in the guide's best words, a savoury red wine and mushroom sauce, and Brennan's own published recipe sweats mushrooms with onion, shallot and garlic before the stock and wine go in. Whether tonight's sauce carries them, and which kind, is a question for the chef before you promise it.\n\nNamed mushrooms stand on two other plates with cards of their own: the preserved shiitake on the Blackened Tofu and the dinner side Maggie's Mushrooms, whose varieties are learnt at lineup.",
       "card": {
         "front": "Where are mushrooms on our menus?",
-        "back": "Inside the marchand de vin on the Hussarde and the Owen, a red wine and mushroom sauce to confirm with the chef; preserved shiitake on the Blackened Tofu; and the Maggie's Mushrooms side."
+        "back": "Inside the marchand de vin on the Hussarde, a red wine and mushroom sauce to confirm with the chef; preserved shiitake on the Blackened Tofu; and the Maggie's Mushrooms side."
       },
       "items": [
         "Eggs Hussarde",
@@ -5558,7 +5558,7 @@
       "explain": "Spinach is a tender leaf that is mostly water: a pan heaped with it wilts to a few spoonfuls in a minute, and it must be squeezed hard or it waters down whatever it joins. Its flavour is mineral and faintly bitter, which is why butter, cream and garlic suit it so well.\n\nWe serve it three ways. Creamed, under the eggs on the Sardou with Parmesan and as a breakfast side, it is cooked down in cream until silky, as the guide says. Wilted with garlic, as it was beside the Petite Filet Mignon, now a past dish, it stays light and green. Wilted in brown butter and folded through the Turtle Soup, it turns nutty.\n\nWhether the side and the Sardou's spinach are one preparation, and whether either carries stock, is confirmed with the kitchen for a guest who asks about meat. Dietary questions go to the service note and the kitchen.",
       "card": {
         "front": "How do we serve spinach, and what should you confirm?",
-        "back": "Creamed under the Eggs Sardou and as a side, wilted with garlic beside the filet, and in brown butter through the turtle soup. Confirm stock and Parmesan with the kitchen."
+        "back": "Creamed under the Eggs Sardou and as a side, wilted with garlic, as it was beside the past Petite Filet Mignon, and in brown butter through the turtle soup. Confirm stock and Parmesan with the kitchen."
       },
       "items": [
         "Eggs Sardou",
@@ -5608,10 +5608,10 @@
       "kind": "ingredient",
       "name": "Potatoes",
       "say": "",
-      "explain": "Potatoes divide into two families. Starchy ones, the russets, bake fluffy and fry crisp; waxy ones, the fingerlings and new potatoes, hold their shape and stay creamy when boiled. A kitchen chooses by the job.\n\nOurs do many jobs. The Brabant potatoes are cubes fried golden and tossed in garlic butter and parsley, the breakfast side and the children's partner for shrimp and grilled cheese. The past Eggs Owen carried a Creole-spiced potato with the short rib. The breakfast hanger has a smoked potato pavé of thin layers pressed and seared; the past Petite Filet Mignon had a rösti of grated potato fried into a cake; the past Redfish Véronique, braised leeks and fingerlings; the past Steak Tartare Cannoli, a fried potato shell. Fries come with the Roost's pink sauce and the children's dinners.\n\nHow the Creole-spiced potato on the Owen is cut and cooked is not printed; ask the chef before you describe it.",
+      "explain": "Potatoes divide into two families. Starchy ones, the russets, bake fluffy and fry crisp; waxy ones, the fingerlings and new potatoes, hold their shape and stay creamy when boiled. A kitchen chooses by the job.\n\nOurs do many jobs. The Brabant potatoes are cubes fried golden and tossed in garlic butter and parsley, the breakfast side and the children's partner for shrimp and grilled cheese. The past Eggs Owen carried a Creole-spiced potato with the short rib. The breakfast hanger has a smoked potato pavé of thin layers pressed and seared; the past Petite Filet Mignon had a rösti of grated potato fried into a cake; the past Redfish Véronique, braised leeks and fingerlings; the past Steak Tartare Cannoli, a fried potato shell. Fries come with the Roost's pink sauce and the children's dinners.\n\nHow the Creole-spiced potato of the past Eggs Owen was cut and cooked was never printed, so do not describe it.",
       "card": {
         "front": "How many ways do potatoes appear on our menus?",
-        "back": "Brabant cubes, the Owen's Creole-spiced potato, the smoked pavé, the rösti, fingerlings with the redfish, the tartare's fried potato shell and fries. Ask the chef how the Owen's potato is cooked."
+        "back": "Brabant cubes, the smoked pavé, the rösti, fingerlings with the redfish, the tartare's fried potato shell and fries. The past Eggs Owen's Creole-spiced potato is no longer made."
       },
       "items": [
         "Brabant Potatoes",
@@ -5933,7 +5933,7 @@
       "kind": "technique",
       "name": "Stock and glace",
       "say": "",
-      "explain": "Stock is water in which bones and aromatics have simmered for hours, strained and skimmed: the savoury liquid most sauces, soups and braises are built on. Brown stock, from roasted bones, is deep and gelatinous; chicken and fish stocks are lighter. Reduced hard, brown stock becomes glace de viande, GLAHS duh vee-AHND, a syrup that sets firm when cold and deepens any sauce.\n\nEscoffier built his sauce families on stock, and our brown sauces do: the marchand de vin under the Hussarde and the Owen is red wine and beef stock, the short rib braise is wine and stock, and sauce Foyot on the Chateaubriand is béarnaise with meat glaze whisked in. Stock also underlies the gumbo, the turtle soup, the Creole sauce, the braised leeks and, likely, the lobster's white bean stew.\n\nWhich stocks the kitchen keeps, and whether a vegetable plate touches one, is the chef's answer. Dietary questions go to the service note and the kitchen.",
+      "explain": "Stock is water in which bones and aromatics have simmered for hours, strained and skimmed: the savoury liquid most sauces, soups and braises are built on. Brown stock, from roasted bones, is deep and gelatinous; chicken and fish stocks are lighter. Reduced hard, brown stock becomes glace de viande, GLAHS duh vee-AHND, a syrup that sets firm when cold and deepens any sauce.\n\nEscoffier built his sauce families on stock, and our brown sauces do: the marchand de vin under the Hussarde is red wine and beef stock, and sauce Foyot on the Chateaubriand is béarnaise with meat glaze whisked in. Stock also underlies the gumbo, the turtle soup, the Creole sauce, the braised leeks and, likely, the white bean stew of the past Louisiana BBQ Lobster.\n\nWhich stocks the kitchen keeps, and whether a vegetable plate touches one, is the chef's answer. Dietary questions go to the service note and the kitchen.",
       "card": {
         "front": "What is stock, and what is a glace?",
         "back": "Stock is bones and aromatics simmered for hours and strained, the base of our brown sauces, soups and braises; glace is brown stock reduced to a syrup, the richness in sauce Foyot."
@@ -6271,7 +6271,7 @@
       "kind": "technique",
       "name": "Steak temperatures, rare to well done",
       "say": "",
-      "explain": "A steak's temperature is the first thing a server writes on the ticket. Rare is a cool red centre; medium-rare a warm red centre, about 130 to 135°F inside; medium pink and warm; medium-well a trace of pink; well done cooked through and grey. The federal guidance for a whole cut of beef is 145°F with a three minute rest, and cooking below that, as most steak houses do, is a stated preference. A cook pulls the meat early because it keeps cooking as it rests, rising 5 to 15°F.\n\nOur hangers are at their best medium-rare to medium: past medium the loose grain tightens and tastes of liver. The Chateaubriand serves two, so ask the temperature once for the table, and the Petite Filet's temperature is taken with the tasting order, not when the course fires. Take it as you take the order, repeat it back, and write it down.",
+      "explain": "A steak's temperature is the first thing a server writes on the ticket. Rare is a cool red centre; medium-rare a warm red centre, about 130 to 135°F inside; medium pink and warm; medium-well a trace of pink; well done cooked through and grey. The federal guidance for a whole cut of beef is 145°F with a three minute rest, and cooking below that, as most steak houses do, is a stated preference. A cook pulls the meat early because it keeps cooking as it rests, rising 5 to 15°F.\n\nOur hangers are at their best medium-rare to medium: past medium the loose grain tightens and tastes of liver. The Chateaubriand serves two, so ask the temperature once for the table. Take it as you take the order, repeat it back, and write it down.",
       "card": {
         "front": "What is medium-rare, and where is a hanger steak at its best?",
         "back": "A warm red centre, about 130 to 135°F. The hangers are best medium-rare to medium; past medium they tighten and taste of liver. Write the temperature on the ticket."
@@ -6411,7 +6411,7 @@
       "kind": "technique",
       "name": "Searing and the Maillard reaction",
       "say": "my-YAR",
-      "explain": "Searing is the hard, hot start that gives meat its crust. The surface is patted dry, because water holds a pan at the boil and nothing browns until it has gone, then laid in a smoking pan and left alone until it releases. The brown is the Maillard reaction, my-YAR, named for the French chemist who described it in 1912: at roughly 140 to 165 C the meat's amino acids and sugars react into hundreds of new flavour compounds and the dark pigments of a crust. It does not seal in juices, an old story, but it is where most of a steak's savour comes from.\n\nOur hangers are cooked hot and fast, the Petite Filet is seared hard and finished gently, the Owen's short rib is seared before it braises, a roast like the Chateaubriand is usually seared first, and blackening is searing taken to its edge, a spice crust set in seconds on the Blackened Tofu.",
+      "explain": "Searing is the hard, hot start that gives meat its crust. The surface is patted dry, because water holds a pan at the boil and nothing browns until it has gone, then laid in a smoking pan and left alone until it releases. The brown is the Maillard reaction, my-YAR, named for the French chemist who described it in 1912: at roughly 140 to 165 C the meat's amino acids and sugars react into hundreds of new flavour compounds and the dark pigments of a crust. It does not seal in juices, an old story, but it is where most of a steak's savour comes from.\n\nOur hangers are cooked hot and fast, the past Petite Filet was seared hard, finished gently, the past Eggs Owen's short rib before it braised, a roast like the Chateaubriand is usually seared first, and blackening is searing taken to its edge, a spice crust set in seconds on the Blackened Tofu.",
       "card": {
         "front": "What is the Maillard reaction, and why pat meat dry first?",
         "back": "The browning of amino acids and sugars on a hot, dry surface into a crust's flavour, described by Maillard in 1912; water holds the pan at the boil, so nothing browns until it has gone."
@@ -7247,7 +7247,7 @@
       "kind": "technique",
       "name": "Short pastry, for pies and tarts",
       "say": "",
-      "explain": "Short pastry is flour rubbed with cold fat, butter or lard, until it looks like coarse crumbs, then bound with just enough cold water to hold, rested and rolled thin. The fat coats the flour and keeps its proteins from forming long strands, which is what makes the crust short: tender and crumbly rather than chewy. The dough can be baked, or, for a hand pie, folded over a filling, crimped and fried.\n\nThe Louisiana meat pie is a half-moon of this kind of pastry around a savoury filling, traditionally fried, and the Roost's past Crawfish Meat Pies printed crawfish and a chive rémoulade, and nothing of the pastry. The sweet pastry crumb on the Lemon Tart is a sweet short dough, with sugar and egg, baked and broken up.\n\nWhether our pies are fried or baked, and how the pastry is made, is not printed; ask the chef. Dietary questions go to the service note and the kitchen.",
+      "explain": "Short pastry is flour rubbed with cold fat, butter or lard, until it looks like coarse crumbs, then bound with just enough cold water to hold, rested and rolled thin. The fat coats the flour and keeps its proteins from forming long strands, which is what makes the crust short: tender and crumbly rather than chewy. The dough can be baked, or, for a hand pie, folded over a filling, crimped and fried.\n\nThe Louisiana meat pie is a half-moon of this kind of pastry around a savoury filling, traditionally fried, and the Roost's past Crawfish Meat Pies printed crawfish and a chive rémoulade, and nothing of the pastry. The sweet pastry crumb on the Lemon Tart is a sweet short dough, with sugar and egg, baked and broken up.\n\nHow the pastry of the Lemon Tart is made is not printed; ask the chef. Dietary questions go to the service note and the kitchen.",
       "card": {
         "front": "What makes a pastry short?",
         "back": "Cold fat rubbed into flour before the water goes in, so the crust bakes tender and crumbly. It wrapped the Crawfish Meat Pies, now a past dish; whether ours were fried or baked was a question for the chef."
@@ -7440,7 +7440,7 @@
       "explain": "Agnolotti are a filled pasta of Piedmont in northwest Italy. Ravioli are two pieces of pasta sealed around a filling; agnolotti are made from one piece folded over it and pressed shut, so each parcel has a fold on one side. The small pinched kind is agnolotti del plin. Where the name comes from is not settled.\n\nThe pinched agnolotti del plin are the miniature form, normally about three centimetres across, and plin means pinched.\n\nOur fall menu's Agnolotti del Plin are the pinched kind with pork; the Thanksgiving Day Sweet Potato Agnolotti, now a past dish, were filled, as the name says, with sweet potato, finished in brown butter with candied pecans and chèvre. Do not mix the two up at the table.",
       "card": {
         "front": "How do agnolotti differ from ravioli?",
-        "back": "Ravioli are two sheets sealed around a filling; agnolotti, from Piedmont, are one sheet folded over it. Our Thanksgiving agnolotti hold sweet potato."
+        "back": "Ravioli are two sheets sealed around a filling; agnolotti, from Piedmont, are one sheet folded over it. The Thanksgiving agnolotti of 2026, now a past dish, held sweet potato; our served agnolotti are the Agnolotti del Plin."
       },
       "items": [
         "Agnolotti del Plin"
@@ -7476,7 +7476,7 @@
       "kind": "ingredient",
       "name": "Bay scallops, served raw",
       "say": "",
-      "explain": "Bay scallops are the small scallops of shallow bays and estuaries, half an inch to an inch across and often seventy to a hundred or more to the pound. Sea scallops come from deeper water, larger, often ten to thirty to the pound. Bay scallops are the sweeter and more tender; sea scallops are firmer and chewier. What a guest eats is the adductor, the round muscle that closes the shell.\n\nUnder the FDA Food Code a scallop served as the shucked adductor muscle alone is exempt from the parasite freezing most raw fish needs, as oysters are; the consumer advisory for raw food still applies.\n\nOn the Bay Scallop Crudo, a past Thanksgiving dish, they were served raw. Where tonight's scallops come from, and the advisory wording the house wants, are lineup questions.",
+      "explain": "Bay scallops are the small scallops of shallow bays and estuaries, half an inch to an inch across and often seventy to a hundred or more to the pound. Sea scallops come from deeper water, larger, often ten to thirty to the pound. Bay scallops are the sweeter and more tender; sea scallops are firmer and chewier. What a guest eats is the adductor, the round muscle that closes the shell.\n\nUnder the FDA Food Code a scallop served as the shucked adductor muscle alone is exempt from the parasite freezing most raw fish needs, as oysters are; the consumer advisory for raw food still applies.\n\nOn the Bay Scallop Crudo, a past Thanksgiving dish, they were served raw. Where its scallops came from, and the advisory wording the house wanted, were lineup questions.",
       "card": {
         "front": "How do bay scallops differ from sea scallops?",
         "back": "Bay scallops are small, half an inch to an inch across, from shallow bays, sweeter and more tender; sea scallops are larger, from deeper water, firmer. The Bay Scallop Crudo, now a past dish, served them raw, with the advisory."
@@ -7880,7 +7880,7 @@
       "kind": "technique",
       "name": "Pommes purée",
       "say": "pom pyoo-RAY",
-      "explain": "Pommes purée is the French style of mashed potatoes, smoother and richer than most American mash. The cooked potatoes are riced or milled, often passed through a fine drum sieve called a tamis, and a great deal of butter is worked in slowly until the purée turns silky. Recipes differ widely on how much butter, and some add cream or milk.\n\nOn the Thanksgiving Day menu, now past, pommes purée came with the herb roasted beef tenderloin, under the pepper sauce. What goes into the kitchen's purée is a question for lineup. Say: French mashed potatoes, very smooth, rich with butter.",
+      "explain": "Pommes purée is the French style of mashed potatoes, smoother and richer than most American mash. The cooked potatoes are riced or milled, often passed through a fine drum sieve called a tamis, and a great deal of butter is worked in slowly until the purée turns silky. Recipes differ widely on how much butter, and some add cream or milk.\n\nOn the Thanksgiving Day menu, now past, pommes purée came with the herb roasted beef tenderloin, under the pepper sauce. What went into the kitchen's purée was never printed. Say: French mashed potatoes, very smooth, rich with butter.",
       "card": {
         "front": "What makes pommes purée different from mashed potatoes?",
         "back": "The potatoes are riced and often sieved, then worked with a great deal of butter until silky: smoother and richer than a rustic mash."
