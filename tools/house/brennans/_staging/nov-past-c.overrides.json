@@ -1,0 +1,598 @@
+{
+	"entries": [
+		{
+			"target": "dish:Montreal Spiced Steak Tartare",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "It is a different plate from the Steak Tartare Cannoli, no potato shell and no cured yolk, so name which one you mean.",
+				"to": "It is not the Steak Tartare Cannoli, a past dish with a potato shell and a cured yolk, so a returning guest may ask for that one."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the card named a past dish as a plate on the menu; it now says the Cannoli is past",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Montreal Spiced Steak Tartare, Vital Farm's egg yolk, rye tuile; the Steak Tartare Cannoli is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "dish:Montreal Spiced Steak Tartare",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "It is a different plate from the Steak Tartare Cannoli: no potato shell, no cured yolk.",
+				"to": "It is not the Steak Tartare Cannoli, a past dish: no potato shell, no cured yolk."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the card named a past dish as a plate on the menu; it now says the Cannoli is past",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Montreal Spiced Steak Tartare, Vital Farm's egg yolk, rye tuile; the Steak Tartare Cannoli is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "dish:Eggs Hussarde",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Do not confuse it with Eggs Owen, the heartier $32 plate with short rib débris and the same two sauces.",
+				"to": "Eggs Owen, the heartier $32 plate with short rib débris and the same two sauces, is a past dish, so a returning guest may ask for it."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the card named a past dish as a plate on the menu; it now says Eggs Owen is past",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "dish:Thick-Cut Bacon",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "whether the breakfast bacon is the Nueske's the dinner succotash names is a question for the kitchen",
+				"to": "whether the breakfast bacon is the Nueske's that the dinner Bloody Bull Oysters print in their bacon crumb is a question for the kitchen"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the card sent the Nueske's question to the succotash, a past dish; the served dish that prints Nueske's is the Bloody Bull Oysters (Nueske's bacon crumb)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Bloody Bull Oysters: Grand Isle Jewels, Nueske's bacon crumb, togarashi); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "dish:Buttermilk Biscuit",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "The Eggs Hussarde and the Eggs Owen both carry hollandaise and marchand de vin, and a biscuit finishes every last bit of both.",
+				"to": "The Eggs Hussarde carries hollandaise and marchand de vin, and a biscuit finishes every last bit of both."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the card named Eggs Owen, a past dish, as a plate that carries both sauces; the Hussarde is the served plate with both",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "dish:Buttermilk Biscuit",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "the Eggs Hussarde and the Eggs Owen above all.",
+				"to": "the Eggs Hussarde above all."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the answer named Eggs Owen, a past dish, as a plate to pair with the biscuit",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:Vegetarian at dinner",
+			"field": "principle",
+			"op": "replace",
+			"value": {
+				"from": "bouillon in the Bloody Bull, bacon in the succotash)",
+				"to": "bouillon in the Bloody Bull)"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the check list named the bacon in the succotash, a past dish; it keeps the hidden products the served menu still carries",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:Shellfish allergy",
+			"field": "you",
+			"op": "replace",
+			"value": {
+				"from": "the Redfish en Papillote with crab, and the Louisiana BBQ Lobster on the tasting; on the children's card and the Bubbles list, the shrimp plates and the crawfish meat pies.",
+				"to": "and the Redfish en Papillote with crab; on the children's card and the Bubbles list, the shrimp plates and the Popcorn Shrimp."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the shellfish list named the Louisiana BBQ Lobster and the crawfish meat pies as served; it now names the Popcorn Shrimp, the Bubbles shrimp plate the page prints",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Bloody Bull Oysters, Redfish en Papillote, Louisiana Crab Claws) and page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt (Popcorn Shrimp); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:Duck, but cooked through",
+			"field": "you",
+			"op": "replace",
+			"value": {
+				"from": "the Redfish Véronique or the poussin",
+				"to": "the Redfish en Papillote or the poussin"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the fully cooked alternative named the Redfish Véronique, a past dish; the served cooked fish plate is the Redfish en Papillote (banana leaf-wrapped Gulf fish with crab)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Redfish en Papillote, Poussin à la Moutarde); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:First dinner",
+			"field": "you",
+			"op": "replace",
+			"value": {
+				"from": "or the Redfish Véronique if you'd like fish",
+				"to": "or the Redfish en Papillote if you'd like fish"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the fish suggestion named the Redfish Véronique, a past dish; the served fish entrée is the Redfish en Papillote ($38)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Redfish en Papillote, $38); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:Is Eggs Owen for Owen Brennan?",
+			"field": "guest",
+			"op": "set",
+			"value": "Did Brennan's invent Eggs Hussarde?",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the scenario asked about the name of Eggs Owen, a past dish; it now asks the same kind of house-story question about the served Eggs Hussarde, the Eggs Hussarde card's origin (older than the restaurant, never a Brennan's invention)",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:Is Eggs Owen for Owen Brennan?",
+			"field": "you",
+			"op": "set",
+			"value": "Eggs Hussarde is older than the restaurant: a recipe for poached eggs à la Hussarde was printed in 1895, and our first chef, Paul Blangé, is credited with the Brennan's version, so it is our signature but never something invented here. The plate itself: a housemade English muffin, coffee-cured Canadian bacon, poached eggs, hollandaise and marchand de vin.",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): same reason; the wording is the Hussarde card's own origin line",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:Is Eggs Owen for Owen Brennan?",
+			"field": "principle",
+			"op": "set",
+			"value": "Never an unconfirmed house story; say it is the signature, never invented here, then pivot to the plate.",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): same reason",
+			"source": "the Hussarde card's origin line; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:Is Eggs Owen for Owen Brennan?",
+			"field": "title",
+			"op": "set",
+			"value": "Did Brennan's invent Eggs Hussarde?",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): same reason; the title follows the guest line, so the old scenario leaves under a tombstone and the new one takes a new id",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "tombstone",
+			"value": {
+				"id": "s-i7r3fx33",
+				"was": "the scenario Is Eggs Owen for Owen Brennan?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the scenario about the name of Eggs Owen, a past dish, is replaced by one on the served Eggs Hussarde",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Eggs Hussarde vs Eggs Owen",
+			"field": "difference",
+			"op": "set",
+			"value": "Eggs Hussarde is the classic: housemade English muffin, coffee-cured Canadian bacon, poached eggs, hollandaise and marchand de vin ($27). The Creole-Spiced Hanger Steak is heartier: a Creekstone Farms Prime hanger steak cooked to order, with a smoked potato pavé, a sunny-side-up egg and béarnaise ($41.00).",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the mix-up set the Hussarde against Eggs Owen, a past dish; the heartier steak and eggs plate now is the Creole-Spiced Hanger Steak",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Eggs Hussarde vs Eggs Owen",
+			"field": "ask",
+			"op": "set",
+			"value": "Do you want the classic Brennan’s egg dish, or something heartier, more like steak and eggs?",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): unchanged question, kept so the ask still fits the served pair",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Eggs Hussarde vs Eggs Owen",
+			"field": "b",
+			"op": "set",
+			"value": "Creole-Spiced Hanger Steak",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the pair now names two served dishes",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "tombstone",
+			"value": {
+				"id": "m-4pz05ec4",
+				"was": "the mix-up Eggs Hussarde and Eggs Owen",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the mix-up named Eggs Owen, a past dish; a new mix-up names the served steak and eggs plate",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Eggs Owen vs Creole-Spiced Hanger Steak",
+			"field": "difference",
+			"op": "set",
+			"value": "Both come with a sunny-side-up egg at breakfast and lunch. The Duck Confit Waffle, $32, is Rohan duck leg confit on a cornbread and chive waffle with foie gras butter and mustard maple syrup: no temperature to ask. The hanger, $41.00, is a Creekstone Prime steak cooked to order, with a smoked potato pavé and béarnaise: ask the temperature.",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the mix-up set Eggs Owen, a past dish, against the hanger; the served plate that shares the sunny-side-up egg is the Duck Confit Waffle (description and price from the breakfast and lunch page)",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Eggs Owen vs Creole-Spiced Hanger Steak",
+			"field": "ask",
+			"op": "set",
+			"value": "Confit duck on a waffle, or a steak cooked to your temperature?",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the question follows the served pair",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Eggs Owen vs Creole-Spiced Hanger Steak",
+			"field": "a",
+			"op": "set",
+			"value": "Duck Confit Waffle",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the pair now names two served dishes",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "tombstone",
+			"value": {
+				"id": "m-65d0y3bf",
+				"was": "the mix-up Eggs Owen and the Creole-Spiced Hanger Steak",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the mix-up named Eggs Owen, a past dish; a new mix-up names the served plate that shares the sunny-side-up egg",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Succotash vs Smoked Cauliflower",
+			"field": "difference",
+			"op": "set",
+			"value": "Both are $12 dinner vegetable sides. The Smoked Cauliflower comes with preserved lemon and harissa, no meat on the menu line, and a moderate heat; the kitchen confirms it for any diet. Maggie’s Mushrooms prints no description, so the preparation, and whether it is vegetarian, are asked at lineup.",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the mix-up set the Succotash, a past dish, against the cauliflower; the other $12 dinner vegetable side is Maggie’s Mushrooms, whose card says the menu prints no description",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Succotash vs Smoked Cauliflower",
+			"field": "ask",
+			"op": "set",
+			"value": "The spiced cauliflower, or the mushrooms?",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the question follows the served pair",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mixup:Succotash vs Smoked Cauliflower",
+			"field": "a",
+			"op": "set",
+			"value": "Maggie’s Mushrooms",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the pair now names two served dishes",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "tombstone",
+			"value": {
+				"id": "m-tchat9a2",
+				"was": "the mix-up Succotash and the Smoked Cauliflower",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the mix-up named the Succotash, a past dish; a new mix-up names the other $12 dinner vegetable side",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde, Creole-Spiced Hanger Steak, Duck Confit Waffle) and page:brennansneworleans-dinner-2026-12-13.txt (Smoked Cauliflower, Maggie's Mushrooms); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mustknow:Bubbles at Brennan’s",
+			"field": "body",
+			"op": "replace",
+			"value": {
+				"from": "bar snacks: Creole spiced nuts $6, crawfish meat pies with chive rémoulade $16, fries with pink sauce $8,",
+				"to": "bar snacks (the crawfish meat pies with chive rémoulade are a past snack): Creole spiced nuts $6, fries with pink sauce $8,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the must-know listed the crawfish meat pies, a past dish, among the bar snacks; the Bubbles page of 13 December prints the other six",
+			"source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Nueske's",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "it is in the succotash.",
+				"to": "it is the bacon crumb on the Bloody Bull Oysters."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the term sent the Nueske's bacon to the succotash, a past dish; the Bloody Bull Oysters print the Nueske's bacon crumb",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Bloody Bull Oysters: Nueske's bacon crumb); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Rémoulade",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "ours carries chives and comes with the crawfish meat pies.",
+				"to": "the chive version came with the crawfish meat pies, now a past dish."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the term named the crawfish meat pies, a past dish, as the plate that carries the rémoulade; no served dish prints a rémoulade, so the term tells it as past",
+			"source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Tartare",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "ours is hand cut and piped into a crisp potato shell on the Steak Tartare Cannoli, and comes with a separate Vital Farms egg yolk and a rye tuile on the fall Montreal Spiced Steak Tartare.",
+				"to": "ours is the fall Montreal Spiced Steak Tartare, raw beef tenderloin that comes with a separate Vital Farms egg yolk and a rye tuile; the potato shell was the Steak Tartare Cannoli's, now a past dish."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the term named the Steak Tartare Cannoli, a past dish, as the plate the house serves; it now names the Montreal Spiced Steak Tartare",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Montreal Spiced Steak Tartare, Vital Farm's egg yolk, rye tuile; the Steak Tartare Cannoli is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-19ag0xg1",
+				"was": "Is Eggs Owen named for Owen Brennan, and does the house want servers to tell that story?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask was about the name story of Eggs Owen, a past dish; a new ask on the served Eggs Hussarde replaces it",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Does the house want servers to tell the story of Eggs Hussarde (older than the restaurant, with Paul Blangé credited with the Brennan's version), or to keep to the plate?",
+				"askWhom": "manager",
+				"items": [
+					"Eggs Hussarde"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask was about the name story of Eggs Owen, a past dish",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-e6kz4vlg",
+				"was": "Can the poached eggs on the Eggs Hussarde and the Eggs Sardou be poached firm, and the Eggs Owen's soft-boiled egg cooked harder, on request",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask's answer changes in substance with the soft-boiled egg of Eggs Owen, a past dish, gone; a new ask on the two served plates replaces it",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Eggs Hussarde and Eggs Sardou: can the poached eggs be poached firm on request, and how much longer does it take?",
+				"askWhom": "chef",
+				"items": [
+					"Eggs Hussarde",
+					"Eggs Sardou"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask also asked about the soft-boiled egg of Eggs Owen, a past dish",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-1ltmlw1y",
+				"was": "Bubbles snacks: what is in the pink sauce, are the crawfish meat pies fried or baked and how many come, which cheeses ar",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask asked how the crawfish meat pies, a past snack, are cooked and how many come; a new ask on the served Popcorn Shrimp replaces it",
+			"source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Bubbles snacks: what is in the pink sauce, how many pieces of Popcorn Shrimp come and what is in the Crystal gastrique, which cheeses are on the board tonight, and how are the Roost Burger patties cooked?",
+				"askWhom": "chef",
+				"items": [
+					"French Fries",
+					"Popcorn Shrimp",
+					"Cheese Board",
+					"The Roost Burger"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask asked about the crawfish meat pies, a past snack",
+			"source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-vp0a8ft8",
+				"was": "Is the Inniskillin Cabernet Franc Icewine 2015 a 375 ml or a 750 ml bottle, as the list prints, and is it ever poured by the glass with the Blackberry Trifle?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask paired the icewine with the Blackberry Trifle, a past dessert; a new ask on the Pineapple Tarte Tatin, the served fruit tart the wine cards now use, replaces it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Inniskillin Cabernet Franc Icewine 2015: is it a 375 ml or a 750 ml bottle, as the list prints, and is it ever poured by the glass with the Pineapple Tarte Tatin?",
+				"askWhom": "manager",
+				"items": [
+					"Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask named the Blackberry Trifle, a past dessert",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-qybu0ea3",
+				"was": "Steak Tartare with Rye: does the Steak Tartare Cannoli stay on the dinner menu beside it this fall, so a server knows which tartare a guest means?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask asked whether the Steak Tartare Cannoli, a past dish, stays on the menu; the pages of 13 December settle that, so a new ask on what a returning guest is told replaces it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Montreal Spiced Steak Tartare, Vital Farm's egg yolk, rye tuile; the Steak Tartare Cannoli is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Montreal Spiced Steak Tartare: the Steak Tartare Cannoli is a past dish, so what does the house tell a returning guest who asks for it?",
+				"askWhom": "manager",
+				"items": [
+					"Montreal Spiced Steak Tartare"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask asked whether the Cannoli stays on the menu",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (Montreal Spiced Steak Tartare, Vital Farm's egg yolk, rye tuile; the Steak Tartare Cannoli is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-ghhh95yj",
+				"was": "Ruled, confirm only: have the Crawfish Meat Pies left the Bubbles bar snacks?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ruling is settled: the Bubbles page of 13 December prints no crawfish meat pies, so they are a past snack; a new confirm-only ask on what servers say replaces it",
+			"source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Ruled, confirm only: the Crawfish Meat Pies are a past Bubbles snack, so confirm that no server still offers them.",
+				"askWhom": "manager",
+				"items": [
+					"Popcorn Shrimp"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask asked whether the pies had left the snacks",
+			"source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "dish:Buttermilk Biscuit",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "especially the Hussarde and the Owen: two sauces deserve something to mop them up.",
+				"to": "especially the Hussarde: its two sauces deserve something to mop them up."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the answer named Eggs Owen, a past dish, as a plate to sell the biscuit with",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt (Eggs Hussarde; Eggs Owen is on no page of 13 December); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "scenario:The tourist who wants the one thing",
+			"field": "you",
+			"op": "replace",
+			"value": {
+				"from": "Eggs Hussarde, a petite filet, and Bananas Foster",
+				"to": "Eggs Hussarde, the Gulf Shrimp & Grits, and Bananas Foster"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the Traditional Breakfast course the petite filet held is now the Gulf Shrimp & Grits (the Grits card: in place of the petite filet)",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mustknow:The sauces on our menus",
+			"field": "body",
+			"op": "replace",
+			"value": {
+				"from": "hollandaise on the Eggs Hussarde and the Eggs Owen;",
+				"to": "hollandaise on the Eggs Hussarde;"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the sauce list named Eggs Owen, a past dish, beside the Hussarde",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "mustknow:The sauces on our menus",
+			"field": "body",
+			"op": "replace",
+			"value": {
+				"from": "marchand de vin on the Hussarde and the Owen.",
+				"to": "marchand de vin on the Hussarde."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the sauce list named Eggs Owen, a past dish, beside the Hussarde",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Véronique",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "ours are pickled with hibiscus.",
+				"to": "the Redfish Véronique, now a past dish, had them pickled with hibiscus."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the term told the grapes of the Redfish Véronique, a past dish, as the house's own",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Bottarga",
+			"field": "toGuest",
+			"op": "set",
+			"value": "On the Steak Tartare Cannoli, now a past dish, the egg yolk was cured and grated over the top, like bottarga, for a rich, salty finish.",
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the term told the cured yolk of the Steak Tartare Cannoli, a past dish, as served",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Rösti",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "Rösti is the Swiss grated potato cake under the petite filet on the breakfast tasting.",
+				"to": "Rösti is the Swiss grated potato cake that sat under the petite filet on the breakfast tasting, now a past dish."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the term told the Petite Filet Mignon, a past dish, as served",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Financier",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "the blackberry ones give the trifle its texture.",
+				"to": "the blackberry ones gave the Blackberry Trifle, now a past dish, its texture."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the term told the Blackberry Trifle, a past dish, as served",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-elk4ostq",
+				"was": "What exactly is in the New Orleans BBQ sauce on the Louisiana Oysters and the BBQ Lobster (Worcestershire, anchovy, smoked chili butter), how are the oysters cooked",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask also asked about the BBQ Lobster and its 'nduja, a past dish; a new ask on the Louisiana Oysters replaces it",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "New Orleans BBQ sauce on the Louisiana Oysters: what exactly is in it (Worcestershire, anchovy, smoked chili butter), how are the oysters cooked, and how many per order?",
+				"askWhom": "chef",
+				"items": [
+					"Louisiana Oysters"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask also asked about the BBQ Lobster and its 'nduja, a past dish",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-44x2hm4r",
+				"was": "Is the published hollandaise (butter, egg yolks, lemon, Champagne vinegar, Crystal, cayenne, sea salt) the one served on the Hussarde and the Owen?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask also asked about Eggs Owen, a past dish; a new ask on the Eggs Hussarde replaces it",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "On the Eggs Hussarde, is the hollandaise the published one (butter, egg yolks, lemon, Champagne vinegar, Crystal, cayenne, sea salt)?",
+				"askWhom": "chef",
+				"items": [
+					"Eggs Hussarde"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the old ask also asked about Eggs Owen, a past dish",
+			"source": "page:brennansneworleans-breakfast-and-lunch-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-n5iqb36a",
+				"was": "Is the crawfish in the meat pies Louisiana crawfish, farmed or wild?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, writer C): the ask was about the crawfish meat pies, a past Bubbles snack, and no served dish carries crawfish, so it leaves with no replacement",
+			"source": "page:brennansneworleans-bubbles-at-brennans-2026-12-13.txt; the owner's standing rule that a served record never speaks of a past dish as served"
+		}
+	]
+}
