@@ -2474,6 +2474,831 @@
 			},
 			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
 			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the BBQ lobster",
+				"to": "the Swordfish Grenobloise"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the BBQ lobster",
+				"to": "the Swordfish Grenobloise"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the lobster and",
+				"to": "the Swordfish Grenobloise and"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the BBQ lobster",
+				"to": "the Swordfish Grenobloise"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "the lobster at dinner",
+				"to": "the Swordfish Grenobloise at dinner"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the BBQ lobster",
+				"to": "the Swordfish Grenobloise"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "the BBQ lobster",
+				"to": "the Swordfish Grenobloise"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Marcel Lapierre Morgon 2023",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "loves the short rib and will not fight the egg.",
+				"to": "loves the marchand de vin and will not fight the egg."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Marcel Lapierre Morgon 2023",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "the juicy fruit still meets the short rib.",
+				"to": "the juicy fruit still meets the marchand de vin."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "and the short rib is braised in red wine, so it fits the plate.",
+				"to": "and the marchand de vin is made with red wine, so it fits the plate."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "a celebration with the short rib.",
+				"to": "a celebration with the marchand de vin."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "The breakfast tasting already pours a Côtes du Rhône with the filet; offer the bottle when a guest asks.",
+				"to": "The breakfast tasting no longer pours a red; offer the bottle when a guest asks."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:André Perret Condrieu 2019",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "a table sharing lobster or crab",
+				"to": "a table sharing swordfish or crab"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:André Perret Condrieu 2019",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "lovely with lobster.”",
+				"to": "lovely with swordfish.”"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "beautiful with the filet.",
+				"to": "beautiful with the Chateaubriand."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "so a glass with the filet is lovely; the tasting already pours a lighter Côtes du Rhône if you prefer.",
+				"to": "so a glass with the Chateaubriand is lovely; the breakfast tasting no longer pours a red."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "The breakfast tasting already includes a Côtes du Rhône pour with the filet.",
+				"to": "The breakfast tasting no longer pours a red."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "Offer it to the filet table that is celebrating,",
+				"to": "Offer it to the Chateaubriand table that is celebrating,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "celebration tier for the filet.",
+				"to": "celebration tier for the Chateaubriand."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+			"field": "kept.3.a",
+			"op": "replace",
+			"value": {
+				"from": "The breakfast tasting already pours a Côtes du Rhône with the filet.",
+				"to": "The breakfast tasting no longer pours a red."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Chapel Down Rosé Brut Kent NV",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "value bottle for the steak tartare cannoli.",
+				"to": "value bottle for the Montreal Spiced Steak Tartare."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Rosé Brut NV",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "lovely with the meat pies.”",
+				"to": "lovely with the popcorn shrimp.”"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "with the meat pies at the Roost Bar,",
+				"to": "with the popcorn shrimp at the Roost Bar,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "lovely with the meat pies.”",
+				"to": "lovely with the popcorn shrimp.”"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "lovely with the meat pies.”",
+				"to": "lovely with the popcorn shrimp.”"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Brut Trento NV (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "clean with the meat pies.”",
+				"to": "clean with the popcorn shrimp.”"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "then the trifle, the baked apple and the lemon tart.",
+				"to": "then the Pineapple Tarte Tatin, the baked apple and the lemon tart."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "half-bottle for the steak tartare cannoli.",
+				"to": "half-bottle for the Montreal Spiced Steak Tartare."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "the gumbo, the duck waffle, chili and ’nduja",
+				"to": "the gumbo, the duck waffle, chili and shrimp and grits"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Mirabelle Brut Rosé North Coast NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "fries, popcorn shrimp, meat pies",
+				"to": "fries, popcorn shrimp, fried pickles"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Rosé Brut NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "fried pastry, rémoulade, crawfish",
+				"to": "fried shrimp, gastrique, crisp crust"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "meat pies, hollandaise, crab, soup",
+				"to": "popcorn shrimp, hollandaise, crab, soup"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Chartogne-Taillet Rosé Brut NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "raw beef, egg yolk, bottarga, duck",
+				"to": "raw beef, egg yolk, caper, duck"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Veuve Clicquot ‘Yellow Label’ Brut NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "brunch, celebrations, soup, meat pies",
+				"to": "brunch, celebrations, soup, popcorn shrimp"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "French toast, figs, mascarpone, trifle",
+				"to": "French toast, figs, mascarpone, tarte Tatin"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Bollinger ‘Special Cuvée’ Brut NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "turtle soup, sherry, lobster, beef",
+				"to": "turtle soup, sherry, swordfish, beef"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "a big celebration, oysters, lobster",
+				"to": "a big celebration, oysters, swordfish"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Bollinger ‘PNTX20’ Brut NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "barbecue butter, oysters, lobster, duck",
+				"to": "brown butter, oysters, swordfish, duck"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "tartare, bottarga, duck, beef",
+				"to": "tartare, egg yolk, duck, beef"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "meat pies, turtle soup, lobster, duck",
+				"to": "popcorn shrimp, turtle soup, swordfish, duck"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "oysters, turtle soup, lobster, beef",
+				"to": "oysters, turtle soup, swordfish, beef"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "filet mignon, hanger steak, beef, duck",
+				"to": "Chateaubriand, hanger steak, beef, duck"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Brut Trento NV (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "meat pies, fried shrimp, pickles, nuts",
+				"to": "popcorn shrimp, fried pickles, spiced nuts"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "French toast, figs, trifle, fruit tarts",
+				"to": "French toast, figs, tarte Tatin, fruit tarts"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "short rib débris, marchand de vin, duck",
+				"to": "marchand de vin, hollandaise, duck"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lobster, butter, crab, mustard cream",
+				"to": "swordfish, brown butter, crab, mustard cream"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Dönnhoff ‘Oberhäuser Brücke’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lemon tart, yuzu, trifle, fruit desserts",
+				"to": "lemon tart, yuzu, tarte Tatin, fruit desserts"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "trifle, lemon curd, salty cheese, honey",
+				"to": "tarte Tatin, lemon tart, salty cheese, honey"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "hanger steak, béarnaise, filet, beef",
+				"to": "hanger steak, béarnaise, Chateaubriand, beef"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Joseph Phelps ‘Insignia’ Napa Valley 2011 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Chateaubriand, filet, steak, cheese",
+				"to": "Chateaubriand, steak, cheese"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Opus One Napa Valley 2015 (375 ml)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Chateaubriand, filet, steak, cheese",
+				"to": "Chateaubriand, steak, cheese"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Duckhorn Cabernet Sauvignon Napa Valley 2022 (1.5 L magnum)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Chateaubriand, steak, filet, burger",
+				"to": "Chateaubriand, steak, burger"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château Cos d’Estournel Saint-Estèphe 2015 (1.5 L magnum)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Chateaubriand, filet, steak, cheese",
+				"to": "Chateaubriand, steak, cheese"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lobster, barbecue butter, crab, poussin",
+				"to": "swordfish, brown butter, crab, poussin"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "redfish, beurre blanc, crab, lobster",
+				"to": "Redfish en Papillote, brown butter, crab, swordfish"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lobster, barbecue butter, white beans, poussin",
+				"to": "swordfish, brown butter, leek fondue, poussin"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Bitouzet-Prieur ‘Les Corbins’ Meursault 2020",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "mustard cream, fried hen, lobster",
+				"to": "mustard cream, fried hen, swordfish"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine des Comtes Lafon ‘Clos de la Baronne’ Meursault 2022",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "crab omelette, miso butter, lobster",
+				"to": "crab omelette, miso butter, swordfish"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lobster, nduja, barbecue butter, crab",
+				"to": "swordfish, capers, brown butter, crab"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Roulot Meursault 2022",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "crab, redfish, oysters, lobster",
+				"to": "crab, redfish, oysters, swordfish"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lobster, crab, redfish, oysters",
+				"to": "swordfish, crab, redfish, oysters"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Pecan Redfish, crab, lobster, poussin",
+				"to": "Pecan Redfish, crab, swordfish, poussin"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Pecan Redfish, crab, lobster, redfish",
+				"to": "Pecan Redfish, crab, swordfish, Redfish en Papillote"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Pecan Redfish, lobster, crab, poussin",
+				"to": "Pecan Redfish, swordfish, crab, poussin"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lobster, crab, redfish, oysters",
+				"to": "swordfish, crab, redfish, oysters"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Marcel Lapierre Morgon 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "short rib débris, soft egg, hollandaise",
+				"to": "marchand de vin, poached egg, hollandaise"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "short rib débris, marchand de vin, roast veal",
+				"to": "marchand de vin, hollandaise, roast veal"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "short rib débris, marchand de vin, roast veal",
+				"to": "marchand de vin, hollandaise, roast veal"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "filet mignon, garlic spinach, potato rösti",
+				"to": "Chateaubriand, sauce Espagnole, frascarelli"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:André Perret Condrieu 2019",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "lobster, Pecan Redfish, crab",
+				"to": "swordfish, Pecan Redfish, crab"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "filet, garlic spinach, crisp rösti",
+				"to": "Chateaubriand, sauce Espagnole, frascarelli"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "filet mignon, roast lamb, game",
+				"to": "Chateaubriand, roast lamb, game"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "Creole hanger steak, braised short rib",
+				"to": "Creole hanger steak, Eggs Hussarde"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "ordering the Swordfish Grenobloise from the dinner tasting who wants more than the tasting pour,",
+				"to": "ordering the Swordfish Grenobloise who wants a bottle,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): a served wine card still named a dish that left the menus (or a part of it, or its sauces and sides) as served; the sentence follows the served dish the card's own reasoning supports (Swordfish Grenobloise for the butter and firm fish, Roasted Chateaubriand for the tender beef, Eggs Hussarde for the marchand de vin, Popcorn Shrimp for the fried bar bite, Pineapple Tarte Tatin for the sweet fruit tart), or says nothing of it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt and brennansneworleans-bubbles-at-brennans-2026-12-13.txt (the served plates named); the owner's standing rule that the served card never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "the breakfast tasting no longer pours a red.",
+				"to": "the breakfast tasting no longer pours a red, so the Pegau is the red to offer at the table."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, wines): the answer keeps its length once the sentence about the breakfast tasting says what the tasting pours now",
+			"source": "page:brennansneworleans-breakfast-tasting-menu-2026-11-29.txt (the Traditional Breakfast pours: Brandy Milk Punch, Bloody Bull, Charles Lafitte Champagne, Pierre Sparr Pinot Gris; no red)"
 		}
 	]
 }
