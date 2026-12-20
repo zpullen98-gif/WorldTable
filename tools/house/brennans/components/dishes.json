@@ -204,10 +204,10 @@
       "kind": "story",
       "name": "Escoffier and the mother sauces",
       "say": "",
-      "explain": "Auguste Escoffier, the chef who codified French restaurant cooking in Le Guide Culinaire (1903), organised sauces into families built on four base sauces: espagnole, velouté, béchamel and tomate. Kitchens now add hollandaise and teach five mother sauces; every other classical sauce is a daughter, built by adding to one of them.\n\nBrennan's menus read like a lesson in the hollandaise family: plain hollandaise on the Hussarde, béarnaise on the breakfast hanger, Choron on the Sardou, Foyot on the Chateaubriand. The marchand de vin and bordelaise come from the brown side.\n\nThe guide's own advice is that the sauce usually matters more than the protein, for the guest and for the wine. Learn the sauce on each plate first and the rest of the description follows.",
+      "explain": "Auguste Escoffier, the chef who codified French restaurant cooking in Le Guide Culinaire (1903), organised sauces into families built on four base sauces: espagnole, velouté, béchamel and tomate. Kitchens now add hollandaise and teach five mother sauces; every other classical sauce is a daughter, built by adding to one of them.\n\nBrennan's menus read like a lesson in the hollandaise family: plain hollandaise on the Hussarde, béarnaise on the breakfast hanger, Choron on the Sardou. Until November 2026 the Chateaubriand carried Foyot; it now comes with sauce Espagnole, from the brown side. The marchand de vin and bordelaise come from the brown side too.\n\nThe guide's own advice is that the sauce usually matters more than the protein, for the guest and for the wine. Learn the sauce on each plate first and the rest of the description follows.",
       "card": {
         "front": "Name the five French mother sauces.",
-        "back": "Espagnole, velouté, béchamel, tomate and hollandaise. Our egg dishes and steaks use the hollandaise family: hollandaise, béarnaise, Choron and Foyot."
+        "back": "Espagnole, velouté, béchamel, tomate and hollandaise. Our egg dishes and the breakfast hanger use the hollandaise family: hollandaise, béarnaise and Choron; Foyot was on the earlier Chateaubriand, which now comes with Espagnole."
       },
       "items": [
         "Eggs Hussarde",
@@ -287,7 +287,7 @@
       "kind": "technique",
       "name": "Hollandaise",
       "say": "HOL-un-dayz",
-      "explain": "Hollandaise is a warm emulsion of egg yolks and butter, sharpened with lemon juice or a reduction of vinegar. The yolks are whisked over gentle heat until they thicken, then melted or clarified butter goes in slowly; lecithin in the yolk holds fat and water together in a smooth, pale yellow sauce.\n\nThe name means Dutch sauce, though no clear Dutch link has been found. Escoffier set it among the warm emulsified sauces rather than his four base sauces; kitchens now teach it as the fifth mother sauce, and béarnaise, Choron and Foyot are its daughters.\n\nIt is fragile: too hot and it scrambles, too cool and it splits. On the Eggs Hussarde it is the rich, lemony layer over the egg, the classic half of its two-sauce finish. The Eggs Owen, now a past dish, wore it too.",
+      "explain": "Hollandaise is a warm emulsion of egg yolks and butter, sharpened with lemon juice or a reduction of vinegar. The yolks are whisked over gentle heat until they thicken, then melted or clarified butter goes in slowly; lecithin in the yolk holds fat and water together in a smooth, pale yellow sauce.\n\nThe name means Dutch sauce, though no clear Dutch link has been found. Escoffier set it among the warm emulsified sauces rather than his four base sauces; kitchens now teach it as the fifth mother sauce, and béarnaise and Choron are its daughters, as was the Foyot once on the Chateaubriand.\n\nIt is fragile: too hot and it scrambles, too cool and it splits. On the Eggs Hussarde it is the rich, lemony layer over the egg, the classic half of its two-sauce finish. The Eggs Owen, now a past dish, wore it too.",
       "card": {
         "front": "What is hollandaise, and which of our dishes carry it?",
         "back": "A warm emulsion of egg yolk and butter sharpened with lemon or vinegar reduction; the mother of béarnaise. It tops the Eggs Hussarde; the Eggs Owen, now a past dish, wore it too."
@@ -333,7 +333,7 @@
       "kind": "technique",
       "name": "Béarnaise",
       "say": "bair-NAYZ",
-      "explain": "Béarnaise is hollandaise built on a reduction of white wine vinegar, shallot, tarragon and chervil, finished with fresh tarragon. It is credited to the chef Collinet, who is said to have made it in 1836 for the opening of the Pavillon Henri IV at Saint-Germain-en-Laye, near Paris, and named it for Béarn, the home region of King Henri IV.\n\nThe vinegar and tarragon give it a sharper, herbal edge than plain hollandaise, which is why it is the classic sauce for grilled beef.\n\nOn the breakfast Creole-Spiced Hanger Steak it is printed as French béarnaise, with a Vital Farms egg alongside. It is also the base for the Choron on the Sardou and the Foyot on the Chateaubriand.",
+      "explain": "Béarnaise is hollandaise built on a reduction of white wine vinegar, shallot, tarragon and chervil, finished with fresh tarragon. It is credited to the chef Collinet, who is said to have made it in 1836 for the opening of the Pavillon Henri IV at Saint-Germain-en-Laye, near Paris, and named it for Béarn, the home region of King Henri IV.\n\nThe vinegar and tarragon give it a sharper, herbal edge than plain hollandaise, which is why it is the classic sauce for grilled beef.\n\nOn the breakfast Creole-Spiced Hanger Steak it is printed as French béarnaise, with a Vital Farms egg alongside. It is also the base for the Choron on the Sardou and, until November 2026, the Foyot on the earlier Chateaubriand.",
       "card": {
         "front": "What makes béarnaise different from hollandaise?",
         "back": "It is hollandaise built on a vinegar, shallot and tarragon reduction, so it is sharper and herbal; the classic steak sauce, on our breakfast hanger."
@@ -379,10 +379,10 @@
       "kind": "technique",
       "name": "Sauce Foyot",
       "say": "fwah-YO",
-      "explain": "Sauce Foyot, also called sauce Valois, is béarnaise with meat glaze whisked in. Glace de viande is brown stock reduced until it is thick and syrupy; a spoonful turns pale, sharp béarnaise tawny, deeper and more savoury.\n\nIt takes its name from the Restaurant Foyot on the rue de Tournon in Paris, opposite the Senate, named for Nicolas Foyot, who had cooked for King Louis-Philippe. Several dishes there carried the house name.\n\nOn the Roasted Chateaubriand it does a necessary job: tenderloin is the leanest, mildest cut on the animal, so a rich, savoury sauce brings the depth the meat lacks. Say it as béarnaise made even richer with a reduced beef glaze.",
+      "explain": "Sauce Foyot, also called sauce Valois, is béarnaise with meat glaze whisked in. Glace de viande is brown stock reduced until it is thick and syrupy; a spoonful turns pale, sharp béarnaise tawny, deeper and more savoury.\n\nIt takes its name from the Restaurant Foyot on the rue de Tournon in Paris, opposite the Senate, named for Nicolas Foyot, who had cooked for King Louis-Philippe. Several dishes there carried the house name.\n\nUntil November 2026 it was the sauce on the Roasted Chateaubriand, where it did a necessary job: tenderloin is the leanest, mildest cut on the animal, so a rich, savoury sauce brings the depth the meat lacks. The Chateaubriand now comes with frascarelli and sauce Espagnole, and Foyot is no longer on any plate, so give it as technique only: béarnaise made even richer with a reduced beef glaze.",
       "card": {
         "front": "What is sauce Foyot?",
-        "back": "Béarnaise enriched with glace de viande, a reduced meat glaze, so it is deeper and more savoury. It goes with our Roasted Chateaubriand."
+        "back": "Béarnaise enriched with glace de viande, a reduced meat glaze, so it is deeper and more savoury. It was on the earlier Roasted Chateaubriand; the Chateaubriand now comes with sauce Espagnole."
       },
       "items": [
         "Roasted Chateaubriand"
@@ -2380,7 +2380,8 @@
       "items": [
         "Creole-Spiced Hanger Steak",
         "Creole Hanger Steak",
-        "Roasted Chateaubriand"
+        "Roasted Chateaubriand",
+        "Chateau Espagnole"
       ],
       "terms": [
         "Creekstone Farms"
@@ -2460,13 +2461,14 @@
       "kind": "ingredient",
       "name": "Chateaubriand",
       "say": "shah-toh-bree-AHN",
-      "explain": "Chateaubriand is the thick centre cut of the beef tenderloin, roasted or grilled whole and carved for two. The name is said to come from a chef called Montmireil, who around 1822 cooked it for the writer and diplomat François-René, Vicomte de Chateaubriand, traditionally between two lesser steaks that were thrown away. Escoffier later fixed the name to the cut itself.\n\nTenderloin is the tenderest and mildest muscle on the animal, so a rich sauce does the flavour's work.\n\nOur Roasted Chateaubriand is Creekstone Farms tenderloin with glazed summer squash and sauce Foyot, served for two at $120. A whole roast takes time: tell the table when you take the order.",
+      "explain": "Chateaubriand is the thick centre cut of the beef tenderloin, roasted or grilled whole and carved for two. The name is said to come from a chef called Montmireil, who around 1822 cooked it for the writer and diplomat François-René, Vicomte de Chateaubriand, traditionally between two lesser steaks that were thrown away. Escoffier later fixed the name to the cut itself.\n\nTenderloin is the tenderest and mildest muscle on the animal, so a rich sauce does the flavour's work.\n\nOur Roasted Chateaubriand is Creekstone Farms beef tenderloin with frascarelli, small rustic pasta pieces finished in butter, and sauce Espagnole, served for two at $120. Until November 2026 it came with glazed summer squash and sauce Foyot. It takes time: tell the table when you take the order.",
       "card": {
         "front": "What is a Chateaubriand?",
-        "back": "The thick centre cut of the tenderloin, roasted whole for two; said to be named for the Vicomte de Chateaubriand, whose chef cooked it around 1822."
+        "back": "The thick centre cut of the tenderloin, served for two; said to be named for the Vicomte de Chateaubriand, whose chef cooked it around 1822."
       },
       "items": [
-        "Roasted Chateaubriand"
+        "Roasted Chateaubriand",
+        "Chateau Espagnole"
       ],
       "terms": [
         "Chateaubriand"
@@ -2482,10 +2484,10 @@
       "kind": "ingredient",
       "name": "Roasted and glazed summer squash",
       "say": "",
-      "explain": "Summer squash are the tender, thin-skinned squashes picked young, zucchini, yellow squash and pattypan among them, eaten skin and seeds and all. They are mild and sweet, and roasting browns their edges and concentrates them.\n\nA glaze, usually butter with a little stock, honey or reduced juice, gives them a gloss and a touch of sweetness.\n\nOn the Roasted Chateaubriand they are the light, seasonal vegetable beside a rich roast and sauce Foyot. They change with the market, so expect a different vegetable when the season turns; the guide suggests Maggie's Mushrooms or Shells & Cheese as add-on sides for the table.",
+      "explain": "Summer squash are the tender, thin-skinned squashes picked young, zucchini, yellow squash and pattypan among them, eaten skin and seeds and all. They are mild and sweet, and roasting browns their edges and concentrates them.\n\nA glaze, usually butter with a little stock, honey or reduced juice, gives them a gloss and a touch of sweetness.\n\nUntil November 2026 they were the light, seasonal vegetable beside the rich roast and sauce Foyot on the earlier Roasted Chateaubriand, which now comes with frascarelli and sauce Espagnole. They changed with the market, so the vegetable varied when the season turned; the guide suggests Maggie's Mushrooms or Shells & Cheese as add-on sides for the table.",
       "card": {
-        "front": "What vegetable comes with the Roasted Chateaubriand?",
-        "back": "Roasted and glazed summer squash, tender young squash browned and glossed; a light seasonal partner to the rich roast and sauce Foyot."
+        "front": "What vegetable came with the earlier Roasted Chateaubriand?",
+        "back": "Until November 2026, roasted and glazed summer squash, tender young squash browned and glossed: a light seasonal partner to the rich roast and sauce Foyot. The Chateaubriand now comes with frascarelli and sauce Espagnole."
       },
       "items": [
         "Roasted Chateaubriand"
@@ -3150,7 +3152,7 @@
         "Shells & Cheese",
         "Maggie’s Mushrooms",
         "South Louisiana Rice Dressing",
-        "Roasted Chateaubriand"
+        "Chateau Espagnole"
       ],
       "terms": [],
       "sources": [
@@ -4205,10 +4207,10 @@
       "kind": "ingredient",
       "name": "Chateaubriand, the centre cut",
       "say": "shah-toh-bree-AHN",
-      "explain": "Chateaubriand, shah-toh-bree-AHN, is the name butchers now use for the thick centre cut of the beef tenderloin, the muscle along the spine that does almost no work. That is why it is the most tender cut on the animal, and also why it is comparatively lean: tenderness and heavy marbling are different qualities, and a tenderloin has the first without much of the second. Lean beef has a mild flavour, so it leans on its sauce for savour, which is exactly what the Espagnole is for.\n\nOn the Chateau Espagnole the sheet prints a twelve-ounce cut. It prints no cooking method, no temperatures and no serving count, so learn those at lineup, and do not promise a plate for two because Chateaubriand is often roasted for two elsewhere; our Roasted Chateaubriand with sauce Foyot is that plate, and this one is different. The producer is not printed either, so name none until the kitchen says.",
+      "explain": "Chateaubriand, shah-toh-bree-AHN, is the name butchers now use for the thick centre cut of the beef tenderloin, the muscle along the spine that does almost no work. That is why it is the most tender cut on the animal, and also why it is comparatively lean: tenderness and heavy marbling are different qualities, and a tenderloin has the first without much of the second. Lean beef has a mild flavour, so it leans on its sauce for savour, which is exactly what the Espagnole is for.\n\nThe menu prints the Roasted Chateaubriand as Creekstone Farms beef tenderloin with frascarelli and sauce Espagnole, serving two, at $120. The fall training sheet, where it was the Chateau Espagnole, printed a twelve-ounce cut. No cooking method and no temperatures are printed, so learn those at lineup. Until November 2026 the Roasted Chateaubriand was a different plate, with summer squash and sauce Foyot.",
       "card": {
-        "front": "What cut is the Chateaubriand on the Chateau Espagnole?",
-        "back": "The thick centre cut of the beef tenderloin: the most tender cut, lean and mild, printed at twelve ounces. Method, temperatures and serving count are learned at lineup."
+        "front": "What cut is the Roasted Chateaubriand?",
+        "back": "The thick centre cut of the beef tenderloin: the most tender cut, lean and mild, served for two under sauce Espagnole. The fall sheet printed twelve ounces; method and temperatures are learned at lineup."
       },
       "items": [
         "Chateau Espagnole"
@@ -4273,7 +4275,7 @@
       "kind": "technique",
       "name": "Cooking a Chateaubriand: sear, roast, rest",
       "say": "",
-      "explain": "A thick centre cut of tenderloin is cooked like a small roast rather than a thin steak. The classic method sears it hard on every side for a crust, finishes it more gently in the oven or at the side of the heat until the centre reaches the guest's temperature, then rests it for several minutes so the juices settle before it is sliced. A lean cut dries quickly past medium, which is why the rest and the sauce matter so much.\n\nThe Fall 2026 sheet prints a twelve-ounce cut and no method, temperatures, carving or serving count for the Chateau Espagnole, so the paragraph above is the technique in general, not the house's. Learn the kitchen's method and the temperatures it will cook to at lineup, and take the temperature with the order. Our Roasted Chateaubriand for two is a different plate, roasted whole for two with sauce Foyot.",
+      "explain": "A thick centre cut of tenderloin is cooked like a small roast rather than a thin steak. The classic method sears it hard on every side for a crust, finishes it more gently in the oven or at the side of the heat until the centre reaches the guest's temperature, then rests it for several minutes so the juices settle before it is sliced. A lean cut dries quickly past medium, which is why the rest and the sauce matter so much.\n\nThe menu prints no method, temperatures or carving for the Roasted Chateaubriand, which serves two, so the paragraph above is the technique in general, not the house's. Learn the kitchen's method and the temperatures it will cook to at lineup, and take the temperature once for the table. Until November 2026 the Roasted Chateaubriand was a different plate, with summer squash and sauce Foyot.",
       "card": {
         "front": "How is a Chateaubriand cooked, in general?",
         "back": "Seared hard for a crust, finished gently to the guest's temperature and rested before slicing, like a small roast. The sheet prints no house method: learn it at lineup."
@@ -4664,7 +4666,7 @@
       "kind": "ingredient",
       "name": "Preserved lemon aioli",
       "say": "eye-OH-lee",
-      "explain": "Aioli, eye-OH-lee, is the garlic sauce of Provence, and the word says so: ai is garlic and oli is oil in Provençal. Garlic is pounded to a paste with salt and olive oil is worked in drop by drop until the sauce is thick and glossy; most kitchens add egg yolk to hold it, which makes it a garlic mayonnaise. It is the sauce of the grand aïoli, the Provençal platter of fish and vegetables.\n\nOurs is flavoured with preserved lemon, lemon cured in salt and its own juice for weeks until the rind turns soft, salty and perfumed rather than sour; we use it on the Smoked Cauliflower; it was in the Redfish Véronique's beurre blanc, a past dish.\n\nOn the Marseille table the sauce beside a bouillabaisse is rouille, a rust-coloured garlic sauce with red pepper. The sheet names an aioli, not rouille, so say aioli. What is in tonight's batch is the kitchen's answer.",
+      "explain": "Aioli, eye-OH-lee, is the garlic sauce of Provence, and the word says so: ai is garlic and oli is oil in Provençal. Garlic is pounded to a paste with salt and olive oil is worked in drop by drop until the sauce is thick and glossy; most kitchens add egg yolk to hold it, which makes it a garlic mayonnaise. It is the sauce of the grand aïoli, the Provençal platter of fish and vegetables.\n\nOurs is flavoured with preserved lemon, lemon cured in salt and its own juice for weeks until the rind turns soft and perfumed; the Smoked Cauliflower prints preserved lemon and harissa, not an aioli; the past Redfish Véronique's beurre blanc had it too.\n\nOn the Marseille table the sauce beside a bouillabaisse is rouille, a rust-coloured garlic sauce with red pepper. The sheet names an aioli, not rouille, so say aioli. What is in tonight's batch is the kitchen's answer.",
       "card": {
         "front": "What is the preserved lemon aioli?",
         "back": "Eye-OH-lee: the garlic sauce of Provence, garlic and olive oil worked thick, usually with egg yolk, flavoured here with salt-cured lemon. The sheet names aioli, not rouille; the batch is the kitchen's answer."
@@ -5289,7 +5291,7 @@
       "kind": "ingredient",
       "name": "Eggs",
       "say": "",
-      "explain": "The egg is the breakfast kitchen's first ingredient: a white of water and protein around a yolk of fat, protein and lecithin, the emulsifier that lets a yolk hold butter in a hollandaise. The fresher the egg, the tighter the white holds when poached, and a hen that forages lays a deeper orange yolk.\n\nOur menus cook eggs many ways: soft poached on the Hussarde and the Sardou, sunny-side up on the waffle and the breakfast hanger, folded into the Crab & Corn Omelette, any style as a side, grated hard-boiled over the Turtle Soup. The yolk also makes the hollandaise, béarnaise, Choron and Foyot.\n\nThe menus name Vital Farms on the breakfast hanger and, on the fall sheet, the fall tartare's yolk; whose eggs go into the other plates is a question for the chef. Dietary questions go to the service note and the kitchen.",
+      "explain": "The egg is the breakfast kitchen's first ingredient: a white of water and protein around a yolk of fat, protein and lecithin, the emulsifier that lets a yolk hold butter in a hollandaise. The fresher the egg, the tighter the white holds when poached, and a hen that forages lays a deeper orange yolk.\n\nOur menus cook eggs many ways: soft poached on the Hussarde and the Sardou, sunny-side up on the waffle and the breakfast hanger, folded into the Crab & Corn Omelette, any style as a side, grated hard-boiled over the Turtle Soup. The yolk also makes the hollandaise, béarnaise and Choron, and once made the Foyot.\n\nThe menus name Vital Farms on the breakfast hanger and, on the fall sheet, the fall tartare's yolk; whose eggs go into the other plates is a question for the chef. Dietary questions go to the service note and the kitchen.",
       "card": {
         "front": "How many ways do we cook eggs, and whose eggs are they?",
         "back": "Poached, sunny-side up, folded, any style, grated hard-boiled, and the yolk makes four sauces. Vital Farms is printed on the breakfast hanger and the fall tartare's yolk; ask the chef about the rest."
@@ -5328,7 +5330,7 @@
       "kind": "ingredient",
       "name": "Butter",
       "say": "",
-      "explain": "Butter is cream churned until its fat gathers and the buttermilk runs off: about eighty per cent milk fat, with water and milk solids. The solids are what brown in a beurre noisette and what burn, so a kitchen clarifies butter, melting it and lifting off the clear fat, for hollandaise and for sautéing fish at a high heat. Cold butter whisked into a reduction makes a beurre blanc; soft butter beaten with foie gras or miso makes a compound butter.\n\nButter is in nearly every savoury plate we serve. It is the body of the hollandaise, béarnaise, Choron and Foyot, the brown butter on the crab claws and in the turtle soup, the New Orleans BBQ sauce, the garlic butter finish on the Brabant potatoes, and the pan the Bananas Foster begins in.\n\nWhose butter the kitchen buys is not printed. Questions about dairy go to the service note and the kitchen.",
+      "explain": "Butter is cream churned until its fat gathers and the buttermilk runs off: about eighty per cent milk fat, with water and milk solids. The solids are what brown in a beurre noisette and what burn, so a kitchen clarifies butter, melting it and lifting off the clear fat, for hollandaise and for sautéing fish at a high heat. Cold butter whisked into a reduction makes a beurre blanc; soft butter beaten with foie gras or miso makes a compound butter.\n\nButter is in nearly every savoury plate we serve. It is the body of the hollandaise, béarnaise and Choron (and, until November 2026, the Foyot), the brown butter on the crab claws and in the turtle soup, the New Orleans BBQ sauce, the garlic butter finish on the Brabant potatoes, and the pan the Bananas Foster begins in.\n\nWhose butter the kitchen buys is not printed. Questions about dairy go to the service note and the kitchen.",
       "card": {
         "front": "Where does butter do its work on our menus?",
         "back": "In every warm emulsion, hollandaise to beurre blanc, in brown butter, the BBQ sauce, the compound butters and the pan the Foster starts in. Dairy questions go to the service note and the kitchen."
@@ -5379,10 +5381,10 @@
       "kind": "ingredient",
       "name": "Shallots",
       "say": "",
-      "explain": "The shallot is a small, copper-skinned member of the onion family, growing in clusters like garlic, with a finer, sweeter flavour than an onion and none of its harshness once cooked. Minced, it dissolves into a sauce; sliced raw, it keeps a gentle bite.\n\nFrench sauce cooking begins with it. Béarnaise, and so the Choron on the Sardou and the Foyot on the Chateaubriand, starts with shallot reduced in vinegar with tarragon; a beurre blanc starts the same way with white wine; a mignonette is raw shallot in vinegar; a mustard cream sauce sweats it in butter. Brennan's own published marchand de vin sweats onion, shallot and garlic together, though tonight's build is the chef's to confirm.\n\nThe menu prints shallots twice, on the Louisiana Oysters and beside the turnips of the Poussin à la Moutarde. Everywhere else they are inside the sauce, and a guest who asks about onions should hear so.",
+      "explain": "The shallot is a small, copper-skinned member of the onion family, growing in clusters like garlic, with a finer, sweeter flavour than an onion and none of its harshness once cooked. Minced, it dissolves into a sauce; sliced raw, it keeps a gentle bite.\n\nFrench sauce cooking begins with it. Béarnaise, and so the Choron on the Sardou and, until November 2026, the Foyot on the earlier Chateaubriand, starts with shallot reduced in vinegar with tarragon; a beurre blanc starts the same way with white wine; a mignonette is raw shallot in vinegar; a mustard cream sauce sweats it in butter. Brennan's own published marchand de vin sweats onion, shallot and garlic together, though tonight's build is the chef's to confirm.\n\nThe menu prints shallots twice, on the Louisiana Oysters and beside the turnips of the Poussin à la Moutarde. Everywhere else they are inside the sauce, and a guest who asks about onions should hear so.",
       "card": {
         "front": "Which of our sauces begin with shallot?",
-        "back": "Béarnaise and its daughters Choron and Foyot, beurre blanc, the mignonette and the mustard cream; our published marchand de vin sweats shallot with onion and garlic. Printed on the Louisiana Oysters and the poussin."
+        "back": "Béarnaise and its daughter Choron (and, until November 2026, Foyot), beurre blanc, the mignonette and the mustard cream; our published marchand de vin sweats shallot with onion and garlic. Printed on the Louisiana Oysters and the poussin."
       },
       "items": [
         "Eggs Sardou",
@@ -5478,7 +5480,7 @@
       "kind": "ingredient",
       "name": "Tarragon",
       "say": "",
-      "explain": "Tarragon is the herb of French sauce cooking, a slender green leaf with a sweet anise scent, close to liquorice but lighter. It is tender, bruises easily and loses its perfume in long cooking, so it goes into a reduction at the start and fresh again at the end.\n\nIt is what makes a béarnaise taste different from a hollandaise: the vinegar reduction is made with shallot and tarragon, and chopped leaves finish the sauce. That is the tarragon in the béarnaise on the breakfast hanger, in the Choron on the Eggs Sardou, where tomato joins it, and in the Foyot on the Chateaubriand, where a meat glaze does. On the Louisiana Crab Claws it is one of the fines herbes with parsley, chives and chervil.\n\nA guest who asks what the herbal note in the Sardou sauce is can be told tarragon with confidence; the guide's own words are tangy and herbal.",
+      "explain": "Tarragon is the herb of French sauce cooking, a slender green leaf with a sweet anise scent, close to liquorice but lighter. It is tender, bruises easily and loses its perfume in long cooking, so it goes into a reduction at the start and fresh again at the end.\n\nIt is what makes a béarnaise taste different from a hollandaise: the vinegar reduction is made with shallot and tarragon, and chopped leaves finish the sauce. That is the tarragon in the béarnaise on the breakfast hanger, in the Choron on the Eggs Sardou, where tomato joins it, and, until November 2026, in the Foyot on the earlier Chateaubriand, where a meat glaze did. On the Louisiana Crab Claws it is one of the fines herbes with parsley, chives and chervil.\n\nA guest who asks what the herbal note in the Sardou sauce is can be told tarragon with confidence; the guide's own words are tangy and herbal.",
       "card": {
         "front": "What gives béarnaise, Choron and Foyot their herbal note?",
         "back": "Tarragon, with its sweet anise scent, reduced with shallot and vinegar at the start and chopped in at the end. It is also one of the fines herbes on the crab claws."
@@ -5818,10 +5820,10 @@
       "kind": "ingredient",
       "name": "Vinegar",
       "say": "",
-      "explain": "Vinegar is wine, cider or grain alcohol fermented a second time into acetic acid, sharp and clean, and each kind carries a little of what it was made from. In the kitchen a spoonful does what lemon does: it brightens, cuts fat and balances sweetness.\n\nIt is the start of the hollandaise family's sharper daughters: béarnaise, and so the Choron on the Sardou and the Foyot on the Chateaubriand, begins with vinegar reduced with shallot and tarragon, and the guide notes the vinegar in the Sardou's sauce when it chooses the wine. A beurre blanc reduces vinegar and white wine; a mignonette is raw shallot in vinegar; a vinaigrette, like the brown butter one on the crab claws, is fat sharpened with acid.\n\nIt is also the pickle: the pickled collards on the Louisiana Oysters, and the housemade pickles fried at the Roost and the pickles on the burger. The hibiscus-pickled grapes of the past Redfish Véronique are gone.",
+      "explain": "Vinegar is wine, cider or grain alcohol fermented a second time into acetic acid, sharp and clean, and each kind carries a little of what it was made from. In the kitchen a spoonful does what lemon does: it brightens, cuts fat and balances sweetness.\n\nIt is the start of the hollandaise family's sharper daughters: béarnaise, and so the Choron on the Sardou and the earlier Foyot, begins with vinegar reduced with shallot and tarragon, and the guide notes the vinegar in the Sardou's sauce when it chooses the wine. A beurre blanc reduces vinegar and white wine; a mignonette is raw shallot in vinegar; a vinaigrette, like the brown butter one on the crab claws, is fat sharpened with acid.\n\nIt is also the pickle: the pickled collards on the Louisiana Oysters, and the housemade pickles fried at the Roost and the pickles on the burger. The hibiscus-pickled grapes of the past Redfish Véronique are gone.",
       "card": {
         "front": "Where does vinegar work on our plates?",
-        "back": "In the reductions under béarnaise, Choron, Foyot and beurre blanc, in the mignonette and the brown butter vinaigrette, and in every pickle: the collards and the Roost's pickles."
+        "back": "In the reductions under béarnaise, Choron and beurre blanc, in the mignonette and the brown butter vinaigrette, and in every pickle: the collards and the Roost's pickles."
       },
       "items": [
         "Eggs Sardou",
@@ -5933,10 +5935,10 @@
       "kind": "technique",
       "name": "Stock and glace",
       "say": "",
-      "explain": "Stock is water in which bones and aromatics have simmered for hours, strained and skimmed: the savoury liquid most sauces, soups and braises are built on. Brown stock, from roasted bones, is deep and gelatinous; chicken and fish stocks are lighter. Reduced hard, brown stock becomes glace de viande, GLAHS duh vee-AHND, a syrup that sets firm when cold and deepens any sauce.\n\nEscoffier built his sauce families on stock, and our brown sauces do: the marchand de vin under the Hussarde is red wine and beef stock, and sauce Foyot on the Chateaubriand is béarnaise with meat glaze whisked in. Stock also underlies the gumbo, the turtle soup, the Creole sauce, the braised leeks of the past Redfish Véronique and, likely, the white bean stew of the past Louisiana BBQ Lobster.\n\nWhich stocks the kitchen keeps, and whether a vegetable plate touches one, is the chef's answer. Dietary questions go to the service note and the kitchen.",
+      "explain": "Stock is water in which bones and aromatics have simmered for hours, strained and skimmed: the savoury liquid most sauces, soups and braises are built on. Brown stock, from roasted bones, is deep and gelatinous; chicken and fish stocks are lighter. Reduced hard, brown stock becomes glace de viande, GLAHS duh vee-AHND, a syrup that sets firm when cold and deepens any sauce.\n\nEscoffier built his sauce families on stock, and our brown sauces do: the marchand de vin under the Hussarde is red wine and beef stock, and the Espagnole on the Roasted Chateaubriand is brown stock and roux. Stock also underlies the gumbo, the turtle soup, the Creole sauce, the braised leeks of the past Redfish Véronique and, likely, the white bean stew of the past Louisiana BBQ Lobster.\n\nWhich stocks the kitchen keeps, and whether a vegetable plate touches one, is the chef's answer. Dietary questions go to the service note and the kitchen.",
       "card": {
         "front": "What is stock, and what is a glace?",
-        "back": "Stock is bones and aromatics simmered for hours and strained, the base of our brown sauces, soups and braises; glace is brown stock reduced to a syrup, the richness in sauce Foyot."
+        "back": "Stock is bones and aromatics simmered for hours and strained, the base of our brown sauces, soups and braises; glace is brown stock reduced to a syrup, once the richness in sauce Foyot."
       },
       "items": [
         "Eggs Hussarde",
@@ -5966,10 +5968,10 @@
       "kind": "ingredient",
       "name": "White wine in the kitchen",
       "say": "",
-      "explain": "Dry white wine is a seasoning in a French kitchen. Boiled down with shallot and vinegar it loses its alcohol and keeps its acid and fruit, and that reduction is the floor under our sauces: Escoffier's béarnaise starts with white wine and vinegar reduced with shallot, tarragon, chervil and crushed pepper, and the Foyot and the Choron are built on it. A beurre blanc is cold butter whisked into the same kind of reduction, and the mustard cream sauce opens with shallot in butter and a splash of white wine cooked away.\n\nSo wine stands behind the béarnaise on the breakfast hanger, the sauce Foyot on the Chateaubriand, the Choron on the Eggs Sardou, and the mustard cream on the poussin; the Redfish Véronique's beurre blanc, a past dish, began the same way. Which wine the kitchen reduces is not printed, and a trace of alcohol can remain, so a guest who avoids it altogether is sent to the kitchen.",
+      "explain": "Dry white wine is a seasoning in a French kitchen. Boiled down with shallot and vinegar it loses its alcohol and keeps its acid and fruit, and that reduction is the floor under our sauces: Escoffier's béarnaise starts with white wine and vinegar reduced with shallot, tarragon, chervil and crushed pepper, and the Choron is built on it. A beurre blanc is cold butter whisked into the same kind of reduction, and the mustard cream sauce opens with shallot in butter and a splash of white wine cooked away.\n\nSo wine stands behind the béarnaise on the breakfast hanger, the Choron on the Eggs Sardou and the mustard cream on the poussin; the earlier Chateaubriand's Foyot and the past Redfish Véronique's beurre blanc began the same way. Which wine the kitchen reduces is not printed, and a trace of alcohol can remain, so a guest who avoids it altogether is sent to the kitchen.",
       "card": {
         "front": "Which of our sauces begin with white wine reduced?",
-        "back": "Béarnaise, Foyot and Choron, the beurre blanc of the Redfish Véronique (a past dish) and the poussin's mustard cream all start on a white wine and shallot reduction. Which wine is the chef's to say."
+        "back": "Béarnaise and Choron and the poussin's mustard cream start on a white wine and shallot reduction, as did the Foyot of the earlier Chateaubriand and the beurre blanc of the Redfish Véronique, both past. Which wine is the chef's to say."
       },
       "items": [
         "Creole-Spiced Hanger Steak",
@@ -6279,7 +6281,7 @@
       "items": [
         "Creole-Spiced Hanger Steak",
         "Creole Hanger Steak",
-        "Roasted Chateaubriand",
+        "Chateau Espagnole",
         "Petite Filet Mignon"
       ],
       "terms": [],
@@ -6301,7 +6303,7 @@
       "items": [
         "Creole-Spiced Hanger Steak",
         "Creole Hanger Steak",
-        "Roasted Chateaubriand",
+        "Chateau Espagnole",
         "Roasted Rohan Duck Breast",
         "Petite Filet Mignon"
       ],
@@ -6324,7 +6326,7 @@
         "back": "Whole, it stays moist and evenly pink inside a browned crust, carved thick for two. Ask one temperature for the table, confirm the timing, and ask at lineup who carves it."
       },
       "items": [
-        "Roasted Chateaubriand"
+        "Chateau Espagnole"
       ],
       "terms": [
         "Chateaubriand",
@@ -6343,7 +6345,7 @@
       "explain": "A glaze is a shine that tastes of something. For a vegetable it is a French classic: the pieces are cooked in a shallow pan with a little water, butter, salt and often a pinch of sugar, under a paper lid, until the liquid cooks away and what is left coats each piece in a sweet, savoury gloss; Escoffier's Vichy carrots of 1903 are the model, and glazed turnips are made the same way. For a roast or a fruit the glaze is a syrup, a reduced stock or a reduced wine brushed on and set under heat until it clings.\n\nThe dinner menu prints glazed twice: the Madeira-glazed broccolini on the Creole Hanger Steak and the cane syrup-glazed brûléed satsuma with the Rohan duck. The Succotash, a past dish, was glazed too. Beyond the Madeira and the cane syrup it names, what each glaze is made of is a question for the chef.",
       "card": {
         "front": "How is a vegetable glazed?",
-        "back": "Cooked in a little water, butter and a pinch of sugar until the liquid reduces to a gloss that coats it; Escoffier's Vichy carrots are the model. Our squash, broccolini and satsuma are glazed."
+        "back": "Cooked in a little water, butter and a pinch of sugar until the liquid reduces to a gloss that coats it; Escoffier's Vichy carrots are the model. Our broccolini and satsuma are glazed; the squash of the earlier Chateaubriand was."
       },
       "items": [
         "Creole Hanger Steak",
@@ -6380,10 +6382,10 @@
       "kind": "technique",
       "name": "Reduction",
       "say": "",
-      "explain": "To reduce is to boil a liquid down until less of it says more. Wine and vinegar lose their alcohol and most of their water and keep their acid and fruit; stock thickens on its own gelatine into a glaze; cream thickens on its fat. The cook judges it by eye and by the spoon, and the whole character of a sauce is set in that pan before any butter goes in.\n\nIt is the first step of most of our sauces. Béarnaise, Foyot and Choron begin with white wine and vinegar reduced with shallot and tarragon; the beurre blanc of the past Redfish Véronique the same; the mustard cream on the poussin reduces a splash of wine and then the cream; the marchand de vin on the Hussarde is a red wine reduction with stock, as it was on the past Eggs Owen; and the Madeira on the Creole Hanger Steak's broccolini is reduced to a glaze.",
+      "explain": "To reduce is to boil a liquid down until less of it says more. Wine and vinegar lose their alcohol and most of their water and keep their acid and fruit; stock thickens on its own gelatine into a glaze; cream thickens on its fat. The whole character of a sauce is set in that pan before any butter goes in.\n\nIt is the first step of most of our sauces. Béarnaise and Choron begin with white wine and vinegar reduced with shallot and tarragon; the earlier Chateaubriand's Foyot and the past Redfish Véronique's beurre blanc the same; the mustard cream on the poussin reduces a splash of wine and then the cream; the marchand de vin on the Hussarde is a red wine reduction with stock, as it was on the past Eggs Owen; and the Madeira on the Creole Hanger Steak's broccolini is reduced to a glaze.",
       "card": {
         "front": "What is a reduction, and which of our sauces start with one?",
-        "back": "A liquid boiled down to concentrate it: wine, vinegar, stock or cream. Béarnaise, Foyot, Choron, beurre blanc, the mustard cream, the marchand de vin and the Madeira glaze all begin there."
+        "back": "A liquid boiled down to concentrate it: wine, vinegar, stock or cream. Béarnaise, Choron, beurre blanc, the mustard cream, the marchand de vin and the Madeira glaze all begin there."
       },
       "items": [
         "Creole-Spiced Hanger Steak",
@@ -6445,7 +6447,7 @@
       "items": [
         "Creole-Spiced Hanger Steak",
         "Creole Hanger Steak",
-        "Roasted Chateaubriand"
+        "Chateau Espagnole"
       ],
       "terms": [
         "Creekstone Farms"

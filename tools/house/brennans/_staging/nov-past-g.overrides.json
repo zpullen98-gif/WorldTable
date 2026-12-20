@@ -1,0 +1,37 @@
+{
+	"entries": [
+		{
+			"target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "It is not a match for the sweet starters: the curds and the coulis make it taste tart.",
+				"to": "It is dry, so with the sweet Fig & Prosciutto French Toast say so to a guest set on bubbles."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 3, finding 13: the curds of the past Blackberry Trifle and the coulis of the past Framboise French Toast read as served; the one sweet starter now is the Fig & Prosciutto French Toast, which the card's own goesWith offers with a dry warning)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (the served Roasted Chateaubriand: Creekstone Farms beef tenderloin, frascarelli, sauce Espagnole, serves 2; the earlier plate is the Past menu items record); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Foyot",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "Sauce Foyot is béarnaise made even richer with a reduced beef glaze.",
+				"to": "Sauce Foyot is béarnaise made even richer with a reduced beef glaze; it was on the earlier Roasted Chateaubriand and is no longer on any plate."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 3, finding 12: the term told sauce Foyot as the sauce of the served Chateaubriand, which now comes with frascarelli and sauce Espagnole)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (the served Roasted Chateaubriand: Creekstone Farms beef tenderloin, frascarelli, sauce Espagnole, serves 2; the earlier plate is the Past menu items record); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:Escoffier",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "who wrote down sauce Foyot and is credited",
+				"to": "who wrote down the classical French sauces and is credited"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 3, finding 12: the term named sauce Foyot beside a Chateaubriand that no longer carries it)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt (the served Roasted Chateaubriand: Creekstone Farms beef tenderloin, frascarelli, sauce Espagnole, serves 2; the earlier plate is the Past menu items record); the owner's standing rule that a served record never speaks of a past dish as served"
+		}
+	]
+}

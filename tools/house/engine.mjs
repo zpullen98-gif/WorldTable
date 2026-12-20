@@ -406,7 +406,7 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    pours its Pierre Sparr Pinot Gris with the Gulf Shrimp & Grits and no red, the Lobster card tells the old
    plate as past throughout, the Gigondas half offers the Chateaubriand at dinner only, the Dom Pérignon P2 no
    longer pairs with the Swordfish Grenobloise, and no card names a plain filet. */
-export const EDITION_BUILT_AT = '2026-12-20T17:00:00.000Z';
+export const EDITION_BUILT_AT = '2026-12-20T18:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -1608,6 +1608,10 @@ export const PAST_NAME_MARK = /\b(?:past|earlier|no longer|filed|replac\w+|forme
    is not once the Shrimp à la Plancha prints it. Past marks and the printed course of a served tasting pass
    as for a full name. The table sits beside the targets the lint derives, and derives more of its own below:
    "the Owen" from "Eggs Owen", "BBQ Lobster" from "Louisiana BBQ Lobster". */
+/* The Foyot and the squash are also the words of technique (the Restaurant Foyot, the summer squashes of the garden), so
+   the two bare aliases speak for the past Chateaubriand only where a word of that plate stands in the clause. */
+const FOYOT_WITH = ['chateaubriand', 'tenderloin', 'steak', 'our ', 'tonight', 'dinner', 'for two'];
+const SQUASH_WITH = ['chateaubriand', 'roasted', 'beside', 'our ', 'tonight', 'dinner', 'tenderloin'];
 export const PAST_NAME_ALIASES = [
 	{ dish: 'Petite Filet Mignon', alias: 'petite filet' },
 	{ dish: 'Petite Filet Mignon', alias: 'filet', with: ['breakfast', 'tasting'] },
@@ -1669,7 +1673,13 @@ export const PAST_NAME_ALIASES = [
 	{ dish: 'Louisiana BBQ Lobster', alias: 'our white beans' },
 	{ dish: 'Petite Filet Mignon', alias: 'the tasting s cotes du rhone' },
 	{ dish: 'Petite Filet Mignon', alias: 'tasting pours a cotes du rhone' },
-	{ dish: 'Petite Filet Mignon', alias: 'tasting s cotes du rhone' }
+	{ dish: 'Petite Filet Mignon', alias: 'tasting s cotes du rhone' },
+	/* The past Roasted Chateaubriand (summer squash, sauce Foyot) shares its name with the served one (frascarelli,
+	   sauce Espagnole), so only its own parts can name it: freed if a served dish prints them. */
+	{ dish: 'Roasted Chateaubriand', alias: 'sauce foyot', with: FOYOT_WITH },
+	{ dish: 'Roasted Chateaubriand', alias: 'foyot', with: FOYOT_WITH },
+	{ dish: 'Roasted Chateaubriand', alias: 'glazed summer squash' },
+	{ dish: 'Roasted Chateaubriand', alias: 'summer squash', with: SQUASH_WITH }
 ];
 /* A sentence read clause by clause: a semicolon, or a ", and" or ", but", breaks it. A colon does not: what follows
    it is the first clause's own elaboration ("now a past dish, it stood in: firm enough for the pickled grapes"). */
@@ -1685,9 +1695,12 @@ export function pastNameProblems(house, isPast) {
 	const kvv = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : m);
 	const printedText = (house.dishes || []).filter((d) => !past(d)).map((d) => fold([d.name, kvv(d.description), ...(Array.isArray(kvv(d.ingredients)) ? kvv(d.ingredients) : [])].filter((x) => typeof x === 'string').join(' '))).join(' ');
 	const pastNames = new Map(targets.map((t) => [t.name, t]));
+	/* A past dish that shares its name with a served one (the past Roasted Chateaubriand) is no target by name, but its
+	   own aliases (its squash, its sauce Foyot) still stand for it. */
+	const pastHosts = new Set((house.dishes || []).filter((d) => past(d) && d.name).map((d) => d.name));
 	const words = (n) => fold(n).trim().split(' ').filter(Boolean);
 	const candidates = [];
-	for (const a of PAST_NAME_ALIASES) if (pastNames.has(a.dish)) candidates.push({ name: a.dish, key: fold(a.alias), with: a.with });
+	for (const a of PAST_NAME_ALIASES) if (pastNames.has(a.dish) || pastHosts.has(a.dish)) candidates.push({ name: a.dish, key: fold(a.alias), with: a.with });
 	for (const t of targets) {
 		const w = words(t.name);
 		if (w[0] === 'eggs' && w.length === 2) candidates.push({ name: t.name, key: ' the ' + w[1] + ' ' });
@@ -1702,8 +1715,8 @@ export function pastNameProblems(house, isPast) {
 	}).map((c) => ({ ...c, alias: true }));
 	const allTargets = targets.concat(aliases);
 	const printedByTasting = (house.tastings || []).map((t) => fold((t.courses || []).map((c) => (c.printed || []).join(' ')).join(' ')));
-	const tasted = (t) => printedByTasting.some((p) => p.includes(t.key));
-	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes']);
+	const tasted = (t) => !!t && printedByTasting.some((p) => p.includes(t.key));
+	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes', 'term']);
 	const sentences = (text) => String(text).split(/(?<=[.!?])\s+|\n+/);
 	const clauses = pastClauses;
 	const walk = (kind, rec, label, path, v) => {

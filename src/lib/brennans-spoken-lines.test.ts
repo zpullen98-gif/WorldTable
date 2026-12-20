@@ -803,6 +803,29 @@ describe('the past name lint (nov-past, December 2026)', () => {
 		expect(run({ dishes: served, components: [comp('The nduja is rendered into our white beans.')] })).toEqual([]);
 	});
 
+	it('reads the past Chateaubriand through its squash and sauce Foyot though a served one shares its name (third recheck, finding 12)', () => {
+		const shared = [
+			{ id: 'd20', name: 'Roasted Chateaubriand', section: 'Entrées', description: 'Creekstone Farms beef tenderloin, frascarelli, sauce Espagnole (serves 2)' },
+			{ id: 'd21', name: 'Roasted Chateaubriand', section: 'Past menu items', description: 'beef tenderloin, roasted & glazed summer squash, sauce Foyot' }
+		];
+		const one = (text: string, dishesIn: unknown[] = shared) => run({ dishes: dishesIn, components: [comp(text)] });
+		const names = (text: string) => one(text).map((l) => l.replace(/^.* names (.*) as served$/, '$1'));
+		expect(names('Our Roasted Chateaubriand is tenderloin with glazed summer squash and sauce Foyot.')).toEqual(['Roasted Chateaubriand']);
+		expect(names('On the Chateaubriand the Foyot does a necessary job.')).toEqual(['Roasted Chateaubriand']);
+		expect(names('On the Roasted Chateaubriand they are the summer squash beside the roast.')).toEqual(['Roasted Chateaubriand']);
+		expect(one('Until November 2026 the Chateaubriand came with sauce Foyot and glazed summer squash.')).toEqual([]);
+		expect(one('Sauce Foyot was on the earlier Roasted Chateaubriand.')).toEqual([]);
+		expect(one('Our Roasted Chateaubriand comes with frascarelli and sauce Espagnole.')).toEqual([]);
+		expect(one('The Restaurant Foyot stood opposite the Senate.')).toEqual([]);
+		expect(one('Summer squash are the tender, thin-skinned squashes.')).toEqual([]);
+		/* freed when a served dish prints it */
+		const printed = [...shared, { id: 'd22', name: 'Squash Blossoms', section: 'Starters', description: 'glazed summer squash, sauce Foyot' }];
+		expect(one('Our Roasted Chateaubriand is tenderloin with glazed summer squash and sauce Foyot.', printed)).toEqual([]);
+		/* a lexicon headword is not a claim */
+		expect(run({ dishes: shared, lexicon: [{ id: 'l2', term: 'Foyot', toGuest: 'Sauce Foyot is béarnaise with a beef glaze.' }] })).toEqual([]);
+		expect(run({ dishes: shared, lexicon: [{ id: 'l2', term: 'Foyot', toGuest: 'Our Chateaubriand comes with sauce Foyot.' }] })).toHaveLength(1);
+	});
+
 	it('reads every served kind, string by string', () => {
 		expect(run({ wines: [{ id: 'w1', name: 'Test Wine', section: 'Whites', pairing: { value: 'The bottle for the Eggs Owen.' } }] })).toEqual(['wines Test Wine: past-name: pairing.value names Eggs Owen as served']);
 		expect(run({ scenarios: [{ id: 's1', name: 'A table', answer: 'Offer the Blackberry Trifle.' }] })).toEqual(['scenarios A table: past-name: answer names Blackberry Trifle as served']);
