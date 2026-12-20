@@ -23,6 +23,7 @@ const engine = (await import(/* @vite-ignore */ pathToFileURL(join(ROOT, 'tools'
 	firstPickProblems: Lint;
 	componentPastProblems: Lint;
 	pastNameProblems: Lint;
+	mealProblems: Lint;
 	glassDriftProblems: Lint;
 	glassTable: (house: unknown) => { key: string; years: Set<string>; prices: Set<string> }[];
 	FIRST_PICK_CODES: string[];
@@ -725,7 +726,9 @@ describe('the past name lint (nov-past, December 2026)', () => {
 		{ id: 'd6', name: 'Succotash', section: 'Past menu items' },
 		{ id: 'd7', name: 'Louisiana BBQ Lobster', section: 'Past menu items' },
 		{ id: 'd8', name: 'Petite Filet Mignon', section: 'Past menu items' },
-		{ id: 'd10', name: 'Crawfish Meat Pies', section: 'Past menu items' }
+		{ id: 'd10', name: 'Crawfish Meat Pies', section: 'Past menu items' },
+		{ id: 'd11', name: 'Redfish Véronique', section: 'Past menu items' },
+		{ id: 'd12', name: 'Steak Tartare Cannoli', section: 'Past menu items' }
 	];
 	const tastings = [{ id: 't1', name: 'Dinner Tasting Menu', courses: [{ n: 1, printed: ['Succotash, Nueske’s Bacon'] }] }];
 	const base = { dishes, tastings, wines: [], cocktails: [], scenarios: [], mixUps: [], mustKnows: [], askAtLineup: [], lexicon: [], components: [] };
@@ -768,6 +771,38 @@ describe('the past name lint (nov-past, December 2026)', () => {
 		expect(run({ components: [comp('Do you mean the Owen?')] })).toEqual([]);
 	});
 
+	it('reads a clause at a time: one past mark in a long sentence no longer hides a served mention in another clause (finding 1 of the recheck of 20 December 2026)', () => {
+		const sentence = 'Béarnaise begins with white wine; the past Eggs Owen’s sauce was the same; the marchand de vin on the Hussarde and the Owen is a red wine reduction with stock; the mustard cream is finished off the heat.';
+		expect(run({ components: [comp(sentence)] })).toEqual(['components Test card: past-name: explain.value names Eggs Owen as served']);
+		expect(run({ components: [comp('The marchand de vin on the Hussarde is a red wine reduction, as it was on the past Eggs Owen; the mustard cream is finished off the heat.')] })).toEqual([]);
+		expect(run({ components: [comp('The past Redfish Véronique stood in for sole, and the Owen carried a potato.')] })).toEqual(['components Test card: past-name: explain.value names Eggs Owen as served']);
+		expect(run({ components: [comp('On the Redfish Véronique, now a past dish, it stood in for sole: firm enough for the pickled grapes.')] })).toEqual([]);
+	});
+
+	it('reads the paraphrases of the second recheck, each tied to its past dish', () => {
+		const one = (text: string) => run({ components: [comp(text)] });
+		const names = (text: string) => one(text).map((l) => l.replace(/^.* names (.*) as served$/, '$1'));
+		expect(names('The redfish comes with pickled grapes and a beurre blanc.')).toEqual(['Redfish Véronique']);
+		expect(names('Our grapes are pickled with hibiscus.')).toEqual(['Redfish Véronique']);
+		expect(names('A beurre blanc with grapes sits under it.')).toEqual(['Redfish Véronique']);
+		expect(names('The tartare’s yolk is buried in salt and sugar until it grates.')).toEqual(['Steak Tartare Cannoli']);
+		expect(names('Ask for the cured yolk.')).toEqual(['Steak Tartare Cannoli']);
+		expect(names('They come with a chive rémoulade for dipping.')).toEqual(['Crawfish Meat Pies']);
+		expect(names('The nduja is rendered into our white beans.')).toEqual(['Louisiana BBQ Lobster']);
+		expect(names('A Rhône a step deeper than the tasting’s Côtes du Rhône.')).toEqual(['Petite Filet Mignon']);
+		expect(names('Guests ask: the tasting pours a Côtes du Rhône.')).toEqual(['Petite Filet Mignon']);
+		expect(names('Fruit curds: blackberry curd and a coconut chia layer.')).toEqual(['Blackberry Trifle']);
+	});
+
+	it('does not read the same words when they belong to a served plate: a plain redfish, a raw yolk, a Côtes du Rhône by the glass', () => {
+		for (const text of ['The redfish is firm and mild.', 'Our redfish comes from the Gulf.', 'The tartare’s yolk is raw and sits beside it.', 'Grapes are picked in September.', 'Pour a Côtes du Rhône by the glass.', 'White beans are soaked overnight.']) {
+			expect(run({ components: [comp(text)] })).toEqual([]);
+		}
+		const served = [...dishes, { id: 'd13', name: 'Fried Pickles', section: 'Starters', description: 'with a chive rémoulade' }, { id: 'd14', name: 'Bean Pot', section: 'Sides', description: 'our white beans, slow cooked' }];
+		expect(run({ dishes: served, components: [comp('They come with a chive rémoulade for dipping.')] })).toEqual([]);
+		expect(run({ dishes: served, components: [comp('The nduja is rendered into our white beans.')] })).toEqual([]);
+	});
+
 	it('reads every served kind, string by string', () => {
 		expect(run({ wines: [{ id: 'w1', name: 'Test Wine', section: 'Whites', pairing: { value: 'The bottle for the Eggs Owen.' } }] })).toEqual(['wines Test Wine: past-name: pairing.value names Eggs Owen as served']);
 		expect(run({ scenarios: [{ id: 's1', name: 'A table', answer: 'Offer the Blackberry Trifle.' }] })).toEqual(['scenarios A table: past-name: answer names Blackberry Trifle as served']);
@@ -791,6 +826,46 @@ describe('the past name lint (nov-past, December 2026)', () => {
 	it('finds none in the shipped pack', () => {
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house;
 		expect(engine.pastNameProblems(h)).toEqual([]);
+	});
+});
+
+describe('the meal lint (the second recheck of 20 December 2026)', () => {
+	const dishes = [
+		{ id: 'd1', name: 'Roasted Chateaubriand', section: 'Entrées', meals: ['Dinner'] },
+		{ id: 'd2', name: 'Creole-Spiced Hanger Steak', section: 'Entrées', meals: ['Breakfast & lunch'] },
+		{ id: 'd3', name: 'Creole Hanger Steak', section: 'Entrées', meals: ['Dinner'] },
+		{ id: 'd4', name: 'Fried Artichokes', section: 'Starters', meals: ['Dinner'] },
+		{ id: 'd5', name: 'Crab & Corn Omelette', section: 'Starters', meals: ['Breakfast & lunch'] },
+		{ id: 'd6', name: 'Popcorn Shrimp', section: 'Roost Bar & Bubbles snacks', meals: ['Bubbles at Brennan’s'] },
+		{ id: 'd7', name: 'Roasted Chateaubriand', section: 'Past menu items', meals: ['Dinner'] },
+		{ id: 'd8', name: 'Creole Caesar', section: 'Starters', meals: ['Breakfast & lunch', 'Dinner'] }
+	];
+	const wine = (over: Record<string, unknown>) => ({ id: 'w1', name: 'Test Red', section: 'Reds', ...over });
+	const run = (w: Record<string, unknown>, d = dishes) => engine.mealProblems({ dishes: d, wines: [wine(w)] });
+
+	it('flags a dish named with a meal it is not served at, in pairs, goesWith and a kept answer', () => {
+		expect(run({ pairs: { value: 'Steak at lunch: the Creole-Spiced Hanger Steak first, then the Chateaubriand and the burger.' } })).toEqual(['wines Test Red: meal: pairs.value names Roasted Chateaubriand at lunch, which it is not served at']);
+		expect(run({ goesWith: { value: 'Crisp salads and lunch plates: the Creole Caesar first, then the crab and corn omelette and the fried artichokes.' } })).toEqual(['wines Test Red: meal: goesWith.value names Fried Artichokes at lunch, which it is not served at']);
+		expect(run({ kept: [{ q: 'How do I sell it?', a: 'Offer it with the Chateaubriand at breakfast.' }] })).toEqual(['wines Test Red: meal: kept.0.a names Roasted Chateaubriand at breakfast, which it is not served at']);
+	});
+
+	it('reads an answer by the meal its question asks about', () => {
+		const kept = [{ q: 'What do guests ask?', a: 'Asked: Is it heavy for breakfast?\n\nAnswer: A glass with the Chateaubriand is lovely.' }];
+		expect(run({ kept })).toEqual(['wines Test Red: meal: kept.0.a names Roasted Chateaubriand at breakfast, which it is not served at']);
+		expect(run({ kept: [{ q: 'What do guests ask?', a: 'Asked: Is it heavy for breakfast?\n\nAnswer: A glass with the Creole-Spiced Hanger Steak is lovely.' }] })).toEqual([]);
+	});
+
+	it('passes a dish at its own meal, a dish after a meal word that names another, a snack with no meal, and a past or sourced record', () => {
+		expect(run({ pairs: { value: 'Steak at lunch: the Creole-Spiced Hanger Steak first, then the burger; the Chateaubriand at dinner.' } })).toEqual([]);
+		expect(run({ kept: [{ q: 'Careful', a: 'Do not confuse the lunch Creole-Spiced Hanger Steak with the dinner Creole hanger steak, which has its own half.' }] })).toEqual([]);
+		expect(run({ pairs: { value: 'Brunch and dinner: the popcorn shrimp.' } })).toEqual([]);
+		expect(run({ section: 'Past wines', pairs: { value: 'Lunch: the Chateaubriand.' } })).toEqual([]);
+		expect(run({ sources: ['lunch: the Chateaubriand.'] })).toEqual([]);
+	});
+
+	it('finds none in the shipped pack', () => {
+		const h = JSON.parse(readFileSync(PACK, 'utf8')).house;
+		expect(engine.mealProblems(h)).toEqual([]);
 	});
 });
 

@@ -1,0 +1,240 @@
+{
+	"entries": [
+		{
+			"target": "wine:Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Steak at lunch: the Creole-Spiced Hanger Steak first, then the Chateaubriand and the burger.",
+				"to": "Steak at lunch: the Creole-Spiced Hanger Steak first, then the burger; the Chateaubriand at dinner."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, finding 11: the Roasted Chateaubriand is a dinner plate only, so it no longer sits under \"Steak at lunch\"; the lunch plates stay and the Chateaubriand is named at dinner, as the same card's kept answer already says)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Duckhorn Sauvignon Blanc North Coast 2023 (375 ml)",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "the oysters, the crab and corn omelette and the fried artichokes.",
+				"to": "the oysters and the crab and corn omelette; the fried artichokes at dinner."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, finding 11: the Fried Artichokes are a dinner starter, so they leave the lunch plates and are named at dinner)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "It is generous, so a glass with the Chateaubriand is lovely; the breakfast tasting no longer pours a red, so the Pegau is the red to offer at the table.",
+				"to": "It is generous, so at breakfast offer a glass with the Creole-Spiced Hanger Steak, which is a breakfast plate, and at dinner it is lovely with the Chateaubriand; the breakfast tasting no longer pours a red, so the Pegau is the red to offer at the table."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, finding 10: the Roasted Chateaubriand is a dinner plate only, so a breakfast answer names the Creole-Spiced Hanger Steak, which is served at breakfast and lunch, and the Chateaubriand at dinner)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "blackberry curd, lemon curd, coconut",
+				"to": "charred pineapple, vanilla mousse, berries"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the sides named the curds and coconut of the past Blackberry Trifle; they now name the Pineapple Tarte Tatin the card pairs with)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "blackberry curd, chocolate, blue cheese",
+				"to": "cocoa nibs, chocolate, blue cheese"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the sides named the blackberry curd of the past Blackberry Trifle; they now name the Dark Chocolate Crémeux the card pairs with)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2024",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Creole tomatoes, shrimp and grits",
+				"to": "Tomato, shrimp and grits"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Lucien Crochet Sancerre Rosé 2024 (1.5 L magnum)",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "tuna crudo, burnt orange, Creole tomatoes, burrata, bouillabaisse",
+				"to": "tuna crudo, burnt orange, crab claws, bouillabaisse"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Raw tomato and creamy cheese:",
+				"to": "Sweet crab and creamy dressing:"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "guest",
+			"op": "set",
+			"value": "Whispering Angel from Provence: pale, dry and refreshing, white peach and strawberry, exactly right for sweet crab.",
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "and it suits our late summer plates. Tomatoes are high in acid, and a dry rosé matches them, while its delicacy leaves the creamy burrata alone.",
+				"to": "and it suits the crab claws and the Caesar. Its delicacy leaves the sweet crab and the creamy dressing alone."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Smoked tomato and okra:",
+				"to": "Savory crab and fines herbes:"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "why",
+			"op": "replace",
+			"value": {
+				"from": "for smoked tomato water and okra.",
+				"to": "for the brown butter and the fines herbes."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "goesWith",
+			"op": "replace",
+			"value": {
+				"from": "Heirloom tomato and burrata:",
+				"to": "Red fruit and chalky acidity:"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "guest",
+			"op": "set",
+			"value": "Pascal Cotat rosé from Sancerre country: rare, mineral and beautiful, wild strawberry and chalk, lovely with the crab claws.",
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "beautiful with the tomatoes",
+				"to": "beautiful with the crab claws"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Coudert ‘Clos de la Roilette’ Fleurie 2023",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "shrimp and grits, Creole tomato, smoky tasso",
+				"to": "shrimp and grits, Creole sauce, smoky tasso"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "dish:New Orleans Shrimp & Grits",
+			"field": "bottles.splurge.why",
+			"op": "replace",
+			"value": {
+				"from": "acidity for Creole tomato and tasso.",
+				"to": "acidity for the Creole sauce and tasso."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Chapel Down Rosé Brut Kent NV",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "raw beef, crisp potato, crème fraîche",
+				"to": "raw beef, egg yolk, rye tuile"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the sides named the crisp potato and crème fraîche of the past Steak Tartare Cannoli; they now name the Montreal Spiced Steak Tartare's own yolk and rye tuile)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Rosé Brut NV",
+			"field": "lines.sale",
+			"op": "replace",
+			"value": {
+				"from": "With fried pastry and a sharp rémoulade, open it by the bottle.",
+				"to": "With the popcorn shrimp and the fried pickles, open it by the bottle."
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the sale line named the fried pastry and sharp rémoulade of the past Crawfish Meat Pies; it now names the plates the card's own pairing names)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "Raw tomato and creamy cheese:",
+				"to": "Sweet crab and creamy dressing:"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "Smoked tomato and okra:",
+				"to": "Savory crab and fines herbes:"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "pairs",
+			"op": "replace",
+			"value": {
+				"from": "Heirloom tomato and burrata:",
+				"to": "Red fruit and chalky acidity:"
+			},
+			"reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 2, sweep: the leftover of the past Creole Tomato Tostada (Creole tomatoes, heirloom tomato, burrata, smoked tomato water, okra) read as a served pairing)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		}
+	]
+}
