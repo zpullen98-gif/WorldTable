@@ -754,8 +754,7 @@ describe('the past name lint (nov-past, December 2026)', () => {
 		expect(engine.pastNameProblems(h).some((l) => l.startsWith(`components ${h.components[0].name}: past-name:`))).toBe(true);
 	});
 
-	// nov-past: the writers' work is not folded into the pack yet; the integrator unskips this once the pack is recut.
-	it.skip('finds none in the shipped pack', () => {
+	it('finds none in the shipped pack', () => {
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house;
 		expect(engine.pastNameProblems(h)).toEqual([]);
 	});

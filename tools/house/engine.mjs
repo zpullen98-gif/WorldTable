@@ -387,7 +387,12 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    (the Binwise Bruxas kept in the wine card's explanation alone), and no sentence tells the Courcel glass as
    the Grand Clos des Épenots. glassDriftProblems holds it: a served sentence naming a glass wine with
    another vintage or glass price is a finding, and the shipped pack carries none. */
-export const EDITION_BUILT_AT = '2026-12-19T22:00:00.000Z';
+/* The 07:00 edition of 20 December 2026 is the November past dishes recut: the staged chunks nov-past-b,
+   nov-past-c and nov-past-d merged. No served record speaks of a dish that left the menus in November or
+   earlier as served: the wine lines rest on one served dish each, the components tell the old plate as past,
+   and the asks whose answer changed leave under tombstones and are filed again (700 to ask becomes 698).
+   pastNameProblems holds it, and "gone" is no longer a past mark. */
+export const EDITION_BUILT_AT = '2026-12-20T07:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
