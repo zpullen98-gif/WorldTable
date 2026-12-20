@@ -1528,7 +1528,7 @@ export function guestLineProblems(house, isPast) {
    <field> names <plate> as served" so spokenLineCounts counts it. A report, held at 0. */
 export const COMPONENT_PAST_PLATES = ['Creole Tomato Tostada', 'Framboise French Toast', 'Grande Isle Jewel Oysters'];
 export const COMPONENT_PAST_FORMS = ['tostada', 'raspberry french toast', 'pecan bordelaise', 'cauliflower puree', 'cane syrup glazed peaches'];
-export const COMPONENT_PAST_MARK = /\b(?:past|earlier|no longer|gone|filed|replac\w+|was|were|once|formerly|used to|carried|printed|until|before|had|did|left|ended|retired|replaces)\b/i;
+export const COMPONENT_PAST_MARK = /\b(?:past|earlier|no longer|filed|replac\w+|was|were|once|formerly|used to|carried|printed|until|before|had|did|left|ended|retired|replaces)\b/i;
 export function componentPastProblems(house, isPast) {
 	const out = [];
 	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
@@ -1579,7 +1579,7 @@ export function componentPastProblems(house, isPast) {
    "<kind> <name>: past-name: <field> names <dish> as served" so spokenLineCounts counts it. A report, held at 0
    once the writers of nov-past are done. */
 export const PAST_NAME_KINDS = ['components', 'wines', 'dishes', 'cocktails', 'scenarios', 'mixUps', 'mustKnows', 'askAtLineup', 'lexicon'];
-export const PAST_NAME_MARK = /\b(?:past|earlier|no longer|gone|filed|replac\w+|formerly|used to|retired|off the menu|left the menu|has left|have left|came off|taken off|took off|was on|were on|was served|were served|was cut|were cut)\b/i;
+export const PAST_NAME_MARK = /\b(?:past|earlier|no longer|filed|replac\w+|formerly|used to|retired|off the menu|left the menu|has left|have left|came off|taken off|took off|was on|were on|was served|were served|was cut|were cut)\b/i;
 export function pastNameProblems(house, isPast) {
 	const out = [];
 	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;

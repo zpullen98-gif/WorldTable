@@ -1,0 +1,261 @@
+{
+	"entries": [
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "beautiful with the redfish.",
+				"to": "beautiful with the Swordfish Grenobloise."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): a part of the old Redfish Véronique (beurre blanc, preserved lemon, braised leeks) still told as served; the card now follows the Swordfish Grenobloise, whose leek fondue and brown butter the card's own phrase (silk, citrus, leeks) rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "parts.sides",
+			"op": "replace",
+			"value": {
+				"from": "redfish, beurre blanc, braised leeks, crab",
+				"to": "swordfish, brown butter, leek fondue, crab"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): a part of the old Redfish Véronique (beurre blanc, preserved lemon, braised leeks) still told as served; the card now follows the Swordfish Grenobloise, whose leek fondue and brown butter the card's own phrase (silk, citrus, leeks) rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "and the celebration bottle for the Redfish en Papillote.",
+				"to": "and the celebration bottle for the Swordfish Grenobloise."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): a part of the old Redfish Véronique (beurre blanc, preserved lemon, braised leeks) still told as served; the card now follows the Swordfish Grenobloise, whose leek fondue and brown butter the card's own phrase (silk, citrus, leeks) rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the redfish, its silk meets the beurre blanc, its citrus answers the preserved lemon, and its depth suits the braised leeks.",
+				"to": "With the Swordfish Grenobloise, its silk meets the brown butter, its citrus answers the lemon, and its depth suits the leek fondue."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): a part of the old Redfish Véronique (beurre blanc, preserved lemon, braised leeks) still told as served; the card now follows the Swordfish Grenobloise, whose leek fondue and brown butter the card's own phrase (silk, citrus, leeks) rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "to a couple celebrating with the redfish,",
+				"to": "to a couple celebrating with the Swordfish Grenobloise,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): a part of the old Redfish Véronique (beurre blanc, preserved lemon, braised leeks) still told as served; the card now follows the Swordfish Grenobloise, whose leek fondue and brown butter the card's own phrase (silk, citrus, leeks) rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "and the redfish’s beurre blanc loves it.",
+				"to": "and the brown butter loves it."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): a part of the old Redfish Véronique (beurre blanc, preserved lemon, braised leeks) still told as served; the card now follows the Swordfish Grenobloise, whose leek fondue and brown butter the card's own phrase (silk, citrus, leeks) rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+			"field": "kept.4.a",
+			"op": "replace",
+			"value": {
+				"from": "Pour as the redfish lands,",
+				"to": "Pour as the swordfish lands,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): a part of the old Redfish Véronique (beurre blanc, preserved lemon, braised leeks) still told as served; the card now follows the Swordfish Grenobloise, whose leek fondue and brown butter the card's own phrase (silk, citrus, leeks) rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "made for beurre blanc.",
+				"to": "lovely with the Redfish en Papillote."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the old Redfish Véronique's beurre blanc and preserved lemon still told as served; the card now follows the Redfish en Papillote (Gulf fish, crab, olives and tomato), the delicate fish and crab its own \"crab and delicate fish\" pairing rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "kept.0.a",
+			"op": "replace",
+			"value": {
+				"from": "With the redfish, its texture holds up to the beurre blanc and its citrus meets the preserved lemon.",
+				"to": "With the Redfish en Papillote, its silky texture suits the Gulf fish and crab, and its citrus lifts the olives and tomato."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the old Redfish Véronique's beurre blanc and preserved lemon still told as served; the card now follows the Redfish en Papillote (Gulf fish, crab, olives and tomato), the delicate fish and crab its own \"crab and delicate fish\" pairing rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "For Leflaive’s Puligny with the redfish,",
+				"to": "For Leflaive’s Puligny with the Swordfish Grenobloise,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the old Redfish Véronique's beurre blanc and preserved lemon still told as served; the card now follows the Redfish en Papillote (Gulf fish, crab, olives and tomato), the delicate fish and crab its own \"crab and delicate fish\" pairing rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "silky, chalky, made for beurre blanc.",
+				"to": "silky, chalky, lovely with the Redfish en Papillote."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the old Redfish Véronique's beurre blanc and preserved lemon still told as served; the card now follows the Redfish en Papillote (Gulf fish, crab, olives and tomato), the delicate fish and crab its own \"crab and delicate fish\" pairing rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Louis Michel Chablis 2023",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "lovely with the lemon beurre blanc.",
+				"to": "lovely with the Redfish en Papillote."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the old Redfish Véronique's lemon beurre blanc still told as served; the card now follows the Redfish en Papillote, the Gulf fish and crab that a village Chablis (lemon and chalk) suits",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "to a guest on the breakfast tasting who enjoys the Côtes du Rhône pour and wants more red, or to anyone ordering steak at lunch who wants two or three glasses.",
+				"to": "to a guest at lunch who asks for more red with the beef, or to anyone ordering steak who wants two or three glasses."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the card still told the breakfast tasting as pouring a Côtes du Rhône, which it no longer does (the tasting record pours the Charles Lafitte Champagne and the Pierre Sparr Pinot Gris); the half now follows the Roasted Chateaubriand",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+			"field": "kept.2.a",
+			"op": "replace",
+			"value": {
+				"from": "Asked: How is it different from the tasting wine?\n\nAnswer: The tasting pours a Côtes du Rhône; Gigondas is a single village in the same region, fuller and spicier.",
+				"to": "Asked: How is it different from a Côtes du Rhône?\n\nAnswer: Gigondas is a single village in the same region as the Côtes du Rhône, fuller and spicier."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the card still told the breakfast tasting as pouring a Côtes du Rhône, which it no longer does (the tasting record pours the Charles Lafitte Champagne and the Pierre Sparr Pinot Gris); the half now follows the Roasted Chateaubriand",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "A guest who enjoyed the Jadot Beaune on the dinner tasting will like it.",
+				"to": "A guest who remembers the Jadot Beaune, once a dinner tasting pour, will like it."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the card still told the Jadot Beaune as a pour of the dinner tasting, which it left in November 2026 (the card's own what-to-watch answer says so)",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Rosé Brut NV",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "For Champagne with the pies,",
+				"to": "For Champagne with the popcorn shrimp,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the card still named the Crawfish Meat Pies (as \"the pies\"), a past snack; it follows the Popcorn Shrimp, the fried Roost bite the card's own reasoning rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "For a vintage bottle with the pies,",
+				"to": "For a vintage bottle with the popcorn shrimp,"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the card still named the Crawfish Meat Pies (as \"the pies\"), a past snack; it follows the Popcorn Shrimp, the fried Roost bite the card's own reasoning rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Brut Trento NV (375 ml)",
+			"field": "sayIt",
+			"op": "replace",
+			"value": {
+				"from": "great with the pies.",
+				"to": "great with the popcorn shrimp."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the card still named the Crawfish Meat Pies (as \"the pies\"), a past snack; it follows the Popcorn Shrimp, the fried Roost bite the card's own reasoning rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "wine:Ferrari Brut Trento NV (375 ml)",
+			"field": "kept.1.a",
+			"op": "replace",
+			"value": {
+				"from": "with the pies, the Ferrari Rosé is the value pick.",
+				"to": "with the popcorn shrimp, the Ferrari Rosé is the value pick."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the card still named the Crawfish Meat Pies (as \"the pies\"), a past snack; it follows the Popcorn Shrimp, the fried Roost bite the card's own reasoning rests on",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "term:’Nduja",
+			"field": "toGuest",
+			"op": "replace",
+			"value": {
+				"from": "that melts into the beans.",
+				"to": "that melts into beans as it cooks; the Louisiana BBQ Lobster, now a past dish, had it in its bean stew."
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the term told the ’nduja in the beans as the house's own, though no served dish prints it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-ypjtm23g",
+				"was": "Whose 'nduja do we use, and is it rendered into the beans or added on top?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the ask was about the ’nduja of the Louisiana BBQ Lobster, a past dish; no served dish prints ’nduja, so no new ask is filed",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "house",
+			"op": "answer",
+			"value": {
+				"id": "a-571xe0la",
+				"was": "Is the beef in the steak tartare and the short rib débris Creekstone, and are the dinner hanger and the Chateaubriand Prime?",
+				"tombstone": "2026-12-08T00:00:00.001Z"
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the ask named the short rib débris of Eggs Owen, a past dish, and the hanger as a dinner plate (it is a breakfast and lunch plate); a new ask on the three served plates replaces it",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		},
+		{
+			"target": "ask:+",
+			"op": "add",
+			"value": {
+				"question": "Is the beef in the Montreal Spiced Steak Tartare Creekstone, and are the hanger steak and the Chateaubriand Prime?",
+				"askWhom": "chef",
+				"items": [
+					"Montreal Spiced Steak Tartare",
+					"Creole-Spiced Hanger Steak",
+					"Roasted Chateaubriand"
+				]
+			},
+			"reason": "Menus of 13 December 2026, the November past dishes (nov-past, check): the old ask named the short rib débris of Eggs Owen, a past dish",
+			"source": "page:brennansneworleans-dinner-2026-12-13.txt and brennansneworleans-breakfast-and-lunch-2026-12-13.txt (the served plates named); the owner's standing rule that a served record never speaks of a past dish as served"
+		}
+	]
+}
