@@ -127,8 +127,9 @@ export const WORDS = {
 /**
  * A PAST PLATE: an entry titled "Past plate: <name>" keeps, whole and told in the past tense, everything the
  * chapters once taught about a plate the house no longer serves. A move, never a cut. Because some plates were
- * only ever a line in a larger lesson, such an entry may be shorter than a served one: the body, the cards and the
- * questions have lower floors, and every other rule holds.
+ * only ever a line in a larger lesson, such an entry may be shorter than a served one (a lower floor for the body, the
+ * cards and the questions), and one that takes a whole plate in may run longer (a higher body ceiling); every other
+ * rule holds.
  */
 export const PAST_PLATE_PREFIX = 'Past plate: ';
 export const PAST_PLATE_LIMITS = { body: [60, 900], cards: [3, 12], questions: [3, 10] };
