@@ -1628,8 +1628,34 @@ export const PAST_NAME_ALIASES = [
 	{ dish: 'Crawfish Meat Pies', alias: 'our meat pies' },
 	{ dish: 'Redfish Véronique', alias: 'the veronique' },
 	{ dish: 'Redfish Véronique', alias: 'redfish on the veronique' },
-	{ dish: 'Steak Tartare Cannoli', alias: 'tartare cannoli' }
+	{ dish: 'Steak Tartare Cannoli', alias: 'tartare cannoli' },
+	/* The paraphrases of the recheck of 20 December 2026 (second): each tied to its past dish, and read with
+	   a word of the old plate where the bare phrase also fits a served one ("the redfish" alone is the
+	   Bouillabaisse or the Papillote; "the tartare's yolk" alone is the served tartare's raw yolk). */
+	{ dish: 'Redfish Véronique', alias: 'the redfish', with: ['grapes', 'hibiscus', 'beurre blanc'] },
+	{ dish: 'Redfish Véronique', alias: 'our redfish', with: ['grapes', 'hibiscus', 'beurre blanc'] },
+	{ dish: 'Redfish Véronique', alias: 'our grapes', with: ['hibiscus', 'pickled', 'relish', 'redfish', 'beurre blanc'] },
+	{ dish: 'Redfish Véronique', alias: 'the grapes', with: ['hibiscus', 'pickled', 'relish', 'redfish', 'beurre blanc'] },
+	{ dish: 'Redfish Véronique', alias: 'pickled grapes' },
+	{ dish: 'Redfish Véronique', alias: 'hibiscus pickled grapes' },
+	{ dish: 'Redfish Véronique', alias: 'beurre blanc with grapes' },
+	{ dish: 'Redfish Véronique', alias: 'beurre blanc and grapes' },
+	{ dish: 'Redfish Véronique', alias: 'beurre blanc and the grapes' },
+	{ dish: 'Steak Tartare Cannoli', alias: 'the tartare s yolk', with: ['cured', 'curing', 'salt', 'sugar', 'grate', 'bottarga', 'buried'] },
+	{ dish: 'Steak Tartare Cannoli', alias: 'the tartare s egg yolk', with: ['cured', 'curing', 'salt', 'sugar', 'grate', 'bottarga', 'buried'] },
+	{ dish: 'Steak Tartare Cannoli', alias: 'cured yolk' },
+	{ dish: 'Steak Tartare Cannoli', alias: 'cured egg yolk' },
+	{ dish: 'Crawfish Meat Pies', alias: 'chive remoulade' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'our white beans' },
+	{ dish: 'Louisiana BBQ Lobster', alias: 'white bean stew' },
+	{ dish: 'Petite Filet Mignon', alias: 'the tasting s cotes du rhone' },
+	{ dish: 'Petite Filet Mignon', alias: 'tasting pours a cotes du rhone' },
+	{ dish: 'Petite Filet Mignon', alias: 'tasting s cotes du rhone' }
 ];
+/* A sentence read clause by clause: a semicolon, a colon followed by a space, or a ", and" or ", but" breaks it. */
+export function pastClauses(sentence) {
+	return String(sentence).split(/\s*;\s+|:\s+|,\s+(?:and|but)\s+/).filter((c) => c.trim());
+}
 export function pastNameProblems(house, isPast) {
 	const out = [];
 	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
@@ -1659,17 +1685,20 @@ export function pastNameProblems(house, isPast) {
 	const tasted = (t) => printedByTasting.some((p) => p.includes(t.key));
 	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes']);
 	const sentences = (text) => String(text).split(/(?<=[.!?])\s+|\n+/);
+	const clauses = pastClauses;
 	const walk = (kind, rec, label, path, v) => {
 		if (typeof v === 'string') {
-			for (const sentence of sentences(v)) {
-				if (!sentence.trim() || PAST_NAME_MARK.test(sentence)) continue;
-				const f = fold(sentence);
-				const said = new Set();
+			const said = new Set();
+			for (const sentence of sentences(v)) for (const clause of clauses(sentence)) {
+				/* The past mark must stand in the same clause as the name (the second recheck, 20 December 2026: one
+				   "past" in a long semicolon sentence hid a served mention in another clause). */
+				if (!clause.trim() || PAST_NAME_MARK.test(clause)) continue;
+				const f = fold(clause);
 				for (const t of allTargets) {
-					if (!f.includes(t.key) || said.has(t.name)) continue;
+					if (!f.includes(t.key) || said.has(t.name + '|' + clause)) continue;
 					if (t.with && !t.with.some((w) => f.includes(' ' + w))) continue;
-					if (/\b(?:course|tasting)\b/i.test(sentence) && tasted(pastNames.get(t.name))) continue;
-					said.add(t.name);
+					if (/\b(?:course|tasting)\b/i.test(clause) && tasted(pastNames.get(t.name))) continue;
+					said.add(t.name + '|' + clause);
 					out.push(`${kind} ${label}: past-name: ${path} names ${t.name} as served`);
 				}
 			}
@@ -1684,6 +1713,110 @@ export function pastNameProblems(house, isPast) {
 			const titled = kind === 'components' && (r.itemIds || []).length && r.itemIds.every((id) => pastIds.has(id));
 			walk(kind, r, String(r.name || r.term || r.id || r.question || '').slice(0, 80), '', titled ? { ...r, name: '' } : r);
 		}
+	}
+	return out;
+}
+/* THE MEAL LINT (the second recheck of 20 December 2026). A served wine's text that names a served dish together
+   with a meal word the dish is not served at tells the server to offer, say, the dinner-only Roasted Chateaubriand
+   at breakfast or the dinner Fried Artichokes with a lunch pour. The meals of a dish are the dish record's own
+   (its `meals`: "Breakfast & lunch" gives breakfast, brunch and lunch; "Breakfast tasting" breakfast; "Dinner" and
+   "Dinner tasting" dinner; "Christmas Eve" dinner), never listed here. A dish is named by its whole name or by that
+   name without a leading "Roasted", "Eggs" or "Creole(-Spiced)" ("the Chateaubriand", "the Hussarde", "hanger
+   steak"); a short name two dishes share takes the meals of both. A sentence (a full stop, a semicolon or a line
+   ends it) that holds one meal word gives that meal to every dish it names; one that holds several gives each dish
+   the nearest meal word. Each as "wines <name>: meal: <field> names <dish> at <meal>, which it is not served at".
+   Only served wines are read; a record in a past section, the sources and every id field are history. A report,
+   held at 0. */
+export const MEAL_WORDS = ['breakfast', 'brunch', 'lunch', 'dinner'];
+export function mealsOfDish(d) {
+	const out = new Set();
+	for (const m of d.meals || []) {
+		const n = String(m).toLowerCase();
+		if (n.includes('breakfast')) { out.add('breakfast'); if (n.includes('lunch')) { out.add('brunch'); out.add('lunch'); } }
+		if (n.includes('dinner') || n.includes('christmas eve')) out.add('dinner');
+	}
+	return out;
+}
+export function mealProblems(house, isPast) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	/* Words, with the commas kept as tokens of their own: a comma ends the reach of a meal word backwards. */
+	const tokens = (s) => foldName(String(s || '')).replace(/[,;:]/g, ' , ').replace(/[^a-z0-9,]+/g, ' ').trim().split(/\s+/).filter(Boolean);
+	const keys = new Map();
+	const addKey = (k, d) => { if (!k.length) return; const id = k.join(' '); if (!keys.has(id)) keys.set(id, { toks: k, ds: [] }); keys.get(id).ds.push(d); };
+	for (const d of (house.dishes || []).filter((x) => !past(x) && x.name && (x.meals || []).length)) {
+		const full = tokens(d.name).filter((t) => t !== ',');
+		addKey(full, d);
+		const short = full.join(' ').replace(/^(?:roasted|eggs|creole spiced|creole) /, '').split(' ');
+		if (short.length !== full.length) addKey(short, d);
+		const last = full[full.length - 1];
+		if (/^(?:hanger steak|roost burger)$/.test(short.join(' '))) addKey([short[0]], d);
+	}
+	const keyList = [...keys.values()].sort((a, b) => b.toks.length - a.toks.length);
+	const SKIP = new Set(['sources', 'items', 'itemIds', 'termIds', 'id', 'ts', 'by', 'key', 'kind', 'section', 'routes', 'meals', 'prices', 'house', 'offeredWith']);
+	const sentences = (text) => String(text).split(/(?<=[.!?])\s+|\n+|;\s+/);
+	const read = (label, path, text) => {
+		for (const sentence of sentences(text)) {
+			const t = tokens(sentence);
+			const mealAt = t.map((w, i) => (MEAL_WORDS.includes(w) ? i : -1)).filter((i) => i >= 0);
+			if (!mealAt.length) continue;
+			const used = new Array(t.length).fill(false);
+			const found = [];
+			for (let i = 0; i < t.length; i++) {
+				if (used[i]) continue;
+				const k = keyList.find((e) => e.toks.every((w, j) => t[i + j] === w));
+				if (!k) continue;
+				found.push({ start: i, end: i + k.toks.length, ds: k.ds });
+				for (let j = i; j < i + k.toks.length; j++) used[j] = true;
+				i += k.toks.length - 1;
+			}
+			const words = (a, b) => { let n = 0; for (let i = a; i < b; i++) if (t[i] !== ',') n++; return n; };
+			const between = (a, b) => { for (let i = a; i < b; i++) if (MEAL_WORDS.includes(t[i]) && used[i] === false) return true; return false; };
+			const said = new Set();
+			const flag = (dish, m) => {
+				if (dish.ds.some((d) => mealsOfDish(d).has(t[m]))) return;
+				const id = dish.ds[0].name + '|' + t[m];
+				if (said.has(id)) return;
+				said.add(id);
+				out.push(`wines ${label}: meal: ${path} names ${dish.ds[0].name} at ${t[m]}, which it is not served at`);
+			};
+			for (const m of mealAt) {
+				const left = found.filter((d) => d.end <= m && !t.slice(d.end, m).includes(',') && words(d.end, m) <= 2 && !between(d.end, m)).pop();
+				let run = [];
+				if (left) {
+					run = [left];
+					let cur = left.start;
+					for (;;) {
+						const prev = found.filter((d) => d.end <= cur).pop();
+						if (!prev || words(prev.end, cur) > 3 || between(prev.end, cur)) break;
+						run.push(prev);
+						cur = prev.start;
+					}
+				} else {
+					const first = found.find((d) => d.start > m);
+					if (first && words(m + 1, first.start) <= 2 && !between(m + 1, first.start)) {
+						run = [first];
+						let cur = first.end;
+						for (;;) {
+							const next = found.find((d) => d.start >= cur);
+							if (!next || words(cur, next.start) > 3 || between(cur, next.start)) break;
+							run.push(next);
+							cur = next.end;
+						}
+					}
+				}
+				for (const d of run) flag(d, m);
+			}
+		}
+	};
+	const walk = (label, path, v) => {
+		if (typeof v === 'string') read(label, path, v);
+		else if (Array.isArray(v)) v.forEach((x, i) => walk(label, `${path}.${i}`, x));
+		else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (!SKIP.has(k) && !/Ids?$/.test(k)) walk(label, path ? `${path}.${k}` : k, x);
+	};
+	for (const w of house.wines || []) {
+		if (past(w)) continue;
+		walk(String(w.name || w.id || '').slice(0, 80), '', w);
 	}
 	return out;
 }
