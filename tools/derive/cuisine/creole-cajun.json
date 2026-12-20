@@ -630,10 +630,10 @@
 					"answer": "Seafood Gumbo",
 					"distractors": [
 						"Eggs Sardou",
-						"Grand Isle Jewel Oysters",
-						"Roasted Chateaubriand"
+						"Bloody Bull Oysters",
+						"Creole Caesar"
 					],
-					"why": "The trinity is in the gumbo's base; the Sardou is built on artichoke and Choron sauce, the Jewel Oysters come raw with a mignonette, and the Chateaubriand carries sauce Foyot.",
+					"why": "The trinity is in the gumbo's base; the Sardou is built on artichoke and Choron sauce, and the Bloody Bull Oysters come with a bacon crumb and togarashi.",
 					"teaches": "brennans"
 				},
 				{
@@ -2335,7 +2335,7 @@
 				{
 					"key": "service",
 					"paras": [
-						"Describe it plainly: crawfish tails, or shrimp, smothered in a thick butter sauce with onion, celery and pepper, over rice, with a gentle heat. Our menu carries no étouffée; the house's crawfish dish is the Crawfish Meat Pies at the Roost, and how their filling is made is not printed, so ask the kitchen before describing it. Questions about shellfish, butter or flour in any dish go to the kitchen."
+						"Describe it plainly: crawfish tails, or shrimp, smothered in a thick butter sauce with onion, celery and pepper, over rice, with a gentle heat. Our menu carries no étouffée, and the Crawfish Meat Pies at the Roost, the house's crawfish dish until November 2026, are past; ask the kitchen before describing any crawfish dish. Questions about shellfish, butter or flour in any dish go to the kitchen."
 					]
 				}
 			],
@@ -3885,7 +3885,7 @@
 			"level": 1,
 			"kind": "sauce",
 			"summary": "The New Orleans rémoulade is a cold, spiced sauce led by Creole mustard, with paprika, cayenne, horseradish, lemon, garlic, celery, green onion and parsley. Pinker and hotter than the French one, it is the sauce of shrimp rémoulade.",
-			"guest": "Creole rémoulade is a cool, tangy New Orleans sauce, often pink with paprika and sharp with Creole mustard. Ours is a chive rémoulade, cool and herby, for dipping the Crawfish Meat Pies.",
+			"guest": "Creole rémoulade is a cool, tangy New Orleans sauce, often pink with paprika and sharp with Creole mustard. Brennan's chive rémoulade, cool and herby, went with the Crawfish Meat Pies, a snack now past.",
 			"sections": [
 				{
 					"key": "what",
@@ -3917,13 +3917,13 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"At Brennan's the sauce appears as a chive rémoulade with the Crawfish Meat Pies, a snack on the Bubbles at Brennan's list served in the Roost Bar and the courtyard: cool, tangy and herby against the hot pastry. The menu does not print the recipe, so whether it is the pink or the red style, and what goes into it, are questions for the kitchen. Rémoulade is also one of the five New Orleans sauces the courtyard turtles are named for, beside Ravigote, Bordelaise, Mignonette and Cocktail."
+						"At Brennan's the sauce was a chive rémoulade with the Crawfish Meat Pies, a snack on the Bubbles at Brennan's list in the Roost Bar and the courtyard until November 2026: cool, tangy and herby against the hot pastry. The menu never printed the recipe, so whether it was the pink or the red style, and what went into it, were questions for the kitchen. Rémoulade is also one of the five New Orleans sauces the courtyard turtles are named for, beside Ravigote, Bordelaise, Mignonette and Cocktail."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"Describe the New Orleans sauce plainly: cool and tangy, pink with paprika, sharp with Creole mustard and horseradish. Warn a guest who expects the mild French or tartar-style sauce that the Creole one usually has heat. For the chive rémoulade on the meat pies, say cool, tangy and herby, and send questions about egg, mustard, heat or anything else in it to the kitchen, because the house recipe is not printed."
+						"Describe the New Orleans sauce plainly: cool and tangy, pink with paprika, sharp with Creole mustard and horseradish. Warn a guest who expects the mild French or tartar-style sauce that the Creole one usually has heat. If a guest asks about the chive rémoulade of the past meat pies, say it was cool, tangy and herby, and send questions about egg, mustard, heat or anything else in a rémoulade to the kitchen, because no house recipe is printed."
 					]
 				}
 			],
@@ -3980,7 +3980,7 @@
 					"components": [
 						"Chive rémoulade"
 					],
-					"how": "A chive rémoulade comes with the Crawfish Meat Pies on the Bubbles at Brennan's list, cool, tangy and herby against hot pastry. The recipe is not printed, so which style it is, the kitchen answers."
+					"how": "A chive rémoulade came with the Crawfish Meat Pies on the Bubbles at Brennan's list, cool, tangy and herby against hot pastry, until the snack left the menu in November 2026. The recipe was not printed, so which style it was, the kitchen answered."
 				}
 			],
 			"seeAlso": {
@@ -4072,8 +4072,8 @@
 				},
 				{
 					"stem": "brennans",
-					"front": "Where is rémoulade on the Brennan's menu?",
-					"back": "A chive rémoulade comes with the Crawfish Meat Pies on the Bubbles at Brennan's list; ask the kitchen which style it is."
+					"front": "Where was rémoulade on the Brennan's menu?",
+					"back": "A chive rémoulade came with the Crawfish Meat Pies on the Bubbles at Brennan's list until November 2026; the style was a question for the kitchen."
 				}
 			],
 			"questions": [
@@ -4163,14 +4163,14 @@
 				},
 				{
 					"stem": "q-brennans",
-					"q": "Which Brennan's dish comes with a chive rémoulade?",
-					"answer": "Crawfish Meat Pies",
+					"q": "Which Brennan's snack, past since November 2026, came with a chive rémoulade?",
+					"answer": "Crawfish Meat Pies (past)",
 					"distractors": [
 						"Louisiana Oysters",
 						"Turtle Soup",
 						"Eggs Sardou"
 					],
-					"why": "The chive rémoulade is the dipping sauce for the Crawfish Meat Pies on the Bubbles at Brennan's list.",
+					"why": "The chive rémoulade was the dipping sauce for the Crawfish Meat Pies on the Bubbles at Brennan's list until the snack left the menu.",
 					"teaches": "brennans"
 				}
 			]
@@ -4525,7 +4525,7 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"Brennan's uses the name on two plates. The Louisiana Oysters, a breakfast and lunch starter, are oysters in the buttery, peppery sauce with pickled collard greens, shallots and a fried saltine crumble; how they are cooked and plated is confirmed at lineup. The Louisiana BBQ Lobster, the second course of the dinner tasting, gives lobster the same treatment over a white bean stew with ’nduja, en-DOO-yah, a soft, spicy pork sausage from Calabria. The house recipe is not published, so describe it as a buttery, peppery New Orleans BBQ sauce, and send questions about the Worcestershire, traditionally made with anchovy, or anything else in it to the kitchen."
+						"Brennan's uses the name on one plate today. The Louisiana Oysters, a breakfast and lunch starter, are oysters in the buttery, peppery sauce with pickled collard greens, shallots and a fried saltine crumble; how they are cooked and plated is confirmed at lineup. The Louisiana BBQ Lobster, the second course of the dinner tasting until November 2026, gave lobster the same treatment over a white bean stew with ’nduja, en-DOO-yah, a soft, spicy pork sausage from Calabria. The house recipe is not published, so describe it as a buttery, peppery New Orleans BBQ sauce, and send questions about the Worcestershire, traditionally made with anchovy, or anything else in it to the kitchen."
 					]
 				}
 			],
@@ -4693,7 +4693,7 @@
 				{
 					"stem": "brennans",
 					"front": "Which Brennan's dishes use the New Orleans barbecue sauce?",
-					"back": "The Louisiana Oysters at breakfast and lunch, and the Louisiana BBQ Lobster on the dinner tasting."
+					"back": "The Louisiana Oysters at breakfast and lunch. The Louisiana BBQ Lobster of the dinner tasting is past, since November 2026."
 				},
 				{
 					"stem": "worcestershire",
@@ -4793,9 +4793,9 @@
 					"distractors": [
 						"Eggs Sardou",
 						"Turtle Soup",
-						"Crawfish Meat Pies"
+						"Fried Pickles"
 					],
-					"why": "The Louisiana Oysters carry the sauce at breakfast and lunch; at dinner it is on the Louisiana BBQ Lobster of the tasting.",
+					"why": "The Louisiana Oysters carry the sauce at breakfast and lunch; at dinner the Louisiana BBQ Lobster of the tasting carried it until November 2026.",
 					"teaches": "brennans"
 				},
 				{
@@ -5213,13 +5213,13 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"There are no grillades on the Brennan's menus we study, but each half has a cousin. The Cheddar Grits, a breakfast and lunch side, are the cheese grits variation. The Eggs Owen shares the idea of beef slow-cooked in a rich gravy for the morning, but it is short rib débris, DAY-bree, beef braised in red wine until it falls into shreds in its deep, winey gravy."
+						"There are no grillades on the Brennan's menus we study, but each half has a cousin. The Cheddar Grits, a breakfast and lunch side, are the cheese grits variation. The Eggs Owen shared the idea of beef slow-cooked in a rich gravy for the morning until it left the menu in November 2026; it once was short rib débris, DAY-bree, beef braised in red wine until it fell into shreds in its deep, winey gravy."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"Call grillades what they are: thin slices of beef or veal braised in a dark gravy with onion, pepper and tomato, over creamy grits. A guest who hears grill expects a steak, so say soft, rich and gently spiced. At Brennan's breakfast and lunch, steer a guest who wants grillades to the Eggs Owen. Questions about flour, dairy or anything else go to the service note and the kitchen."
+						"Call grillades what they are: thin slices of beef or veal braised in a dark gravy with onion, pepper and tomato, over creamy grits. A guest who hears grill expects a steak, so say soft, rich and gently spiced. At Brennan's breakfast and lunch there are no grillades; the Eggs Owen, once the nearest cousin, is past, so offer the Cheddar Grits and learn the idea. Questions about flour, dairy or anything else go to the service note and the kitchen."
 					]
 				}
 			],
@@ -5298,7 +5298,7 @@
 					"components": [
 						"Braising in red wine"
 					],
-					"how": "The Eggs Owen is the house's nearest cousin to grillades: beef slow-cooked in a rich gravy for the morning, but it is short rib braised in red wine into débris, over a Creole-spiced potato with a soft-boiled egg."
+					"how": "Until November 2026 the Eggs Owen was the house's nearest cousin to grillades: beef slow-cooked in a rich gravy for the morning, but it was short rib braised in red wine into débris, over a Creole-spiced potato with a soft-boiled egg."
 				}
 			],
 			"seeAlso": {
@@ -5421,7 +5421,7 @@
 				{
 					"stem": "brennans",
 					"front": "Which Brennan's dish is the nearest cousin to grillades and grits?",
-					"back": "The Eggs Owen: beef slow-cooked in a rich gravy for the morning, though it is red wine braised short rib débris over a Creole-spiced potato."
+					"back": "The Cheddar Grits side, the cheese grits variation. The Eggs Owen, past since November 2026, was the cousin in beef slow-cooked in a rich gravy."
 				}
 			],
 			"questions": [
@@ -5511,14 +5511,14 @@
 				},
 				{
 					"stem": "q-brennans",
-					"q": "A guest asks for grillades at Brennan's. Which dish is the nearest cousin on the menu?",
-					"answer": "Eggs Owen",
+					"q": "A guest asks for grillades at Brennan's, which has none. Which served side is the cheese grits cousin of the dish?",
+					"answer": "The Cheddar Grits",
 					"distractors": [
-						"Eggs Sardou",
-						"Pecan Gulf Fish",
-						"Turtle Soup"
+						"The Brabant Potatoes",
+						"The Shells & Cheese",
+						"The Creamed Spinach"
 					],
-					"why": "The Eggs Owen is beef slow-cooked in a rich gravy and eaten in the morning, like grillades, though it is red wine braised short rib débris.",
+					"why": "Grillades are served over grits, and the Cheddar Grits, a breakfast and lunch side, are the cheese grits variation; the Eggs Owen, the old cousin in beef, is past.",
 					"teaches": "brennans"
 				},
 				{
@@ -5580,7 +5580,7 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"There is no red beans dish on the Brennan's menus we study, but the idea sits under the Louisiana BBQ Lobster on the dinner tasting. Its white bean stew, creamy beans of the same family as a Louisiana pot, carries ’nduja, en-DOO-yah, a soft, spicy Calabrian pork sausage, which plays the part andouille plays in red beans. Whether the ’nduja is cooked in or spooned on is a question for the chef."
+						"There is no red beans dish on the Brennan's menus we study, but the idea sat under the Louisiana BBQ Lobster on the dinner tasting until November 2026, when Tuna Crudo took its place. Its white bean stew, creamy beans, carried ’nduja, en-DOO-yah, a soft, spicy Calabrian pork sausage, which played the part andouille plays in red beans. Whether it was cooked in or spooned on was the chef's to say."
 					]
 				},
 				{
@@ -5642,7 +5642,7 @@
 						"White bean stew",
 						"’Nduja"
 					],
-					"how": "Under the Louisiana BBQ Lobster on the dinner tasting, a creamy white bean stew carries ’nduja, which plays the part andouille plays in red beans. Whether it is cooked in or spooned on is a question for the chef."
+					"how": "Under the Louisiana BBQ Lobster, second course of the dinner tasting until November 2026, a creamy white bean stew carried ’nduja, which played the part andouille plays in red beans. Whether it was cooked in or spooned on was a question for the chef."
 				}
 			],
 			"seeAlso": {
@@ -5767,7 +5767,7 @@
 				{
 					"stem": "brennans",
 					"front": "Where does a cousin of red beans appear at Brennan's?",
-					"back": "In the white bean stew under the Louisiana BBQ Lobster on the dinner tasting, where ’nduja plays the part andouille plays in red beans."
+					"back": "In the white bean stew under the past Louisiana BBQ Lobster on the dinner tasting, where ’nduja played the part andouille plays in red beans."
 				}
 			],
 			"questions": [
@@ -5857,14 +5857,14 @@
 				},
 				{
 					"stem": "q-brennans",
-					"q": "On the Brennan's dinner tasting, what plays the part andouille plays in red beans?",
+					"q": "On the Brennan's dinner tasting until November 2026, what played the part andouille plays in red beans?",
 					"answer": "’Nduja in the white bean stew",
 					"distractors": [
 						"Andouille in the white bean stew",
 						"Tasso in the white bean stew",
 						"Chorizo in the white bean stew"
 					],
-					"why": "’Nduja melts into the white bean stew under the Louisiana BBQ Lobster, playing the part andouille plays in a pot of red beans.",
+					"why": "’Nduja melted into the white bean stew under the past Louisiana BBQ Lobster, playing the part andouille plays in a pot of red beans.",
 					"teaches": "brennans"
 				}
 			]

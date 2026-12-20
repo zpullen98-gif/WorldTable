@@ -1335,7 +1335,7 @@
 				{
 					"key": "service",
 					"paras": [
-						"A guest never orders brown stock, but a server describes it every night inside the brown sauces. At Brennan's, the marchand de vin on the Eggs Hussarde and the Eggs Owen belongs to this family. Classically it is shallots and red wine reduced with brown stock or demi-glace; the New Orleans version adds onion, garlic, often ham and mushroom, beef stock and red wine, frequently bound with a roux. The house's own words are a savoury red wine and mushroom sauce. Whether tonight's carries ham or mushroom is a question for the chef, never a guess."
+						"A guest never orders brown stock, but a server describes it nightly inside the brown sauces. At Brennan's, the marchand de vin on the Eggs Hussarde belongs to this family, as did the Eggs Owen's until it left the menu in November 2026, and since then the Roasted Chateaubriand has worn Espagnole, the brown mother sauce itself. Classically it is shallots and red wine reduced with brown stock or demi-glace; the New Orleans version adds onion, garlic, often ham and mushroom, beef stock and red wine, frequently bound with a roux. The house's own words are a savoury red wine and mushroom sauce. Whether tonight's carries ham or mushroom is a question for the chef, never a guess."
 					]
 				}
 			],
@@ -1526,7 +1526,7 @@
 				{
 					"stem": "brennans",
 					"front": "Where does a Brennan's server meet the brown family?",
-					"back": "In the marchand de vin on the Eggs Hussarde and the Eggs Owen: a savoury red wine and mushroom brown sauce, New Orleans style, often bound with a roux. Whether tonight's carries ham or mushroom is a question for the chef."
+					"back": "In the marchand de vin on the Eggs Hussarde: a savoury red wine and mushroom brown sauce, New Orleans style, often bound with a roux. The Roasted Chateaubriand wears Espagnole, the brown mother sauce itself. Whether tonight's marchand de vin carries ham or mushroom is the chef's question."
 				}
 			],
 			"questions": [
@@ -1628,14 +1628,14 @@
 				},
 				{
 					"stem": "q-brennans",
-					"q": "On which two Brennan's plates does the brown family arrive as marchand de vin?",
-					"answer": "The Eggs Hussarde and the Eggs Owen",
+					"q": "On which two Brennan's plates does the brown family arrive, as marchand de vin and as Espagnole?",
+					"answer": "The Eggs Hussarde and the Roasted Chateaubriand",
 					"distractors": [
-						"The Eggs Sardou and the Roasted Chateaubriand",
+						"The Eggs Sardou and the Creole Hanger Steak",
 						"The Turtle Soup and the Seafood Gumbo",
-						"The Redfish Véronique and the Pecan Gulf Fish"
+						"The Shrimp & Grits and the Pecan Gulf Fish"
 					],
-					"why": "The marchand de vin, a savoury red wine and mushroom brown sauce, sits under the egg on the Hussarde and the Owen; the Sardou carries Choron and the Chateaubriand Foyot.",
+					"why": "The marchand de vin, a savoury red wine and mushroom brown sauce, sits under the egg on the Hussarde; the Roasted Chateaubriand is served with Espagnole, while the Sardou carries Choron.",
 					"teaches": "brennans"
 				}
 			]
@@ -2346,7 +2346,7 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"At Brennan's, a server meets glace de viande in the sauce Foyot (fwah-YO) on the Roasted Chateaubriand. The house guide describes Foyot as béarnaise with meat glaze whisked in: a spoonful turns pale, sharp béarnaise tawny, deeper and more savoury. That matters on this plate, because tenderloin is one of the leanest, mildest cuts on the animal, and the sauce brings the depth the meat lacks. Say it as béarnaise made even richer with a reduced beef glaze, and send any question about what is in it to the kitchen."
+						"At Brennan's, a server met glace de viande in the sauce Foyot (fwah-YO) on the Roasted Chateaubriand until November 2026; the plate is now served with sauce Espagnole, so the glace is technique to know rather than a sauce to describe. The house guide described Foyot as béarnaise with meat glaze whisked in: a spoonful turned pale, sharp béarnaise tawny, deeper and more savoury. That mattered on the old plate, because tenderloin is one of the leanest, mildest cuts on the animal, and the sauce brought the depth the meat lacks. If a guest asks about it, say it was béarnaise made even richer with a reduced beef glaze, and send any question about tonight's sauce to the kitchen."
 					]
 				},
 				{
@@ -2410,7 +2410,7 @@
 					"components": [
 						"Sauce Foyot"
 					],
-					"how": "Sauce Foyot on the Roasted Chateaubriand is béarnaise with glace de viande whisked in, which turns it tawny, deeper and more savoury and gives the lean, mild tenderloin the depth it lacks."
+					"how": "Until November 2026 the Roasted Chateaubriand came with sauce Foyot, béarnaise with glace de viande whisked in, which turned it tawny, deeper and more savoury and gave the lean, mild tenderloin the depth it lacks."
 				}
 			],
 			"seeAlso": {
@@ -2517,7 +2517,7 @@
 				{
 					"stem": "brennans",
 					"front": "Where does a Brennan's server meet glace de viande?",
-					"back": "In the sauce Foyot on the Roasted Chateaubriand: béarnaise with meat glaze whisked in, richer and more savoury for the lean tenderloin."
+					"back": "In the sauce Foyot, which the Roasted Chateaubriand wore until November 2026: béarnaise with meat glaze whisked in, richer and more savoury for the lean tenderloin. The plate now comes with Espagnole."
 				}
 			],
 			"questions": [
@@ -2559,14 +2559,14 @@
 				},
 				{
 					"stem": "q-foyot",
-					"q": "Which sauce on Brennan's Roasted Chateaubriand is béarnaise with glace de viande whisked in?",
+					"q": "Until November 2026, which sauce on Brennan's Roasted Chateaubriand was béarnaise with glace de viande whisked in?",
 					"answer": "Sauce Foyot",
 					"distractors": [
 						"Sauce Choron",
 						"Marchand de vin",
 						"Beurre blanc"
 					],
-					"why": "The house guide describes Foyot as béarnaise with meat glaze, tawny and more savoury, bringing depth to the lean tenderloin; Choron adds tomato instead.",
+					"why": "Foyot, the plate's sauce until November 2026, was béarnaise with meat glaze, tawny and more savoury, bringing depth to the lean tenderloin; Choron adds tomato instead.",
 					"teaches": "brennans"
 				},
 				{

@@ -2715,7 +2715,7 @@
 			"level": 1,
 			"kind": "pastry",
 			"summary": "Pain perdu, lost bread, is stale bread soaked in a sweet custard of egg, milk, sugar and spice, then fried in butter until golden outside and just set within. It is the Creole name for French toast, and an old New Orleans breakfast.",
-			"guest": "Pain perdu means lost bread: thick slices soaked in a sweet egg custard and cooked until golden. Ours is made from our own citrus brioche, with mascarpone mousse, raspberry coulis and fresh local raspberries.",
+			"guest": "Pain perdu means lost bread: thick slices soaked in a sweet egg custard and cooked until golden. Ours is the Fig & Prosciutto French Toast, with whipped mascarpone, crispy prosciutto and dried fig compote.",
 			"sections": [
 				{
 					"key": "what",
@@ -2741,13 +2741,13 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"At Brennan's the pain perdu is the Framboise French Toast, framboise being French for raspberry. The kitchen bakes its own citrus brioche, a bread rich with egg and butter and scented with zest, and slices it thick so it soaks up custard without falling apart. It is finished with a mascarpone mousse, mascarpone (mas-kar-POH-nay) being a rich, mild Italian fresh cheese, here whipped light; a raspberry coulis (koo-LEE), a smooth fruit sauce pushed through a sieve; and fresh local raspberries. The children's breakfast offers a simpler vanilla French toast with fresh berries and whipped cream."
+						"At Brennan's the pain perdu is the Fig & Prosciutto French Toast, a starter on the breakfast and lunch menu. The page prints whipped mascarpone, mascarpone (mas-kar-POH-nay) being a rich, mild Italian fresh cheese, here whipped light; crispy prosciutto, dry-cured ham cooked until it crisps; and a dried fig compote, fruit cooked slowly in sugar until soft and spoonable. It does not name the bread, so do not say brioche until the kitchen does. The Framboise French Toast, a past plate of housemade citrus brioche with mascarpone mousse, raspberry coulis and fresh local raspberries, was the pain perdu until the Fig & Prosciutto French Toast replaced it. The children's breakfast offers a simpler vanilla French toast with fresh berries and whipped cream."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"The Framboise French Toast sits among the starters, so a guest may not expect a sweet plate: say sweet when you describe it, and offer it for the table to share or as a sweet course to finish. Say framboise as frahm-BWAHZ. For a guest who wants no wine, the guide's pairing is our New Orleans-style coffee with chicory, which balances the sweetness. For the children's plate, remind parents that the set breakfast also opens with fruit and ends with ice cream. Questions about what goes into either plate go to the service note and the kitchen."
+						"The Fig & Prosciutto French Toast sits among the starters, so a guest may not expect French toast there: say sweet and salty, soft toast with cool cream, sweet fig and crisp ham, and offer it for the table to share. For a guest who wants no wine, the no-alcohol pairing is the New Orleans Style Coffee with chicory. For the children's plate, remind parents that the set breakfast also opens with fruit and ends with ice cream. Questions about what goes into either plate go to the service note and the kitchen."
 					]
 				}
 			],
@@ -2810,14 +2810,12 @@
 			],
 			"brennans": [
 				{
-					"dish": "d-1qto9uk9",
+					"dish": "d-yjlwebtn",
 					"components": [
 						"French toast, pain perdu",
-						"Housemade citrus brioche",
-						"Raspberry coulis and framboise",
 						"Mascarpone mousse"
 					],
-					"how": "The kitchen bakes its own citrus brioche and slices it thick for the custard, then finishes the French toast with mascarpone mousse, a raspberry coulis and fresh local raspberries. It sits among the starters, made to share."
+					"how": "Soft French toast with whipped mascarpone, crispy prosciutto and a dried fig compote: sweet and salty at once, a starter on the breakfast and lunch menu at $21. The menu does not name the bread, so do not say brioche until the kitchen does."
 				},
 				{
 					"dish": "d-amtfqa6f",
@@ -2908,13 +2906,13 @@
 				},
 				{
 					"stem": "framboise",
-					"front": "What is the Framboise French Toast at Brennan's?",
-					"back": "Pain perdu made from the kitchen's own citrus brioche, sliced thick, finished with mascarpone mousse, raspberry coulis and fresh local raspberries."
+					"front": "What is the Fig & Prosciutto French Toast at Brennan's?",
+					"back": "Pain perdu with whipped mascarpone, crispy prosciutto and dried fig compote, a starter at breakfast and lunch; the Framboise French Toast it replaced is a past plate."
 				},
 				{
 					"stem": "sell-starter",
-					"front": "The Framboise French Toast sits among the starters. How do you describe it?",
-					"back": "Say sweet, and offer it for the table to share or as a sweet course; framboise, frahm-BWAHZ, is French for raspberry."
+					"front": "The Fig & Prosciutto French Toast sits among the starters. How do you describe it?",
+					"back": "Say sweet and salty, and offer it for the table to share; it replaced the past Framboise French Toast, whose name, frahm-BWAHZ, is French for raspberry."
 				},
 				{
 					"stem": "children",
@@ -2997,26 +2995,26 @@
 				},
 				{
 					"stem": "q-framboise",
-					"q": "What bread does Brennan's use for the Framboise French Toast?",
+					"q": "What bread did Brennan's use for the past Framboise French Toast?",
 					"answer": "Housemade citrus brioche",
 					"distractors": [
 						"Day-old sourdough",
 						"A cinnamon raisin loaf",
 						"Split buttermilk biscuits"
 					],
-					"why": "The kitchen bakes its own citrus brioche and slices it thick, so it soaks up custard and stays rich inside.",
+					"why": "The kitchen baked its own citrus brioche and sliced it thick, so it soaked up custard and stayed rich inside; the Fig & Prosciutto French Toast that replaced it names no bread.",
 					"teaches": "framboise"
 				},
 				{
 					"stem": "q-sell",
-					"q": "How should a server describe the Framboise French Toast, which is listed among the starters?",
-					"answer": "As a sweet plate for the table to share",
+					"q": "How should a server describe the Fig & Prosciutto French Toast, which is listed among the starters?",
+					"answer": "As sweet and salty, for the table to share",
 					"distractors": [
 						"As a savoury starter for one",
 						"As a dessert served only at dinner",
 						"As a side for the egg dishes"
 					],
-					"why": "On the starter list a guest may not expect something sweet, so say sweet and suggest sharing or a sweet course.",
+					"why": "On the starter list a guest may not expect French toast, so say sweet and salty and suggest sharing.",
 					"teaches": "sell-starter"
 				}
 			]

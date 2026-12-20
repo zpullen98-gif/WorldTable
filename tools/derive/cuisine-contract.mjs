@@ -1524,18 +1524,23 @@ export function pastToldProblems(set, refs) {
 		if (isObj(r) && Array.isArray(r.dishes)) r.dishes.forEach((/** @type {unknown} */ d, /** @type {number} */ j) => linkCheck(`ladder/rungs[${i}] ${r.name ?? ''}.dishes[${j}]`, d, false));
 	}
 
-	/* (c) one record per string, read as the engine reads a served lexicon record. */
+	/* (c) one record per string, read as the engine reads a served lexicon record. Two readings: the gated one (the
+	   brennans chapter whole; elsewhere a sentence that says Brennan's, our, we, the house or tonight, a question,
+	   card or fault read whole when any of it does), which catches the aliases a server says ("the lobster", "our
+	   meat pies"); and the open one (every string of every chapter), which keeps only a clause that names the past
+	   plate by its own name (Eggs Owen, Crawfish Meat Pies) or the old Chateaubriand by its Foyot or squash, so
+	   history and technique that use no plate's name are never swept in. */
 	const OURS = /\bbrennan|\bour\b|\bours\b|\bwe\b|\bthe house\b|\btonight\b/i;
 	const sentencesOf = (/** @type {string} */ t) => t.split(/(?<=[.!?])\s+|\n+/);
-	/** @type {Array<{ id: string, text: string }>} */
+	/** @type {Array<{ id: string, text: string, open: string }>} */
 	const records = [];
 	/** @param {string} chapter @param {string} at @param {unknown} v */
 	const gather = (chapter, at, v) => {
 		if (typeof v === 'string') {
 			const text = chapter === 'brennans' ? v : sentencesOf(v).filter((s) => OURS.test(s)).join(' ');
-			if (text.trim()) records.push({ id: at, text });
+			records.push({ id: at, text, open: v });
 		} else if (Array.isArray(v)) v.forEach((x, i) => gather(chapter, `${at}[${i}]`, x));
-		else if (isObj(v)) for (const [k, x] of Object.entries(v)) gather(chapter, `${at}.${k}`, x);
+		else if (isObj(v)) for (const [k, x] of Object.entries(v)) if (k !== 'stem' && k !== 'teaches') gather(chapter, `${at}.${k}`, x);
 	};
 	for (const m of set.meta) gather(m.key, `${m.key}/intro`, m.intro);
 	for (const { e, chapter } of allEntries(set)) {
@@ -1553,6 +1558,7 @@ export function pastToldProblems(set, refs) {
 					const strings = [];
 					walkStrings(item, '', (/** @type {string} */ _p, /** @type {string} */ str) => strings.push(str));
 					if (OURS.test(strings.join(' '))) gather('brennans', `${at}.${k}[${i}]`, item);
+					else gather(chapter, `${at}.${k}[${i}]`, item);
 				});
 			} else gather(chapter, `${at}.${k}`, v);
 		}
@@ -1570,10 +1576,28 @@ export function pastToldProblems(set, refs) {
 			});
 		});
 	}
-	const house = { dishes: refs.house.dishes, tastings: refs.house.tastings, lexicon: records.map((r) => ({ id: r.id, text: r.text })) };
-	for (const line of pastNameProblems(house, isPastRecord)) {
-		const m = /^lexicon (.*?): past-name: text names (.*) as served$/.exec(line);
-		if (m) out.push({ path: m[1], message: `past-told: a clause names ${m[2]}, a past plate, as served (tell it as past, or tell the served plate)` });
+	const READ = /^lexicon (.*?): past-name: text names (.*) as served$/;
+	const fold = (/** @type {string} */ t) => ' ' + t.normalize('NFD').replace(/[\u0300-\u036F]/g, '').replace(/[\u2018\u2019]/g, "'").toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+	const base = { dishes: refs.house.dishes, tastings: refs.house.tastings };
+	/** @type {Set<string>} */
+	const seen = new Set();
+	/** @param {string} id @param {string} name */
+	const report = (id, name) => {
+		if (seen.has(`${id}|${name}`)) return;
+		seen.add(`${id}|${name}`);
+		out.push({ path: id, message: `past-told: a clause names ${name}, a past plate, as served (tell it as past, or tell the served plate)` });
+	};
+	for (const line of pastNameProblems({ ...base, lexicon: records.filter((r) => r.text.trim()).map((r) => ({ id: r.id, text: r.text })) }, isPastRecord)) {
+		const m = READ.exec(line);
+		if (m) report(m[1], m[2]);
+	}
+	const openText = new Map(records.map((r) => [r.id, fold(r.open)]));
+	for (const line of pastNameProblems({ ...base, lexicon: records.map((r) => ({ id: r.id, text: r.open })) }, isPastRecord)) {
+		const m = READ.exec(line);
+		if (!m) continue;
+		const f = openText.get(m[1]) ?? '';
+		const own = m[2] === 'Roasted Chateaubriand' ? f.includes(' chateaubriand ') : f.includes(fold(m[2]));
+		if (own) report(m[1], m[2]);
 	}
 	return out;
 }

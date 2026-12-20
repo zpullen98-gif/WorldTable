@@ -606,8 +606,8 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"The house teaches its menus as a lesson in Escoffier's sauce families: hollandaise on the Eggs Hussarde and the Eggs Owen; béarnaise on the breakfast hanger steak; Choron, a béarnaise with tomato, on the Eggs Sardou; Foyot, a béarnaise with meat glaze, on the Chateaubriand; and marchand de vin, the red wine sauce, from the brown side. Its advice is to learn the sauce on each plate first, because the sauce usually matters more than the protein.",
-						"The Redfish Véronique borrows his sole Véronique and makes three swaps: Louisiana redfish for sole, hibiscus-pickled grapes for fresh ones and a preserved lemon beurre blanc for the glazed sauce. Cherries Jubilee is printed as fresh tart black cherries in a Luxardo sauce, flamed at the table over housemade vanilla ice cream, but it was not on the dessert menu of 3 October 2026: confirm with a manager before offering it."
+						"The house teaches its menus as a lesson in Escoffier's sauce families: hollandaise on the Eggs Hussarde, and until November 2026 on the Eggs Owen; béarnaise on the breakfast hanger steak; Choron, a béarnaise with tomato, on the Eggs Sardou; Foyot, a béarnaise with meat glaze, on the Chateaubriand until November 2026; and marchand de vin, the red wine sauce, from the brown side, beside the Espagnole now under the Roasted Chateaubriand. Its advice is to learn the sauce on each plate first, because the sauce usually matters more than the protein.",
+						"The past Redfish Véronique borrowed his sole Véronique and made three swaps: Louisiana redfish for sole, hibiscus-pickled grapes for fresh ones and a preserved lemon beurre blanc for the glazed sauce. Cherries Jubilee is printed as fresh tart black cherries in a Luxardo sauce, flamed at the table over housemade vanilla ice cream, but it was not on the dessert menu of 3 October 2026: confirm with a manager before offering it."
 					]
 				},
 				{
@@ -732,12 +732,12 @@
 				{
 					"stem": "veronique",
 					"front": "What is sole Véronique, and why say it is his by tradition?",
-					"back": "Sole poached in white wine with peeled white grapes; tellings differ on the year and the cook, so it is his by tradition. Our Redfish Véronique swaps in Louisiana redfish, hibiscus-pickled grapes and a preserved lemon beurre blanc."
+					"back": "Sole poached in white wine with peeled white grapes; tellings differ on the year and the cook, so it is his by tradition. Brennan's past Redfish Véronique swapped in Louisiana redfish, hibiscus-pickled grapes and a preserved lemon beurre blanc."
 				},
 				{
 					"stem": "brennans-tree",
 					"front": "How do the Brennan's menus read as a lesson in Escoffier's sauces?",
-					"back": "Hollandaise on the Hussarde and Owen, béarnaise on the breakfast hanger steak, Choron on the Sardou, Foyot on the Chateaubriand, marchand de vin from the brown side."
+					"back": "Hollandaise on the Hussarde (and the Owen until November 2026), béarnaise on the breakfast hanger steak, Choron on the Sardou, marchand de vin from the brown side; Foyot, once on the Chateaubriand, has gone."
 				},
 				{
 					"stem": "jubilee-brennans",
@@ -844,26 +844,26 @@
 				},
 				{
 					"stem": "q-brennans",
-					"q": "On which Brennan's dish does Foyot, a béarnaise finished with meat glaze, appear?",
+					"q": "On which Brennan's dish did Foyot, a béarnaise finished with meat glaze, appear until November 2026?",
 					"answer": "Roasted Chateaubriand",
 					"distractors": [
 						"Eggs Hussarde",
 						"Eggs Sardou",
 						"Seafood Gumbo"
 					],
-					"why": "The house menu reads like Escoffier's families: hollandaise on the Hussarde, Choron on the Sardou, Foyot on the Chateaubriand.",
+					"why": "The house menu read like Escoffier's families: hollandaise on the Hussarde, Choron on the Sardou and, until November 2026, Foyot on the Chateaubriand.",
 					"teaches": "brennans-tree"
 				},
 				{
 					"stem": "q-veronique",
-					"q": "Our Redfish Véronique changes Escoffier's sole Véronique. What stands in for his fresh white grapes?",
-					"answer": "Hibiscus-pickled grapes",
+					"q": "Brennan's past Redfish Véronique changed Escoffier's sole Véronique. What stood in for his fresh white grapes?",
+					"answer": "Grapes pickled in hibiscus",
 					"distractors": [
 						"Toasted sliced almonds",
 						"Capers and lemon",
 						"Sliced button mushrooms"
 					],
-					"why": "The house keeps the grapes but pickles them with hibiscus, swaps sole for Louisiana redfish and serves a preserved lemon beurre blanc in place of the glazed sauce.",
+					"why": "The past plate kept the grapes but pickled them with hibiscus, swapped sole for Louisiana redfish and served a preserved lemon beurre blanc in place of the glazed sauce.",
 					"teaches": "veronique"
 				}
 			]
@@ -1407,7 +1407,7 @@
 					"distractors": [
 						"Oysters Rockefeller and Bananas Foster",
 						"Blackened redfish and Shrimp Arnaud",
-						"Eggs Owen and bread pudding soufflé"
+						"Eggs Hussarde and bread pudding soufflé"
 					],
 					"why": "In 1885 the book set down the city's everyday Creole cooking. The others are later restaurant dishes: Oysters Rockefeller from 1889 at Antoine's, the rest from the twentieth century.",
 					"teaches": "contents"
@@ -1639,7 +1639,7 @@
 					"answer": "Grillades, pralines and café brûlot",
 					"distractors": [
 						"Blackened redfish and Bananas Foster",
-						"Eggs Owen and Shrimp Arnaud",
+						"Eggs Hussarde and Shrimp Arnaud",
 						"Oysters Bienville and bread pudding soufflé"
 					],
 					"why": "Around 1900 the book recorded the city's home cooking: gumbos, courtbouillon, grillades, pralines and café brûlot. The others are restaurant plates the old houses made famous later.",
@@ -2849,7 +2849,7 @@
 					"key": "service",
 					"paras": [
 						"The short version, for a busy table: Owen Brennan opened on Bourbon Street in 1946. Bananas Foster was created there, at his request, in 1951. He died in 1955, and his sister Ella and the family moved the restaurant here in 1956. Ralph Brennan, a cousin, restored and reopened the house in 2014. And 2026 is our eightieth year, marked with two $80 tasting menus: quote them only from the printed card in your hand at lineup.",
-						"Three cautions. Tell the boiled potatoes story as the house legend it is. Do not tell a guest that Eggs Owen was named for Owen until a manager confirms it at lineup. And when a guest asks about the family split or the 2013 closure, keep it short and kind: the family divided its restaurants in the 1970s, and a cousin bought this house and brought it back. If a guest ordering turtle soup glances at the courtyard, say it with a smile: the soup is not the turtles."
+						"Three cautions. Tell the boiled potatoes story as the house legend it is. Do not tell a guest that the past Eggs Owen was named for Owen until a manager confirms it at lineup. And when a guest asks about the family split or the 2013 closure, keep it short and kind: the family divided its restaurants in the 1970s, and a cousin bought this house and brought it back. If a guest ordering turtle soup glances at the courtyard, say it with a smile: the soup is not the turtles."
 					]
 				}
 			],
@@ -2875,7 +2875,7 @@
 					"components": [
 						"The Eggs Owen name, a past dish"
 					],
-					"how": "Guests often guess Eggs Owen was named for Owen Brennan. The menu does not say so and the house has not published that story, so confirm at lineup before telling it."
+					"how": "Guests often guessed that Eggs Owen, a past plate since November 2026, was named for Owen Brennan. The menu never said so and the house has not published that story, so confirm at lineup before telling it."
 				}
 			],
 			"seeAlso": {
@@ -2981,7 +2981,7 @@
 				},
 				{
 					"stem": "eggs-owen",
-					"front": "Can you tell a guest that Eggs Owen is named for Owen Brennan?",
+					"front": "Can you tell a guest that the past Eggs Owen was named for Owen Brennan?",
 					"back": "Not yet: the menu does not say so and the house has not published it, so confirm at lineup first."
 				}
 			],
@@ -3084,7 +3084,7 @@
 				},
 				{
 					"stem": "q-eggs-owen",
-					"q": "A guest asks if Eggs Owen is named for Owen Brennan. What should you do?",
+					"q": "A guest asks if the past Eggs Owen was named for Owen Brennan. What should you do?",
 					"answer": "Confirm at lineup before telling that story",
 					"distractors": [
 						"Say yes, it was his favourite breakfast",
