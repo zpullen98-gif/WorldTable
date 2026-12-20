@@ -20,6 +20,7 @@ import {
 	VERDICT,
 	checkSet,
 	entryTitles,
+	pastToldProblems,
 	foldSauce,
 	measureProblems,
 	motherName,
@@ -501,6 +502,90 @@ describe('the borrowed rules have not drifted from their sources', () => {
 	it('reads the teaching folio ids the app ships', () => {
 		expect(readFolios().map((f) => f.id)).toEqual(TEACHING_FOLIOS.map((f) => f.id));
 		expect(readFolios().map((f) => f.title)).toEqual(TEACHING_FOLIOS.map((f) => f.title));
+	});
+});
+
+/**
+ * A past plate told as served (the pack's records in a section starting "Past ").
+ * The guard uses the engine's own test (isPast, PAST_NAME_ALIASES, PAST_NAME_MARK), so
+ * a clause that names a plate the house no longer serves, without a past mark,
+ * fails; a past mark in the same clause, or the served plate, passes.
+ */
+describe('a past plate told as served', () => {
+	const EGGS_OWEN = 'd-44jfmkdb';
+	const HUSSARDE = 'd-1q0xk7jv';
+	const told = (set: CuisineSet) => text(pastToldProblems(set, refs));
+	const withPara = (para: string): Problem[] => {
+		const set = clone(seed);
+		const e = ((set.files.get('mother-sauces') as Loose).entries as Loose[]).find((x) => x.stem === 'hollandaise') as Loose;
+		e.sections[e.sections.length - 1].paras.push(para);
+		return pastToldProblems(set, refs);
+	};
+
+	it('the shipped sources tell no past plate as served', () => {
+		expect(told(seed)).toBe('');
+		expect(refs.past.has(EGGS_OWEN)).toBe(true);
+		expect(refs.past.has(HUSSARDE)).toBe(false);
+		expect(refs.past.has('d-5wcuejdy')).toBe(true);
+		expect(refs.past.has('d-8onx3lq1')).toBe(false);
+	});
+
+	it('a Brennan\'s sentence that names a past plate without a past mark is caught', () => {
+		const bad = withPara("At Brennan's the hollandaise goes over the Eggs Hussarde and the Eggs Owen.");
+		expect(text(bad)).toMatch(/past-told: a clause names Eggs Owen, a past plate, as served/);
+		// the controls: the served plate alone, a past mark in the clause, and history with no Brennan's in the sentence
+		expect(withPara("At Brennan's the hollandaise goes over the Eggs Hussarde.")).toEqual([]);
+		expect(withPara("At Brennan's the hollandaise went over the Eggs Owen, which is no longer on the menu.")).toEqual([]);
+		expect(withPara('Eggs Owen takes its name from a story the menu never printed.')).toEqual([]);
+	});
+
+	it('the past mark must stand in the same clause as the name', () => {
+		const bad = withPara("At Brennan's the Eggs Owen is on the menu; the Eggs Hussarde is no longer cheap.");
+		expect(text(bad)).toMatch(/names Eggs Owen/);
+	});
+
+	it('a past plate told by an alias, the old Chateaubriand\'s sauce Foyot and squash, is caught as well', () => {
+		expect(text(withPara("At Brennan's the Roasted Chateaubriand comes with sauce Foyot."))).toMatch(/names Roasted Chateaubriand/);
+		expect(withPara("At Brennan's the Roasted Chateaubriand comes with sauce Espagnole.")).toEqual([]);
+		expect(withPara("At Brennan's the Roasted Chateaubriand once came with sauce Foyot.")).toEqual([]);
+	});
+
+	it('a dish link to a past record must say it is past; a served record needs no mark', () => {
+		const link = (dish: string, how: string) => {
+			const set = clone(seed);
+			const e = ((set.files.get('mother-sauces') as Loose).entries as Loose[]).find((x) => x.stem === 'hollandaise') as Loose;
+			e.brennans = [{ dish, components: ['Hollandaise'], how }];
+			return pastToldProblems(set, refs);
+		};
+		const how = 'Hollandaise is the rich, lemony layer over the egg and under a dark red wine sauce at the table today.';
+		expect(link(HUSSARDE, how)).toEqual([]);
+		expect(text(link(EGGS_OWEN, how.replace('Hollandaise', 'Hollandaise')))).toMatch(/past-told: the dish link names Eggs Owen/);
+		expect(link(EGGS_OWEN, how.replace('at the table today', 'on a plate that is no longer served')).filter((p) => /dish link/.test(p.message))).toEqual([]);
+	});
+
+	it('a tree node or a ladder rung may not link a past plate', () => {
+		const set = clone(seed);
+		const rung = (set.ladder as Loose).rungs.find((r: Loose) => Array.isArray(r.dishes));
+		rung.dishes = [...rung.dishes, { dish: EGGS_OWEN, components: ['Roux'] }];
+		expect(text(pastToldProblems(set, refs))).toMatch(/ladder\/rungs.*past-told: the dish link names Eggs Owen/);
+	});
+
+	it('the generated Brennan\'s dish to sauce match uses served dishes only', () => {
+		const result = checkSet(seed, refs, { today: TODAY });
+		const m = result.generated.made.find((g) => g.stem === 'brennans-dish-to-sauce');
+		expect(m).toBeTruthy();
+		const pastNames = new Set([...refs.past].map((id) => refs.dishes.get(id)));
+		for (const [dish] of m?.pairs ?? []) expect(pastNames.has(dish), dish).toBe(false);
+	});
+
+	it('every chapter entry that names a past plate by its Brennan\'s link says it is past', () => {
+		for (const [key, file] of seed.files) {
+			for (const e of (file as Loose).entries as Loose[]) {
+				for (const b of (e.brennans ?? []) as Loose[]) {
+					if (refs.past.has(b.dish)) expect(b.how, `${key}/${e.stem}`).toMatch(/past|no longer|until|once|left the menu/i);
+				}
+			}
+		}
 	});
 });
 

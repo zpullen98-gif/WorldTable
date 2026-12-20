@@ -44,6 +44,7 @@
  */
 
 import { sayProblems } from './floor-deck-contract.mjs';
+import { pastNameProblems, PAST_NAME_MARK } from '../house/engine.mjs';
 
 /**
  * Loose on purpose: an authored chapter is untrusted input until this file
@@ -63,6 +64,8 @@ import { sayProblems } from './floor-deck-contract.mjs';
  *   folios: Map<string, string>,
  *   deck: Map<string, string>,
  *   dishes: Map<string, string>,
+ *   past: Set<string>,
+ *   house: { dishes: Loose[], tastings: Loose[] },
  *   components: Map<string, PackComponent>,
  *   terms: Map<string, { term: string, say: string }>,
  *   foundations: Map<string, string>,
@@ -399,6 +402,14 @@ export function packSay(refs, ...names) {
 	return null;
 }
 
+/**
+ * A pack record the house no longer serves: its section starts "Past ". The
+ * same test as the engine's isPast (tools/house/engine.mjs, house-schema),
+ * meaning unchanged.
+ * @param {Loose} r
+ */
+const isPastRecord = (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+
 /** @param {string} say */
 const isRespelling = (say) => !/^(As it reads|ask)\b/i.test(say);
 
@@ -474,6 +485,8 @@ export function makeRefs(data) {
 		folios: new Map(data.folios.map((f) => [f.id, f.title])),
 		deck: map(data.deck?.cards ?? [], 'id', 'term'),
 		dishes,
+		past: new Set((house.dishes ?? []).filter(isPastRecord).map((/** @type {Loose} */ d) => String(d.id))),
+		house: { dishes: house.dishes ?? [], tastings: house.tastings ?? [] },
 		components,
 		terms,
 		foundations: map(Array.isArray(data.foundations?.entries) ? data.foundations.entries : [], 'id', 'term'),
@@ -1210,11 +1223,13 @@ function brennansPairs(set, refs, entries, titles) {
 	/** @type {Map<string, { name: string, entry?: string, dishes: string[] }>} */
 	const sauces = new Map();
 	/** @param {string} n @param {string | undefined} entry @param {unknown} links */
+	/* Served dishes only: a past plate is never a dish that carries a sauce today. */
+	const served = (/** @type {unknown} */ id) => typeof id === 'string' && refs.dishes.has(id) && !refs.past.has(id);
 	const add = (n, entry, links) => {
 		const k = foldSauce(n);
 		const row = sauces.get(k) ?? { name: n, entry, dishes: [] };
 		if (!row.entry && entry) row.entry = entry;
-		for (const l of Array.isArray(links) ? links : []) if (isObj(l) && refs.dishes.has(l.dish) && !row.dishes.includes(l.dish)) row.dishes.push(l.dish);
+		for (const l of Array.isArray(links) ? links : []) if (isObj(l) && served(l.dish) && !row.dishes.includes(l.dish)) row.dishes.push(l.dish);
 		sauces.set(k, row);
 	};
 	for (const { e } of entries) if ((e.kind === 'sauce' || e.kind === 'emulsion') && Array.isArray(e.brennans) && e.brennans.length) add(e.title, e.slug, e.brennans);
@@ -1230,7 +1245,7 @@ function brennansPairs(set, refs, entries, titles) {
 	for (const [k, row] of sauces) for (const d of row.dishes) link(d, k);
 	for (const c of refs.components.values()) {
 		const k = foldSauce(c.name);
-		if (sauces.has(k)) for (const id of c.itemIds) if (refs.dishes.has(id)) link(id, k);
+		if (sauces.has(k)) for (const id of c.itemIds) if (served(id)) link(id, k);
 	}
 	/* A dish that carries a daughter of a sauce is the daughter's: the Sardou's
 	   béarnaise is Choron, so the Sardou is never offered as béarnaise. */
@@ -1244,7 +1259,7 @@ function brennansPairs(set, refs, entries, titles) {
 		}
 	}
 	const keys = [...sauces.keys()];
-	const order = [...refs.dishes.keys()];
+	const order = [...refs.dishes.keys()].filter((id) => !refs.past.has(id));
 	/** @type {Array<[string, string]>} */
 	let best = [];
 	let budget = 200000;
@@ -1444,6 +1459,9 @@ export function checkSet(set, refs, options = {}) {
 	}
 	for (const g of generated.made) checkMatch(g, `${g.chapter}/generated ${g.stem}`, ctx, data, true);
 
+	// a past plate told as served
+	for (const p of pastToldProblems(set, refs)) problems.push(p);
+
 	// the tree and the ladder
 	if (set.tree !== null) checkTree(set.tree, ctx);
 	else ctx.push('tree', 'tools/derive/cuisine/tree.json is missing');
@@ -1463,6 +1481,101 @@ export function checkSet(set, refs, options = {}) {
 		}
 	}
 	return { problems, generated };
+}
+
+/**
+ * A PAST PLATE TOLD AS SERVED. The pack's records in a section starting "Past "
+ * are dishes the house no longer serves; classical technique and history may
+ * name them, and an entry may tell one as past, but nothing may tell one as
+ * Brennan's menu today. Three rules, all using the pack's own test (isPast and
+ * the engine's pastNameProblems, with its aliases and PAST_NAME_MARK):
+ *  (a) a dish link ({ dish, components }) to a past record, in an entry's
+ *      brennans field, a tree node or a ladder rung: an entry's link must carry
+ *      a how that marks the plate past (PAST_NAME_MARK); a node or rung has no
+ *      text to mark it, so it points to the served record instead;
+ *  (b) the generated "Brennan's dish to sauce" match uses served dishes only
+ *      (see brennansPairs), so no pair names a past plate;
+ *  (c) a clause-level sentence check: every string of the brennans chapter, and
+ *      every sentence of any other chapter that says Brennan's, our, we or the
+ *      house, is read by pastNameProblems against the pack's past dishes, so a
+ *      clause that names one without a past mark is a problem.
+ *
+ * @param {CuisineSet} set
+ * @param {Refs} refs
+ * @returns {Problem[]}
+ */
+export function pastToldProblems(set, refs) {
+	/** @type {Problem[]} */
+	const out = [];
+	const past = refs.past ?? new Set();
+	if (!past.size) return out;
+	/** @param {string} at @param {unknown} link @param {boolean} marked */
+	const linkCheck = (at, link, marked) => {
+		if (!isObj(link) || typeof link.dish !== 'string' || !past.has(link.dish)) return;
+		const name = refs.dishes.get(link.dish) ?? link.dish;
+		if (!marked) out.push({ path: at, message: `past-told: the dish link names ${name}, a past plate, without saying it is past (point to the served dish, or let how mark it past)` });
+	};
+	for (const { e, chapter } of allEntries(set)) {
+		const at = `${chapter}/${typeof e.stem === 'string' ? e.stem : '?'}`;
+		(Array.isArray(e.brennans) ? e.brennans : []).forEach((/** @type {Loose} */ b, /** @type {number} */ i) => linkCheck(`${at}.brennans[${i}]`, b, isObj(b) && isStr(b.how) && PAST_NAME_MARK.test(b.how)));
+	}
+	for (const n of treeNodes(set.tree)) (Array.isArray(n.node.dishes) ? n.node.dishes : []).forEach((/** @type {unknown} */ d, /** @type {number} */ i) => linkCheck(`${n.path}.dishes[${i}]`, d, false));
+	for (const [i, r] of (isObj(set.ladder) && Array.isArray(set.ladder.rungs) ? set.ladder.rungs : []).entries()) {
+		if (isObj(r) && Array.isArray(r.dishes)) r.dishes.forEach((/** @type {unknown} */ d, /** @type {number} */ j) => linkCheck(`ladder/rungs[${i}] ${r.name ?? ''}.dishes[${j}]`, d, false));
+	}
+
+	/* (c) one record per string, read as the engine reads a served lexicon record. */
+	const OURS = /\bbrennan|\bour\b|\bours\b|\bwe\b|\bthe house\b|\btonight\b/i;
+	const sentencesOf = (/** @type {string} */ t) => t.split(/(?<=[.!?])\s+|\n+/);
+	/** @type {Array<{ id: string, text: string }>} */
+	const records = [];
+	/** @param {string} chapter @param {string} at @param {unknown} v */
+	const gather = (chapter, at, v) => {
+		if (typeof v === 'string') {
+			const text = chapter === 'brennans' ? v : sentencesOf(v).filter((s) => OURS.test(s)).join(' ');
+			if (text.trim()) records.push({ id: at, text });
+		} else if (Array.isArray(v)) v.forEach((x, i) => gather(chapter, `${at}[${i}]`, x));
+		else if (isObj(v)) for (const [k, x] of Object.entries(v)) gather(chapter, `${at}.${k}`, x);
+	};
+	for (const m of set.meta) gather(m.key, `${m.key}/intro`, m.intro);
+	for (const { e, chapter } of allEntries(set)) {
+		const at = `${chapter}/${typeof e.stem === 'string' ? e.stem : '?'}`;
+		for (const [k, v] of Object.entries(e)) {
+			if (['stem', 'slug', 'title', 'say', 'level', 'kind', 'sources', 'seeAlso', 'quote'].includes(k)) continue;
+			if (k === 'brennans') {
+				(Array.isArray(v) ? v : []).forEach((/** @type {Loose} */ b, /** @type {number} */ i) => {
+					if (isObj(b) && isStr(b.how)) gather(chapter, `${at}.brennans[${i}].how`, b.how);
+				});
+			} else if (['questions', 'cards', 'faults'].includes(k) && chapter !== 'brennans') {
+				/* A question, card or fault that says Brennan's, our or we is read whole, so a dish named only by its
+				   answer ("Which dish comes with a chive remoulade?") is read with its question. */
+				(Array.isArray(v) ? v : []).forEach((/** @type {unknown} */ item, /** @type {number} */ i) => {
+					const strings = [];
+					walkStrings(item, '', (/** @type {string} */ _p, /** @type {string} */ str) => strings.push(str));
+					if (OURS.test(strings.join(' '))) gather('brennans', `${at}.${k}[${i}]`, item);
+				});
+			} else gather(chapter, `${at}.${k}`, v);
+		}
+	}
+	/* A match set: its prompt and the first two cells of each pair; the third cell is an entry slug, an address. */
+	for (const m of set.meta) {
+		const file = set.files.get(m.key);
+		if (!isObj(file)) continue;
+		if (Array.isArray(file.steps)) gather(m.key, `${m.key}/steps`, file.steps);
+		(Array.isArray(file.match) ? file.match : []).forEach((/** @type {unknown} */ x, /** @type {number} */ i) => {
+			if (!isObj(x)) return;
+			gather(m.key, `${m.key}/match[${i}]`, { title: x.title, prompt: x.prompt, left: x.left, right: x.right });
+			(Array.isArray(x.pairs) ? x.pairs : []).forEach((/** @type {unknown} */ pr, /** @type {number} */ j) => {
+				if (Array.isArray(pr)) gather(m.key, `${m.key}/match[${i}].pairs[${j}]`, pr.slice(0, 2));
+			});
+		});
+	}
+	const house = { dishes: refs.house.dishes, tastings: refs.house.tastings, lexicon: records.map((r) => ({ id: r.id, text: r.text })) };
+	for (const line of pastNameProblems(house, isPastRecord)) {
+		const m = /^lexicon (.*?): past-name: text names (.*) as served$/.exec(line);
+		if (m) out.push({ path: m[1], message: `past-told: a clause names ${m[2]}, a past plate, as served (tell it as past, or tell the served plate)` });
+	}
+	return out;
 }
 
 /** @param {Problem} p */
