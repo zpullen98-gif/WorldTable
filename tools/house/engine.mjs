@@ -412,7 +412,7 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    scenario, and the trims on about thirty components. Each fact is back, told as past (Until November 2026, the earlier,
    the past): a wine's own kept answer and pairing sentence, the past dish's kept answers, the past component's
    explanation. Staged chunk pack-restore folds into overrides.json. Every lint reads 0. */
-export const EDITION_BUILT_AT = '2026-12-21T14:00:00.000Z';
+export const EDITION_BUILT_AT = '2026-12-21T15:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
