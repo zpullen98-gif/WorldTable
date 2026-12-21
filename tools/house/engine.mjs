@@ -406,7 +406,13 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    pours its Pierre Sparr Pinot Gris with the Gulf Shrimp & Grits and no red, the Lobster card tells the old
    plate as past throughout, the Gigondas half offers the Chateaubriand at dinner only, the Dom Pérignon P2 no
    longer pairs with the Swordfish Grenobloise, and no card names a plain filet. */
-export const EDITION_BUILT_AT = '2026-12-20T18:00:00.000Z';
+/* The 14:00 edition of 21 December 2026 is the pack restore: the owner's ruling of 20 December 2026 is that telling a plate
+   as past is a move, never a cut, and the audit (research/pack-restore-lost.md) found what the November clean-up had
+   dropped: the pairings, offer lines, sale lines and sides of the plates that left the menus, the retired asks, mix-ups and
+   scenario, and the trims on about thirty components. Each fact is back, told as past (Until November 2026, the earlier,
+   the past): a wine's own kept answer and pairing sentence, the past dish's kept answers, the past component's
+   explanation. Staged chunk pack-restore folds into overrides.json. Every lint reads 0. */
+export const EDITION_BUILT_AT = '2026-12-21T14:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a

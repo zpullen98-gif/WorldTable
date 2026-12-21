@@ -146178,6 +146178,1544 @@
       },
       "reason": "Menus of 20 December 2026, the November past dishes (nov-past recheck 3, finding 12: the term named sauce Foyot beside a Chateaubriand that no longer carries it)",
       "source": "page:brennansneworleans-dinner-2026-12-13.txt (the served Roasted Chateaubriand: Creekstone Farms beef tenderloin, frascarelli, sauce Espagnole, serves 2; the earlier plate is the Past menu items record); the owner's standing rule that a served record never speaks of a past dish as served"
+    },
+    {
+      "target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Pierre Sparr was offered at brunch celebrations with the past Steak Tartare Cannoli, the fried hen, the Eggs Sardou or the past Eggs Owen. Its sides on the card until November 2026 were the past steak tartare cannoli and the fried hen. In that earlier season it was not a match for the sweet starters, because the curds of the past Blackberry Trifle and the coulis of the past Framboise French Toast made it taste tart."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-rygz99uh: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Steak Tartare Cannoli and the earlier Eggs Owen.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-rygz99uh: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Pierre Sparr Brut Rosé Crémant d’Alsace NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Steak Tartare Cannoli and the earlier Eggs Owen.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-rygz99uh: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Berres loved the chili crisp on the hanger and the 'nduja on the past Louisiana BBQ Lobster, and it was the second choice with that past lobster. Its sides on the card until November 2026 were then the gumbo, the duck waffle, chili and the 'nduja of that earlier plate."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5luyxb98: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the 'nduja of the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5luyxb98: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:C.H. Berres ‘Old Vines’ Riesling 2022",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the 'nduja of the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5luyxb98: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Paul Bara was offered to a table starting with the past Steak Tartare Cannoli. It went with the past Steak Tartare Cannoli, the Rohan duck, the past Crawfish Meat Pies at the bar and the cheese board."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-r238y26n: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Steak Tartare Cannoli and the past Crawfish Meat Pies.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-r238y26n: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Steak Tartare Cannoli and the past Crawfish Meat Pies.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-r238y26n: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Ferrari Rosé Brut NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Ferrari rosé was offered at the Roost Bar when the past Crawfish Meat Pies went down, or to a guest who wanted pink bubbles with a little more weight. Its body stood beside the sweet crawfish while its bubbles and acidity cleared the fried pastry and the chive rémoulade of those past pies. The step up to Champagne with the past pies was the Billecart-Salmon Réserve, and a Ferrari Brut half-bottle suited two. The line to say was wild strawberry and creamy bubbles, lovely with the past meat pies. Its sides on the card until November 2026 were fried pastry, rémoulade and crawfish, and its sale line was to open it by the bottle with fried pastry and a sharp rémoulade."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-568xl8n8: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Ferrari Rosé Brut NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with fried pastry and rémoulade: the past Crawfish Meat Pies first, then the popcorn shrimp and the tartare.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-568xl8n8: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Ferrari Rosé Brut NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with fried pastry and rémoulade: the past Crawfish Meat Pies first, then the popcorn shrimp and the tartare.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-568xl8n8: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Billecart Réserve was offered with the past meat pies at the Roost Bar, and its freshness cut the fried pastry and the creamy rémoulade of the past Crawfish Meat Pies. The step up to a vintage bottle with those past pies was Bollinger La Grande Année. The line to say was that Billecart-Salmon is a family house from 1818, and the Réserve is fresh and elegant, lovely with the past meat pies. Its sides on the card until November 2026 were meat pies, hollandaise, crab and soup."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cwd97m10: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Crawfish Meat Pies, then the Eggs Hussarde, the crab claws and the turtle soup.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cwd97m10: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Crawfish Meat Pies, then the Eggs Hussarde, the crab claws and the turtle soup.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cwd97m10: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Nectar Rosé was offered for a birthday brunch with the past Blackberry Trifle. It went with berries and sweet brunch plates: the Fig & Prosciutto French Toast first, then the past blackberry trifle and the baked apple. Its sides on the card until November 2026 were French toast, figs, mascarpone and the past trifle."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-2yvmmtl2: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Blackberry Trifle.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-2yvmmtl2: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Moët & Chandon ‘Nectar Imperial’ Rosé Demi Sec NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Blackberry Trifle.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-2yvmmtl2: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 La Grande Année was offered to a table celebrating at the Roost Bar with the past Crawfish Meat Pies, or with the turtle soup and the past lobster at dinner. The line to say was that it was fermented in oak, rich and nutty, and lovely with the past meat pies. Its depth stood beside the sweet crawfish of those past pies while its acidity cut the pastry and the chive rémoulade. Its pairing until November 2026 read crawfish and rich pastry: the past Crawfish Meat Pies first, then the turtle soup, the past BBQ lobster and the duck. Its sale line was to offer it by the bottle with crawfish, rich pastry and grand plates."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-dp948xn6: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Crawfish Meat Pies and with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-dp948xn6: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Crawfish Meat Pies and with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-dp948xn6: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Gigondas half was the half-bottle the house paired with the past Petite Filet Mignon, which left the breakfast tasting that month. It was offered to a guest on that earlier breakfast tasting who enjoyed the Côtes du Rhône pour and wanted more red, or to anyone ordering steak at lunch who wanted two or three glasses. On that earlier tasting the filet came with a 4 oz pour of a Côtes du Rhône, and this half was the same region a step deeper, for the guest who wanted more red with the beef. Guests then asked how it differed from the tasting wine: that earlier tasting poured a Côtes du Rhône, while Gigondas is a single village in the same region, fuller and spicier. They also asked if it was too heavy at breakfast, and a half-bottle of two or three glasses suited a long brunch for two. The line to say was ripe and spicy Grenache from the Rhône, just enough for two with the past filet. Its sides on the card until November 2026 were the past filet mignon, the hanger steak, beef and duck."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-f53clius: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-f53clius: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Raspail-Ay Gigondas 2021 (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-f53clius: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Ferrari Brut Trento NV (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Ferrari half was a half-bottle to suggest with the past Crawfish Meat Pies. It was offered to two guests at the Roost Bar sharing the past meat pies or the popcorn shrimp who wanted bubbles but not a full bottle, and for pink bubbles in a full bottle with those past pies the Ferrari Rosé was the value pick. The line to say was crisp Italian sparkling, all Chardonnay from the Alps, great with the past pies. Its bubbles and acidity cut the fried pastry and creamy rémoulade of the past pies. Its pairing until November 2026 read fried pastry for two: the past crawfish meat pies first, then the popcorn shrimp, the fried pickles and the spiced nuts."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ticb6kgc: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Ferrari Brut Trento NV (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Crawfish Meat Pies.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ticb6kgc: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Ferrari Brut Trento NV (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Crawfish Meat Pies.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ticb6kgc: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Harmony half was offered to two guests sharing the fig French toast or the past Blackberry Trifle at brunch, as well as to anyone who said Champagne was too dry for them. Its pairing until November 2026 read the Fig & Prosciutto French Toast first, then the past trifle, the baked apple and the lemon tart, and its sides on the card until November 2026 were French toast, figs, the past trifle and fruit tarts."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-c5m9qx3y: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Blackberry Trifle.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-c5m9qx3y: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Blackberry Trifle.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-c5m9qx3y: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Clos de la Mousse half was the half-bottle for the past Eggs Owen. It was offered at brunch to a guest ordering the past Eggs Owen who wanted a red, and the line to say was Premier Cru Beaune, red cherry and violet, gentle with the short rib. The past Eggs Owen carried red wine-braised short rib débris and marchand de vin sauce, and this red echoed the braise without weighing the plate down. A guest who had enjoyed the Jadot Beaune on the dinner tasting liked it too. Its pairing until November 2026 read braised beef and red wine sauces, and its sides on the card until November 2026 were short rib débris, marchand de vin and duck."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cvdn1iip: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, then the duck, the filet and the tofu.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cvdn1iip: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, then the duck, the filet and the tofu.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cvdn1iip: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Lucien Crochet Sancerre Rosé 2024 (1.5 L magnum)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the sides on the Sancerre rosé magnum's card were the tuna crudo, burnt orange, the Creole tomatoes and burrata of the past Creole Tomato Tostada, and the bouillabaisse."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-0nsk1g4a: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Louis Michel Chablis 2023",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the line to say for the Louis Michel Chablis was crisp, mineral Chardonnay with no oak, lemon and chalk, lovely with the lemon beurre blanc of the past Redfish Véronique."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-o5v4lzkc: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Fichet was the value tier and the value bottle for the past Louisiana BBQ Lobster, and our white Burgundy anchor under $100. Guests poured as the past lobster landed, guests first and the host last. For Meursault itself with the past lobster the Dupont-Fahn Les Tillets was the sweet spot, and the line to say was that his Bourgogne Blanc is creamy and bright, lovely with the past lobster and its butter. Its texture met the butter and the sweet meat of the past BBQ lobster, and its freshness cleared the spicy nduja and the white bean stew. Its pairing until November 2026 read lobster and butter, and its sides on the card until November 2026 were lobster, barbecue butter, crab and poussin."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ekfo9ytb: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the crab claws, the Pecan Redfish and the poussin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ekfo9ytb: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Jean-Philippe Fichet Bourgogne Blanc 2023",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the crab claws, the Pecan Redfish and the poussin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ekfo9ytb: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Leflaive Mâcon-Verzé was the sweet spot tier and the sweet spot bottle for the past Redfish Véronique, and the full bottle of the white poured by Coravin until that month. For Leflaive's Puligny with the past redfish the 2016 was the celebration bottle, and the line to say was elegant white Burgundy from a great name, silky and chalky, made for beurre blanc. Its texture held up to the beurre blanc of the past redfish and its citrus met the preserved lemon. Its pairing until November 2026 read beurre blanc and crab, and its sides on the card until November 2026 were redfish, beurre blanc, crab and lobster."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-rxpw0uhb: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Redfish Véronique, then the crab claws, the past BBQ lobster and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-rxpw0uhb: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Mâcon-Verzé 2021",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Redfish Véronique, then the crab claws, the past BBQ lobster and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-rxpw0uhb: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Dupont-Fahn was the sweet spot tier and the sweet spot bottle for the past Louisiana BBQ Lobster. It was offered to a guest ordering the past BBQ lobster from the menu who wanted Meursault, and guests poured as the past lobster landed, guests first and the host last. For Leflaive's Meursault Premier Cru with the past lobster the Sous le Dos d'Ane was the celebration bottle. The line to say was rich and nutty, but fresh with the past lobster, exactly what lobster and butter want. Its richness matched the sweet meat and the butter of the past BBQ lobster, and its freshness kept the white bean stew and the nduja lively. The dinner tasting poured its own white with that past lobster, so this bottle was for guests ordering from the menu or adding a bottle. Its sides on the card until November 2026 were lobster, barbecue butter, white beans and poussin."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-o0rowlb6: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the poussin, the Pecan Redfish and the crab claws.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-o0rowlb6: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the poussin, the Pecan Redfish and the crab claws.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-o0rowlb6: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Leflaive Puligny was the celebration tier and the celebration bottle for the past Redfish Véronique, with Leflaive's silk and citrus for beurre blanc and braised leeks. It was offered to a couple celebrating with the past redfish, and guests poured as the past redfish landed, the host last. The line to say was silky and citrus-bright, and the beurre blanc of the past redfish loved it. Its silk met the beurre blanc, its citrus answered the preserved lemon and its depth suited the braised leeks of that past plate. Its pairing until November 2026 read beurre blanc and leeks, and its sides on the card until November 2026 were redfish, beurre blanc, braised leeks and crab."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-8x1ir43l: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Redfish Véronique, then the crab claws, the past lobster and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-8x1ir43l: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Puligny-Montrachet 2016",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Redfish Véronique, then the crab claws, the past lobster and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-8x1ir43l: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Sous le Dos d'Ane was the celebration tier and the celebration bottle for the past Louisiana BBQ Lobster, on the list for the grandest lobster course of that earlier menu. It was offered to a guest celebrating who ordered the past BBQ lobster from the menu or added a bottle to the dinner tasting, and guests poured as the past lobster landed, host last. The line to say was layered and toasty, with a hint of smoke for the past lobster and nduja. Its toasty depth met the roasted lobster and the smoky nduja, and its freshness kept the white bean stew bright. The dinner tasting poured its own white with that past lobster. Its pairing until November 2026 read roasted lobster and smoke, and its sides on the card until November 2026 were lobster, nduja, barbecue butter and crab."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-6rihiuuf: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the crab claws, the poussin and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-6rihiuuf: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive ‘Sous le Dos d’Ane’ Meursault Premier Cru 2017",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the crab claws, the poussin and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-6rihiuuf: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Tempier Bandol Rosé 2024",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Tempier rosé was the Bandol with the body and savory depth for the smoked tomato water and okra of the past Creole Tomato Tostada, and its pairing until November 2026 read smoked tomato and okra."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-y3ku8i1t: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Cotat rosé was lovely with the heirloom tomato and burrata of the past Creole Tomato Tostada, and the line to say was mineral and taut, beautiful with the tomatoes. Its pairing until November 2026 read heirloom tomato and burrata."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-wmyu1uii: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Marcel Lapierre Morgon 2023",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Lapierre Morgon was the value bottle with the past Eggs Owen and was on the list for it. It was offered at breakfast and lunch to the guest who ordered the past Eggs Owen and wanted red, and the line to say was a Morgon from Lapierre, juicy, silky Gamay that loves the short rib and the egg. Tannin and egg clash, and this wine has almost none, so the soft-boiled egg and the hollandaise of that past plate stayed sweet while the juicy fruit met the red wine-braised short rib débris, and for a guest who found it too light the juicy fruit still met the short rib. Its pairing until November 2026 read egg dishes, braised beef and gentle spice, and its sides on the card until November 2026 were short rib débris, soft egg and hollandaise."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-vg32nwfm: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Marcel Lapierre Morgon 2023",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, with its short rib débris and hollandaise.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-vg32nwfm: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Marcel Lapierre Morgon 2023",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, with its short rib débris and hollandaise.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-vg32nwfm: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Volnay was the celebration bottle with the past Eggs Owen, the top of the ladder after the Lapierre Morgon and the Tollot-Beaut Les Lavières. It was offered when a table of the past Eggs Owen was celebrating, or when a regular wanted something special at brunch. Its depth met the red wine-braised short rib and the marchand de vin, and its silk stayed gentle with the soft-boiled egg and hollandaise of that past plate. The line to say was silky, perfumed red Burgundy with age, a celebration with the short rib. Its pairing until November 2026 read braised and roasted beef in gentle sauces, and its sides on the card until November 2026 were short rib débris, marchand de vin and roast veal."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-oyajc1so: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, with its short rib and marchand de vin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-oyajc1so: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, with its short rib and marchand de vin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-oyajc1so: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Latour 1946 was offered with a plain filet, the past Petite Filet Mignon, or with nothing at all at the end of the meal, and the sale line was to open and decant it by the bottle with a plain filet or nothing at all. Its sides on the card until November 2026 were a plain filet, the Chateaubriand and a slow toast."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-y5xlc2xu: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the earlier Chateaubriand for two, a plain filet or the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-y5xlc2xu: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château Latour Pauillac Premier Cru Classé 1946",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the earlier Chateaubriand for two, a plain filet or the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-y5xlc2xu: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 La Louisianne was the value tier and the value bottle with the past Petite Filet Mignon, and an anchor of our Rhône. It was offered with the past filet to a guest on the breakfast tasting who wanted a bottle for the table, and with lamb at dinner. It was here for the past filet because ripe Grenache fruit meets beef and garlic spinach without the weight of a big red at breakfast, and because a Louisiana name on a Gigondas makes guests smile. The breakfast tasting until November 2026 already poured a Côtes du Rhône with the filet. The line to say was a Gigondas from the Southern Rhône with ripe red fruit and a little spice, soft enough for breakfast. Its pairing until November 2026 read beef with garlic and herbs, and its sides on the card until November 2026 were filet mignon, garlic spinach and potato rösti."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-eidr9hph: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon, with its garlic spinach and rösti.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-eidr9hph: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Saint Damien ‘La Louisianne’ Gigondas 2023",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon, with its garlic spinach and rösti.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-eidr9hph: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:André Perret Condrieu 2019",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Condrieu was offered to a table sharing the past lobster or crab, and the line to say was apricot and honeysuckle, rich yet fresh, lovely with the past lobster. Its pairing named the past Louisiana BBQ Lobster, the Pecan Redfish, crab and gently spiced dishes, and its sides on the card until November 2026 were lobster, Pecan Redfish and crab."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-x6tr21xj: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:André Perret Condrieu 2019",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-x6tr21xj: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:André Perret Condrieu 2019",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster and the Pecan Redfish.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-x6tr21xj: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Pegau was the sweet spot tier and the sweet spot bottle with the past Petite Filet Mignon. It was offered with the past filet to the table that wanted a proper bottle at breakfast, and the line to say was generous, spicy and warm, beautiful with the past filet. It was here for the past filet because the body meets beef and garlic spinach and the spice flatters the crisp potato rösti. It was generous, so a glass with the filet was lovely, and the breakfast tasting until November 2026 already poured a lighter Côtes du Rhône for a guest who preferred it. Its sides on the card until November 2026 were filet, garlic spinach and crisp rösti."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-qzla8l47: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon, with its garlic spinach and crisp rösti.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-qzla8l47: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine du Pegau ‘Cuvée Réservée’ Châteauneuf-du-Pape 2020",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon, with its garlic spinach and crisp rösti.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-qzla8l47: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Beaucastel Oenothèque was the celebration tier and the celebration bottle with the past Petite Filet Mignon. It was offered to the filet table that was celebrating, the top of the ladder for the past filet after the Saint Damien and the Pegau. The breakfast tasting until November 2026 already poured a Côtes du Rhône with the filet. Its pairing until November 2026 read the past filet mignon, a celebration lunch, roast lamb and game, and its sides on the card until November 2026 were filet mignon, roast lamb and game."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-u1c2oiey: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-u1c2oiey: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château de Beaucastel Châteauneuf-du-Pape Oenothèque 2007",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-u1c2oiey: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Bernardine was offered with the Lamb Shank en Croûte, the Creole Hanger Steak, the past Eggs Owen or the past Petite Filet Mignon, and its sides on the card until November 2026 were lamb shank daube and spiced jus, Creole hanger steak and braised short rib."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-4ecs4p1h: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen and its red wine braised short rib, and with the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-4ecs4p1h: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:M. Chapoutier ‘La Bernardine’ Châteauneuf-du-Pape 2023",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen and its red wine braised short rib, and with the past Petite Filet Mignon.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-4ecs4p1h: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Hermann Goldkapsel was the value bottle with three sweet dishes, the fig French toast, the Lemon Tart and the past Blackberry Trifle, offered with the past trifle as a sweet starter to share. With the past Blackberry Trifle its lime met the lemon curd and its sweetness stayed ahead of the blackberry, light enough for a starter."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-1j9ri89c: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Inniskillin icewine was the sweet spot bottle with the past Blackberry Trifle. It was offered with the past trifle when a table wanted something memorable, and with the past trifle its red berry fruit echoed the blackberry curd while its acidity stayed fresh beside the lemon curd and coconut. Its pairing until November 2026 read red berries and citrus, and its sides on the card until November 2026 were blackberry curd, lemon curd and coconut."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-lqxrjopr: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Blackberry Trifle, with its blackberry curd, lemon curd and financier.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-lqxrjopr: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Blackberry Trifle, with its blackberry curd, lemon curd and financier.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-lqxrjopr: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Quintarelli Recioto was the celebration bottle with the past Blackberry Trifle, offered with the past trifle to a table that wanted something unforgettable. With the past trifle its dark berry fruit echoed the blackberry curd, and it was also wonderful with chocolate or blue cheese. Its pairing until November 2026 read dark berries and chocolate, and its sides on the card until November 2026 were blackberry curd, chocolate and blue cheese."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ikybf7bx: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Blackberry Trifle, with its blackberry curd.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ikybf7bx: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Blackberry Trifle, with its blackberry curd.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ikybf7bx: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Special Cuvée magnum suited the turtle soup, the gumbo and the past Eggs Owen, and its pairing until November 2026 read the Chateaubriand, the past Eggs Owen, the turtle soup and the gumbo."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-xnonxjdf: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-xnonxjdf: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘Special Cuvée’ Brut NV (1.5 L magnum)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-xnonxjdf: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Chapel Down Rosé Brut Kent NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Chapel Down was the value tier and the value bottle for the past Steak Tartare Cannoli, an English sparkling rosé from Kent. It was offered when a table started with the past tartare cannoli and wanted bubbles, or when a guest said they had heard about English wine. With the past tartare its red fruit sat beside the raw beef and its bubbles lifted the crème fraîche and the crisp potato. Its pairing until November 2026 read raw beef and crisp potato, and its sides on the card until November 2026 were raw beef, crisp potato and crème fraîche."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-iawg2ni8: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Chapel Down Rosé Brut Kent NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the past meat pies and the cheese board.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-iawg2ni8: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Chapel Down Rosé Brut Kent NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the past meat pies and the cheese board.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-iawg2ni8: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Chartogne-Taillet Rosé Brut NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Chartogne-Taillet rosé was the sweet spot tier and the sweet spot bottle for the past Steak Tartare Cannoli, a grower rosé with real red fruit. It was offered when a table started with the past tartare cannoli, to a couple celebrating who wanted rosé, or to a guest who asked for grower Champagne. With the past tartare the red fruit sat beside the raw beef and the freshness lifted the egg yolk and bottarga. Its pairing until November 2026 read raw beef and rich garnishes, and its sides on the card until November 2026 were raw beef, egg yolk, bottarga and duck."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ok86r5na: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Chartogne-Taillet Rosé Brut NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the duck, the poussin and the cheese board.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ok86r5na: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Chartogne-Taillet Rosé Brut NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the duck, the poussin and the cheese board.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-ok86r5na: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘Special Cuvée’ Brut NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Special Cuvée was offered to a table moving on from the turtle soup to the past lobster or the earlier Chateaubriand. Its pairing until November 2026 read the turtle soup first, then the gumbo, the past BBQ lobster and the earlier Chateaubriand, and its sides on the card until November 2026 were turtle soup, sherry, lobster and beef."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-kx8pfl72: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘Special Cuvée’ Brut NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the turtle soup, the gumbo and the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-kx8pfl72: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘Special Cuvée’ Brut NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the turtle soup, the gumbo and the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-kx8pfl72: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Armand de Brignac Gold suited the oysters, the turtle soup and the past BBQ lobster. Its pairing until November 2026 read the oysters, the turtle soup, the past BBQ lobster and the cheese board, and its sides on the card until November 2026 were a big celebration, oysters and lobster."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cp0e7p4g: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cp0e7p4g: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Armand de Brignac ‘Gold’ Brut NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cp0e7p4g: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘PNTX20’ Brut NV",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the PNTX20 also suited the past BBQ lobster at dinner. Its pairing until November 2026 read the Louisiana oysters first, then the past BBQ lobster, the duck and the earlier Chateaubriand, and its sides on the card until November 2026 were barbecue butter, oysters, lobster and duck."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-433zkw3p: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘PNTX20’ Brut NV",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-433zkw3p: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Bollinger ‘PNTX20’ Brut NV",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-433zkw3p: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Cuvée Elisabeth Salmon was the celebration tier and the celebration bottle for the past Steak Tartare Cannoli, an aged vintage rosé with the depth for raw beef and bottarga. With the past tartare its depth met the raw beef and its savory edge loved the bottarga and egg yolk. Its sides on the card until November 2026 were tartare, bottarga, duck and beef."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-o7d3th9g: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the duck, the poussin and the Chateaubriand.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-o7d3th9g: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Billecart-Salmon ‘Cuvée Elisabeth Salmon’ Rosé Brut 2009",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the duck, the poussin and the Chateaubriand.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-o7d3th9g: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Dom Pérignon P2 was grand with the oysters, the turtle soup and the past lobster. Its pairing until November 2026 read the oysters, the turtle soup, the past BBQ lobster and the Chateaubriand, and its sides on the card until November 2026 were oysters, turtle soup, lobster and beef."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5622vopw: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster and the Chateaubriand.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5622vopw: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Dom Pérignon ‘P2’ Brut 2006",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster and the Chateaubriand.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5622vopw: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Louis Jadot Beaujolais-Villages 2021 (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Jadot half was suggested when one guest at brunch wanted red with the shrimp and grits, the past Eggs Owen or the hanger steak, and the rest of the table was drinking something else. Its pairing until November 2026 read the New Orleans shrimp and grits first, then the past Eggs Owen and the hanger steak."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-kkyqlh3y: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Louis Jadot Beaujolais-Villages 2021 (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-kkyqlh3y: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Louis Jadot Beaujolais-Villages 2021 (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-kkyqlh3y: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Jadot Meursault half was the half-bottle for the past Louisiana BBQ Lobster, on the list for that earlier lobster course. It was offered to a guest ordering the past BBQ lobster from the dinner tasting who wanted more than the tasting pour, and guests poured as the past lobster landed, the guest first. For a full bottle of Meursault with the past lobster the Dupont-Fahn Les Tillets was the sweet spot. The line to say was rich, round white Burgundy with hazelnut and toast, made for the past lobster and butter. Its roundness matched the past lobster and its butter, and its acidity freshened the white bean stew and the 'nduja of that past plate. Its pairing until November 2026 read the past lobster course and rich fish, and its sides on the card until November 2026 were lobster, butter, crab and mustard cream."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-xakh7w3y: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the Pecan Redfish, the crab claws and the poussin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-xakh7w3y: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Louis Jadot Meursault 2022 (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster, then the Pecan Redfish, the crab claws and the poussin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-xakh7w3y: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Veuve Fourny rosé half was the half-bottle for the past Steak Tartare Cannoli. It was offered to a couple starting dinner with the past tartare cannoli, or with the crab claws, who wanted something pink and festive before a red. Its red fruit sat beside the raw beef of the past tartare, and its bubbles lifted the crème fraîche and the egg yolk bottarga."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-yyjn4yrr: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the crab claws, the popcorn shrimp and the cheese board.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-yyjn4yrr: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the crab claws, the popcorn shrimp and the cheese board.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-yyjn4yrr: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Hermannshöhle half was the half-bottle for the past Blackberry Trifle, and a pick for the cheese board. It was offered when a table at brunch ordered the past blackberry trifle, or at the Roost Bar with the cheese board, to anyone who loved Riesling or a sweet and salty finish. Its sweetness met the past trifle, and with salty cheese and Brennan's honey the sweet and salty contrast is a classic. Its pairing until November 2026 read berries, lemon curd and cheese, and its sides on the card until November 2026 were trifle, lemon curd, salty cheese and honey."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5txzjnqt: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Blackberry Trifle and the cheese board, then the lemon tart and the tarte Tatin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5txzjnqt: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Dönnhoff ‘Niederhäuser Hermannshöhle’ Riesling Auslese Goldkapsel 2023 (375 ml)",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Blackberry Trifle and the cheese board, then the lemon tart and the tarte Tatin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-5txzjnqt: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Droin Vaillons Chablis went with the Bloody Bull Oysters, the past Redfish Véronique, the crab claws and the crab and corn omelette."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-3dewjxlz: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Redfish Véronique, beside the Bloody Bull Oysters, the crab claws and the crab and corn omelette.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-3dewjxlz: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Redfish Véronique, beside the Bloody Bull Oysters, the crab claws and the crab and corn omelette.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-3dewjxlz: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Roulot Meursault 2022",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Roulot Meursault suited pure seafood, the crab claws, the redfish and the oysters, and its precision made it lovely with the past lobster. Its pairing until November 2026 read the crab claws, the redfish, the oysters and the past BBQ lobster, and its sides on the card until November 2026 were crab, redfish, oysters and lobster."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-lm7mggqk: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Roulot Meursault 2022",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-lm7mggqk: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Roulot Meursault 2022",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-lm7mggqk: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Chevalier-Montrachet belonged with the past BBQ lobster or the crab claws. Its pairing until November 2026 read the past BBQ lobster, the crab claws, the redfish and the Bloody Bull Oysters, and its sides on the card until November 2026 were lobster, crab, redfish and oysters. The sale line was to offer it by the bottle, barely chilled, with grand seafood such as lobster or crab, and let the guest's server lead."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-dya23hns: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-dya23hns: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Leflaive Chevalier-Montrachet Grand Cru 2015",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-dya23hns: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Cakebread Chardonnay went with the Pecan Redfish, the crab claws, the past BBQ lobster and the poussin with its mustard cream. Its sides on the card until November 2026 were Pecan Redfish, crab, lobster and poussin."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-pwiuqnhi: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-pwiuqnhi: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Cakebread Cellars Chardonnay Napa Valley 2023",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-pwiuqnhi: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Kongsgaard was offered to a guest celebrating at lunch with the Pecan Redfish, to a California Chardonnay collector, or with the past lobster at dinner. Its pairing until November 2026 read the Pecan Redfish first, then the past BBQ lobster, the crab claws and the poussin, and its sides on the card until November 2026 were Pecan Redfish, lobster, crab and poussin."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-sy1snm73: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-sy1snm73: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-sy1snm73: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Haut-Brion Blanc belonged with the past BBQ lobster, the crab claws or the redfish, the richest seafood of the house. Its pairing until November 2026 read the past BBQ lobster first, then the redfish, the crab claws and the oysters, and its sides on the card until November 2026 were lobster, crab, redfish and oysters."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-tc7erq13: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-tc7erq13: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Louisiana BBQ Lobster.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-tc7erq13: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Tollot-Beaut Les Lavières was the sweet spot bottle with the past Eggs Owen. It was offered at breakfast and lunch to the guest of the past Eggs Owen who wanted a proper Burgundy, and to a table celebrating over a long brunch. The line to say was that the Tollot-Beaut Savigny-lès-Beaune Les Lavières is a Premier Cru red Burgundy that matches the red wine braise. It was here because the short rib in the past Eggs Owen was braised in red wine and sauced with marchand de vin, a red wine sauce, so a red Burgundy echoed the plate, and it had more depth than the Lapierre Morgon while staying light enough for the soft-boiled egg and hollandaise. It was medium-bodied Pinot Noir with supple tannin, and the short rib was braised in red wine, so it fitted that plate. Its pairing until November 2026 read braised beef and red-wine sauces, and its sides on the card until November 2026 were short rib débris, marchand de vin and roast veal."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cs4huhpa: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, with its short rib débris and marchand de vin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cs4huhpa: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went first with the past Eggs Owen, with its short rib débris and marchand de vin.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-cs4huhpa: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Cru Monplaisir Bordeaux Supérieur 2022",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did it go with until November 2026?",
+        "a": "Until November 2026 the Cru Monplaisir was offered to the table drinking the Moulin d'Issan by the glass that would like a bottle, with the Creole-Spiced Hanger Steak, the Eggs Hussarde or the past Eggs Owen. Its pairing until November 2026 read the Creole-Spiced Hanger Steak and its béarnaise, the Eggs Hussarde and the past Eggs Owen under marchand de vin sauce, and the Roost Burger at the bar."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-saldkh5f: its pairing, offer lines, sale line and sides for plates that left the menus, told as past in a kept answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Cru Monplaisir Bordeaux Supérieur 2022",
+      "field": "pairs",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen under marchand de vin sauce.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-saldkh5f: the pairs sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "wine:Cru Monplaisir Bordeaux Supérieur 2022",
+      "field": "goesWith",
+      "op": "append",
+      "value": "Until November 2026 it also went with the past Eggs Owen under marchand de vin sauce.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the wine record w-saldkh5f: the goesWith sentence for plates that left the menus, told as past)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Buttermilk Biscuit",
+      "field": "kept.1.a",
+      "op": "replace",
+      "value": {
+        "from": "especially the Hussarde: its two sauces",
+        "to": "especially the Hussarde, as it was with the past Eggs Owen until November 2026: the two sauces of each"
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the Buttermilk Biscuit, d-91eotj83: the offer beside the Eggs Owen)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Buttermilk Biscuit",
+      "field": "kept.0.a",
+      "op": "replace",
+      "value": {
+        "from": "a biscuit finishes every last bit of both.",
+        "to": "a biscuit finishes every last bit of both. Until November 2026 the past Eggs Owen carried the same hollandaise and marchand de vin, and a biscuit finished every last bit of both there too."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the Buttermilk Biscuit, d-91eotj83: the Eggs Owen mop-up pairing)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Buttermilk Biscuit",
+      "field": "kept.2.a",
+      "op": "replace",
+      "value": {
+        "from": "the Eggs Hussarde above all.",
+        "to": "the Eggs Hussarde above all, as it was with the past Eggs Owen until November 2026."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the Buttermilk Biscuit, d-91eotj83: the Eggs Owen answer)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "term:Escoffier",
+      "field": "toGuest",
+      "op": "replace",
+      "value": {
+        "from": "who wrote down the classical French sauces and is credited",
+        "to": "who wrote down the classical French sauces, among them sauce Foyot, which was on the earlier Roasted Chateaubriand, and is credited"
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the term Escoffier, x-ssbl0di0: the Foyot he wrote down)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "term:Tartare",
+      "field": "toGuest",
+      "op": "replace",
+      "value": {
+        "from": "the potato shell was the Steak Tartare Cannoli's, now a past dish.",
+        "to": "the Steak Tartare Cannoli, now a past dish, was hand cut and piped into a crisp potato shell."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the term Tartare, x-ek2e9css: how the cannoli tartare was cut and served)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "mustknow:Bubbles at Brennan’s",
+      "field": "body",
+      "op": "replace",
+      "value": {
+        "from": "(the crawfish meat pies with chive rémoulade are a past snack)",
+        "to": "(the crawfish meat pies with chive rémoulade, $16, are a past snack)"
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the must-know Bubbles at Brennan’s, k-cd091ux8: the price of the past snack)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "mustknow:The sauces on our menus",
+      "field": "body",
+      "op": "replace",
+      "value": {
+        "from": "hollandaise on the Eggs Hussarde;",
+        "to": "hollandaise on the Eggs Hussarde, as it was on the past Eggs Owen until November 2026;"
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the must-know The sauces on our menus, k-o1lt0z8k: the Eggs Owen hollandaise)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "mustknow:The sauces on our menus",
+      "field": "body",
+      "op": "replace",
+      "value": {
+        "from": "marchand de vin on the Hussarde.",
+        "to": "marchand de vin on the Hussarde, as it was on the past Eggs Owen until November 2026."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the must-know The sauces on our menus, k-o1lt0z8k: the Eggs Owen marchand de vin)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "scenario:Vegetarian at dinner",
+      "field": "principle",
+      "op": "replace",
+      "value": {
+        "from": "bouillon in the Bloody Bull).",
+        "to": "bouillon in the Bloody Bull, and until November 2026 the bacon in the past Succotash)."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the scenario Vegetarian at dinner, s-d3eei3rs: the bacon in the Succotash)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "scenario:Shellfish allergy",
+      "field": "principle",
+      "op": "append",
+      "value": "Until November 2026 the shellfish plates also included the past Louisiana BBQ Lobster on the dinner tasting and the past Crawfish Meat Pies on the Bubbles list, so a guest who remembers them is told they have left the menus.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the scenario Shellfish allergy, s-5fb3eyn4: the lobster and the meat pies as shellfish plates)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "scenario:The tourist who wants the one thing",
+      "field": "principle",
+      "op": "append",
+      "value": "Until November 2026 the breakfast tasting also listed a past petite filet, so a returning guest may ask for it and is told it has left the menu.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the scenario The tourist who wants the one thing, s-vv0wtz4o: the petite filet in the tasting list)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "scenario:Duck, but cooked through",
+      "field": "principle",
+      "op": "append",
+      "value": "Until November 2026 the past Redfish Véronique or the poussin was the happier choice for a guest who wanted a plate fully cooked; the Redfish Véronique has since left the menu.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the scenario Duck, but cooked through, s-p41yr4st: the fish alternative)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "scenario:First dinner",
+      "field": "principle",
+      "op": "append",
+      "value": "Until November 2026 the past Redfish Véronique was the fish to offer for two beside the Roasted Chateaubriand.",
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the scenario First dinner, s-ig03qbn4: the fish for two)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Eggs Owen",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "How did it differ from the Eggs Hussarde and the hanger steak?",
+        "a": "Until November 2026 the Eggs Hussarde was the classic: housemade English muffin, coffee-cured Canadian bacon, poached eggs, hollandaise and marchand de vin, $27. The Eggs Owen was heartier: red wine-braised short rib débris, Creole-spiced potato and a soft-boiled egg with the same two sauces, $32. The question to put to a guest was: do you want the classic Brennan's egg dish, or something heartier, more like steak and eggs? Both the Owen and the breakfast hanger steak were sold as steak and eggs at breakfast and lunch. The Owen was red wine-braised short rib débris that falls apart, with no temperature to ask. The hanger, $41, is a Creekstone Prime steak cooked to order, with a smoked potato pavé, a sunny-side-up egg and béarnaise, and the temperature is asked. The question was: braised and falling apart, or a steak cooked to your temperature?"
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired mix-ups m-4pz05ec4 (Eggs Hussarde vs Eggs Owen) and m-65d0y3bf (Eggs Owen vs Creole-Spiced Hanger Steak))",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Eggs Owen",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did the house ask about it at lineup?",
+        "a": "Until November 2026 four lineup asks concerned the Eggs Owen. Was the published hollandaise (butter, egg yolks, lemon, Champagne vinegar, Crystal, cayenne, sea salt) the one served on the Hussarde and the Owen? Could the poached eggs on the Hussarde and the Sardou be poached firm, and the Owen's soft-boiled egg cooked harder, on request, and how much longer would it take? Was the beef in the short rib débris Creekstone, as in the steak tartare cannoli, and were the dinner hanger and the Chateaubriand Prime? Was the plate named for Owen Brennan, and did the house want servers to tell that story? The first three went to the chef and the last to the manager, and none is asked now that the plate has left the menu."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired asks a-44x2hm4r, a-e6kz4vlg, a-571xe0la and a-19ag0xg1)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Eggs Owen",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did a server say when a guest asked if it was named for Owen Brennan?",
+        "a": "Until November 2026 the server said that Owen Brennan founded the restaurant in 1946, so it was a fair guess, but the menu did not say and a server would rather not invent it. What a server could tell the guest was the plate: short rib braised in red wine, a Creole spiced potato and a soft boiled egg with both sauces. The rule was never an unconfirmed house story: pivot to the plate."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired scenario s-i7r3fx33, Is Eggs Owen for Owen Brennan?)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Louisiana BBQ Lobster",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did the house ask about it at lineup?",
+        "a": "Until November 2026 two lineup asks concerned the lobster, both for the chef. What exactly was in the New Orleans BBQ sauce on the Louisiana Oysters and the BBQ Lobster (Worcestershire, anchovy, smoked chili butter), how were the oysters cooked, how many came per order, and did the 'nduja carry real heat? And whose 'nduja did the house use, and was it rendered into the beans or added on top? A shellfish guest was also told the lobster on the tasting was a shellfish plate."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired asks a-elk4ostq and a-ypjtm23g and the shellfish scenario)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Crawfish Meat Pies",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did the house ask about them at lineup?",
+        "a": "Until November 2026 two lineup asks concerned the meat pies, both for the chef. On the Bubbles snacks: what was in the pink sauce, were the crawfish meat pies fried or baked and how many came, which cheeses were on the board that night, and how were the Roost Burger patties cooked? And was the crawfish in the meat pies Louisiana crawfish, farmed or wild? A shellfish guest was also told the pies on the Bubbles list were a shellfish plate."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired asks a-1ltmlw1y and a-n5iqb36a and the shellfish scenario)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Steak Tartare Cannoli",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did the house ask about it at lineup?",
+        "a": "Until November 2026 two lineup asks concerned the cannoli. When the Steak Tartare with Rye came onto the fall menu, did the Steak Tartare Cannoli stay on the dinner menu beside it this fall, so a server knew which tartare a guest meant? That went to the manager. And was the beef in the steak tartare and in the Eggs Owen's short rib débris Creekstone, and were the dinner hanger and the Chateaubriand Prime? That went to the chef. The cannoli's hand cut beef was piped into a crisp potato shell with a cured yolk, which is how a server told it from the new tartare, with no potato shell and no cured yolk."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired asks a-qybu0ea3 and a-571xe0la, and the disambiguation of the tartare)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Succotash",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "How did it differ from the Smoked Cauliflower?",
+        "a": "Until November 2026 both were $12 dinner vegetable sides. The Succotash was glazed summer vegetables with Nueske's bacon, so it carried pork. The Smoked Cauliflower came with preserved lemon and harissa, no meat on the menu line, and a moderate heat, and the kitchen confirmed it for any diet. The question to put to a guest was: with a little smoky bacon, or the spiced cauliflower? For a vegetarian the bacon in the Succotash was one of the hidden animal products to name."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired mix-up m-tchat9a2 and the scenario s-d3eei3rs)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Petite Filet Mignon",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "Where did it sit on the breakfast tasting, and when was its temperature taken?",
+        "a": "Until November 2026 the Petite Filet Mignon was the fourth course of the $80 Traditional Breakfast, listed as a petite filet with a red, with a crisp potato rösti, garlic spinach and a 4 oz pour of the Châteaumar Côtes du Rhône. The guest's temperature was taken when the tasting order was taken, not when the course fired. A tourist who wanted the one thing was told the tasting was milk punch, baked apple, turtle soup or gumbo with a Bloody Bull, Eggs Hussarde, a petite filet, and Bananas Foster at the table, drinks included. The bottles offered beside it were the Raspail-Ay Gigondas half-bottle, two or three glasses and the same region a step deeper than the tasting's Côtes du Rhône, the Saint Damien La Louisianne as the value bottle, the Pegau and the Beaucastel Oenothèque."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the component and scenario lines that named the petite filet)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Blackberry Trifle",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "What did the house ask about its wine at lineup?",
+        "a": "Until November 2026 one lineup ask for the manager concerned its icewine: was the Inniskillin Cabernet Franc Icewine 2015 a 375 ml or a 750 ml bottle, as the list printed, and was it ever poured by the glass with the Blackberry Trifle? The Quintarelli Recioto, the Dr. Hermann Goldkapsel, the Dönnhoff half-bottle, the Banfi Florus and the Durban Muscat were the other wines offered beside it."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the retired ask a-vp0a8ft8)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
+    },
+    {
+      "target": "dish:Redfish Véronique",
+      "field": "kept",
+      "op": "add",
+      "value": {
+        "q": "When did servers suggest it?",
+        "a": "Until November 2026 servers offered the Redfish Véronique to a guest who did not like duck pink and wanted a plate fully cooked, as the fish for two at a first dinner beside the Roasted Chateaubriand, and with the Louis Michel Chablis as its value bottle, the Leflaive Mâcon-Verzé as its sweet spot bottle and the Leflaive Puligny-Montrachet as its celebration bottle."
+      },
+      "reason": "Menus of 21 December 2026, the pack restore (research/pack-restore-lost.md: the scenarios s-p41yr4st and s-ig03qbn4)",
+      "source": "research/pack-restore-lost.md and the pack at 3127bbf (the text the November clean-up removed); the owner's ruling of 20 December 2026: telling a plate as past is a move, never a cut, so every fact goes back told as past"
     }
   ]
 }
