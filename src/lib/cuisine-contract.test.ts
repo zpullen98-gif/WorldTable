@@ -555,6 +555,24 @@ describe('a past plate told as served', () => {
 		expect(withPara("At Brennan's the Roasted Chateaubriand once came with sauce Foyot.")).toEqual([]);
 	});
 
+	it('a past plate told by a short name with no past mark is caught, one mutation per rule', () => {
+		const hit = (p: string) => text(withPara(p));
+		const ok = (p: string) => expect(withPara(p)).toEqual([]);
+		expect(hit("At Brennan's the oyster sauce is served with the Jewels, raw on the half shell.")).toMatch(/Grande Isle Jewel Oysters/);
+		ok("At Brennan's the oyster sauce was served with the past Jewels, raw on the half shell.");
+		ok('Candy the jewels of the rice with orange peel.');
+		expect(hit('Sell the tostada as a light first course.')).toMatch(/Creole Tomato Tostada/);
+		ok('The past tostada was a light first course.');
+		expect(hit("On the Véronique it makes the butter sauce bright.")).toMatch(/Redfish Véronique/);
+		ok('On the past Véronique it made the butter sauce bright.');
+		expect(hit('Describe the house mignonette on the oyster as made with preserved Fresno chilli.')).toMatch(/Grande Isle Jewel Oysters/);
+		ok('Describe the house mignonette on the past oyster as made with preserved Fresno chilli.');
+		expect(hit('Ours is crisp, never slippery, and the tostada keeps its crunch.')).toMatch(/Creole Tomato Tostada/);
+		ok('A guest who fears slime can be told that ours is crisp, never slippery.');
+		expect(hit('Béarnaise made richer with a reduced beef glaze is served on the Chateaubriand.')).toMatch(/Roasted Chateaubriand/);
+		ok('Béarnaise made richer with a reduced beef glaze was once served on the past Chateaubriand.');
+	});
+
 	it('a dish link to a past record must say it is past; a served record needs no mark', () => {
 		const link = (dish: string, how: string) => {
 			const set = clone(seed);

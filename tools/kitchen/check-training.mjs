@@ -35,7 +35,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PAST_NAME_MARK } from '../house/engine.mjs';
-import { PAST_PLATES_OWED } from '../derive/cuisine-contract.mjs';
+import { PAST_PLATES_OWED, shortPastNameHits, servedPrinted } from '../derive/cuisine-contract.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DATA = path.join(ROOT, 'src', 'lib', 'data');
@@ -112,6 +112,16 @@ const foldName = (/** @type {string} */ s) => ' ' + s.normalize('NFD').replace(/
 const servedNames = new Set((house.dishes ?? []).filter((/** @type {any} */ r) => !(typeof r.section === 'string' && r.section.trim().startsWith('Past '))).map((/** @type {any} */ r) => foldName(r.name)));
 const pastOnlyNames = [...new Set((house.dishes ?? []).filter((/** @type {any} */ r) => typeof r.section === 'string' && r.section.trim().startsWith('Past ')).map((/** @type {any} */ r) => String(r.name)))]
 	.map((n) => ({ name: n, key: foldName(n) })).filter((n) => PAST_PLATES_OWED.includes(n.name) && !servedNames.has(n.key));
+
+/* The past cocktails and wines named in a past section and served nowhere (the Café Glacé de la Maison): a training line
+   that names one must say it is past as well. */
+const servedBev = new Set([...(house.cocktails ?? []), ...(house.wines ?? [])].filter((/** @type {any} */ r) => !(typeof r.section === 'string' && r.section.trim().startsWith('Past '))).map((/** @type {any} */ r) => foldName(r.name)));
+for (const r of [...(house.cocktails ?? [])]) {
+	if (typeof r.section === 'string' && r.section.trim().startsWith('Past ') && !servedBev.has(foldName(r.name)) && !pastOnlyNames.some((n) => n.key === foldName(r.name))) pastOnlyNames.push({ name: String(r.name), key: foldName(r.name) });
+}
+const servedShort = servedPrinted(house);
+/** The short-name guard's tally, printed with the counts. */
+let shortHits = 0;
 
 /** @type {string[]} */
 const problems = [];
@@ -254,6 +264,7 @@ for (const file of files) {
 			for (const sentence of s.split(/(?<=[.!?;])\s+/)) {
 				const folded = foldName(sentence.replace(/\bGrand Isle Jewel/gi, 'Grande Isle Jewel'));
 				for (const n of pastOnlyNames) if (folded.includes(n.key) && !PAST_NAME_MARK.test(sentence)) fail(d, `past plate ${n.name} told as served in "${sentence.slice(0, 90)}"`);
+				for (const [dish, phrase] of shortPastNameHits(sentence, servedShort)) { shortHits++; fail(d, `past plate ${dish} told as served by its short name "${phrase}" in "${sentence.slice(0, 90)}"`); }
 			}
 		}
 		for (const s of all) {

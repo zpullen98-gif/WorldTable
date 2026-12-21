@@ -44,7 +44,7 @@
  */
 
 import { sayProblems } from './floor-deck-contract.mjs';
-import { pastNameProblems, PAST_NAME_MARK } from '../house/engine.mjs';
+import { pastNameProblems, pastClauses, PAST_NAME_MARK } from '../house/engine.mjs';
 
 /**
  * Loose on purpose: an authored chapter is untrusted input until this file
@@ -1529,6 +1529,70 @@ export function pastPlateEntryProblems(set, refs) {
 }
 
 /**
+ * THE SHORT NAMES OF A PAST PLATE (the recheck of 20 December 2026, third). The full name of a past plate is rarely what
+ * a chapter says: it says "the Jewels", "the tostada", "the Véronique", "our mignonette", "ours is crisp". Each rule
+ * ties such a phrase to its past dish, as the engine's PAST_NAME_ALIASES does: `any` holds the folded phrases (lower
+ * case, no accents, no punctuation, one space either side), `with` the words one of which must also stand in the same
+ * clause where the bare phrase also fits a served thing, and a rule is freed when one served dish prints the phrase
+ * (and, with `with`, a word of it) in its own name, description or ingredients. A clause that carries a past mark
+ * (PAST_NAME_MARK) is the plate told as past and is never a finding.
+ */
+const PAST_PLATE_WORDS = [
+	[' jewel ', 'Grande Isle Jewel Oysters'], [' jewels ', 'Grande Isle Jewel Oysters'], [' tostada ', 'Creole Tomato Tostada'],
+	[' tostadas ', 'Creole Tomato Tostada'], [' fresno ', 'Grande Isle Jewel Oysters'], [' veronique ', 'Redfish Véronique'],
+	[' mignonette ', 'Grande Isle Jewel Oysters'], [' trifle ', 'Blackberry Trifle'], [' meat pies ', 'Crawfish Meat Pies'], [' bbq lobster ', 'Louisiana BBQ Lobster'],
+	[' cannoli ', 'Steak Tartare Cannoli'], [' framboise ', 'Framboise French Toast']
+];
+export const SHORT_PAST_RULES = [
+	{ dish: 'Grande Isle Jewel Oysters', any: [' grand isle jewel ', ' grand isle jewels ', ' grande isle jewel ', ' grande isle jewels ', ' jewel oysters '] },
+	{ dish: 'Grande Isle Jewel Oysters', any: [' the jewels ', ' our jewels '], with: [' oyster', ' mignonette ', ' fresno ', ' half shell ', ' raw ', ' isle '] },
+	{ dish: 'Creole Tomato Tostada', any: [' tostada ', ' tostadas '] },
+	{ dish: 'Redfish Véronique', any: [' the veronique ', ' our veronique ', ' sauce on the redfish ', ' butter sauce on the redfish '] },
+	{ dish: 'Redfish Véronique', any: [' preserved lemon '], with: [' redfish '] },
+	{ dish: 'Grande Isle Jewel Oysters', any: [' house mignonette ', ' our mignonette ', ' the house s mignonette ', ' house s mignonette ', ' ours mignonette '], with: [' oyster', ' fresno '] },
+	{ dish: 'Roasted Chateaubriand (Foyot)', any: [' chateaubriand '], with: [' foyot ', ' glaze ', ' glace de viande ', ' bearnaise ', ' summer squash '] }
+];
+/** @param {unknown} s */
+const foldShort = (s) => ' ' + String(s ?? '').normalize('NFD').replace(/[\u0300-\u036F]/g, '').replace(/[\u2018\u2019]/g, "'").toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+/**
+ * The folded printed text of each served dish (name, description, ingredients), one string per dish.
+ * @param {Loose} house
+ * @returns {string[]}
+ */
+export function servedPrinted(house) {
+	const kvv = (/** @type {any} */ m) => (m && typeof m === 'object' && 'value' in m ? m.value : m);
+	return (house?.dishes ?? []).filter((/** @type {Loose} */ d) => !isPastRecord(d)).map((/** @type {Loose} */ d) => foldShort([d.name, kvv(d.description), ...(Array.isArray(kvv(d.ingredients)) ? kvv(d.ingredients) : [])].filter((x) => typeof x === 'string').join(' ')));
+}
+/**
+ * The past plates a clause tells by a short name with no past mark, as [dish, phrase] pairs. A clause is split as the
+ * engine splits it (a semicolon, a ", and" or ", but"); "our" or "ours" counts when a past plate's own word stands
+ * in the same clause.
+ * @param {string} sentence
+ * @param {string[]} served from servedPrinted
+ * @returns {Array<[string, string]>}
+ */
+export function shortPastNameHits(sentence, served) {
+	/** @type {Array<[string, string]>} */
+	const hits = [];
+	for (const clause of pastClauses(sentence)) {
+		if (!clause.trim() || PAST_NAME_MARK.test(clause)) continue;
+		const f = foldShort(clause);
+		/** @type {Array<{ dish: string, any: string[], with?: string[] }>} */
+		const rules = [...SHORT_PAST_RULES];
+		if (/ ours? /.test(f)) rules.push({ dish: '', any: PAST_PLATE_WORDS.map((w) => w[0]) });
+		for (const r of rules) {
+			const phrase = r.any.find((k) => f.includes(k));
+			if (!phrase) continue;
+			if (r.with && !r.with.some((w) => f.includes(w))) continue;
+			if (served.some((s) => s.includes(phrase) && (!r.with || r.with.some((w) => f.includes(w) && s.includes(w))))) continue;
+			const dish = r.dish || (PAST_PLATE_WORDS.find((w) => w[0] === phrase) ?? ['', 'a past plate'])[1];
+			if (!hits.some((h) => h[0] === dish)) hits.push([dish, phrase.trim()]);
+		}
+	}
+	return hits;
+}
+
+/**
  * A PAST PLATE TOLD AS SERVED. The pack's records in a section starting "Past "
  * are dishes the house no longer serves; classical technique and history may
  * name them, and an entry may tell one as past, but nothing may tell one as
@@ -1645,6 +1709,16 @@ export function pastToldProblems(set, refs) {
 		const f = openText.get(m[1]) ?? '';
 		const own = m[2] === 'Roasted Chateaubriand' ? f.includes(' chateaubriand ') : f.includes(fold(m[2]));
 		if (own) report(m[1], m[2]);
+	}
+	/* The short names: every string, read clause by clause, with no gate on Brennan's, our or we. */
+	const served = servedPrinted(refs.house);
+	/* A "Past plate:" entry is the plate's own home, told in the past whole; the short names are read everywhere else. */
+	const homes = [...allEntries(set)].filter(({ e }) => isPastPlateTitle(e.title)).map(({ e, chapter }) => `${chapter}/${typeof e.stem === 'string' ? e.stem : '?'}`);
+	for (const r of records) {
+		if (homes.some((h) => r.id === h || r.id.startsWith(h + '.') || r.id.startsWith(h + '['))) continue;
+		for (const sentence of sentencesOf(r.open)) {
+			for (const [dish, phrase] of shortPastNameHits(sentence, served)) report(r.id, `${dish} (as "${phrase}")`);
+		}
 	}
 	return out;
 }
