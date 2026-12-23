@@ -1414,6 +1414,7 @@ for (const r of clean.wines) {
 	put(w, 'list', r.list === 'bottle' ? 'bottle' : undefined);
 	put(w, 'bin', r.bin || undefined);
 	put(w, 'size', r.size || undefined);
+	put(w, 'keys', r.keys);
 	put(w, 'say', mark(r.say || sayLine(r.name.replace(/\s*\(Coravin\)/, ''))));
 	put(w, 'guest', mark(r.sayIt));
 	const { first, second, offered } = derivedFor(r.id);

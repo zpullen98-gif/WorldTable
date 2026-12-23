@@ -2077,3 +2077,46 @@ export function spokenLineCounts(problems) {
 	for (const p of problems) { const c = (p.match(/: ([a-z-]+): /) || [])[1]; if (c in out) out[c]++; }
 	return out;
 }
+/* THE FOUR KEYS (Wave 6). A served wine may carry keys { sweet, body, oak, fizz }, each from a fixed
+   scale, set only where the card's own text says it plainly; a key the card is silent on is left out.
+   The phrase each key rests on is kept beside the research, never in the pack's shown fields
+   (research/wave6-keys.evidence.json, by wine id). Five codes, each as "wines <name>: <code>: ...":
+   keys-scale (an unknown key or a value off the scale), keys-evidence (no phrase, or a phrase the card
+   does not hold), keys-fizz (fizz against the kind of wine the card names), keys-sweet (dry where the
+   spoken lines say sweet, or sweet where they say dry) and keys-past (a past wine carries keys). */
+export const WINE_KEY_SCALES = { sweet: ['dry', 'off dry', 'sweet'], body: ['light', 'medium', 'full'], oak: ['none', 'some', 'marked'], fizz: ['still', 'sparkling'] };
+export const KEYS_EVIDENCE = path.join(RESEARCH, 'wave6-keys.evidence.json');
+const SPARKLING = /(?<!\p{L})(?:champagne|cr\u00e9mant|sparkling|cava|prosecco|franciacorta|spumante)(?!\p{L})/iu;
+export function cardTexts(w) {
+	const v = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : undefined);
+	return [w.name, w.section, w.style, v(w.profile), v(w.why), v(w.guest), ...Object.values(v(w.lines) || {}), ...(w.kept || []).map((n) => n && n.a)].filter((t) => typeof t === 'string' && t);
+}
+export function readKeysEvidence(file = KEYS_EVIDENCE) { return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).wines : {}; }
+export function keysProblems(house, isPast, evidence = readKeysEvidence()) {
+	const out = [];
+	const past = typeof isPast === 'function' ? isPast : (r) => !!r && typeof r.section === 'string' && r.section.trim().indexOf('Past ') === 0;
+	const fold = (s) => String(s).replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ').toLowerCase();
+	for (const w of house.wines || []) {
+		if (!w || !w.keys) continue;
+		const at = `wines ${w.name}`;
+		if (past(w)) { out.push(`${at}: keys-past: a past wine carries no keys`); continue; }
+		const card = cardTexts(w).map(fold);
+		for (const [k, value] of Object.entries(w.keys)) {
+			if (!WINE_KEY_SCALES[k] || !WINE_KEY_SCALES[k].includes(value)) { out.push(`${at}: keys-scale: ${k} "${value}" is off the scale`); continue; }
+			const phrase = evidence[w.id] && evidence[w.id][k];
+			if (typeof phrase !== 'string' || !phrase.trim()) out.push(`${at}: keys-evidence: ${k} has no evidence phrase`);
+			else if (!card.some((t) => t.includes(fold(phrase)))) out.push(`${at}: keys-evidence: ${k} rests on "${phrase}", which the card does not say`);
+		}
+		/* Sparkling is what the name, the style or a sparkling grape list of the card says; a Champagne
+		   region name inside Cognac's Fine Champagne is not. */
+		const kind = [w.name, w.style, w.region].join(' ').replace(/fine champagne/gi, '');
+		const sparkles = SPARKLING.test(kind);
+		if (w.keys.fizz === 'still' && sparkles) out.push(`${at}: keys-fizz: still, where the card names a sparkling wine`);
+		if (w.keys.fizz === 'sparkling' && !sparkles) out.push(`${at}: keys-fizz: sparkling, where the card names no sparkling wine`);
+		const v = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : undefined);
+		const spoken = [v(w.guest), ...Object.values(v(w.lines) || {})].filter((t) => typeof t === 'string').join(' ');
+		if (w.keys.sweet === 'dry' && /(?<![\p{L}-])(?:it is|it\u2019s|it's|a) (?:lusciously |richly |gently )?sweet(?! (?:spice|fruit|tobacco|oak))(?![\p{L}-])/iu.test(spoken)) out.push(`${at}: keys-sweet: dry, where the spoken lines say sweet`);
+		if (w.keys.sweet === 'sweet' && /(?<![\p{L}-])(?:bone|very|fully) dry(?![\p{L}-])/iu.test(spoken)) out.push(`${at}: keys-sweet: sweet, where the spoken lines say dry`);
+	}
+	return out;
+}

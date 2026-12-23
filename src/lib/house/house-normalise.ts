@@ -60,7 +60,8 @@
  * video's componentIds are written only when it names a component, so a
  * record from before either field comes back with the keys it went in with.
  */
-import { BOTTLE_TIERS, BUILD_STEPS, HOUSE_FORMAT, HOUSE_SCHEMA_VERSION, ID_PREFIXES, KEYS, LIST_MAX, MARK_FIELDS, PROSE_MAX, TIMED_LINES, mintId, videoUrlOk } from './house-schema';
+import {
+	WINE_KEY_SCALES, BOTTLE_TIERS, BUILD_STEPS, HOUSE_FORMAT, HOUSE_SCHEMA_VERSION, ID_PREFIXES, KEYS, LIST_MAX, MARK_FIELDS, PROSE_MAX, TIMED_LINES, mintId, videoUrlOk } from './house-schema';
 import type {
 	AskAtLineup,
 	BottlePick,
@@ -562,6 +563,14 @@ function normaliseWine(raw: unknown, i: number, ctx: Ctx): HouseWine {
 	if (!blank(bin)) w.bin = bin;
 	const size = asText(r.size);
 	if (!blank(size)) w.size = size;
+	/* The four keys, each kept as text when it says something; the pack lint holds them to their scales. */
+	const given = asRecord(r.keys);
+	const keys: Record<string, string> = {};
+	for (const k of Object.keys(WINE_KEY_SCALES)) {
+		const v = asText(given[k]);
+		if (!blank(v)) keys[k] = v;
+	}
+	if (Object.keys(keys).length) w.keys = keys as HouseWine['keys'];
 	return w;
 }
 

@@ -465,6 +465,19 @@ export interface OfferedWith {
 	tier: BottleTier;
 }
 
+/**
+ * The four keys of a served wine, each from a fixed scale, set only where the
+ * card's own text says it plainly and left out where the card is silent.
+ */
+export const WINE_KEY_SCALES = {
+	sweet: ['dry', 'off dry', 'sweet'],
+	body: ['light', 'medium', 'full'],
+	oak: ['none', 'some', 'marked'],
+	fizz: ['still', 'sparkling']
+} as const;
+export type WineKeyName = keyof typeof WINE_KEY_SCALES;
+export type WineKeys = { [K in WineKeyName]?: (typeof WINE_KEY_SCALES)[K][number] };
+
 export interface HouseWine extends ItemBase {
 	kind: 'wine';
 	producer: string;
@@ -477,6 +490,8 @@ export interface HouseWine extends ItemBase {
 	glass: string;
 	bottle: string;
 	pours: string[];
+	/** Sweetness, body, oak and fizz, where the card states them. */
+	keys?: WineKeys;
 	profile?: Mark;
 	goesWith?: Mark;
 	/**
