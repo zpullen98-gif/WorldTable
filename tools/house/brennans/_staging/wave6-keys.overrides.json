@@ -623,7 +623,7 @@
 			"field": "keys",
 			"op": "set",
 			"value": {
-				"sweet": "sweet",
+				"sweet": "off dry",
 				"fizz": "sparkling"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -912,7 +912,7 @@
 			"field": "keys",
 			"op": "set",
 			"value": {
-				"sweet": "sweet",
+				"sweet": "off dry",
 				"fizz": "still"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -997,7 +997,7 @@
 			"field": "keys",
 			"op": "set",
 			"value": {
-				"sweet": "sweet",
+				"sweet": "off dry",
 				"fizz": "sparkling"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -1641,6 +1641,535 @@
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
 			"source": "the card of w-pwiuqnhi in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Albert Boxler Pinot Gris 2020",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "full",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-uwpmn81x in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Gaia ‘Wild Ferment’ Assyrtiko Santorini 2023",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-p5wqkz9i in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Tempier Bandol Rosé 2024",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-y3ku8i1t in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Kabinett 2020",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "off dry",
+				"body": "light",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-3pcqa2ty in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "off dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-sepx0tir in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Bründlmayer ‘Alte Reben’ Grüner Veltliner 2023",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-81yad5pp in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Carbonnieux Pessac-Léognan Blanc 2016",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-cw8fjt2q in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Do Ferreiro ‘Cepas Vellas’ Albariño Rías Baixas 2018",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-xq7na8ac in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Chateau Montelena Chardonnay Napa Valley 2023",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-x0lkwehr in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine de Trévallon Blanc Alpilles 2016",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-q84u09p0 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Lot 2024’ Chavignol Rosé",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-wmyu1uii in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Kongsgaard Chardonnay Napa Valley 2016",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-sy1snm73 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Franz Hirtzberger ‘Honivogl’ Grüner Veltliner Smaragd 2022",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-3ml16kkz in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-oi5pybb3 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:F.E. Trimbach Pinot Gris ‘Réserve Personnelle’ 2007",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-lu2zb67t in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:F.E. Trimbach ‘Clos Sainte Hune’ Riesling 2007",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-s9wsu1v5 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Egon Müller ‘Scharzhofberger’ Riesling Kabinett 2020",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "off dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-7g6cp24m in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine du Pélican Vin Jaune Arbois 2016",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-q4gc7twe in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Haut-Brion Blanc Pessac-Léognan 2019",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-tc7erq13 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Daulny Sancerre 2024",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-7d8ok78c in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Elena Walch Pinot Grigio Alto Adige 2025",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"body": "light",
+				"oak": "none",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-ht606i8l in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Coudert ‘Clos de la Roilette’ Fleurie 2023",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-zisvd8al in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Faiveley Bourgogne Rouge 2022",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-hzb9h1a4 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Marcel Lapierre Morgon 2023",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-vg32nwfm in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Jean Foillard ‘Côte du Py’ Morgon 2022",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "medium",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-g8r9sffh in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Jean Grivot ‘Les Charmois’ Nuits-Saint-Georges 2013",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-jixeyrd6 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Tollot-Beaut ‘Les Lavières’ Savigny-lès-Beaune Premier Cru 2019",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "medium",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-cs4huhpa in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Henri Gouges ‘Les Pruliers’ Nuits-Saint-Georges Premier Cru 2016",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-64x4h6hs in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Joseph Drouhin ‘Clos des Mouches’ Beaune Premier Cru 2015",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-c1zkvrly in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Georges Roumier ‘Clos de la Bussière’ Morey-Saint-Denis Premier Cru 2014",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-3mrvqhqq in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Marquis d’Angerville ‘Clos des Ducs’ Volnay Premier Cru 2014",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-oyajc1so in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Jean Grivot Echézeaux Grand Cru 2011",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-bv44j8jo in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes 2012",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-0obhzlmb in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine de la Romanée-Conti Echézeaux Grand Cru 2015",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-1mkmk9j0 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Armand Rousseau ‘Clos Saint Jacques’ Gevrey-Chambertin Premier Cru 2019",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-aip7138a in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine de la Romanée-Conti La Tâche Grand Cru 2012",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-kn4fuubp in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine de la Romanée-Conti Romanée-Conti Grand Cru 2014",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-au9xfxhe in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Maurice Charleux ‘La Fussière’ Maranges 2022",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "medium",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-vy50ws53 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-qv76ehtx in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:La Chapelle de Meyney Saint-Estèphe 2018",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-gesqzqf1 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Haut-Bages Libéral Pauillac 5ème Cru Classé 2018",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-ypkxmw07 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Bellegrave Pomerol 2019",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-p4vku3eb in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Talbot Saint-Julien 4ème Cru Classé 2019",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-97e9jb74 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Grand-Puy-Lacoste Pauillac 5ème Cru Classé 2008",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-keh5glpa in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-vl6upukh in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Clos L’Église Pomerol 2019",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "marked",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-7o6juia9 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Haut-Brion Pessac-Léognan 1er Cru Classé 2002",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-cswruazp in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Mouton-Rothschild Pauillac 1er Cru Classé 2005",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-bsi7oel3 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Margaux 1er Cru Classé 2007",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-2oueak6f in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Cheval Blanc Saint-Émilion 1er Grand Cru Classé A 2008",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-ypxq3tia in the pack at 95bb80c"
 		}
 	]
 }
