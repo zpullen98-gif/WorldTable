@@ -37,7 +37,7 @@ const baseBy = new Map(base.wines.map((w) => [w.id, w]));
 const same = (a, b, k) => JSON.stringify((val(a.lines) || {})[k] || '') === JSON.stringify((val(b.lines) || {})[k] || '');
 const unchanged = wines.filter((w) => baseBy.has(w.id) && ['s10', 's20', 's45'].every((k) => same(w, baseBy.get(w.id), k)));
 out.servedWines = wines.length;
-out.rewritten = wines.filter((w) => baseBy.has(w.id)).length - unchanged.length;
+out.rewritten = wines.filter((w) => baseBy.has(w.id) && !unchanged.includes(w)).length;
 out.F_untouched = unchanged.length;
 out.F_new = wines.filter((w) => !baseBy.has(w.id)).length;
 out.F_noLines = wines.filter((w) => !val(w.lines)).length;
