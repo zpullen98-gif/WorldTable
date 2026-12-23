@@ -2115,7 +2115,7 @@ export function keysProblems(house, isPast, evidence = readKeysEvidence()) {
 		if (w.keys.fizz === 'sparkling' && !sparkles) out.push(`${at}: keys-fizz: sparkling, where the card names no sparkling wine`);
 		const v = (m) => (m && typeof m === 'object' && 'value' in m ? m.value : undefined);
 		const spoken = [v(w.guest), ...Object.values(v(w.lines) || {})].filter((t) => typeof t === 'string').join(' ');
-		if (w.keys.sweet === 'dry' && /(?<![\p{L}-])(?:it is|it\u2019s|it's|a) (?:lusciously |richly |gently )?sweet(?! (?:spice|fruit|tobacco|oak))(?![\p{L}-])/iu.test(spoken)) out.push(`${at}: keys-sweet: dry, where the spoken lines say sweet`);
+		if (w.keys.sweet === 'dry' && /(?<![\p{L}-])(?:(?:it is|it's|it\u2019s) (?:\p{L}+ly )?sweet(?=[.,;:!]| and)|a (?:\p{L}+ly )?sweet,? (?:\p{L}+,? )?(?:wine|white|red|port|sherry|sauternes|muscat|tokaji|riesling|champagne|madeira)(?![\p{L}-]))/iu.test(spoken)) out.push(`${at}: keys-sweet: dry, where the spoken lines say sweet`);
 		if (w.keys.sweet === 'sweet' && /(?<![\p{L}-])(?:bone|very|fully) dry(?![\p{L}-])/iu.test(spoken)) out.push(`${at}: keys-sweet: sweet, where the spoken lines say dry`);
 	}
 	return out;
