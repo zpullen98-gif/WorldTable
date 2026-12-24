@@ -163,6 +163,7 @@
 			"op": "set",
 			"value": {
 				"sweet": "dry",
+				"body": "light",
 				"fizz": "still"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -792,6 +793,7 @@
 			"field": "keys",
 			"op": "set",
 			"value": {
+				"body": "light",
 				"fizz": "sparkling"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -1108,6 +1110,7 @@
 			"field": "keys",
 			"op": "set",
 			"value": {
+				"body": "medium",
 				"fizz": "still"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -1333,6 +1336,7 @@
 			"field": "keys",
 			"op": "set",
 			"value": {
+				"oak": "none",
 				"fizz": "still"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -1875,6 +1879,7 @@
 			"field": "keys",
 			"op": "set",
 			"value": {
+				"body": "light",
 				"fizz": "still"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -2304,6 +2309,7 @@
 			"op": "set",
 			"value": {
 				"sweet": "dry",
+				"body": "full",
 				"fizz": "still"
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
@@ -2716,6 +2722,443 @@
 			},
 			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
 			"source": "the card of w-nhg7xn40 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Dominus Estate Napa Valley 2014",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-dozzew00 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Heitz Cellar ‘Martha’s Vineyard’ Napa Valley 2009",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-u9lf40wo in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Opus One Napa Valley 2010",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "marked",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-v4b3ntfe in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Harlan Estate Oakville 2006",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "marked",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-z0t0ykac in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Screaming Eagle ‘Second Flight’ Napa Valley 2012",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-quuqkb1d in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Ridge ‘Three Valleys’ Sonoma County 2023",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "dry",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-b3giqesx in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Piedrasassi ‘Bien Nacido Vineyard’ Santa Maria Valley Syrah 2021",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "medium",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-tqbjr0q6 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Ridge ‘Lytton Springs’ Dry Creek Valley 2022",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-cj4ys25v in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Penfolds ‘Bin 389’ Cabernet Shiraz 2019",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "full",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-gith6jcg in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Kosta Browne Sonoma Coast Pinot Noir 2021",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-r50uqo93 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Duckhorn ‘Three Palms Vineyard’ Napa Valley Merlot 2020",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "full",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-rnruxvgd in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Musar Bekaa Valley 2003",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-k6xp0yv4 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Penfolds ‘Grange’ Shiraz 2004",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"oak": "marked",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-6ya91igy in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Lemelson ‘Thea’s Selection’ Willamette Valley Pinot Noir 2022",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"body": "medium",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-4m9i8mgh in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Peay Vineyards ‘Scallop Shelf’ Sonoma Coast Pinot Noir 2023",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-ssxlfz3w in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Hexamer ‘Meddersheimer Rheingrafenberg’ Riesling Spätlese 2010",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-affs1m68 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine des Baumard ‘Clos Sainte Catherine’ Coteaux du Layon 2006",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-3d60gfn3 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Dr. Hermann ‘Ürziger Würzgarten in der Kranklei’ Riesling Spätlese Goldkapsel 2018",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"body": "light",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-1j9ri89c in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Domaine Huet ‘Le Mont’ Vouvray Moelleux 2009",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-7x3etqia in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Kracher ‘Cuvée’ Auslese Burgenland 2017",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "none",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-mx7t35t8 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Climens Barsac Premier Cru Classé 2010",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-w9xyj78j in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Inniskillin Cabernet Franc Icewine Niagara Peninsula 2015",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-lqxrjopr in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Suduiraut Sauternes Premier Cru Classé 2010",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-unp09mcu in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Trimbach Gewurztraminer Vendanges Tardives 2007",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-62yqx152 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Giuseppe Quintarelli Recioto della Valpolicella Classico 1997",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-ikybf7bx in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château Gilette ‘Crème de Tête’ Sauternes 1989",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-tqumtsdf in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Château d’Yquem Sauternes 2007",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "marked",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-87r15pcc in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Barbadillo ‘Pale Cream’ Sherry NV",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "off dry",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-sdqxd93y in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Feist Late Bottled Vintage Port 2006",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-emjo4lpj in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Sandeman Late Bottled Vintage Port 1999",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-4npjd8x1 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-t6a77aq1 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Riveyrac Rivesaltes 1975",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-05dipbdp in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Graham’s Vintage Port 2000",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-9ihim5bg in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Broadbent ‘Single Cask’ Malvasia Madeira 500 ml 2009",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"oak": "some",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-o6n4n781 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Dow’s Vintage Port 1985",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-tq5twu85 in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Graham’s Vintage Port 1983",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-9thh96ff in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Niepoort Vintage Port 1987",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-kkpd0jqz in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Taylor Fladgate Vintage Port 1977",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-5vy0r3gj in the pack at 95bb80c"
+		},
+		{
+			"target": "wine:Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+			"field": "keys",
+			"op": "set",
+			"value": {
+				"sweet": "sweet",
+				"fizz": "still"
+			},
+			"reason": "Wave 6, the four keys: what the card itself says (research/wave6-keys.evidence.json)",
+			"source": "the card of w-ay6nux07 in the pack at 95bb80c"
 		}
 	]
 }

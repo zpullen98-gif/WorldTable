@@ -916,7 +916,7 @@ export const KEYS = {
 	] as const satisfies KeysOf<HouseDish>,
 	HouseWine: [
 		...ITEM_BASE_KEYS, 'kind', 'producer', 'wine', 'vintage', 'region', 'grapes', 'style', 'glass', 'bottle', 'pours',
-		'profile', 'goesWith', 'firstPickIds', 'secondFor', 'offeredWith', 'serve', 'list', 'bin', 'size'
+		'profile', 'goesWith', 'firstPickIds', 'secondFor', 'offeredWith', 'serve', 'list', 'bin', 'size', 'keys'
 	] as const satisfies KeysOf<HouseWine>,
 	HouseCocktail: [
 		...ITEM_BASE_KEYS, 'kind', 'spec', 'method', 'glass', 'garnish', 'note', 'family', 'spirit', 'zeroProof',
@@ -957,7 +957,7 @@ export const KEYS = {
 export const OPTIONAL_KEYS = {
 	Lines: ['sale'],
 	Pairing: ['bottles'],
-	HouseWine: ['list', 'bin', 'size'],
+	HouseWine: ['list', 'bin', 'size', 'keys'],
 	HouseVideo: ['componentIds'],
 	TastingCourse: ['choice', 'printed', 'pourLabel'],
 	Tasting: ['line', 'supplement'],
