@@ -150864,19 +150864,6 @@
       "source": "the cards of the named items in house.json at wave6c 6448feb"
     },
     {
-      "target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2024",
-      "field": "grapes",
-      "op": "set",
-      "value": [
-        "Grenache",
-        "Syrah",
-        "Cinsault",
-        "Rolle"
-      ],
-      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
-      "source": "https://minuty.com/en-int/products/prestige-rose; https://www.ventealapropriete.com/en/vente/ficheproduit/MHV0020"
-    },
-    {
       "target": "wine:Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
       "field": "grapes",
       "op": "set",
