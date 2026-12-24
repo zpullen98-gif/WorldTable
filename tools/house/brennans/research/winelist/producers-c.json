@@ -4575,7 +4575,9 @@
  "places": {
   "Selections Under $100": {
    "title": "Selections under $100",
-   "line": "The list's short page of bottles under $100, from sparkling to red. Start here for a guest who wants value: ask white or red, light or full, and point to one bottle in each."
+   "line": "The list's short page of bottles under $100, from sparkling to red. Start here for a guest who wants value: ask white or red, light or full, and point to one bottle in each.",
+   "guest": "We have a short page of bottles for value, from sparkling to red, so tell me: white or red, light or full?",
+   "note": "The list's short page of bottles under $100. Start here for a guest who wants value: ask white or red, light or full, and point to one bottle in each."
   },
   "Selections Under $100 ~ Sparkling": {
    "title": "Sparkling under $100",
@@ -4611,7 +4613,9 @@
   },
   "Half-bottles": {
    "title": "Half-bottles",
-   "line": "375 ml bottles, about two and a half glasses each: right for one or two guests or for a change of wine between courses. Ask how many are drinking and which course it is for."
+   "line": "375 ml bottles, about two and a half glasses each: right for one or two guests or for a change of wine between courses. Ask how many are drinking and which course it is for.",
+   "guest": "A half bottle is right for one or two of you, or for a change of wine between courses.",
+   "note": "Half-bottles: 375 ml bottles, about two and a half glasses each. For one or two guests; ask how many are drinking and which course it is for."
   },
   "Half-bottles ~ Champagne & Sparkling": {
    "title": "Sparkling half-bottles",
@@ -4659,7 +4663,9 @@
   },
   "Large Formats": {
    "title": "Large formats",
-   "line": "Magnums and bigger, from 1.5 litres to a 15 litre Nebuchadnezzar. A magnum is two bottles; larger sizes need planning with the sommelier. Ask how many are at the table and what they are celebrating."
+   "line": "Magnums and bigger, from 1.5 litres to a 15 litre Nebuchadnezzar. A magnum is two bottles; larger sizes need planning with the sommelier. Ask how many are at the table and what they are celebrating.",
+   "guest": "If you are celebrating, we have magnums and bigger bottles; a magnum holds the same as two bottles.",
+   "note": "Large formats: from 1.5 litres to a 15 litre Nebuchadnezzar. Larger sizes need planning with the sommelier. Ask how many are at the table and what they are celebrating."
   },
   "Large Formats ~ Champagne • Large Format": {
    "title": "Champagne in large format",
@@ -4715,7 +4721,9 @@
   },
   "Sustainable Selections": {
    "title": "Sustainable selections",
-   "line": "Bottles from organic, biodynamic or natural growers, as the list marks each one. Questions about how a wine is made go to the sommelier; steer by style as with any other wine."
+   "line": "Bottles from organic, biodynamic or natural growers, as the list marks each one. Questions about how a wine is made go to the sommelier; steer by style as with any other wine.",
+   "guest": "These are our bottles from organic, biodynamic or natural growers, and you can choose among them by style, as with any wine.",
+   "note": "Sustainable selections, as the list marks each one. Questions about how a wine is made go to the sommelier; steer by style as with any other wine."
   },
   "Sustainable Selections ~ White": {
    "title": "Sustainable whites",
@@ -4727,7 +4735,9 @@
   },
   "Austria, Germany & Lebanon ~ Red": {
    "title": "Austria, Germany and Lebanon reds",
-   "line": "Austrian Blaufränkisch and Pinot Noir, German Pinot Noir from the Pfalz and Château Musar from Lebanon. Fresh, peppery reds, with Musar as the spicy, mature exception."
+   "line": "Austrian Blaufränkisch and Pinot Noir, German Pinot Noir from the Pfalz and Château Musar from Lebanon. Fresh, peppery reds, with Musar as the spicy, mature exception.",
+   "guest": "We have fresh, peppery reds from Austria, Germany and Lebanon, if you want to try something a little different.",
+   "note": "Austria, Germany and Lebanon reds: Austrian Blaufränkisch and Pinot Noir, German Pinot Noir from the Pfalz and Château Musar from Lebanon, with Musar as the spicy, mature exception."
   },
   "Austria, Germany & Lebanon ~ Red ~ Austria": {
    "title": "Austrian reds",
@@ -4743,7 +4753,9 @@
   },
   "United States ~ Pinot Noir": {
    "title": "American Pinot Noir",
-   "line": "Pinot Noir from Mendocino, Sonoma, Santa Barbara, the Central Coast and Oregon. Ask whether the guest wants fresh and savoury or ripe and plush, then steer to Oregon or Kosta Browne style."
+   "line": "Pinot Noir from Mendocino, Sonoma, Santa Barbara, the Central Coast and Oregon. Ask whether the guest wants fresh and savoury or ripe and plush, then steer to Oregon or Kosta Browne style.",
+   "guest": "For American Pinot Noir, would you like it fresh and savory, or ripe and plush?",
+   "note": "Pinot Noir from Mendocino, Sonoma, Santa Barbara, the Central Coast and Oregon. Ask whether the guest wants fresh or ripe, then steer to Oregon or Kosta Browne style."
   },
   "United States ~ Pinot Noir ~ Mendocino": {
    "title": "Mendocino Pinot Noir",
@@ -4767,7 +4779,9 @@
   },
   "United States ~ Cabernet Sauvignon": {
    "title": "American Cabernet Sauvignon",
-   "line": "The deepest page of American red: Napa above all, with Sonoma, the Central Coast and Washington. Ask the budget and whether the guest wants plush and ripe or firm and classic."
+   "line": "The deepest page of American red: Napa above all, with Sonoma, the Central Coast and Washington. Ask the budget and whether the guest wants plush and ripe or firm and classic.",
+   "guest": "American Cabernet is our deepest page of American red, so would you like it plush and ripe, or firm and classic?",
+   "note": "American Cabernet Sauvignon: Napa above all, with Sonoma, the Central Coast and Washington. Ask the budget and whether the guest wants plush or firm."
   },
   "United States ~ Cabernet Sauvignon ~ Napa Valley - Cabernet Sauvignon": {
    "title": "Napa Cabernet",
@@ -4787,7 +4801,9 @@
   },
   "United States ~ Other ~ Red": {
    "title": "Other American reds",
-   "line": "Syrah, Merlot, Zinfandel, Cabernet Franc, Petite Sirah and blends. Ask what the guest usually loves, then match: Merlot for plush, Syrah for peppery, Zinfandel for spicy and jammy."
+   "line": "Syrah, Merlot, Zinfandel, Cabernet Franc, Petite Sirah and blends. Ask what the guest usually loves, then match: Merlot for plush, Syrah for peppery, Zinfandel for spicy and jammy.",
+   "guest": "Tell me what you usually love: we have Merlot for plush, Syrah for peppery, and Zinfandel for spicy and jammy.",
+   "note": "Other American reds: Syrah, Merlot, Zinfandel, Cabernet Franc, Petite Sirah and blends. Ask what the guest usually loves, then match."
   },
   "United States ~ Other ~ Red ~ Syrah": {
    "title": "American Syrah",
@@ -4815,7 +4831,9 @@
   },
   "Italy ~ Red": {
    "title": "Italian reds",
-   "line": "Piedmont Nebbiolo, Veneto Amarone, Tuscan Sangiovese and Super Tuscans, and reds from the south and Sicily. Ask the region the guest likes, or light and fragrant versus rich and dark."
+   "line": "Piedmont Nebbiolo, Veneto Amarone, Tuscan Sangiovese and Super Tuscans, and reds from the south and Sicily. Ask the region the guest likes, or light and fragrant versus rich and dark.",
+   "guest": "For Italian reds, tell me a region you like, or whether you want light and fragrant or rich and dark.",
+   "note": "Piedmont Nebbiolo, Veneto Amarone, Tuscan Sangiovese and Super Tuscans, and reds from the south and Sicily. Ask the region the guest likes, or light versus rich."
   },
   "Italy ~ Red ~ Valle d'Aosta": {
    "title": "Valle d'Aosta",
@@ -4879,7 +4897,9 @@
   },
   "Spain ~ Red": {
    "title": "Spanish reds",
-   "line": "From Atlantic Galicia to Rioja, Priorat, Ribera del Duero, Gredos and the Canary Islands. Ask classic and oak aged or fresh and modern, then steer to Rioja or to Gredos and Galicia."
+   "line": "From Atlantic Galicia to Rioja, Priorat, Ribera del Duero, Gredos and the Canary Islands. Ask classic and oak aged or fresh and modern, then steer to Rioja or to Gredos and Galicia.",
+   "guest": "Our Spanish reds run from Galicia to Rioja, so would you like classic and oak aged, or fresh and modern?",
+   "note": "From Atlantic Galicia to Rioja, Priorat, Ribera del Duero, Gredos and the Canary Islands. Ask, then steer to Rioja or to Gredos and Galicia."
   },
   "Spain ~ Red ~ Galicia": {
    "title": "Galicia",
@@ -4923,7 +4943,9 @@
   },
   "International - Red": {
    "title": "International reds",
-   "line": "Reds from Greece, Portugal, Argentina, Chile, South Africa, Australia and New Zealand. Ask which grape the guest likes, then find it here: Malbec, Shiraz, Pinot Noir or Cabernet."
+   "line": "Reds from Greece, Portugal, Argentina, Chile, South Africa, Australia and New Zealand. Ask which grape the guest likes, then find it here: Malbec, Shiraz, Pinot Noir or Cabernet.",
+   "guest": "We have reds from around the world, so which grape do you like?",
+   "note": "International reds from Greece, Portugal, Argentina, Chile, South Africa, Australia and New Zealand. Ask which grape the guest likes, then find it here: Malbec, Shiraz, Pinot Noir or Cabernet."
   },
   "International - Red ~ Greece": {
    "title": "Greek reds",
@@ -4955,7 +4977,9 @@
   },
   "Selections from our Birth Year": {
    "title": "Selections from our birth year",
-   "line": "Four great 1946 Bordeaux, from the year the restaurant was born: Latour, Trotanoy, Canon and Figeac. Rare, mature bottles for an anniversary or milestone; involve the sommelier for vintage, price and decanting."
+   "line": "Four great 1946 Bordeaux, from the year the restaurant was born: Latour, Trotanoy, Canon and Figeac. Rare, mature bottles for an anniversary or milestone; involve the sommelier for vintage, price and decanting.",
+   "guest": "We have four Bordeaux from 1946, the year our restaurant was born, rare and mature bottles for an anniversary.",
+   "note": "Selections from our birth year: Latour, Trotanoy, Canon and Figeac. Four great ones; for an anniversary or milestone; involve the sommelier for vintage, price and decanting."
   },
   "Selections from our Birth Year ~ Wine": {
    "title": "Birth year Bordeaux",
@@ -4963,7 +4987,9 @@
   },
   "Dessert Wines": {
    "title": "Dessert wines",
-   "line": "Sweet wines by the bottle and half bottle, from Sauternes to Vin Santo and icewine. Ask what the guest is eating: lighter fruit desserts like fresh wines, caramel and nuts like richer ones."
+   "line": "Sweet wines by the bottle and half bottle, from Sauternes to Vin Santo and icewine. Ask what the guest is eating: lighter fruit desserts like fresh wines, caramel and nuts like richer ones.",
+   "guest": "Our dessert wines are sweet, so tell me what you are eating: lighter fruit likes fresh wines, caramel and nuts like richer ones.",
+   "note": "Dessert wines by the bottle and half bottle, from Sauternes to Vin Santo and icewine. Ask what the guest is eating: lighter fruit desserts like fresh wines, caramel and nuts like richer ones."
   },
   "Dessert Wines ~ France": {
    "title": "French dessert wines",
@@ -4987,7 +5013,9 @@
   },
   "Fortified Wines": {
    "title": "Fortified wines",
-   "line": "Port, Madeira, Sherry and Rivesaltes. Ask dry or sweet: Manzanilla is dry and salty, Madeira tangy, Port rich and sweet. Vintage Ports need decanting."
+   "line": "Port, Madeira, Sherry and Rivesaltes. Ask dry or sweet: Manzanilla is dry and salty, Madeira tangy, Port rich and sweet. Vintage Ports need decanting.",
+   "guest": "We pour Port, Madeira, Sherry and Rivesaltes, so would you like something dry, or something sweet?",
+   "note": "Fortified wines. Ask dry or sweet: Manzanilla is dry and salty, Madeira tangy, Port rich and sweet. Vintage Ports need decanting."
   },
   "Fortified Wines ~ France": {
    "title": "French fortified wine",

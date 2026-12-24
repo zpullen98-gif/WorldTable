@@ -4229,7 +4229,9 @@
  "places": {
   "By the Glass": {
    "title": "By the glass",
-   "line": "Seventeen wines poured by the glass, $14 to $75 a glass: sparkling, white, rosé and red, three of them through Coravin (Rare 2012, Jadot's Les Pucelles 2008 and de Courcel's Pommard 2007). Ask what the guest usually drinks and how hungry they are, then offer one choice and one step up."
+   "line": "Seventeen wines poured by the glass, $14 to $75 a glass: sparkling, white, rosé and red, three of them through Coravin (Rare 2012, Jadot's Les Pucelles 2008 and de Courcel's Pommard 2007). Ask what the guest usually drinks and how hungry they are, then offer one choice and one step up.",
+   "guest": "By the glass we pour sparkling, white, rosé and red, so tell me what you usually drink and how hungry you are.",
+   "note": "Seventeen wines poured by the glass, $14 to $75 a glass, three of them through Coravin (Rare 2012, Jadot's Les Pucelles 2008 and de Courcel's Pommard 2007). Ask what the guest usually drinks and how hungry they are, then offer one choice and one step up."
   },
   "By the Glass ~ Sparkling": {
    "title": "Sparkling by the glass",
@@ -4249,7 +4251,9 @@
   },
   "Champagne": {
    "title": "Champagne",
-   "line": "The deepest part of the list: famous houses and grower Champagnes, from about $50 to rare large formats. Ask the occasion, the budget and whether the guest likes crisp and light or rich and toasty."
+   "line": "The deepest part of the list: famous houses and grower Champagnes, from about $50 to rare large formats. Ask the occasion, the budget and whether the guest likes crisp and light or rich and toasty.",
+   "guest": "Champagne is the deepest part of our list, so do you like it crisp and light, or rich and toasty?",
+   "note": "Famous houses and grower Champagnes, from about $50 to rare large formats. Ask the occasion, the budget and whether the guest likes crisp and light or rich and toasty."
   },
   "Champagne ~ Grower Producers ~ Montagne de Reims": {
    "title": "Growers: Montagne de Reims",
@@ -4273,7 +4277,9 @@
   },
   "International ~ Sparkling": {
    "title": "Sparkling beyond Champagne",
-   "line": "Traditional method bubbles from England, Austria, Italy, Portugal, Tasmania, the Jura and the United States, mostly under $250. Offer it to the guest who wants quality bubbles without Champagne prices, or something new."
+   "line": "Traditional method bubbles from England, Austria, Italy, Portugal, Tasmania, the Jura and the United States, mostly under $250. Offer it to the guest who wants quality bubbles without Champagne prices, or something new.",
+   "guest": "If you want bubbles from somewhere new, we have sparkling made the traditional way from places well beyond Champagne.",
+   "note": "Sparkling beyond Champagne: traditional method bubbles from England, Austria, Italy, Portugal, Tasmania, the Jura and the United States, mostly under $250. Offer it to the guest who wants quality without Champagne prices, or something new."
   },
   "International ~ Sparkling ~ Australia": {
    "title": "Australian sparkling",
@@ -4305,7 +4311,9 @@
   },
   "France ~ Loire ~ White": {
    "title": "Loire whites",
-   "line": "Chenin Blanc, Sauvignon Blanc and Muscadet from France's longest river: mostly crisp, from about $50, with rare Savennières and Clos Rougeard at the top. Ask how dry the guest likes it; some Vouvray is sweet."
+   "line": "Chenin Blanc, Sauvignon Blanc and Muscadet from France's longest river: mostly crisp, from about $50, with rare Savennières and Clos Rougeard at the top. Ask how dry the guest likes it; some Vouvray is sweet.",
+   "guest": "Our Loire whites are mostly crisp, from Chenin Blanc, Sauvignon Blanc and Muscadet, so how dry do you like it?",
+   "note": "Loire whites, from France's longest river, from about $50, with rare Savennières and Clos Rougeard at the top. Ask how dry the guest likes it; some Vouvray is sweet."
   },
   "France ~ Loire ~ White ~ Muscadet Sèvre-et-Maine": {
    "title": "Muscadet",
@@ -4333,7 +4341,9 @@
   },
   "France ~ Burgundy ~ White": {
    "title": "White Burgundy",
-   "line": "The heart of the list: Chardonnay from Chablis to the Mâconnais, about 380 bottles from about $45 to five figures. Ask crisp and stony (Chablis) or rich and nutty (Meursault, Puligny, Chassagne), then the budget."
+   "line": "The heart of the list: Chardonnay from Chablis to the Mâconnais, about 380 bottles from about $45 to five figures. Ask crisp and stony (Chablis) or rich and nutty (Meursault, Puligny, Chassagne), then the budget.",
+   "guest": "White Burgundy is the heart of our list, all Chardonnay, so would you like crisp and stony, or rich and nutty?",
+   "note": "From Chablis to the Mâconnais, about 380 bottles from about $45 to five figures. Ask crisp and stony (Chablis) or rich and nutty (Meursault, Puligny, Chassagne), then the budget."
   },
   "France ~ Burgundy ~ White ~ Bourgogne": {
    "title": "Bourgogne",
@@ -4445,7 +4455,9 @@
   },
   "France ~ Alsace ~ White": {
    "title": "Alsace whites",
-   "line": "Riesling, Pinot Gris, Gewürztraminer and more from Trimbach, Weinbach, Boxler and Zind-Humbrecht. Aromatic and food-friendly with spice, $50 to $985. Ask how dry the guest likes it; some carry sweetness."
+   "line": "Riesling, Pinot Gris, Gewürztraminer and more from Trimbach, Weinbach, Boxler and Zind-Humbrecht. Aromatic and food-friendly with spice, $50 to $985. Ask how dry the guest likes it; some carry sweetness.",
+   "guest": "Our Alsace whites are aromatic and good with spice; some carry sweetness, so tell me how dry you like your wine.",
+   "note": "Alsace whites: Riesling, Pinot Gris, Gewürztraminer and more from Trimbach, Weinbach, Boxler and Zind-Humbrecht. Food-friendly, $50 to $985. Ask how dry the guest likes it."
   },
   "France ~ Alsace ~ White ~ Gewürztraminer": {
    "title": "Gewürztraminer",
@@ -4469,7 +4481,9 @@
   },
   "France ~ Rhône~ White": {
    "title": "Rhône whites",
-   "line": "Viognier from Condrieu, Marsanne from Hermitage and round southern blends, $80 to $550. Rich, textured whites for crab, shrimp and spiced dishes; ask whether the guest wants floral or nutty."
+   "line": "Viognier from Condrieu, Marsanne from Hermitage and round southern blends, $80 to $550. Rich, textured whites for crab, shrimp and spiced dishes; ask whether the guest wants floral or nutty.",
+   "guest": "Our Rhône whites are rich and textured and suit crab and shrimp, so would you like floral or nutty?",
+   "note": "Rhône whites: Viognier from Condrieu, Marsanne from Hermitage and round southern blends, $80 to $550. Whites for crab, shrimp and spiced dishes; ask whether the guest wants floral or nutty."
   },
   "France ~ Rhône~ White ~ Condrieu": {
    "title": "Condrieu",
@@ -4489,7 +4503,9 @@
   },
   "France ~ Other ~ White": {
    "title": "Other French whites",
-   "line": "Bordeaux, the Jura, Provence, Jurançon and the Languedoc, from $55 to Haut-Brion. Ask what the guest likes; this corner rewards curiosity."
+   "line": "Bordeaux, the Jura, Provence, Jurançon and the Languedoc, from $55 to Haut-Brion. Ask what the guest likes; this corner rewards curiosity.",
+   "guest": "If you are curious, we have other French whites from Bordeaux, the Jura, Provence, Jurançon and the Languedoc.",
+   "note": "Other French whites on the list, from $55 to Haut-Brion. Ask what the guest likes; this corner rewards curiosity."
   },
   "France ~ Other ~ White ~ Bordeaux": {
    "title": "White Bordeaux",
@@ -4513,7 +4529,9 @@
   },
   "Austria & Hungary": {
    "title": "Austria and Hungary",
-   "line": "Grüner Veltliner and dry Riesling from the Wachau, Kamptal and Kremstal, plus Tokaj Furmint, $50 to $690. Crisp, peppery and mineral; ideal with seafood and vegetables."
+   "line": "Grüner Veltliner and dry Riesling from the Wachau, Kamptal and Kremstal, plus Tokaj Furmint, $50 to $690. Crisp, peppery and mineral; ideal with seafood and vegetables.",
+   "guest": "Our Austrian and Hungarian whites are crisp, peppery and mineral, and they are lovely with seafood and vegetables.",
+   "note": "Grüner Veltliner and dry Riesling from the Wachau, Kamptal and Kremstal, plus Tokaj Furmint, $50 to $690. Ideal with those foods."
   },
   "Austria & Hungary ~ Kamptal": {
    "title": "Kamptal",
@@ -4537,7 +4555,9 @@
   },
   "Germany ~ White": {
    "title": "German whites",
-   "line": "Mostly Riesling from the Mosel, Rheingau, Rheinhessen, Nahe and Pfalz, $45 to $950. Ask dry or a touch sweet: Trocken and GG are dry, Kabinett, Spätlese and Auslese are usually sweeter."
+   "line": "Mostly Riesling from the Mosel, Rheingau, Rheinhessen, Nahe and Pfalz, $45 to $950. Ask dry or a touch sweet: Trocken and GG are dry, Kabinett, Spätlese and Auslese are usually sweeter.",
+   "guest": "Our German whites are mostly Riesling, so would you like it dry, or with a touch of sweetness?",
+   "note": "German whites from the Mosel, Rheingau, Rheinhessen, Nahe and Pfalz, $45 to $950. Ask dry or a touch sweet: Trocken and GG are dry, Kabinett, Spätlese and Auslese are usually sweeter."
   },
   "Germany ~ White ~ Riesling": {
    "title": "German Riesling",
@@ -4585,7 +4605,9 @@
   },
   "Italy & Greece ~ White": {
    "title": "Italian and Greek whites",
-   "line": "From Alto Adige to Santorini: crisp, saline, textured whites, mostly under $175. Ask whether the guest wants fresh and crisp or textured and characterful."
+   "line": "From Alto Adige to Santorini: crisp, saline, textured whites, mostly under $175. Ask whether the guest wants fresh and crisp or textured and characterful.",
+   "guest": "Our Italian and Greek whites are crisp and textured, so do you want something fresh, or something with more character?",
+   "note": "From Alto Adige to Santorini: saline whites, mostly under $175. Ask whether the guest wants fresh and crisp or textured and characterful."
   },
   "Italy & Greece ~ White ~ Greece": {
    "title": "Greece",
@@ -4597,11 +4619,15 @@
   },
   "Spain ~ White": {
    "title": "Spanish whites",
-   "line": "Albariño from Rías Baixas, Godello from Bierzo, Canary Island Listán Blanco and aged white Rioja, $65 to $195. Crisp, saline and food-friendly; López de Heredia is the outlier, aged and nutty."
+   "line": "Albariño from Rías Baixas, Godello from Bierzo, Canary Island Listán Blanco and aged white Rioja, $65 to $195. Crisp, saline and food-friendly; López de Heredia is the outlier, aged and nutty.",
+   "guest": "Our Spanish whites are crisp, saline and good with food, from Albariño to aged white Rioja.",
+   "note": "Spanish whites: Albariño from Rías Baixas, Godello from Bierzo, Canary Island Listán Blanco and aged white Rioja, $65 to $195. Food-friendly; López de Heredia is the outlier, aged and nutty."
   },
   "United States ~ Chardonnay": {
    "title": "American Chardonnay",
-   "line": "California, Oregon and Washington Chardonnay, $30 to $950, from lean and mineral to rich and creamy. Ask buttery or crisp first, then point to Napa for richness, the coast for freshness."
+   "line": "California, Oregon and Washington Chardonnay, $30 to $950, from lean and mineral to rich and creamy. Ask buttery or crisp first, then point to Napa for richness, the coast for freshness.",
+   "guest": "Our American Chardonnay runs from lean and mineral to rich and creamy, so do you like it buttery or crisp?",
+   "note": "California, Oregon and Washington Chardonnay, $30 to $950. Ask buttery or crisp first, then point to Napa for richness, the coast for freshness."
   },
   "United States ~ Chardonnay ~ California": {
    "title": "California Chardonnay",
@@ -4625,7 +4651,9 @@
   },
   "United States ~ Sauvignon Blanc": {
    "title": "American Sauvignon Blanc",
-   "line": "Crisp, citrusy California and Oregon Sauvignon Blanc, mostly under $100. Easy, fresh picks for salads, fish and lighter dishes."
+   "line": "Crisp, citrusy California and Oregon Sauvignon Blanc, mostly under $100. Easy, fresh picks for salads, fish and lighter dishes.",
+   "guest": "Our American Sauvignon Blanc is crisp and citrusy, an easy, fresh pick for your salad or fish.",
+   "note": "From California and Oregon, mostly under $100. For salads, fish and lighter dishes; fresh picks."
   },
   "United States ~ Sauvignon Blanc ~ California": {
    "title": "California Sauvignon Blanc",
@@ -4637,7 +4665,9 @@
   },
   "United States ~ Other ~ White": {
    "title": "Other American whites",
-   "line": "Viognier, Riesling, Ribolla, Picpoul and blends from California, Oregon and New York, $45 to $320. For a guest who wants something different from Chardonnay."
+   "line": "Viognier, Riesling, Ribolla, Picpoul and blends from California, Oregon and New York, $45 to $320. For a guest who wants something different from Chardonnay.",
+   "guest": "If you want something different from Chardonnay, we have other American whites, such as Viognier, Riesling or Ribolla.",
+   "note": "Other American whites: Viognier, Riesling, Ribolla, Picpoul and blends from California, Oregon and New York, $45 to $320. For a guest who wants something different."
   },
   "United States ~ Other ~ White ~ Unique Whites & Blends": {
    "title": "Unique American whites",
@@ -4645,7 +4675,9 @@
   },
   "International ~ White": {
    "title": "Whites from the southern hemisphere",
-   "line": "Argentina, Australia, Chile, New Zealand and South Africa: Chardonnay, Chenin Blanc, Riesling and Semillon, $50 to $560. Ask whether the guest wants classic Chardonnay or something new."
+   "line": "Argentina, Australia, Chile, New Zealand and South Africa: Chardonnay, Chenin Blanc, Riesling and Semillon, $50 to $560. Ask whether the guest wants classic Chardonnay or something new.",
+   "guest": "From the southern hemisphere we have whites, so would you like a classic Chardonnay or something new?",
+   "note": "Whites from Argentina, Australia, Chile, New Zealand and South Africa: Chardonnay, Chenin Blanc, Riesling and Semillon, $50 to $560. Ask whether the guest wants classic or new."
   },
   "International ~ White ~ Argentina": {
    "title": "Argentina",
@@ -4669,7 +4701,9 @@
   },
   "Rosé": {
    "title": "Rosé",
-   "line": "Twelve bottles, $50 to $270: dry Provence and Sancerre rosé for most tables, Bandol and Pascal Cotat for depth, and a Ligurian Ciliegiolo, Presqu'ile's Santa Barbara rosé and Bon Vé for the curious. Ask light and crisp or something with more body for food."
+   "line": "Twelve bottles, $50 to $270: dry Provence and Sancerre rosé for most tables, Bandol and Pascal Cotat for depth, and a Ligurian Ciliegiolo, Presqu'ile's Santa Barbara rosé and Bon Vé for the curious. Ask light and crisp or something with more body for food.",
+   "guest": "Most of our rosé is dry, so would you like it light and crisp, or with more body for your food?",
+   "note": "Twelve bottles, $50 to $270: Provence and Sancerre rosé for most tables, Bandol and Pascal Cotat for depth, and a Ligurian Ciliegiolo, Presqu'ile's Santa Barbara rosé and Bon Vé for the curious. Ask light and crisp or something with more body."
   },
   "Rosé ~ France": {
    "title": "French rosé",

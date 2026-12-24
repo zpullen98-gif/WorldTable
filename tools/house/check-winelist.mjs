@@ -43,6 +43,7 @@
    dash of any spelling in this file. */
 
 import fs from 'node:fs';
+import { placeSplitProblems } from './place-lines.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
@@ -165,6 +166,8 @@ export function winelistProblems(text, catalogue, page, pack, hasDash, opts = {}
 	if (off > 30) out.push(`and ${off - 30} more entry problems (${off} in all)`);
 	for (const s of sections) if (!places[s] || !String(places[s].line || '').trim() || !String(places[s].title || '').trim()) out.push(`the section ${s} has no title and line`);
 	for (const [k, v] of Object.entries(places)) if (!v || !String(v.title || '').trim() || !String(v.line || '').trim()) out.push(`the place ${k} has no title or no line`);
+
+	out.push(...placeSplitProblems(places));
 
 	/* 5. no dash anywhere; 6. no allergen talk in the prose */
 	let dashes = 0;

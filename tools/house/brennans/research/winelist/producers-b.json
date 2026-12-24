@@ -3191,23 +3191,33 @@
  "places": {
   "France ~ Burgundy ~ Red": {
    "title": "Red Burgundy",
-   "line": "Pinot Noir from the Côte d'Or and its neighbours, with Gamay from Beaujolais at the end. Ask whether the guest wants light and fragrant or deep and firm, and the budget, before you name a village."
+   "line": "Pinot Noir from the Côte d'Or and its neighbours, with Gamay from Beaujolais at the end. Ask whether the guest wants light and fragrant or deep and firm, and the budget, before you name a village.",
+   "guest": "Red Burgundy is Pinot Noir for us here, so would you like it light and fragrant, or deep and firm?",
+   "note": "Pinot Noir from the Côte d'Or and its neighbours, with Gamay from Beaujolais at the end. Ask whether the guest wants light or deep, and the budget, before you name a village."
   },
   "France ~ Loire ~ Red": {
    "title": "Loire reds",
-   "line": "Mostly Cabernet Franc from Saumur, Chinon and Bourgueil: fresh, red fruited and a little herbal, lighter than Bordeaux. Good value, good with poultry and pork, and lovely slightly cool. Clos Rougeard is the rare treasure."
+   "line": "Mostly Cabernet Franc from Saumur, Chinon and Bourgueil: fresh, red fruited and a little herbal, lighter than Bordeaux. Good value, good with poultry and pork, and lovely slightly cool. Clos Rougeard is the rare treasure.",
+   "guest": "Our Loire reds are mostly Cabernet Franc: fresh, red fruited and a little herbal, lighter than Bordeaux and good with poultry.",
+   "note": "Loire reds from Saumur, Chinon and Bourgueil. Good value, good with pork too, and lovely slightly cool. Clos Rougeard is the rare treasure."
   },
   "France ~ Rhone ~ Red": {
    "title": "Rhône reds",
-   "line": "North: peppery Syrah from Côte-Rôtie, Hermitage, Cornas and Saint-Joseph. South: warm, spicy Grenache blends from Châteauneuf-du-Pape and Gigondas. Ask whether the guest likes savoury and firm or ripe and generous."
+   "line": "North: peppery Syrah from Côte-Rôtie, Hermitage, Cornas and Saint-Joseph. South: warm, spicy Grenache blends from Châteauneuf-du-Pape and Gigondas. Ask whether the guest likes savoury and firm or ripe and generous.",
+   "guest": "From the Rhône we have peppery Syrah from the north and warm, spicy Grenache blends from the south: which sounds like you?",
+   "note": "Rhône reds. North: Côte-Rôtie, Hermitage, Cornas and Saint-Joseph. South: Châteauneuf-du-Pape and Gigondas. Ask whether the guest likes savoury and firm or ripe and generous."
   },
   "France ~ Other ~ Red": {
    "title": "Other French reds",
-   "line": "The rest of France: Provence Bandol and Trévallon, the Languedoc, light Jura and Savoie reds, Cahors Malbec, Corsica and rare still reds from Champagne. Ask what the guest usually drinks and steer by weight."
+   "line": "The rest of France: Provence Bandol and Trévallon, the Languedoc, light Jura and Savoie reds, Cahors Malbec, Corsica and rare still reds from Champagne. Ask what the guest usually drinks and steer by weight.",
+   "guest": "We have reds from the rest of France, so tell me what you usually drink and I can steer you by weight.",
+   "note": "Other French reds: Provence Bandol and Trévallon, the Languedoc, light Jura and Savoie reds, Cahors Malbec, Corsica and rare still reds from Champagne. Ask what the guest usually drinks."
   },
   "France ~ Bordeaux ~ Red": {
    "title": "Red Bordeaux",
-   "line": "Left Bank Cabernet from Saint-Estèphe, Pauillac, Saint-Julien, Margaux and Graves; Right Bank Merlot from Pomerol and Saint-Émilion. Ask the budget and whether the guest wants firm and classic or soft and plush."
+   "line": "Left Bank Cabernet from Saint-Estèphe, Pauillac, Saint-Julien, Margaux and Graves; Right Bank Merlot from Pomerol and Saint-Émilion. Ask the budget and whether the guest wants firm and classic or soft and plush.",
+   "guest": "For red Bordeaux, would you like Cabernet from the Left Bank, firm and classic, or Merlot from the Right, soft and plush?",
+   "note": "Red Bordeaux: Saint-Estèphe, Pauillac, Saint-Julien, Margaux and Graves; Pomerol and Saint-Émilion. Ask the budget and whether the guest wants firm and classic or soft and plush."
   },
   "France ~ Loire ~ Red ~ Saumur-Champigny": {
    "title": "Saumur-Champigny",

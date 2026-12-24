@@ -37,7 +37,8 @@
                                                   by Coravin, o organic, b biodynamic, n natural;
                                                   grape is there only when the list prints one,
        producers: { key: { name, region, country, line, tell } }   sorted by key,
-       places: { placeKey: { title, line } }      every section and every place an entry names,
+       places: { placeKey: { title, line, guest?, note? } }   every section and every place an entry
+                                                  names; guest and note split line (place-lines.mjs),
        cards: { n: wineId },                      the catalogue entries with a whole card in the pack,
                                                   served wines on live rows only;
        past: [{ lastPrinted, source, entries, cards }]   only when a bottle has left the list: one
@@ -68,6 +69,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { placeSplitProblems } from './place-lines.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(HERE, 'brennans');
@@ -164,6 +166,7 @@ function fuller(a, b, keys) {
 }
 const PRODUCER_KEYS = ['name', 'region', 'country', 'line', 'tell'];
 const PLACE_KEYS = ['title', 'line'];
+const SPLIT_KEYS = ['guest', 'note'];
 
 /**
  * The producer files as one: { producers, entries, places, clashes, failures }. Each file is read in
@@ -194,6 +197,8 @@ export function mergeProducerFiles(files) {
 		for (const [k, v] of Object.entries(data.places || {})) {
 			if (!v || typeof v !== 'object') { failures.push(`${name}: place ${k} is not an object`); continue; }
 			const rec = Object.fromEntries(PLACE_KEYS.map((f) => [f, typeof v[f] === 'string' ? v[f] : '']));
+			/* The split of the line (place-lines.mjs) rides with its record, and only where written. */
+			for (const f of SPLIT_KEYS) if (typeof v[f] === 'string') rec[f] = v[f];
 			if (!places[k]) { places[k] = { rec, from: name }; continue; }
 			const keep = fuller(places[k].rec, rec, PLACE_KEYS);
 			if (JSON.stringify(places[k].rec) !== JSON.stringify(rec)) clashes.push(`place ${k}: described in ${places[k].from} and ${name}; kept ${keep === rec ? name : places[k].from}'s, the fuller`);
@@ -352,6 +357,8 @@ export function buildWinelist(catalogue, files, pack, opts = {}) {
 		if (!p) { failures.push(`the place ${k} has no title and line in any producer file`); continue; }
 		places[k] = p;
 	}
+	const pastNames = (pack && pack.house && Array.isArray(pack.house.dishes) ? pack.house.dishes : []).filter((d) => isPast(d) && d.name).map((d) => d.name);
+	failures.push(...placeSplitProblems(places, { pastNames }));
 	const producers = {};
 	for (const k of [...usedProducers].sort()) producers[k] = merged.producers[k];
 	const unusedProducers = Object.keys(merged.producers).filter((k) => !usedProducers.has(k));
