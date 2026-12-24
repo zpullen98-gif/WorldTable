@@ -1294,6 +1294,9 @@ export function producerMarkProblems(frags) {
 	const out = [];
 	const all = [...(frags.components || []).filter((c) => c.v && c.v.producer).map((c) => [c.v.key, c.v.producer]), ...(frags.producers || []).map((p) => [p.v.component, p.v.producer])];
 	for (const [key, p] of all) for (const [part, text] of producerStrings(p)) for (const said of markProblems(text)) out.push(`${key} producer ${part}: ${said}`);
+	/* Row 20 widened (Wave 6d): the explanation and the card of a producer's component say neither "ours"
+	   nor "the listed one". */
+	for (const c of frags.components || []) if (c.v && c.v.producer && String(c.v.key).startsWith('cellar-')) for (const part of ['explain', 'card']) { const m = JSON.stringify(c.v[part] ?? '').match(/\bours\b|\bthe listed one\b/i); if (m) out.push(`${c.v.key} ${part}: says "${m[0]}": what we pour is computed`); }
 	return out;
 }
 

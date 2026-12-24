@@ -50,6 +50,8 @@ import { fileURLToPath } from 'node:url';
 import { CATALOGUE, CROSS_SECTIONS, HALF_SECTION, LEDGER, OUT, PACK, WINELIST_FORMAT, WINELIST_VERSION, bottleOf, cardHits, flagsOf, foldName, foldSize, letterOf, listName, pastBottles, sectionOfPlace, sharedBins } from './build-winelist.mjs';
 import { catalogueFile, ledgerProblems, readCatalogues } from './carry-winelist.mjs';
 import { tellNote } from './tell-lint.mjs';
+import { praiseList } from './praise-lint.mjs';
+import { peopleList } from './people-lint.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ENGINE = path.join(HERE, '..', '..', 'static', 'shared', 'oot-house.js');
@@ -332,6 +334,11 @@ function main() {
 	for (const [l, c] of Object.entries(catalogues)) pages[l] = pageOf(c, catalogueFile0(c.readOn));
 	const release = args.includes('--release');
 	const problems = winelistProblems(text, catalogue, page, JSON.parse(fs.readFileSync(packFile, 'utf8')), hasDash, { ledger, catalogues, pages, isPast: lib.isPast, release, shipped: file === path.resolve(OUT) });
+	/* The words and the people (rows 31 and 30): fatal on a list newly built, a report on the shipped
+	   one until its next cut. */
+	const words = [...praiseList(JSON.parse(text)), ...peopleList(JSON.parse(text))];
+	if (file !== path.resolve(OUT)) problems.push(...words);
+	else if (words.length) console.log(`check-winelist: ${words.length} judging word(s) or living name(s) in the shipped list (a report until the next cut)`);
 	if (problems.length) fail(`${REL(file)}: ${problems.length} problem(s):\n  ` + problems.join('\n  '));
 	const list = JSON.parse(text);
 	const shared = sharedBins(catalogue.entries);

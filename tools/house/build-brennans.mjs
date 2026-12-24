@@ -1926,6 +1926,19 @@ house.lastWrite = BUILD_TS;
 house.pack = { id: 'brennans-new-orleans', builtBy: 'claude-code', builtAt: new Date(BUILD_TS).toISOString(), version: 1 };
 
 /* ---------- through the normaliser, as proof of shape ---------- */
+/* The guide's own sentences that praise or name the living, said as the fact (rewrites.json). */
+{
+	const { pairs } = JSON.parse(fs.readFileSync(path.join(DIR, 'rewrites.json'), 'utf8'));
+	const used = new Set();
+	const say = (v) => {
+		if (typeof v === 'string') return pairs.reduce((t, [a, b]) => (t.includes(a) ? (used.add(a), t.split(a).join(b)) : t), v);
+		if (v && typeof v === 'object') for (const k of Object.keys(v)) v[k] = say(v[k]);
+		return v;
+	};
+	say(house);
+	const idle = pairs.filter(([a]) => !used.has(a));
+	if (idle.length && !STAGING_NAMES.length) fail(`${REL(path.join(DIR, 'rewrites.json'))}: ${idle.length} pair(s) match nothing: ${JSON.stringify(idle.map((p) => p[0]))}`);
+}
 /* One say dictionary (say.json): every say field reads its words from it. */
 const SAY = sayDictionary();
 let respelled = 0;

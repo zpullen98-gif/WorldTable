@@ -71,6 +71,8 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { placeSplitProblems } from './place-lines.mjs';
 import { tellNote, tellReport } from './tell-lint.mjs';
+import { praiseList } from './praise-lint.mjs';
+import { peopleList } from './people-lint.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(HERE, 'brennans');
@@ -495,6 +497,7 @@ Then run node tools/house/check-winelist.mjs.`);
 	const told = tellReport(list.producers);
 	for (const k of told.verdicts) failures.push(`producer ${k}: the tell ends on a verdict`);
 	for (const k of told.deferrals) failures.push(`producer ${k}: the tell defers to the sommelier`);
+	failures.push(...praiseList(list), ...peopleList(list));
 	if (failures.length) fail(`${failures.length} problem(s), nothing written:\n  ` + failures.join('\n  '));
 	const text = winelistText(list);
 	const bytes = Buffer.byteLength(text);
