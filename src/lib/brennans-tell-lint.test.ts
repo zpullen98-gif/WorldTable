@@ -33,10 +33,10 @@ describe('the producer tells end on a fact or a bridge and defer to nobody', () 
 		expect(tellFaults(`Ask the sommelier about the grapes. ${good}`).deferral).toContain('sommelier');
 	});
 
-	it('holds the producer files to the count left by the first half of Wave 6d', () => {
+	it('holds every producer tell at no verdict closer and no deferral', () => {
 		const merged = mergeProducerFiles(PRODUCER_FILES.map((file: string) => ({ file, data: JSON.parse(readFileSync(file, 'utf8')) }))).producers;
 		const r = tellReport(merged);
-		expect(r.verdicts.length).toBeLessThanOrEqual(164);
-		expect(r.deferrals.length).toBeLessThanOrEqual(56);
+		expect(r.verdicts).toEqual([]);
+		expect(r.deferrals).toEqual([]);
 	});
 });

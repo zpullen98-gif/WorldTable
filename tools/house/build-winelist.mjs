@@ -70,7 +70,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { placeSplitProblems } from './place-lines.mjs';
-import { tellNote } from './tell-lint.mjs';
+import { tellNote, tellReport } from './tell-lint.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(HERE, 'brennans');
@@ -492,12 +492,15 @@ Then run node tools/house/check-winelist.mjs.`);
 	const { list, failures, clashes, notes } = buildWinelist(catalogue, files, pack, { ledger, catalogues, isPast, pending: !!opt['--pending'] });
 	for (const c of clashes) console.log('  clash: ' + c);
 	for (const n of notes) console.log('  note: ' + n);
+	const told = tellReport(list.producers);
+	for (const k of told.verdicts) failures.push(`producer ${k}: the tell ends on a verdict`);
+	for (const k of told.deferrals) failures.push(`producer ${k}: the tell defers to the sommelier`);
 	if (failures.length) fail(`${failures.length} problem(s), nothing written:\n  ` + failures.join('\n  '));
 	const text = winelistText(list);
 	const bytes = Buffer.byteLength(text);
 	if (!opt['--dry']) fs.writeFileSync(outFile, text);
 	console.log(`build-winelist: ${opt['--dry'] ? '(dry, not written) ' : ''}${REL(outFile)}: ${list.entries.length} entries in ${list.sections.length} sections, ${Object.keys(list.producers).length} producers, ${Object.keys(list.places).length} places, ${Object.keys(list.cards).length} with a whole card; ${(list.past || []).reduce((n, g) => n + g.entries.length, 0)} past rows with ${(list.past || []).reduce((n, g) => n + Object.keys(g.cards).length, 0)} past card(s)${list.pending ? `; ${list.pending.length} pending a producer` : ''}; ${clashes.length} clash(es); ${bytes} bytes`);
-	console.log('  ' + tellNote(list.producers) + ' (a report)');
+	console.log('  ' + tellNote(list.producers));
 	const at = letterOf(ledger, catalogue);
 	if (list.pending) for (const n of list.pending) { const e = catalogue.entries.find((x) => x.n === n); console.log(`  pending: entry ${n}, key ${ledger.keys[at][n]}: ${e.name} ${e.vintage} ${e.size} bin ${e.bin || 'none'} $${e.price}`); }
 }
