@@ -1219,6 +1219,27 @@ export function componentProblems(house, hay) {
    problems, each a sentence naming the field. */
 export const PRODUCER_TYPES = ['maker', 'farm', 'fishery', 'origin', 'house'];
 export const PRODUCER_CAPS = { history: 300, fact: 35, note: 60, sayIt: 30, facts: 12, notes: 8, askKitchen: 6 };
+/* A producer mark states facts about the producer (Wave 6c, rows 19 and 20). The Codex is a study tool,
+   never a source a mark cites ("the Codex Wachau" is that code's own name), and what the house pours is
+   computed from the list, never written: no "our", no "by the glass", no count of bottles held. A
+   production figure (9,000 bottles) is a fact about the producer and passes. */
+export const MARK_RULES = [
+	['cites "the Codex" as a source', /\bthe Codex\b(?! Wachau)/i],
+	['says "our": what we pour is computed', /\bours?\b/i],
+	['says "by the glass": what we pour is computed', /\bby the glass\b/i],
+	['counts bottles: what we hold is computed', /(?<![\d,.])\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d{1,2}) (?:(?:half|standard)[- ])?(?:of [\w’]+ )?bottles?\b/i]
+];
+export const markProblems = (text) => MARK_RULES.filter(([, re]) => re.test(String(text || ''))).map(([said, re]) => `${said} ("${String(text).match(re)[0]}")`);
+
+/* The mark rules over the fragments (readFragments' shape), the source every edition is built from:
+   the builder fails on them. The shipped pack is not read here; it follows at its next cut. */
+export function producerMarkProblems(frags) {
+	const out = [];
+	const all = [...(frags.components || []).filter((c) => c.v && c.v.producer).map((c) => [c.v.key, c.v.producer]), ...(frags.producers || []).map((p) => [p.v.component, p.v.producer])];
+	for (const [key, p] of all) for (const [part, text] of producerStrings(p)) for (const said of markProblems(text)) out.push(`${key} producer ${part}: ${said}`);
+	return out;
+}
+
 export function producerProblems(p, folded, prose) {
 	const out = [];
 	if (!p || typeof p !== 'object' || Array.isArray(p)) return ['is not a record'];

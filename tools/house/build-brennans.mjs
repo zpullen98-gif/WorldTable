@@ -92,7 +92,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
-import { americanise, checkArgs, EDITION_TS, editionInFuture, PACK, readFragments, componentsDir, STAGING, stagingNames, stagingOverrideFiles, stagingFragmentFiles, pastProblems, menuProblems, isSidesSection, SHEET_Q, LEFT_Q, sourceText as pageText } from './engine.mjs';
+import { americanise, checkArgs, EDITION_TS, editionInFuture, PACK, readFragments, componentsDir, STAGING, stagingNames, stagingOverrideFiles, stagingFragmentFiles, pastProblems, menuProblems, isSidesSection, SHEET_Q, LEFT_Q, producerMarkProblems, sourceText as pageText } from './engine.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(HERE, 'brennans');
@@ -1679,6 +1679,8 @@ for (const u of clean.disputes) {
    reader and the gates; nothing of them reaches the house. */
 let frags;
 try { frags = readFragments(undefined, stagingFragmentFiles(STAGING_NAMES)); } catch (e) { fail(e.message); }
+const markBad = producerMarkProblems(frags);
+if (markBad.length) fail(`${markBad.length} producer mark problem(s):\n  ${markBad.slice(0, 20).join('\n  ')}`);
 const compIds = new Map();
 const builtComponents = [];
 const fragStr = (x) => typeof x === 'string' && x.trim() !== '';
