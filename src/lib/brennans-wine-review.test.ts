@@ -73,8 +73,9 @@ describe('Brennan’s reviewed wine labels and service', () => {
 	});
 	it('distinguishes Fichet’s foundation from the next generation joining', () => {
 		const w = wine('w-w23cntcx');
-		expect(w.profile!.value).toContain('founded by Francis Fichet in 1976');
-		expect(w.profile!.value).toContain('Pierre Yves joined in 1988');
+		expect(w.profile!.value).toContain('founded by the Fichet family in 1976');
+		// Wave 6d, row 30: the living founder and the next generation are no longer named.
+		expect(text(w)).not.toMatch(/Francis Fichet|Pierre Yves/);
 		expect(text(w)).not.toMatch(/formed in 1988|domaine dates to 1988/);
 	});
 	it('updates edition-owned notes while retaining a personal note and profile', () => {
