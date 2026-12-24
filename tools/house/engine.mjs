@@ -417,7 +417,12 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    research/wave6-keys.evidence.json (keysProblems). Staged chunk wave6-keys folds into overrides.json; at the cut
    two keys were dropped as hedges (the Huet Pétillant's sweetness, the Barbera's oak the card asks to confirm).
    Every lint reads 0. */
-export const EDITION_BUILT_AT = '2026-12-24T00:00:00.000Z';
+/* The 09:00 edition of 24 December 2026 is Wave 6 edition two, Wave 6c: every place line is split into a guest
+   sentence and a note (place-lines.mjs), twenty wine guests join Guest at the table, the producer marks cite no
+   Codex and state no pour, eighteen served wines gain their grapes from the producer and a second source, and one
+   say dictionary (say.json) governs every say field. Staged chunks wave6c-guests and wave6c-grapes fold into
+   overrides.json. Every lint reads 0. */
+export const EDITION_BUILT_AT = '2026-12-24T09:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a

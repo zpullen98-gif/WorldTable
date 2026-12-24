@@ -150543,6 +150543,521 @@
       "value": "Latour: lah-TOOR; Pauillac: poy-YAK; Premier Cru Classé: pruh-MYAY krew klah-SAY.",
       "reason": "Wave 6c, row 33: with Pauillac said one way the two Latours shared a drill stem; the 1946 says its printed rank too",
       "source": "say.json and the printed name"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like Sancerre",
+        "guest": "I usually drink Sancerre. What should I have?",
+        "you": "I have Sancerre by the bottle two ways, Daulny’s 2024 with lime and green apple, and Cotat’s richer Les Monts Damnés. By the glass, our Loire Sauvignon Blanc from Famille Durand is bone dry and zippy, with grapefruit and cut grass. Which way shall we go?",
+        "principle": "Give the thing they asked for first, then the nearest glass, and end on a choice.",
+        "items": [
+          "Domaine Daulny Sancerre 2024",
+          "Pascal Cotat ‘Les Monts Damnés’ Sancerre 2022",
+          "Famille Durand Val de Loire Sauvignon Blanc 2024"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like Chablis, without oak",
+        "guest": "I like Chablis. I can’t stand oaky Chardonnay.",
+        "you": "Then I have just the thing. Louis Michel’s village Chablis sees no oak at all: green apple, lemon and a chalky finish. It’s crisp and light, and lovely with our Bloody Bull Oysters.",
+        "principle": "When a guest refuses oak, name a wine the card says has none.",
+        "items": [
+          "Louis Michel Chablis 2023",
+          "Bloody Bull Oysters"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "A Pinot Grigio drinker",
+        "guest": "We always drink Pinot Grigio. Do you have one?",
+        "you": "I do, by the bottle: Elena Walch from Alto Adige, dry and light, with ripe pear and white pepper. If you’d like a glass first, our Albariño from Galicia is dry and fresh, with lemon and white peach.",
+        "principle": "Say yes plainly when we carry the grape, and offer a glass for the guest who is not ready for a bottle.",
+        "items": [
+          "Elena Walch Pinot Grigio Alto Adige 2025",
+          "Pazo das Brujas Albariño 2025"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like Grüner, something peppery",
+        "guest": "We had Grüner Veltliner in Vienna and loved it. Anything like that?",
+        "you": "Yes, I have Loimer’s Lois from Lower Austria by the bottle. It’s light, crisp and dry, with green apple, lime and white pepper. It was built for food, so shall I pour it through your first courses?",
+        "principle": "Connect the holiday memory to the bottle we hold, in the guest’s own words.",
+        "items": [
+          "Loimer ‘Lois’ Grüner Veltliner 2022"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "A little sweet, not too much",
+        "guest": "I want a white that isn’t bone dry, but not dessert sweet.",
+        "you": "I’d pour you Stein’s Weihwasser Riesling from the Mosel. It’s just off dry, a touch of sweetness against crisp acidity, with pear and lime. By the glass, the Berres Riesling is off dry too.",
+        "principle": "An off dry wine is always called off dry; give a bottle and a glass.",
+        "items": [
+          "Stein ‘Weihwasser’ Riesling Feinherb 2023",
+          "C.H. Berres ‘Old Vines’ Riesling 2022"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Vouvray, but gentle",
+        "guest": "My wife likes Vouvray, the slightly sweet kind.",
+        "you": "I have Huet’s Le Mont demi-sec in a half bottle. It’s gently sweet, with apple, pear and honey, and bright acidity keeps it from feeling heavy. Shall I bring it for the two of you?",
+        "principle": "Demi-sec means gently sweet: say so before the cork comes out.",
+        "items": [
+          "Domaine Huet ‘Le Mont’ Vouvray Demi-Sec 2023 (375 ml)"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "A pink bottle for the table",
+        "guest": "We’d like a rosé for the table, something we know.",
+        "you": "You may know Whispering Angel from Provence: dry, light and refreshing, with white peach and wild strawberry. If you want more body with food, Tempier’s Bandol rosé is dry and savory, with blood orange. Which sounds like your table?",
+        "principle": "Start with the name they know, then offer one step up in body and let them choose.",
+        "items": [
+          "Château d’Esclans ‘Whispering Angel’ Côtes de Provence Rosé 2024",
+          "Domaine Tempier Bandol Rosé 2024"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like Napa Chardonnay",
+        "guest": "We drink Napa Chardonnay at home. What do you have?",
+        "you": "I have Cakebread by the bottle, round and polished, with ripe pear and a touch of vanilla from oak. In a half bottle, Chalk Hill from Sonoma is creamy, with baked apple. By the glass, I’d pour you the Gainey.",
+        "principle": "Answer a home favorite in three sizes: bottle, half bottle and glass.",
+        "items": [
+          "Cakebread Cellars Chardonnay Napa Valley 2023",
+          "Chalk Hill Chardonnay Sonoma County 2021 (375 ml)",
+          "Gainey Estate Vineyards Chardonnay 2023"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Red with no heavy tannin",
+        "guest": "I want a red, but nothing that dries my mouth out.",
+        "you": "Then I’d go to Beaujolais. Coudert’s Fleurie is Gamay, light with soft tannin, red cherry and violet, and it takes a light chill well. Shall I bring it cool?",
+        "principle": "Translate “dries my mouth out” to tannin and name the soft red.",
+        "items": [
+          "Domaine Coudert ‘Clos de la Roilette’ Fleurie 2023"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like Oregon Pinot Noir",
+        "guest": "We love Oregon Pinot Noir. Is there something in that spirit?",
+        "you": "Peay’s Sonoma Coast Pinot Noir is close in spirit: cool vineyard, red and black cherry, floral and fresh. By the glass I have our red Burgundy from Damien Martin, light and silky. Would you like to taste that while you decide?",
+        "principle": "Name the nearest bottle honestly, say where it is from, and offer a glass meanwhile.",
+        "items": [
+          "Peay Vineyards ‘Scallop Shelf’ Sonoma Coast Pinot Noir 2023",
+          "Damien Martin Bourgogne Pinot Noir 2023"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like a Super Tuscan",
+        "guest": "Do you have one of those Tuscan blends, without going all out?",
+        "you": "I’d suggest Guidalberto from Tenuta San Guido, the younger sibling of Sassicaia. It’s Cabernet Sauvignon and Merlot, with blackcurrant, black cherry and a little cedar. It would suit your Roasted Chateaubriand well.",
+        "principle": "Offer the sibling wine by its relationship and never guess at the guest’s budget aloud.",
+        "items": [
+          "Tenuta San Guido ‘Guidalberto’ Toscana 2022",
+          "Roasted Chateaubriand"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like Rioja with the beef",
+        "guest": "I always order Rioja with steak.",
+        "you": "Then CVNE’s Imperial Reserva is for you. It’s mostly Tempranillo aged in oak, with cherry, vanilla spice and leather, and polished tannin. With your Creole Hanger Steak it should be very happy.",
+        "principle": "Keep the guest’s habit and tie it to the dish on the table.",
+        "items": [
+          "CVNE ‘Imperial’ Rioja Reserva 2018",
+          "Creole Hanger Steak"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like a Zinfandel",
+        "guest": "At home we drink big juicy Zinfandel.",
+        "you": "I have Ridge’s Three Valleys, Zinfandel with Petite Sirah and other grapes from Sonoma. It’s juicy, with blackberry, raspberry and black pepper, and soft tannin. Shall I open it?",
+        "principle": "Say it is a blend led by their grape, not a pure varietal.",
+        "items": [
+          "Ridge ‘Three Valleys’ Sonoma County 2023"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "One bottle for duck and fish",
+        "guest": "One of us is having the Duck Confit Waffle and one the Pecan Redfish. One bottle?",
+        "you": "I’d bridge them with Boxler’s Pinot Gris from Alsace, rich and full, with ripe pear and quince. It’s a classic beside the foie gras butter on your waffle, and it’s at home with your redfish. Shall I open it?",
+        "principle": "A split table wants one bottle that suits both plates: say why.",
+        "items": [
+          "Albert Boxler Pinot Gris 2020",
+          "Duck Confit Waffle",
+          "Pecan Redfish"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "One bottle for steak and shrimp",
+        "guest": "She wants the shrimp and grits, I want the hanger steak. Can one bottle do both?",
+        "you": "Yes: our Barbera d’Asti from La Miraja. It’s juicy and medium bodied, with dark cherry, plum and soft tannin. It likes the tomato and spice on her plate and still stands up to your steak.",
+        "principle": "Find the red that likes both sauces and name the reason for each.",
+        "items": [
+          "La Miraja ‘Le Masche’ Barbera d’Asti Superiore 2023",
+          "New Orleans Shrimp & Grits",
+          "Creole Hanger Steak"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Bubbles for an engagement",
+        "guest": "We just got engaged and we’d like a bottle of pink bubbles.",
+        "you": "Congratulations to you both. In a half bottle I have Veuve Fourny’s Premier Cru rosé Champagne, dry, with red currant and strawberry. By the glass, the Sparr rosé is a dry Crémant from Alsace. Which shall I pour?",
+        "principle": "Congratulate first, then name a Champagne and say clearly which wine is not Champagne.",
+        "items": [
+          "Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+          "Pierre Sparr Brut Rosé Crémant d’Alsace NV"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "A sweeter Champagne toast",
+        "guest": "We want Champagne, but my mother finds brut too sharp.",
+        "you": "Then I have Laurent-Perrier’s Harmony, a demi-sec, which means gently sweet. It has ripe pear, apricot and honey, and fine bubbles. I think she’ll enjoy that toast.",
+        "principle": "When brut is too sharp, offer demi-sec and explain the word simply.",
+        "items": [
+          "Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Like Prosecco",
+        "guest": "We drink Prosecco. What bubbles would you give us?",
+        "you": "I’d pour our Argyle from Oregon, a dry sparkling wine made the traditional way. If you’d like Italy, I have Ferrari’s Brut in a half bottle, all Chardonnay, with green apple and citrus. It’s from Trento, not Prosecco.",
+        "principle": "Never call another sparkling wine by the name they asked for.",
+        "items": [
+          "Argyle Brut Willamette Valley 2022",
+          "Ferrari Brut Trento NV (375 ml)"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Sherry with oysters",
+        "guest": "I like a very dry sherry. Anything for the oysters?",
+        "you": "I have La Cigarrera’s Manzanilla in a half bottle, bone dry and light, with green apple, chamomile and a salty edge. With our Louisiana Oysters it’s a happy match.",
+        "principle": "A guest who knows sherry gets the dry one by its own name.",
+        "items": [
+          "La Cigarrera Manzanilla Sanlúcar de Barrameda NV (375 ml)",
+          "Louisiana Oysters"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "scenario:+",
+      "op": "add",
+      "value": {
+        "title": "Something like a tawny Port",
+        "guest": "After dinner my father likes a tawny Port.",
+        "you": "Then I’d offer him Niepoort’s 1997 Colheita, a tawny from a single harvest. It’s sweet and silky, with walnut, caramel and coffee. With the New Orleans Bread Pudding it would make his evening.",
+        "principle": "Explain Colheita as a tawny of one harvest, and give the year.",
+        "items": [
+          "Niepoort Colheita Port 1997 (375 ml)",
+          "New Orleans Bread Pudding"
+        ]
+      },
+      "reason": "Wave 6c, programme H: a wine ask for Guest at the table, answered from served cards",
+      "source": "the cards of the named items in house.json at wave6c 6448feb"
+    },
+    {
+      "target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2024",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Grenache",
+        "Syrah",
+        "Cinsault",
+        "Rolle"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://minuty.com/en-int/products/prestige-rose; https://www.ventealapropriete.com/en/vente/ficheproduit/MHV0020"
+    },
+    {
+      "target": "wine:Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Pinot Noir",
+        "Meunier",
+        "Chardonnay"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://piper-heidsieck.com/en/node/208; https://www.wine.com/product/piper-heidsieck-cuvee-brut/20128"
+    },
+    {
+      "target": "wine:Pommery Rosé Brut NV",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Chardonnay",
+        "Pinot Noir",
+        "Meunier"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://shop.vrankenpommery.com/en/champagne-pommery/gamme-royal/brut-royal/ (the base wine of the rosé); https://www.thedrinksbusiness.com/master-medallists/results/28404/pommery-brut-rose"
+    },
+    {
+      "target": "wine:Delamotte ‘Le Mesnil sur Oger’ Brut NV",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Chardonnay",
+        "Pinot Noir",
+        "Meunier"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://www.champagne-delamotte.com/en/products/brut; https://sf.flatiron-wines.com/collections/grandes-marques-champagne/products/delamotte-champagne-brut-nv"
+    },
+    {
+      "target": "wine:Jansz ‘Premier Cuvée’ Brut Tasmania 2022",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Chardonnay",
+        "Pinot Noir"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://www.jansz.com.au/en/premium-cuvee-nv/JANBRU6.html; https://www.cellars.com.au/?p=38446 (the 2022)"
+    },
+    {
+      "target": "wine:Chapel Down Rosé Brut Kent NV",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Chardonnay",
+        "Pinot Noir",
+        "Meunier",
+        "Pinot Blanc"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://chapeldown.com/cdn/shop/files/Rose_Tech_Sheet_ea607885-fcab-43db-9255-92d96ac694c0.pdf; https://www.marksandspencer.com/food/product/p/fdp20059636"
+    },
+    {
+      "target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Chardonnay",
+        "Pinot Noir",
+        "Meunier"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://www.laurent-perrier.com/en/champagne/harmony/; https://www.ocado.com/products/laurent-perrier-harmony-demi-sec/294777011"
+    },
+    {
+      "target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "Chardonnay",
+        "Pinot Noir"
+      ],
+      "reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+      "source": "https://www.champagne-veuve-fourny.com/en/cuvee/rose/; https://www.wine.com/product/veuve-fourny-et-fils-brut-rose-premier-cru/506191"
+    },
+    {
+      "target": "wine:Dow’s Vintage Port 2000 (375 ml)",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Niepoort Colheita Port 1997 (375 ml)",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Feist Late Bottled Vintage Port 2006",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Sandeman Late Bottled Vintage Port 1999",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Graham’s Vintage Port 2000",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Dow’s Vintage Port 1985",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Graham’s Vintage Port 1983",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Niepoort Vintage Port 1987",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
+    },
+    {
+      "target": "wine:Taylor Fladgate Vintage Port 1977",
+      "field": "grapes",
+      "op": "set",
+      "value": [
+        "a field blend"
+      ],
+      "reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+      "source": "the owner's rule in the review, row 21"
     }
   ]
 }
