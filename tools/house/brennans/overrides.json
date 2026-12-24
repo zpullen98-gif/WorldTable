@@ -695,7 +695,7 @@
       "op": "add",
       "value": {
         "q": "How is the baked apple made?",
-        "a": "A whole apple, peeled and cored, baked until soft under a crumble of rolled oats, pecans, raisins, brown sugar and cinnamon, then glazed with brown sugar and served with sweetened creme fraiche. Warm, soft and cinnamon sweet, a gentle start to the breakfast. The cellar dossier calls its Auslese pairing the strongest block in the book."
+        "a": "A whole apple, peeled and cored, baked until soft under a crumble of rolled oats, pecans, raisins, brown sugar and cinnamon, then glazed with brown sugar and served with sweetened creme fraiche. Warm, soft and cinnamon sweet, a gentle start to the breakfast. The cellar dossier calls its Auslese pairing a strong block in the book."
       },
       "reason": "forThePack",
       "source": "chef-dishes-a-9; dossier-the-cellar section 4.3"
@@ -779,7 +779,7 @@
       "op": "add",
       "value": {
         "q": "Who is Maggie?",
-        "a": "Mushroom Maggie's Farm at St Francisville, run by the same growers since 2018, grows lion's mane, oyster, shiitake and other mushrooms for New Orleans restaurants, but no source links it to Brennan's. Name the farm only after the chef confirms at lineup; until then say 'our mushroom side'."
+        "a": "Mushroom Maggie's Farm at St Francisville, running since 2018, grows lion's mane, oyster, shiitake and other mushrooms for New Orleans restaurants, but no source links it to Brennan's. Name the farm only after the chef confirms at lineup; until then say 'our mushroom side'."
       },
       "reason": "forThePack",
       "source": "gap-sourcing-4; pdf-corrections p32"
@@ -7869,7 +7869,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Maggie's Mushrooms is a dinner side at $12, and the one side whose menu line prints no description at all.\n\nWhat the server knows for certain is the name and the price. Which mushrooms, how they are cooked tonight, and whether butter or stock goes into them are learned at lineup, and the side is described only from what the chef says.\n\nThe guest gets a bowl of the kitchen's mushrooms, cooked as tonight's preparation calls for. They taste earthy and savory.\n\nThe name raises the obvious question. Mushroom Maggie's Farm at St Francisville, grows lion's mane, oyster and other mushrooms for restaurants in Baton Rouge and New Orleans, but no source links it to Brennan's, so the farm is named only after the chef confirms it.\n\nIt is the side to suggest with the Roasted Chateaubriand and the Creole Hanger Steak, and with the Blackened Tofu once the kitchen confirms how the mushrooms are cooked."
+        "a": "Maggie's Mushrooms is a dinner side at $12, and the one side whose menu line prints no description at all.\n\nWhat the server knows for certain is the name and the price. Which mushrooms, how they are cooked tonight, and whether butter or stock goes into them are learned at lineup, and the side is described only from what the chef says.\n\nThe guest gets a bowl of the kitchen's mushrooms, cooked as tonight's preparation calls for. They taste earthy and savory.\n\nThe name raises the obvious question. Mushroom Maggie's Farm at St Francisville grows lion's mane, oyster and other mushrooms for restaurants in Baton Rouge and New Orleans, but no source links it to Brennan's, so the farm is named only after the chef confirms it.\n\nIt is the side to suggest with the Roasted Chateaubriand and the Creole Hanger Steak, and with the Blackened Tofu once the kitchen confirms how the mushrooms are cooked."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it (what it is, how it is made, what the guest sees and tastes, where it comes from, what makes it ours), every fact from the sources named",
       "source": "guide.txt lines 1788-1802; gap-sourcing-4; pdf-corrections p32; the lineup ask on Maggie’s"
@@ -20701,7 +20701,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Bollinger La Grande Année 2015 is the vintage Champagne of Bollinger, $495 on our list, and a first pick for the crawfish meat pies.\n\nBollinger is the family house in Aÿ, a Grand Cru village famous for Pinot Noir. La Grande Année means the big year: it is made only from a harvest the house judges worthy, and this bottle is all 2015. It is Pinot Noir-led with Chardonnay, and every part of it is fermented in oak barrels, which is rare for Champagne and builds depth.\n\nIn the glass it is a deep gold with fine bubbles. It tastes rich and layered, baked apple, hazelnut, honey and spice, held together by firm acidity, with a long finish.\n\nIt is on the list as the vintage step up from the Special Cuvée. With the crawfish meat pies, its depth stands beside the sweet crawfish while its acidity cuts the pastry and the chive rémoulade."
+        "a": "Bollinger La Grande Année 2015 is the vintage Champagne of Bollinger, $495 on our list, and a first pick for the crawfish meat pies.\n\nBollinger is the family house in Aÿ, a Grand Cru village famous for Pinot Noir. La Grande Année means the great year: it is made only from a harvest the house judges worthy, and this bottle is all 2015. It is Pinot Noir-led with Chardonnay, and every part of it is fermented in oak barrels, which is rare for Champagne and builds depth.\n\nIn the glass it is a deep gold with fine bubbles. It tastes rich and layered, baked apple, hazelnut, honey and spice, held together by firm acidity, with a long finish.\n\nIt is on the list as the vintage step up from the Special Cuvée. With the crawfish meat pies, its depth stands beside the sweet crawfish while its acidity cuts the pastry and the chive rémoulade."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=465 (page:binwise-wine-list-2026-10-03.txt line 2414: bin 29566, Bollinger \"La Grande Année\" Brut, 2015, 495; Champagne > Grande Marques); research/bottle-selection-2026-10-04.json bollinger-la-grande-annee-brut-2015 (roles splurge; Crawfish Meat Pies celebration, over $250); research/bottle-facts-cards-a-2026-10-04.json n465; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -20723,7 +20723,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: What does La Grande Année mean?\n\nAnswer: The big year. It is Bollinger’s vintage wine, made only in years the house thinks are great.\n\nAsked: How is it different from the Special Cuvée?\n\nAnswer: It comes from one harvest, 2015, and it is fermented entirely in oak, so it is deeper and more layered.\n\nAsked: Is it ready to drink?\n\nAnswer: It drinks well now; how long it could still age is a question for the sommelier."
+        "a": "Asked: What does La Grande Année mean?\n\nAnswer: The great year. It is Bollinger’s vintage wine, made only in years the house thinks are great.\n\nAsked: How is it different from the Special Cuvée?\n\nAnswer: It comes from one harvest, 2015, and it is fermented entirely in oak, so it is deeper and more layered.\n\nAsked: Is it ready to drink?\n\nAnswer: It drinks well now; how long it could still age is a question for the sommelier."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the person to ask, from the sources named",
       "source": "research/winelist-2026-10-03.json n=465 (page:binwise-wine-list-2026-10-03.txt line 2414: bin 29566, Bollinger \"La Grande Année\" Brut, 2015, 495; Champagne > Grande Marques); research/bottle-selection-2026-10-04.json bollinger-la-grande-annee-brut-2015 (roles splurge; Crawfish Meat Pies celebration, over $250); research/bottle-facts-cards-a-2026-10-04.json n465; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -21394,7 +21394,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Dom Pérignon P2 2006 is the long-aged release of the prestige Champagne most guests know, $1260 on our list among the grandes marques.\n\nDom Pérignon is the prestige Champagne of Moët & Chandon in Épernay, named for the Benedictine monk at the abbey of Hautvillers who helped shape the making of Champagne. It is always a vintage, Chardonnay and Pinot Noir. The house releases each vintage at more than one plénitude, a peak in its life: P2, the second plénitude, is the same wine kept on its lees for many more years before it is disgorged.\n\nIn the glass it is a deep gold with creamy bubbles. The 2006 tastes deep and smoky: toasted brioche, candied citrus, hazelnut and a little smoke, with a very long finish.\n\nIt is on the list for the guest who knows Dom Pérignon and wants its rarest form. It is grand with the oysters, the turtle soup and the lobster."
+        "a": "Dom Pérignon P2 2006 is the long-aged release of Dom Pérignon, $1260 on our list among the grandes marques.\n\nDom Pérignon is the prestige Champagne of Moët & Chandon in Épernay, named for the Benedictine monk at the abbey of Hautvillers who helped shape the making of Champagne. It is always a vintage, Chardonnay and Pinot Noir. The house releases each vintage at more than one plénitude, a peak in its life: P2, the second plénitude, is the same wine kept on its lees for many more years before it is disgorged.\n\nIn the glass it is a deep gold with creamy bubbles. The 2006 tastes deep and smoky: toasted brioche, candied citrus, hazelnut and a little smoke, with a very long finish.\n\nIt is on the list for the guest who knows Dom Pérignon and wants its rarest form. It is grand with the oysters, the turtle soup and the lobster."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=495 (page:binwise-wine-list-2026-10-03.txt line 2564: bin 34108, Dom Pérignon \" P2\" Brut, 2006, 1260; Champagne > Grande Marques); research/bottle-selection-2026-10-04.json dom-perignon-p2-brut-2006 (roles famous); research/bottle-facts-cards-a-2026-10-04.json n495; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -27648,7 +27648,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Domaine Paul Pillot Le Charmois 2022 is a Saint-Aubin Premier Cru, $215, filed under Burgundy white, Saint-Aubin Premier Cru, and the sweet spot bottle for the Louisiana crab claws.\n\nDomaine Paul Pillot is a family estate in Chassagne-Montrachet, in the Côte de Beaune. Saint-Aubin is the hillside village tucked behind Puligny and Chassagne, and its higher-rated slopes are rated Premier Cru; Le Charmois is one of them, close to the boundary with Puligny. White Burgundy lovers know Saint-Aubin as the place to find the Puligny style at a gentler price.\n\nIn the glass it is pale gold. It tastes of lemon, white peach and toasted hazelnut, with a chalky snap and bright acidity.\n\nIt is on the list as a Premier Cru in the sweet spot. With the crab claws, its nutty notes meet the warm brown butter vinaigrette, and its chalk and acidity keep the sweet crab and fines herbes fresh."
+        "a": "Domaine Paul Pillot Le Charmois 2022 is a Saint-Aubin Premier Cru, $215, filed under Burgundy white, Saint-Aubin Premier Cru, and the sweet spot bottle for the Louisiana crab claws.\n\nDomaine Paul Pillot is a family estate in Chassagne-Montrachet, in the Côte de Beaune. Saint-Aubin is the hillside village tucked behind Puligny and Chassagne, and some of its slopes are rated Premier Cru; Le Charmois is one of them, close to the boundary with Puligny. White Burgundy lovers know Saint-Aubin as the place to find the Puligny style at a gentler price.\n\nIn the glass it is pale gold. It tastes of lemon, white peach and toasted hazelnut, with a chalky snap and bright acidity.\n\nIt is on the list as a Premier Cru in the sweet spot. With the crab claws, its nutty notes meet the warm brown butter vinaigrette, and its chalk and acidity keep the sweet crab and fines herbes fresh."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=875 (page:binwise-wine-list-2026-10-03.txt line 4523: bin 2174, Domaine Paul Pillot \"Le Charmois\", 2022, 215; France ~ Burgundy ~ White > Saint-Aubin Premier Cru); research/bottle-selection-2026-10-04.json domaine-paul-pillot-le-charmois-2022 (roles classic; Louisiana Crab Claws sweet spot, $100 to $250); research/bottle-facts-cards-a-2026-10-04.json n875; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -27769,7 +27769,7 @@
       "op": "add",
       "value": {
         "q": "How do I sell it?",
-        "a": "Offer the Carillon to a couple celebrating at dinner who start with the crab claws, or to a guest who asks for Puligny-Montrachet. It carries on beautifully to the redfish. For the Leflaive name in Puligny, the Leflaive 2016 is beside it. Say: “For a celebration, Carillon Puligny-Montrachet: classic Puligny, toasty and fresh, and it mirrors the brown butter on the claws.”"
+        "a": "Offer the Carillon to a couple celebrating at dinner who start with the crab claws, or to a guest who asks for Puligny-Montrachet. It carries on beautifully to the redfish. For the Leflaive name, the 2016 is beside it. Say: “For a celebration, Carillon Puligny-Montrachet: classic Puligny, toasty and fresh, and it mirrors the brown butter on the claws.”"
       },
       "reason": "Study notes, coaching: when, to whom and with what to suggest it, and one line to say, from the sources named",
       "source": "research/winelist-2026-10-03.json n=926 (page:binwise-wine-list-2026-10-03.txt line 4784: bin 34233, François Carillon, 2022, 275; France ~ Burgundy ~ White > Puligny-Montrachet); research/bottle-selection-2026-10-04.json francois-carillon-2022 (roles splurge; Louisiana Crab Claws celebration, over $250); research/bottle-facts-cards-a-2026-10-04.json n926; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -28418,7 +28418,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Domaine Coche-Dury Bourgogne Blanc 2022 is the regional white of the Coche-Dury estate, $690, filed under Burgundy white, Bourgogne.\n\nDomaine Coche-Dury is a family estate in Meursault, now run by Raphaël Coche after his father, Jean-François Coche-Dury. Its wines are among scarce, and collectors look for them. Bourgogne Blanc is the regional appellation, the humblest label in Burgundy, but Coche-Dury makes it with the same care as its Grand Cru, which is why the bottle is priced far above any other Bourgogne.\n\nIn the glass it is pale gold. It tastes flinty and reductive: lemon, hazelnut and a struck-match note, taut and long.\n\nIt is on the list for the collector who wants a taste of the estate. Pour it with simple, pure seafood, the crab claws, the redfish or the oysters, so nothing hides it."
+        "a": "Domaine Coche-Dury Bourgogne Blanc 2022 is the regional white of the Coche-Dury estate, $690, filed under Burgundy white, Bourgogne.\n\nDomaine Coche-Dury is a family estate in Meursault, now run by Raphaël Coche after his father, Jean-François Coche-Dury. Its wines are scarce, and collectors look for them. Bourgogne Blanc is the regional appellation, the humblest label in Burgundy, but Coche-Dury makes it with the same care as its Grand Cru, which is why the bottle is priced far above any other Bourgogne.\n\nIn the glass it is pale gold. It tastes flinty and reductive: lemon, hazelnut and a struck-match note, taut and long.\n\nIt is on the list for the collector who wants a taste of the estate. Pour it with simple, pure seafood, the crab claws, the redfish or the oysters, so nothing hides it."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=675 (page:binwise-wine-list-2026-10-03.txt line 3495: bin 34216, Domaine Coche-Dury, 2022, 690; France ~ Burgundy ~ White > Bourgogne); research/bottle-selection-2026-10-04.json domaine-coche-dury-2022 (roles famous); research/bottle-facts-cards-a-2026-10-04.json n675; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -29619,7 +29619,7 @@
         "serve": "Serve 50 to 54°F in a white Burgundy bowl. Ice bucket between pours, briefly. No decanting.",
         "say": "Sandhi: SAHN-dee; Sta. Rita Hills: SAN-tah REE-tah hills.",
         "why": "The value bottle for the pecan Gulf fish: Sta. Rita Hills texture for crab and cauliflower purée, acidity for the fish.",
-        "origin": "Sandhi is a Santa Barbara County winery founded by a sommelier with a winemaker, known for fresh, restrained Chardonnay.",
+        "origin": "Sandhi is a Santa Barbara County winery founded by a sommelier and a winemaker, known for fresh, restrained Chardonnay.",
         "parts": {
           "main": "Chardonnay from the cool Sta. Rita Hills, Santa Barbara",
           "technique": "restrained, Burgundian style California Chardonnay",
@@ -29643,7 +29643,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Sandhi Chardonnay Sta. Rita Hills 2021 is a cool climate California white, $75, filed under United States Chardonnay, Central Coast, and the value bottle for the pecan Gulf fish.\n\nSandhi is a Santa Barbara County winery founded by a sommelier with a winemaker, known for fresh, restrained wines. The Sta. Rita Hills is a cool appellation close to the Pacific, where ocean fog and wind keep Chardonnay bright.\n\nIn the glass it is pale gold. It tastes of lemon, white peach and a little hazelnut, fresh but creamy, with bright acidity: California fruit in a Burgundian style.\n\nIt is on the list for the guest who likes Chardonnay but not a heavy one. With the pecan Gulf fish, its texture meets the lump crab and the cauliflower purée, and its acidity keeps the flaky fish light against the pecan bordelaise."
+        "a": "Sandhi Chardonnay Sta. Rita Hills 2021 is a cool climate California white, $75, filed under United States Chardonnay, Central Coast, and the value bottle for the pecan Gulf fish.\n\nSandhi is a Santa Barbara County winery founded by a sommelier and a winemaker, known for fresh, restrained wines. The Sta. Rita Hills is a cool appellation close to the Pacific, where ocean fog and wind keep Chardonnay bright.\n\nIn the glass it is pale gold. It tastes of lemon, white peach and a little hazelnut, fresh but creamy, with bright acidity: California fruit in a Burgundian style.\n\nIt is on the list for the guest who likes Chardonnay but not a heavy one. With the pecan Gulf fish, its texture meets the lump crab and the cauliflower purée, and its acidity keeps the flaky fish light against the pecan bordelaise."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=1357 (page:binwise-wine-list-2026-10-03.txt line 7035: bin 13382, Sandhi Sta. Rita Hills, 2021, 75; United States ~ Chardonnay > California > Central Coast); research/bottle-selection-2026-10-04.json sandhi-sta-rita-hills-2021 (roles value; Pecan Gulf Fish value, under $100); research/bottle-facts-cards-a-2026-10-04.json n1357; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -29665,7 +29665,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: Is it buttery?\n\nAnswer: It is creamy but fresh, in a restrained style; it is not a heavy, oaky Chardonnay.\n\nAsked: Where is the Sta. Rita Hills?\n\nAnswer: In Santa Barbara County, close to the Pacific; the ocean keeps it cool, so the wines stay bright.\n\nAsked: Who makes it?\n\nAnswer: Sandhi, founded by a sommelier with a winemaker."
+        "a": "Asked: Is it buttery?\n\nAnswer: It is creamy but fresh, in a restrained style; it is not a heavy, oaky Chardonnay.\n\nAsked: Where is the Sta. Rita Hills?\n\nAnswer: In Santa Barbara County, close to the Pacific; the ocean keeps it cool, so the wines stay bright.\n\nAsked: Who makes it?\n\nAnswer: Sandhi, founded by a sommelier and a winemaker."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the person to ask, from the sources named",
       "source": "research/winelist-2026-10-03.json n=1357 (page:binwise-wine-list-2026-10-03.txt line 7035: bin 13382, Sandhi Sta. Rita Hills, 2021, 75; United States ~ Chardonnay > California > Central Coast); research/bottle-selection-2026-10-04.json sandhi-sta-rita-hills-2021 (roles value; Pecan Gulf Fish value, under $100); research/bottle-facts-cards-a-2026-10-04.json n1357; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -30448,7 +30448,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: What is Assyrtiko?\n\nAnswer: The white grape of Santorini, bone dry and high in acidity even in the hot sun.\n\nAsked: What does Wild Ferment mean?\n\nAnswer: It is fermented with the native yeasts on the grapes, which adds texture and depth.\n\nAsked: Why does it taste salty?\n\nAnswer: The island’s volcanic soil and the sea air give Santorini whites a salty, flinty edge."
+        "a": "Asked: What is Assyrtiko?\n\nAnswer: The main white grape of Santorini, bone dry and high in acidity even in the hot sun.\n\nAsked: What does Wild Ferment mean?\n\nAnswer: It is fermented with the native yeasts on the grapes, which adds texture and depth.\n\nAsked: Why does it taste salty?\n\nAnswer: The island’s volcanic soil and the sea air give Santorini whites a salty, flinty edge."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the person to ask, from the sources named",
       "source": "research/winelist-2026-10-03.json n=1289 (page:binwise-wine-list-2026-10-03.txt line 6683: bin 1423, Gai'a \"Wild Ferment\" Assyrtiko Santorini, 2023, 110; Italy & Greece ~ White > Greece); research/bottle-selection-2026-10-04.json gai-a-wild-ferment-assyrtiko-santorini-2023 (roles classic, anchor; Gulf Fish en Papillote sweet spot, $100 to $250); research/bottle-facts-cards-a-2026-10-04.json n1289; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -31598,7 +31598,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Kongsgaard Chardonnay Napa Valley 2016 is a cult California white with bottle age, $280, filed under United States Chardonnay, Napa Valley, and the celebration bottle for the pecan Gulf fish.\n\nKongsgaard is the family winery of the Kongsgaard family in Napa, whose Chardonnays are made in small amounts. They are made in small amounts in a rich, long-aging style; how this one is made and aged is a question for the sommelier. The 2016 has had years in bottle.\n\nIn the glass it is a deep gold. It tastes of lemon curd, baked pear, hazelnut and honey with a smoky, savory depth, rich and layered yet fresh, with a very long finish.\n\nIt is on the list for the Chardonnay collector. With the pecan fish, its power stands up to the pecan bordelaise and the lump crab, and it is grand with the BBQ lobster."
+        "a": "Kongsgaard Chardonnay Napa Valley 2016 is a cult California white with bottle age, $280, filed under United States Chardonnay, Napa Valley, and the celebration bottle for the pecan Gulf fish.\n\nKongsgaard is the Kongsgaard family’s winery in Napa, whose Chardonnays are made in small amounts. They are made in small amounts in a rich, long-aging style; how this one is made and aged is a question for the sommelier. The 2016 has had years in bottle.\n\nIn the glass it is a deep gold. It tastes of lemon curd, baked pear, hazelnut and honey with a smoky, savory depth, rich and layered yet fresh, with a very long finish.\n\nIt is on the list for the Chardonnay collector. With the pecan fish, its power stands up to the pecan bordelaise and the lump crab, and it is grand with the BBQ lobster."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=1337 (page:binwise-wine-list-2026-10-03.txt line 6933: bin 123232, Kongsgaard Napa Valley, 2016, 280; United States ~ Chardonnay > California > Napa Valley); research/bottle-selection-2026-10-04.json kongsgaard-napa-valley-2016 (roles splurge; Pecan Gulf Fish celebration, over $250); research/bottle-facts-cards-a-2026-10-04.json n1337; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -31721,7 +31721,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Franz Hirtzberger Honivogl Smaragd 2022 is a grand Austrian Grüner Veltliner, $320, filed under Austria and Hungary, Wachau, and the celebration bottle for the Eggs Sardou.\n\nFranz Hirtzberger is a family estate in Spitz, at the western end of the Wachau, the steep, terraced Danube valley that makes dry Grüner Veltliner and Riesling. Honivogl is its Grüner Veltliner vineyard. Smaragd, named for the emerald lizards that sun themselves on the terraces, is the Wachau’s ripest category of dry wine.\n\nIn the glass it is gold. It tastes of ripe pear, quince and white pepper with honeyed spice and stone, rich and powerful yet dry, with a long finish.\n\nIt is on the list as Grüner Veltliner at its grandest. With the Sardou, it has the weight for the Parmesan creamed spinach and the Choron sauce, and like every Grüner it is at ease with artichoke."
+        "a": "Franz Hirtzberger Honivogl Smaragd 2022 is a grand Austrian Grüner Veltliner, $320, filed under Austria and Hungary, Wachau, and the celebration bottle for the Eggs Sardou.\n\nFranz Hirtzberger is a family estate in Spitz, at the western end of the Wachau, the steep, terraced Danube valley that makes dry Grüner Veltliner and Riesling. Honivogl is one of its Grüner Veltliner vineyards. Smaragd, named for the emerald lizards that sun themselves on the terraces, is the Wachau’s ripest category of dry wine.\n\nIn the glass it is gold. It tastes of ripe pear, quince and white pepper with honeyed spice and stone, rich and powerful yet dry, with a long finish.\n\nIt is on the list as Grüner Veltliner at its grandest. With the Sardou, it has the weight for the Parmesan creamed spinach and the Choron sauce, and like every Grüner it is at ease with artichoke."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=1201 (page:binwise-wine-list-2026-10-03.txt line 6215: bin 287232, Franz Hirtzberger \"Honivogl\" Smaragd Grüner Veltliner, 2022, 320; Austria & Hungary > Wachau); research/bottle-selection-2026-10-04.json franz-hirtzberger-honivogl-smaragd-gruner-veltliner-2022 (roles splurge; Eggs Sardou celebration, over $250); research/bottle-facts-cards-a-2026-10-04.json n1201; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -32284,7 +32284,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Domaine du Pélican Vin Jaune 2016 is the rarity of the Jura, $655, filed under France, Other White, Savoie and Jura, and the celebration bottle for the turtle soup.\n\nDomaine du Pélican is an estate in Arbois, in the Jura mountains of eastern France, founded by the d’Angerville family of Volnay in Burgundy. Vin Jaune, yellow wine, is made from the Savagnin grape and aged at least six years in barrel without topping up, under a veil of yeast that forms on the surface, much as fino sherry ages under flor. It is traditionally sold in a small bottle called a clavelin.\n\nIn the glass it is a deep yellow gold. It tastes of walnut, curry spice, dried apple and almond, with a salty, savory tang, dry, powerful and endless.\n\nIt is on the list for the turtle soup. The soup is finished with aged sherry, and this wine mirrors that nutty, savory character exactly."
+        "a": "Domaine du Pélican Vin Jaune 2016 is a rarity of the Jura, $655, filed under France, Other White, Savoie and Jura, and the celebration bottle for the turtle soup.\n\nDomaine du Pélican is an estate in Arbois, in the Jura mountains of eastern France, founded by the d’Angerville family of Volnay in Burgundy. Vin Jaune, yellow wine, is made from the Savagnin grape and aged at least six years in barrel without topping up, under a veil of yeast that forms on the surface, much as fino sherry ages under flor. It is traditionally sold in a small bottle called a clavelin.\n\nIn the glass it is a deep yellow gold. It tastes of walnut, curry spice, dried apple and almond, with a salty, savory tang, dry, powerful and endless.\n\nIt is on the list for the turtle soup. The soup is finished with aged sherry, and this wine mirrors that nutty, savory character exactly."
       },
       "reason": "Study notes, the description: what a master tells a new Brennan’s server who asks about it, every fact from the sources named",
       "source": "research/winelist-2026-10-03.json n=1167 (page:binwise-wine-list-2026-10-03.txt line 6034: bin 32816, Domaine du Pélican Vin Jaune Arbois, 2016, 655; France ~ Other ~ White > Savoie & Jura); research/bottle-selection-2026-10-04.json domaine-du-pelican-vin-jaune-arbois-2016 (roles splurge; Turtle Soup celebration, over $250); research/bottle-facts-cards-a-2026-10-04.json n1167; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -32295,7 +32295,7 @@
       "op": "add",
       "value": {
         "q": "How do I sell it?",
-        "a": "Offer the Vin Jaune to a guest celebrating who orders the turtle soup and loves unusual wines, to a sherry lover, or with the cheese board. It is the sommelier’s liveliest pairing on the menu; bring them over if you can. Say: “Vin Jaune from the Jura ages under yeast like sherry: walnut and spice, and it mirrors the sherry in the turtle soup.”"
+        "a": "Offer the Vin Jaune to a guest celebrating who orders the turtle soup and loves unusual wines, to a sherry lover, or with the cheese board. It is the sommelier’s pairing on the menu; bring them over if you can. Say: “Vin Jaune from the Jura ages under yeast like sherry: walnut and spice, and it mirrors the sherry in the turtle soup.”"
       },
       "reason": "Study notes, coaching: when, to whom and with what to suggest it, and one line to say, from the sources named",
       "source": "research/winelist-2026-10-03.json n=1167 (page:binwise-wine-list-2026-10-03.txt line 6034: bin 32816, Domaine du Pélican Vin Jaune Arbois, 2016, 655; France ~ Other ~ White > Savoie & Jura); research/bottle-selection-2026-10-04.json domaine-du-pelican-vin-jaune-arbois-2016 (roles splurge; Turtle Soup celebration, over $250); research/bottle-facts-cards-a-2026-10-04.json n1167; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -32430,7 +32430,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: Haut-Brion makes a white?\n\nAnswer: Yes, in tiny amounts, from Sémillon and Sauvignon Blanc, and very little of this dry white is made, so tell the guest it is rare.\n\nAsked: Why so expensive?\n\nAnswer: Very little is made, collectors around the world seek it, and it ages for decades.\n\nAsked: Should it be decanted?\n\nAnswer: A young bottle can be; the sommelier will decide how to open it."
+        "a": "Asked: Haut-Brion makes a white?\n\nAnswer: Yes, in tiny amounts, from Sémillon and Sauvignon Blanc, and very little of this dry white is made.\n\nAsked: Why so expensive?\n\nAnswer: Very little is made, collectors around the world seek it, and it ages for decades.\n\nAsked: Should it be decanted?\n\nAnswer: A young bottle can be; the sommelier will decide how to open it."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the person to ask, from the sources named",
       "source": "research/winelist-2026-10-03.json n=1155 (page:binwise-wine-list-2026-10-03.txt line 5970: bin 29921, Château Haut-Brion Pessac-Léognan, 2019, 2500; France ~ Other ~ White > Bordeaux); research/bottle-selection-2026-10-04.json chateau-haut-brion-pessac-leognan-2019 (roles famous); research/bottle-facts-cards-a-2026-10-04.json n1155; guide.txt lines 2255-2290 (the sparkling and Coravin serve) and 2700-2716 (the wine program)"
@@ -32891,7 +32891,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Jean Foillard's Morgon Côte du Py 2022 is the sweet spot bottle with the New Orleans Shrimp & Grits: bin 28362, $115.\n\nFoillard, fwah-YAR, farms in Villié-Morgon and is one of the growers who led Beaujolais back to natural, whole-bunch Gamay with native yeasts. Morgon is one of the ten crus, and the Côte du Py, koht dew PEE, is the hill at its center, its slope.\n\nIn the glass it is deeper in color than most Beaujolais. It tastes of dark cherry and plum with a savory, stony edge, medium in body, with soft but present tannin and a long, fresh finish.\n\nIt is here as the step up from the Clos de la Roilette. Where the Fleurie is bright and light, the Côte du Py has the depth to meet smoky tasso and the fried pimento cheese grit cake, and its tannin still stays gentle enough for the Creole sauce and spice."
+        "a": "Jean Foillard's Morgon Côte du Py 2022 is the sweet spot bottle with the New Orleans Shrimp & Grits: bin 28362, $115.\n\nFoillard, fwah-YAR, farms in Villié-Morgon and is one of the growers who led Beaujolais back to natural, whole-bunch Gamay with native yeasts. Morgon is one of the ten crus, and the Côte du Py, koht dew PEE, is the hill at its center.\n\nIn the glass it is deeper in color than most Beaujolais. It tastes of dark cherry and plum with a savory, stony edge, medium in body, with soft but present tannin and a long, fresh finish.\n\nIt is here as the step up from the Clos de la Roilette. Where the Fleurie is bright and light, the Côte du Py has the depth to meet smoky tasso and the fried pimento cheese grit cake, and its tannin still stays gentle enough for the Creole sauce and spice."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 2181 (page:binwise-wine-list-2026-10-03.txt line 11307: bin 28362, Jean Foillard \"Côte du Py\" Morgon, 2022, 750ml, 115); research/bottle-selection-2026-10-04.json (cards-b, roles classic); research/bottle-facts-cards-b-2026-10-04.json n 2181"
@@ -33511,7 +33511,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Domaine Georges Roumier's Clos de la Bussière 2014, a Morey-Saint-Denis Premier Cru, is the celebration bottle with the Blackened Tofu: bin 287142, $320.\n\nRoumier, roo-MYAY, is a family domaine in Chambolle-Musigny making small amounts; its Grand Crus are hard to find anywhere. The Clos de la Bussière, kloh duh lah bew-SYAIR, is a walled Premier Cru in neighboring Morey-Saint-Denis that Roumier owns alone, a monopole.\n\nAt twelve years it is a deep ruby turning garnet. It tastes of dark cherry and plum with earth, iron and spice, firm but silky tannin and real depth, a more rustic, earthy side of Roumier than its Chambolle wines.\n\nIt is here because it is the gentlest way into the Roumier family, and because its earthy depth is made for umami: the preserved shiitakes and rice grits meet it head on, and the silk carries the blackened spice."
+        "a": "Domaine Georges Roumier's Clos de la Bussière 2014, a Morey-Saint-Denis Premier Cru, is the celebration bottle with the Blackened Tofu: bin 287142, $320.\n\nRoumier, roo-MYAY, is a family domaine in Chambolle-Musigny making small amounts; its Grand Crus are hard to find anywhere. The Clos de la Bussière, kloh duh lah bew-SYAIR, is a walled Premier Cru in neighboring Morey-Saint-Denis that Roumier owns alone, a monopole.\n\nAt twelve years it is a deep ruby turning garnet. It tastes of dark cherry and plum with earth, iron and spice, firm but silky tannin and real depth, a more rustic, earthy side of Roumier than its Chambolle wines.\n\nIt is here because it is the gentlest way into Roumier’s wines, and because its earthy depth is made for umami: the preserved shiitakes and rice grits meet it head on, and the silk carries the blackened spice."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 1673 (page:binwise-wine-list-2026-10-03.txt line 8691: bin 287142, Domaine Georges Roumier \"Clos de la Bussière\", 2014, 750ml, 320); research/bottle-selection-2026-10-04.json (cards-b, roles splurge); research/bottle-facts-cards-b-2026-10-04.json n 1673"
@@ -34007,7 +34007,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "The Domaine de la Romanée-Conti Echézeaux Grand Cru 2015 is the gentlest priced red from the domaine on our list: bin 26733, $1650.\n\nThe Domaine de la Romanée-Conti, which guests often call DRC, is in Vosne-Romanée and makes only Grand Cru reds and white. It owns the whole of two Grand Crus, Romanée-Conti and La Tâche, and parcels in others, Echézeaux, eh-shay-ZOH, among them. The domaine works with whole bunches, which gives its reds a spicy, lifted freshness.\n\nAt eleven years it is a bright, medium ruby. It tastes of red and black cherry, rose and spice, silky and lifted, the most open of the domaine's reds when young.\n\nIt is here because guests ask for DRC by name, and the Echézeaux is the way in. The list carries the domaine's Romanée-Conti, La Tâche, Romanée-Saint-Vivant and others above it; this is the bottle for a guest who wants the name for a milestone."
+        "a": "The Domaine de la Romanée-Conti Echézeaux Grand Cru 2015 is the gentlest priced red from the domaine on our list: bin 26733, $1650.\n\nThe Domaine de la Romanée-Conti, which guests often call DRC, is in Vosne-Romanée. It owns the whole of two Grand Crus, Romanée-Conti and La Tâche, and parcels in others, Echézeaux, eh-shay-ZOH, among them. The domaine works with whole bunches, which gives its reds a spicy, lifted freshness.\n\nAt eleven years it is a bright, medium ruby. It tastes of red and black cherry, rose and spice, silky and lifted, the most open of the domaine's reds when young.\n\nIt is here because guests ask for DRC by name, and the Echézeaux is the way in. The list carries the domaine's Romanée-Conti, La Tâche, Romanée-Saint-Vivant and others above it; this is the bottle for a guest who wants the name for a milestone."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 1800 (page:binwise-wine-list-2026-10-03.txt line 9342: bin 26733, Domaine de la Romanée-Conti, 2015, 750ml, 1650); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 1800"
@@ -34029,7 +34029,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: What is DRC?\n\nAnswer: The Domaine de la Romanée-Conti in Vosne-Romanée.\n\nAsked: Is this the Romanée-Conti wine?\n\nAnswer: No, this is the domaine's Echézeaux; the Romanée-Conti itself is on the list at a much higher price.\n\nAsked: Why is it so expensive?\n\nAnswer: Tiny quantities and worldwide demand; the domaine's reds are all Grand Cru, so there is never much."
+        "a": "Asked: What is DRC?\n\nAnswer: The Domaine de la Romanée-Conti in Vosne-Romanée.\n\nAsked: Is this the Romanée-Conti wine?\n\nAnswer: No, this is the domaine's Echézeaux; the Romanée-Conti itself is on the list at a much higher price.\n\nAsked: Why is it so expensive?\n\nAnswer: Tiny quantities and worldwide demand. This is the domaine’s Echézeaux Grand Cru, and our bottle is the 2015."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the sommelier to ask",
       "source": "research/winelist-2026-10-03.json entry 1800 (page:binwise-wine-list-2026-10-03.txt line 9342: bin 26733, Domaine de la Romanée-Conti, 2015, 750ml, 1650); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 1800"
@@ -34106,7 +34106,7 @@
         "goesWith": "Beef and game: the Roasted Chateaubriand, duck, lamb and venison, at a celebration dinner.",
         "serve": "Serve 60 to 63°F in a large Burgundy bowl. Young for its kind; the sommelier will likely decant it an hour ahead.",
         "say": "Armand Rousseau: ar-MAHN roo-SOH; Clos Saint-Jacques: kloh san ZHAHK; Gevrey-Chambertin: zheh-VRAY shahm-bair-TAN.",
-        "why": "A famous name guests ask for: Rousseau is a family name of Gevrey-Chambertin, and the Clos Saint-Jacques is one of its wines.",
+        "why": "A famous name guests ask for: Rousseau is a family estate of Gevrey-Chambertin, and the Clos Saint-Jacques is one of its wines.",
         "origin": "Domaine Armand Rousseau is the family domaine in Gevrey-Chambertin that made the village's name, with holdings in Chambertin and the Clos Saint-Jacques among others.",
         "parts": {
           "main": "Pinot Noir from the Clos Saint-Jacques, Gevrey-Chambertin Premier Cru",
@@ -34153,7 +34153,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: Why is a Premier Cru priced like this?\n\nAnswer: The Clos Saint-Jacques is ranked by many beside the Grand Crus, and Rousseau is a family name of Gevrey-Chambertin.\n\nAsked: Is the 2019 ready?\n\nAnswer: It is young; the sommelier will decant it so it opens.\n\nAsked: Do you have Rousseau's Chambertin?\n\nAnswer: The list I have prints the Clos Saint-Jacques and a Santenay under the Rousseau name; I will ask the sommelier."
+        "a": "Asked: Why is a Premier Cru priced like this?\n\nAnswer: The Clos Saint-Jacques is ranked by many beside the Grand Crus, and Rousseau is a family estate of Gevrey-Chambertin.\n\nAsked: Is the 2019 ready?\n\nAnswer: It is young; the sommelier will decant it so it opens.\n\nAsked: Do you have Rousseau's Chambertin?\n\nAnswer: The list I have prints the Clos Saint-Jacques and a Santenay under the Rousseau name; I will ask the sommelier."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the sommelier to ask",
       "source": "research/winelist-2026-10-03.json entry 1573 (page:binwise-wine-list-2026-10-03.txt line 8181: bin 23651, Domaine Armand Rousseau \"Clos Saint Jacques\", 2019, 750ml, 2300); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 1573"
@@ -34379,7 +34379,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Romanée-Conti Grand Cru 2014 from the Domaine de la Romanée-Conti is on our list: bin 28538, $12500.\n\nThe vineyard, roh-mah-NAY kohn-TEE, lies in Vosne-Romanée and covers under two hectares. The domaine owns all of it and takes its name from it; the other monopole, La Tâche, lies beside it. So little is made each year that a bottle is rare anywhere, and the domaine sells it in very small allocations.\n\nAt twelve years it is a medium, glowing ruby. It tastes of red and black fruit, rose, spice and earth, weightless and silky, with a finish that goes on and on: from a single walled vineyard.\n\nIt is on the list because Brennan's keeps a cellar that collectors travel for, and the list carries Romanée-Conti in several vintages. It is an evening in itself. If a guest asks, take it seriously, confirm the bottle with the sommelier and let the sommelier lead."
+        "a": "Romanée-Conti Grand Cru 2014 from the Domaine de la Romanée-Conti is on our list: bin 28538, $12500.\n\nThe vineyard, roh-mah-NAY kohn-TEE, lies in Vosne-Romanée and covers under two hectares. The domaine owns all of it and takes its name from it; the other monopole, La Tâche, lies beside it. So little is made each year that a bottle is rare anywhere, and the domaine sells it in very small allocations.\n\nAt twelve years it is a medium, glowing ruby. It tastes of red and black fruit, rose, spice and earth, weightless and silky, with a finish that goes on and on.\n\nIt is on the list because Brennan's keeps a cellar that collectors travel for, and the list carries Romanée-Conti in several vintages. It is an evening in itself. If a guest asks, take it seriously, confirm the bottle with the sommelier and let the sommelier lead."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 1856 (page:binwise-wine-list-2026-10-03.txt line 9630: bin 28538, Domaine de la Romanée-Conti, 2014, 750ml, 12500); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 1856"
@@ -34401,7 +34401,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: Why does it cost so much?\n\nAnswer: The vineyard is under two hectares, so very little is made, and it is demand far outruns it.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; the sommelier will confirm what is in the cellar tonight.\n\nAsked: What should we eat with it?\n\nAnswer: Something simple and fine, roast squab or duck; the sommelier and the kitchen can help."
+        "a": "Asked: Why does it cost so much?\n\nAnswer: The vineyard is under two hectares, so very little is made, and demand far outruns it.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; the sommelier will confirm what is in the cellar tonight.\n\nAsked: What should we eat with it?\n\nAnswer: Something simple and fine, roast squab or duck; the sommelier and the kitchen can help."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the sommelier to ask",
       "source": "research/winelist-2026-10-03.json entry 1856 (page:binwise-wine-list-2026-10-03.txt line 9630: bin 28538, Domaine de la Romanée-Conti, 2014, 750ml, 12500); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 1856"
@@ -35886,7 +35886,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Château Cheval Blanc 2008 is the Right Bank bottle on our list: bin 288242, $1450.\n\nCheval Blanc, shuh-VAL BLAHN, is a Saint-Émilion estate right on the border with Pomerol. It was ranked Premier Grand Cru Classé A, the top rank of Saint-Émilion, when this vintage was made, as the list prints. It is unusual in Bordeaux for leading with Cabernet Franc, with Merlot, which gives it perfume and freshness.\n\nAt eighteen years it is a mature ruby with garnet at the rim. It tastes of red and black fruit, violet, mint and spice, silky, fresh and very long.\n\nIt is here because collectors ask for it as they ask for the first growths, and it is the Right Bank's answer to them. It suits duck, lamb and veal, and a guest who prefers silk to power. The list carries it in many vintages, so the 2008 is the one to name."
+        "a": "Château Cheval Blanc 2008 is a Right Bank bottle on our list: bin 288242, $1450.\n\nCheval Blanc, shuh-VAL BLAHN, is a Saint-Émilion estate right on the border with Pomerol. It was ranked Premier Grand Cru Classé A, the top rank of Saint-Émilion, when this vintage was made, as the list prints. It is unusual in Bordeaux for leading with Cabernet Franc, with Merlot, which gives it perfume and freshness.\n\nAt eighteen years it is a mature ruby with garnet at the rim. It tastes of red and black fruit, violet, mint and spice, silky, fresh and very long.\n\nIt is here because collectors ask for it as they ask for the first growths, and it is the Right Bank's answer to them. It suits duck, lamb and veal, and a guest who prefers silk to power. The list carries it in many vintages, so the 2008 is the one to name."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 2416 (page:binwise-wine-list-2026-10-03.txt line 12497: bin 288242, Château Cheval Blanc 1er Grand Cru Classé A, 2008, 750ml, 1450); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 2416"
@@ -36885,7 +36885,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Domaine du Pegau's Cuvée Réservée Châteauneuf-du-Pape 2020 is the sweet spot bottle with the Petite Filet Mignon: bin 24751, $195.\n\nPegau, peh-GOH, is the Féraud family's estate in Châteauneuf-du-Pape, and the Cuvée Réservée is its flagship, made the traditional way: mostly Grenache with Syrah, Mourvèdre and a share of the other permitted varieties, fermented with whole bunches in cement and aged two years in large old casks. Châteauneuf-du-Pape, shah-toh-NUF dew PAHP, is the largest name of the Southern Rhône.\n\nAt six years it is a deep ruby. It tastes of kirsch and plum with garrigue herbs, leather and spice, generous, warm and long.\n\nIt is here for the filet because the body meets beef and the garlic spinach, and the spice flatters the crisp potato rösti. It is a step up from the Saint Damien Gigondas and a classic, old-school Châteauneuf for a guest who knows the name."
+        "a": "Domaine du Pegau's Cuvée Réservée Châteauneuf-du-Pape 2020 is the sweet spot bottle with the Petite Filet Mignon: bin 24751, $195.\n\nPegau, peh-GOH, is the Féraud family's estate in Châteauneuf-du-Pape, and the Cuvée Réservée is its flagship, made the traditional way: mostly Grenache with Syrah, Mourvèdre and a share of the other permitted varieties, fermented with whole bunches in cement and aged two years in large old casks. Châteauneuf-du-Pape, shah-toh-NUF dew PAHP, is an appellation of the Southern Rhône.\n\nAt six years it is a deep ruby. It tastes of kirsch and plum with garrigue herbs, leather and spice, generous, warm and long.\n\nIt is here for the filet because the body meets beef and the garlic spinach, and the spice flatters the crisp potato rösti. It is a step up from the Saint Damien Gigondas and a classic, old-school Châteauneuf for a guest who knows the name."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 2584 (page:binwise-wine-list-2026-10-03.txt line 13359: bin 24751, Domaine du Pegau \"Cuvée Reservee\", 2020, 750ml, 195); research/bottle-selection-2026-10-04.json (cards-b, roles classic); research/bottle-facts-cards-b-2026-10-04.json n 2584"
@@ -37397,7 +37397,7 @@
       "op": "add",
       "value": {
         "q": "How do I sell it?",
-        "a": "Offer it when a guest asks for Chave, for Hermitage, or for the greatest Syrah we have, and with the Chateaubriand or lamb, and bring the sommelier once they are interested. Older vintages of Chave are scarce anywhere, so say so. Say: “Jean-Louis Chave's Hermitage is one of the great Syrah wines of the world: deep, smoky and long, thirteen years old.”"
+        "a": "Offer it when a guest asks for Chave, for Hermitage, or for the greatest Syrah we have, and with the Chateaubriand or lamb, and bring the sommelier once they are interested. Older vintages of Chave are scarce anywhere. Say: “Jean-Louis Chave's Hermitage is one of the great Syrah wines of the world: deep, smoky and long, thirteen years old.”"
       },
       "reason": "Study notes, coaching: when, to whom and with what to offer it, and one line to say",
       "source": "research/winelist-2026-10-03.json entry 2527 (page:binwise-wine-list-2026-10-03.txt line 13068: bin 24442, Domaine Jean-Louis Chave, 2013, 750ml, 490); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 2527"
@@ -37635,7 +37635,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Château Rayas Châteauneuf-du-Pape 2011 is the Rayas bottle on our Rhône pages: bin 22458, $1200.\n\nRayas, rah-YAHS, is the Reynaud family's estate in Châteauneuf-du-Pape. Its parcels are sandy and set among woods, cooler than most of the appellation, and its Châteauneuf is made from Grenache alone, in an old-fashioned cellar that rarely receives visitors. Where most Châteauneuf blends many varieties and leans dark and warm, Rayas is pale and fine.\n\nAt fifteen years it is a translucent, garnet-edged red. It tastes of strawberry, raspberry and kirsch, rose, spice and earth, silky and perfumed, closer to a great Burgundy in feel than to its neighbors.\n\nIt is here because collectors ask for Rayas by name, and bottles are scarce. It suits duck, squab and lamb, and it often shows best poured straight, as the sommelier decides. The list carries Rayas in three vintages, so name the 2011."
+        "a": "Château Rayas Châteauneuf-du-Pape 2011 is a Châteauneuf on our Rhône pages: bin 22458, $1200.\n\nRayas, rah-YAHS, is the Reynaud family's estate in Châteauneuf-du-Pape. Its parcels are sandy and set among woods, cooler than most of the appellation, and its Châteauneuf is made from Grenache alone, in an old-fashioned cellar that rarely receives visitors. Where most Châteauneuf blends many varieties and leans dark and warm, Rayas is pale and fine.\n\nAt fifteen years it is a translucent, garnet-edged red. It tastes of strawberry, raspberry and kirsch, rose, spice and earth, silky and perfumed, closer to a great Burgundy in feel than to its neighbors.\n\nIt is here because collectors ask for Rayas by name, and bottles are scarce. It suits duck, squab and lamb, and it often shows best poured straight, as the sommelier decides. The list carries Rayas in three vintages, so name the 2011."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 2574 (page:binwise-wine-list-2026-10-03.txt line 13309: bin 22458, Château Rayas, 2011, 750ml, 1200); research/bottle-selection-2026-10-04.json (cards-b, roles famous); research/bottle-facts-cards-b-2026-10-04.json n 2574"
@@ -38136,7 +38136,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Château Canon 1946 is the gentlest priced of our four Birth Year bottles, wines from 1946, the year Brennan’s opened: bin 27346, $3100.\n\nCanon, kah-NOHN, is in Saint-Émilion on the Right Bank of Bordeaux. Its vineyard is on the limestone plateau right at the edge of the old town, some of well drained ground in the appellation. Since 1996 it has belonged to the Wertheimer family, the owners of Chanel. The wine is Merlot with Cabernet Franc, and the limestone gives it a fine, fresh, almost chalky line rather than weight.\n\nAt eighty years the glass is pale and bricked, the wine fine and fragile: dried cherry, rose petal, mushroom and that chalky freshness. How each bottle shows depends on its own cork and cellar life, so the sommelier tastes it first.\n\nIt is on the list for the guest born in 1946, an anniversary from that year, or the table that wants to drink something as old as Brennan’s."
+        "a": "Château Canon 1946 is the gentlest priced of our four Birth Year bottles, wines from 1946, the year Brennan’s opened: bin 27346, $3100.\n\nCanon, kah-NOHN, is in Saint-Émilion on the Right Bank of Bordeaux. Its vineyard is on the limestone plateau right at the edge of the old town. Since 1996 it has belonged to the Wertheimer family, the owners of Chanel. The wine is Merlot with Cabernet Franc, and the limestone gives it a fine, fresh, almost chalky line rather than weight.\n\nAt eighty years the glass is pale and bricked, the wine fine and fragile: dried cherry, rose petal, mushroom and that chalky freshness. How each bottle shows depends on its own cork and cellar life, so the sommelier tastes it first.\n\nIt is on the list for the guest born in 1946, an anniversary from that year, or the table that wants to drink something as old as Brennan’s."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 3516 (page:binwise-wine-list-2026-10-03.txt line 18135: bin 27346, Château Canon Saint-Émilion 1er Grand Cru Classé B, 1946, 750ml, 3100); research/bottle-selection-2026-10-04.json (cards-c, roles birth-year-1946); research/bottle-facts-cards-c-2026-10-04.json n 3516"
@@ -40017,7 +40017,7 @@
       "op": "add",
       "value": {
         "q": "How do I sell it?",
-        "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is sixteen years old and ready. For the coastal Cabernet style, Sassicaia is the other name. Say: “Tignanello 2010 is a founding Super Tuscan with sixteen years of age: dried cherry, cedar and tobacco.”"
+        "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is sixteen years old and ready. For the coastal Cabernet style, there is also Sassicaia. Say: “Tignanello 2010 is a founding Super Tuscan with sixteen years of age: dried cherry, cedar and tobacco.”"
       },
       "reason": "Study notes, coaching: when, to whom and with what to offer it, and one line to say",
       "source": "research/winelist-2026-10-03.json entry 3329 (page:binwise-wine-list-2026-10-03.txt line 17151: bin 17913, Marchesi Antinori \"Tignanello\" Toscana Rosso, 2010, 750ml, 720); research/bottle-selection-2026-10-04.json (cards-c, roles famous); research/bottle-facts-cards-c-2026-10-04.json n 3329"
@@ -41249,7 +41249,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Ridge Monte Bello 2012 is a famous name in our celebration tier: bin 16131, $410.\n\nRidge Vineyards makes Monte Bello from its vineyard high on a limestone ridge in the Santa Cruz Mountains, south of San Francisco, a world away from Napa. Its longtime winemaker built its name. It is a Cabernet Sauvignon-led blend with Merlot and a little Petit Verdot and Cabernet Franc, aged in American oak; the exact mix changes by year. Monte Bello stood beside the Bordeaux at the Judgment of Paris tasting in 1976 and won the rematch thirty years later.\n\nAt fourteen years it is deep garnet. It is savory and fresh: blackcurrant, cedar, graphite, mint and earth, with fine, firm tannin and bright acidity.\n\nIt is on the list for the guest who knows the story and the one who loves Bordeaux and wants America’s answer, with lamb or the Chateaubriand."
+        "a": "Ridge Monte Bello 2012 is a famous name in our celebration tier: bin 16131, $410.\n\nRidge Vineyards makes Monte Bello from its vineyard high on a limestone ridge in the Santa Cruz Mountains, south of San Francisco, a world away from Napa. Its longtime winemaker built the wine’s name. It is a Cabernet Sauvignon-led blend with Merlot and a little Petit Verdot and Cabernet Franc, aged in American oak; the exact mix changes by year. Monte Bello stood beside the Bordeaux at the Judgment of Paris tasting in 1976 and won the rematch thirty years later.\n\nAt fourteen years it is deep garnet. It is savory and fresh: blackcurrant, cedar, graphite, mint and earth, with fine, firm tannin and bright acidity.\n\nIt is on the list for the guest who knows the story and the one who loves Bordeaux and wants America’s answer, with lamb or the Chateaubriand."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 3034 (page:binwise-wine-list-2026-10-03.txt line 15640: bin 16131, Ridge Vineyards \"Monte Bello\" Santa Cruz Mountains, 2012, 750ml, 410); research/bottle-selection-2026-10-04.json (cards-c, roles famous); research/bottle-facts-cards-c-2026-10-04.json n 3034"
@@ -43231,7 +43231,7 @@
         "lines": {
           "s10": "Penfolds Grange 2004, Australia’s most famous red: twenty-two-year-old Shiraz, blackberry, mocha and licorice.",
           "s20": "For a great celebration bottle, Penfolds Grange is Australia’s most famous red: this 2004 is twenty-two-year-old Shiraz, blackberry, plum, mocha and licorice, dense, powerful and long.",
-          "s45": "Grange is Australia’s flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a trip to Bordeaux, using Shiraz from old South Australian vineyards and new American oak. It is Shiraz with a little Cabernet Sauvignon, blended from several regions. Our 2004 is twenty-two years old: blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the tannin softening into a long finish. Our sommelier decants it off the sediment, and it is grand with the Chateaubriand."
+          "s45": "Grange is Penfolds’ flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a trip to Bordeaux, using Shiraz from old South Australian vineyards and new American oak. It is Shiraz with a little Cabernet Sauvignon, blended from several regions. Our 2004 is twenty-two years old: blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the tannin softening into a long finish. Our sommelier decants it off the sediment, and it is grand with the Chateaubriand."
         },
         "serviceNote": "On the Binwise bottle list of 3 October 2026: bin 11723, 750ml, $650. Confirm at lineup that it is in the cellar tonight; anything the label or the sommelier says about allergens goes to the sommelier."
       },
@@ -43244,7 +43244,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Penfolds Grange 2004 is a famous name in our celebration tier, twenty-two years old: bin 11723, $650.\n\nGrange is Australia’s flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a visit to Bordeaux, determined to make an Australian red that could age for decades. It is Shiraz, with a little Cabernet Sauvignon in most years, blended from old vineyards across South Australia and aged in new American oak. The list prints Barossa Valley; the label usually says South Australia, a question for the sommelier.\n\nAt twenty-two years it is a deep garnet. It tastes of blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the ripe tannin softening into a long finish.\n\nIt is on the list for the collector and for the guest who wants the grandest Australian red, with the Chateaubriand, prime steak or lamb. Three younger vintages are printed too."
+        "a": "Penfolds Grange 2004 is a famous name in our celebration tier, twenty-two years old: bin 11723, $650.\n\nGrange is Penfolds’ flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a visit to Bordeaux, determined to make an Australian red that could age for decades. It is Shiraz, with a little Cabernet Sauvignon in most years, blended from old vineyards across South Australia and aged in new American oak. The list prints Barossa Valley; the label usually says South Australia, a question for the sommelier.\n\nAt twenty-two years it is a deep garnet. It tastes of blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the ripe tannin softening into a long finish.\n\nIt is on the list for the collector and for the guest who wants the grandest Australian red, with the Chateaubriand, prime steak or lamb. Three younger vintages are printed too."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 3500 (page:binwise-wine-list-2026-10-03.txt line 18050: bin 11723, Penfolds \"Grange\" Shiraz Barossa Valley, 2004, 750ml, 650); research/bottle-selection-2026-10-04.json (cards-c, roles famous); research/bottle-facts-cards-c-2026-10-04.json n 3500"
@@ -43492,7 +43492,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010 is the value bottle with the World Famous Bananas Foster: bin 27501, $85.\n\nWeingut Hexamer is a family estate at Meddersheim on the Nahe, a small Riesling region of Germany between the Mosel and the Rhine. Meddersheimer Rheingrafenberg names the village and the vineyard, its main one. Spätlese means late harvest: riper Riesling picked later, here made sweet.\n\nAt sixteen years it is a deep gold. The fruit has turned to honey, baked apple and apricot, with a little petrol and spice, the marks of aged Riesling, and the acidity is still bright and racy.\n\nIt is on the list because aged German Riesling is a natural match for caramel and fruit, at a friendly price. With the Bananas Foster, flambéed tableside in brown sugar, butter and rum, it is sweet enough to stand up to the caramel, and its acidity cuts through the butter so the dessert tastes lighter."
+        "a": "Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010 is the value bottle with the World Famous Bananas Foster: bin 27501, $85.\n\nWeingut Hexamer is a family estate at Meddersheim on the Nahe, a small Riesling region of Germany between the Mosel and the Rhine. Meddersheimer Rheingrafenberg names the village and the vineyard. Spätlese means late harvest: riper Riesling picked later, here made sweet.\n\nAt sixteen years it is a deep gold. The fruit has turned to honey, baked apple and apricot, with a little petrol and spice, the marks of aged Riesling, and the acidity is still bright and racy.\n\nIt is on the list because aged German Riesling is a natural match for caramel and fruit, at a friendly price. With the Bananas Foster, flambéed tableside in brown sugar, butter and rum, it is sweet enough to stand up to the caramel, and its acidity cuts through the butter so the dessert tastes lighter."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 1272 (page:binwise-wine-list-2026-10-03.txt line 6584: bin 27501, Hexamer \"Meddersheimer Rheingrafenberg\" Spätlese, 2010, 750ml, 85); research/bottle-selection-2026-10-04.json (cards-c, roles value); research/bottle-facts-cards-c-2026-10-04.json n 1272"
@@ -44373,7 +44373,7 @@
       "op": "add",
       "value": {
         "q": "How do I sell it?",
-        "a": "Offer it with the New Orleans Bread Pudding when a table wants a dessert bottle to share, to a guest who loves Sauternes, or as the grand finish to a celebration. For a smaller pour, the Suduiraut 2016 half-bottle is on the list; for the older name, Yquem. Say: “Château Suduiraut is first growth Sauternes beside Yquem: honeyed apricot and crème brûlée, made for the bread pudding.”"
+        "a": "Offer it with the New Orleans Bread Pudding when a table wants a dessert bottle to share, to a guest who loves Sauternes, or as the grand finish to a celebration. For a smaller pour, the Suduiraut 2016 half-bottle is on the list; Yquem is there too. Say: “Château Suduiraut is first growth Sauternes beside Yquem: honeyed apricot and crème brûlée, made for the bread pudding.”"
       },
       "reason": "Study notes, coaching: when, to whom and with what to offer it, and one line to say",
       "source": "research/winelist-2026-10-03.json entry 3520 (page:binwise-wine-list-2026-10-03.txt line 18158: bin 19142, Château Suduirant Sauternes, 2010, 750ml, 230); research/bottle-selection-2026-10-04.json (cards-c, roles classic, anchor); research/bottle-facts-cards-c-2026-10-04.json n 3520"
@@ -44486,7 +44486,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Trimbach Gewurztraminer Vendanges Tardives 2007 is the celebration bottle with the Baked Apple: bin 29958, $295.\n\nTrimbach, TRIM-bahk, is a great family house at Ribeauvillé in Alsace, the French region on the Rhine border with Germany. It is best known for bone dry Riesling, but in warm autumns it also makes Vendanges Tardives, vahn-DAHNZH tar-DEEV, late harvest wines from grapes left long on the vine to ripen and concentrate. The list files this one under Gewurztraminer, the most perfumed grape of Alsace, and spells it Vendages Tardives.\n\nAt nineteen years it is deep gold. It tastes of lychee, rose, candied ginger, cinnamon, baked apple and honey, rich, sweet and full, with a gently fresh finish.\n\nIt is on the list for a celebration dessert and for the guest who loves aromatic wines. With the Baked Apple, its warm spice and ripe fruit echo the oat, pecan and raisin crumble and the brown sugar glaze."
+        "a": "Trimbach Gewurztraminer Vendanges Tardives 2007 is the celebration bottle with the Baked Apple: bin 29958, $295.\n\nTrimbach, TRIM-bahk, is a great family house at Ribeauvillé in Alsace, the French region on the Rhine border with Germany. It is best known for bone dry Riesling, but in some years it also makes Vendanges Tardives, vahn-DAHNZH tar-DEEV, late harvest wines from grapes left long on the vine to ripen and concentrate. The list files this one under Gewurztraminer, the most perfumed grape of Alsace, and spells it Vendages Tardives.\n\nAt nineteen years it is deep gold. It tastes of lychee, rose, candied ginger, cinnamon, baked apple and honey, rich, sweet and full, with a gently fresh finish.\n\nIt is on the list for a celebration dessert and for the guest who loves aromatic wines. With the Baked Apple, its warm spice and ripe fruit echo the oat, pecan and raisin crumble and the brown sugar glaze."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 1059 (page:binwise-wine-list-2026-10-03.txt line 5470: bin 29958, F.E. Trimbach \"Vendages Tardives\", 2007, 750ml, 295); research/bottle-selection-2026-10-04.json (cards-c, roles splurge); research/bottle-facts-cards-c-2026-10-04.json n 1059"
@@ -44862,7 +44862,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Château d’Yquem 2007 is the celebration bottle with the New Orleans Bread Pudding: bin 192842, $850.\n\nChâteau d’Yquem, ee-KEM, in Sauternes, is the most famous sweet wine in the world. In the 1855 classification it was the only estate ranked Premier Cru Supérieur, above every other Sauternes, and today it is owned by LVMH. It is Sémillon with Sauvignon Blanc. The pickers go through the vineyard many times, taking grapes one by one as noble rot concentrates them, and the wine is aged in new oak; in a poor year, no Yquem is made at all.\n\nAt nineteen years it is deep gold. It tastes of apricot, honey, candied orange, pineapple, vanilla and saffron, rich and sweet, with fresh acidity and an endless finish.\n\nIt is on the list as the oldest name, for the grandest celebration. With the bread pudding, it matches the custard and whiskey caramel in richness, and its acidity keeps every bite lively."
+        "a": "Château d’Yquem 2007 is the celebration bottle with the New Orleans Bread Pudding: bin 192842, $850.\n\nChâteau d’Yquem, ee-KEM, in Sauternes, is the most famous sweet wine in the world. In the 1855 classification it was the only estate ranked Premier Cru Supérieur, above every other Sauternes, and today it is owned by LVMH. It is Sémillon with Sauvignon Blanc. The pickers go through the vineyard many times, taking grapes one by one as noble rot concentrates them, and the wine is aged in new oak; in a poor year, no Yquem is made at all.\n\nAt nineteen years it is deep gold. It tastes of apricot, honey, candied orange, pineapple, vanilla and saffron, rich and sweet, with fresh acidity and an endless finish.\n\nIt is on the list for the grandest celebration. With the bread pudding, it matches the custard and whiskey caramel in richness, and its acidity keeps every bite lively."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 3524 (page:binwise-wine-list-2026-10-03.txt line 18178: bin 192842, Château d'Yquem Sauternes, 2007, 750ml, 850); research/bottle-selection-2026-10-04.json (cards-c, roles splurge, famous); research/bottle-facts-cards-c-2026-10-04.json n 3524"
@@ -45352,7 +45352,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Taylor Fladgate Quinta de Vargellas 1987 is the sweet spot bottle with the Cherries Jubilee: bin 19321, $185.\n\nTaylor Fladgate is a long-established Port house. Vintage Port is made only in declared years, when a house declares a vintage; it is bottled young and ages for decades in bottle. Quinta de Vargellas, in the Douro Superior, far up the river, is Taylor’s leading estate and the backbone of its vintage Ports. In good years that are not declared, Taylor bottles Vargellas on its own as a single quinta vintage Port, and 1987 was one of them.\n\nAt thirty-nine years it is a garnet with a tawny rim. It tastes of dried cherry, plum, violet, spice and fig, sweet, with softened tannin and a fine, long finish.\n\nIt is on the list as mature vintage Port at a sweet spot price. With the Cherries Jubilee, its cherry fruit and spice meet the flambéed black cherries, and its softened tannin sits gently beside the vanilla ice cream."
+        "a": "Taylor Fladgate Quinta de Vargellas 1987 is the sweet spot bottle with the Cherries Jubilee: bin 19321, $185.\n\nTaylor Fladgate is a long-established Port house. Vintage Port is made only when a house declares a vintage; it is bottled young and ages for decades in bottle. Quinta de Vargellas, in the Douro Superior, far up the river, is Taylor’s main estate and the backbone of its vintage Ports. In good years that are not declared, Taylor bottles Vargellas on its own as a single quinta vintage Port, and 1987 was one of them.\n\nAt thirty-nine years it is a garnet with a tawny rim. It tastes of dried cherry, plum, violet, spice and fig, sweet, with softened tannin and a fine, long finish.\n\nIt is on the list as mature vintage Port at a sweet spot price. With the Cherries Jubilee, its cherry fruit and spice meet the flambéed black cherries, and its softened tannin sits gently beside the vanilla ice cream."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 3576 (page:binwise-wine-list-2026-10-03.txt line 18455: bin 19321, Taylor Fladgate \"Quinta de Vargellas\", 1987, 750ml, 185); research/bottle-selection-2026-10-04.json (cards-c, roles classic); research/bottle-facts-cards-c-2026-10-04.json n 3576"
@@ -45374,7 +45374,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: What is a single quinta Port?\n\nAnswer: Vintage Port from one estate, a quinta, bottled in a good year the house did not declare as a classic vintage.\n\nAsked: Will it have sediment?\n\nAnswer: Yes, vintage Port throws a crust; the sommelier decants it off the sediment.\n\nAsked: Is 1987 a vintage year?\n\nAnswer: Taylor did not declare 1987, so it bottled its leading estate on its own."
+        "a": "Asked: What is a single quinta Port?\n\nAnswer: Vintage Port from one estate, a quinta, bottled in a good year the house did not declare as a classic vintage.\n\nAsked: Will it have sediment?\n\nAnswer: Yes, vintage Port throws a crust; the sommelier decants it off the sediment.\n\nAsked: Is 1987 a vintage year?\n\nAnswer: Taylor did not declare 1987, so it bottled its main estate on its own."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the sommelier to ask",
       "source": "research/winelist-2026-10-03.json entry 3576 (page:binwise-wine-list-2026-10-03.txt line 18455: bin 19321, Taylor Fladgate \"Quinta de Vargellas\", 1987, 750ml, 185); research/bottle-selection-2026-10-04.json (cards-c, roles classic); research/bottle-facts-cards-c-2026-10-04.json n 3576"
@@ -46211,7 +46211,7 @@
       "op": "add",
       "value": {
         "q": "Tell me about it.",
-        "a": "Taylor Fladgate 1977 Vintage Port is the celebration bottle with the Cherries Jubilee: bin 19222, $580.\n\nTaylor Fladgate is a Port house of the Douro Valley in Portugal, and its declared vintage Ports are built to age for decades, built around its estate, Quinta de Vargellas. Vintage Port is made only in certain years, which the house declares; it is bottled young and ages for decades in bottle, where it throws a crust. 1977 was a declared vintage.\n\nAt forty-nine years it is a garnet turning tawny. It tastes of dried cherry, plum, violet, fig and spice with a touch of cedar, sweet but refined, the tannin softened into a long, elegant finish.\n\nIt is on the list as a classic old vintage Port for a grand celebration. With the Cherries Jubilee, flambéed tableside, its dried cherry and spice match the black cherries and Luxardo sauce."
+        "a": "Taylor Fladgate 1977 Vintage Port is the celebration bottle with the Cherries Jubilee: bin 19222, $580.\n\nTaylor Fladgate is a Port house of the Douro Valley in Portugal, and its declared vintage Ports, built around its estate, Quinta de Vargellas, are made to age for decades. Vintage Port is made only in certain years, which the house declares; it is bottled young and ages for decades in bottle, where it throws a crust. 1977 was a declared vintage.\n\nAt forty-nine years it is a garnet turning tawny. It tastes of dried cherry, plum, violet, fig and spice with a touch of cedar, sweet but refined, the tannin softened into a long, elegant finish.\n\nIt is on the list as a classic old vintage Port for a grand celebration. With the Cherries Jubilee, flambéed tableside, its dried cherry and spice match the black cherries and Luxardo sauce."
       },
       "reason": "Study notes, the description: what a master sommelier tells a new Brennan’s server who asks about this bottle",
       "source": "research/winelist-2026-10-03.json entry 3574 (page:binwise-wine-list-2026-10-03.txt line 18445: bin 19222, Taylor Fladgate, 1977, 750ml, 580); research/bottle-selection-2026-10-04.json (cards-c, roles splurge); research/bottle-facts-cards-c-2026-10-04.json n 3574"
@@ -46233,7 +46233,7 @@
       "op": "add",
       "value": {
         "q": "What do guests ask?",
-        "a": "Asked: What makes a vintage Port special?\n\nAnswer: It is made only in declared yearsand ages for decades in bottle.\n\nAsked: Is it still good at forty-nine?\n\nAnswer: Great vintage Port is built for this; the sommelier checks the cork and decants it.\n\nAsked: How do you open such an old bottle?\n\nAnswer: Gently, with a two-prong opener or port tongs, then decanted off the crust."
+        "a": "Asked: What makes a vintage Port special?\n\nAnswer: It is made only in declared years and ages for decades in bottle.\n\nAsked: Is it still good at forty-nine?\n\nAnswer: Great vintage Port is built for this; the sommelier checks the cork and decants it.\n\nAsked: How do you open such an old bottle?\n\nAnswer: Gently, with a two-prong opener or port tongs, then decanted off the crust."
       },
       "reason": "Study notes, coaching: the questions guests ask and the true answers, or the sommelier to ask",
       "source": "research/winelist-2026-10-03.json entry 3574 (page:binwise-wine-list-2026-10-03.txt line 18445: bin 19222, Taylor Fladgate, 1977, 750ml, 580); research/bottle-selection-2026-10-04.json (cards-c, roles splurge); research/bottle-facts-cards-c-2026-10-04.json n 3574"
@@ -59339,7 +59339,7 @@
     {
       "target": "wine:Fichet ‘Château London’ Mâcon-Igé 2024",
       "field": "profile",
-      "value": "The dinner tasting’s white, with the Louisiana BBQ lobster (4 oz pour). Mâcon Chardonnay: apple, citrus, a gentle roundness and a fresh finish. Château London is a named slope at Igé, old limestone with old vines, its name traced to an original owner who lived on the rue Landon in Paris, so no castle and nothing to do with England; the wine is from Domaine Fichet of Igé, a family estate founded by Francis Fichet in 1976; Pierre Yves joined in 1988, mostly steel with a touch of old oak, not the Meursault Fichet.",
+      "value": "The dinner tasting’s white, with the Louisiana BBQ lobster (4 oz pour). Mâcon Chardonnay: apple, citrus, a gentle roundness and a fresh finish. Château London is a named slope at Igé, old limestone with old vines, its name traced to an original owner who lived on the rue Landon in Paris, so no castle and nothing to do with England; the wine is from Domaine Fichet of Igé, a family estate founded by the Fichet family in 1976, mostly steel with a touch of old oak, not the Meursault Fichet.",
       "reason": "Wine label review: correct supported blend, terminology or service consistency while preserving saved inventory and stable identity.",
       "source": "research/wine-label-review-2026-10-15.json"
     },
@@ -59357,7 +59357,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "The Fichet Château London Mâcon Igé 2024 is the dinner tasting's white, a 4 oz pour with the Louisiana BBQ Lobster on the $120 wine pairing; it is not on the by the glass list.\n\nDomaine Fichet, fee SHAY, is a family estate at Igé, ee ZHAY, in the Mâconnais; Francis Fichet created the domaine in 1976; his son Pierre Yves joined in 1988, and it is not the Meursault Fichet. Château London is a named slope on old limestone, with old vines; its name traces to an original owner who lived on the rue Landon in Paris, so there is no castle and nothing to do with England. The wine is made mostly in steel with a touch of old oak.\n\nIn the glass it is pale gold. It tastes of apple and citrus, with a gentle roundness and a fresh finish.\n\nThat roundness gives it the body for lobster and butter, and the fresh finish lifts the palate after the spicy ’nduja, which is why the guide and the current menu both pour it on that course."
+          "a": "The Fichet Château London Mâcon Igé 2024 is the dinner tasting's white, a 4 oz pour with the Louisiana BBQ Lobster on the $120 wine pairing; it is not on the by the glass list.\n\nDomaine Fichet, fee SHAY, is a family estate at Igé, ee ZHAY, in the Mâconnais; the Fichet family created the domaine in 1976, and it is not the Meursault Fichet. Château London is a named slope on old limestone, with old vines; its name traces to an original owner who lived on the rue Landon in Paris, so there is no castle and nothing to do with England. The wine is made mostly in steel with a touch of old oak.\n\nIn the glass it is pale gold. It tastes of apple and citrus, with a gentle roundness and a fresh finish.\n\nThat roundness gives it the body for lobster and butter, and the fresh finish lifts the palate after the spicy ’nduja, which is why the guide and the current menu both pour it on that course."
         },
         {
           "q": "What do guests ask?",
@@ -73804,7 +73804,7 @@
       "op": "set",
       "value": "Sandhi is cool Santa Barbara County Chardonnay made with restraint: lemon, white peach and a little hazelnut, creamy yet fresh, with bright acidity. It is our value bottle for the Pecan Gulf Fish, poured by the bottle.",
       "reason": "Five-star card edition, sale-6 (Other whites): the two sentence sale, a concrete hook then the table and the step; the dishes named are only those whose pairing names this wine (first pick, second choice or a bottle tier), and the step is the record's own (a 750 ml bottle with no glass price, so by the bottle)",
-      "source": "research/producers-cellar-central-coast-oregon-world-2026-10-10.md section 2 (items 1 to 3: a Santa Barbara County winery founded by a sommelier with a winemaker, restrained Burgundian Chardonnay, not heavy or oaky) and section 1 item 3 (east to west valleys funnel fog and wind inland); the wine record (profile, serve, offeredWith: value for the Pecan Gulf Fish)"
+      "source": "research/producers-cellar-central-coast-oregon-world-2026-10-10.md section 2 (items 1 to 3: a Santa Barbara County winery founded by a sommelier and a winemaker, restrained Burgundian Chardonnay, not heavy or oaky) and section 1 item 3 (east to west valleys funnel fog and wind inland); the wine record (profile, serve, offeredWith: value for the Pecan Gulf Fish)"
     },
     {
       "target": "wine:Sandhi Chardonnay Sta. Rita Hills 2021",
@@ -73812,7 +73812,7 @@
       "op": "set",
       "value": "Sandhi Chardonnay Sta. Rita Hills 2021 comes from a cool appellation in Santa Barbara County, where east to west valleys pull fog and wind inland. It is made in a restrained, Burgundian way rather than a heavy, oaky one, so it tastes of lemon, white peach and a little hazelnut, creamy yet fresh, with bright acidity. Its texture meets the lump crab and cauliflower purée and its acidity the flaky fish, so it is our value bottle for the Pecan Gulf Fish. We pour it at 50 to 54°F in a white Burgundy bowl, briefly in the ice bucket. A sommelier founded the winery with a winemaker.",
       "reason": "Five-star card edition, sale-6: the description was rewritten because it opened on the founders, both living, rather than the wine and named the Crab & Corn Omelette, whose pairing does not name this wine; it now opens on the wine as the list prints it, names grape and place, says how it is made, how it tastes, the linked dishes only, the record's serve and one line of story from the research, with no living person named and no run of eight words shared with the 20 second line",
-      "source": "research/producers-cellar-central-coast-oregon-world-2026-10-10.md section 2 (items 1 to 3: a Santa Barbara County winery founded by a sommelier with a winemaker, restrained Burgundian Chardonnay, not heavy or oaky) and section 1 item 3 (east to west valleys funnel fog and wind inland); the wine record (profile, serve, offeredWith: value for the Pecan Gulf Fish)"
+      "source": "research/producers-cellar-central-coast-oregon-world-2026-10-10.md section 2 (items 1 to 3: a Santa Barbara County winery founded by a sommelier and a winemaker, restrained Burgundian Chardonnay, not heavy or oaky) and section 1 item 3 (east to west valleys funnel fog and wind inland); the wine record (profile, serve, offeredWith: value for the Pecan Gulf Fish)"
     },
     {
       "target": "wine:Trimbach Riesling Réserve 2020",
@@ -76518,7 +76518,7 @@
       "op": "add",
       "value": {
         "title": "Wine class, Burgundy: premier cru and grand cru",
-        "body": "The class sheet: within the better villages certain single vineyards are believed to make superior wine and are named premier cru; grand crus are single vineyards so highly regarded that each has its own appellation, ranging from 2 to nearly 400 acres. To add: Burgundy has 33 grand crus, counting Chablis Grand Cru as one. Several villages added a leading vineyard to their own name, which is why Gevrey became Gevrey-Chambertin, Puligny became Puligny-Montrachet, Chassagne became Chassagne-Montrachet and Vosne became Vosne-Romanee. So a village wine from Puligny-Montrachet is not Montrachet. Les Pucelles, on our glass sheet, is a premier cru of Puligny-Montrachet that lies right beside the grand crus."
+        "body": "The class sheet: within the better villages certain single vineyards are believed to make superior wine and are named premier cru; grand crus are single vineyards so highly regarded that each has its own appellation, ranging from 2 to nearly 400 acres. To add: Burgundy has 33 grand crus, counting Chablis Grand Cru as one. Several villages added a vineyard to their own name, which is why Gevrey became Gevrey-Chambertin, Puligny became Puligny-Montrachet, Chassagne became Chassagne-Montrachet and Vosne became Vosne-Romanee. So a village wine from Puligny-Montrachet is not Montrachet. Les Pucelles, on our glass sheet, is a premier cru of Puligny-Montrachet that lies right beside the grand crus."
       },
       "reason": "The Wine class the owner asked for: one entry of the class sheets of 15 November 2026, expanded, filed as a must-know; every title begins Wine class so the entries sit together",
       "source": "research/menu-2026-11-15-wine-class.json (Burgundy: Wine class, Burgundy: premier cru and grand cru); research/menu-2026-11-15-sheets.md section C2 (the Burgundy class sheet)"
@@ -90140,7 +90140,7 @@
           },
           {
             "q": "What do guests ask?",
-            "a": "Asked: What is Sauternes?\n\nAnswer: The sweet white wine of Bordeaux, made from grapes shriveled by noble rot, mostly Sémillon.\n\nAsked: What is noble rot?\n\nAnswer: A mold that, in misty autumn weather, shrivels ripe grapes and concentrates their sugar and acidity.\n\nAsked: Is a 2024 too young?\n\nAnswer: Young Sauternes is vivid and fresh, all honey and apricot; it gains deeper notes with age, but it is lovely now with dessert."
+            "a": "Asked: What is Sauternes?\n\nAnswer: A sweet white wine of Bordeaux, made from grapes shriveled by noble rot, mostly Sémillon.\n\nAsked: What is noble rot?\n\nAnswer: A mold that, in misty autumn weather, shrivels ripe grapes and concentrates their sugar and acidity.\n\nAsked: Is a 2024 too young?\n\nAnswer: Young Sauternes is vivid and fresh, all honey and apricot; it gains deeper notes with age, but it is lovely now with dessert."
           },
           {
             "q": "What should I watch for?",
@@ -115715,7 +115715,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: Haut-Brion makes a white?\n\nAnswer: Yes, in tiny amounts, from Sémillon and Sauvignon Blanc, and very little of this dry white is made, so tell the guest it is rare.\n\nAsked: Why so expensive?\n\nAnswer: Very little is made, collectors around the world seek it, and it ages for decades.\n\nAsked: Should it be decanted?\n\nAnswer: A young bottle can be; I decide how to open it."
+          "a": "Asked: Haut-Brion makes a white?\n\nAnswer: Yes, in tiny amounts, from Sémillon and Sauvignon Blanc, and very little of this dry white is made.\n\nAsked: Why so expensive?\n\nAnswer: Very little is made, collectors around the world seek it, and it ages for decades.\n\nAsked: Should it be decanted?\n\nAnswer: A young bottle can be; I decide how to open it."
         },
         {
           "q": "What should I watch for?",
@@ -115860,7 +115860,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: Why is a Premier Cru priced like this?\n\nAnswer: The Clos Saint-Jacques is ranked by many beside the Grand Crus, and Rousseau is a family name of Gevrey-Chambertin.\n\nAsked: Is the 2019 ready?\n\nAnswer: It is young; I decant it so it opens.\n\nAsked: Do you have Rousseau's Chambertin?\n\nAnswer: The Clos Saint-Jacques is the only Rousseau wine on our list; the Santenay Clos Rousseau is another producer's wine. I confirm with the wine director at lineup."
+          "a": "Asked: Why is a Premier Cru priced like this?\n\nAnswer: The Clos Saint-Jacques is ranked by many beside the Grand Crus, and Rousseau is a family estate of Gevrey-Chambertin.\n\nAsked: Is the 2019 ready?\n\nAnswer: It is young; I decant it so it opens.\n\nAsked: Do you have Rousseau's Chambertin?\n\nAnswer: The Clos Saint-Jacques is the only Rousseau wine on our list; the Santenay Clos Rousseau is another producer's wine. I confirm with the wine director at lineup."
         },
         {
           "q": "What should I watch for?",
@@ -115914,7 +115914,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer the Raveneau only to a guest who asks for it or for a Premier Cru or higher, and I take it from there. For Grand Cru Chablis with age at a lower price, the Dauvissat Les Preuses 2015 is beside it. Say: “Raveneau is the name collectors ask for in Chablis; the Montée de Tonnerre is intense and stony, Premier Cru with Grand Cru power.”"
+          "a": "Offer the Raveneau only to a guest who asks for it or for a serious Chablis, and I take it from there. For Grand Cru Chablis with age at a lower price, the Dauvissat Les Preuses 2015 is beside it. Say: “Raveneau is the name collectors ask for in Chablis; the Montée de Tonnerre is intense and stony, Premier Cru with Grand Cru power.”"
         },
         {
           "q": "What do guests ask?",
@@ -115943,7 +115943,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it when a guest asks for Chave, for Hermitage, or for a top Syrah, and with the Chateaubriand or lamb, and I take it from there once they are interested. Older vintages of Chave are scarce anywhere, so say so. Say: “Jean-Louis Chave's Hermitage is one of the great Syrah wines of the world: deep, smoky and long, thirteen years old.”"
+          "a": "Offer it when a guest asks for Chave, for Hermitage, or for a top Syrah, and with the Chateaubriand or lamb, and I take it from there once they are interested. Older vintages of Chave are scarce anywhere. Say: “Jean-Louis Chave's Hermitage is one of the great Syrah wines of the world: deep, smoky and long, thirteen years old.”"
         },
         {
           "q": "What do guests ask?",
@@ -116026,7 +116026,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Romanée-Conti Grand Cru 2014 from the Domaine de la Romanée-Conti is on our list: bin 28538, $12500.\n\nThe vineyard, roh-mah-NAY kohn-TEE, lies in Vosne-Romanée and covers under two hectares. The domaine owns all of it and takes its name from it; the other monopole, La Tâche, lies just across the narrow La Grande Rue. So little is made each year that a bottle is rare anywhere, and the domaine sells it in very small allocations.\n\nAt twelve years it is a medium, glowing ruby. It tastes of red and black fruit, rose, spice and earth, weightless and silky, with a finish that goes on and on: from a single walled vineyard.\n\nIt is on the list because Brennan's keeps a cellar that collectors travel for, and the list carries Romanée-Conti in several vintages. It is an evening in itself. If a guest asks, I take it seriously, confirm the bottle with the wine director at lineup and lead."
+          "a": "Romanée-Conti Grand Cru 2014 from the Domaine de la Romanée-Conti is on our list: bin 28538, $12500.\n\nThe vineyard, roh-mah-NAY kohn-TEE, lies in Vosne-Romanée and covers under two hectares. The domaine owns all of it and takes its name from it; the other monopole, La Tâche, lies just across the narrow La Grande Rue. So little is made each year that a bottle is rare anywhere, and the domaine sells it in very small allocations.\n\nAt twelve years it is a medium, glowing ruby. It tastes of red and black fruit, rose, spice and earth, weightless and silky, with a finish that goes on and on.\n\nIt is on the list because Brennan's keeps a cellar that collectors travel for, and the list carries Romanée-Conti in several vintages. It is an evening in itself. If a guest asks, I take it seriously, confirm the bottle with the wine director at lineup and lead."
         },
         {
           "q": "How do I sell it?",
@@ -116034,7 +116034,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: Why does it cost so much?\n\nAnswer: The vineyard is under two hectares, so very little is made, and it is demand far outruns it.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; I confirm with the wine director at lineup what is in the cellar tonight.\n\nAsked: What should we eat with it?\n\nAnswer: Something simple and fine, roast squab or duck; the kitchen and I can help."
+          "a": "Asked: Why does it cost so much?\n\nAnswer: The vineyard is under two hectares, so very little is made, and demand far outruns it.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; I confirm with the wine director at lineup what is in the cellar tonight.\n\nAsked: What should we eat with it?\n\nAnswer: Something simple and fine, roast squab or duck; the kitchen and I can help."
         },
         {
           "q": "What should I watch for?",
@@ -116150,7 +116150,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Château Canon 1946 is the gentlest priced of our four Birth Year bottles, wines from 1946, the year Brennan’s opened: bin 27346, $3100.\n\nCanon, kah-NOHN, is in Saint-Émilion on the Right Bank of Bordeaux. Its vineyard is on the limestone plateau right at the edge of the old town, some of well drained ground in the appellation. Since 1996 it has belonged to the Wertheimer family, the owners of Chanel. The wine is Merlot with Cabernet Franc, and the limestone gives it a fine, fresh, almost chalky line rather than weight.\n\nAt eighty years the glass is pale and bricked, the wine fine and fragile: dried cherry, rose petal, mushroom and that chalky freshness. How each bottle shows depends on its own cork and cellar life, so I taste it first.\n\nIt is on the list for the guest born in 1946, an anniversary from that year, or the table that wants to drink something as old as Brennan’s."
+          "a": "Château Canon 1946 is the gentlest priced of our four Birth Year bottles, wines from 1946, the year Brennan’s opened: bin 27346, $3100.\n\nCanon, kah-NOHN, is in Saint-Émilion on the Right Bank of Bordeaux. Its vineyard is on the limestone plateau right at the edge of the old town. Since 1996 it has belonged to the Wertheimer family, the owners of Chanel. The wine is Merlot with Cabernet Franc, and the limestone gives it a fine, fresh, almost chalky line rather than weight.\n\nAt eighty years the glass is pale and bricked, the wine fine and fragile: dried cherry, rose petal, mushroom and that chalky freshness. How each bottle shows depends on its own cork and cellar life, so I taste it first.\n\nIt is on the list for the guest born in 1946, an anniversary from that year, or the table that wants to drink something as old as Brennan’s."
         },
         {
           "q": "How do I sell it?",
@@ -116179,7 +116179,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Château Cheval Blanc 2008 is the Right Bank bottle on our list: bin 288242, $1450.\n\nCheval Blanc, shuh-VAL BLAHN, is a Saint-Émilion estate right on the border with Pomerol. It was ranked Premier Grand Cru Classé A, the top rank of Saint-Émilion, when this vintage was made, as the list prints. It is unusual in Bordeaux for leading with Cabernet Franc, with Merlot, which gives it perfume and freshness.\n\nAt eighteen years it is a mature ruby with garnet at the rim. It tastes of red and black fruit, violet, mint and spice, silky, fresh and very long.\n\nIt is here because collectors ask for it as they ask for the first growths, and it is the Right Bank's answer to them. It suits duck, lamb and veal, and a guest who prefers silk to power. The list carries it in many vintages, so the 2008 is the one to name."
+          "a": "Château Cheval Blanc 2008 is a Right Bank bottle on our list: bin 288242, $1450.\n\nCheval Blanc, shuh-VAL BLAHN, is a Saint-Émilion estate right on the border with Pomerol. It was ranked Premier Grand Cru Classé A, the top rank of Saint-Émilion, when this vintage was made, as the list prints. It is unusual in Bordeaux for leading with Cabernet Franc, with Merlot, which gives it perfume and freshness.\n\nAt eighteen years it is a mature ruby with garnet at the rim. It tastes of red and black fruit, violet, mint and spice, silky, fresh and very long.\n\nIt is here because collectors ask for it as they ask for the first growths, and it is the Right Bank's answer to them. It suits duck, lamb and veal, and a guest who prefers silk to power. The list carries it in many vintages, so the 2008 is the one to name."
         },
         {
           "q": "How do I sell it?",
@@ -116324,7 +116324,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Château Rayas Châteauneuf-du-Pape 2011 is the Rayas bottle on our Rhône pages: bin 22458, $1200.\n\nRayas, rah-YAHS, is the Reynaud family's estate in Châteauneuf-du-Pape. Its parcels are sandy and set among woods, cooler than most of the appellation, and its Châteauneuf is made from Grenache alone, in an old-fashioned cellar that rarely receives visitors. Where most Châteauneuf blends many varieties and leans dark and warm, Rayas is pale and fine.\n\nAt fifteen years it is a translucent, garnet-edged red. It tastes of strawberry, raspberry and kirsch, rose, spice and earth, silky and perfumed, closer to a great Burgundy in feel than to its neighbors.\n\nIt is here because collectors ask for Rayas by name, and bottles are scarce. It suits duck, squab and lamb; I decide on decanting on the night. The list carries Rayas in three vintages, so name the 2011."
+          "a": "Château Rayas Châteauneuf-du-Pape 2011 is a Châteauneuf on our Rhône pages: bin 22458, $1200.\n\nRayas, rah-YAHS, is the Reynaud family's estate in Châteauneuf-du-Pape. Its parcels are sandy and set among woods, cooler than most of the appellation, and its Châteauneuf is made from Grenache alone, in an old-fashioned cellar that rarely receives visitors. Where most Châteauneuf blends many varieties and leans dark and warm, Rayas is pale and fine.\n\nAt fifteen years it is a translucent, garnet-edged red. It tastes of strawberry, raspberry and kirsch, rose, spice and earth, silky and perfumed, closer to a great Burgundy in feel than to its neighbors.\n\nIt is here because collectors ask for Rayas by name, and bottles are scarce. It suits duck, squab and lamb; I decide on decanting on the night. The list carries Rayas in three vintages, so name the 2011."
         },
         {
           "q": "How do I sell it?",
@@ -116506,7 +116506,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Taylor Fladgate 1977 Vintage Port is the celebration bottle with the Cherries Jubilee: bin 19222, $580.\n\nTaylor Fladgate is a Port house of the Douro Valley in Portugal, and its declared vintage Ports are built to age for decades, built around its estate, Quinta de Vargellas. Vintage Port is made only in certain years, which the house declares; it is bottled young and ages for decades in bottle, where it throws a crust. 1977 was a declared vintage.\n\nAt forty-nine years it is a garnet turning tawny. It tastes of dried cherry, plum, violet, fig and spice with a touch of cedar, sweet but refined, the tannin softened into a long, elegant finish.\n\nIt is on the list as a classic old vintage Port for a grand celebration. With the Cherries Jubilee, flambéed tableside, its dried cherry and spice match the black cherries and Luxardo sauce."
+          "a": "Taylor Fladgate 1977 Vintage Port is the celebration bottle with the Cherries Jubilee: bin 19222, $580.\n\nTaylor Fladgate is a Port house of the Douro Valley in Portugal, and its declared vintage Ports, built around its estate, Quinta de Vargellas, are made to age for decades. Vintage Port is made only in certain years, which the house declares; it is bottled young and ages for decades in bottle, where it throws a crust. 1977 was a declared vintage.\n\nAt forty-nine years it is a garnet turning tawny. It tastes of dried cherry, plum, violet, fig and spice with a touch of cedar, sweet but refined, the tannin softened into a long, elegant finish.\n\nIt is on the list as a classic old vintage Port for a grand celebration. With the Cherries Jubilee, flambéed tableside, its dried cherry and spice match the black cherries and Luxardo sauce."
         },
         {
           "q": "How do I sell it?",
@@ -116514,7 +116514,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What makes a vintage Port special?\n\nAnswer: It is made only in declared yearsand ages for decades in bottle.\n\nAsked: Is it still good at forty-nine?\n\nAnswer: Vintage Port is built for this; I check the cork and decant it.\n\nAsked: How do you open such an old bottle?\n\nAnswer: Gently, with a two-prong opener or port tongs, then decanted off the crust."
+          "a": "Asked: What makes a vintage Port special?\n\nAnswer: It is made only in declared years and ages for decades in bottle.\n\nAsked: Is it still good at forty-nine?\n\nAnswer: Vintage Port is built for this; I check the cork and decant it.\n\nAsked: How do you open such an old bottle?\n\nAnswer: Gently, with a two-prong opener or port tongs, then decanted off the crust."
         },
         {
           "q": "What should I watch for?",
@@ -116713,7 +116713,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Domaine Coche-Dury Bourgogne Blanc 2022 is the regional white of the Coche-Dury estate, $690, filed under Burgundy white, Bourgogne.\n\nDomaine Coche-Dury is a family estate in Meursault; the winemaking passed from father to son in 2010. Its wines are among scarce, and collectors look for them. Bourgogne Blanc is the regional appellation, the humblest label in Burgundy, but Coche-Dury makes it with the same care as its Grand Cru, which is why the bottle is priced far above any other Bourgogne.\n\nIn the glass it is pale gold. It tastes flinty and reductive: lemon, hazelnut and a struck-match note, taut and long.\n\nIt is on the list for the collector who wants a taste of the estate. Pour it with simple, pure seafood, the crab claws, the redfish or the oysters, so nothing hides it."
+          "a": "Domaine Coche-Dury Bourgogne Blanc 2022 is the regional white of the Coche-Dury estate, $690, filed under Burgundy white, Bourgogne.\n\nDomaine Coche-Dury is a family estate in Meursault; the winemaking passed from father to son in 2010. Its wines are scarce, and collectors look for them. Bourgogne Blanc is the regional appellation, the humblest label in Burgundy, but Coche-Dury makes it with the same care as its Grand Cru, which is why the bottle is priced far above any other Bourgogne.\n\nIn the glass it is pale gold. It tastes flinty and reductive: lemon, hazelnut and a struck-match note, taut and long.\n\nIt is on the list for the collector who wants a taste of the estate. Pour it with simple, pure seafood, the crab claws, the redfish or the oysters, so nothing hides it."
         },
         {
           "q": "How do I sell it?",
@@ -116742,7 +116742,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Domaine Georges Roumier's Clos de la Bussière 2014, a Morey-Saint-Denis Premier Cru, is the celebration bottle with the Blackened Tofu: bin 287142, $320.\n\nRoumier, roo-MYAY, is a family domaine in Chambolle-Musigny making small amounts; its Grand Crus are hard to find anywhere. The Clos de la Bussière, kloh duh lah bew-SYAIR, is a walled Premier Cru in neighboring Morey-Saint-Denis that Roumier owns alone, a monopole.\n\nAt twelve years it is a deep ruby turning garnet. It tastes of dark cherry and plum with earth, iron and spice, firm but silky tannin and real depth, a more rustic, earthy side of Roumier than its Chambolle wines.\n\nIt is here because it is the gentlest way into the Roumier family, and because its earthy depth is made for umami: the preserved shiitakes and rice grits meet it head on, and the silk carries the blackened spice."
+          "a": "Domaine Georges Roumier's Clos de la Bussière 2014, a Morey-Saint-Denis Premier Cru, is the celebration bottle with the Blackened Tofu: bin 287142, $320.\n\nRoumier, roo-MYAY, is a family domaine in Chambolle-Musigny making small amounts; its Grand Crus are hard to find anywhere. The Clos de la Bussière, kloh duh lah bew-SYAIR, is a walled Premier Cru in neighboring Morey-Saint-Denis that Roumier owns alone, a monopole.\n\nAt twelve years it is a deep ruby turning garnet. It tastes of dark cherry and plum with earth, iron and spice, firm but silky tannin and real depth, a more rustic, earthy side of Roumier than its Chambolle wines.\n\nIt is here because it is the gentlest way into Roumier’s wines, and because its earthy depth is made for umami: the preserved shiitakes and rice grits meet it head on, and the silk carries the blackened spice."
         },
         {
           "q": "How do I sell it?",
@@ -116800,7 +116800,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "The Domaine de la Romanée-Conti Echézeaux Grand Cru 2015 is the gentlest priced red from the domaine on our list: bin 26733, $1650.\n\nThe Domaine de la Romanée-Conti, which guests often call DRC, is in Vosne-Romanée and makes only Grand Cru reds and white. It owns the whole of two Grand Crus, Romanée-Conti and La Tâche, and parcels in others, Echézeaux, eh-shay-ZOH, among them. The domaine works with whole bunches, which gives its reds a spicy, lifted freshness.\n\nAt eleven years it is a bright, medium ruby. It tastes of red and black cherry, rose and spice, silky and lifted, the most open of the domaine's reds when young.\n\nIt is here because guests ask for DRC by name, and the Echézeaux is the way in. The list carries the domaine's Romanée-Conti, La Tâche, Romanée-Saint-Vivant and others above it; this is the bottle for a guest who wants the name for a milestone."
+          "a": "The Domaine de la Romanée-Conti Echézeaux Grand Cru 2015 is the gentlest priced red from the domaine on our list: bin 26733, $1650.\n\nThe Domaine de la Romanée-Conti, which guests often call DRC, is in Vosne-Romanée. It owns the whole of two Grand Crus, Romanée-Conti and La Tâche, and parcels in others, Echézeaux, eh-shay-ZOH, among them. The domaine works with whole bunches, which gives its reds a spicy, lifted freshness.\n\nAt eleven years it is a bright, medium ruby. It tastes of red and black cherry, rose and spice, silky and lifted, the most open of the domaine's reds when young.\n\nIt is here because guests ask for DRC by name, and the Echézeaux is the way in. The list carries the domaine's Romanée-Conti, La Tâche, Romanée-Saint-Vivant and others above it; this is the bottle for a guest who wants the name for a milestone."
         },
         {
           "q": "How do I sell it?",
@@ -116808,7 +116808,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What is DRC?\n\nAnswer: The Domaine de la Romanée-Conti in Vosne-Romanée.\n\nAsked: Is this the Romanée-Conti wine?\n\nAnswer: No, this is the domaine's Echézeaux; the Romanée-Conti itself is on the list at a much higher price.\n\nAsked: Why is it so expensive?\n\nAnswer: Tiny quantities and worldwide demand; the domaine's reds are all Grand Cru, so there is never much."
+          "a": "Asked: What is DRC?\n\nAnswer: The Domaine de la Romanée-Conti in Vosne-Romanée.\n\nAsked: Is this the Romanée-Conti wine?\n\nAnswer: No, this is the domaine's Echézeaux; the Romanée-Conti itself is on the list at a much higher price.\n\nAsked: Why is it so expensive?\n\nAnswer: Tiny quantities and worldwide demand. This is the domaine’s Echézeaux Grand Cru, and our bottle is the 2015."
         },
         {
           "q": "What should I watch for?",
@@ -116829,11 +116829,11 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Domaine du Pélican Vin Jaune 2016 is the rarity of the Jura, $655, filed under France, Other White, Savoie and Jura, and the celebration bottle for the turtle soup.\n\nDomaine du Pélican is an estate in Arbois, in the Jura mountains of eastern France, founded by the d’Angerville family of Volnay in Burgundy. Vin Jaune, yellow wine, is made from the Savagnin grape and aged at least six years in barrel without topping up, under a veil of yeast that forms on the surface, much as fino sherry ages under flor. It is traditionally sold in a small bottle called a clavelin.\n\nIn the glass it is a deep yellow gold. It tastes of walnut, curry spice, dried apple and almond, with a salty, savory tang, dry, powerful and endless.\n\nIt is on the list for the turtle soup. The soup is finished with aged sherry, and this wine mirrors that nutty, savory character exactly."
+          "a": "Domaine du Pélican Vin Jaune 2016 is a rarity of the Jura, $655, filed under France, Other White, Savoie and Jura, and the celebration bottle for the turtle soup.\n\nDomaine du Pélican is an estate in Arbois, in the Jura mountains of eastern France, founded by the d’Angerville family of Volnay in Burgundy. Vin Jaune, yellow wine, is made from the Savagnin grape and aged at least six years in barrel without topping up, under a veil of yeast that forms on the surface, much as fino sherry ages under flor. It is traditionally sold in a small bottle called a clavelin.\n\nIn the glass it is a deep yellow gold. It tastes of walnut, curry spice, dried apple and almond, with a salty, savory tang, dry, powerful and endless.\n\nIt is on the list for the turtle soup. The soup is finished with aged sherry, and this wine mirrors that nutty, savory character exactly."
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer the Vin Jaune to a guest celebrating who orders the turtle soup and loves unusual wines, to a sherry lover, or with the cheese board. It is the sommelier’s liveliest pairing on the menu; bring them over if you can. Say: “Vin Jaune from the Jura ages under yeast like sherry: walnut and spice, and it mirrors the sherry in the turtle soup.”"
+          "a": "Offer the Vin Jaune to a guest celebrating who orders the turtle soup and loves unusual wines, to a sherry lover, or with the cheese board. It is the sommelier’s pairing on the menu; bring them over if you can. Say: “Vin Jaune from the Jura ages under yeast like sherry: walnut and spice, and it mirrors the sherry in the turtle soup.”"
         },
         {
           "q": "What do guests ask?",
@@ -117094,7 +117094,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Kongsgaard Chardonnay Napa Valley 2016 is a cult California white with bottle age, $280, filed under United States Chardonnay, Napa Valley, and the celebration bottle for the pecan Gulf fish.\n\nKongsgaard is the family winery of the Kongsgaard family in Napa, whose Chardonnays are made in small amounts. They are made in small amounts in a rich, long-aging style; I check how this one is made and aged before I quote it. The 2016 has had years in bottle.\n\nIn the glass it is a deep gold. It tastes of lemon curd, baked pear, hazelnut and honey with a smoky, savory depth, rich and layered yet fresh, with a very long finish.\n\nIt is on the list for the Chardonnay collector. With the pecan fish, its power stands up to the pecan bordelaise and the lump crab, and it is grand with the BBQ lobster."
+          "a": "Kongsgaard Chardonnay Napa Valley 2016 is a cult California white with bottle age, $280, filed under United States Chardonnay, Napa Valley, and the celebration bottle for the pecan Gulf fish.\n\nKongsgaard is the Kongsgaard family’s winery in Napa, whose Chardonnays are made in small amounts. They are made in small amounts in a rich, long-aging style; I check how this one is made and aged before I quote it. The 2016 has had years in bottle.\n\nIn the glass it is a deep gold. It tastes of lemon curd, baked pear, hazelnut and honey with a smoky, savory depth, rich and layered yet fresh, with a very long finish.\n\nIt is on the list for the Chardonnay collector. With the pecan fish, its power stands up to the pecan bordelaise and the lump crab, and it is grand with the BBQ lobster."
         },
         {
           "q": "How do I sell it?",
@@ -117355,7 +117355,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Taylor Fladgate Quinta de Vargellas 1987 is the sweet spot bottle with the Cherries Jubilee: bin 19321, $185.\n\nTaylor Fladgate is a long-established Port house. Vintage Port is made only in declared years, when a house declares a vintage; it is bottled young and ages for decades in bottle. Quinta de Vargellas, in the Douro Superior, far up the river, is Taylor’s leading estate and the backbone of its vintage Ports. In good years that are not declared, Taylor bottles Vargellas on its own as a single quinta vintage Port, and 1987 was one of them.\n\nAt thirty-nine years it is a garnet with a tawny rim. It tastes of dried cherry, plum, violet, spice and fig, sweet, with softened tannin and a fine, long finish.\n\nIt is on the list as mature vintage Port at a sweet spot price. With the Cherries Jubilee, its cherry fruit and spice meet the flambéed black cherries, and its softened tannin sits gently beside the vanilla ice cream."
+          "a": "Taylor Fladgate Quinta de Vargellas 1987 is the sweet spot bottle with the Cherries Jubilee: bin 19321, $185.\n\nTaylor Fladgate is a long-established Port house. Vintage Port is made only when a house declares a vintage; it is bottled young and ages for decades in bottle. Quinta de Vargellas, in the Douro Superior, far up the river, is Taylor’s main estate and the backbone of its vintage Ports. In good years that are not declared, Taylor bottles Vargellas on its own as a single quinta vintage Port, and 1987 was one of them.\n\nAt thirty-nine years it is a garnet with a tawny rim. It tastes of dried cherry, plum, violet, spice and fig, sweet, with softened tannin and a fine, long finish.\n\nIt is on the list as mature vintage Port at a sweet spot price. With the Cherries Jubilee, its cherry fruit and spice meet the flambéed black cherries, and its softened tannin sits gently beside the vanilla ice cream."
         },
         {
           "q": "How do I sell it?",
@@ -117363,7 +117363,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What is a single quinta Port?\n\nAnswer: Vintage Port from one estate, a quinta, bottled in a good year the house did not declare as a classic vintage.\n\nAsked: Will it have sediment?\n\nAnswer: Yes, vintage Port throws a crust; I decant it off the sediment.\n\nAsked: Is 1987 a vintage year?\n\nAnswer: Taylor did not declare 1987, so it bottled its leading estate on its own."
+          "a": "Asked: What is a single quinta Port?\n\nAnswer: Vintage Port from one estate, a quinta, bottled in a good year the house did not declare as a classic vintage.\n\nAsked: Will it have sediment?\n\nAnswer: Yes, vintage Port throws a crust; I decant it off the sediment.\n\nAsked: Is 1987 a vintage year?\n\nAnswer: Taylor did not declare 1987, so it bottled its main estate on its own."
         },
         {
           "q": "What should I watch for?",
@@ -117533,7 +117533,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is sixteen years old and ready. For the coastal Cabernet style, Sassicaia is the other name. Say: “Tignanello 2010 is a founding Super Tuscan with sixteen years of age: dried cherry, cedar and tobacco.”"
+          "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is sixteen years old and ready. For the coastal Cabernet style, there is also Sassicaia. Say: “Tignanello 2010 is a founding Super Tuscan with sixteen years of age: dried cherry, cedar and tobacco.”"
         },
         {
           "q": "What do guests ask?",
@@ -117761,7 +117761,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Château d’Yquem 2007 is the celebration bottle with the New Orleans Bread Pudding: bin 192842, $850.\n\nChâteau d’Yquem, ee-KEM, in Sauternes, stands alone in the 1855 classification: the only estate ranked Premier Cru Supérieur, above every other Sauternes. Today it is owned by LVMH. It is Sémillon with Sauvignon Blanc. The pickers go through the vineyard many times, taking grapes one by one as noble rot concentrates them, and the wine is aged in new oak; in a poor year, no Yquem is made at all.\n\nAt nineteen years it is deep gold. It tastes of apricot, honey, candied orange, pineapple, vanilla and saffron, rich and sweet, with fresh acidity and an endless finish.\n\nIt is on the list as the oldest name, for the grandest celebration. With the bread pudding, it matches the custard and whiskey caramel in richness, and its acidity keeps every bite lively."
+          "a": "Château d’Yquem 2007 is the celebration bottle with the New Orleans Bread Pudding: bin 192842, $850.\n\nChâteau d’Yquem, ee-KEM, in Sauternes, stands alone in the 1855 classification: the only estate ranked Premier Cru Supérieur, above every other Sauternes. Today it is owned by LVMH. It is Sémillon with Sauvignon Blanc. The pickers go through the vineyard many times, taking grapes one by one as noble rot concentrates them, and the wine is aged in new oak; in a poor year, no Yquem is made at all.\n\nAt nineteen years it is deep gold. It tastes of apricot, honey, candied orange, pineapple, vanilla and saffron, rich and sweet, with fresh acidity and an endless finish.\n\nIt is on the list for the grandest celebration. With the bread pudding, it matches the custard and whiskey caramel in richness, and its acidity keeps every bite lively."
         },
         {
           "q": "How do I sell it?",
@@ -117848,7 +117848,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Dom Pérignon P2 2006 is the long-aged release of the prestige Champagne most guests know, $1260 on our list among the grandes marques.\n\nDom Pérignon is the prestige Champagne of Moët & Chandon in Épernay, named for the Benedictine monk at the abbey of Hautvillers who helped shape the making of Champagne. It is always a vintage, Chardonnay and Pinot Noir. The house releases each vintage at more than one plénitude, a peak in its life: P2, the second plénitude, is the same wine kept on its lees for many more years before it is disgorged.\n\nIn the glass it is a deep gold with creamy bubbles. The 2006 tastes deep and smoky: toasted brioche, candied citrus, hazelnut and a little smoke, with a very long finish.\n\nIt is on the list for the guest who knows Dom Pérignon and wants its rarest form. It is grand with the oysters, the turtle soup and the lobster."
+          "a": "Dom Pérignon P2 2006 is the long-aged release of Dom Pérignon, $1260 on our list among the grandes marques.\n\nDom Pérignon is the prestige Champagne of Moët & Chandon in Épernay, named for the Benedictine monk at the abbey of Hautvillers who helped shape the making of Champagne. It is always a vintage, Chardonnay and Pinot Noir. The house releases each vintage at more than one plénitude, a peak in its life: P2, the second plénitude, is the same wine kept on its lees for many more years before it is disgorged.\n\nIn the glass it is a deep gold with creamy bubbles. The 2006 tastes deep and smoky: toasted brioche, candied citrus, hazelnut and a little smoke, with a very long finish.\n\nIt is on the list for the guest who knows Dom Pérignon and wants its rarest form. It is grand with the oysters, the turtle soup and the lobster."
         },
         {
           "q": "How do I sell it?",
@@ -118817,7 +118817,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Penfolds Grange 2004 is a famous name in our celebration tier, twenty-two years old: bin 11723, $650.\n\nGrange is Australia’s flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a visit to Bordeaux, determined to make an Australian red that could age for decades. It is Shiraz, with a little Cabernet Sauvignon in most years, blended from old vineyards across South Australia and aged in new American oak. The list prints Barossa Valley; the label usually says South Australia, which I check before I quote it.\n\nAt twenty-two years it is a deep garnet. It tastes of blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the ripe tannin softening into a long finish.\n\nIt is on the list for the collector and for the guest who wants the grandest Australian red, with the Chateaubriand, prime steak or lamb. Three younger vintages are printed too."
+          "a": "Penfolds Grange 2004 is a famous name in our celebration tier, twenty-two years old: bin 11723, $650.\n\nGrange is Penfolds’ flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a visit to Bordeaux, determined to make an Australian red that could age for decades. It is Shiraz, with a little Cabernet Sauvignon in most years, blended from old vineyards across South Australia and aged in new American oak. The list prints Barossa Valley; the label usually says South Australia, which I check before I quote it.\n\nAt twenty-two years it is a deep garnet. It tastes of blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the ripe tannin softening into a long finish.\n\nIt is on the list for the collector and for the guest who wants the grandest Australian red, with the Chateaubriand, prime steak or lamb. Three younger vintages are printed too."
         },
         {
           "q": "How do I sell it?",
@@ -118933,7 +118933,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Sandhi Chardonnay Sta. Rita Hills 2021 is a cool climate California white, $75, filed under United States Chardonnay, Central Coast, and the value bottle for the pecan Gulf fish.\n\nSandhi is a Santa Barbara County winery founded by a sommelier with a winemaker, known for fresh, restrained wines. The Sta. Rita Hills is a cool appellation close to the Pacific, where ocean fog and wind keep Chardonnay bright.\n\nIn the glass it is pale gold. It tastes of lemon, white peach and a little hazelnut, fresh but creamy, with bright acidity: California fruit in a Burgundian style.\n\nIt is on the list for the guest who likes Chardonnay but not a heavy one. With the pecan Gulf fish, its texture meets the lump crab and the cauliflower purée, and its acidity keeps the flaky fish light against the pecan bordelaise."
+          "a": "Sandhi Chardonnay Sta. Rita Hills 2021 is a cool climate California white, $75, filed under United States Chardonnay, Central Coast, and the value bottle for the pecan Gulf fish.\n\nSandhi is a Santa Barbara County winery founded by a sommelier and a winemaker, known for fresh, restrained wines. The Sta. Rita Hills is a cool appellation close to the Pacific, where ocean fog and wind keep Chardonnay bright.\n\nIn the glass it is pale gold. It tastes of lemon, white peach and a little hazelnut, fresh but creamy, with bright acidity: California fruit in a Burgundian style.\n\nIt is on the list for the guest who likes Chardonnay but not a heavy one. With the pecan Gulf fish, its texture meets the lump crab and the cauliflower purée, and its acidity keeps the flaky fish light against the pecan bordelaise."
         },
         {
           "q": "How do I sell it?",
@@ -118941,7 +118941,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: Is it buttery?\n\nAnswer: It is creamy but fresh, in a restrained style; it is not a heavy, oaky Chardonnay.\n\nAsked: Where is the Sta. Rita Hills?\n\nAnswer: In Santa Barbara County, close to the Pacific; the ocean keeps it cool, so the wines stay bright.\n\nAsked: Who makes it?\n\nAnswer: Sandhi, founded by a sommelier with a winemaker."
+          "a": "Asked: Is it buttery?\n\nAnswer: It is creamy but fresh, in a restrained style; it is not a heavy, oaky Chardonnay.\n\nAsked: Where is the Sta. Rita Hills?\n\nAnswer: In Santa Barbara County, close to the Pacific; the ocean keeps it cool, so the wines stay bright.\n\nAsked: Who makes it?\n\nAnswer: Sandhi, founded by a sommelier and a winemaker."
         },
         {
           "q": "What should I watch for?",
@@ -118991,7 +118991,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Armand de Brignac Brut Gold is the Champagne known as Ace of Spades, $325 on our list among the grandes marques. Guests ask for it by sight.\n\nIt is made by the Cattier family in Chigny-les-Roses, on the Montagne de Reims, and in February 2021 the owner's company, which had bought the brand in 2014, sold half of it to Moët Hennessy. The Brut Gold blends Pinot Noir, Chardonnay and Meunier.\n\nThe bottle is the story: opaque, metallic gold, with a pewter ace of spades on the front. In the glass the wine is gold, with a soft, creamy mousse. It tastes ripe and generous, white peach, brioche and a touch of honey, dry but round.\n\nIt is on the list for the celebration that wants to be seen. Present it so the table can see the bottle, open it with care, and keep it iced: the metal-finished bottle takes longer to chill. It suits the oysters, the turtle soup and the BBQ lobster."
+          "a": "Armand de Brignac Brut Gold is the Champagne known as Ace of Spades, $325 on our list among the grandes marques. Guests ask for it by sight.\n\nIt is made by the Cattier family in Chigny-les-Roses, on the Montagne de Reims, and in February 2021 the company that had bought the brand in 2014 sold half of it to Moët Hennessy. The Brut Gold blends Pinot Noir, Chardonnay and Meunier.\n\nThe bottle is the story: opaque, metallic gold, with a pewter ace of spades on the front. In the glass the wine is gold, with a soft, creamy mousse. It tastes ripe and generous, white peach, brioche and a touch of honey, dry but round.\n\nIt is on the list for the celebration that wants to be seen. Present it so the table can see the bottle, open it with care, and keep it iced: the metal-finished bottle takes longer to chill. It suits the oysters, the turtle soup and the BBQ lobster."
         },
         {
           "q": "How do I sell it?",
@@ -119165,7 +119165,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Bollinger La Grande Année 2015 is the vintage Champagne of Bollinger, $495 on our list, and a first pick for the crawfish meat pies.\n\nBollinger is the family house in Aÿ, a Grand Cru village famous for Pinot Noir. La Grande Année means the big year: it is made only from a harvest the house judges worthy, and this bottle is all 2015. It is Pinot Noir-led with Chardonnay, and every part of it is fermented in oak barrels, which is rare for Champagne and builds depth.\n\nIn the glass it is a deep gold with fine bubbles. It tastes rich and layered, baked apple, hazelnut, honey and spice, held together by firm acidity, with a long finish.\n\nIt is on the list as the vintage step up from the Special Cuvée. With the crawfish meat pies, its depth stands beside the sweet crawfish while its acidity cuts the pastry and the chive rémoulade."
+          "a": "Bollinger La Grande Année 2015 is the vintage Champagne of Bollinger, $495 on our list, and a first pick for the crawfish meat pies.\n\nBollinger is the family house in Aÿ, a Grand Cru village famous for Pinot Noir. La Grande Année means the great year: it is made only from a harvest the house judges worthy, and this bottle is all 2015. It is Pinot Noir-led with Chardonnay, and every part of it is fermented in oak barrels, which is rare for Champagne and builds depth.\n\nIn the glass it is a deep gold with fine bubbles. It tastes rich and layered, baked apple, hazelnut, honey and spice, held together by firm acidity, with a long finish.\n\nIt is on the list as the vintage step up from the Special Cuvée. With the crawfish meat pies, its depth stands beside the sweet crawfish while its acidity cuts the pastry and the chive rémoulade."
         },
         {
           "q": "How do I sell it?",
@@ -119173,7 +119173,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What does La Grande Année mean?\n\nAnswer: The big year. It is Bollinger’s vintage wine, made only in years the house thinks are great.\n\nAsked: How is it different from the Special Cuvée?\n\nAnswer: It comes from one harvest, 2015, and it is fermented entirely in oak, so it is deeper and more layered.\n\nAsked: Is it ready to drink?\n\nAnswer: It drinks well now; I check how long it could still age before I quote it."
+          "a": "Asked: What does La Grande Année mean?\n\nAnswer: The great year. It is Bollinger’s vintage wine, made only in years the house thinks are great.\n\nAsked: How is it different from the Special Cuvée?\n\nAnswer: It comes from one harvest, 2015, and it is fermented entirely in oak, so it is deeper and more layered.\n\nAsked: Is it ready to drink?\n\nAnswer: It drinks well now; I check how long it could still age before I quote it."
         },
         {
           "q": "What should I watch for?",
@@ -119401,7 +119401,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it with the New Orleans Bread Pudding when a table wants a dessert bottle to share, to a guest who loves Sauternes, or as the grand finish to a celebration. For a smaller pour, the Suduiraut 2016 half-bottle is on the list; for the older name, Yquem. Say: “Château Suduiraut is first growth Sauternes beside Yquem: honeyed apricot and crème brûlée, made for the bread pudding.”"
+          "a": "Offer it with the New Orleans Bread Pudding when a table wants a dessert bottle to share, to a guest who loves Sauternes, or as the grand finish to a celebration. For a smaller pour, the Suduiraut 2016 half-bottle is on the list; Yquem is there too. Say: “Château Suduiraut is first growth Sauternes beside Yquem: honeyed apricot and crème brûlée, made for the bread pudding.”"
         },
         {
           "q": "What do guests ask?",
@@ -120130,7 +120130,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Franz Hirtzberger Honivogl Smaragd 2022 is a grand Austrian Grüner Veltliner, $320, filed under Austria and Hungary, Wachau, and the celebration bottle for the Eggs Sardou.\n\nFranz Hirtzberger is a family estate in Spitz, at the western end of the Wachau, the steep, terraced Danube valley that makes dry Grüner Veltliner and Riesling. Honivogl is its Grüner Veltliner vineyard. Smaragd, named for the emerald lizards that sun themselves on the terraces, is the Wachau’s ripest category of dry wine.\n\nIn the glass it is gold. It tastes of ripe pear, quince and white pepper with honeyed spice and stone, rich and powerful yet dry, with a long finish.\n\nIt is on the list as Grüner Veltliner at its grandest. With the Sardou, it has the weight for the Parmesan creamed spinach and the Choron sauce, and like every Grüner it is at ease with artichoke."
+          "a": "Franz Hirtzberger Honivogl Smaragd 2022 is a grand Austrian Grüner Veltliner, $320, filed under Austria and Hungary, Wachau, and the celebration bottle for the Eggs Sardou.\n\nFranz Hirtzberger is a family estate in Spitz, at the western end of the Wachau, the steep, terraced Danube valley that makes dry Grüner Veltliner and Riesling. Honivogl is one of its Grüner Veltliner vineyards. Smaragd, named for the emerald lizards that sun themselves on the terraces, is the Wachau’s ripest category of dry wine.\n\nIn the glass it is gold. It tastes of ripe pear, quince and white pepper with honeyed spice and stone, rich and powerful yet dry, with a long finish.\n\nIt is on the list as Grüner Veltliner at its grandest. With the Sardou, it has the weight for the Parmesan creamed spinach and the Choron sauce, and like every Grüner it is at ease with artichoke."
         },
         {
           "q": "How do I sell it?",
@@ -120163,7 +120163,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer the Carillon to a couple celebrating at dinner who start with the crab claws, or to a guest who asks for Puligny-Montrachet. It carries on beautifully to the redfish. For the Leflaive name in Puligny, the Leflaive 2016 is beside it. Say: “For a celebration, Carillon Puligny-Montrachet: classic Puligny, toasty and fresh, and it mirrors the brown butter on the claws.”"
+          "a": "Offer the Carillon to a couple celebrating at dinner who start with the crab claws, or to a guest who asks for Puligny-Montrachet. It carries on beautifully to the redfish. For the Leflaive name, the 2016 is beside it. Say: “For a celebration, Carillon Puligny-Montrachet: classic Puligny, toasty and fresh, and it mirrors the brown butter on the claws.”"
         },
         {
           "q": "What do guests ask?",
@@ -120225,7 +120225,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What is Assyrtiko?\n\nAnswer: The white grape of Santorini, bone dry and high in acidity even in the hot sun.\n\nAsked: What does Wild Ferment mean?\n\nAnswer: It is fermented with the native yeasts on the grapes, which adds texture and depth.\n\nAsked: Why does it taste salty?\n\nAnswer: The island’s volcanic soil and the sea air give Santorini whites a salty, flinty edge."
+          "a": "Asked: What is Assyrtiko?\n\nAnswer: The main white grape of Santorini, bone dry and high in acidity even in the hot sun.\n\nAsked: What does Wild Ferment mean?\n\nAnswer: It is fermented with the native yeasts on the grapes, which adds texture and depth.\n\nAsked: Why does it taste salty?\n\nAnswer: The island’s volcanic soil and the sea air give Santorini whites a salty, flinty edge."
         },
         {
           "q": "What should I watch for?",
@@ -120304,7 +120304,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Jean Foillard's Morgon Côte du Py 2022 is the sweet spot bottle with the New Orleans Shrimp & Grits: bin 28362, $115.\n\nFoillard, fwah-YAR, farms in Villié-Morgon and is one of the growers who led Beaujolais back to natural, whole-bunch Gamay with native yeasts. Morgon is one of the ten crus, and the Côte du Py, koht dew PEE, is the hill at its center, its slope.\n\nIn the glass it is deeper in color than most Beaujolais. It tastes of dark cherry and plum with a savory, stony edge, medium in body, with soft but present tannin and a long, fresh finish.\n\nIt is here as the step up from the Clos de la Roilette. Where the Fleurie is bright and light, the Côte du Py has the depth to meet smoky tasso and the fried pimento cheese grit cake, and its tannin still stays gentle enough for the Creole sauce and spice."
+          "a": "Jean Foillard's Morgon Côte du Py 2022 is the sweet spot bottle with the New Orleans Shrimp & Grits: bin 28362, $115.\n\nFoillard, fwah-YAR, farms in Villié-Morgon and is one of the growers who led Beaujolais back to natural, whole-bunch Gamay with native yeasts. Morgon is one of the ten crus, and the Côte du Py, koht dew PEE, is the hill at its center.\n\nIn the glass it is deeper in color than most Beaujolais. It tastes of dark cherry and plum with a savory, stony edge, medium in body, with soft but present tannin and a long, fresh finish.\n\nIt is here as the step up from the Clos de la Roilette. Where the Fleurie is bright and light, the Côte du Py has the depth to meet smoky tasso and the fried pimento cheese grit cake, and its tannin still stays gentle enough for the Creole sauce and spice."
         },
         {
           "q": "How do I sell it?",
@@ -121583,7 +121583,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Château Canon 1946 is the gentlest priced of our four Birth Year bottles, wines from 1946, the year Brennan’s opened: bin 27346, $3100.\n\nCanon, kah-NOHN, is in Saint-Émilion on the Right Bank of Bordeaux. Its vineyard is on the limestone plateau right at the edge of the old town, some of well drained ground in the appellation. Since 1996 it has belonged to the Wertheimer family, the owners of Chanel. The wine is Merlot with Cabernet Franc, and the limestone gives it a fine, fresh, almost chalky line rather than weight.\n\nAt eighty years the glass is pale and bricked, the wine fine and fragile: dried cherry, rose petal, mushroom and that chalky freshness. How each bottle shows depends on its own cork and cellar life, so I taste it first.\n\nIt is on the list for the guest born in 1946, an anniversary from that year, or the table that wants to drink something as old as Brennan’s."
+          "a": "Château Canon 1946 is the gentlest priced of our four Birth Year bottles, wines from 1946, the year Brennan’s opened: bin 27346, $3100.\n\nCanon, kah-NOHN, is in Saint-Émilion on the Right Bank of Bordeaux. Its vineyard is on the limestone plateau right at the edge of the old town. Since 1996 it has belonged to the Wertheimer family, the owners of Chanel. The wine is Merlot with Cabernet Franc, and the limestone gives it a fine, fresh, almost chalky line rather than weight.\n\nAt eighty years the glass is pale and bricked, the wine fine and fragile: dried cherry, rose petal, mushroom and that chalky freshness. How each bottle shows depends on its own cork and cellar life, so I taste it first.\n\nIt is on the list for the guest born in 1946, an anniversary from that year, or the table that wants to drink something as old as Brennan’s."
         },
         {
           "q": "What do guests ask?",
@@ -121695,7 +121695,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it when a guest asks for Chave, for Hermitage, or for a top Syrah, and with the Chateaubriand or lamb, and I take it from there once they are interested. Older vintages of Chave are scarce anywhere, so say so. Say: “Jean-Louis Chave's Hermitage is deep, smoky Syrah from the hill, and very long.”"
+          "a": "Offer it when a guest asks for Chave, for Hermitage, or for a top Syrah, and with the Chateaubriand or lamb, and I take it from there once they are interested. Older vintages of Chave are scarce anywhere. Say: “Jean-Louis Chave's Hermitage is deep, smoky Syrah from the hill, and very long.”"
         },
         {
           "q": "Tell me about it.",
@@ -121811,7 +121811,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is ready. For the coastal Cabernet style, Sassicaia is the other name. Say: “Tignanello 2010 is a founding Super Tuscan: dried cherry, cedar and tobacco.”"
+          "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is ready. For the coastal Cabernet style, there is also Sassicaia. Say: “Tignanello 2010 is a founding Super Tuscan: dried cherry, cedar and tobacco.”"
         },
         {
           "q": "Tell me about it.",
@@ -121844,7 +121844,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Ridge Monte Bello 2012 is a famous name in our celebration tier: bin 16131, $410.\n\nRidge Vineyards makes Monte Bello from its vineyard high on a limestone ridge in the Santa Cruz Mountains, south of San Francisco, a world away from Napa. Its longtime winemaker built its name. It is a Cabernet Sauvignon-led blend with Merlot and a little Petit Verdot and Cabernet Franc, aged in American oak; the exact mix changes by year. Monte Bello stood beside the Bordeaux at the Judgment of Paris tasting in 1976 and won the rematch thirty years later.\n\nAt fourteen years it is deep garnet. It is savory and fresh: blackcurrant, cedar, graphite, mint and earth, with fine, firm tannin and bright acidity.\n\nIt is on the list for the guest who knows the story and the one who loves Bordeaux and wants America’s answer, with lamb or the Chateaubriand."
+          "a": "Ridge Monte Bello 2012 is a famous name in our celebration tier: bin 16131, $410.\n\nRidge Vineyards makes Monte Bello from its vineyard high on a limestone ridge in the Santa Cruz Mountains, south of San Francisco, a world away from Napa. Its longtime winemaker built the wine’s name. It is a Cabernet Sauvignon-led blend with Merlot and a little Petit Verdot and Cabernet Franc, aged in American oak; the exact mix changes by year. Monte Bello stood beside the Bordeaux at the Judgment of Paris tasting in 1976 and won the rematch thirty years later.\n\nAt fourteen years it is deep garnet. It is savory and fresh: blackcurrant, cedar, graphite, mint and earth, with fine, firm tannin and bright acidity.\n\nIt is on the list for the guest who knows the story and the one who loves Bordeaux and wants America’s answer, with lamb or the Chateaubriand."
         },
         {
           "q": "What do guests ask?",
@@ -122014,7 +122014,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it to a guest who wants something different and historic, an older red with character, or to a table having lamb or cheese. Tell them it is unlike Bordeaux: wilder and more savory. For a younger, gentler start, Musar’s Hochar is $90. Say: “Château Musar 2003 is Lebanon’s red: dried cherry, fig, spice and leather.”"
+          "a": "Offer it to a guest who wants something different and historic, an older red with character, or to a table having lamb or cheese. Tell them it is unlike Bordeaux: wilder and more savory. For a younger, gentler start, Musar’s Hochar is $90. Say: “Château Musar 2003 is a red from Lebanon: dried cherry, fig, spice and leather.”"
         },
         {
           "q": "Tell me about it.",
@@ -122047,7 +122047,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Penfolds Grange 2004 is a famous name in our celebration tier: bin 11723, $650.\n\nGrange is Australia’s flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a visit to Bordeaux, determined to make an Australian red that could age for decades. It is Shiraz, with a little Cabernet Sauvignon in most years, blended from old vineyards across South Australia and aged in new American oak. The list prints Barossa Valley; the label usually says South Australia, which I check before I quote it.\n\nAt twenty-two years it is a deep garnet. It tastes of blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the ripe tannin softening into a long finish.\n\nIt is on the list for the collector and for the guest who wants the grandest Australian red, with the Chateaubriand, prime steak or lamb. Three younger vintages are printed too."
+          "a": "Penfolds Grange 2004 is a famous name in our celebration tier: bin 11723, $650.\n\nGrange is Penfolds’ flagship wine. Max Schubert, Penfolds’ chief winemaker, created it in the 1950s after a visit to Bordeaux, determined to make an Australian red that could age for decades. It is Shiraz, with a little Cabernet Sauvignon in most years, blended from old vineyards across South Australia and aged in new American oak. The list prints Barossa Valley; the label usually says South Australia, which I check before I quote it.\n\nAt twenty-two years it is a deep garnet. It tastes of blackberry, plum, mocha, licorice, leather and spice, dense and powerful, the ripe tannin softening into a long finish.\n\nIt is on the list for the collector and for the guest who wants the grandest Australian red, with the Chateaubriand, prime steak or lamb. Three younger vintages are printed too."
         },
         {
           "q": "What do guests ask?",
@@ -122076,7 +122076,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010 is the value bottle with the World Famous Bananas Foster: bin 27501, $85.\n\nWeingut Hexamer is a family estate at Meddersheim on the Nahe, a small Riesling region of Germany between the Mosel and the Rhine. Meddersheimer Rheingrafenberg names the village and the vineyard, its main one. Spätlese means late harvest: riper Riesling picked later, here made sweet.\n\nAt sixteen years it is a deep gold. The fruit has turned to honey, baked apple and apricot, with a little petrol and spice, the marks of aged Riesling, and the acidity is still bright and racy.\n\nIt is on the list because aged German Riesling is a natural match for caramel and fruit, at a friendly price. With the Bananas Foster, flambéed tableside in brown sugar, butter and rum, it is sweet enough to stand up to the caramel, and its acidity cuts through the butter so the dessert tastes lighter."
+          "a": "Hexamer Meddersheimer Rheingrafenberg Riesling Spätlese 2010 is the value bottle with the World Famous Bananas Foster: bin 27501, $85.\n\nWeingut Hexamer is a family estate at Meddersheim on the Nahe, a small Riesling region of Germany between the Mosel and the Rhine. Meddersheimer Rheingrafenberg names the village and the vineyard. Spätlese means late harvest: riper Riesling picked later, here made sweet.\n\nAt sixteen years it is a deep gold. The fruit has turned to honey, baked apple and apricot, with a little petrol and spice, the marks of aged Riesling, and the acidity is still bright and racy.\n\nIt is on the list because aged German Riesling is a natural match for caramel and fruit, at a friendly price. With the Bananas Foster, flambéed tableside in brown sugar, butter and rum, it is sweet enough to stand up to the caramel, and its acidity cuts through the butter so the dessert tastes lighter."
         },
         {
           "q": "What do guests ask?",
@@ -122192,11 +122192,11 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Taylor Fladgate Quinta de Vargellas 1987 is the sweet spot bottle with the Cherries Jubilee: bin 19321, $185.\n\nTaylor Fladgate is a long-established Port house. Vintage Port is made only in declared years, when a house declares a vintage; it is bottled young and ages for decades in bottle. Quinta de Vargellas, in the Douro Superior, far up the river, is Taylor’s leading estate and the backbone of its vintage Ports. In good years that are not declared, Taylor bottles Vargellas on its own as a single quinta vintage Port, and 1987 was one of them.\n\nAt thirty-nine years it is a garnet with a tawny rim. It tastes of dried cherry, plum, violet, spice and fig, sweet, with softened tannin and a fine, long finish.\n\nIt is on the list as mature vintage Port at a sweet spot price. With the Cherries Jubilee, its cherry fruit and spice meet the flambéed black cherries, and its softened tannin sits gently beside the vanilla ice cream."
+          "a": "Taylor Fladgate Quinta de Vargellas 1987 is the sweet spot bottle with the Cherries Jubilee: bin 19321, $185.\n\nTaylor Fladgate is a long-established Port house. Vintage Port is made only when a house declares a vintage; it is bottled young and ages for decades in bottle. Quinta de Vargellas, in the Douro Superior, far up the river, is Taylor’s main estate and the backbone of its vintage Ports. In good years that are not declared, Taylor bottles Vargellas on its own as a single quinta vintage Port, and 1987 was one of them.\n\nAt thirty-nine years it is a garnet with a tawny rim. It tastes of dried cherry, plum, violet, spice and fig, sweet, with softened tannin and a fine, long finish.\n\nIt is on the list as mature vintage Port at a sweet spot price. With the Cherries Jubilee, its cherry fruit and spice meet the flambéed black cherries, and its softened tannin sits gently beside the vanilla ice cream."
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What is a single quinta Port?\n\nAnswer: Vintage Port from one estate, a quinta, bottled in a good year the house did not declare as a classic vintage.\n\nAsked: Will it have sediment?\n\nAnswer: Yes, vintage Port throws a crust; I decant it off the sediment.\n\nAsked: Is 1987 a vintage year?\n\nAnswer: Taylor did not declare 1987, so it bottled its leading estate on its own."
+          "a": "Asked: What is a single quinta Port?\n\nAnswer: Vintage Port from one estate, a quinta, bottled in a good year the house did not declare as a classic vintage.\n\nAsked: Will it have sediment?\n\nAnswer: Yes, vintage Port throws a crust; I decant it off the sediment.\n\nAsked: Is 1987 a vintage year?\n\nAnswer: Taylor did not declare 1987, so it bottled its main estate on its own."
         },
         {
           "q": "What should I watch for?",
@@ -122308,11 +122308,11 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Taylor Fladgate 1977 Vintage Port is the celebration bottle with the Cherries Jubilee: bin 19222, $580.\n\nTaylor Fladgate is a Port house of the Douro Valley in Portugal, and its declared vintage Ports are built to age for decades, built around its estate, Quinta de Vargellas. Vintage Port is made only in certain years, which the house declares; it is bottled young and ages for decades in bottle, where it throws a crust. 1977 was a declared vintage.\n\nAt forty-nine years it is a garnet turning tawny. It tastes of dried cherry, plum, violet, fig and spice with a touch of cedar, sweet but refined, the tannin softened into a long, elegant finish.\n\nIt is on the list as a classic old vintage Port for a grand celebration. With the Cherries Jubilee, flambéed tableside, its dried cherry and spice match the black cherries and Luxardo sauce."
+          "a": "Taylor Fladgate 1977 Vintage Port is the celebration bottle with the Cherries Jubilee: bin 19222, $580.\n\nTaylor Fladgate is a Port house of the Douro Valley in Portugal, and its declared vintage Ports, built around its estate, Quinta de Vargellas, are made to age for decades. Vintage Port is made only in certain years, which the house declares; it is bottled young and ages for decades in bottle, where it throws a crust. 1977 was a declared vintage.\n\nAt forty-nine years it is a garnet turning tawny. It tastes of dried cherry, plum, violet, fig and spice with a touch of cedar, sweet but refined, the tannin softened into a long, elegant finish.\n\nIt is on the list as a classic old vintage Port for a grand celebration. With the Cherries Jubilee, flambéed tableside, its dried cherry and spice match the black cherries and Luxardo sauce."
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What makes a vintage Port special?\n\nAnswer: It is made only in declared yearsand ages for decades in bottle.\n\nAsked: Is it still good at forty-nine?\n\nAnswer: Vintage Port is built for this; I check the cork and decant it.\n\nAsked: How do you open such an old bottle?\n\nAnswer: Gently, with a two-prong opener or port tongs, then decanted off the crust."
+          "a": "Asked: What makes a vintage Port special?\n\nAnswer: It is made only in declared years and ages for decades in bottle.\n\nAsked: Is it still good at forty-nine?\n\nAnswer: Vintage Port is built for this; I check the cork and decant it.\n\nAsked: How do you open such an old bottle?\n\nAnswer: Gently, with a two-prong opener or port tongs, then decanted off the crust."
         },
         {
           "q": "What should I watch for?",
@@ -122618,7 +122618,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Domaine Coche-Dury Bourgogne Blanc 2022 is the regional white of the Coche-Dury estate, $690, filed under Burgundy white, Bourgogne.\n\nDomaine Coche-Dury is a family estate in Meursault; the winemaking passed from father to son in 2010. Its wines are among scarce, and collectors look for them. Bourgogne Blanc is the regional appellation, the humblest label in Burgundy, but Coche-Dury makes it with the same care as its Grand Cru, which is why the bottle is priced far above any other Bourgogne.\n\nIn the glass it is pale gold. It tastes flinty and reductive: lemon, hazelnut and a struck-match note, taut and long.\n\nIt is on the list for the collector who wants a taste of the estate. Pour it with simple, pure seafood, the crab claws, the redfish or the oysters, so nothing hides it."
+          "a": "Domaine Coche-Dury Bourgogne Blanc 2022 is the regional white of the Coche-Dury estate, $690, filed under Burgundy white, Bourgogne.\n\nDomaine Coche-Dury is a family estate in Meursault; the winemaking passed from father to son in 2010. Its wines are scarce, and collectors look for them. Bourgogne Blanc is the regional appellation, the humblest label in Burgundy, but Coche-Dury makes it with the same care as its Grand Cru, which is why the bottle is priced far above any other Bourgogne.\n\nIn the glass it is pale gold. It tastes flinty and reductive: lemon, hazelnut and a struck-match note, taut and long.\n\nIt is on the list for the collector who wants a taste of the estate. Pour it with simple, pure seafood, the crab claws, the redfish or the oysters, so nothing hides it."
         },
         {
           "q": "What do guests ask?",
@@ -122647,7 +122647,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Domaine Georges Roumier's Clos de la Bussière 2014, a Morey-Saint-Denis Premier Cru, is the celebration bottle with the Blackened Tofu: bin 287142, $320.\n\nRoumier, roo-MYAY, is a family domaine in Chambolle-Musigny making small amounts; its Grand Crus are hard to find anywhere. The Clos de la Bussière, kloh duh lah bew-SYAIR, is a walled Premier Cru in neighboring Morey-Saint-Denis that Roumier owns alone, a monopole.\n\nAt twelve years it is a deep ruby turning garnet. It tastes of dark cherry and plum with earth, iron and spice, firm but silky tannin and real depth, a more rustic, earthy side of Roumier than its Chambolle wines.\n\nIt is here because it is the gentlest way into the Roumier family, and because its earthy depth is made for umami: the preserved shiitakes and rice grits meet it head on, and the silk carries the blackened spice."
+          "a": "Domaine Georges Roumier's Clos de la Bussière 2014, a Morey-Saint-Denis Premier Cru, is the celebration bottle with the Blackened Tofu: bin 287142, $320.\n\nRoumier, roo-MYAY, is a family domaine in Chambolle-Musigny making small amounts; its Grand Crus are hard to find anywhere. The Clos de la Bussière, kloh duh lah bew-SYAIR, is a walled Premier Cru in neighboring Morey-Saint-Denis that Roumier owns alone, a monopole.\n\nAt twelve years it is a deep ruby turning garnet. It tastes of dark cherry and plum with earth, iron and spice, firm but silky tannin and real depth, a more rustic, earthy side of Roumier than its Chambolle wines.\n\nIt is here because it is the gentlest way into Roumier’s wines, and because its earthy depth is made for umami: the preserved shiitakes and rice grits meet it head on, and the silk carries the blackened spice."
         },
         {
           "q": "What do guests ask?",
@@ -122680,7 +122680,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: Why is a Premier Cru priced like this?\n\nAnswer: The Clos Saint-Jacques is ranked by many beside the Grand Crus, and Rousseau is a family name of Gevrey-Chambertin.\n\nAsked: Is the 2019 ready?\n\nAnswer: It is young; I decant it so it opens.\n\nAsked: Do you have Rousseau's Chambertin?\n\nAnswer: The Clos Saint-Jacques is the only Rousseau wine on our list; the Santenay Clos Rousseau is another producer's wine. I will confirm what is in tonight before you order."
+          "a": "Asked: Why is a Premier Cru priced like this?\n\nAnswer: The Clos Saint-Jacques is ranked by many beside the Grand Crus, and Rousseau is a family estate of Gevrey-Chambertin.\n\nAsked: Is the 2019 ready?\n\nAnswer: It is young; I decant it so it opens.\n\nAsked: Do you have Rousseau's Chambertin?\n\nAnswer: The Clos Saint-Jacques is the only Rousseau wine on our list; the Santenay Clos Rousseau is another producer's wine. I will confirm what is in tonight before you order."
         },
         {
           "q": "What should I watch for?",
@@ -122734,11 +122734,11 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Romanée-Conti Grand Cru 2014 from the Domaine de la Romanée-Conti is on our list: bin 28538, $12500.\n\nThe vineyard, roh-mah-NAY kohn-TEE, lies in Vosne-Romanée and covers under two hectares. The domaine owns all of it and takes its name from it; the other monopole, La Tâche, lies just across the narrow La Grande Rue. So little is made each year that a bottle is rare anywhere, and the domaine sells it in very small allocations.\n\nAt twelve years it is a medium, glowing ruby. It tastes of red and black fruit, rose, spice and earth, weightless and silky, with a finish that goes on and on: from a single walled vineyard.\n\nIt is on the list because Brennan's keeps a cellar that collectors travel for, and the list carries Romanée-Conti in several vintages. It is an evening in itself. If a guest asks, I take it seriously, confirm the bottle with the wine director at lineup and lead."
+          "a": "Romanée-Conti Grand Cru 2014 from the Domaine de la Romanée-Conti is on our list: bin 28538, $12500.\n\nThe vineyard, roh-mah-NAY kohn-TEE, lies in Vosne-Romanée and covers under two hectares. The domaine owns all of it and takes its name from it; the other monopole, La Tâche, lies just across the narrow La Grande Rue. So little is made each year that a bottle is rare anywhere, and the domaine sells it in very small allocations.\n\nAt twelve years it is a medium, glowing ruby. It tastes of red and black fruit, rose, spice and earth, weightless and silky, with a finish that goes on and on.\n\nIt is on the list because Brennan's keeps a cellar that collectors travel for, and the list carries Romanée-Conti in several vintages. It is an evening in itself. If a guest asks, I take it seriously, confirm the bottle with the wine director at lineup and lead."
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: Why does it cost so much?\n\nAnswer: The vineyard is under two hectares, so very little is made, and it is demand far outruns it.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; I will confirm what is in tonight before you order.\n\nAsked: What should we eat with it?\n\nAnswer: Something simple and fine, roast squab or duck; the kitchen and I can help."
+          "a": "Asked: Why does it cost so much?\n\nAnswer: The vineyard is under two hectares, so very little is made, and demand far outruns it.\n\nAsked: Which vintages do you have?\n\nAnswer: The list carries several; I will confirm what is in tonight before you order.\n\nAsked: What should we eat with it?\n\nAnswer: Something simple and fine, roast squab or duck; the kitchen and I can help."
         },
         {
           "q": "What should I watch for?",
@@ -122875,7 +122875,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it with the New Orleans Bread Pudding when a table wants a dessert bottle to share, to a guest who loves Sauternes, or as the grand finish to a celebration. For a smaller pour, the Suduiraut 2016 half-bottle is on the list; for the older name, Yquem. Say: “Château Suduiraut is first growth Sauternes beside Yquem: honeyed apricot and crème brûlée, made for the bread pudding.”"
+          "a": "Offer it with the New Orleans Bread Pudding when a table wants a dessert bottle to share, to a guest who loves Sauternes, or as the grand finish to a celebration. For a smaller pour, the Suduiraut 2016 half-bottle is on the list; Yquem is there too. Say: “Château Suduiraut is first growth Sauternes beside Yquem: honeyed apricot and crème brûlée, made for the bread pudding.”"
         },
         {
           "q": "Tell me about it.",
@@ -122908,7 +122908,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Château d’Yquem 2007 is the celebration bottle with the New Orleans Bread Pudding: bin 192842, $850.\n\nChâteau d’Yquem, ee-KEM, in Sauternes, stands alone in the 1855 classification: the only estate ranked Premier Cru Supérieur, above every other Sauternes. Today it is owned by LVMH. It is Sémillon with Sauvignon Blanc. The pickers go through the vineyard many times, taking grapes one by one as noble rot concentrates them, and the wine is aged in new oak; in a poor year, no Yquem is made at all.\n\nAt nineteen years it is deep gold. It tastes of apricot, honey, candied orange, pineapple, vanilla and saffron, rich and sweet, with fresh acidity and an endless finish.\n\nIt is on the list as the oldest name, for the grandest celebration. With the bread pudding, it matches the custard and whiskey caramel in richness, and its acidity keeps every bite lively."
+          "a": "Château d’Yquem 2007 is the celebration bottle with the New Orleans Bread Pudding: bin 192842, $850.\n\nChâteau d’Yquem, ee-KEM, in Sauternes, stands alone in the 1855 classification: the only estate ranked Premier Cru Supérieur, above every other Sauternes. Today it is owned by LVMH. It is Sémillon with Sauvignon Blanc. The pickers go through the vineyard many times, taking grapes one by one as noble rot concentrates them, and the wine is aged in new oak; in a poor year, no Yquem is made at all.\n\nAt nineteen years it is deep gold. It tastes of apricot, honey, candied orange, pineapple, vanilla and saffron, rich and sweet, with fresh acidity and an endless finish.\n\nIt is on the list for the grandest celebration. With the bread pudding, it matches the custard and whiskey caramel in richness, and its acidity keeps every bite lively."
         },
         {
           "q": "What do guests ask?",
@@ -123024,7 +123024,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Armand de Brignac Brut Gold is the Champagne known as Ace of Spades, $325 on our list among the grandes marques. Guests ask for it by sight.\n\nIt is made by the Cattier family in Chigny-les-Roses, on the Montagne de Reims, and in February 2021 the owner's company, which had bought the brand in 2014, sold half of it to Moët Hennessy. The Brut Gold blends Pinot Noir, Chardonnay and Meunier.\n\nThe bottle is the story: opaque, metallic gold, with a pewter ace of spades on the front. In the glass the wine is gold, with a soft, creamy mousse. It tastes ripe and generous, white peach, brioche and a touch of honey, dry but round.\n\nIt is on the list for the celebration that wants to be seen. Present it so the table can see the bottle, open it with care, and keep it iced: the metal-finished bottle takes longer to chill. It suits the oysters, the turtle soup and the BBQ lobster."
+          "a": "Armand de Brignac Brut Gold is the Champagne known as Ace of Spades, $325 on our list among the grandes marques. Guests ask for it by sight.\n\nIt is made by the Cattier family in Chigny-les-Roses, on the Montagne de Reims, and in February 2021 the company that had bought the brand in 2014 sold half of it to Moët Hennessy. The Brut Gold blends Pinot Noir, Chardonnay and Meunier.\n\nThe bottle is the story: opaque, metallic gold, with a pewter ace of spades on the front. In the glass the wine is gold, with a soft, creamy mousse. It tastes ripe and generous, white peach, brioche and a touch of honey, dry but round.\n\nIt is on the list for the celebration that wants to be seen. Present it so the table can see the bottle, open it with care, and keep it iced: the metal-finished bottle takes longer to chill. It suits the oysters, the turtle soup and the BBQ lobster."
         },
         {
           "q": "What do guests ask?",
@@ -123090,7 +123090,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "The Fichet Château London Mâcon Igé 2024 is the dinner tasting's white, a 4 oz pour with the Louisiana BBQ Lobster on the $120 wine pairing; it is not on the by the glass list.\n\nDomaine Fichet, fee SHAY, is a family estate at Igé, ee ZHAY, in the Mâconnais; Francis Fichet created the domaine in 1976; his son Pierre Yves joined in 1988, and it is not the Meursault Fichet. Château London is a named slope on old limestone, with old vines; its name traces to an original owner who lived on the rue Landon in Paris, so there is no castle and nothing to do with England. The wine is made mostly in steel with a touch of old oak.\n\nIn the glass it is pale gold. It tastes of apple and citrus, with a gentle roundness and a fresh finish.\n\nThat roundness gives it the body for lobster and butter, and the fresh finish lifts the palate after the spicy ’nduja, which is why the guide and the current menu both pour it on that course."
+          "a": "The Fichet Château London Mâcon Igé 2024 is the dinner tasting's white, a 4 oz pour with the Louisiana BBQ Lobster on the $120 wine pairing; it is not on the by the glass list.\n\nDomaine Fichet, fee SHAY, is a family estate at Igé, ee ZHAY, in the Mâconnais; the Fichet family created the domaine in 1976, and it is not the Meursault Fichet. Château London is a named slope on old limestone, with old vines; its name traces to an original owner who lived on the rue Landon in Paris, so there is no castle and nothing to do with England. The wine is made mostly in steel with a touch of old oak.\n\nIn the glass it is pale gold. It tastes of apple and citrus, with a gentle roundness and a fresh finish.\n\nThat roundness gives it the body for lobster and butter, and the fresh finish lifts the palate after the spicy ’nduja, which is why the guide and the current menu both pour it on that course."
         },
         {
           "q": "What do guests ask?",
@@ -123838,7 +123838,7 @@
         },
         {
           "q": "Tell me about it.",
-          "a": "Maggie's Mushrooms is a dinner side at $12, and the one side whose menu line prints no description at all.\n\nWhat the server knows for certain is the name and the price. Which mushrooms, how they are cooked tonight, and whether butter or stock goes into them are learned at lineup, and the side is described only from what the chef says.\n\nThe guest gets a bowl of the kitchen's mushrooms, cooked as tonight's preparation calls for. They taste earthy and savory.\n\nThe name raises the obvious question. Mushroom Maggie's Farm at St Francisville, grows lion's mane, oyster and other mushrooms for restaurants in Baton Rouge and New Orleans, but no source links it to Brennan's, so the farm is named only after the chef confirms it.\n\nIt is the side to suggest with the Roasted Chateaubriand and the Creole Hanger Steak, and with the Blackened Tofu once the kitchen confirms how the mushrooms are cooked."
+          "a": "Maggie's Mushrooms is a dinner side at $12, and the one side whose menu line prints no description at all.\n\nWhat the server knows for certain is the name and the price. Which mushrooms, how they are cooked tonight, and whether butter or stock goes into them are learned at lineup, and the side is described only from what the chef says.\n\nThe guest gets a bowl of the kitchen's mushrooms, cooked as tonight's preparation calls for. They taste earthy and savory.\n\nThe name raises the obvious question. Mushroom Maggie's Farm at St Francisville grows lion's mane, oyster and other mushrooms for restaurants in Baton Rouge and New Orleans, but no source links it to Brennan's, so the farm is named only after the chef confirms it.\n\nIt is the side to suggest with the Roasted Chateaubriand and the Creole Hanger Steak, and with the Blackened Tofu once the kitchen confirms how the mushrooms are cooked."
         },
         {
           "q": "What do guests ask?",
@@ -123850,7 +123850,7 @@
         },
         {
           "q": "Who is Maggie?",
-          "a": "Mushroom Maggie's Farm at St Francisville, run by the same growers since 2018, grows lion's mane, oyster, shiitake and other mushrooms for New Orleans restaurants, but no source links it to Brennan's. Name the farm only after the chef confirms at lineup; until then say 'our mushroom side'."
+          "a": "Mushroom Maggie's Farm at St Francisville, running since 2018, grows lion's mane, oyster, shiitake and other mushrooms for New Orleans restaurants, but no source links it to Brennan's. Name the farm only after the chef confirms at lineup; until then say 'our mushroom side'."
         }
       ],
       "reason": "December 2026 tableside standard (lines 8, recheck of 8820cd1): the kept answers with no age in words in his own staff words, the guest-facing answers with the check as his own act and no wine director or lineup named, and no third-person sommelier; every fact kept",
@@ -124394,11 +124394,11 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer the Vin Jaune to a guest celebrating who orders the turtle soup and loves unusual wines, to a sherry lover, or with the cheese board. It is the sommelier’s liveliest pairing on the menu; bring them over if you can. Say: “Vin Jaune from the Jura ages under yeast like sherry: walnut and spice, and it mirrors the sherry in the turtle soup.”"
+          "a": "Offer the Vin Jaune to a guest celebrating who orders the turtle soup and loves unusual wines, to a sherry lover, or with the cheese board. It is the sommelier’s pairing on the menu; bring them over if you can. Say: “Vin Jaune from the Jura ages under yeast like sherry: walnut and spice, and it mirrors the sherry in the turtle soup.”"
         },
         {
           "q": "Tell me about it.",
-          "a": "Domaine du Pélican Vin Jaune 2016 is the rarity of the Jura, $655, filed under France, Other White, Savoie and Jura, and the celebration bottle for the turtle soup.\n\nDomaine du Pélican is an estate in Arbois, in the Jura mountains of eastern France, founded by the d’Angerville family of Volnay in Burgundy. Vin Jaune, yellow wine, is made from the Savagnin grape and aged in oak without topping up until 15 December of the sixth year after the harvest, with at least 60 months of it under a veil of yeast that forms on the surface, much as fino sherry ages under flor. It goes on sale from 1 January of the seventh year after the harvest, and it traditionally comes in a 62 cl bottle called a clavelin.\n\nIn the glass it is a deep yellow gold. It tastes of walnut, curry spice, dried apple and almond, with a salty, savory tang, dry, powerful and endless.\n\nIt is on the list for the turtle soup. The soup is finished with aged sherry, and this wine mirrors that nutty, savory character exactly."
+          "a": "Domaine du Pélican Vin Jaune 2016 is a rarity of the Jura, $655, filed under France, Other White, Savoie and Jura, and the celebration bottle for the turtle soup.\n\nDomaine du Pélican is an estate in Arbois, in the Jura mountains of eastern France, founded by the d’Angerville family of Volnay in Burgundy. Vin Jaune, yellow wine, is made from the Savagnin grape and aged in oak without topping up until 15 December of the sixth year after the harvest, with at least 60 months of it under a veil of yeast that forms on the surface, much as fino sherry ages under flor. It goes on sale from 1 January of the seventh year after the harvest, and it traditionally comes in a 62 cl bottle called a clavelin.\n\nIn the glass it is a deep yellow gold. It tastes of walnut, curry spice, dried apple and almond, with a salty, savory tang, dry, powerful and endless.\n\nIt is on the list for the turtle soup. The soup is finished with aged sherry, and this wine mirrors that nutty, savory character exactly."
         },
         {
           "q": "What do guests ask?",
@@ -124423,7 +124423,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is ready. For the coastal Cabernet style, Sassicaia is the other name. Say: “Tignanello 2010 is a founding Super Tuscan: dried cherry, cedar and tobacco.”"
+          "a": "Offer it to a guest who asks for Tignanello or a Super Tuscan with age, to a Sangiovese lover celebrating, or as an Italian alternative to an older Bordeaux. Mention that it is ready. For the coastal Cabernet style, there is also Sassicaia. Say: “Tignanello 2010 is a founding Super Tuscan: dried cherry, cedar and tobacco.”"
         },
         {
           "q": "Tell me about it.",
@@ -124452,7 +124452,7 @@
         },
         {
           "q": "How do I sell it?",
-          "a": "Offer the Carillon to a couple celebrating at dinner who start with the crab claws, or to a guest who asks for Puligny-Montrachet. It carries on beautifully to the redfish. For the Leflaive name in Puligny, the Leflaive 2016 is beside it. Say: “For a celebration, Carillon Puligny-Montrachet: classic Puligny, toasty and fresh, and it mirrors the brown butter on the claws.”"
+          "a": "Offer the Carillon to a couple celebrating at dinner who start with the crab claws, or to a guest who asks for Puligny-Montrachet. It carries on beautifully to the redfish. For the Leflaive name, the 2016 is beside it. Say: “For a celebration, Carillon Puligny-Montrachet: classic Puligny, toasty and fresh, and it mirrors the brown butter on the claws.”"
         },
         {
           "q": "Tell me about it.",
@@ -125225,7 +125225,7 @@
       "value": [
         {
           "q": "Tell me about it.",
-          "a": "Bollinger La Grande Année 2015 is the vintage Champagne of Bollinger, $495 on our list.\n\nBollinger is the family house in Aÿ, a Grand Cru village famous for Pinot Noir. La Grande Année means the big year: it is made only from a harvest the house judges worthy, and this bottle is all 2015. It is Pinot Noir-led with Chardonnay, and every part of it is fermented in oak barrels, which is rare for Champagne and builds depth.\n\nIn the glass it is a deep gold with fine bubbles. It tastes rich and layered, baked apple, hazelnut, honey and spice, held together by firm acidity, with a long finish.\n\nIt is on the list as the vintage step up from the Special Cuvée. With the crawfish meat pies, its depth stands beside the sweet crawfish while its acidity cuts the pastry and the chive rémoulade."
+          "a": "Bollinger La Grande Année 2015 is the vintage Champagne of Bollinger, $495 on our list.\n\nBollinger is the family house in Aÿ, a Grand Cru village famous for Pinot Noir. La Grande Année means the great year: it is made only from a harvest the house judges worthy, and this bottle is all 2015. It is Pinot Noir-led with Chardonnay, and every part of it is fermented in oak barrels, which is rare for Champagne and builds depth.\n\nIn the glass it is a deep gold with fine bubbles. It tastes rich and layered, baked apple, hazelnut, honey and spice, held together by firm acidity, with a long finish.\n\nIt is on the list as the vintage step up from the Special Cuvée. With the crawfish meat pies, its depth stands beside the sweet crawfish while its acidity cuts the pastry and the chive rémoulade."
         },
         {
           "q": "How do I sell it?",
@@ -125233,7 +125233,7 @@
         },
         {
           "q": "What do guests ask?",
-          "a": "Asked: What does La Grande Année mean?\n\nAnswer: The big year. It is Bollinger’s vintage wine, made only in years the house thinks are great.\n\nAsked: How is it different from the Special Cuvée?\n\nAnswer: It comes from one harvest, 2015, and it is fermented entirely in oak, so it is deeper and more layered.\n\nAsked: Is it ready to drink?\n\nAnswer: It drinks well now; I check how long it could still age before I quote it."
+          "a": "Asked: What does La Grande Année mean?\n\nAnswer: The great year. It is Bollinger’s vintage wine, made only in years the house thinks are great.\n\nAsked: How is it different from the Special Cuvée?\n\nAnswer: It comes from one harvest, 2015, and it is fermented entirely in oak, so it is deeper and more layered.\n\nAsked: Is it ready to drink?\n\nAnswer: It drinks well now; I check how long it could still age before I quote it."
         },
         {
           "q": "What should I watch for?",

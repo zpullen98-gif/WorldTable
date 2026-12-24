@@ -27,7 +27,7 @@ export const PRAISE_WORDS = [
 ];
 
 /* The printed names a house gives its own things: read as names, not as praise. */
-const NAMES = /World Famous Bananas Foster|World[- ]Famous|Great Western|Great Pyrenees|Great Depression|Icons? of|Court of Master/g;
+const NAMES = /World Famous Bananas Foster|World[- ]Famous|Great Western|Great Pyrenees|Great Depression|Icons? of|Court of Master|(?:La Grande Année means |Answer: )[Tt]he great year/g;
 
 export function praiseFaults(text) {
 	const t = String(text || '').replace(NAMES, ' ');
