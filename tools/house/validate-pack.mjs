@@ -127,7 +127,6 @@ const saids = sayProblems(house);
 for (const x of saids) console.error('validate-pack: FATAL say: ' + x);
 /* No judging superlative and no living person named (praise-lint.mjs, people-lint.mjs). Fatal here. */
 const words = [...praiseHouse(house), ...peopleHouse(house)];
-for (const x of words) console.error('validate-pack: FATAL words: ' + x);
 /* The voice codes (engine.mjs SPOKEN_CODES, the tableside standard), over the served wines' lines, the
    dish side and the guest lines: report only until the glasses were clean, fatal since Wave 6c. */
 const voice = [...spokenLineProblems(house, lib.isPast), ...dishLineProblems(house, lib.isPast), ...guestLineProblems(house, lib.isPast)];
@@ -140,6 +139,9 @@ for (const c of comps) console.error('validate-pack: FATAL component: ' + c);
 const nc = noteCounts(house);
 console.log(`validate-pack: notes ${Object.entries(nc).map(([q, c]) => `${c} "${q}"`).join(', ')}; ${thin.report.length} item(s) with an empty part (a report, not a gate)`);
 
+/* Printed last and cut short: a long report before the other gates would be lost at exit. */
+for (const x of words.slice(0, 40)) console.error('validate-pack: FATAL words: ' + x);
+if (words.length > 40) console.error(`validate-pack: FATAL words: and ${words.length - 40} more`);
 const bad = words.length + fatalCount + (STAGED.length ? 0 : counts.length) + changed.length + unanswered.length + stems.length + rooms.length + pasts.length + menus.length + notes.length + thin.fatal.length + comps.length + banned.length + noSale.length + keyed.length + saids.length + voice.length + (lib.sameJson(house, input) ? 0 : 1);
 if (bad) fail(`${REL(FILE)}: ${fatalCount} fatal problem(s), ${stems.length} drill stem problem(s), ${rooms.length} upsell room problem(s), ${pasts.length} past rule problem(s), ${menus.length} menu rule problem(s), ${notes.length} note problem(s), ${comps.length} component problem(s), ${thin.fatal.length} thin line(s), ${banned.length} banned line(s), ${keyed.length} keys problem(s), ${saids.length} say problem(s), ${voice.length} voice problem(s), ${noSale.length} wine(s) without a sale, ${counts.length} count(s) off, ${changed.length} normaliser change(s), ${unanswered.length} unanswered name(s)`);
 console.log(`validate-pack: ${REL(FILE)}: 0 fatal, ${problems.length} advisory flag(s) in ${byCode.size} code(s), counts hold (${house.dishes.length} dishes, ${house.cocktails.length} cocktails, ${house.wines.length} wines, ${house.tastings.length} tastings, ${house.lexicon.length} terms, ${house.scenarios.length} scenarios, ${house.mixUps.length} mix-ups, ${house.mustKnows.length} must-knows, ${house.askAtLineup.length} to ask, ${house.disputes.length} disputes, ${(house.components || []).length} components)`);
