@@ -412,7 +412,12 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    scenario, and the trims on about thirty components. Each fact is back, told as past (Until November 2026, the earlier,
    the past): a wine's own kept answer and pairing sentence, the past dish's kept answers, the past component's
    explanation. Staged chunk pack-restore folds into overrides.json. Every lint reads 0. */
-export const EDITION_BUILT_AT = '2026-12-21T15:00:00.000Z';
+/* The 00:00 edition of 24 December 2026 is Wave 6 edition one, the four keys: a served wine carries keys
+   { sweet, body, oak, fizz } only where its card says so plainly, each resting on a phrase kept in
+   research/wave6-keys.evidence.json (keysProblems). Staged chunk wave6-keys folds into overrides.json; at the cut
+   two keys were dropped as hedges (the Huet Pétillant's sweetness, the Barbera's oak the card asks to confirm).
+   Every lint reads 0. */
+export const EDITION_BUILT_AT = '2026-12-24T00:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
