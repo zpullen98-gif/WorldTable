@@ -1,0 +1,210 @@
+{
+	"entries": [
+		{
+			"target": "wine:Minuty ‘Prestige’ Côtes de Provence Rosé 2024",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Grenache",
+				"Syrah",
+				"Cinsault",
+				"Rolle"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://minuty.com/en-int/products/prestige-rose; https://www.ventealapropriete.com/en/vente/ficheproduit/MHV0020"
+		},
+		{
+			"target": "wine:Piper-Heidsieck ‘Cuvée’ Brut NV (1.5 L magnum)",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Pinot Noir",
+				"Meunier",
+				"Chardonnay"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://piper-heidsieck.com/en/node/208; https://www.wine.com/product/piper-heidsieck-cuvee-brut/20128"
+		},
+		{
+			"target": "wine:Pommery Rosé Brut NV",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Chardonnay",
+				"Pinot Noir",
+				"Meunier"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://shop.vrankenpommery.com/en/champagne-pommery/gamme-royal/brut-royal/ (the base wine of the rosé); https://www.thedrinksbusiness.com/master-medallists/results/28404/pommery-brut-rose"
+		},
+		{
+			"target": "wine:Delamotte ‘Le Mesnil sur Oger’ Brut NV",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Chardonnay",
+				"Pinot Noir",
+				"Meunier"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://www.champagne-delamotte.com/en/products/brut; https://sf.flatiron-wines.com/collections/grandes-marques-champagne/products/delamotte-champagne-brut-nv"
+		},
+		{
+			"target": "wine:Jansz ‘Premier Cuvée’ Brut Tasmania 2022",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Chardonnay",
+				"Pinot Noir"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://www.jansz.com.au/en/premium-cuvee-nv/JANBRU6.html; https://www.cellars.com.au/?p=38446 (the 2022)"
+		},
+		{
+			"target": "wine:Chapel Down Rosé Brut Kent NV",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Chardonnay",
+				"Pinot Noir",
+				"Meunier",
+				"Pinot Blanc"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://chapeldown.com/cdn/shop/files/Rose_Tech_Sheet_ea607885-fcab-43db-9255-92d96ac694c0.pdf; https://www.marksandspencer.com/food/product/p/fdp20059636"
+		},
+		{
+			"target": "wine:Laurent-Perrier ‘Harmony’ Demi Sec NV (375 ml)",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Chardonnay",
+				"Pinot Noir",
+				"Meunier"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://www.laurent-perrier.com/en/champagne/harmony/; https://www.ocado.com/products/laurent-perrier-harmony-demi-sec/294777011"
+		},
+		{
+			"target": "wine:Veuve Fourny et Fils Premier Cru Rosé Brut NV (375 ml)",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"Chardonnay",
+				"Pinot Noir"
+			],
+			"reason": "Wave 6c, row 21: the grapes from the producer and a second source, no proportions",
+			"source": "https://www.champagne-veuve-fourny.com/en/cuvee/rose/; https://www.wine.com/product/veuve-fourny-et-fils-brut-rose-premier-cru/506191"
+		},
+		{
+			"target": "wine:Dow’s Vintage Port 2000 (375 ml)",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Niepoort Colheita Port 1997 (375 ml)",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Feist Late Bottled Vintage Port 2006",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Sandeman Late Bottled Vintage Port 1999",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Taylor Fladgate ‘Quinta de Vargellas’ Vintage Port 1987",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Graham’s Vintage Port 2000",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Dow’s Vintage Port 1985",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Graham’s Vintage Port 1983",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Niepoort Vintage Port 1987",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Taylor Fladgate Vintage Port 1977",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		},
+		{
+			"target": "wine:Henriques & Henriques ‘Founder’s Solera’ Madeira 1894",
+			"field": "grapes",
+			"op": "set",
+			"value": [
+				"a field blend"
+			],
+			"reason": "Wave 6c, row 21: Port and Madeira take a field blend, no proportions",
+			"source": "the owner's rule in the review, row 21"
+		}
+	]
+}
