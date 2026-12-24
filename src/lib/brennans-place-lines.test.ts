@@ -25,6 +25,11 @@ describe('the place lines split into a guest sentence and a note', () => {
 		expect(placeSplitProblems(merged)).toEqual([]);
 	});
 
+	it('splits every place the shipped list prints', () => {
+		const shipped = JSON.parse(readFileSync(join(ROOT, 'static', 'shared', 'packs', 'brennans-new-orleans.winelist.v1.json'), 'utf8'));
+		expect(Object.keys(shipped.places).filter((k) => !merged[k]?.guest || !merged[k]?.note)).toEqual([]);
+	});
+
 	it('refuses a split that drops a fact of the old line, adds one, or comes in half', () => {
 		expect(codes({ note: '$60; slightly cool.' })).toEqual(['dropped']);
 		expect(codes({ note: '$60 to $95; slightly cool; from 1847.' })).toEqual(['added']);
