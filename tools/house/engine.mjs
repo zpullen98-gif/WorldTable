@@ -423,7 +423,7 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    none, its cuvée recipe unverified for the 2024 by the earlier review), and one
    say dictionary (say.json) governs every say field. Staged chunks wave6c-guests and wave6c-grapes fold into
    overrides.json. Every lint reads 0. */
-export const EDITION_BUILT_AT = '2026-12-24T09:00:00.000Z';
+export const EDITION_BUILT_AT = '2026-12-24T22:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
