@@ -70,6 +70,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { placeSplitProblems } from './place-lines.mjs';
+import { tellNote } from './tell-lint.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(HERE, 'brennans');
@@ -496,6 +497,7 @@ Then run node tools/house/check-winelist.mjs.`);
 	const bytes = Buffer.byteLength(text);
 	if (!opt['--dry']) fs.writeFileSync(outFile, text);
 	console.log(`build-winelist: ${opt['--dry'] ? '(dry, not written) ' : ''}${REL(outFile)}: ${list.entries.length} entries in ${list.sections.length} sections, ${Object.keys(list.producers).length} producers, ${Object.keys(list.places).length} places, ${Object.keys(list.cards).length} with a whole card; ${(list.past || []).reduce((n, g) => n + g.entries.length, 0)} past rows with ${(list.past || []).reduce((n, g) => n + Object.keys(g.cards).length, 0)} past card(s)${list.pending ? `; ${list.pending.length} pending a producer` : ''}; ${clashes.length} clash(es); ${bytes} bytes`);
+	console.log('  ' + tellNote(list.producers) + ' (a report)');
 	const at = letterOf(ledger, catalogue);
 	if (list.pending) for (const n of list.pending) { const e = catalogue.entries.find((x) => x.n === n); console.log(`  pending: entry ${n}, key ${ledger.keys[at][n]}: ${e.name} ${e.vintage} ${e.size} bin ${e.bin || 'none'} $${e.price}`); }
 }

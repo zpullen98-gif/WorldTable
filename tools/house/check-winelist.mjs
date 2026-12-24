@@ -49,6 +49,7 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { CATALOGUE, CROSS_SECTIONS, HALF_SECTION, LEDGER, OUT, PACK, WINELIST_FORMAT, WINELIST_VERSION, bottleOf, cardHits, flagsOf, foldName, foldSize, letterOf, listName, pastBottles, sectionOfPlace, sharedBins } from './build-winelist.mjs';
 import { catalogueFile, ledgerProblems, readCatalogues } from './carry-winelist.mjs';
+import { tellNote } from './tell-lint.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ENGINE = path.join(HERE, '..', '..', 'static', 'shared', 'oot-house.js');
@@ -340,6 +341,7 @@ function main() {
 	const pastCardN = (list.past || []).reduce((n, g) => n + Object.keys(g.cards || {}).length, 0);
 	const pendingN = (list.pending || []).length;
 	console.log(`check-winelist: ${release ? '(release) ' : ''}${REL(file)}: ${list.entries.length} entries, each the catalogue's at its printed price; ${sharedN} bins printed for more than one bottle (a report; --bins lists them); ${Object.keys(list.producers).length} producers described; ${Object.keys(list.places).length} places with a line; ${Object.keys(list.cards).length} whole cards in the pack; ${pastRows} past rows in ${(list.past || []).length} group(s) with ${pastCardN} past card(s); ${pendingN ? pendingN + ' entries pending a producer (refused with --release)' : 'none pending'}; ledger of ${Object.keys(ledger.catalogues).length} catalogue(s) held; no dash; no allergen talk; ${Buffer.byteLength(text)} bytes`);
+	console.log('  ' + tellNote(list.producers) + ' (a report)');
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
