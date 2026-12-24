@@ -92,7 +92,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
-import { americanise, checkArgs, EDITION_TS, editionInFuture, PACK, readFragments, componentsDir, STAGING, stagingNames, stagingOverrideFiles, stagingFragmentFiles, pastProblems, menuProblems, isSidesSection, SHEET_Q, LEFT_Q, producerMarkProblems, sourceText as pageText } from './engine.mjs';
+import { americanise, checkArgs, EDITION_TS, editionInFuture, PACK, readFragments, componentsDir, STAGING, stagingNames, stagingOverrideFiles, stagingFragmentFiles, pastProblems, menuProblems, isSidesSection, SHEET_Q, LEFT_Q, producerMarkProblems, sayDictionary, sayRespell, sayFields, sourceText as pageText } from './engine.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(HERE, 'brennans');
@@ -1926,6 +1926,11 @@ house.lastWrite = BUILD_TS;
 house.pack = { id: 'brennans-new-orleans', builtBy: 'claude-code', builtAt: new Date(BUILD_TS).toISOString(), version: 1 };
 
 /* ---------- through the normaliser, as proof of shape ---------- */
+/* One say dictionary (say.json): every say field reads its words from it. */
+const SAY = sayDictionary();
+let respelled = 0;
+for (const [n, o, k] of sayFields(house)) { const t = sayRespell(n, o[k], SAY); if (t !== o[k]) { o[k] = t; respelled++; } }
+console.log(`build-brennans: ${respelled} say field(s) respelled from say.json`);
 const { house: normal, report } = normaliseHouse(house);
 const bad = report.filter((r) => r.code === 'id' || r.code === 'forbidden');
 if (bad.length) fail('the normaliser changed the house: ' + bad.map((r) => r.path + ' ' + r.said).join('; '));

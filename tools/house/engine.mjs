@@ -1231,6 +1231,57 @@ export const MARK_RULES = [
 ];
 export const markProblems = (text) => MARK_RULES.filter(([, re]) => re.test(String(text || ''))).map(([said, re]) => `${said} ("${String(text).match(re)[0]}")`);
 
+/* ONE SAY DICTIONARY (Wave 6c, row 33): say.json beside this file gives one respelling for a word said.
+   sayRespell reads a say string ("Term: RESP; Term: RESP", or a bare respelling read against the
+   record's name) and puts the dictionary's respelling where a word carries a different one. A token is
+   touched only when it is close to the dictionary's, so a misaligned word is never overwritten. */
+export const sayDictionary = () => JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'say.json'), 'utf8'));
+const sayWord = (w) => w.normalize('NFC').toLowerCase().replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
+const sayClose = (a, b) => {
+	const x = a.toLowerCase().replace(/[^\p{L}]/gu, ''), y = b.toLowerCase().replace(/[^\p{L}]/gu, '');
+	let row = Array.from({ length: y.length + 1 }, (_, i) => i);
+	for (let i = 1; i <= x.length; i++) { const next = [i]; for (let j = 1; j <= y.length; j++) next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (x[i - 1] === y[j - 1] ? 0 : 1)); row = next; }
+	return row[y.length] <= 0.6 * Math.max(x.length, y.length);
+};
+export function sayRespell(name, say, dict = sayDictionary()) {
+	const segment = (whole) => {
+		/* What follows a bracket or a comma is another way of saying it: left as written. */
+		const cut = whole.search(/\(|,/);
+		const seg = cut < 0 ? whole : whole.slice(0, cut), rest = cut < 0 ? '' : whole.slice(cut);
+		const at = seg.indexOf(':');
+		const term = (at >= 0 ? seg.slice(0, at) : String(name || '')).replace(/\(.*?\)/g, '').trim().split(/\s+/);
+		const head = at >= 0 ? seg.slice(0, at + 1) : '';
+		const parts = seg.slice(head.length).split(/(\s+)/);
+		const tokens = parts.map((p, i) => [p, i]).filter(([p]) => /\p{L}/u.test(p) && /\p{Lu}{2}/u.test(p));
+		term.forEach((w, i) => {
+			const want = Object.hasOwn(dict, sayWord(w)) ? dict[sayWord(w)] : '';
+			if (!want) return;
+			const t = tokens.length === term.length ? tokens[i] : i === term.length - 1 && at >= 0 ? tokens[tokens.length - 1] : null;
+			if (!t) return;
+			const m = parts[t[1]].match(/^([^\p{L}]*)(.*?)([^\p{L}]*)$/u);
+			if (m[2] !== want && sayClose(m[2], want)) parts[t[1]] = m[1] + want + m[3];
+		});
+		return head + parts.join('') + rest;
+	};
+	return String(say || '').split(';').map(segment).join(';');
+}
+/* Every say field of a house, as [record name, holder], a plain string or a mark's value. */
+export function sayFields(house) {
+	const out = [];
+	const walk = (o, name) => {
+		if (!o || typeof o !== 'object') return;
+		const n = o.name || o.term || name;
+		if (typeof o.say === 'string' && o.say) out.push([n, o, 'say']);
+		else if (o.say && typeof o.say.value === 'string' && o.say.value) out.push([n, o.say, 'value']);
+		for (const [k, x] of Object.entries(o)) if (k !== 'say' && x && typeof x === 'object') walk(x, n);
+	};
+	walk(house, '');
+	return out;
+}
+export function sayProblems(house, dict = sayDictionary()) {
+	return sayFields(house).filter(([n, o, k]) => sayRespell(n, o[k], dict) !== o[k]).map(([n, o, k]) => `${n}: say "${o[k]}" disagrees with say.json; it reads "${sayRespell(n, o[k], dict)}"`);
+}
+
 /* The mark rules over the fragments (readFragments' shape), the source every edition is built from:
    the builder fails on them. The shipped pack is not read here; it follows at its next cut. */
 export function producerMarkProblems(frags) {
