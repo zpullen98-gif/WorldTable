@@ -25,7 +25,7 @@ export const factWords = (s) => [...new Set((fold(s).replace(/(\d),(\d)/g, '$1$2
 /** The figures, and the capitalised words that do not open a sentence. */
 function names(s) {
 	const out = [];
-	for (const sentence of String(s || '').split(/(?<=[.!?:;])\s+/)) {
+	for (const sentence of String(s || '').replace(/(\d),(\d)/g, '$1$2').split(/(?<=[.!?:;])\s+/)) {
 		sentence.split(/[^\p{L}\p{N}]+/u).filter(Boolean).forEach((w, i) => {
 			if (/\d/.test(w) || (i > 0 && /^\p{Lu}/u.test(w) && w !== 'I')) out.push(fold(w));
 		});

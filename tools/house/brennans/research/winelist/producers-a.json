@@ -4331,11 +4331,15 @@
   },
   "International ~ Sparkling ~ Italy": {
    "title": "Italian sparkling",
-   "line": "Franciacorta from Ca' del Bosco, Trento from Ferrari, and a cloudy col fondo from the Veneto. Ask whether the guest wants classic and polished or rustic and dry."
+   "line": "Franciacorta from Ca' del Bosco, Trento from Ferrari, and a cloudy col fondo from the Veneto. Ask whether the guest wants classic and polished or rustic and dry.",
+   "guest": "We have Italian sparkling, so would you like classic and polished, or rustic and dry?",
+   "note": "Franciacorta from Ca' del Bosco, Trento from Ferrari, and a cloudy col fondo from the Veneto. Ask whether the guest wants classic and polished or rustic and dry."
   },
   "International ~ Sparkling ~ United States": {
    "title": "American sparkling",
-   "line": "Oregon and California bubbles from Argyle, Domaine Carneros, Roederer Estate, Schramsberg and others, $70 to $255. A natural pick for a guest who loves Champagne houses and wants their American cousins."
+   "line": "Oregon and California bubbles from Argyle, Domaine Carneros, Roederer Estate, Schramsberg and others, $70 to $255. A natural pick for a guest who loves Champagne houses and wants their American cousins.",
+   "guest": "If you love Champagne houses and want their American cousins, we have bubbles from Oregon and California.",
+   "note": "American sparkling from Argyle, Domaine Carneros, Roederer Estate, Schramsberg and others, $70 to $255. A natural pick for a guest who loves Champagne houses and wants their American cousins."
   },
   "France ~ Loire ~ White": {
    "title": "Loire whites",
@@ -4345,27 +4349,39 @@
   },
   "France ~ Loire ~ White ~ Muscadet Sèvre-et-Maine": {
    "title": "Muscadet",
-   "line": "Crisp, saline whites from Melon de Bourgogne near the Atlantic, the classic match for raw oysters. These are serious, lees-aged Muscadets from top growers, $70 to $150."
+   "line": "Crisp, saline whites from Melon de Bourgogne near the Atlantic, the classic match for raw oysters. These are serious, lees-aged Muscadets from top growers, $70 to $150.",
+   "guest": "For your oysters, I like our Muscadet: a crisp, saline white from near the Atlantic, aged on its lees.",
+   "note": "Muscadet whites from Melon de Bourgogne, the classic match for raw oysters. These are serious, lees-aged Muscadets from top growers, $70 to $150."
   },
   "France ~ Loire ~ White ~ Anjou-Saumur": {
    "title": "Anjou and Saumur",
-   "line": "Dry Chenin Blanc, much of it Savennières, plus Clos Rougeard's rare Brézé. Firm, honeyed and mineral whites for rich fish and poultry; Nicolas Joly's wines may want air, so check with the sommelier."
+   "line": "Dry Chenin Blanc, much of it Savennières, plus Clos Rougeard's rare Brézé. Firm, honeyed and mineral whites for rich fish and poultry; Nicolas Joly's wines may want air, so check with the sommelier.",
+   "guest": "Our Anjou and Saumur whites are dry Chenin Blanc, firm, honeyed and mineral, for your rich fish or poultry.",
+   "note": "Much of it Savennières, plus Clos Rougeard's rare Brézé. Nicolas Joly's wines may want air, so check with the sommelier."
   },
   "France ~ Loire ~ White ~ Vouvray & Touraine": {
    "title": "Vouvray and Touraine",
-   "line": "Chenin Blanc from dry (Sec) to gently sweet (Demi-Sec) to sweet (Moelleux), led by Domaine Huet, plus crisp Jasnières. Always confirm the style on the label before you pour; the sweeter ones love spice."
+   "line": "Chenin Blanc from dry (Sec) to gently sweet (Demi-Sec) to sweet (Moelleux), led by Domaine Huet, plus crisp Jasnières. Always confirm the style on the label before you pour; the sweeter ones love spice.",
+   "guest": "Our Chenin Blanc here runs from dry to sweet, and the sweeter ones love spice, so how do you like it?",
+   "note": "Vouvray and Touraine: dry (Sec) to gently sweet (Demi-Sec) to sweet (Moelleux), led by Domaine Huet, plus crisp Jasnières. Always confirm the style on the label before you pour."
   },
   "France ~ Loire ~ White ~ Menetou-Salon": {
    "title": "Menetou-Salon",
-   "line": "A neighbour of Sancerre making similar crisp Sauvignon Blanc at a gentler price. One bottle, from Henri Bourgeois."
+   "line": "A neighbour of Sancerre making similar crisp Sauvignon Blanc at a gentler price. One bottle, from Henri Bourgeois.",
+   "guest": "If you like Sancerre, we have a crisp Sauvignon Blanc from its neighbor at a gentler price.",
+   "note": "Menetou-Salon, a neighbour of Sancerre making similar Sauvignon Blanc. One bottle, from Henri Bourgeois."
   },
   "France ~ Loire ~ White ~ Montlouis-sur-Loire": {
    "title": "Montlouis",
-   "line": "Across the river from Vouvray, Montlouis makes Chenin Blanc from dry to sweet. One bottle, from François Chidaine; ask the sommelier how dry it is."
+   "line": "Across the river from Vouvray, Montlouis makes Chenin Blanc from dry to sweet. One bottle, from François Chidaine; ask the sommelier how dry it is.",
+   "guest": "From across the river from Vouvray, we have a Chenin Blanc, if you would like to try Montlouis.",
+   "note": "Montlouis makes Chenin Blanc from dry to sweet. One bottle, from François Chidaine; ask the sommelier how dry it is."
   },
   "France ~ Loire ~ White ~ Pouilly-Fumé & Sancerre": {
    "title": "Sancerre and Pouilly-Fumé",
-   "line": "The home of crisp Sauvignon Blanc, here at its most serious: Dagueneau, Cotat, Vatan and Vacheron, from $65 to rare bottles. For a guest who orders Sancerre, ask the budget and offer one classic and one splurge."
+   "line": "The home of crisp Sauvignon Blanc, here at its most serious: Dagueneau, Cotat, Vatan and Vacheron, from $65 to rare bottles. For a guest who orders Sancerre, ask the budget and offer one classic and one splurge.",
+   "guest": "If you love Sancerre, this is the home of crisp Sauvignon Blanc, and we have it at its most serious.",
+   "note": "Sancerre and Pouilly-Fumé: Dagueneau, Cotat, Vatan and Vacheron, from $65 to rare bottles. For a guest who orders Sancerre, ask the budget and offer one classic and one splurge."
   },
   "France ~ Burgundy ~ White": {
    "title": "White Burgundy",
@@ -4375,111 +4391,165 @@
   },
   "France ~ Burgundy ~ White ~ Bourgogne": {
    "title": "Bourgogne",
-   "line": "Regional white Burgundy and Aligoté from great growers, Leflaive, Roulot, Coche-Dury and others, often the best value way into a famous name. Most are under $150; some, like Coche-Dury, are collector's bottles."
+   "line": "Regional white Burgundy and Aligoté from great growers, Leflaive, Roulot, Coche-Dury and others, often the best value way into a famous name. Most are under $150; some, like Coche-Dury, are collector's bottles.",
+   "guest": "Our regional white Burgundy and Aligoté often offer you good value and a way into a name you know.",
+   "note": "Bourgogne: from great growers, Leflaive, Roulot, Coche-Dury and others. Often the best value way into a famous name. Most are under $150; some, like Coche-Dury, are collector's bottles."
   },
   "France ~ Burgundy ~ White ~ Chablis Grand Cru": {
    "title": "Chablis grand cru",
-   "line": "The seven grand crus on one hill above Chablis: Les Clos, Valmur, Vaudésir, Preuses, Bougros, Grenouilles, Blanchot. Rich yet stony, $195 and up. Raveneau and Dauvissat are the rarest; ask the budget."
+   "line": "The seven grand crus on one hill above Chablis: Les Clos, Valmur, Vaudésir, Preuses, Bougros, Grenouilles, Blanchot. Rich yet stony, $195 and up. Raveneau and Dauvissat are the rarest; ask the budget.",
+   "guest": "Our Chablis grand crus come from one hill above the town: rich, yet still stony.",
+   "note": "Chablis grand cru, the seven grand crus: Les Clos, Valmur, Vaudésir, Preuses, Bougros, Grenouilles, Blanchot. $195 and up. Raveneau and Dauvissat are the rarest; ask the budget."
   },
   "France ~ Burgundy ~ White ~ Chablis Premier Cru": {
    "title": "Chablis premier cru",
-   "line": "Crisp, mineral Chardonnay from named slopes such as Montée de Tonnerre, Vaillons and Montmains. The sweet spot for oysters and fish; most sit between $100 and $250."
+   "line": "Crisp, mineral Chardonnay from named slopes such as Montée de Tonnerre, Vaillons and Montmains. The sweet spot for oysters and fish; most sit between $100 and $250.",
+   "guest": "For your oysters or fish, I love our Chablis premier crus: crisp, mineral Chardonnay from named slopes.",
+   "note": "Chablis premier cru slopes such as Montée de Tonnerre, Vaillons and Montmains. The sweet spot for oysters and fish; most sit between $100 and $250."
   },
   "France ~ Burgundy ~ White ~ Chablis": {
    "title": "Chablis",
-   "line": "Village Chablis and Petit Chablis: lean, lemony, stony Chardonnay with little or no oak, $90 to $300. A sure choice for raw oysters and a guest who dislikes buttery whites; for less, the Louis Michel is on Selections Under $100."
+   "line": "Village Chablis and Petit Chablis: lean, lemony, stony Chardonnay with little or no oak, $90 to $300. A sure choice for raw oysters and a guest who dislikes buttery whites; for less, the Louis Michel is on Selections Under $100.",
+   "guest": "If you dislike buttery whites, our village Chablis is lean, lemony and stony, and a sure choice for your oysters.",
+   "note": "Chablis and Petit Chablis: Chardonnay with little or no oak, $90 to $300. A sure choice for raw oysters and a guest who dislikes buttery whites; for less, the Louis Michel is on Selections Under $100."
   },
   "France ~ Burgundy ~ White ~ Morey-Saint-Denis Premier Cru": {
    "title": "Morey-Saint-Denis premier cru",
-   "line": "Rare whites from red wine country: Monts Luisants from Dujac and Ponsot, whose bottling is old-vine Aligoté. Collector's bottles, around $400."
+   "line": "Rare whites from red wine country: Monts Luisants from Dujac and Ponsot, whose bottling is old-vine Aligoté. Collector's bottles, around $400.",
+   "guest": "We have rare whites from red wine country, if you are a collector of something unusual.",
+   "note": "Morey-Saint-Denis premier cru: Monts Luisants from Dujac and Ponsot, whose bottling is old-vine Aligoté. Collector's bottles, around $400."
   },
   "France ~ Burgundy ~ White ~ Vougeot Premier Cru": {
    "title": "Vougeot premier cru",
-   "line": "Le Clos Blanc de Vougeot from Domaine de la Vougeraie, a rare white in red country, offered only in large bottles. A showpiece for a big table."
+   "line": "Le Clos Blanc de Vougeot from Domaine de la Vougeraie, a rare white in red country, offered only in large bottles. A showpiece for a big table.",
+   "guest": "For a big table, we have a rare white from red country that makes a real showpiece.",
+   "note": "Vougeot premier cru: Le Clos Blanc de Vougeot from Domaine de la Vougeraie, offered only in large bottles."
   },
   "France ~ Burgundy ~ White ~ Pernand-Vergelesses Premier Cru": {
    "title": "Pernand-Vergelesses premier cru",
-   "line": "Sous Frétille, a fine, crisp white premier cru beside the hill of Corton, from Deux Montille and Dugat-Py. Good value for the quality."
+   "line": "Sous Frétille, a fine, crisp white premier cru beside the hill of Corton, from Deux Montille and Dugat-Py. Good value for the quality.",
+   "guest": "We have a fine, crisp white from beside the hill of Corton that is good value for its quality.",
+   "note": "Pernand-Vergelesses premier cru: Sous Frétille, a premier cru from Deux Montille and Dugat-Py."
   },
   "France ~ Burgundy ~ White ~ Pernand-Vergelesses": {
    "title": "Pernand-Vergelesses",
-   "line": "Village whites from beside the hill of Corton, fresh and mineral, $65 to $110. Among the best values in white Burgundy."
+   "line": "Village whites from beside the hill of Corton, fresh and mineral, $65 to $110. Among the best values in white Burgundy.",
+   "guest": "Our village whites from beside the hill of Corton are fresh and mineral, and good value in white Burgundy.",
+   "note": "Pernand-Vergelesses, $65 to $110. Among the best values."
   },
   "France ~ Burgundy ~ White ~ Corton-Charlemagne Grand Cru": {
    "title": "Corton-Charlemagne",
-   "line": "The great white grand cru on the hill of Corton: powerful, mineral and long-lived. From Bouchard and Tollot-Beaut to Coche-Dury and Domaine de la Romanée-Conti, $550 to $5,500. Involve the sommelier."
+   "line": "The great white grand cru on the hill of Corton: powerful, mineral and long-lived. From Bouchard and Tollot-Beaut to Coche-Dury and Domaine de la Romanée-Conti, $550 to $5,500. Involve the sommelier.",
+   "guest": "From the hill of Corton we have a grand cru white: powerful, mineral and long-lived, if you want something special.",
+   "note": "Corton-Charlemagne, the great white grand cru. From Bouchard and Tollot-Beaut to Coche-Dury and Domaine de la Romanée-Conti, $550 to $5,500. Involve the sommelier."
   },
   "France ~ Burgundy ~ White ~ Beaune Premier Cru": {
    "title": "Beaune premier cru",
-   "line": "White Beaune premier crus, including Jadot's Grèves Le Clos Blanc: round, ripe Chardonnay at fair prices, $105 to $230."
+   "line": "White Beaune premier crus, including Jadot's Grèves Le Clos Blanc: round, ripe Chardonnay at fair prices, $105 to $230.",
+   "guest": "Our white Beaune premier crus are round, ripe Chardonnay, and I find them fairly priced.",
+   "note": "Beaune premier cru, including Jadot's Grèves Le Clos Blanc, at fair prices, $105 to $230."
   },
   "France ~ Burgundy ~ White ~ Beaune": {
    "title": "Beaune",
-   "line": "One white village Beaune from Domaine de la Vougeraie: round and approachable."
+   "line": "One white village Beaune from Domaine de la Vougeraie: round and approachable.",
+   "guest": "We have a village white from Beaune, round and approachable.",
+   "note": "Beaune: one, from Domaine de la Vougeraie."
   },
   "France ~ Burgundy ~ White ~ Saint-Romain": {
    "title": "Saint-Romain",
-   "line": "Crisp whites from a cool, high village behind Meursault, around $110. Good value for a guest who likes Meursault but not its price."
+   "line": "Crisp whites from a cool, high village behind Meursault, around $110. Good value for a guest who likes Meursault but not its price.",
+   "guest": "If you like Meursault but not its price, we have crisp whites from a cool, high village behind it.",
+   "note": "Saint-Romain, around $110. Good value for a guest who likes Meursault but not its price."
   },
   "France ~ Burgundy ~ White ~ Meursault Premier Cru": {
    "title": "Meursault premier cru",
-   "line": "Charmes, Genevrières, Perrières, Poruzots, Santenots: rich, nutty, creamy Chardonnay with depth, mostly $160 to $500 and beyond. Ideal with butter sauces and richer fish."
+   "line": "Charmes, Genevrières, Perrières, Poruzots, Santenots: rich, nutty, creamy Chardonnay with depth, mostly $160 to $500 and beyond. Ideal with butter sauces and richer fish.",
+   "guest": "With your butter sauce or richer fish, I love our Meursault premier crus: rich, nutty, creamy Chardonnay with depth.",
+   "note": "Charmes, Genevrières, Perrières, Poruzots, Santenots, mostly $160 to $500 and beyond. Ideal with butter sauces and richer fish."
   },
   "France ~ Burgundy ~ White ~ Meursault": {
    "title": "Meursault",
-   "line": "Village Meursault, often from named sites like Les Tillets or Les Luchets: rich and nutty. Prices run from $115 to collector levels for Coche-Dury and Roulot, so ask the budget first."
+   "line": "Village Meursault, often from named sites like Les Tillets or Les Luchets: rich and nutty. Prices run from $115 to collector levels for Coche-Dury and Roulot, so ask the budget first.",
+   "guest": "Our village Meursault is rich and nutty, and it comes often from named sites, so tell me your budget.",
+   "note": "Meursault from sites like Les Tillets or Les Luchets. Prices run from $115 to collector levels for Coche-Dury and Roulot, so ask the budget first."
   },
   "France ~ Burgundy ~ White ~ Saint-Aubin Premier Cru": {
    "title": "Saint-Aubin premier cru",
-   "line": "Crisp, mineral whites from the slopes behind Puligny and Chassagne, $135 to $400. The value secret of white Burgundy; Hubert Lamy is the star."
+   "line": "Crisp, mineral whites from the slopes behind Puligny and Chassagne, $135 to $400. The value secret of white Burgundy; Hubert Lamy is the star.",
+   "guest": "From the slopes behind Puligny and Chassagne we have crisp, mineral whites, a real value secret of ours.",
+   "note": "Saint-Aubin premier cru, $135 to $400. The value secret of white Burgundy; Hubert Lamy is the star."
   },
   "France ~ Burgundy ~ White ~ Saint-Aubin": {
    "title": "Saint-Aubin",
-   "line": "Village Saint-Aubin, mostly Hubert Lamy and Marc Colin: precise, mineral Chardonnay."
+   "line": "Village Saint-Aubin, mostly Hubert Lamy and Marc Colin: precise, mineral Chardonnay.",
+   "guest": "Our village Saint-Aubin is precise, mineral Chardonnay, if you like your white focused.",
+   "note": "Saint-Aubin, mostly Hubert Lamy and Marc Colin."
   },
   "France ~ Burgundy ~ White ~ Puligny-Montrachet Premier Cru": {
    "title": "Puligny-Montrachet premier cru",
-   "line": "Floral, precise, elegant Chardonnay: Pucelles, Folatières, Combettes, Clavoillon, Referts. Leflaive, Sauzet and Carillon lead, mostly $200 to $600. For the guest who wants classic, refined white Burgundy."
+   "line": "Floral, precise, elegant Chardonnay: Pucelles, Folatières, Combettes, Clavoillon, Referts. Leflaive, Sauzet and Carillon lead, mostly $200 to $600. For the guest who wants classic, refined white Burgundy.",
+   "guest": "If you want classic, refined white Burgundy, we have floral, precise and elegant Chardonnay from Puligny premier crus.",
+   "note": "Puligny-Montrachet premier cru: Pucelles, Folatières, Combettes, Clavoillon, Referts. Leflaive, Sauzet and Carillon lead, mostly $200 to $600. For the guest who wants classic, refined white Burgundy."
   },
   "France ~ Burgundy ~ White ~ Puligny-Montrachet": {
    "title": "Puligny-Montrachet",
-   "line": "Village Puligny: fine and floral, $230 to $665. A strong sweet spot pick for fish and seafood."
+   "line": "Village Puligny: fine and floral, $230 to $665. A strong sweet spot pick for fish and seafood.",
+   "guest": "For your fish or seafood, I like our village Puligny: fine and floral.",
+   "note": "Puligny-Montrachet, $230 to $665. A strong sweet spot pick."
   },
   "France ~ Burgundy ~ White ~ Montrachet Grand Cru": {
    "title": "Le Montrachet",
-   "line": "The most famous white vineyard in the world, from Domaine de la Romanée-Conti, Ponsot, Sauzet and Jadot, $1,050 to $11,500. Always bring in the sommelier."
+   "line": "The most famous white vineyard in the world, from Domaine de la Romanée-Conti, Ponsot, Sauzet and Jadot, $1,050 to $11,500. Always bring in the sommelier.",
+   "guest": "We pour Le Montrachet by the bottle, from a vineyard known around the world, so ask me about it.",
+   "note": "The most famous white vineyard in the world, from Domaine de la Romanée-Conti, Ponsot, Sauzet and Jadot, $1,050 to $11,500. Always bring in the sommelier."
   },
   "France ~ Burgundy ~ White ~ Chevalier-Montrachet Grand Cru": {
    "title": "Chevalier-Montrachet",
-   "line": "The grand cru just above Le Montrachet: tense, mineral and long, from Leflaive, Jadot's Les Demoiselles and Niellon. A celebration white."
+   "line": "The grand cru just above Le Montrachet: tense, mineral and long, from Leflaive, Jadot's Les Demoiselles and Niellon. A celebration white.",
+   "guest": "For a celebration, we have the grand cru just above Le Montrachet: tense, mineral and long.",
+   "note": "Chevalier-Montrachet, a white from Leflaive, Jadot's Les Demoiselles and Niellon."
   },
   "France ~ Burgundy ~ White ~ Bâtard-Montrachet Grand Cru": {
    "title": "Bâtard-Montrachet",
-   "line": "The grand cru below Le Montrachet: rich, broad and powerful Chardonnay, $460 to $2,900. For the grandest seafood and butter sauces."
+   "line": "The grand cru below Le Montrachet: rich, broad and powerful Chardonnay, $460 to $2,900. For the grandest seafood and butter sauces.",
+   "guest": "For your seafood in butter sauce, we have the grand cru below Le Montrachet: rich, broad and powerful.",
+   "note": "Bâtard-Montrachet, powerful Chardonnay, $460 to $2,900. For the grandest seafood and butter sauces."
   },
   "France ~ Burgundy ~ White ~ Bienvenue-Bâtard-Montrachet Grand Cru": {
    "title": "Bienvenues-Bâtard-Montrachet",
-   "line": "A small grand cru beside Bâtard, a touch more delicate. From Leflaive, Faiveley and Paul Pernot."
+   "line": "A small grand cru beside Bâtard, a touch more delicate. From Leflaive, Faiveley and Paul Pernot.",
+   "guest": "We have a small grand cru beside Bâtard that is a touch more delicate, if you want finesse.",
+   "note": "Bienvenues-Bâtard-Montrachet, from Leflaive, Faiveley and Paul Pernot."
   },
   "France ~ Burgundy ~ White ~ Chassagne-Montrachet Premier Cru": {
    "title": "Chassagne-Montrachet premier cru",
-   "line": "Rich, nutty and round: Caillerets, Morgeot, Clos Saint-Jean, La Maltroie, Les Champs Gain, mostly $150 to $500. Great with crab, shrimp and cream sauces."
+   "line": "Rich, nutty and round: Caillerets, Morgeot, Clos Saint-Jean, La Maltroie, Les Champs Gain, mostly $150 to $500. Great with crab, shrimp and cream sauces.",
+   "guest": "With your crab, shrimp or cream sauce, I love our Chassagne premier crus: rich, nutty and round.",
+   "note": "Chassagne-Montrachet premier cru: Caillerets, Morgeot, Clos Saint-Jean, La Maltroie, Les Champs Gain, mostly $150 to $500. Great with crab, shrimp and cream sauces."
   },
   "France ~ Burgundy ~ White ~ Chassagne-Montrachet": {
    "title": "Chassagne-Montrachet",
-   "line": "Village Chassagne from Marc Colin, Paul Pillot, Carillon and Morey-Coffinet, $235 to $350: rich and nutty, for richer dishes. Some premier crus cost less than the village bottles, so show both pages to a guest set on Chassagne."
+   "line": "Village Chassagne from Marc Colin, Paul Pillot, Carillon and Morey-Coffinet, $235 to $350: rich and nutty, for richer dishes. Some premier crus cost less than the village bottles, so show both pages to a guest set on Chassagne.",
+   "guest": "Our village Chassagne is rich and nutty, for your richer dishes.",
+   "note": "Chassagne-Montrachet from Marc Colin, Paul Pillot, Carillon and Morey-Coffinet, $235 to $350. Some premier crus cost less than the village bottles, so show both pages to a guest set on Chassagne."
   },
   "France ~ Burgundy ~ White ~ Other Côte d'Or": {
    "title": "Other Côte d'Or whites",
-   "line": "Whites from less famous villages, Ladoix, Auxey-Duresses, Savigny, Santenay, the Hautes Côtes, often from famous estates. Mostly under $150: the best value white Burgundy on the list."
+   "line": "Whites from less famous villages, Ladoix, Auxey-Duresses, Savigny, Santenay, the Hautes Côtes, often from famous estates. Mostly under $150: the best value white Burgundy on the list.",
+   "guest": "We have whites from lesser known villages, and they are good value white Burgundy for you.",
+   "note": "Other Côte d'Or whites: Ladoix, Auxey-Duresses, Savigny, Santenay, the Hautes Côtes. Less famous villages, often famous estates. Mostly under $150: the best value on the list."
   },
   "France ~ Burgundy ~ White ~ Côte Chalonnaise": {
    "title": "Côte Chalonnaise",
-   "line": "Rully, Mercurey, Givry, Montagny and Bouzeron, just south of the Côte d'Or: crisp, fresh whites around $100. A sure value pick."
+   "line": "Rully, Mercurey, Givry, Montagny and Bouzeron, just south of the Côte d'Or: crisp, fresh whites around $100. A sure value pick.",
+   "guest": "From just south of the Côte d'Or we have crisp, fresh whites, a sure value pick of ours.",
+   "note": "Côte Chalonnaise: Rully, Mercurey, Givry, Montagny and Bouzeron, around $100."
   },
   "France ~ Burgundy ~ White ~ Mâconnais": {
    "title": "Mâconnais",
-   "line": "Southern Burgundy: Mâcon and Pouilly-Fuissé, riper and rounder Chardonnay, $80 to $325. Leflaive's and Lafon's Mâcons are great value doors into famous names."
+   "line": "Southern Burgundy: Mâcon and Pouilly-Fuissé, riper and rounder Chardonnay, $80 to $325. Leflaive's and Lafon's Mâcons are great value doors into famous names.",
+   "guest": "From southern Burgundy we have riper, rounder Chardonnay, a good value way into names you may know.",
+   "note": "Mâconnais: Mâcon and Pouilly-Fuissé, $80 to $325. Leflaive's and Lafon's Mâcons are great value doors into famous names."
   },
   "France ~ Alsace ~ White": {
    "title": "Alsace whites",
@@ -4489,23 +4559,33 @@
   },
   "France ~ Alsace ~ White ~ Gewürztraminer": {
    "title": "Gewürztraminer",
-   "line": "Exotic, rose and lychee-scented whites, often off-dry, some late harvest. Beautiful with spice and rich dishes; confirm sweetness before pouring."
+   "line": "Exotic, rose and lychee-scented whites, often off-dry, some late harvest. Beautiful with spice and rich dishes; confirm sweetness before pouring.",
+   "guest": "If you enjoy spice, we have Gewürztraminer: exotic, rose and lychee scented, often off-dry.",
+   "note": "Gewürztraminer whites, some late harvest. Beautiful with spice and rich dishes; confirm sweetness before pouring."
   },
   "France ~ Alsace ~ White ~ Pinot Gris": {
    "title": "Pinot Gris",
-   "line": "Rich, smoky, textured Alsace whites, sometimes with sweetness. Good with pork, poultry and spiced Creole flavours."
+   "line": "Rich, smoky, textured Alsace whites, sometimes with sweetness. Good with pork, poultry and spiced Creole flavours.",
+   "guest": "With your pork, poultry or Creole spice, I like our Alsace Pinot Gris: rich, smoky and textured.",
+   "note": "Pinot Gris whites, sometimes with sweetness. Good with pork, poultry and spiced Creole flavours."
   },
   "France ~ Alsace ~ White ~ Riesling": {
    "title": "Alsace Riesling",
-   "line": "Mostly dry, firm, mineral Riesling, from Trimbach's Clos Ste Hune to Boxler's grand crus. Ideal for a guest who wants Riesling without sweetness."
+   "line": "Mostly dry, firm, mineral Riesling, from Trimbach's Clos Ste Hune to Boxler's grand crus. Ideal for a guest who wants Riesling without sweetness.",
+   "guest": "If you want Riesling without sweetness, our Alsace bottles are mostly dry, firm and mineral.",
+   "note": "Alsace Riesling, from Trimbach's Clos Ste Hune to Boxler's grand crus. Ideal for a guest who wants Riesling without sweetness."
   },
   "France ~ Alsace ~ White ~ Sylvaner": {
    "title": "Sylvaner",
-   "line": "Light, fresh, gently herbal Alsace whites, $55 to $75. Easy value bottles."
+   "line": "Light, fresh, gently herbal Alsace whites, $55 to $75. Easy value bottles.",
+   "guest": "For an easy choice that is good value, we have Sylvaner: light, fresh and gently herbal.",
+   "note": "Sylvaner, Alsace whites, easy value bottles, $55 to $75."
   },
   "France ~ Alsace ~ White ~ Other Varieties & Blends": {
    "title": "Other Alsace whites",
-   "line": "Muscat, Pinot Blanc, Edelzwicker blends and Marcel Deiss's field blends: aromatic and easygoing, mostly under $150."
+   "line": "Muscat, Pinot Blanc, Edelzwicker blends and Marcel Deiss's field blends: aromatic and easygoing, mostly under $150.",
+   "guest": "Our other Alsace whites are aromatic and easygoing, if you would like to try something different.",
+   "note": "Muscat, Pinot Blanc, Edelzwicker blends and Marcel Deiss's field blends, mostly under $150."
   },
   "France ~ Rhône~ White": {
    "title": "Rhône whites",
@@ -4515,19 +4595,27 @@
   },
   "France ~ Rhône~ White ~ Condrieu": {
    "title": "Condrieu",
-   "line": "Viognier at its finest: apricot, flowers and a silky texture, $145 to $250. Wonderful with crab and gentle spice."
+   "line": "Viognier at its finest: apricot, flowers and a silky texture, $145 to $250. Wonderful with crab and gentle spice.",
+   "guest": "With your crab or gentle spice, I love Condrieu: Viognier with apricot, flowers and a silky texture.",
+   "note": "Condrieu, Viognier at its finest, $145 to $250. Wonderful with crab and gentle spice."
   },
   "France ~ Rhône~ White ~ Hermitage": {
    "title": "White Hermitage",
-   "line": "Marsanne-led, rich, honeyed and long-lived, from Chave, Jaboulet, Guigal and others. A grand white for rich fish and veal."
+   "line": "Marsanne-led, rich, honeyed and long-lived, from Chave, Jaboulet, Guigal and others. A grand white for rich fish and veal.",
+   "guest": "For your rich fish or veal, we have a white Hermitage: rich, honeyed and long-lived.",
+   "note": "White Hermitage, Marsanne-led, from Chave, Jaboulet, Guigal and others. A grand white."
   },
   "France ~ Rhône~ White ~ Châteauneuf-duPape": {
    "title": "White Châteauneuf-du-Pape",
-   "line": "Round, floral southern whites, a rare style. Two bottles."
+   "line": "Round, floral southern whites, a rare style. Two bottles.",
+   "guest": "We have round, floral white Châteauneuf, a rare style from the south, if you are curious.",
+   "note": "White Châteauneuf-du-Pape: southern whites. Two bottles."
   },
   "France ~ Rhône~ White ~ Other Rhône": {
    "title": "Other Rhône whites",
-   "line": "Crozes-Hermitage, Saint-Péray, Côtes du Rhône and southern villages, many from great red wine estates. Round, aromatic and good value, mostly under $150."
+   "line": "Crozes-Hermitage, Saint-Péray, Côtes du Rhône and southern villages, many from great red wine estates. Round, aromatic and good value, mostly under $150.",
+   "guest": "Our other Rhône whites are round, aromatic and good value, many from red wine estates, so you might try one.",
+   "note": "Crozes-Hermitage, Saint-Péray, Côtes du Rhône and southern villages, many from great red wine estates, mostly under $150."
   },
   "France ~ Other ~ White": {
    "title": "Other French whites",
@@ -4537,23 +4625,33 @@
   },
   "France ~ Other ~ White ~ Bordeaux": {
    "title": "White Bordeaux",
-   "line": "Sauvignon Blanc and Sémillon from Pessac-Léognan and beyond: crisp, citrusy, lightly oaked. From $60 to Haut-Brion at $2,500; great with seafood."
+   "line": "Sauvignon Blanc and Sémillon from Pessac-Léognan and beyond: crisp, citrusy, lightly oaked. From $60 to Haut-Brion at $2,500; great with seafood.",
+   "guest": "With your seafood, I like our white Bordeaux: crisp, citrusy and lightly oaked.",
+   "note": "Sauvignon Blanc and Sémillon from Pessac-Léognan and beyond. From $60 to Haut-Brion at $2,500; great with seafood."
   },
   "France ~ Other ~ White ~ Jurançon": {
    "title": "Jurançon",
-   "line": "One dry white from the foothills of the Pyrenees, crisp and exotic."
+   "line": "One dry white from the foothills of the Pyrenees, crisp and exotic.",
+   "guest": "We have a dry white from the foothills of the Pyrenees: crisp and exotic.",
+   "note": "Jurançon: one bottle."
   },
   "France ~ Other ~ White ~ Savoie & Jura": {
    "title": "Jura",
-   "line": "Chardonnay and Savagnin from the Jura, including Vin Jaune, aged under a veil of yeast, nutty and intense. Distinctive and savoury; check the guest wants something unusual."
+   "line": "Chardonnay and Savagnin from the Jura, including Vin Jaune, aged under a veil of yeast, nutty and intense. Distinctive and savoury; check the guest wants something unusual.",
+   "guest": "If you want something unusual, we have Jura whites, including Vin Jaune: nutty, intense and savory.",
+   "note": "Jura Chardonnay and Savagnin, Vin Jaune aged under a veil of yeast. Distinctive; check the guest wants something unusual."
   },
   "France ~ Other ~ White ~ Provence": {
    "title": "Provence whites",
-   "line": "Tempier, Trévallon and the Luberon, $60 to $450: herbal, round whites. Ask whether the guest wants rare or easygoing."
+   "line": "Tempier, Trévallon and the Luberon, $60 to $450: herbal, round whites. Ask whether the guest wants rare or easygoing.",
+   "guest": "Our Provence whites are herbal and round, so would you like something rare or easygoing?",
+   "note": "Tempier, Trévallon and the Luberon, $60 to $450. Ask whether the guest wants rare or easygoing."
   },
   "France ~ Other ~ White ~ Languedoc-Roussillon": {
    "title": "Languedoc whites",
-   "line": "Grange des Pères, a cult white, and a Limoux Chenin Blanc: from value to rare."
+   "line": "Grange des Pères, a cult white, and a Limoux Chenin Blanc: from value to rare.",
+   "guest": "We have Languedoc whites from value to rare, including a cult white and a Limoux Chenin Blanc.",
+   "note": "Languedoc: Grange des Pères."
   },
   "Austria & Hungary": {
    "title": "Austria and Hungary",
@@ -4563,23 +4661,33 @@
   },
   "Austria & Hungary ~ Kamptal": {
    "title": "Kamptal",
-   "line": "Bründlmayer, Hirsch, Loimer and Schloss Gobelsburg: dry Riesling from the Heiligenstein and peppery Grüner Veltliner. From easy half-bottles to rare magnums."
+   "line": "Bründlmayer, Hirsch, Loimer and Schloss Gobelsburg: dry Riesling from the Heiligenstein and peppery Grüner Veltliner. From easy half-bottles to rare magnums.",
+   "guest": "Our Kamptal whites are dry Riesling and peppery Grüner Veltliner, from half bottles to magnums, so which suits you?",
+   "note": "Bründlmayer, Hirsch, Loimer and Schloss Gobelsburg; Riesling from the Heiligenstein. From easy half-bottles to rare magnums."
   },
   "Austria & Hungary ~ Kremstal": {
    "title": "Kremstal",
-   "line": "Grüner Veltliner from around the town of Krems, mostly crisp, peppery and good value."
+   "line": "Grüner Veltliner from around the town of Krems, mostly crisp, peppery and good value.",
+   "guest": "From around the town of Krems we have Grüner Veltliner, mostly crisp, peppery and good value for you.",
+   "note": "Kremstal."
   },
   "Austria & Hungary ~ Wachau": {
    "title": "Wachau",
-   "line": "Austria's most famous whites, steep Danube terraces. Federspiel is the lighter dry style, Smaragd the ripest; all dry. Great with rich fish."
+   "line": "Austria's most famous whites, steep Danube terraces. Federspiel is the lighter dry style, Smaragd the ripest; all dry. Great with rich fish.",
+   "guest": "We have dry whites from steep Danube terraces, lovely with your rich fish.",
+   "note": "Wachau, Austria's most famous whites. Federspiel is the lighter dry style, Smaragd the ripest; all dry. Great with rich fish."
   },
   "Austria & Hungary ~ Burgenland": {
    "title": "Burgenland",
-   "line": "One bottle from Gut Oggau, a biodynamic estate: a textured Grüner Veltliner blend."
+   "line": "One bottle from Gut Oggau, a biodynamic estate: a textured Grüner Veltliner blend.",
+   "guest": "We have a textured Grüner Veltliner blend from a biodynamic estate, if you like something with character.",
+   "note": "Burgenland: one bottle from Gut Oggau."
   },
   "Austria & Hungary ~ Hungary": {
    "title": "Hungary",
-   "line": "One dry Furmint from Tokaj, crisp and smoky, $75."
+   "line": "One dry Furmint from Tokaj, crisp and smoky, $75.",
+   "guest": "We have a dry Furmint from Tokaj, crisp and smoky.",
+   "note": "Hungary: one bottle, $75."
   },
   "Germany ~ White": {
    "title": "German whites",
@@ -4593,7 +4701,9 @@
   },
   "Germany ~ White ~ Riesling ~ Mosel": {
    "title": "Mosel",
-   "line": "Light, delicate, slate-grown Riesling, often low in alcohol, from Egon Müller, JJ Prüm and Peter Lauer. Many are gently sweet; Trocken means dry."
+   "line": "Light, delicate, slate-grown Riesling, often low in alcohol, from Egon Müller, JJ Prüm and Peter Lauer. Many are gently sweet; Trocken means dry.",
+   "guest": "Our Mosel Rieslings are light and delicate, and many are gently sweet, so would you like that or dry?",
+   "note": "Slate-grown Riesling, often low in alcohol, from Egon Müller, JJ Prüm and Peter Lauer. Trocken means dry."
   },
   "Germany ~ White ~ Riesling ~ Rheingau": {
    "title": "Rheingau",
