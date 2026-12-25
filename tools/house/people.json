@@ -255,10 +255,22 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Austin Hills",
+			"what": "grower, winemaker, owner or family",
+			"living": true,
+			"source": "no death found in the records; treated as living on 25 December 2026"
+		},
+		{
 			"name": "Bartholomew Broadbent",
 			"what": "grower, winemaker or owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Benoît Doussot",
+			"what": "grower, winemaker, owner or family",
+			"living": true,
+			"source": "no death found in the records; treated as living on 25 December 2026"
 		},
 		{
 			"name": "Benoît Droin",
@@ -1734,6 +1746,13 @@
 			"living": true,
 			"houseName": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Mélanie Pfister",
+			"what": "grower, a house or wine of this name",
+			"living": true,
+			"houseName": true,
+			"source": "no death found in the records; treated as living on 25 December 2026"
 		},
 		{
 			"name": "Nicolas Joly",
