@@ -34,6 +34,18 @@ describe('no living person in a served body', () => {
 		expect(PEOPLE.every((p: { what: string; source: string }) => p.what && p.source)).toBe(true);
 	});
 
+	/* The mutations: the relative forms that name someone by first name alone. */
+	it.each(['His son Doug runs it.', 'Her daughter Abbey helps.', 'He runs it with his wife Sophie.', 'She took over with her brother, Bernard.', 'It went to Angelo’s daughter Gaia.'])(
+		'catches the relative form in %s',
+		(line) => {
+			expect(peopleHouse(house(`${clean} ${line}`)).length).toBe(1);
+		}
+	);
+
+	it('passes an unnamed relative and a historic one', () => {
+		expect(peopleHouse(house(`${clean} A son runs it. His son Serge made it known. It is Salon’s sister house.`))).toEqual([]);
+	});
+
 	it('catches a living name and allows the dead', () => {
 		expect(peopleHouse(house(`Made by ${living.name}.`)).length).toBe(1);
 		expect(peopleHouse(house(`Founded by ${dead.name}.`))).toEqual([]);
