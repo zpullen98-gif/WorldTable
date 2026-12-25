@@ -22,7 +22,9 @@ const RELATIVE = new RegExp(`(?<![\\p{L}])(?:(?:[Hh]is|[Hh]er|[Tt]heir) |\\p{Lu}
 const HISTORIC_KIN = new Set([
 	'her husband Jacques', 'her husband Léon', 'her son Bernard', 'his nephew Christian', 'his nephew, Bernard', 'his sister Ella', 'his son Charles',
 	'his son Gaston', 'his son Hippolyte', 'his son Joseph', 'his son Serge', 'his sons Maurice', 'his sons Vincent', 'his wife Anna', 'his wife Lucie',
-	'his wife Maria', 'his wife, Maria', 'Nicolò’s wife', 'Vincent’s daughter, Anne', 'his brother Johnny', 'his brother Nicolò', 'their son Gaston'
+	'his wife Maria', 'his wife, Maria', 'Nicolò’s wife', 'Vincent’s daughter, Anne', 'his brother Johnny', 'his brother Nicolò', 'their son Gaston',
+	/* The Codex's bodies: all dead. */
+	'their son Emanuele', 'his sons Paul', 'his son, Gaston', 'his son, Franz', 'his son, Alois', 'his wife, Hana', 'his wife Diana', 'his son Dan', 'his daughter, Baroness', 'his daughter, Maria', 'his wife Mary'
 ]);
 
 export function relativeReport(strings) {
