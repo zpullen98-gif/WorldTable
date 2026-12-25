@@ -2,6 +2,12 @@
 	"about": "Every person the served bodies name by full name: what they are, living or not, and where the date comes from. A living person is not named in a served body unless a house or wine carries the name (houseName). Read by people-lint.mjs.",
 	"people": [
 		{
+			"name": "Aaron Lion",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Alain Chavy",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -62,6 +68,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Alice Waters",
+			"what": "restaurateur",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Alois Kracher",
 			"what": "grower, winemaker or owner",
 			"living": false,
@@ -69,17 +81,24 @@
 			"source": "the house records say the death"
 		},
 		{
-			"name": "André Tchelistcheff",
-			"what": "grower, winemaker or owner",
-			"living": false,
-			"died": "1994",
-			"source": "widely published obituary, not re-checked in Wave 6d"
-		},
-		{
 			"name": "Andrea Franchetti",
 			"what": "grower, winemaker or owner",
 			"living": false,
 			"died": "2021",
+			"source": "widely published obituary, not re-checked in Wave 6d"
+		},
+		{
+			"name": "André Drappier",
+			"what": "owner",
+			"living": false,
+			"source": "the house records say the death",
+			"died": "2025"
+		},
+		{
+			"name": "André Tchelistcheff",
+			"what": "grower, winemaker or owner",
+			"living": false,
+			"died": "1994",
 			"source": "widely published obituary, not re-checked in Wave 6d"
 		},
 		{
@@ -116,6 +135,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Anthony Hwang",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Antoine Graillot",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -143,6 +168,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Ariane Daguin",
+			"what": "producer",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Arnaud Mortet",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -156,16 +187,16 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Aurelio Montes",
+			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Aurélien Verdet",
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Aurelio Montes",
-			"what": "grower, winemaker or owner",
-			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -196,17 +227,17 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Bernard Magrez",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Bernard de Nonancourt",
 			"what": "grower, winemaker or owner",
 			"living": false,
 			"died": "2010",
 			"source": "widely published obituary, not re-checked in Wave 6d"
-		},
-		{
-			"name": "Bernard Magrez",
-			"what": "owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Bibi Graetz",
@@ -269,6 +300,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Carol Stewart",
+			"what": "producer",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Chenoa Ashton-Lewis",
 			"what": "grower, winemaker or owner",
 			"living": true,
@@ -287,6 +324,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Christine Campadieu",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Christine Vernay",
 			"what": "grower, winemaker or owner",
 			"living": true,
@@ -295,6 +338,12 @@
 		{
 			"name": "Christophe Roumier",
 			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Claire Villars-Lurton",
+			"what": "owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
@@ -337,6 +386,12 @@
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Dan Kosta",
+			"what": "winemaker, grower or owner",
+			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -395,6 +450,12 @@
 			"source": "widely published obituary, not re-checked in Wave 6d"
 		},
 		{
+			"name": "Dick Erath",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Didier Dagueneau",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -413,6 +474,30 @@
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Dirk Niepoort",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Dolores Cakebread",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Dominique Lafon",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Donald Ziraldo",
+			"what": "winemaker, grower or owner",
+			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -483,11 +568,10 @@
 			"source": "widely published obituary, not re-checked in Wave 6d"
 		},
 		{
-			"name": "Émile Peynaud",
-			"what": "grower, winemaker or owner",
-			"living": false,
-			"died": "2004",
-			"source": "widely published obituary, not re-checked in Wave 6d"
+			"name": "Elsa Matrot",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Emmerich Knoll",
@@ -511,9 +595,35 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Étienne de Montille",
-			"what": "grower, winemaker or owner",
+			"name": "Erwan Faiveley",
+			"what": "owner",
 			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Francis Fichet",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Franck Grux",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Frank Cornelissen",
+			"what": "grower, a house or wine of this name",
+			"living": true,
+			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Franz Hirtzberger",
+			"what": "grower, a house or wine of this name",
+			"living": true,
+			"houseName": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -551,6 +661,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Françoise Bagnost",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Françoise Bedel",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -558,18 +674,11 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Frank Cornelissen",
-			"what": "grower, a house or wine of this name",
-			"living": true,
-			"houseName": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Franz Hirtzberger",
-			"what": "grower, a house or wine of this name",
-			"living": true,
-			"houseName": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
+			"name": "Frieda Caplan",
+			"what": "produce importer",
+			"living": false,
+			"died": "2020",
+			"source": "widely published obituary, not re-checked in Wave 6d"
 		},
 		{
 			"name": "Frédéric Magnien",
@@ -584,13 +693,6 @@
 			"living": true,
 			"houseName": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Frieda Caplan",
-			"what": "produce importer",
-			"living": false,
-			"died": "2020",
-			"source": "widely published obituary, not re-checked in Wave 6d"
 		},
 		{
 			"name": "Gaston Chiquet",
@@ -612,6 +714,12 @@
 			"living": false,
 			"died": "2002",
 			"source": "the house records say the death"
+		},
+		{
+			"name": "George Faison",
+			"what": "producer",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Giacomo Tachis",
@@ -641,6 +749,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Guillaume Gicqueau-Michel",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Guillaume Gilles",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -652,6 +766,12 @@
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Guy Accad",
+			"what": "consultant",
+			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -681,12 +801,6 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Hélène Jaeger-Defaix",
-			"what": "grower, winemaker or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
 			"name": "Henri Brunier",
 			"what": "grower, winemaker or owner",
 			"living": false,
@@ -699,6 +813,12 @@
 			"source": "planted the vines in the 1890s"
 		},
 		{
+			"name": "Hélène Jaeger-Defaix",
+			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Isabel Ferrando",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -706,10 +826,22 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Isabelle Raveneau",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Jack Koeppler",
 			"what": "grower, winemaker or owner",
 			"living": false,
 			"source": "owner of the Buena Vista in 1952; told as past"
+		},
+		{
+			"name": "Jacques Lardière",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Jacques Perrin",
@@ -743,6 +875,12 @@
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Jean Phillips",
+			"what": "grower, winemaker or owner",
+			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -781,6 +919,12 @@
 		{
 			"name": "Jean-Louis Trapet",
 			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Jean-Loup Michel",
+			"what": "winemaker, grower or owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
@@ -830,19 +974,6 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Jérôme Bressy",
-			"what": "grower, winemaker or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Jérôme Galeyrand",
-			"what": "grower, a house or wine of this name",
-			"living": true,
-			"houseName": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
 			"name": "Jim Barrett",
 			"what": "grower, winemaker or owner",
 			"living": false,
@@ -856,6 +987,12 @@
 			"source": "the house records say the death"
 		},
 		{
+			"name": "Jim Patton",
+			"what": "brewer",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Joe Heitz",
 			"what": "grower, winemaker or owner",
 			"living": false,
@@ -863,11 +1000,23 @@
 			"source": "widely published obituary, not re-checked in Wave 6d"
 		},
 		{
+			"name": "John Kongsgaard",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "John Shafer",
 			"what": "grower, winemaker or owner",
 			"living": false,
 			"died": "2019",
 			"source": "widely published obituary, not re-checked in Wave 6d"
+		},
+		{
+			"name": "John Williams",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Jules Chauvet",
@@ -898,6 +1047,19 @@
 		},
 		{
 			"name": "Justin Boxler",
+			"what": "grower, a house or wine of this name",
+			"living": true,
+			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Jérôme Bressy",
+			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Jérôme Galeyrand",
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
@@ -936,6 +1098,12 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Larry Turley",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Laurent Combier",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -947,6 +1115,18 @@
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Laurent Vaillé",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Lazone Randolph",
+			"what": "chef",
+			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -963,12 +1143,6 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Loïc Dugat-Py",
-			"what": "grower, winemaker or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
 			"name": "Louis Barruol",
 			"what": "grower, winemaker or owner",
 			"living": true,
@@ -976,6 +1150,12 @@
 		},
 		{
 			"name": "Louis Mitjavile",
+			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Loïc Dugat-Py",
 			"what": "grower, winemaker or owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
@@ -1035,6 +1215,12 @@
 			"source": "the house records say the death"
 		},
 		{
+			"name": "Maggie Long",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Marc Colin",
 			"what": "grower, a house or wine of this name",
 			"living": true,
@@ -1052,6 +1238,12 @@
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Marcel Guigal",
+			"what": "winemaker",
+			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
@@ -1073,6 +1265,12 @@
 			"what": "grower, winemaker or owner",
 			"living": false,
 			"source": "died 26 November 2022 (Decanter, The Drinks Business)"
+		},
+		{
+			"name": "Maria Teresa Mascarello",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Marie-Noëlle Ledru",
@@ -1101,6 +1299,18 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Matt O'Hayer",
+			"what": "founder",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Matt O’Hayer",
+			"what": "founder",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Matthieu Barret",
 			"what": "grower, winemaker or owner",
 			"living": true,
@@ -1121,11 +1331,42 @@
 			"source": "widely published obituary, not re-checked in Wave 6d"
 		},
 		{
+			"name": "Melissa Sorongon",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Michael Benedict",
+			"what": "grower",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Michael Brajkovich",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Michael Broadbent",
 			"what": "auctioneer and writer",
 			"living": false,
 			"died": "2020",
 			"source": "widely published obituary, not re-checked in Wave 6d"
+		},
+		{
+			"name": "Michael Browne",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Michael Roussel",
+			"what": "chef",
+			"living": false,
+			"source": "the house records say the death",
+			"died": "2005"
 		},
 		{
 			"name": "Michel Brégeon",
@@ -1142,6 +1383,18 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Michelle Drappier",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Mike Davis",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Mike Grgich",
 			"what": "grower, winemaker or owner",
 			"living": false,
@@ -1154,6 +1407,12 @@
 			"living": false,
 			"died": "2014",
 			"source": "the house records say the death"
+		},
+		{
+			"name": "Mike Wagner",
+			"what": "producer",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Molly Chappellet",
@@ -1189,10 +1448,22 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Noël Pinguet",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Odette Pol-Roger",
 			"what": "grower, winemaker or owner",
 			"living": false,
 			"source": "died December 2000 (Wikipedia, Finest Hour)"
+		},
+		{
+			"name": "Odile Dury",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Olivier Bernstein",
@@ -1351,20 +1622,44 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Pip Brennan",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Rajat Parr",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Rajat Parr",
+			"what": "sommelier and winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Ralph Brennan",
 			"what": "restaurateur",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Raúl Pérez",
+			"name": "Raphaël Coche",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Raymond Dupont-Fahn",
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Raymond Dupont-Fahn",
+			"name": "Raúl Pérez",
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
@@ -1384,8 +1679,20 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Richard Sanford",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Richard Sélèque",
 			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Robert Drouhin",
+			"what": "owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
@@ -1417,6 +1724,18 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Rush Cumming",
+			"what": "brewer",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Ryan Hacker",
+			"what": "chef",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Sacha Lichine",
 			"what": "grower, winemaker or owner",
 			"living": true,
@@ -1430,11 +1749,36 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Sashi Moorman",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Serge Hochar",
 			"what": "grower, winemaker or owner",
 			"living": false,
 			"died": "2014",
 			"source": "widely published obituary, not re-checked in Wave 6d"
+		},
+		{
+			"name": "Shawn Carter",
+			"what": "winemaker, grower or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Slade Rushing",
+			"what": "chef",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Steven Kent",
+			"what": "grower, a house or wine of this name",
+			"living": true,
+			"houseName": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
 			"name": "Stéphane Coquillette",
@@ -1445,13 +1789,6 @@
 		},
 		{
 			"name": "Stéphane Ogier",
-			"what": "grower, a house or wine of this name",
-			"living": true,
-			"houseName": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Steven Kent",
 			"what": "grower, a house or wine of this name",
 			"living": true,
 			"houseName": true,
@@ -1477,8 +1814,38 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
+			"name": "Ted Brennan",
+			"what": "owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Ted Lemon",
+			"what": "winemaker",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
 			"name": "Telmo Rodríguez",
 			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Teme Hernandez",
+			"what": "researcher",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Temple Grandin",
+			"what": "animal scientist",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Terry White",
+			"what": "owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
@@ -1492,6 +1859,12 @@
 		{
 			"name": "Thierry Germain",
 			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Thierry Matrot",
+			"what": "winemaker",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
@@ -1524,6 +1897,12 @@
 		{
 			"name": "Tony Soter",
 			"what": "grower, winemaker or owner",
+			"living": true,
+			"source": "no death in the house records; treated as living on 24 December 2026"
+		},
+		{
+			"name": "Vincent Cantié",
+			"what": "winemaker",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
@@ -1562,104 +1941,21 @@
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Odile Dury",
-			"what": "winemaker, grower or owner",
+			"name": "Émile Peynaud",
+			"what": "grower, winemaker or owner",
+			"living": false,
+			"died": "2004",
+			"source": "widely published obituary, not re-checked in Wave 6d"
+		},
+		{
+			"name": "Étienne Grivot",
+			"what": "grower, winemaker or owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		},
 		{
-			"name": "Jean-Loup Michel",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Guillaume Gicqueau-Michel",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Françoise Bagnost",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Francis Fichet",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Rajat Parr",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Sashi Moorman",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Melissa Sorongon",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Dan Kosta",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Michael Browne",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Donald Ziraldo",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Raphaël Coche",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Dirk Niepoort",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "John Kongsgaard",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Shawn Carter",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Laurent Vaillé",
-			"what": "winemaker, grower or owner",
-			"living": true,
-			"source": "no death in the house records; treated as living on 24 December 2026"
-		},
-		{
-			"name": "Maggie Long",
-			"what": "winemaker, grower or owner",
+			"name": "Étienne de Montille",
+			"what": "grower, winemaker or owner",
 			"living": true,
 			"source": "no death in the house records; treated as living on 24 December 2026"
 		}

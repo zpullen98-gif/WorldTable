@@ -12,7 +12,7 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const gate = (people) => people.filter((p) => p.living && !p.houseName).map((p) => [p.name, new RegExp(`(?<![\\p{L}])${p.name === 'Parker' ? '(?<!Reginald )' : ''}${esc(p.name)}(?![\\p{L}])`, 'u')]);
 
 /* A company that carries a family's name, and a founder of 1626 who shares a living man's. */
-const NOT_THEM = /Ralph Brennan Restaurant Group|1626,? by Jean Trimbach|by Jean Trimbach at Riquewihr|1626 by Jean Trimbach|Trimbach was founded in 1626 by Jean Trimbach/g;
+const NOT_THEM = /an ancestor, Antoine Paillard,|Ralph Brennan Restaurant Group|1626,? by Jean Trimbach|by Jean Trimbach at Riquewihr|1626 by Jean Trimbach|Trimbach was founded in 1626 by Jean Trimbach/g;
 
 export function peopleReport(strings, people = PEOPLE) {
 	const res = gate(people);

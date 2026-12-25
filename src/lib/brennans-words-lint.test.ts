@@ -40,3 +40,26 @@ describe('no living person in a served body', () => {
 		expect(peopleHouse(house(clean))).toEqual([]);
 	});
 });
+
+/* The two prose histories are served bodies (a producer's page, the house card): the lints read both. */
+const bodies = {
+	'a producer history': (text: string) => ({ components: [{ id: 'c-1', name: 'A maker', producer: { value: { history: text } } }] }),
+	'the house history': (text: string) => ({ history: { value: text, by: 'person', ts: 1 } })
+};
+
+describe.each(Object.entries(bodies))('the lints read %s', (_, make) => {
+	const living = PEOPLE.find((p: { living: boolean; houseName?: boolean }) => p.living && !p.houseName);
+
+	it('catches a judging word and a living name, and passes a clean one', () => {
+		expect(praiseHouse(make(clean))).toEqual([]);
+		expect(peopleHouse(make(clean))).toEqual([]);
+		expect(praiseHouse(make(`${clean} A great Burgundy house.`)).length).toBeGreaterThan(0);
+		expect(peopleHouse(make(`${clean} Made by ${living.name}.`)).length).toBe(1);
+	});
+});
+
+describe('a great place or kind of thing', () => {
+	it.each(['a great Morey-Saint-Denis estate', 'a great Port house', 'a great Meursault name', 'great white-wine estates'])('catches %s', (phrase) => {
+		expect(praiseFaults(`It is ${phrase}.`).length).toBeGreaterThan(0);
+	});
+});

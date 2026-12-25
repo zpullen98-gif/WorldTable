@@ -23,11 +23,13 @@ export const PRAISE_WORDS = [
 	/\b(?:renowned|acclaimed|famed|revered|prestigious|illustrious|exceptional(?:ly)?|outstanding|magnificent|exquisite|sublime|unrivall?ed|unmatched|unparallell?ed|peerless|benchmark|masterpiece)\b/i,
 	/\b(?:the|one of the|of the) great\b(?! (?:with|for|deal|fire|frost|war|depression|hall|room|flood|freeze|lakes?|plague|exhibition|comet|outdoors)\b)/i,
 	/\bgreat (?:wine|estate|vintage|name|producer|house|vineyard|grower|champagne)s?\b/i,
+	/* "a great Burgundy house", "a great Morey-Saint-Denis estate": a place or a kind between. */
+	/(?<![\p{L}])great (?:(?!(?:deal|many|number|part|with|for|of|and|or|in|on|at|to)\b)[\p{L}\p{N}'’-]+ ){1,3}?(?:wine|estate|vintage|name|producer|house|vineyard|grower|champagne|domaine|ch[aâ]teau|family|firm|cellar|red|white)s?(?![\p{L}])/iu,
 	/(?<!\bworld[- ])\bcelebrated (?=[\p{L}-]+(?:ly)? ?(?:wine|estate|producer|grower|vineyard|house|name|chef|red|white|bottl))/iu,
 ];
 
 /* The printed names a house gives its own things: read as names, not as praise. */
-const NAMES = /World Famous Bananas Foster|World[- ]Famous|Great Western|Great Pyrenees|Great Depression|Icons? of|Court of Master|(?:La Grande Année means |Answer: )[Tt]he great year/g;
+const NAMES = /World Famous Bananas Foster|World[- ]Famous|Great Western|Great Terraced Vineyard|great loggerhead|Great Pyrenees|Great Depression|Icons? of|Court of Master|(?:La Grande Année means |Answer: )[Tt]he great year/g;
 
 export function praiseFaults(text) {
 	const t = String(text || '').replace(NAMES, ' ');

@@ -86,7 +86,7 @@
 			"path": "model.dishes[0].pairing.serve",
 			"before": "The Traditional Breakfast includes a Brandy Milk Punch here; offer wine only as an extra. The 375 ml half-bottle carries through to Bananas Foster — 2–3 oz pours in a small glass. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
 			"after": "The Traditional Breakfast includes a Brandy Milk Punch here; offer wine only as an extra. The 375 ml half-bottle carries through to Bananas Foster, 2 to 3 oz pours in a small glass. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"override": 1508
+			"override": 1509
 		},
 		{
 			"path": "model.dishes[0].pairing.zeroProofText",
@@ -102,7 +102,7 @@
 			"path": "model.dishes[1].pairing.sayIt",
 			"before": "This course comes with a glass of Côtes du Rhône — juicy and soft, a natural match for the filet.",
 			"after": "This course comes with a glass of Côtes du Rhône, juicy and soft, a natural match for the filet.",
-			"override": 5368
+			"override": 5369
 		},
 		{
 			"path": "model.dishes[1].pairing.whyThisWine",
@@ -128,7 +128,7 @@
 			"path": "model.dishes[3].serviceNote",
 			"before": "Duck is usually served medium-rare to medium — confirm the kitchen’s standard and mention it. Tree nuts (hazelnuts). Dinner Tasting Menu, Fourth Course.",
 			"after": "Duck is usually served medium-rare to medium, confirm the kitchen’s standard and mention it. Tree nuts (hazelnuts). Dinner Tasting Menu, Fourth Course.",
-			"override": 3437
+			"override": 3438
 		},
 		{
 			"path": "model.dishes[3].pairing.serve",
@@ -149,7 +149,7 @@
 			"path": "model.dishes[4].pairing.serve",
 			"before": "Sold as a 375 ml half-bottle, about four dessert pours. Suggest it when the table orders sweet starters — it carries on to Bananas Foster. Small white or dessert glass, 2–3 oz. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
 			"after": "Sold as a 375 ml half-bottle, about four dessert pours. Suggest it when the table orders sweet starters, it carries on to Bananas Foster. Small white or dessert glass, 2 to 3 oz. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"override": 1509
+			"override": 1510
 		},
 		{
 			"path": "model.dishes[5].serviceNote",
@@ -170,7 +170,7 @@
 			"path": "model.dishes[5].pairing.serve",
 			"before": "375 ml half-bottle, about four dessert pours — ideal when a table shares sweet starters and wants to carry it to Bananas Foster. Pour 2–3 oz in a small white glass as the plate lands. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
 			"after": "375 ml half-bottle, about four dessert pours, ideal when a table shares sweet starters and wants to carry it to Bananas Foster. Pour 2 to 3 oz in a small white glass as the plate lands. The Dr. Hermann half-bottle is off the current glass page: confirm at lineup that it is still offered before leading with it.",
-			"override": 1510
+			"override": 1511
 		},
 		{
 			"path": "model.dishes[5].pairing.zeroProofText",
@@ -181,7 +181,7 @@
 			"path": "model.dishes[6].pairing.sayIt",
 			"before": "If you’d like a glass with it, Banyuls — a sweet red from the south of France — is a classic with chocolate and coffee. Otherwise, our chicory coffee is a natural match.",
 			"after": "If you’d like a glass with it, Banyuls, a sweet red from the south of France, is a classic with chocolate and coffee. Otherwise, our chicory coffee is a natural match.",
-			"override": 5371
+			"override": 5372
 		},
 		{
 			"path": "model.dishes[6].pairing.serve",
@@ -257,7 +257,7 @@
 			"path": "model.dishes[10].pairing.sayIt",
 			"before": "Oysters and Champagne — our house Piper-Heidsieck is Extra Brut, so it’s very dry and crisp, a clean match with the brine.",
 			"after": "Oysters and Champagne: our house Piper-Heidsieck is Extra Brut, so it’s very dry and crisp, a clean match with the brine.",
-			"override": 5373
+			"override": 5374
 		},
 		{
 			"path": "model.dishes[11].parts.main",
@@ -353,7 +353,7 @@
 			"path": "model.dishes[14].pairing.sayIt",
 			"before": "With the Caesar I’d pour the Albariño — citrusy, with a salty edge that’s a natural match with the smoked oyster dressing.",
 			"after": "With the Caesar I’d pour the Albariño, citrusy, with a salty edge that’s a natural match with the smoked oyster dressing.",
-			"override": 5375
+			"override": 5376
 		},
 		{
 			"path": "model.dishes[14].pairing.whyThisWine",
@@ -379,13 +379,13 @@
 			"path": "model.dishes[15].pairing.palate",
 			"before": "Yolk and hollandaise coat the tongue and blunt most wines. The Champagne’s acidity and bubbles lift that coating so each bite tastes fresh. The dry finish sharpens the salty, coffee-cured bacon, and the body from its Pinot Noir and Meunier stands up to the winey marchand de vin instead of disappearing. Toasty autolytic notes meet the toasted muffin, and the rhythm stays clean — rich bite, bright sip, repeat.",
 			"after": "Yolk and hollandaise coat the tongue and blunt most wines. The Champagne’s acidity and bubbles lift that coating so each bite tastes fresh. The dry finish sharpens the salty, coffee-cured bacon, and the body from its Pinot Noir and Meunier stands up to the winey marchand de vin instead of disappearing. Toasty autolytic notes meet the toasted muffin, and the rhythm stays clean: rich bite, bright sip, repeat.",
-			"override": 3917
+			"override": 3918
 		},
 		{
 			"path": "model.dishes[15].pairing.stepUp",
 			"before": "Rare by the glass, from the bottle under the Coravin Sparkling stopper: Chardonnay-led vintage Champagne with deeper toasted-almond richness — a celebration upgrade with the same clean cut.",
 			"after": "Rare by the glass, from the bottle under the Coravin Sparkling stopper: Chardonnay-led vintage Champagne with deeper toasted-almond richness, a celebration upgrade with the same clean cut.",
-			"override": 327
+			"override": 328
 		},
 		{
 			"path": "model.dishes[15].pairing.serve",
@@ -471,7 +471,7 @@
 			"path": "model.dishes[19].pairing.sayIt",
 			"before": "With the shrimp and grits, the Minuty rosé is a natural match — dry and refreshing, great with the tomato and a little spice.",
 			"after": "With the shrimp and grits, the Minuty rosé is a natural match, dry and refreshing, great with the tomato and a little spice.",
-			"override": 5378
+			"override": 5379
 		},
 		{
 			"path": "model.dishes[19].pairing.whyThisWine",
@@ -552,7 +552,7 @@
 			"path": "model.dishes[24].serviceNote",
 			"before": "Fish, dairy (beurre blanc). Redfish is a firm, mild Gulf fish. On the dinner tasting it was paired with Louis Jadot Beaune 1er Cru — a good talking point for red with fish.",
 			"after": "Fish, dairy (beurre blanc). Redfish is a firm, mild Gulf fish. On the dinner tasting it was paired with Louis Jadot Beaune 1er Cru, a good talking point for red with fish.",
-			"override": 6246
+			"override": 6247
 		},
 		{
 			"path": "model.dishes[24].pairing.sayIt",
@@ -568,7 +568,7 @@
 			"path": "model.dishes[24].pairing.serve",
 			"before": "Coravin pour, 50–54°F, in a white Burgundy bowl. On the dinner tasting this course was paired with Louis Jadot Beaune 1er Cru — be ready to explain why a light red works too.",
 			"after": "Coravin pour, 50 to 54°F, in a white Burgundy bowl. On the dinner tasting this course was paired with Louis Jadot Beaune 1er Cru, be ready to explain why a light red works too.",
-			"override": 6249
+			"override": 6250
 		},
 		{
 			"path": "model.dishes[24].pairing.avoid",
@@ -589,7 +589,7 @@
 			"path": "model.dishes[25].pairing.sayIt",
 			"before": "With the papillote, the Albariño is a natural match — citrusy and a little salty, made for seafood with olives and tomato.",
 			"after": "With the papillote, the Albariño is a natural match, citrusy and a little salty, made for seafood with olives and tomato.",
-			"override": 5380
+			"override": 5381
 		},
 		{
 			"path": "model.dishes[25].pairing.whyThisWine",
@@ -705,7 +705,7 @@
 			"path": "model.dishes[41].serviceNote",
 			"before": "Minimum 2 people per order ($14). Seed it with the entrée order. The printed menu says rum; Brennan’s own published recipe also uses banana liqueur — follow the house procedure you’re trained on. TABLESIDE SAFETY: (1) Set the cart where nothing hangs overhead and away from drapes, décor and air vents; clear menus, napkins and paper from it. (2) Guests seated and back from the cart; no one leaning in; watch children, loose sleeves and long hair. (3) Measure the rum into a small vessel first — never pour from the bottle near a flame. (4) Pull the pan off the flame to add rum, then tilt the far edge toward the flame to ignite, away from you and the guests. (5) Never add alcohol to a lit pan. (6) Keep a lid or cover within reach to smother, and know where the extinguisher is. (7) Let the flame burn out before plating; turn the burner off before you leave the cart. Flambéing doesn’t remove all the alcohol — tell guests who avoid it. Dairy (butter, ice cream); ice cream likely contains egg. On the breakfast tasting it comes with Congregation Coffee & Chicory. The menu prints: Pair, Royal Tokaji \"Late Harvest\" Tokaji, Hungary 2019, $16.",
 			"after": "Minimum 2 people per order ($14). Seed it with the entrée order. The printed menu says rum; Brennan’s own published recipe also uses banana liqueur, follow the house procedure you’re trained on. TABLESIDE SAFETY: (1) Set the cart where nothing hangs overhead and away from drapes, décor and air vents; clear menus, napkins and paper from it. (2) Guests seated and back from the cart; no one leaning in; watch children, loose sleeves and long hair. (3) Measure the rum into a small vessel first, never pour from the bottle near a flame. (4) Pull the pan off the flame to add rum, then tilt the far edge toward the flame to ignite, away from you and the guests. (5) Never add alcohol to a lit pan. (6) Keep a lid or cover within reach to smother, and know where the extinguisher is. (7) Let the flame burn out before plating; turn the burner off before you leave the cart. Flambéing doesn’t remove all the alcohol, tell guests who avoid it. Dairy (butter, ice cream); ice cream likely contains egg. On the breakfast tasting it comes with Congregation Coffee & Chicory. The menu prints: Pair, Royal Tokaji \"Late Harvest\" Tokaji, Hungary 2019, $16.",
-			"override": 7153
+			"override": 7154
 		},
 		{
 			"path": "model.dishes[41].pairing.zeroProofText",
@@ -731,13 +731,13 @@
 			"path": "model.dishes[42].pairing.sayIt",
 			"before": "With the cherries, a glass of Banyuls — a sweet Grenache from France — tastes of fig, caramel and cocoa. It’s lovely with it.",
 			"after": "With the cherries, a glass of Banyuls, a sweet Grenache from France, tastes of fig, caramel and cocoa. It’s lovely with it.",
-			"override": 126
+			"override": 127
 		},
 		{
 			"path": "model.dishes[42].pairing.whyThisWine",
 			"before": "Banyuls is a sweet red from the south of France that tastes of fig, caramel and cocoa — so the cherries taste even brighter, and it’s lovely with the vanilla ice cream.",
 			"after": "Banyuls is a sweet red from the south of France that tastes of fig, caramel and cocoa, so the cherries taste even brighter, and it’s lovely with the vanilla ice cream.",
-			"override": 127
+			"override": 128
 		},
 		{
 			"path": "model.dishes[42].pairing.serve",
@@ -768,7 +768,7 @@
 			"path": "model.dishes[45].serviceNote",
 			"before": "Eggs (meringue, mousse), dairy, gluten (pastry). The lightest dessert — suggest it after a rich meal. The menu prints: Pair, Domaine De Durban Muscat De Beaumes-de-Venise 2021, $13.",
 			"after": "Eggs (meringue, mousse), dairy, gluten (pastry). The lightest dessert, suggest it after a rich meal. The menu prints: Pair, Domaine De Durban Muscat De Beaumes-de-Venise 2021, $13.",
-			"override": 7156
+			"override": 7157
 		},
 		{
 			"path": "model.dishes[46].parts.technique",
@@ -779,7 +779,7 @@
 			"path": "model.dishes[103].serviceNote",
 			"before": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question.  On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
 			"after": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question. On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
-			"override": 11255
+			"override": 11256
 		},
 		{
 			"path": "model.wines[0].sayIt",
@@ -790,7 +790,7 @@
 			"path": "model.wines[0].goesWith",
 			"before": "Turtle soup, Eggs Hussarde, the Creole Caesar, anything fried or salty — the house bubbles morning and night. Bloody Bull Oysters, the first pick.",
 			"after": "Turtle soup, Eggs Hussarde, the Creole Caesar, anything fried or salty, the house bubbles morning and night. Bloody Bull Oysters, the first pick.",
-			"override": 11260
+			"override": 11261
 		},
 		{
 			"path": "model.wines[0].serve",
@@ -806,7 +806,7 @@
 			"path": "model.wines[2].sayIt",
 			"before": "If it’s a special occasion, we pour Rare by the glass — a prestige vintage Champagne we keep fresh under a Coravin Sparkling stopper. It’s a rare chance to taste a wine like this without buying the bottle.",
 			"after": "If it’s a special occasion, we pour Rare by the glass, a prestige vintage Champagne we keep fresh under a Coravin Sparkling stopper. It’s a rare chance to taste a wine like this without buying the bottle.",
-			"override": 99
+			"override": 100
 		},
 		{
 			"path": "model.wines[2].serve",
@@ -937,7 +937,7 @@
 			"path": "model.wines[14].serve",
 			"before": "Serve 58–60°F in a standard red glass for the tasting’s 4 oz pour. No decanting. Slightly cool keeps this juicy old-vine Syrah fresh at breakfast. The tasting menu prints 2023: read the label before naming it.",
 			"after": "Serve 58 to 60°F in a standard red glass for the tasting’s 4 oz pour. No decanting. Slightly cool keeps this juicy old-vine Syrah fresh at breakfast. The tasting menu prints 2023: read the label before naming it.",
-			"override": 1456
+			"override": 1457
 		},
 		{
 			"path": "model.wines[15].sayIt",
@@ -953,7 +953,7 @@
 			"path": "model.wines[17].sayIt",
 			"before": "With the duck we pour Paul Hobbs Cabernet from Coombsville — dark fruit to meet the glazed satsuma and structure for the rich meat.",
 			"after": "With the duck we pour Paul Hobbs Cabernet from Coombsville, dark fruit to meet the glazed satsuma and structure for the rich meat.",
-			"override": 11168
+			"override": 11169
 		},
 		{
 			"path": "model.wines[17].serve",
@@ -964,7 +964,7 @@
 			"path": "model.wines[18].sayIt",
 			"before": "For dessert, a half-bottle of Mosel Auslese is a treat — honeyed and sweet, but with so much acidity it never feels heavy. It pours about four small glasses, made for sharing.",
 			"after": "For dessert, a half-bottle of Mosel Auslese is a treat, honeyed and sweet, but with so much acidity it never feels heavy. It pours about four small glasses, made for sharing.",
-			"override": 3959
+			"override": 3960
 		},
 		{
 			"path": "model.wines[18].serve",
@@ -975,7 +975,7 @@
 			"path": "model.wines[19].sayIt",
 			"before": "Banyuls is a sweet red from the south of France — fig, caramel and coffee. With chocolate, it’s the classic.",
 			"after": "Banyuls is a sweet red from the south of France, fig, caramel and coffee. With chocolate, it’s the classic.",
-			"override": 122
+			"override": 123
 		},
 		{
 			"path": "model.cocktails[0].serviceNote",
@@ -986,13 +986,13 @@
 			"path": "model.cocktails[1].serviceNote",
 			"before": "Contains beef — not vegetarian (offer the Brennan’s Bloody Mary, $12, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol.",
 			"after": "Contains beef: not vegetarian (offer the Brennan’s Bloody Mary, $12, and ask the bar about the mix). Spice level from the mix; Bloody Mary mixes usually include Worcestershire (anchovy). Alcohol.",
-			"override": 7223
+			"override": 7224
 		},
 		{
 			"path": "model.cocktails[2].serviceNote",
 			"before": "Spirit-forward and strong — served without ice (confirm the glass and the bar’s build). Upsells: Thompson’s Dream ($20, Willett 4-year rye, Bitter Truth Creole Bitters, St. George absinthe rinse) and Origin Story ($40, Dudognon Cognac, barrel-aged Peychaud’s, Jade Nouvelle-Orléans absinthe). Herbsaint is ERB-saint.",
 			"after": "Spirit-forward and strong, served without ice (confirm the glass and the bar’s build). Upsells: Thompson’s Dream ($20, Willett 4-year rye, Bitter Truth Creole Bitters, St. George absinthe rinse) and Origin Story ($40, Dudognon Cognac, barrel-aged Peychaud’s, Jade Nouvelle-Orléans absinthe). Herbsaint is ERB-saint.",
-			"override": 387
+			"override": 388
 		},
 		{
 			"path": "model.cocktails[4].lines.s10",
@@ -1019,13 +1019,13 @@
 			"path": "model.tastings[0].note",
 			"before": "Tasting portions of each course and all listed drinks included. Do not double-pour the included Champagne. Watch the table's intake: a milk punch, a Bloody Bull, 4 oz of Champagne and 4 oz of Pinot Gris before a rum flambé is roughly four drinks in a morning, so offer a spirit-free drink, the Sunrise, in place of any pour without being asked; the tasting price does not change. The Champagne on the Hussarde course is Charles Lafitte Brut, 4 oz, as the guide and the menu of 29 November 2026 both print; confirm the bottle at lineup. The fourth course is Gulf Shrimp & Grits with 4 oz of Pierre Sparr Pinot Gris Alsace 2023; confirm the Pinot Gris at lineup, since the Binwise list carries none.  The arc, said as the first drink lands: the morning runs from a cream cocktail to a coffee. A milk punch opens, a Bloody Bull brings spice with the second course, and dry Champagne lifts the Hussarde. A round Pinot Gris meets the shrimp and grits, and chicory coffee closes.",
 			"after": "Tasting portions of each course and all listed drinks included. Do not double-pour the included Champagne. Watch the table's intake: a milk punch, a Bloody Bull, 4 oz of Champagne and 4 oz of Pinot Gris before a rum flambé is roughly four drinks in a morning, so offer a spirit-free drink, the Sunrise, in place of any pour without being asked; the tasting price does not change. The Champagne on the Hussarde course is Charles Lafitte Brut, 4 oz, as the guide and the menu of 29 November 2026 both print; confirm the bottle at lineup. The fourth course is Gulf Shrimp & Grits with 4 oz of Pierre Sparr Pinot Gris Alsace 2023; confirm the Pinot Gris at lineup, since the Binwise list carries none. The arc, said as the first drink lands: the morning runs from a cream cocktail to a coffee. A milk punch opens, a Bloody Bull brings spice with the second course, and dry Champagne lifts the Hussarde. A round Pinot Gris meets the shrimp and grits, and chicory coffee closes.",
-			"override": 10151
+			"override": 10152
 		},
 		{
 			"path": "model.tastings[1].note",
 			"before": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged.  On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
 			"after": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged. On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
-			"override": 11253
+			"override": 11254
 		},
 		{
 			"path": "model.terms[0].toGuest",
@@ -1046,7 +1046,7 @@
 			"path": "model.terms[8].toGuest",
 			"before": "Véronique means fish with grapes — the Redfish Véronique, now a past dish, had them pickled with hibiscus.",
 			"after": "Véronique means fish with grapes: the Redfish Véronique, now a past dish, had them pickled with hibiscus.",
-			"override": 11927
+			"override": 11928
 		},
 		{
 			"path": "model.terms[13].toGuest",
@@ -1092,7 +1092,7 @@
 			"path": "model.scenarios[6].you",
 			"before": "Congratulations! We pour a prestige vintage Champagne by the glass — Rare, kept fresh under a Coravin stopper, at $75. For something lighter, our house Piper-Heidsieck Extra Brut. And if you’re here on a Friday at 5, we saber Champagne in the courtyard.",
 			"after": "Congratulations! We pour a prestige vintage Champagne by the glass: Rare, kept fresh under a Coravin stopper, at $75. For something lighter, our house Piper-Heidsieck Extra Brut. And if you’re here on a Friday at 5, we saber Champagne in the courtyard.",
-			"override": 227
+			"override": 228
 		},
 		{
 			"path": "model.mixUps[1].difference",
@@ -1103,7 +1103,7 @@
 			"path": "model.mixUps[2].difference",
 			"before": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise — steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp — spicier, with no egg.",
 			"after": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise, steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp, spicier, with no egg.",
-			"override": 7236
+			"override": 7237
 		},
 		{
 			"path": "model.mixUps[2].ask",
@@ -1114,7 +1114,7 @@
 			"path": "model.mustKnows[0].body",
 			"before": "Invented at Brennan’s in 1951 — Owen Brennan challenged his sister Ella and chef Paul Blangé to create a banana dessert (the house's own page and Ralph Brennan credit Ella with Blangé; the commission is also called the Metropolitan Crime Commission), named for Richard Foster, Owen’s friend and chairman of the New Orleans Crime Commission. Flambéed tableside, $14, minimum 2 people per order; 2026 is its 75th year.",
 			"after": "Invented at Brennan’s in 1951: Owen Brennan challenged his sister Ella and chef Paul Blangé to create a banana dessert (the house's own page and Ralph Brennan credit Ella with Blangé; the commission is also called the Metropolitan Crime Commission), named for Richard Foster, Owen’s friend and chairman of the New Orleans Crime Commission. Flambéed tableside, $14, minimum 2 people per order; 2026 is its 75th year.",
-			"override": 253
+			"override": 254
 		},
 		{
 			"path": "model.mustKnows[2].body",
@@ -1130,7 +1130,7 @@
 			"path": "model.mustKnows[8].body",
 			"before": "Roost Bar & Courtyard, Mon–Fri 2–6; Champagne sabering Fridays at 5. Rosé bottles $50–125 (Mirabelle to Pommery), bubbly cocktails $12–20 (Brennan’s Champagne Cocktail $20), and bar snacks (the crawfish meat pies with chive rémoulade, $16, are a past snack): Creole spiced nuts $6, fries with pink sauce $8, fried pickles $14, popcorn shrimp $15, cheese board $24, Roost Burger $17. The hours are dated 26 September 2026 and disputed (an older guest description gives Tuesday to Friday 2 to 7): confirm on shift. Sabering has been advertised weekly for about a decade; confirm each Friday with the host stand, and check the courtyard is not privately booked before promising it. Mirabelle is Schramsberg's California sparkling rosé, so say sparkling rosé for the bottom of that range and keep the word Champagne for the Pommery. The bubbly cocktails on the menus of 3 October 2026: Riviera $12.00 (Lillet Blanc, printed Lilet, sparkling wine, lemon), Bodrum $12.00 (rum, pistachio, cream, lime, sparkling water), OBX $12.00 (Gentilly gin, peach, lemon, Elio Perrone Bigaro), Brennan's Champagne Cocktail $20.00 (Champagne, Angostura bitters, demerara sugar cube) and the Chandon Garden Spritz $15.00 (bitter orange liqueur, Chandon Brut sparkling wine).",
 			"after": "Roost Bar & Courtyard, Mon-Fri 2 to 6; Champagne sabering Fridays at 5. Rosé bottles $50 to 125 (Mirabelle to Pommery), bubbly cocktails $12 to 20 (Brennan’s Champagne Cocktail $20), and bar snacks (the crawfish meat pies with chive rémoulade, $16, are a past snack): Creole spiced nuts $6, fries with pink sauce $8, fried pickles $14, popcorn shrimp $15, cheese board $24, Roost Burger $17. The hours are dated 26 September 2026 and disputed (an older guest description gives Tuesday to Friday 2 to 7): confirm on shift. Sabering has been advertised weekly for about a decade; confirm each Friday with the host stand, and check the courtyard is not privately booked before promising it. Mirabelle is Schramsberg's California sparkling rosé, so say sparkling rosé for the bottom of that range and keep the word Champagne for the Pommery. The bubbly cocktails on the menus of 3 October 2026: Riviera $12.00 (Lillet Blanc, printed Lilet, sparkling wine, lemon), Bodrum $12.00 (rum, pistachio, cream, lime, sparkling water), OBX $12.00 (Gentilly gin, peach, lemon, Elio Perrone Bigaro), Brennan's Champagne Cocktail $20.00 (Champagne, Angostura bitters, demerara sugar cube) and the Chandon Garden Spritz $15.00 (bitter orange liqueur, Chandon Brut sparkling wine).",
-			"override": 12100
+			"override": 12101
 		}
 	]
 }
