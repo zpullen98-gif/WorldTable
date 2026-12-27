@@ -7,6 +7,30 @@
 			"value": "The words: ginger, saffron, red chili, black pepper, cinnamon, cardamom, anise, fennel, clove, patchouli, sandalwood. Some spice comes from the grape: black pepper is the signature of Syrah and also shows in Gruner Veltliner, ginger is common in Gewurztraminer, and anise or licorice runs through southern French and Italian reds. Other spice comes from oak: clove and cinnamon are barrel notes too, although the wheel lists them by name under Spices and has baking spice again under Wood. On our sheet: baking spices in the Argyle Brut, licorice in the Barbera, and spice in the Moulin d'Issan and the Courcel Pommard.",
 			"reason": "Wave 7k class notes, 27 December 2026: The class wheel itself lists Cinnamon and Clove under Spices and Baking Spice under Wood. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
 			"source": "research/menu-2026-11-15-sheets.md section C1 (the aroma wheel)"
+		},
+		{
+			"target": "mustknow:Wine class, Burgundy: the Cote d'Or, Cote de Nuits and Cote de Beaune",
+			"field": "body",
+			"op": "set",
+			"value": "The Cote d'Or is a narrow, east facing limestone slope that begins just south of Dijon and holds Burgundy's most famous villages and vineyards. It has two halves. The Cote de Nuits, the northern half, runs from the edge of Dijon to just south of Nuits-Saint-Georges and is red wine country: Gevrey-Chambertin, Vosne-Romanee and Chambolle-Musigny are there, and almost all the red grand crus. The Cote de Beaune, the southern half, runs from Ladoix, just north of the town of Beaune, past Santenay to the Maranges, and makes both colors: Pommard and Volnay for red, Meursault, Puligny-Montrachet and Chassagne-Montrachet for the great whites. Two wines on our glass sheet come from it: the Jadot Puligny-Montrachet Les Pucelles and the Courcel Pommard.",
+			"reason": "Wave 7k class notes, 27 December 2026: The Codex's Burgundy record ends the Cote de Beaune at the Maranges, beyond Santenay (the class sheet stops at Santenay). The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "SommeliersCodex js/regions/france.json, Burgundy places: Cote de Beaune, Ladoix to Maranges; Santenay and Maranges"
+		},
+		{
+			"target": "mustknow:Wine class, Burgundy: the four levels on a label",
+			"field": "body",
+			"op": "set",
+			"value": "Burgundy ranks the land, not the producer, in four steps. Regional: Bourgogne, from anywhere in the region, the basic level. Village: the wine comes from one named village, such as Pommard or Meursault. Premier Cru: a named vineyard inside a village, judged better than its neighbors; the label shows the village, the words Premier Cru or 1er Cru, and usually the vineyard. Grand Cru: the top vineyards. On the Cote d'Or each has its own appellation, so the label shows only the vineyard name, such as Chambertin or Montrachet. Chablis Grand Cru differs: it is one appellation shared by seven vineyards, and its label gives the vineyard name along with the words Chablis Grand Cru. Supply shrinks as you climb: regional wine is about half of all Burgundy and grand cru only a percent or two. On our glass sheet the Damien Martin is regional, and Les Pucelles and the Courcel Pommard are premier cru.",
+			"reason": "Wave 7k class notes, 27 December 2026: Chablis Grand Cru is one appellation with seven climats and carries the climat after the appellation. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "SommeliersCodex js/regions/france.json, Burgundy law, Grand Cru tier and traps"
+		},
+		{
+			"target": "mustknow:Wine class, Burgundy: premier cru and grand cru",
+			"field": "body",
+			"op": "set",
+			"value": "The class sheet: within the better villages certain single vineyards are believed to make superior wine and are named premier cru; grand crus are single vineyards so highly regarded that each has its own appellation, ranging from 2 to nearly 400 acres. To add: Burgundy has 33 grand crus, counting Chablis Grand Cru as one: it is the exception to the sheet's rule, since its seven vineyards share a single appellation. Several villages added their most famous vineyard to their own name, which is why Gevrey became Gevrey-Chambertin, Puligny became Puligny-Montrachet, Chassagne became Chassagne-Montrachet and Vosne became Vosne-Romanee. So a village wine from Puligny-Montrachet is not Montrachet. Les Pucelles, on our glass sheet, is a premier cru of Puligny-Montrachet that lies right beside the grand crus.",
+			"reason": "Wave 7k class notes, 27 December 2026: The sheet's rule that each grand cru vineyard has its own appellation does not hold for Chablis. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "SommeliersCodex js/regions/france.json, Burgundy law and places: Chablis Grand Cru, one appellation, seven climats"
 		}
 	]
 }
