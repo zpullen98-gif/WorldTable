@@ -55,6 +55,30 @@
 			"value": "Wine class, vocabulary: twelve words between Chaptalization and Fortified wine",
 			"reason": "Wave 7k class notes, 27 December 2026: Nothing can be claimed about a page that was not photographed; the sheet shows only the words on either side of the gap. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
 			"source": "research/menu-2026-11-15-sheets.md section C3 (Introductory Wine Vocabulary)"
+		},
+		{
+			"target": "mustknow:Wine class, the aroma wheel: Dry",
+			"field": "body",
+			"op": "set",
+			"value": "The words: fig, raisin, nuts. Dry here means dried, not the opposite of sweet. Fig and raisin come from very ripe grapes or grapes dried on purpose, as in Amarone and in sweet wines such as Pedro Ximenez Sherry and Port. Nuts are the mark of slow contact with air in cask, the style of oloroso Sherry, Madeira and tawny Port. In a wine meant to be fresh, raisin can mean overripe fruit, and a nutty, bruised apple smell can mean the bottle is tired or oxidized.",
+			"reason": "Wave 7k class notes, 27 December 2026: Not all Sherry ages in contact with air: fino and manzanilla age under flor, which shields them. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "SommeliersCodex js/regions/spain.json, Jerez: Fino ages under flor, shielded from oxygen; Oloroso ages in air"
+		},
+		{
+			"target": "mustknow:Wine class, Burgundy: the Cote Chalonnaise and Bouzeron",
+			"field": "body",
+			"op": "set",
+			"value": "The class sheet: a larger, cooler region south of the Cote d'Or and a good source of value, from the villages of Rully, Givry, Montagny and Mercurey. To add: Mercurey and Givry make mostly red from Pinot Noir, Montagny makes only white from Chardonnay, and Rully makes both and is known for sparkling Cremant de Bourgogne. Bouzeron stands apart: its village wine is made from Aligote rather than Chardonnay, the only village appellation for that grape.",
+			"reason": "Wave 7k class notes, 27 December 2026: Saint-Bris is also a village appellation whose white is not Chardonnay, so Bouzeron is not the only exception. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "SommeliersCodex js/regions/france.json, Burgundy places: Saint-Bris, Sauvignon Blanc's only Burgundy appellation"
+		},
+		{
+			"target": "mustknow:Wine class, vocabulary: barrels, air and age",
+			"field": "body",
+			"op": "set",
+			"value": "A barrel is the oak container used for fermenting and aging wine. A barrique is the 225 liter barrel of Bordeaux, now used around the world; the Burgundy barrel, the piece, holds 228 liters. Aging is holding wine in barrel, tank or bottle to bring it to a better state. Aeration is adding oxygen on purpose to soften and open a wine, which is what decanting does at the table. Oxidation is the change wine goes through with too much air: the color browns and the fruit fades to nuts and bruised apple. A little oxygen over years is part of normal aging, and a few styles such as oloroso Sherry, Madeira and tawny Port are oxidized on purpose.",
+			"reason": "Wave 7k class notes, 27 December 2026: Not all Sherry is oxidized: fino and manzanilla age under flor, which shields them from air. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "SommeliersCodex js/regions/spain.json, Jerez: Fino ages under flor, shielded from oxygen; Oloroso ages in air"
 		}
 	]
 }
