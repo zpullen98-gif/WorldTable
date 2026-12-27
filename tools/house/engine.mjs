@@ -423,7 +423,12 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    none, its cuvée recipe unverified for the 2024 by the earlier review), and one
    say dictionary (say.json) governs every say field. Staged chunks wave6c-guests and wave6c-grapes fold into
    overrides.json. Every lint reads 0. */
-export const EDITION_BUILT_AT = '2026-12-25T09:00:00.000Z';
+/* The 20:00 edition of 27 December 2026 is Wave 7k, the class notes: the 38 wine class must-knows from the
+   class sheets of 15 November 2026 were read against the Codex's records, and the nine notes found wrong are
+   corrected (the aroma wheel's Spices and Dry, the Cote d'Or, the four levels, premier and grand cru, the Cote
+   Chalonnaise, barrels, rose and the missing page's title), each old wording kept under was in
+   research/menu-2026-11-15-wine-class.json. Staged chunk wave7k-notes folds into overrides.json. Every lint reads 0. */
+export const EDITION_BUILT_AT = '2026-12-27T20:00:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
