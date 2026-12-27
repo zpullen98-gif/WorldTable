@@ -31,6 +31,30 @@
 			"value": "The class sheet: within the better villages certain single vineyards are believed to make superior wine and are named premier cru; grand crus are single vineyards so highly regarded that each has its own appellation, ranging from 2 to nearly 400 acres. To add: Burgundy has 33 grand crus, counting Chablis Grand Cru as one: it is the exception to the sheet's rule, since its seven vineyards share a single appellation. Several villages added their most famous vineyard to their own name, which is why Gevrey became Gevrey-Chambertin, Puligny became Puligny-Montrachet, Chassagne became Chassagne-Montrachet and Vosne became Vosne-Romanee. So a village wine from Puligny-Montrachet is not Montrachet. Les Pucelles, on our glass sheet, is a premier cru of Puligny-Montrachet that lies right beside the grand crus.",
 			"reason": "Wave 7k class notes, 27 December 2026: The sheet's rule that each grand cru vineyard has its own appellation does not hold for Chablis. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
 			"source": "SommeliersCodex js/regions/france.json, Burgundy law and places: Chablis Grand Cru, one appellation, seven climats"
+		},
+		{
+			"target": "mustknow:Wine class, vocabulary: rose, table wine and the bottle",
+			"field": "body",
+			"op": "set",
+			"value": "Rose is pink wine made from red grapes, which takes its color from the skins, either by pressing the grapes straight away or by leaving the juice on the skins for a short while; rose Champagne may also be made by blending in a little red wine. Table wine is any still wine that is neither sparkling nor fortified. The punt is the dent in the base of a bottle. The class sheet notes that a deep punt is often thought to mean a better wine; it is tradition and bottle strength, especially for sparkling wine under pressure, and tells you nothing reliable about quality.",
+			"reason": "Wave 7k class notes, 27 December 2026: Pale rose is also made by direct pressing, and the short maceration is not limited to a few hours. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "SommeliersCodex js/regions/france.json, Provence and Corsica: direct press or short maceration"
+		},
+		{
+			"target": "mustknow:Wine class, vocabulary: twelve words the class sheet's missing page would hold",
+			"field": "body",
+			"op": "set",
+			"value": "These are not from the class sheet: the page between Chaptalization and Fortified wine did not reach us, so what it holds is not known. Here are twelve standard wine terms that fall between those two in the alphabet. Corked: spoiled by a tainted cork, with a smell of damp cardboard. Cru: a ranked vineyard or village. Cuvee: a blend or a particular bottling. Decant: to pour a wine off its sediment or give it air. Demi-sec: medium sweet, on sparkling wine. Dosage: the small measure of sugar added to sparkling wine before the final cork. Dry: with no perceptible sweetness. Elevage: the raising of a wine between fermentation and bottling. Fermentation: yeast turning sugar into alcohol and carbon dioxide. Filtration: straining a wine clear. Fining: clarifying wine with an agent that settles out. Finish: the taste that stays after you swallow.",
+			"reason": "Wave 7k class notes, 27 December 2026: Nothing can be claimed about a page that was not photographed; the sheet shows only the words on either side of the gap. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "research/menu-2026-11-15-sheets.md section C3 (Introductory Wine Vocabulary)"
+		},
+		{
+			"target": "mustknow:Wine class, vocabulary: twelve words the class sheet's missing page would hold",
+			"field": "title",
+			"op": "set",
+			"value": "Wine class, vocabulary: twelve words between Chaptalization and Fortified wine",
+			"reason": "Wave 7k class notes, 27 December 2026: Nothing can be claimed about a page that was not photographed; the sheet shows only the words on either side of the gap. The old wording is kept under was in research/menu-2026-11-15-wine-class.json",
+			"source": "research/menu-2026-11-15-sheets.md section C3 (Introductory Wine Vocabulary)"
 		}
 	]
 }
