@@ -1,0 +1,830 @@
+[
+ {
+  "en": "drink",
+  "es": "bebida",
+  "esSpain": "",
+  "say": "beh-BEE-dah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: bebida",
+    "url": "https://www.spanishdict.com/translate/bebida?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: bebida",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/bebida"
+   }
+  ]
+ },
+ {
+  "en": "water",
+  "es": "agua",
+  "esSpain": "",
+  "say": "AH-gwah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: agua",
+    "url": "https://www.spanishdict.com/translate/agua?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: agua",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/agua"
+   }
+  ]
+ },
+ {
+  "en": "mineral water",
+  "es": "agua mineral",
+  "esSpain": "",
+  "say": "AH-gwah mee-neh-RAHL",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: agua mineral",
+    "url": "https://www.spanishdict.com/translate/agua%20mineral?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: agua mineral",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/agua-mineral"
+   }
+  ]
+ },
+ {
+  "en": "ice",
+  "es": "hielo",
+  "esSpain": "",
+  "say": "YEH-loh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: hielo",
+    "url": "https://www.spanishdict.com/translate/hielo?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: hielo",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/hielo"
+   }
+  ]
+ },
+ {
+  "en": "juice",
+  "es": "jugo",
+  "esSpain": "zumo",
+  "say": "HOO-goh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: jugo",
+    "url": "https://www.spanishdict.com/translate/jugo?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: jugo",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/jugo"
+   },
+   {
+    "title": "SpanishDict: juice",
+    "url": "https://www.spanishdict.com/translate/juice?langFrom=en"
+   }
+  ]
+ },
+ {
+  "en": "coffee",
+  "es": "café",
+  "esSpain": "",
+  "say": "kah-FEH",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: café",
+    "url": "https://www.spanishdict.com/translate/caf%C3%A9?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: café",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/cafe?q=caf%C3%A9"
+   }
+  ]
+ },
+ {
+  "en": "tea",
+  "es": "té",
+  "esSpain": "",
+  "say": "TEH",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: té",
+    "url": "https://www.spanishdict.com/translate/t%C3%A9?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: té",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/te?q=t%C3%A9"
+   }
+  ]
+ },
+ {
+  "en": "soft drink",
+  "es": "refresco",
+  "esSpain": "",
+  "say": "rreh-FRES-koh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: refresco",
+    "url": "https://www.spanishdict.com/translate/refresco?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: refresco",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/refresco"
+   }
+  ]
+ },
+ {
+  "en": "tonic water",
+  "es": "agua tónica",
+  "esSpain": "",
+  "say": "AH-gwah TOH-nee-kah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "Cambridge Dictionary: agua tónica",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/agua?q=agua-t%C3%B3nica"
+   },
+   {
+    "title": "SpanishDict: tonic water",
+    "url": "https://www.spanishdict.com/translate/tonic%20water?langFrom=en"
+   }
+  ]
+ },
+ {
+  "en": "soda",
+  "es": "soda",
+  "esSpain": "",
+  "say": "SOH-dah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: soda",
+    "url": "https://www.spanishdict.com/translate/soda?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: soda",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/soda"
+   }
+  ]
+ },
+ {
+  "en": "wine",
+  "es": "vino",
+  "esSpain": "",
+  "say": "BEE-noh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: vino",
+    "url": "https://www.spanishdict.com/translate/vino?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: vino",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/vino"
+   }
+  ]
+ },
+ {
+  "en": "red wine",
+  "es": "vino tinto",
+  "esSpain": "",
+  "say": "BEE-noh TEEN-toh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: vino tinto",
+    "url": "https://www.spanishdict.com/translate/vino%20tinto?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: vino tinto",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/vino?q=vino-tinto"
+   }
+  ]
+ },
+ {
+  "en": "white wine",
+  "es": "vino blanco",
+  "esSpain": "",
+  "say": "BEE-noh BLAHN-koh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: vino blanco",
+    "url": "https://www.spanishdict.com/translate/vino%20blanco?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: vino blanco",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/vino?q=vino-blanco"
+   }
+  ]
+ },
+ {
+  "en": "sparkling wine",
+  "es": "vino espumoso",
+  "esSpain": "",
+  "say": "BEE-noh es-poo-MOH-soh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "Masculine.",
+  "sources": [
+   {
+    "title": "SpanishDict: sparkling wine",
+    "url": "https://www.spanishdict.com/translate/sparkling%20wine?langFrom=en"
+   },
+   {
+    "title": "Linguee: sparkling wine",
+    "url": "https://www.linguee.com/english-spanish/search?source=english&query=sparkling+wine"
+   }
+  ]
+ },
+ {
+  "en": "champagne",
+  "es": "champán",
+  "esSpain": "",
+  "say": "chahm-PAHN",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: champán",
+    "url": "https://www.spanishdict.com/translate/champ%C3%A1n?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: champán",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/champan?q=champ%C3%A1n"
+   }
+  ]
+ },
+ {
+  "en": "sherry",
+  "es": "jerez",
+  "esSpain": "",
+  "say": "heh-RES",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: jerez",
+    "url": "https://www.spanishdict.com/translate/jerez?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: jerez",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/jerez"
+   }
+  ]
+ },
+ {
+  "en": "port",
+  "es": "oporto",
+  "esSpain": "",
+  "say": "oh-POR-toh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: oporto",
+    "url": "https://www.spanishdict.com/translate/oporto?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: oporto",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/vino-de-oporto?q=oporto"
+   }
+  ]
+ },
+ {
+  "en": "beer",
+  "es": "cerveza",
+  "esSpain": "",
+  "say": "ser-BEH-sah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: cerveza",
+    "url": "https://www.spanishdict.com/translate/cerveza?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: cerveza",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/cerveza"
+   }
+  ]
+ },
+ {
+  "en": "rum",
+  "es": "ron",
+  "esSpain": "",
+  "say": "RRON",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: ron",
+    "url": "https://www.spanishdict.com/translate/ron?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: ron",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/ron"
+   }
+  ]
+ },
+ {
+  "en": "tequila",
+  "es": "tequila",
+  "esSpain": "",
+  "say": "teh-KEE-lah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: tequila",
+    "url": "https://www.spanishdict.com/translate/tequila?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: tequila",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/tequila"
+   }
+  ]
+ },
+ {
+  "en": "gin",
+  "es": "ginebra",
+  "esSpain": "",
+  "say": "hee-NEH-brah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: ginebra",
+    "url": "https://www.spanishdict.com/translate/ginebra?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: ginebra",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/ginebra"
+   }
+  ]
+ },
+ {
+  "en": "vodka",
+  "es": "vodka",
+  "esSpain": "",
+  "say": "BOD-kah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: vodka",
+    "url": "https://www.spanishdict.com/translate/vodka?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: vodka",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/vodka"
+   }
+  ]
+ },
+ {
+  "en": "whiskey",
+  "es": "whisky",
+  "esSpain": "",
+  "say": "WEES-kee",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: whisky",
+    "url": "https://www.spanishdict.com/translate/whisky?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: whisky",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/whisky"
+   }
+  ]
+ },
+ {
+  "en": "cognac",
+  "es": "coñac",
+  "esSpain": "",
+  "say": "koh-NYAHK",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: coñac",
+    "url": "https://www.spanishdict.com/translate/co%C3%B1ac?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: coñac",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/conac?q=co%C3%B1ac"
+   }
+  ]
+ },
+ {
+  "en": "brandy",
+  "es": "brandy",
+  "esSpain": "",
+  "say": "BRAHN-dee",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: brandy",
+    "url": "https://www.spanishdict.com/translate/brandy?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: brandy",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/brandy"
+   }
+  ]
+ },
+ {
+  "en": "liqueur",
+  "es": "licor",
+  "esSpain": "",
+  "say": "lee-KOR",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: licor",
+    "url": "https://www.spanishdict.com/translate/licor?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: licor",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/licor"
+   }
+  ]
+ },
+ {
+  "en": "liquor",
+  "es": "aguardiente",
+  "esSpain": "",
+  "say": "ah-gwahr-DYEN-teh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: aguardiente",
+    "url": "https://www.spanishdict.com/translate/aguardiente?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: aguardiente",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/aguardiente"
+   }
+  ]
+ },
+ {
+  "en": "simple syrup",
+  "es": "jarabe simple",
+  "esSpain": "",
+  "say": "hah-RAH-beh SEEM-pleh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "Masculine.",
+  "sources": [
+   {
+    "title": "SpanishDict: simple syrup",
+    "url": "https://www.spanishdict.com/translate/simple%20syrup?langFrom=en"
+   },
+   {
+    "title": "Linguee: simple syrup",
+    "url": "https://www.linguee.com/english-spanish/search?source=english&query=simple+syrup"
+   }
+  ]
+ },
+ {
+  "en": "bitters",
+  "es": "amargo",
+  "esSpain": "",
+  "say": "ah-MAHR-goh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: amargo",
+    "url": "https://www.spanishdict.com/translate/amargo?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: amargo",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/amargo"
+   }
+  ]
+ },
+ {
+  "en": "horchata",
+  "es": "horchata",
+  "esSpain": "",
+  "say": "or-CHAH-tah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: horchata",
+    "url": "https://www.spanishdict.com/translate/horchata?langFrom=es"
+   },
+   {
+    "title": "Wikipedia en español: Horchata",
+    "url": "https://es.wikipedia.org/wiki/Horchata"
+   }
+  ]
+ },
+ {
+  "en": "hibiscus water",
+  "es": "agua de jamaica",
+  "esSpain": "",
+  "say": "AH-gwah deh hah-MEYE-kah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: agua de jamaica",
+    "url": "https://www.spanishdict.com/translate/agua%20de%20jamaica?langFrom=es"
+   },
+   {
+    "title": "Wikipedia en español: Agua de Jamaica",
+    "url": "https://es.wikipedia.org/wiki/Agua_de_Jamaica"
+   }
+  ]
+ },
+ {
+  "en": "hibiscus",
+  "es": "jamaica",
+  "esSpain": "",
+  "say": "hah-MEYE-kah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: jamaica",
+    "url": "https://www.spanishdict.com/translate/jamaica?langFrom=es"
+   },
+   {
+    "title": "Wikipedia en español: Jamaica",
+    "url": "https://es.wikipedia.org/wiki/Jamaica"
+   }
+  ]
+ },
+ {
+  "en": "tamarind",
+  "es": "tamarindo",
+  "esSpain": "",
+  "say": "tah-mah-REEN-doh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: tamarindo",
+    "url": "https://www.spanishdict.com/translate/tamarindo?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: tamarindo",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/tamarindo"
+   }
+  ]
+ },
+ {
+  "en": "lime juice",
+  "es": "jugo de limón",
+  "esSpain": "",
+  "say": "HOO-goh deh lee-MON",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "Masculine.",
+  "sources": [
+   {
+    "title": "SpanishDict: lime juice",
+    "url": "https://www.spanishdict.com/translate/lime%20juice?langFrom=en"
+   },
+   {
+    "title": "Linguee: lime juice",
+    "url": "https://www.linguee.com/english-spanish/search?source=english&query=lime+juice"
+   }
+  ]
+ },
+ {
+  "en": "orange juice",
+  "es": "jugo de naranja",
+  "esSpain": "",
+  "say": "HOO-goh deh nah-RAHN-hah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: jugo de naranja",
+    "url": "https://www.spanishdict.com/translate/jugo%20de%20naranja?langFrom=es"
+   },
+   {
+    "title": "Linguee: orange juice",
+    "url": "https://www.linguee.com/english-spanish/search?source=english&query=orange+juice"
+   }
+  ]
+ },
+ {
+  "en": "slice",
+  "es": "rodaja",
+  "esSpain": "",
+  "say": "rroh-DAH-hah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: rodaja",
+    "url": "https://www.spanishdict.com/translate/rodaja?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: rodaja",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/rodaja"
+   }
+  ]
+ },
+ {
+  "en": "orange peel",
+  "es": "cáscara de naranja",
+  "esSpain": "",
+  "say": "KAHS-kah-rah deh nah-RAHN-hah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "Feminine.",
+  "sources": [
+   {
+    "title": "SpanishDict: orange peel",
+    "url": "https://www.spanishdict.com/translate/orange%20peel?langFrom=en"
+   },
+   {
+    "title": "Linguee: orange peel",
+    "url": "https://www.linguee.com/english-spanish/search?source=english&query=orange+peel"
+   }
+  ]
+ },
+ {
+  "en": "straw",
+  "es": "popote",
+  "esSpain": "pajita",
+  "say": "poh-POH-teh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: popote",
+    "url": "https://www.spanishdict.com/translate/popote?langFrom=es"
+   },
+   {
+    "title": "Linguee: straw",
+    "url": "https://www.linguee.com/english-spanish/search?source=english&query=straw"
+   },
+   {
+    "title": "Wikipedia en español: Pajilla",
+    "url": "https://es.wikipedia.org/wiki/Pajilla"
+   }
+  ]
+ },
+ {
+  "en": "currant",
+  "es": "grosella",
+  "esSpain": "",
+  "say": "groh-SEH-yah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "Feminine.",
+  "sources": [
+   {
+    "title": "Cambridge Dictionary: grosella",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/grosella"
+   },
+   {
+    "title": "SpanishDict: currant",
+    "url": "https://www.spanishdict.com/translate/currant?langFrom=en"
+   }
+  ]
+ },
+ {
+  "en": "grenadine",
+  "es": "granadina",
+  "esSpain": "",
+  "say": "grah-nah-DEE-nah",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "SpanishDict: granadina",
+    "url": "https://www.spanishdict.com/translate/granadina?langFrom=es"
+   },
+   {
+    "title": "Cambridge Dictionary: granadina",
+    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/granadina"
+   }
+  ]
+ },
+ {
+  "en": "coconut cream",
+  "es": "crema de coco",
+  "esSpain": "",
+  "say": "KREH-mah deh KOH-koh",
+  "register": "",
+  "group": "drinks-ingredients",
+  "region": "",
+  "note": "",
+  "sources": [
+   {
+    "title": "Linguee: coconut cream",
+    "url": "https://www.linguee.com/english-spanish/search?source=english&query=coconut+cream"
+   },
+   {
+    "title": "Wikipedia en español: Leche de coco",
+    "url": "https://es.wikipedia.org/wiki/Leche_de_coco"
+   }
+  ]
+ }
+]
