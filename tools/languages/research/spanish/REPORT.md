@@ -140,3 +140,80 @@ Gender notes come from the dictionaries. A region is set only where the word is 
 
 * black drum: corvina negra and tambor negro had one source each.
 * blue crab, crawfish and oyster use the dictionary words (jaiba, cangrejo de río, ostión); SeaLifeBase gave no Spanish names.
+
+# Spanish research, part two: the kitchen
+
+## Entries per group
+
+* kitchen-tools: 69
+* stations-brigade: 31
+* methods: 64
+* cuts: 24
+* doneness: 32
+* line-calls: 56
+* safety-allergens: 81
+* kitchen-talk: 97
+* total: 454
+
+## How the sources were checked
+
+Each entry carries two publishers, read by script: the dictionaries of part one, Wiktionary, and kitchen, restaurant, culinary and safety glossaries (WebstaurantStore, Toast, FluentU, Preply, italki, Spanish Academy, Berlitz, INCUAL, the National Restaurant Association, FDA, Texas DSHS, MedlinePlus, OSHA, Wikipedia).
+A glossary match is by the wording appearing on the page; kitchen slang senses rest on less than the plain dictionary senses and are worth checking with a cook.
+
+## Composed phrases (87)
+
+The two sources support the key word and its meaning; the tu form and the sentence are composed by grammar and were not found word for word:
+
+lávate las manos, usa guantes, cámbiate los guantes, cúbrete la herida, no toques, me quemé, me corté, se cayó, llama al gerente, llama a una ambulancia, tiene alergia, ¿lleva nueces?, sin lácteos, usa una tabla limpia, usa un cuchillo limpio, limpia tu estación, limpia el piso, seca el piso, no está limpio, huele mal, tíralo, ponle la fecha, etiquétalo, quema, voy atrás, abran paso, marcha, pide, recoge, apúrate, aguanta, para, no queda, me falta, dame, tráeme, ayúdame, mesa lista, platos arriba, sale caliente, ya salió, regresó, está quemado, falta sal, ¿a qué hora entras?, ¿a qué hora sales?, ¿cuántos?, ¿cuánto falta?, ¿qué pasa?, ¿qué necesitas?, ¿me ayudas?, ¿te ayudo?, ¿puedes repetir?, no sé, ¿cómo se hace?, enséñame, muéstrame, hazlo así, así no, está rico, está muy salado, le falta sabor, pruébalo, revísalo, guárdalo, tápalo, sácalo, mételo, ponlo aquí, quítalo, voltéalo, muévele, bájale, súbele, prende la estufa, apaga el fuego, pica la cebolla, pela las papas, corta los limones, saca la basura, barre el piso, trapea, tengo hambre, tengo sed, ya terminé, me voy, descansa.
+
+## Words left out (two sources could not be found)
+
+* bread knife (cuchillo de sierra)
+* chinois (chino)
+* baking tray (bandeja para hornear)
+* sink (tarja)
+* cold room (cámara frigorífica)
+* walk-in (cuarto frío)
+* plastic wrap (plástico para envolver)
+* chef's jacket (filipina)
+* pot holder (agarrador)
+* sous chef (segundo de cocina)
+* sous chef (subchef)
+* saucier (salsero)
+* station (partida)
+* cold kitchen (cocina fría)
+* hot kitchen (cocina caliente)
+* brigade (brigada de cocina)
+* deep-fry (freír en aceite abundante)
+* flambé (flamear)
+* char (tatemar)
+* mince (picar finamente)
+* dice (cortar en cubos)
+* chiffonade (chiffonade)
+* scale (descamar)
+* medium well (término tres cuartos)
+* half raw (medio crudo)
+* rare (a la inglesa)
+* very rare (casi crudo)
+* overcooked (recocido)
+* cross contact (contacto cruzado)
+* internal temperature (temperatura interna)
+* danger zone (zona de peligro)
+* slip (resbalarse)
+* are you OK? (¿estás bien?)
+* gluten free (sin gluten)
+* heard (oído)
+* going out (sale)
+* almost (ya casi)
+* hurry up (date prisa)
+* hurry up (córrele)
+* there's no more (ya no hay)
+* go (vete)
+* one more (uno más)
+* no problem (no pasa nada)
+* don't worry (no te preocupes)
+* what time? (¿a qué hora?)
+* how do you say it? (¿cómo se dice?)
+* have a good weekend (buen fin de semana)
+
+No source was found for oído as the heard call or sale as the going out call.
