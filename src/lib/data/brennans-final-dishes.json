@@ -61,25 +61,6 @@
       ]
     },
     {
-      "itemId": "d-jxnlnzdi",
-      "collection": "house",
-      "name": "Roasted Rohan Duck Breast",
-      "category": "Tasting menus",
-      "src": "house/brennans/final-plates/d-jxnlnzdi-v1.webp",
-      "thumbnailSrc": "house/brennans/final-plates/d-jxnlnzdi-v1.thumb.webp",
-      "width": 1200,
-      "height": 800,
-      "thumbnailWidth": 420,
-      "thumbnailHeight": 280,
-      "alt": "Sliced duck breast with browned skin beside glazed peach wedges and candied hazelnuts.",
-      "platingNote": "Chef-informed illustration; slice count and interior colour are representative and do not establish doneness or house serving temperature.",
-      "ingredientCues": [
-        "Roasted Rohan duck breast",
-        "Cane-syrup-glazed peaches",
-        "Candied hazelnuts"
-      ]
-    },
-    {
       "itemId": "d-rb7t1xzq",
       "collection": "house",
       "name": "Blackberry Trifle",
@@ -401,27 +382,6 @@
         "Tasso",
         "Creole sauce",
         "Fried okra chips"
-      ]
-    },
-    {
-      "itemId": "d-1bvercoh",
-      "collection": "house",
-      "name": "Pecan Redfish",
-      "category": "Entrées",
-      "src": "house/brennans/final-plates/d-1bvercoh-v1.webp",
-      "thumbnailSrc": "house/brennans/final-plates/d-1bvercoh-v1.thumb.webp",
-      "width": 1200,
-      "height": 800,
-      "thumbnailWidth": 420,
-      "thumbnailHeight": 280,
-      "alt": "A golden cooked white-fish fillet topped with ivory crab meat, beside pale purée and dark collard greens in a brown pecan sauce.",
-      "platingNote": "Chef-informed illustration; fish species, fillet shape, sauce distribution and portions are representative.",
-      "ingredientCues": [
-        "Gulf fish",
-        "Louisiana lump crab",
-        "Pecan bordelaise",
-        "Cauliflower purée",
-        "Wilted collard greens"
       ]
     },
     {
@@ -1275,7 +1235,7 @@
       "thumbnailWidth": 420,
       "thumbnailHeight": 280,
       "alt": "Small pinched egg-pasta parcels with a cut-open pork and ricotta filling, braised collard greens, grated Parmesan and lemon breadcrumbs.",
-      "platingNote": "Pork and ricotta are shown in the filling, with collards outside, as a chef interpretation; the sheet does not allocate the components.",
+      "platingNote": "Pork and ricotta are shown in the filling, with collards outside, as a chef interpretation; the sheet does not allocate the components. The Fall 2026 sheet listed the ricotta and Parmesan; the dinner menu now prints a pork shoulder and short rib filling with smoked bacon, braised collards and lemon pangrattato.",
       "ingredientCues": [
         "Pork",
         "Agnolotti Pasta",
@@ -1369,6 +1329,52 @@
         "Puff Pastry",
         "Spiced Lamb Jus"
       ]
+    }
+  ],
+  "past": [
+    {
+      "itemId": "d-jxnlnzdi",
+      "collection": "house",
+      "name": "Roasted Rohan Duck Breast",
+      "category": "Tasting menus",
+      "src": "house/brennans/final-plates/d-jxnlnzdi-v1.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-jxnlnzdi-v1.thumb.webp",
+      "width": 1200,
+      "height": 800,
+      "thumbnailWidth": 420,
+      "thumbnailHeight": 280,
+      "alt": "Sliced duck breast with browned skin beside glazed peach wedges and candied hazelnuts.",
+      "platingNote": "Chef-informed illustration; slice count and interior colour are representative and do not establish doneness or house serving temperature.",
+      "ingredientCues": [
+        "Roasted Rohan duck breast",
+        "Cane-syrup-glazed peaches",
+        "Candied hazelnuts"
+      ],
+      "until": "13 December 2026",
+      "why": "The plate then: Roasted Rohan duck breast; Cane-syrup-glazed peaches; Candied hazelnuts. The menu has printed another plate since."
+    },
+    {
+      "itemId": "d-1bvercoh",
+      "collection": "house",
+      "name": "Pecan Redfish",
+      "category": "Entrées",
+      "src": "house/brennans/final-plates/d-1bvercoh-v1.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-1bvercoh-v1.thumb.webp",
+      "width": 1200,
+      "height": 800,
+      "thumbnailWidth": 420,
+      "thumbnailHeight": 280,
+      "alt": "A golden cooked white-fish fillet topped with ivory crab meat, beside pale purée and dark collard greens in a brown pecan sauce.",
+      "platingNote": "Chef-informed illustration; fish species, fillet shape, sauce distribution and portions are representative.",
+      "ingredientCues": [
+        "Gulf fish",
+        "Louisiana lump crab",
+        "Pecan bordelaise",
+        "Cauliflower purée",
+        "Wilted collard greens"
+      ],
+      "until": "13 December 2026",
+      "why": "The plate then: Gulf fish; Louisiana lump crab; Pecan bordelaise; Cauliflower purée; Wilted collard greens. The menu has printed another plate since."
     }
   ]
 }

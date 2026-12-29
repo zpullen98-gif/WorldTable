@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { brennansFinalDishes, finalDishKey, finalDishFor, filterFinalDishes, houseDishIdForFinal, isUnplated, UNPLATED_SECTIONS, UNPLATED_DISHES, FINAL_DISH_HOUSE_TO_FALL, FINAL_DISH_CAPTION, type BrennanFinalDish } from './brennans-final-dishes';
+import data from './data/brennans-final-dishes.json';
 import { BRENNANS_HOUSE_ID } from './teaching-folios';
 import { fallMenu } from './fall-menu';
 import { plateArtworkUrl } from './plate-artwork';
@@ -13,23 +14,23 @@ const house = JSON.parse(readFileSync(OTHER && existsSync(OTHER) ? OTHER : resol
 
 /* The dishes that were plated: every dish of the pack but the holiday menus' own, the Thanksgiving Day
    menu's sixteen and the Christmas Eve Menu's twelve, which were filed from the printed page with no
-   plate (UNPLATED_SECTIONS). The 70 and the plate check hold for every plated dish, before either menu
+   plate (UNPLATED_SECTIONS). The 68 and the plate check hold for every plated dish, before either menu
    is in the pack, while it is served and once it is past. */
 const plated: Array<{ id: string; name: string; section: string }> = house.dishes.filter((dish: { section: string }) => !isUnplated(dish));
 const unplated: Array<{ id: string; name: string; section: string }> = house.dishes.filter((dish: { section: string }) => isUnplated(dish));
 
 describe('Brennan final presentations', () => {
-	it('covers all 70 plated dishes and their eight legacy fall routes with 70 unique presentations', () => {
+	it('covers all 68 plated dishes and their eight legacy fall routes with 68 unique presentations', () => {
 		const expected = [
 			...plated.filter((dish: { id: string }) => !FINAL_DISH_HOUSE_TO_FALL[dish.id]).map((dish: { id: string }) => `house:${dish.id}`),
 			...fallMenu.items.filter(item => item.kind === 'dish').map(item => `fall:${item.id}`)
 		].sort();
 		expect(brennansFinalDishes.map(finalDishKey).sort()).toEqual(expected);
 		expect(new Set(brennansFinalDishes.map(finalDishKey)).size).toBe(expected.length);
-		expect(brennansFinalDishes).toHaveLength(70);
+		expect(brennansFinalDishes).toHaveLength(68);
 		expect(FINAL_DISH_CAPTION).toContain('AI-generated');
 		expect(FINAL_DISH_CAPTION).toContain('chef-informed examples');
-		expect(plated).toHaveLength(70);
+		expect(plated).toHaveLength(68);
 		expect(Object.keys(FINAL_DISH_HOUSE_TO_FALL)).toHaveLength(8);
 		expect(new Set(Object.values(FINAL_DISH_HOUSE_TO_FALL)).size).toBe(8);
 		for (const dish of plated) expect(finalDishFor(house.id, dish.id), dish.name).toBeDefined();
@@ -49,15 +50,25 @@ describe('Brennan final presentations', () => {
 
 	it('draws no plate for the holiday menus, filed from their pages alone: Thanksgiving Day’s sixteen dishes, then Christmas Eve’s twelve', () => {
 		expect(UNPLATED_SECTIONS).toEqual(['Thanksgiving Day', 'Thanksgiving Day sides', 'Past Thanksgiving Day 2026', 'Past Thanksgiving Day 2026 sides', 'Christmas Eve', 'Past Christmas Eve 2026']);
-		expect(UNPLATED_DISHES).toEqual(['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c', 'd-st0joi28', 'd-zglricjh', 'd-yjlwebtn']);
+		expect(UNPLATED_DISHES).toEqual(['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c', 'd-st0joi28', 'd-zglricjh', 'd-yjlwebtn', 'd-1bvercoh', 'd-jxnlnzdi']);
 		for (const id of UNPLATED_DISHES) expect(house.dishes.some((dish: { id: string }) => dish.id === id), id).toBe(true);
 		expect([16, 28]).toContain(unplated.filter((dish: { id: string }) => !UNPLATED_DISHES.includes(dish.id)).length);
-		expect(unplated.filter((dish: { id: string }) => UNPLATED_DISHES.includes(dish.id))).toHaveLength(7);
+		expect(unplated.filter((dish: { id: string }) => UNPLATED_DISHES.includes(dish.id))).toHaveLength(9);
 		for (const dish of unplated) {
 			expect(finalDishFor(house.id, dish.id), dish.name).toBeUndefined();
 			expect(FINAL_DISH_HOUSE_TO_FALL[dish.id], dish.name).toBeUndefined();
 		}
 		expect(house.dishes).toHaveLength(plated.length + unplated.length);
+	});
+
+	it('keeps the two plates the menu replaced on 13 December 2026, and draws neither', () => {
+		const past = (data as { past: Array<BrennanFinalDish & { until: string }> }).past;
+		expect(past.map((art) => art.itemId).sort()).toEqual(['d-1bvercoh', 'd-jxnlnzdi']);
+		for (const art of past) {
+			expect(finalDishFor(house.id, art.itemId)).toBeUndefined();
+			expect(art.until).toBe('13 December 2026');
+			for (const path of [art.src, art.thumbnailSrc]) expect(existsSync(resolve('static', path)), path).toBe(true);
+		}
 	});
 
 	it('resolves house art only for Brennan’s exact identity and keeps fall ids in their own namespace', () => {
@@ -80,7 +91,7 @@ describe('Brennan final presentations', () => {
 
 	it('ships one unique bounded WebP pair per presentation, admitted to the loaded-art cache', () => {
 		const paths = brennansFinalDishes.flatMap(art => [art.src, art.thumbnailSrc]);
-		expect(new Set(paths).size).toBe(140);
+		expect(new Set(paths).size).toBe(136);
 		for (const art of brennansFinalDishes) {
 			expect(art.width / art.height).toBe(1.5);
 			expect(art.thumbnailWidth / art.thumbnailHeight).toBe(1.5);

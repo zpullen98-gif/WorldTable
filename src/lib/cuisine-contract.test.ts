@@ -36,7 +36,8 @@ import {
 	PAST_PLATE_PREFIX,
 	PAST_PLATES_OWED,
 	pastPlateEntryProblems,
-	renamedDishProblems
+	renamedDishProblems,
+	servedToldPastProblems
 } from '../../tools/derive/cuisine-contract.mjs';
 import {
 	ID_RE,
@@ -698,6 +699,15 @@ describe('a renamed dish told by its old name', () => {
 	it('the mark must stand in the same clause as the old name', () => {
 		const set = lesson('The crab plate is past; our Pecan Gulf Fish is the catch of the day.');
 		expect(text(renamedDishProblems(set, refs))).toMatch(/renamed-dish/);
+	});
+
+	it('a served dish told as past in a question fails the build, and the shipped set holds none', () => {
+		expect(servedToldPastProblems(seed, refs)).toEqual([]);
+		const set = clone(seed);
+		const q = (set.files.get('butter-emulsions') as Loose).entries.flatMap((e: Loose) => e.questions ?? []).find((x: Loose) => x.answer === 'The Crawfish Meat Pies');
+		q.q = "Which Brennan's snack, now off the menu, came with a chive rémoulade?";
+		expect(text(servedToldPastProblems(set, refs))).toMatch(/served-told-past: Crawfish Meat Pies/);
+		expect(text(run(set))).toMatch(/served-told-past/);
 	});
 
 	it('mutation: with no renames handed in, nothing is caught', () => {

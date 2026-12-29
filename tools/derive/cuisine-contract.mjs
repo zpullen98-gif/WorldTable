@@ -1484,6 +1484,7 @@ export function checkSet(set, refs, options = {}) {
 	for (const p of pastToldProblems(set, refs)) problems.push(p);
 	// a renamed dish told by its old name
 	for (const p of renamedDishProblems(set, refs)) problems.push(p);
+	for (const p of servedToldPastProblems(set, refs)) problems.push(p);
 	// a past plate cannot vanish: each one the chapters taught keeps its own entry
 	for (const p of pastPlateEntryProblems(set, refs)) problems.push(p);
 
@@ -1554,6 +1555,37 @@ export function renamedDishProblems(set, refs) {
 	for (const [chapter, file] of set.files) if (isObj(file)) for (const part of ['entries', 'steps', 'match']) walk(`${chapter}.${part}`, file[part] ?? []);
 	walk('tree', set.tree);
 	walk('ladder', set.ladder);
+	return out;
+}
+/**
+ * A SERVED DISH TOLD AS PAST (Edition 1, 29 December 2026): the other way round
+ * from the two rules above. A dish that comes back to the menu (the Crawfish
+ * Meat Pies) leaves "now past" behind it. A card or a question that says past
+ * in either half, names a dish the pack serves and names no past one, is a
+ * problem.
+ *
+ * @param {CuisineSet} set
+ * @param {Refs} refs
+ * @returns {Problem[]}
+ */
+export function servedToldPastProblems(set, refs) {
+	/** @type {Problem[]} */
+	const out = [];
+	const past = [...refs.dishes].filter(([id]) => refs.past.has(id)).map(([, name]) => name);
+	const served = [...refs.dishes].filter(([id, name]) => !refs.past.has(id) && !past.includes(name)).map(([, name]) => name);
+	const SAYS_PAST = /\b(?:past Brennan|now past|past since|now off the menu|off the menu now)/i;
+	for (const [chapter, file] of set.files) {
+		if (!isObj(file) || !Array.isArray(file.entries)) continue;
+		for (const e of file.entries) {
+			for (const x of [...(e.cards ?? []), ...(e.questions ?? [])]) {
+				const said = [x.front, x.back, x.q, x.answer].filter((v) => typeof v === 'string').join(' ');
+				const all = `${said} ${x.why ?? ''}`;
+				if (!SAYS_PAST.test(said) || past.some((n) => all.includes(n))) continue;
+				const hit = served.find((n) => all.includes(n));
+				if (hit) out.push({ path: `${chapter}.${e.stem}.${x.stem}`, message: `served-told-past: ${hit} is served; the card or question calls it past` });
+			}
+		}
+	}
 	return out;
 }
 /** "until 13 December 2026": a dated past, as the lessons write it. */

@@ -20,7 +20,7 @@ test('the gallery filters all dishes, requests full art only on demand and retur
 		if (/\/final-plates\/.+-v\d+\.webp$/.test(request.url())) fullRequests.push(request.url());
 	});
 	await goto(page, '/menu?view=plates');
-	await expect(page.locator('.plate-tile')).toHaveCount(70);
+	await expect(page.locator('.plate-tile')).toHaveCount(68);
 	expect(fullRequests).toEqual([]);
 	await page.getByLabel('Menu collection', { exact: true }).selectOption('fall');
 	await expect(page.locator('.plate-tile')).toHaveCount(8);

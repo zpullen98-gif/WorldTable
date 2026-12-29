@@ -38,9 +38,12 @@ export const UNPLATED_SECTIONS: readonly string[] = ['Thanksgiving Day', 'Thanks
  * and the three the menus of 13 December 2026 first print (the Fried Artichokes,
  * the Bloody Bull Oysters and the Fig & Prosciutto French Toast).
  * Nothing was plated for them and nothing invents a plate; a dish leaves this
- * list in the commit that adds its plate.
+ * list in the commit that adds its plate. The Pecan Redfish and the Rohan duck
+ * join them: their pictures show the plates served until 13 December 2026 (the
+ * crab and pecan bordelaise, the peaches). Those two records are kept whole in
+ * the data file's `past` list with their images, and drawn on no card.
  */
-export const UNPLATED_DISHES: readonly string[] = ['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c', 'd-st0joi28', 'd-zglricjh', 'd-yjlwebtn'];
+export const UNPLATED_DISHES: readonly string[] = ['d-6cd05wmq', 'd-eu6ifrrp', 'd-ere67w3c', 'd-nbgv2z2c', 'd-st0joi28', 'd-zglricjh', 'd-yjlwebtn', 'd-1bvercoh', 'd-jxnlnzdi'];
 export const isUnplated = (dish: { id?: string; section?: string }) => UNPLATED_SECTIONS.includes((dish.section ?? '').trim()) || UNPLATED_DISHES.includes(dish.id ?? '');
 export const finalDishKey = (art: Pick<BrennanFinalDish, 'collection' | 'itemId'>) => `${art.collection}:${art.itemId}`;
 const byKey = new Map(brennansFinalDishes.map(art => [finalDishKey(art), art]));
