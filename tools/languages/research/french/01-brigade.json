@@ -1,0 +1,904 @@
+[
+ {
+  "en": "kitchen brigade",
+  "fr": "brigade",
+  "frRegional": "",
+  "say": "bree-GAHD",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "the-brigade-de-cuisine",
+  "sources": [
+   {
+    "title": "Le Robert: brigade",
+    "url": "https://dictionnaire.lerobert.com/definition/brigade"
+   },
+   {
+    "title": "Larousse: brigade",
+    "url": "https://www.larousse.fr/dictionnaires/francais/brigade/11159"
+   }
+  ]
+ },
+ {
+  "en": "head of the kitchen",
+  "fr": "chef de cuisine",
+  "frRegional": "",
+  "say": "shef duh kwee-ZEEN",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "the-brigade-de-cuisine",
+  "sources": [
+   {
+    "title": "Larousse: chef de cuisine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chef/15043#152592"
+   },
+   {
+    "title": "Wikipédia: chef de cuisine",
+    "url": "https://fr.wikipedia.org/wiki/Chef_de_cuisine"
+   }
+  ]
+ },
+ {
+  "en": "chef, the boss of the kitchen",
+  "fr": "chef",
+  "frRegional": "",
+  "say": "SHEF",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: chef",
+    "url": "https://dictionnaire.lerobert.com/definition/chef"
+   },
+   {
+    "title": "Larousse: chef",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chef/15043"
+   }
+  ]
+ },
+ {
+  "en": "second in command",
+  "fr": "sous-chef",
+  "frRegional": "",
+  "say": "soo-SHEF",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "the-brigade-de-cuisine",
+  "sources": [
+   {
+    "title": "Le Robert: sous-chef",
+    "url": "https://dictionnaire.lerobert.com/definition/sous-chef"
+   },
+   {
+    "title": "Larousse: sous-chef",
+    "url": "https://www.larousse.fr/dictionnaires/francais/sous-chef/73778"
+   }
+  ]
+ },
+ {
+  "en": "station chef",
+  "fr": "chef de partie",
+  "frRegional": "",
+  "say": "shef duh par-TEE",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "the-brigade-de-cuisine",
+  "sources": [
+   {
+    "title": "Larousse: chef de partie",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chef/15043#152593"
+   },
+   {
+    "title": "Wiktionnaire: chef de partie",
+    "url": "https://fr.wiktionary.org/wiki/chef_de_partie"
+   }
+  ]
+ },
+ {
+  "en": "junior cook under a station chef",
+  "fr": "commis",
+  "frRegional": "",
+  "say": "koh-MEE",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: commis",
+    "url": "https://dictionnaire.lerobert.com/definition/commis"
+   },
+   {
+    "title": "Larousse: commis",
+    "url": "https://www.larousse.fr/dictionnaires/francais/commis/17509"
+   }
+  ]
+ },
+ {
+  "en": "apprentice",
+  "fr": "apprenti",
+  "frRegional": "",
+  "say": "a-prahn-TEE",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: apprenti",
+    "url": "https://dictionnaire.lerobert.com/definition/apprenti"
+   },
+   {
+    "title": "Larousse: apprenti",
+    "url": "https://www.larousse.fr/dictionnaires/francais/apprenti/4747"
+   }
+  ]
+ },
+ {
+  "en": "trainee",
+  "fr": "stagiaire",
+  "frRegional": "",
+  "say": "sta-ZHYAIR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: stagiaire",
+    "url": "https://dictionnaire.lerobert.com/definition/stagiaire"
+   },
+   {
+    "title": "Larousse: stagiaire",
+    "url": "https://www.larousse.fr/dictionnaires/francais/stagiaire/74423"
+   }
+  ]
+ },
+ {
+  "en": "sauce cook",
+  "fr": "saucier",
+  "frRegional": "",
+  "say": "soh-SYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: saucier",
+    "url": "https://dictionnaire.lerobert.com/definition/saucier"
+   },
+   {
+    "title": "Larousse: saucier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/saucier/71120"
+   }
+  ]
+ },
+ {
+  "en": "fish cook",
+  "fr": "poissonnier",
+  "frRegional": "",
+  "say": "pwah-soh-NYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: poissonnier",
+    "url": "https://dictionnaire.lerobert.com/definition/poissonnier"
+   },
+   {
+    "title": "Larousse: poissonnier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/poissonnier/62075"
+   }
+  ]
+ },
+ {
+  "en": "roast cook",
+  "fr": "rôtisseur",
+  "frRegional": "",
+  "say": "roh-tee-SUR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: rôtisseur",
+    "url": "https://dictionnaire.lerobert.com/definition/r%C3%B4tisseur"
+   },
+   {
+    "title": "Larousse: rôtisseur",
+    "url": "https://www.larousse.fr/dictionnaires/francais/r%c3%b4tisseur/69952"
+   }
+  ]
+ },
+ {
+  "en": "fry cook",
+  "fr": "friturier",
+  "frRegional": "",
+  "say": "free-tew-RYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: friturier",
+    "url": "https://fr.wiktionary.org/wiki/friturier"
+   },
+   {
+    "title": "CNRTL TLFi: friturier",
+    "url": "https://www.cnrtl.fr/definition/friturier"
+   }
+  ]
+ },
+ {
+  "en": "cold larder cook",
+  "fr": "garde-manger",
+  "frRegional": "",
+  "say": "gard-mahn-ZHAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: garde-manger",
+    "url": "https://dictionnaire.lerobert.com/definition/garde-manger"
+   },
+   {
+    "title": "Larousse: garde-manger",
+    "url": "https://www.larousse.fr/dictionnaires/francais/garde-manger/36120"
+   }
+  ]
+ },
+ {
+  "en": "swing cook who covers any station",
+  "fr": "tournant",
+  "frRegional": "",
+  "say": "toor-NAHN",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "Also called chef tournant.",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: tournant",
+    "url": "https://dictionnaire.lerobert.com/definition/tournant"
+   },
+   {
+    "title": "Larousse: tournant",
+    "url": "https://www.larousse.fr/dictionnaires/francais/tournant/78717"
+   }
+  ]
+ },
+ {
+  "en": "pastry chef",
+  "fr": "pâtissier",
+  "frRegional": "",
+  "say": "pah-tee-SYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: pâtissier",
+    "url": "https://dictionnaire.lerobert.com/definition/p%C3%A2tissier"
+   },
+   {
+    "title": "Larousse: pâtissier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/p%c3%a2tissier/58673"
+   }
+  ]
+ },
+ {
+  "en": "butcher",
+  "fr": "boucher",
+  "frRegional": "",
+  "say": "boo-SHAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: boucher",
+    "url": "https://dictionnaire.lerobert.com/definition/boucher"
+   },
+   {
+    "title": "Larousse: boucher",
+    "url": "https://www.larousse.fr/dictionnaires/francais/boucher/10389"
+   }
+  ]
+ },
+ {
+  "en": "baker",
+  "fr": "boulanger",
+  "frRegional": "",
+  "say": "boo-lahn-ZHAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: boulanger",
+    "url": "https://dictionnaire.lerobert.com/definition/boulanger"
+   },
+   {
+    "title": "Larousse: boulanger",
+    "url": "https://www.larousse.fr/dictionnaires/francais/boulanger/10523"
+   }
+  ]
+ },
+ {
+  "en": "dishwasher",
+  "fr": "plongeur",
+  "frRegional": "",
+  "say": "plohn-ZHUR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: plongeur",
+    "url": "https://dictionnaire.lerobert.com/definition/plongeur"
+   },
+   {
+    "title": "Larousse: plongeur",
+    "url": "https://www.larousse.fr/dictionnaires/francais/plongeur/61751"
+   }
+  ]
+ },
+ {
+  "en": "the dishwashing area",
+  "fr": "plonge",
+  "frRegional": "",
+  "say": "PLOHNZH",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: plonge",
+    "url": "https://dictionnaire.lerobert.com/definition/plonge"
+   },
+   {
+    "title": "Larousse: plonge",
+    "url": "https://www.larousse.fr/dictionnaires/francais/plonge/61740"
+   }
+  ]
+ },
+ {
+  "en": "cook who calls the orders",
+  "fr": "aboyeur",
+  "frRegional": "",
+  "say": "a-bwah-YUR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "Literally the barker.",
+  "lexicon": "the-pass-and-expediting",
+  "sources": [
+   {
+    "title": "Le Robert: aboyeur",
+    "url": "https://dictionnaire.lerobert.com/definition/aboyeur"
+   },
+   {
+    "title": "Larousse: aboyeur",
+    "url": "https://www.larousse.fr/dictionnaires/francais/aboyeur/194"
+   }
+  ]
+ },
+ {
+  "en": "cook, the person",
+  "fr": "cuisinier",
+  "frRegional": "",
+  "say": "kwee-zee-NYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: cuisinier",
+    "url": "https://dictionnaire.lerobert.com/definition/cuisinier"
+   },
+   {
+    "title": "Larousse: cuisinier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cuisinier/20969"
+   }
+  ]
+ },
+ {
+  "en": "woman cook",
+  "fr": "cuisinière",
+  "frRegional": "",
+  "say": "kwee-zee-NYAIR",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "Also the word for a cooking range.",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: cuisinière",
+    "url": "https://dictionnaire.lerobert.com/definition/cuisini%C3%A8re"
+   },
+   {
+    "title": "Larousse: cuisinière",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cuisinier/20969#20847"
+   }
+  ]
+ },
+ {
+  "en": "pork butcher and cured meat maker",
+  "fr": "charcutier",
+  "frRegional": "",
+  "say": "shar-kew-TYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: charcutier",
+    "url": "https://dictionnaire.lerobert.com/definition/charcutier"
+   },
+   {
+    "title": "Larousse: charcutier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/charcutier/14731"
+   }
+  ]
+ },
+ {
+  "en": "chocolate maker",
+  "fr": "chocolatier",
+  "frRegional": "",
+  "say": "shoh-koh-la-TYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: chocolatier",
+    "url": "https://dictionnaire.lerobert.com/definition/chocolatier"
+   },
+   {
+    "title": "Larousse: chocolatier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chocolatier/15566"
+   }
+  ]
+ },
+ {
+  "en": "ice cream maker",
+  "fr": "glacier",
+  "frRegional": "",
+  "say": "gla-SYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: glacier",
+    "url": "https://dictionnaire.lerobert.com/definition/glacier"
+   },
+   {
+    "title": "Larousse: glacier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/glacier/37047"
+   }
+  ]
+ },
+ {
+  "en": "confectioner",
+  "fr": "confiseur",
+  "frRegional": "",
+  "say": "kohn-fee-ZUR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: confiseur",
+    "url": "https://dictionnaire.lerobert.com/definition/confiseur"
+   },
+   {
+    "title": "Larousse: confiseur",
+    "url": "https://www.larousse.fr/dictionnaires/francais/confiseur/18114"
+   }
+  ]
+ },
+ {
+  "en": "caterer",
+  "fr": "traiteur",
+  "frRegional": "",
+  "say": "tray-TUR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: traiteur",
+    "url": "https://dictionnaire.lerobert.com/definition/traiteur"
+   },
+   {
+    "title": "Larousse: traiteur",
+    "url": "https://www.larousse.fr/dictionnaires/francais/traiteur/78983"
+   }
+  ]
+ },
+ {
+  "en": "head waiter and dining room manager",
+  "fr": "maître d'hôtel",
+  "frRegional": "",
+  "say": "meh-truh doh-TEL",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: maître d'hôtel",
+    "url": "https://www.larousse.fr/dictionnaires/francais/ma%c3%aetre/48732#173545"
+   },
+   {
+    "title": "Wiktionnaire: maître d'hôtel",
+    "url": "https://fr.wiktionary.org/wiki/ma%C3%AEtre_d%27h%C3%B4tel"
+   }
+  ]
+ },
+ {
+  "en": "waiter",
+  "fr": "serveur",
+  "frRegional": "",
+  "say": "sair-VUR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: serveur",
+    "url": "https://dictionnaire.lerobert.com/definition/serveur"
+   },
+   {
+    "title": "Larousse: serveur",
+    "url": "https://www.larousse.fr/dictionnaires/francais/serveur/72389"
+   }
+  ]
+ },
+ {
+  "en": "waitress",
+  "fr": "serveuse",
+  "frRegional": "",
+  "say": "sair-VUHZ",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: serveuse",
+    "url": "https://dictionnaire.lerobert.com/definition/serveuse"
+   },
+   {
+    "title": "Larousse: serveuse",
+    "url": "https://www.larousse.fr/dictionnaires/francais/serveur/72389"
+   }
+  ]
+ },
+ {
+  "en": "wine waiter",
+  "fr": "sommelier",
+  "frRegional": "",
+  "say": "soh-muh-LYAY",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: sommelier",
+    "url": "https://dictionnaire.lerobert.com/definition/sommelier"
+   },
+   {
+    "title": "Larousse: sommelier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/sommelier/73407"
+   }
+  ]
+ },
+ {
+  "en": "head of the dining room rank",
+  "fr": "chef de rang",
+  "frRegional": "",
+  "say": "shef duh RAHN",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: chef de rang",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chef/15043#152594"
+   },
+   {
+    "title": "Wiktionnaire: chef de rang",
+    "url": "https://fr.wiktionary.org/wiki/chef_de_rang"
+   }
+  ]
+ },
+ {
+  "en": "cellar keeper",
+  "fr": "caviste",
+  "frRegional": "",
+  "say": "ka-VEEST",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: caviste",
+    "url": "https://dictionnaire.lerobert.com/definition/caviste"
+   },
+   {
+    "title": "Larousse: caviste",
+    "url": "https://www.larousse.fr/dictionnaires/francais/caviste/13921"
+   }
+  ]
+ },
+ {
+  "en": "kitchen",
+  "fr": "cuisine",
+  "frRegional": "",
+  "say": "kwee-ZEEN",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: cuisine",
+    "url": "https://dictionnaire.lerobert.com/definition/cuisine"
+   },
+   {
+    "title": "Larousse: cuisine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cuisine/20963"
+   }
+  ]
+ },
+ {
+  "en": "dining room",
+  "fr": "salle",
+  "frRegional": "",
+  "say": "SAL",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: salle",
+    "url": "https://dictionnaire.lerobert.com/definition/salle"
+   },
+   {
+    "title": "Larousse: salle",
+    "url": "https://www.larousse.fr/dictionnaires/francais/salle/70707"
+   }
+  ]
+ },
+ {
+  "en": "the pass, the service hatch",
+  "fr": "passe-plat",
+  "frRegional": "",
+  "say": "pahs-PLA",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "the-pass-and-expediting",
+  "sources": [
+   {
+    "title": "Le Robert: passe-plat",
+    "url": "https://dictionnaire.lerobert.com/definition/passe-plat"
+   },
+   {
+    "title": "Larousse: passe-plat",
+    "url": "https://www.larousse.fr/dictionnaires/francais/passe-plat/58490"
+   }
+  ]
+ },
+ {
+  "en": "cooking range",
+  "fr": "fourneau",
+  "frRegional": "",
+  "say": "foor-NOH",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: fourneau",
+    "url": "https://dictionnaire.lerobert.com/definition/fourneau"
+   },
+   {
+    "title": "Larousse: fourneau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/fourneau/34856"
+   }
+  ]
+ },
+ {
+  "en": "the oven",
+  "fr": "four",
+  "frRegional": "",
+  "say": "FOOR",
+  "gender": "m",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: four",
+    "url": "https://dictionnaire.lerobert.com/definition/four"
+   },
+   {
+    "title": "Larousse: four",
+    "url": "https://www.larousse.fr/dictionnaires/francais/four/34816"
+   }
+  ]
+ },
+ {
+  "en": "cold room",
+  "fr": "chambre froide",
+  "frRegional": "",
+  "say": "shahn-bruh FRWAD",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: chambre froide",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chambre/14530#152121"
+   },
+   {
+    "title": "Wiktionnaire: chambre froide",
+    "url": "https://fr.wiktionary.org/wiki/chambre_froide"
+   }
+  ]
+ },
+ {
+  "en": "pantry, store room",
+  "fr": "réserve",
+  "frRegional": "",
+  "say": "ray-ZAIRV",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: réserve",
+    "url": "https://dictionnaire.lerobert.com/definition/r%C3%A9serve"
+   },
+   {
+    "title": "Larousse: réserve",
+    "url": "https://www.larousse.fr/dictionnaires/francais/r%c3%a9serve/68594"
+   }
+  ]
+ },
+ {
+  "en": "cellar",
+  "fr": "cave",
+  "frRegional": "",
+  "say": "KAHV",
+  "gender": "f",
+  "register": "",
+  "group": "brigade-stations",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: cave",
+    "url": "https://dictionnaire.lerobert.com/definition/cave"
+   },
+   {
+    "title": "Larousse: cave",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cave/13906"
+   }
+  ]
+ }
+]
