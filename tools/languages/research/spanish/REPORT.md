@@ -284,3 +284,27 @@ sígame, por favor, ¿a nombre de quién?, ¿su nombre, por favor?, su mesa est�
 * at what time? (¿a qué hora?)
 
 Some basics already in parts one and two (cooking methods, table cutlery) are not repeated here. Numbers and days are repeated so that the numbers group is whole.
+
+# Spanish research: adversarial check
+
+## What was done
+
+* All 1487 entries read for the Spanish, the register, the respelling and regional meanings.
+* Respellings compared with a fresh rule-based pass; house rules scanned over every string.
+* 314 entries across 30 groups had their sources reopened.
+
+## What changed
+
+* rare is now poco cocido (Spain: poco hecho), black coffee café negro (Spain: café solo), enter your PIN escriba su NIP (Spain: escriba su PIN), maraschino cherry cereza al marrasquino.
+* New sources for limón amarillo and jaiba: the cited Wikipedia page did not carry the word.
+* limón is glossed lime or lemon.
+* Notes on crude meanings added to papaya, concha and cajeta.
+* Regions cleared where the word is not Mexican only.
+* The respelling of ai after a consonant is now written y (by-NEE-yah); chipotle and fondue corrected.
+* Small gloss fixes: whisky, blend, boil or cook, bread and flour as verbs; usted added to ¿qué me recomienda?
+
+## Limits
+
+* Linguee refused the reopened requests, so those entries rest on the other source and the first reading.
+* The composed phrases listed above still need a native speaker.
+* Duplicates between the Brennan's list, the food groups, the floor words and the numbers are deliberate and agree.
