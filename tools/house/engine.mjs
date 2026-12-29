@@ -428,7 +428,12 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    corrected (the aroma wheel's Spices and Dry, the Cote d'Or, the four levels, premier and grand cru, the Cote
    Chalonnaise, barrels, rose and the missing page's title), each old wording kept under was in
    research/menu-2026-11-15-wine-class.json. Staged chunk wave7k-notes folds into overrides.json. Every lint reads 0. */
-export const EDITION_BUILT_AT = '2026-12-27T20:00:00.000Z';
+/* The 06:15 edition of 29 December 2026 is the menus of that day, read again from the live pages. The Christmas
+   Eve menu is past; the Crawfish Meat Pies at Bubbles and the Café Glacé at breakfast are served again; the
+   Uganda single origin takes the place of the Peru; the Coravin white Burgundy is the Jadot Meursault-Genevrieres
+   2007 in place of Les Pucelles 2008. Nothing is deleted: what left the pages is told as past. Staged chunks
+   xmas-past and dec29-house fold into overrides.json, and the dec29-house base edits into the components. */
+export const EDITION_BUILT_AT = '2026-12-29T06:15:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -550,7 +555,7 @@ export const LEFT_Q = 'Why did it leave the menu?';
    wine:+ add whose value says list "bottle", and every dish a 'bottles' entry names. A count passed
    in `expect` stands instead (a test, or an integrator holding the edition to a figure it states). */
 export const OVERRIDES = path.join(DIR, 'overrides.json');
-export const MENU_WINES = 51;
+export const MENU_WINES = 52;
 export function overrideCounts(file = OVERRIDES) {
 	const out = { bottles: 0, tiered: 0 };
 	if (!fs.existsSync(file)) return out;
@@ -645,10 +650,10 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	const inSection = (names) => (house.dishes || []).filter((d) => names.includes(d.section)).length;
 	eq('dishes', n('dishes'), 105);
 	eq("children's plates", inSection(CHILD_SECTIONS), 8);
-	eq('Bubbles snacks', inSection([SNACK_SECTION]), 6);
-	eq('cocktails', n('cocktails'), 43);
-	eq('spirit-free cocktails', zero, 10);
-	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 148);
+	eq('Bubbles snacks', inSection([SNACK_SECTION]), 7);
+	eq('cocktails', n('cocktails'), 44);
+	eq('spirit-free cocktails', zero, 11);
+	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 149);
 	const bottles = (house.wines || []).filter((w) => w.list === 'bottle');
 	eq('wines on the menus (list glass)', n('wines') - bottles.length, MENU_WINES);
 	eq("the floor's bottles (list bottle, from the overrides' wine:+ adds)", bottles.length, expect.bottles);
@@ -656,7 +661,7 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	for (const w of bottles) if (!w.size || !w.bottle) out.push(`bottle ${w.name}: a bottle on the list carries its size and bottle price`);
 	const tiered = (house.dishes || []).filter((d) => d.pairing && d.pairing.value && d.pairing.value.bottles).length;
 	eq("dishes with bottle tiers (from the overrides' bottles entries)", tiered, expect.tiered);
-	eq('tastings', n('tastings'), 3);
+	eq('tastings', n('tastings'), 2);
 	eq('sources', (house.sources || []).length, 22);
 	ge('terms', n('lexicon'), 115);
 	ge('scenarios', n('scenarios'), 33);
