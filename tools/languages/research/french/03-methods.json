@@ -48,12 +48,12 @@
   "fr": "bouillir",
   "frRegional": "",
   "say": "boo-YEER",
-  "gender": "x=poach-simmer-boil",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "poach-simmer-boil",
   "sources": [
    {
     "title": "Le Robert: bouillir",
@@ -70,12 +70,12 @@
   "fr": "mijoter",
   "frRegional": "",
   "say": "mee-zhoh-TAY",
-  "gender": "x=poach-simmer-boil",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "poach-simmer-boil",
   "sources": [
    {
     "title": "Le Robert: mijoter",
@@ -92,12 +92,12 @@
   "fr": "frémir",
   "frRegional": "",
   "say": "fray-MEER",
-  "gender": "x=poach-simmer-boil",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "poach-simmer-boil",
   "sources": [
    {
     "title": "Le Robert: frémir",
@@ -114,12 +114,12 @@
   "fr": "pocher",
   "frRegional": "",
   "say": "poh-SHAY",
-  "gender": "x=poach-simmer-boil",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "poach-simmer-boil",
   "sources": [
    {
     "title": "Le Robert: pocher",
@@ -136,12 +136,12 @@
   "fr": "blanchir",
   "frRegional": "",
   "say": "blahn-SHEER",
-  "gender": "x=blanch-and-shock",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "blanch-and-shock",
   "sources": [
    {
     "title": "Le Robert: blanchir",
@@ -158,12 +158,12 @@
   "fr": "rafraîchir",
   "frRegional": "",
   "say": "ra-freh-SHEER",
-  "gender": "x=blanch-and-shock",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "blanch-and-shock",
   "sources": [
    {
     "title": "Le Robert: rafraîchir",
@@ -180,7 +180,7 @@
   "fr": "cuire à la vapeur",
   "frRegional": "",
   "say": "kweer a la va-PUR",
-  "gender": "h=vapeur,cuire",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
@@ -192,8 +192,8 @@
     "url": "https://fr.wikipedia.org/wiki/Cuire_%C3%A0_la_vapeur"
    },
    {
-    "title": "CNRTL TLFi: vapeur",
-    "url": "https://www.cnrtl.fr/definition/vapeur"
+    "title": "Cambridge: cuire à la vapeur",
+    "url": "https://dictionary.cambridge.org/dictionary/french-english/cuire-%C3%A0-la-vapeur"
    }
   ]
  },
@@ -202,12 +202,12 @@
   "fr": "suer",
   "frRegional": "",
   "say": "sew-AY",
-  "gender": "x=sweat-vs-saute-vs-sear",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "sweat-vs-saute-vs-sear",
   "sources": [
    {
     "title": "Le Robert: suer",
@@ -224,12 +224,12 @@
   "fr": "sauter",
   "frRegional": "",
   "say": "soh-TAY",
-  "gender": "x=sweat-vs-saute-vs-sear",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "sweat-vs-saute-vs-sear",
   "sources": [
    {
     "title": "Le Robert: sauter",
@@ -246,12 +246,12 @@
   "fr": "saisir",
   "frRegional": "",
   "say": "say-ZEER",
-  "gender": "x=sweat-vs-saute-vs-sear",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "sweat-vs-saute-vs-sear",
   "sources": [
    {
     "title": "Le Robert: saisir",
@@ -334,12 +334,12 @@
   "fr": "poêler",
   "frRegional": "",
   "say": "pwah-LAY",
-  "gender": "x=searing-and-pan-technique",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "searing-and-pan-technique",
   "sources": [
    {
     "title": "Le Robert: poêler",
@@ -356,12 +356,12 @@
   "fr": "frire",
   "frRegional": "",
   "say": "FREER",
-  "gender": "x=deep-and-shallow-frying",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "deep-and-shallow-frying",
   "sources": [
    {
     "title": "Le Robert: frire",
@@ -378,12 +378,12 @@
   "fr": "rôtir",
   "frRegional": "",
   "say": "roh-TEER",
-  "gender": "x=roasting-baking-and-carryover",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "roasting-baking-and-carryover",
   "sources": [
    {
     "title": "Le Robert: rôtir",
@@ -422,12 +422,12 @@
   "fr": "braiser",
   "frRegional": "",
   "say": "breh-ZAY",
-  "gender": "x=braising-and-stewing",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "braising-and-stewing",
   "sources": [
    {
     "title": "Le Robert: braiser",
@@ -442,9 +442,9 @@
  {
   "en": "to stew gently in a covered pot",
   "fr": "étouffer",
-  "frRegional": "",
+  "frRegional": "étouffée is a Louisiana dish of shellfish smothered in a sauce",
   "say": "ay-too-FAY",
-  "gender": "R=étouffée is a Louisiana dish of shellfish smothered in a sauce",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
@@ -458,6 +458,14 @@
    {
     "title": "Larousse: étouffer",
     "url": "https://www.larousse.fr/dictionnaires/francais/%c3%a9touffer/31515"
+   },
+   {
+    "title": "Real Cajun Recipes: glossary",
+    "url": "https://www.realcajunrecipes.com/glossary/"
+   },
+   {
+    "title": "Visit Lake Charles: Cajun cooking terms",
+    "url": "https://www.visitlakecharles.org/blog/post/cajun-cooking-terms/"
    }
   ]
  },
@@ -488,12 +496,12 @@
   "fr": "déglacer",
   "frRegional": "",
   "say": "day-gla-SAY",
-  "gender": "x=deglaze-and-fond",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "deglaze-and-fond",
   "sources": [
    {
     "title": "Le Robert: déglacer",
@@ -510,12 +518,12 @@
   "fr": "réduire",
   "frRegional": "",
   "say": "ray-DWEER",
-  "gender": "x=reduction-nappe-and-mounting",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "reduction-nappe-and-mounting",
   "sources": [
    {
     "title": "Le Robert: réduire",
@@ -532,7 +540,7 @@
   "fr": "lier",
   "frRegional": "",
   "say": "LYAY",
-  "gender": "h=lier",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
@@ -554,12 +562,12 @@
   "fr": "monter au beurre",
   "frRegional": "",
   "say": "mohn-TAY oh BUR",
-  "gender": "x=reduction-nappe-and-mounting",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "reduction-nappe-and-mounting",
   "sources": [
    {
     "title": "Wikipédia: monter au beurre",
@@ -620,12 +628,12 @@
   "fr": "arroser",
   "frRegional": "",
   "say": "a-roh-ZAY",
-  "gender": "x=baste-arroser-and-glaze",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "baste-arroser-and-glaze",
   "sources": [
    {
     "title": "Le Robert: arroser",
@@ -642,12 +650,12 @@
   "fr": "glacer",
   "frRegional": "",
   "say": "gla-SAY",
-  "gender": "x=baste-arroser-and-glaze",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "baste-arroser-and-glaze",
   "sources": [
    {
     "title": "Le Robert: glacer",
@@ -664,12 +672,12 @@
   "fr": "napper",
   "frRegional": "",
   "say": "na-PAY",
-  "gender": "x=reduction-nappe-and-mounting",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "reduction-nappe-and-mounting",
   "sources": [
    {
     "title": "Le Robert: napper",
@@ -730,12 +738,12 @@
   "fr": "clarifier",
   "frRegional": "",
   "say": "kla-ree-FYAY",
-  "gender": "x=consomme-and-clarification",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "consomme-and-clarification",
   "sources": [
    {
     "title": "Le Robert: clarifier",
@@ -818,12 +826,12 @@
   "fr": "confire",
   "frRegional": "",
   "say": "kohn-FEER",
-  "gender": "x=confit",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "confit",
   "sources": [
    {
     "title": "Le Robert: confire",
@@ -1016,12 +1024,12 @@
   "fr": "brider",
   "frRegional": "",
   "say": "bree-DAY",
-  "gender": "x=trussing",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "trussing",
   "sources": [
    {
     "title": "Le Robert: brider",
@@ -1258,12 +1266,12 @@
   "fr": "reposer",
   "frRegional": "",
   "say": "ruh-poh-ZAY",
-  "gender": "x=resting-carryover-and-the-thermometer",
+  "gender": "",
   "register": "",
   "group": "methods",
   "region": "",
   "note": "",
-  "lexicon": "",
+  "lexicon": "resting-carryover-and-the-thermometer",
   "sources": [
    {
     "title": "Le Robert: reposer",
