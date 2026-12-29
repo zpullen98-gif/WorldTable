@@ -195,3 +195,29 @@ export function saveRecord(storage: Pick<Storage, 'setItem'> | undefined, lang: 
 		return false;
 	}
 }
+
+/** What tools/languages/build-languages.mjs writes for a language. */
+export interface LanguageEntry extends WordEntry {
+	say: string;
+	/** The Spain form, where it differs. */
+	alt?: string;
+	register?: 'tu' | 'usted';
+	region?: string;
+	note?: string;
+}
+
+export interface LanguageData {
+	lang: string;
+	code: string;
+	name: string;
+	title: string;
+	/** The phone's voices to try, in order. */
+	voice: string[];
+	/** How the second form is introduced, "in Spain". */
+	regional: string;
+	/** The line under the title, after the count. */
+	lede: string;
+	sides: { key: string; label: string }[];
+	groups: { key: string; label: string; side: string; count: number }[];
+	entries: LanguageEntry[];
+}

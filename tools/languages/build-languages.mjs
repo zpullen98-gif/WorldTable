@@ -86,6 +86,8 @@ export const LANGS = {
 		title: 'Spanish for the table',
 		voice: ['es-MX', 'es-US', 'es-419', 'es'],
 		regional: 'in Spain',
+		lede:
+			'words and phrases for the table, the kitchen and the market, in the Spanish of Mexico and Central America, with the word used in Spain where it differs. Each carries a say it respelling: the capitals are the stressed syllable.',
 		impersonal: [
 			'¿lleva nueces?',
 			'¿qué hora es?',
@@ -272,6 +274,7 @@ export function buildLanguage(lang) {
 		title: meta.title,
 		voice: meta.voice,
 		regional: meta.regional,
+		lede: meta.lede,
 		sides: SIDES.filter((s) => GROUPS.some((g) => g.side === s.key && used.has(g.key))),
 		groups: GROUPS.filter((g) => used.has(g.key)).map((g) => ({
 			...g,
