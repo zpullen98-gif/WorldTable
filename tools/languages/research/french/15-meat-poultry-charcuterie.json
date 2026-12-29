@@ -1,0 +1,2100 @@
+[
+ {
+  "en": "meat",
+  "fr": "la viande",
+  "frRegional": "",
+  "say": "VYAHND",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: viande",
+    "url": "https://dictionnaire.lerobert.com/definition/viande"
+   },
+   {
+    "title": "Larousse: viande",
+    "url": "https://www.larousse.fr/dictionnaires/francais/viande/81788"
+   }
+  ]
+ },
+ {
+  "en": "beef",
+  "fr": "le bœuf",
+  "frRegional": "",
+  "say": "BUHF",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: bœuf",
+    "url": "https://www.larousse.fr/dictionnaires/francais/b%c5%93uf/9993"
+   },
+   {
+    "title": "Wiktionnaire: bœuf",
+    "url": "https://fr.wiktionary.org/wiki/b%C5%93uf"
+   }
+  ]
+ },
+ {
+  "en": "veal",
+  "fr": "le veau",
+  "frRegional": "",
+  "say": "VOH",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: veau",
+    "url": "https://dictionnaire.lerobert.com/definition/veau"
+   },
+   {
+    "title": "Larousse: veau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/veau/81229"
+   }
+  ]
+ },
+ {
+  "en": "lamb",
+  "fr": "l'agneau",
+  "frRegional": "",
+  "say": "a-NYOH",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "lamb-primals",
+  "sources": [
+   {
+    "title": "Le Robert: agneau",
+    "url": "https://dictionnaire.lerobert.com/definition/agneau"
+   },
+   {
+    "title": "Larousse: agneau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/agneau/1693"
+   }
+  ]
+ },
+ {
+  "en": "milk-fed lamb",
+  "fr": "l'agneau de lait",
+  "frRegional": "",
+  "say": "a-nyoh-duh-LAY",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: agneau de lait",
+    "url": "https://fr.wiktionary.org/wiki/agneau_de_lait"
+   },
+   {
+    "title": "CNRTL TLFi: agneau",
+    "url": "https://www.cnrtl.fr/definition/agneau"
+   }
+  ]
+ },
+ {
+  "en": "pork",
+  "fr": "le porc",
+  "frRegional": "",
+  "say": "POR",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: porc",
+    "url": "https://dictionnaire.lerobert.com/definition/porc"
+   },
+   {
+    "title": "Larousse: porc",
+    "url": "https://www.larousse.fr/dictionnaires/francais/porc/62629"
+   }
+  ]
+ },
+ {
+  "en": "rib steak, the French cut nearest a ribeye",
+  "fr": "l'entrecôte",
+  "frRegional": "",
+  "say": "ahn-truh-KOHT",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "ribeye-prime-rib",
+  "sources": [
+   {
+    "title": "Le Robert: entrecôte",
+    "url": "https://dictionnaire.lerobert.com/definition/entrec%C3%B4te"
+   },
+   {
+    "title": "Larousse: entrecôte",
+    "url": "https://www.larousse.fr/dictionnaires/francais/entrec%c3%b4te/30015"
+   }
+  ]
+ },
+ {
+  "en": "rib of beef on the bone",
+  "fr": "la côte de bœuf",
+  "frRegional": "",
+  "say": "koht-duh-BUHF",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "ribeye-prime-rib",
+  "sources": [
+   {
+    "title": "Larousse: côte de bœuf",
+    "url": "https://www.larousse.fr/dictionnaires/francais/c%c3%b4te/19601#153813"
+   },
+   {
+    "title": "Wikipédia: côte de bœuf",
+    "url": "https://fr.wikipedia.org/wiki/C%C3%B4te_de_b%C5%93uf"
+   }
+  ]
+ },
+ {
+  "en": "fillet, tenderloin",
+  "fr": "le filet",
+  "frRegional": "",
+  "say": "fee-LAY",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "tenderloin-filet-mignon",
+  "sources": [
+   {
+    "title": "Le Robert: filet",
+    "url": "https://dictionnaire.lerobert.com/definition/filet"
+   },
+   {
+    "title": "Larousse: filet",
+    "url": "https://www.larousse.fr/dictionnaires/francais/filet/33701"
+   }
+  ]
+ },
+ {
+  "en": "striploin, sirloin in British use",
+  "fr": "le faux-filet",
+  "frRegional": "",
+  "say": "foh-fee-LAY",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "strip-new-york-strip",
+  "sources": [
+   {
+    "title": "Le Robert: faux-filet",
+    "url": "https://dictionnaire.lerobert.com/definition/faux-filet"
+   },
+   {
+    "title": "Larousse: faux-filet",
+    "url": "https://www.larousse.fr/dictionnaires/francais/faux-filet/33065"
+   }
+  ]
+ },
+ {
+  "en": "striploin, another French name",
+  "fr": "le contre-filet",
+  "frRegional": "",
+  "say": "kohn-truh-fee-LAY",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "strip-new-york-strip",
+  "sources": [
+   {
+    "title": "Le Robert: contre-filet",
+    "url": "https://dictionnaire.lerobert.com/definition/contre-filet"
+   },
+   {
+    "title": "Larousse: contre-filet",
+    "url": "https://www.larousse.fr/dictionnaires/francais/contre-filet/18790"
+   }
+  ]
+ },
+ {
+  "en": "rump",
+  "fr": "le rumsteck",
+  "frRegional": "",
+  "say": "rohm-STEK",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "sirloin-tri-tip-and-picanha",
+  "sources": [
+   {
+    "title": "Le Robert: rumsteck",
+    "url": "https://dictionnaire.lerobert.com/definition/rumsteck"
+   },
+   {
+    "title": "Larousse: rumsteck",
+    "url": "https://www.larousse.fr/dictionnaires/francais/romsteck/69799"
+   }
+  ]
+ },
+ {
+  "en": "hanger steak",
+  "fr": "l'onglet",
+  "frRegional": "",
+  "say": "ohn-GLAY",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "flank-skirt-and-hanger",
+  "sources": [
+   {
+    "title": "Le Robert: onglet",
+    "url": "https://dictionnaire.lerobert.com/definition/onglet"
+   },
+   {
+    "title": "Larousse: onglet",
+    "url": "https://www.larousse.fr/dictionnaires/francais/onglet/56040"
+   }
+  ]
+ },
+ {
+  "en": "skirt steak",
+  "fr": "la hampe",
+  "frRegional": "",
+  "say": "AHMP",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "flank-skirt-and-hanger",
+  "sources": [
+   {
+    "title": "Le Robert: hampe",
+    "url": "https://dictionnaire.lerobert.com/definition/hampe"
+   },
+   {
+    "title": "Larousse: hampe",
+    "url": "https://www.larousse.fr/dictionnaires/francais/hampe/38968"
+   }
+  ]
+ },
+ {
+  "en": "flank steak",
+  "fr": "la bavette",
+  "frRegional": "",
+  "say": "ba-VET",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "flank-skirt-and-hanger",
+  "sources": [
+   {
+    "title": "Le Robert: bavette",
+    "url": "https://dictionnaire.lerobert.com/definition/bavette"
+   },
+   {
+    "title": "Larousse: bavette",
+    "url": "https://www.larousse.fr/dictionnaires/francais/bavette/8466"
+   }
+  ]
+ },
+ {
+  "en": "prized small cut beside the rump",
+  "fr": "l'araignée",
+  "frRegional": "",
+  "say": "a-ray-NYAY",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: araignée",
+    "url": "https://dictionnaire.lerobert.com/definition/araign%C3%A9e"
+   },
+   {
+    "title": "Larousse: araignée",
+    "url": "https://www.larousse.fr/dictionnaires/francais/araign%c3%a9e/4920"
+   }
+  ]
+ },
+ {
+  "en": "chateaubriand, a thick cut of fillet",
+  "fr": "le chateaubriand",
+  "frRegional": "",
+  "say": "sha-toh-bree-AHN",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "tenderloin-filet-mignon",
+  "sources": [
+   {
+    "title": "Le Robert: chateaubriand",
+    "url": "https://dictionnaire.lerobert.com/definition/chateaubriand"
+   },
+   {
+    "title": "Larousse: chateaubriand",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chateaubriand/14903"
+   }
+  ]
+ },
+ {
+  "en": "round steak slice",
+  "fr": "le rond de gîte",
+  "frRegional": "",
+  "say": "rohn-duh-ZHEET",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "CNRTL TLFi: rond",
+    "url": "https://www.cnrtl.fr/definition/rond"
+   },
+   {
+    "title": "Le Robert: gîte",
+    "url": "https://dictionnaire.lerobert.com/definition/g%C3%AEte"
+   }
+  ]
+ },
+ {
+  "en": "topside",
+  "fr": "la tende de tranche",
+  "frRegional": "",
+  "say": "tahnd-duh-TRAHNSH",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: tende de tranche",
+    "url": "https://fr.wiktionary.org/wiki/tende_de_tranche"
+   },
+   {
+    "title": "CNRTL TLFi: tende de tranche",
+    "url": "https://www.cnrtl.fr/definition/tende%20de%20tranche"
+   }
+  ]
+ },
+ {
+  "en": "silverside",
+  "fr": "le gîte à la noix",
+  "frRegional": "",
+  "say": "zheet-a-la-NWAH",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: gîte à la noix",
+    "url": "https://www.larousse.fr/dictionnaires/francais/g%c3%aete/37005#162615"
+   },
+   {
+    "title": "Wiktionnaire: gîte à la noix",
+    "url": "https://fr.wiktionary.org/wiki/g%C3%AEte_%C3%A0_la_noix"
+   }
+  ]
+ },
+ {
+  "en": "chuck",
+  "fr": "le paleron",
+  "frRegional": "",
+  "say": "pal-ROHN",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "chuck",
+  "sources": [
+   {
+    "title": "Le Robert: paleron",
+    "url": "https://dictionnaire.lerobert.com/definition/paleron"
+   },
+   {
+    "title": "Larousse: paleron",
+    "url": "https://www.larousse.fr/dictionnaires/francais/paleron/57396"
+   }
+  ]
+ },
+ {
+  "en": "short ribs",
+  "fr": "le plat de côtes",
+  "frRegional": "",
+  "say": "pla-duh-KOHT",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "short-ribs-english-vs-flanken",
+  "sources": [
+   {
+    "title": "Le Robert: plat de côtes",
+    "url": "https://dictionnaire.lerobert.com/definition/plat-de-c%C3%B4tes"
+   },
+   {
+    "title": "Larousse: plat de côtes",
+    "url": "https://www.larousse.fr/dictionnaires/francais/c%c3%b4te/19601#153815"
+   }
+  ]
+ },
+ {
+  "en": "oxtail",
+  "fr": "la queue de bœuf",
+  "frRegional": "",
+  "say": "kuh-duh-BUHF",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "shank-oxtail-and-cheek",
+  "sources": [
+   {
+    "title": "Wikipédia: queue de bœuf",
+    "url": "https://fr.wikipedia.org/wiki/Queue_de_b%C5%93uf"
+   },
+   {
+    "title": "CNRTL TLFi: queue",
+    "url": "https://www.cnrtl.fr/definition/queue"
+   }
+  ]
+ },
+ {
+  "en": "shin, shank",
+  "fr": "le jarret",
+  "frRegional": "",
+  "say": "zha-RAY",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "shank-oxtail-and-cheek",
+  "sources": [
+   {
+    "title": "Le Robert: jarret",
+    "url": "https://dictionnaire.lerobert.com/definition/jarret"
+   },
+   {
+    "title": "Larousse: jarret",
+    "url": "https://www.larousse.fr/dictionnaires/francais/jarret/44762"
+   }
+  ]
+ },
+ {
+  "en": "cheek",
+  "fr": "la joue",
+  "frRegional": "",
+  "say": "ZHOO",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "shank-oxtail-and-cheek",
+  "sources": [
+   {
+    "title": "Le Robert: joue",
+    "url": "https://dictionnaire.lerobert.com/definition/joue"
+   },
+   {
+    "title": "Larousse: joue",
+    "url": "https://www.larousse.fr/dictionnaires/francais/joue/45006"
+   }
+  ]
+ },
+ {
+  "en": "marrow bone",
+  "fr": "l'os à moelle",
+  "frRegional": "",
+  "say": "oss-a-MWAL",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: os à moelle",
+    "url": "https://dictionnaire.lerobert.com/definition/os-%C3%A0-moelle"
+   },
+   {
+    "title": "Larousse: os à moelle",
+    "url": "https://www.larousse.fr/dictionnaires/francais/moelle/51985#181920"
+   }
+  ]
+ },
+ {
+  "en": "veal cutlet",
+  "fr": "l'escalope de veau",
+  "frRegional": "",
+  "say": "es-ka-lop-duh-VOH",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "CNRTL TLFi: escalope",
+    "url": "https://www.cnrtl.fr/definition/escalope"
+   },
+   {
+    "title": "Le Robert: escalope",
+    "url": "https://dictionnaire.lerobert.com/definition/escalope"
+   }
+  ]
+ },
+ {
+  "en": "veal shank",
+  "fr": "le jarret de veau",
+  "frRegional": "",
+  "say": "zha-ray-duh-VOH",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: jarret",
+    "url": "https://dictionnaire.lerobert.com/definition/jarret"
+   },
+   {
+    "title": "Du Bocal à l'Assiette: expressions culinaires",
+    "url": "https://dubocalalassiette.fr/blog/jeu-de-mot-viande/"
+   }
+  ]
+ },
+ {
+  "en": "sweetbreads",
+  "fr": "le ris de veau",
+  "frRegional": "",
+  "say": "ree-duh-VOH",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: ris de veau",
+    "url": "https://fr.wiktionary.org/wiki/ris_de_veau"
+   },
+   {
+    "title": "L'Internaute: ris de veau",
+    "url": "https://www.linternaute.fr/dictionnaire/fr/definition/ris-de-veau/"
+   }
+  ]
+ },
+ {
+  "en": "liver",
+  "fr": "le foie",
+  "frRegional": "",
+  "say": "FWA",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: foie",
+    "url": "https://dictionnaire.lerobert.com/definition/foie"
+   },
+   {
+    "title": "Larousse: foie",
+    "url": "https://www.larousse.fr/dictionnaires/francais/foie/34366"
+   }
+  ]
+ },
+ {
+  "en": "kidneys",
+  "fr": "les rognons",
+  "frRegional": "",
+  "say": "ro-NYOHN",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: rognons",
+    "url": "https://dictionnaire.lerobert.com/definition/rognons"
+   },
+   {
+    "title": "Larousse: rognons",
+    "url": "https://www.larousse.fr/dictionnaires/francais/rognon/69716"
+   }
+  ]
+ },
+ {
+  "en": "tongue",
+  "fr": "la langue",
+  "frRegional": "",
+  "say": "LAHNG",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: langue",
+    "url": "https://dictionnaire.lerobert.com/definition/langue"
+   },
+   {
+    "title": "Larousse: langue",
+    "url": "https://www.larousse.fr/dictionnaires/francais/langue/46180"
+   }
+  ]
+ },
+ {
+  "en": "tripe",
+  "fr": "les tripes",
+  "frRegional": "",
+  "say": "TREEP",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: tripes",
+    "url": "https://dictionnaire.lerobert.com/definition/tripes"
+   },
+   {
+    "title": "Larousse: tripes",
+    "url": "https://www.larousse.fr/dictionnaires/francais/tripe/79743"
+   }
+  ]
+ },
+ {
+  "en": "brains",
+  "fr": "la cervelle",
+  "frRegional": "",
+  "say": "sehr-VEL",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: cervelle",
+    "url": "https://dictionnaire.lerobert.com/definition/cervelle"
+   },
+   {
+    "title": "Larousse: cervelle",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cervelle/14320"
+   }
+  ]
+ },
+ {
+  "en": "trotter",
+  "fr": "le pied de porc",
+  "frRegional": "",
+  "say": "pyay-duh-POR",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: pied de porc",
+    "url": "https://fr.wiktionary.org/wiki/pied_de_porc"
+   },
+   {
+    "title": "Cambridge: pied de porc",
+    "url": "https://dictionary.cambridge.org/dictionary/french-english/pied-de-porc"
+   }
+  ]
+ },
+ {
+  "en": "pork loin",
+  "fr": "la longe de porc",
+  "frRegional": "",
+  "say": "lohnzh-duh-POR",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "pork-loin-vs-tenderloin",
+  "sources": [
+   {
+    "title": "Larousse: longe de porc",
+    "url": "https://www.larousse.fr/dictionnaires/francais/longe/47749#181287"
+   },
+   {
+    "title": "Wikipédia: longe de porc",
+    "url": "https://fr.wikipedia.org/wiki/Longe_de_porc"
+   }
+  ]
+ },
+ {
+  "en": "pork ribs",
+  "fr": "le travers de porc",
+  "frRegional": "",
+  "say": "tra-vehr-duh-POR",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "ribs-baby-back-vs-spare-vs-st-louis",
+  "sources": [
+   {
+    "title": "Wikipédia: travers de porc",
+    "url": "https://fr.wikipedia.org/wiki/Travers_de_porc"
+   },
+   {
+    "title": "CNRTL TLFi: travers",
+    "url": "https://www.cnrtl.fr/definition/travers"
+   }
+  ]
+ },
+ {
+  "en": "ham hock",
+  "fr": "le jambonneau",
+  "frRegional": "",
+  "say": "zhahm-bo-NOH",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "ham-and-hock",
+  "sources": [
+   {
+    "title": "Le Robert: jambonneau",
+    "url": "https://dictionnaire.lerobert.com/definition/jambonneau"
+   },
+   {
+    "title": "Larousse: jambonneau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/jambonneau/44697"
+   }
+  ]
+ },
+ {
+  "en": "suckling pig",
+  "fr": "le cochon de lait",
+  "frRegional": "",
+  "say": "ko-shohn-duh-LAY",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: cochon de lait",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cochon/16840#178258"
+   },
+   {
+    "title": "L'Internaute: cochon de lait",
+    "url": "https://www.linternaute.fr/dictionnaire/fr/definition/cochon-de-lait/"
+   }
+  ]
+ },
+ {
+  "en": "leg of lamb",
+  "fr": "le gigot",
+  "frRegional": "",
+  "say": "zhee-GOH",
+  "gender": "m",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "lamb-primals",
+  "sources": [
+   {
+    "title": "Le Robert: gigot",
+    "url": "https://dictionnaire.lerobert.com/definition/gigot"
+   },
+   {
+    "title": "Larousse: gigot",
+    "url": "https://www.larousse.fr/dictionnaires/francais/gigot/36926"
+   }
+  ]
+ },
+ {
+  "en": "lamb shoulder",
+  "fr": "l'épaule d'agneau",
+  "frRegional": "",
+  "say": "ay-pohl-da-NYOH",
+  "gender": "f",
+  "register": "",
+  "group": "meat-cuts",
+  "region": "",
+  "note": "",
+  "lexicon": "lamb-primals",
+  "sources": [
+   {
+    "title": "Wikipédia: épaule d'agneau",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89paule_d%27agneau"
+   },
+   {
+    "title": "CNRTL TLFi: épaule",
+    "url": "https://www.cnrtl.fr/definition/%C3%A9paule"
+   }
+  ]
+ },
+ {
+  "en": "poultry",
+  "fr": "la volaille",
+  "frRegional": "",
+  "say": "vo-LAHY",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: volaille",
+    "url": "https://dictionnaire.lerobert.com/definition/volaille"
+   },
+   {
+    "title": "Larousse: volaille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/volaille/82424"
+   }
+  ]
+ },
+ {
+  "en": "chicken",
+  "fr": "le poulet",
+  "frRegional": "",
+  "say": "poo-LAY",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "chicken-anatomy-for-cooks",
+  "sources": [
+   {
+    "title": "Le Robert: poulet",
+    "url": "https://dictionnaire.lerobert.com/definition/poulet"
+   },
+   {
+    "title": "Larousse: poulet",
+    "url": "https://www.larousse.fr/dictionnaires/francais/poulet/63082"
+   }
+  ]
+ },
+ {
+  "en": "poussin",
+  "fr": "le poussin",
+  "frRegional": "",
+  "say": "poo-SEHN",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: poussin",
+    "url": "https://dictionnaire.lerobert.com/definition/poussin"
+   },
+   {
+    "title": "Larousse: poussin",
+    "url": "https://www.larousse.fr/dictionnaires/francais/poussin/63188"
+   }
+  ]
+ },
+ {
+  "en": "free range hen",
+  "fr": "la poularde",
+  "frRegional": "",
+  "say": "poo-LARD",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: poularde",
+    "url": "https://dictionnaire.lerobert.com/definition/poularde"
+   },
+   {
+    "title": "Larousse: poularde",
+    "url": "https://www.larousse.fr/dictionnaires/francais/poularde/63077"
+   }
+  ]
+ },
+ {
+  "en": "capon",
+  "fr": "le chapon",
+  "frRegional": "",
+  "say": "sha-POHN",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: chapon",
+    "url": "https://dictionnaire.lerobert.com/definition/chapon"
+   },
+   {
+    "title": "Larousse: chapon",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chapon/14695"
+   }
+  ]
+ },
+ {
+  "en": "cockerel",
+  "fr": "le coq",
+  "frRegional": "",
+  "say": "KOK",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: coq",
+    "url": "https://dictionnaire.lerobert.com/definition/coq"
+   },
+   {
+    "title": "Larousse: coq",
+    "url": "https://www.larousse.fr/dictionnaires/francais/coq/19167"
+   }
+  ]
+ },
+ {
+  "en": "guinea fowl",
+  "fr": "la pintade",
+  "frRegional": "",
+  "say": "pehn-TAD",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: pintade",
+    "url": "https://dictionnaire.lerobert.com/definition/pintade"
+   },
+   {
+    "title": "Larousse: pintade",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pintade/61029"
+   }
+  ]
+ },
+ {
+  "en": "turkey",
+  "fr": "la dinde",
+  "frRegional": "",
+  "say": "DEHND",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: dinde",
+    "url": "https://dictionnaire.lerobert.com/definition/dinde"
+   },
+   {
+    "title": "Larousse: dinde",
+    "url": "https://www.larousse.fr/dictionnaires/francais/dinde/25626"
+   }
+  ]
+ },
+ {
+  "en": "duck",
+  "fr": "le canard",
+  "frRegional": "",
+  "say": "ka-NAR",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: canard",
+    "url": "https://dictionnaire.lerobert.com/definition/canard"
+   },
+   {
+    "title": "Larousse: canard",
+    "url": "https://www.larousse.fr/dictionnaires/francais/canard/12611"
+   }
+  ]
+ },
+ {
+  "en": "duckling",
+  "fr": "le caneton",
+  "frRegional": "",
+  "say": "kan-TOHN",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: caneton",
+    "url": "https://dictionnaire.lerobert.com/definition/caneton"
+   },
+   {
+    "title": "Larousse: caneton",
+    "url": "https://www.larousse.fr/dictionnaires/francais/caneton/12687"
+   }
+  ]
+ },
+ {
+  "en": "duck breast from a fattened duck",
+  "fr": "le magret",
+  "frRegional": "",
+  "say": "ma-GRAY",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "duck-prosciutto-magret-seche",
+  "sources": [
+   {
+    "title": "Le Robert: magret",
+    "url": "https://dictionnaire.lerobert.com/definition/magret"
+   },
+   {
+    "title": "Larousse: magret",
+    "url": "https://www.larousse.fr/dictionnaires/francais/magret/48627"
+   }
+  ]
+ },
+ {
+  "en": "goose",
+  "fr": "l'oie",
+  "frRegional": "",
+  "say": "WA",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: oie",
+    "url": "https://dictionnaire.lerobert.com/definition/oie"
+   },
+   {
+    "title": "Larousse: oie",
+    "url": "https://www.larousse.fr/dictionnaires/francais/oie/55787"
+   }
+  ]
+ },
+ {
+  "en": "quail",
+  "fr": "la caille",
+  "frRegional": "",
+  "say": "KAHY",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: caille",
+    "url": "https://dictionnaire.lerobert.com/definition/caille"
+   },
+   {
+    "title": "Larousse: caille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/caille/12148"
+   }
+  ]
+ },
+ {
+  "en": "pigeon, squab",
+  "fr": "le pigeonneau",
+  "frRegional": "",
+  "say": "pee-zho-NOH",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: pigeonneau",
+    "url": "https://dictionnaire.lerobert.com/definition/pigeonneau"
+   },
+   {
+    "title": "Larousse: pigeonneau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pigeonneau/60875"
+   }
+  ]
+ },
+ {
+  "en": "pheasant",
+  "fr": "le faisan",
+  "frRegional": "",
+  "say": "fuh-ZAHN",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "game-season-the-autumn-larder",
+  "sources": [
+   {
+    "title": "Le Robert: faisan",
+    "url": "https://dictionnaire.lerobert.com/definition/faisan"
+   },
+   {
+    "title": "Larousse: faisan",
+    "url": "https://www.larousse.fr/dictionnaires/francais/faisan/32716"
+   }
+  ]
+ },
+ {
+  "en": "partridge",
+  "fr": "la perdrix",
+  "frRegional": "",
+  "say": "pehr-DREE",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "game-season-the-autumn-larder",
+  "sources": [
+   {
+    "title": "Le Robert: perdrix",
+    "url": "https://dictionnaire.lerobert.com/definition/perdrix"
+   },
+   {
+    "title": "Larousse: perdrix",
+    "url": "https://www.larousse.fr/dictionnaires/francais/perdrix/59467"
+   }
+  ]
+ },
+ {
+  "en": "young partridge",
+  "fr": "le perdreau",
+  "frRegional": "",
+  "say": "pehr-DROH",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: perdreau",
+    "url": "https://dictionnaire.lerobert.com/definition/perdreau"
+   },
+   {
+    "title": "Larousse: perdreau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/perdreau/59465"
+   }
+  ]
+ },
+ {
+  "en": "woodcock",
+  "fr": "la bécasse",
+  "frRegional": "",
+  "say": "bay-KASS",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: bécasse",
+    "url": "https://dictionnaire.lerobert.com/definition/b%C3%A9casse"
+   },
+   {
+    "title": "Larousse: bécasse",
+    "url": "https://www.larousse.fr/dictionnaires/francais/b%c3%a9casse/8550"
+   }
+  ]
+ },
+ {
+  "en": "rabbit",
+  "fr": "le lapin",
+  "frRegional": "",
+  "say": "la-PEHN",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: lapin",
+    "url": "https://dictionnaire.lerobert.com/definition/lapin"
+   },
+   {
+    "title": "Larousse: lapin",
+    "url": "https://www.larousse.fr/dictionnaires/francais/lapin/46241"
+   }
+  ]
+ },
+ {
+  "en": "hare",
+  "fr": "le lièvre",
+  "frRegional": "",
+  "say": "LYEHVR",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: lièvre",
+    "url": "https://dictionnaire.lerobert.com/definition/li%C3%A8vre"
+   },
+   {
+    "title": "Larousse: lièvre",
+    "url": "https://www.larousse.fr/dictionnaires/francais/li%c3%a8vre/47086"
+   }
+  ]
+ },
+ {
+  "en": "venison, roe deer",
+  "fr": "le chevreuil",
+  "frRegional": "",
+  "say": "shuh-VRUHY",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "game-season-the-autumn-larder",
+  "sources": [
+   {
+    "title": "Le Robert: chevreuil",
+    "url": "https://dictionnaire.lerobert.com/definition/chevreuil"
+   },
+   {
+    "title": "Larousse: chevreuil",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chevreuil/15227"
+   }
+  ]
+ },
+ {
+  "en": "red deer",
+  "fr": "le cerf",
+  "frRegional": "",
+  "say": "SEHR",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: cerf",
+    "url": "https://dictionnaire.lerobert.com/definition/cerf"
+   },
+   {
+    "title": "Larousse: cerf",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cerf/14262"
+   }
+  ]
+ },
+ {
+  "en": "wild boar",
+  "fr": "le sanglier",
+  "frRegional": "",
+  "say": "sahn-glee-YAY",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: sanglier",
+    "url": "https://dictionnaire.lerobert.com/definition/sanglier"
+   },
+   {
+    "title": "Larousse: sanglier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/sanglier/70841"
+   }
+  ]
+ },
+ {
+  "en": "game",
+  "fr": "le gibier",
+  "frRegional": "",
+  "say": "zhee-BYAY",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "game-season-the-autumn-larder",
+  "sources": [
+   {
+    "title": "Le Robert: gibier",
+    "url": "https://dictionnaire.lerobert.com/definition/gibier"
+   },
+   {
+    "title": "Larousse: gibier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/gibier/36896"
+   }
+  ]
+ },
+ {
+  "en": "breast of poultry",
+  "fr": "le suprême de volaille",
+  "frRegional": "",
+  "say": "sew-prehm-duh-vo-LAHY",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: suprême de volaille",
+    "url": "https://fr.wiktionary.org/wiki/supr%C3%AAme_de_volaille"
+   },
+   {
+    "title": "L'Internaute: suprême de volaille",
+    "url": "https://www.linternaute.fr/dictionnaire/fr/definition/supr%C3%AAme-de-volaille/"
+   }
+  ]
+ },
+ {
+  "en": "thigh and drumstick",
+  "fr": "la cuisse",
+  "frRegional": "",
+  "say": "KWEESS",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: cuisse",
+    "url": "https://dictionnaire.lerobert.com/definition/cuisse"
+   },
+   {
+    "title": "Larousse: cuisse",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cuisse/20975"
+   }
+  ]
+ },
+ {
+  "en": "wing",
+  "fr": "l'aile",
+  "frRegional": "",
+  "say": "EHL",
+  "gender": "f",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: aile",
+    "url": "https://dictionnaire.lerobert.com/definition/aile"
+   },
+   {
+    "title": "Larousse: aile",
+    "url": "https://www.larousse.fr/dictionnaires/francais/aile/1905"
+   }
+  ]
+ },
+ {
+  "en": "giblets",
+  "fr": "les abats",
+  "frRegional": "",
+  "say": "a-BAH",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: abats",
+    "url": "https://dictionnaire.lerobert.com/definition/abats"
+   },
+   {
+    "title": "Larousse: abats",
+    "url": "https://www.larousse.fr/dictionnaires/francais/abat/39#38"
+   }
+  ]
+ },
+ {
+  "en": "gizzard",
+  "fr": "le gésier",
+  "frRegional": "",
+  "say": "zhay-ZYAY",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: gésier",
+    "url": "https://dictionnaire.lerobert.com/definition/g%C3%A9sier"
+   },
+   {
+    "title": "Larousse: gésier",
+    "url": "https://www.larousse.fr/dictionnaires/francais/g%c3%a9sier/36834"
+   }
+  ]
+ },
+ {
+  "en": "egg",
+  "fr": "l'œuf",
+  "frRegional": "",
+  "say": "UHF",
+  "gender": "m",
+  "register": "",
+  "group": "poultry-game",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: œuf",
+    "url": "https://www.larousse.fr/dictionnaires/francais/%c5%93uf/55705"
+   },
+   {
+    "title": "Wiktionnaire: œuf",
+    "url": "https://fr.wiktionary.org/wiki/%C5%93uf"
+   }
+  ]
+ },
+ {
+  "en": "cured and cooked pork goods",
+  "fr": "la charcuterie",
+  "frRegional": "",
+  "say": "shar-kew-TREE",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "building-the-charcuterie-board",
+  "sources": [
+   {
+    "title": "Le Robert: charcuterie",
+    "url": "https://dictionnaire.lerobert.com/definition/charcuterie"
+   },
+   {
+    "title": "Larousse: charcuterie",
+    "url": "https://www.larousse.fr/dictionnaires/francais/charcuterie/14730"
+   }
+  ]
+ },
+ {
+  "en": "ham",
+  "fr": "le jambon",
+  "frRegional": "",
+  "say": "zhahm-BOHN",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: jambon",
+    "url": "https://dictionnaire.lerobert.com/definition/jambon"
+   },
+   {
+    "title": "Larousse: jambon",
+    "url": "https://www.larousse.fr/dictionnaires/francais/jambon/44696"
+   }
+  ]
+ },
+ {
+  "en": "dry cured ham from Bayonne",
+  "fr": "le jambon de Bayonne",
+  "frRegional": "",
+  "say": "zhahm-bohn-duh-ba-YOHN",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "jambon-de-bayonne-and-french-whole-muscle-hams",
+  "sources": [
+   {
+    "title": "CNRTL TLFi: jambon",
+    "url": "https://www.cnrtl.fr/definition/jambon"
+   },
+   {
+    "title": "Wiktionnaire: jambon",
+    "url": "https://fr.wiktionary.org/wiki/jambon"
+   }
+  ]
+ },
+ {
+  "en": "dry sausage",
+  "fr": "le saucisson sec",
+  "frRegional": "",
+  "say": "soh-see-sohn-SEK",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "saucisson-sec",
+  "sources": [
+   {
+    "title": "Wiktionnaire: saucisson sec",
+    "url": "https://fr.wiktionary.org/wiki/saucisson_sec"
+   },
+   {
+    "title": "Le Robert: saucisson",
+    "url": "https://dictionnaire.lerobert.com/definition/saucisson"
+   }
+  ]
+ },
+ {
+  "en": "sausage for cooking",
+  "fr": "la saucisse",
+  "frRegional": "",
+  "say": "soh-SEESS",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: saucisse",
+    "url": "https://dictionnaire.lerobert.com/definition/saucisse"
+   },
+   {
+    "title": "Larousse: saucisse",
+    "url": "https://www.larousse.fr/dictionnaires/francais/saucisse/71122"
+   }
+  ]
+ },
+ {
+  "en": "black pudding",
+  "fr": "le boudin noir",
+  "frRegional": "",
+  "say": "boo-dehn-NWAR",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "boudin-noir-and-boudin-blanc",
+  "sources": [
+   {
+    "title": "Wiktionnaire: boudin noir",
+    "url": "https://fr.wiktionary.org/wiki/boudin_noir"
+   },
+   {
+    "title": "L'Internaute: boudin noir",
+    "url": "https://www.linternaute.fr/dictionnaire/fr/definition/boudin-noir/"
+   }
+  ]
+ },
+ {
+  "en": "white pudding",
+  "fr": "le boudin blanc",
+  "frRegional": "",
+  "say": "boo-dehn-BLAHN",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "boudin-noir-and-boudin-blanc",
+  "sources": [
+   {
+    "title": "Larousse: boudin blanc",
+    "url": "https://www.larousse.fr/dictionnaires/francais/boudin/10430#169211"
+   },
+   {
+    "title": "Wiktionnaire: boudin blanc",
+    "url": "https://fr.wiktionary.org/wiki/boudin_blanc"
+   }
+  ]
+ },
+ {
+  "en": "pork and rice sausage of Louisiana",
+  "fr": "le boudin",
+  "frRegional": "",
+  "say": "boo-DEHN",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "Louisiana",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: boudin",
+    "url": "https://dictionnaire.lerobert.com/definition/boudin"
+   },
+   {
+    "title": "Larousse: boudin",
+    "url": "https://www.larousse.fr/dictionnaires/francais/boudin/10430"
+   },
+   {
+    "title": "Real Cajun Recipes: glossary",
+    "url": "https://www.realcajunrecipes.com/glossary/"
+   },
+   {
+    "title": "Visit Lake Charles: Cajun cooking terms",
+    "url": "https://www.visitlakecharles.org/blog/post/cajun-cooking-terms/"
+   }
+  ]
+ },
+ {
+  "en": "andouille, a tripe sausage in France",
+  "fr": "l'andouille",
+  "frRegional": "",
+  "say": "ahn-DOOY",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "The Louisiana sausage of the name is smoked pork.",
+  "lexicon": "tasso-and-cajun-andouille",
+  "sources": [
+   {
+    "title": "Le Robert: andouille",
+    "url": "https://dictionnaire.lerobert.com/definition/andouille"
+   },
+   {
+    "title": "Larousse: andouille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/andouille/3365"
+   }
+  ]
+ },
+ {
+  "en": "small tripe sausage for grilling",
+  "fr": "l'andouillette",
+  "frRegional": "",
+  "say": "ahn-doo-YET",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: andouillette",
+    "url": "https://dictionnaire.lerobert.com/definition/andouillette"
+   },
+   {
+    "title": "Larousse: andouillette",
+    "url": "https://www.larousse.fr/dictionnaires/francais/andouillette/3367"
+   }
+  ]
+ },
+ {
+  "en": "pâté",
+  "fr": "le pâté",
+  "frRegional": "",
+  "say": "pa-TAY",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "pate-and-terrine",
+  "sources": [
+   {
+    "title": "Le Robert: pâté",
+    "url": "https://dictionnaire.lerobert.com/definition/p%C3%A2t%C3%A9"
+   },
+   {
+    "title": "Larousse: pâté",
+    "url": "https://www.larousse.fr/dictionnaires/francais/p%c3%a2t%c3%a9/58603"
+   }
+  ]
+ },
+ {
+  "en": "terrine",
+  "fr": "la terrine",
+  "frRegional": "",
+  "say": "teh-REEN",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "pate-and-terrine",
+  "sources": [
+   {
+    "title": "Le Robert: terrine",
+    "url": "https://dictionnaire.lerobert.com/definition/terrine"
+   },
+   {
+    "title": "Larousse: terrine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/terrine/77469"
+   }
+  ]
+ },
+ {
+  "en": "pâté baked in pastry",
+  "fr": "le pâté en croûte",
+  "frRegional": "",
+  "say": "pa-tay-ahn-KROOT",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "pate-en-croute",
+  "sources": [
+   {
+    "title": "Wiktionnaire: pâté en croûte",
+    "url": "https://fr.wiktionary.org/wiki/p%C3%A2t%C3%A9_en_cro%C3%BBte"
+   },
+   {
+    "title": "Le Robert: pâté",
+    "url": "https://dictionnaire.lerobert.com/definition/p%C3%A2t%C3%A9"
+   }
+  ]
+ },
+ {
+  "en": "potted shredded meat",
+  "fr": "les rillettes",
+  "frRegional": "",
+  "say": "ree-YET",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: rillettes",
+    "url": "https://dictionnaire.lerobert.com/definition/rillettes"
+   },
+   {
+    "title": "Larousse: rillettes",
+    "url": "https://www.larousse.fr/dictionnaires/francais/rillettes/69469"
+   }
+  ]
+ },
+ {
+  "en": "crisp pork or duck pieces",
+  "fr": "les rillons",
+  "frRegional": "",
+  "say": "ree-YOHN",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: rillons",
+    "url": "https://dictionnaire.lerobert.com/definition/rillons"
+   },
+   {
+    "title": "Larousse: rillons",
+    "url": "https://www.larousse.fr/dictionnaires/francais/rillons/69470"
+   }
+  ]
+ },
+ {
+  "en": "fattened liver",
+  "fr": "le foie gras",
+  "frRegional": "",
+  "say": "fwa-GRA",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "foie-gras-torchon-mi-cuit-and-ethics-of-service",
+  "sources": [
+   {
+    "title": "Larousse: foie gras",
+    "url": "https://www.larousse.fr/dictionnaires/francais/foie/34366#172473"
+   },
+   {
+    "title": "Wiktionnaire: foie gras",
+    "url": "https://fr.wiktionary.org/wiki/foie_gras"
+   }
+  ]
+ },
+ {
+  "en": "brawn, head cheese",
+  "fr": "le fromage de tête",
+  "frRegional": "",
+  "say": "fro-mazh-duh-TEHT",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "head-cheese-and-the-aspic-arts",
+  "sources": [
+   {
+    "title": "Larousse: fromage de tête",
+    "url": "https://www.larousse.fr/dictionnaires/francais/fromage/35369#155857"
+   },
+   {
+    "title": "Wiktionnaire: fromage de tête",
+    "url": "https://fr.wiktionary.org/wiki/fromage_de_t%C3%AAte"
+   }
+  ]
+ },
+ {
+  "en": "bacon pieces, lardons",
+  "fr": "le lardon",
+  "frRegional": "",
+  "say": "lar-DOHN",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: lardon",
+    "url": "https://dictionnaire.lerobert.com/definition/lardon"
+   },
+   {
+    "title": "Larousse: lardon",
+    "url": "https://www.larousse.fr/dictionnaires/francais/lardon/46275"
+   }
+  ]
+ },
+ {
+  "en": "lard, fatback",
+  "fr": "le lard",
+  "frRegional": "",
+  "say": "LAR",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: lard",
+    "url": "https://dictionnaire.lerobert.com/definition/lard"
+   },
+   {
+    "title": "Larousse: lard",
+    "url": "https://www.larousse.fr/dictionnaires/francais/lard/46270"
+   }
+  ]
+ },
+ {
+  "en": "salted pork",
+  "fr": "le petit salé",
+  "frRegional": "",
+  "say": "puh-tee-sa-LAY",
+  "gender": "m",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Larousse: petit salé",
+    "url": "https://www.larousse.fr/dictionnaires/francais/sal%c3%a9/70652#166778"
+   },
+   {
+    "title": "Wiktionnaire: petit salé",
+    "url": "https://fr.wiktionary.org/wiki/petit_sal%C3%A9"
+   }
+  ]
+ },
+ {
+  "en": "ballotine",
+  "fr": "la ballottine",
+  "frRegional": "",
+  "say": "ba-lo-TEEN",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: ballottine",
+    "url": "https://dictionnaire.lerobert.com/definition/ballottine"
+   },
+   {
+    "title": "Larousse: ballottine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/ballottine/7723"
+   }
+  ]
+ },
+ {
+  "en": "galantine",
+  "fr": "la galantine",
+  "frRegional": "",
+  "say": "ga-lahn-TEEN",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: galantine",
+    "url": "https://dictionnaire.lerobert.com/definition/galantine"
+   },
+   {
+    "title": "Larousse: galantine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/galantine/35850"
+   }
+  ]
+ },
+ {
+  "en": "crépinette, sausage in caul",
+  "fr": "la crépinette",
+  "frRegional": "",
+  "say": "kray-pee-NET",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: crépinette",
+    "url": "https://dictionnaire.lerobert.com/definition/cr%C3%A9pinette"
+   },
+   {
+    "title": "Larousse: crépinette",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cr%c3%a9pinette/20388"
+   }
+  ]
+ },
+ {
+  "en": "caul fat",
+  "fr": "la crépine",
+  "frRegional": "",
+  "say": "kray-PEEN",
+  "gender": "f",
+  "register": "",
+  "group": "charcuterie",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: crépine",
+    "url": "https://dictionnaire.lerobert.com/definition/cr%C3%A9pine"
+   },
+   {
+    "title": "Larousse: crépine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cr%c3%a9pine/20387"
+   }
+  ]
+ }
+]
