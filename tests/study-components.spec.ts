@@ -44,6 +44,8 @@ const card = (page: Page) => page.locator('article.card');
 async function openCard(page: Page) {
 	await seedHouses(page, [house()]);
 	await goto(page, '/menu');
+	/* The menu's sections open closed. */
+	await page.getByRole('button', { name: 'Mains 1' }).click({ timeout: 15_000 });
 	await expect(page.locator('.study .row').first()).toBeVisible({ timeout: 15_000 });
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Lantern Roast Chicken' }) }).click();
 	await expect(card(page).locator('#card-h')).toHaveText('Lantern Roast Chicken');
@@ -72,6 +74,7 @@ test("the card says what the dish is made of, grouped by kind, each component op
 	expect(box.x + box.width).toBeLessThanOrEqual(390);
 	// A dish with no components draws no block.
 	await page.locator('.backline button.back').click();
+	await page.getByRole('button', { name: 'Starters 1' }).click();
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Beetroot' }) }).click();
 	await expect(card(page).locator('#card-h')).toContainText('Beetroot');
 	await expect(card(page).locator('section[aria-labelledby="madeof-h"]')).toHaveCount(0);

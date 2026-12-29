@@ -273,13 +273,13 @@ test('Kitchen studies preserves the twelve Cuisine chapters and every Fieldbook 
 	await expect(heading(page)).toHaveText(PACK.name);
 });
 
-test('the Fall 2026 section leads the chips, reveals its two dishes, and respects the meal filter', async ({ page }) => {
+test('the Fall 2026 section leads the chips, reveals its dish, and respects the meal filter', async ({ page }) => {
 	await openHouse(page);
 	const chips = page.locator('.study .bar button.chip.sec');
 	const fallChip = chips.filter({ hasText: /^Fall 2026 \d+$/ });
 	/* The sheet names eight dishes; the menus of 29 November print six of them in their own sections, so
-	   the section keeps the two no page prints, the Agnolotti del Plin and the Lamb Shank en Croûte. */
-	expect(FALL_IN_PACK.map((d) => d.name), 'the section keeps the two dishes no page prints').toEqual(['Agnolotti del Plin', 'Lamb Shank en Croûte']);
+	   the section keeps the Lamb Shank en Croûte alone: the menus of 13 December print the Agnolotti del Plin among the entrées. */
+	expect(FALL_IN_PACK.map((d) => d.name), 'the section keeps the dish no page prints').toEqual(['Lamb Shank en Croûte']);
 	await expect(chips.nth(2)).toHaveText(`Fall 2026 ${FALL_IN_PACK.length}`);
 	await fallChip.click();
 	const group = page.locator('.study details[data-section="Fall 2026"]');
@@ -379,7 +379,7 @@ test("a Fall 2026 dish of the Brennan's house draws the sheet's field notes on i
 
 test('the Eggs Hussarde card opens on its three lines and draws Go deeper by chapter, the hollandaise entry a link into Cuisine and back', async ({ page }) => {
 	await openHouse(page);
-	await page.getByRole('button', { name: 'Entrées 15' }).click();
+	await page.getByRole('button', { name: 'Entrées 16' }).click();
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Eggs Hussarde' }) }).click();
 	const c = card(page);
 	await expect(c.locator('h2').first()).toHaveText('Eggs Hussarde');

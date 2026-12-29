@@ -10,8 +10,8 @@ const house = JSON.parse(PACK_TEXT).house;
    Thanksgiving Day menu) is drawn in its own tab, never as a journey: tests/thanksgiving.spec.ts. */
 const journeys = house.tastings.filter((tasting: { courses: [] }) => !isFixedPrice(tasting));
 const hussarde = house.dishes.find((dish: { name: string }) => dish.name === 'Eggs Hussarde');
-const owen = house.dishes.find((dish: { name: string }) => dish.name === 'Eggs Owen');
-const pair = house.mixUps.find((mix: { aId: string; bId: string }) => mix.aId === hussarde.id && mix.bId === owen.id);
+const hanger = house.dishes.find((dish: { name: string }) => dish.name === 'Creole-Spiced Hanger Steak');
+const pair = house.mixUps.find((mix: { aId: string; bId: string }) => mix.aId === hussarde.id && mix.bId === hanger.id);
 
 test.use({ viewport: { width: 390, height: 844 } });
 test.beforeEach(async ({ page }) => {
@@ -50,8 +50,8 @@ test('a dish comparison teaches the exact current pair and opens the other card'
 	await expect(page.locator('#card-h')).toHaveText(hussarde.name);
 	const comparison = page.locator(`[data-comparison="${pair.id}"]`);
 	await comparison.locator(':scope > summary').click();
-	await expect(comparison.locator('.dish-panel h4')).toHaveText([hussarde.name, owen.name]);
-	await expect(comparison.locator(`[data-side="${owen.id}"] .ingredients li`)).toHaveText(owen.ingredients);
+	await expect(comparison.locator('.dish-panel h4')).toHaveText([hussarde.name, hanger.name]);
+	await expect(comparison.locator(`[data-side="${hanger.id}"] .ingredients li`)).toHaveText(hanger.ingredients);
 	await expect(comparison.locator('.contrast p')).toHaveText(pair.difference.value);
 	await expect(comparison.locator('.guest p')).toHaveText(pair.ask.value);
 	await expect(comparison.locator('a[href="/plates#folio-eggs-hussarde-components"]')).toBeVisible();
@@ -64,7 +64,7 @@ test('a dish comparison teaches the exact current pair and opens the other card'
 		const results = await new AxeBuilder({ page }).include('.dish-comparisons').analyze();
 		expect(results.violations).toEqual([]);
 	}
-	await comparison.getByRole('button', { name: `Study ${owen.name}`, exact: true }).click();
-	await expect(page.locator('#card-h')).toHaveText(owen.name);
+	await comparison.getByRole('button', { name: `Study ${hanger.name}`, exact: true }).click();
+	await expect(page.locator('#card-h')).toHaveText(hanger.name);
 	await expect(page.locator(`[data-comparison="${pair.id}"]`)).not.toHaveAttribute('open');
 });

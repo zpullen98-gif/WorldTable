@@ -132,7 +132,7 @@ test('two separate tasting menus at the top of the house\'s page, each in the ex
 	await expect(d.locator('.tline')).toHaveText('Celebrating 80 Years in 2026! Add Wine Pairing Supplement [4oz pours] $120');
 	await expect(d.locator('.tterms')).toHaveText('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
 	await expect(d.locator('.clabel')).toHaveText(['First Course', 'Second Course', 'Third Course', 'Fourth Course', 'Fifth Course']);
-	await expect(d.locator('.titem.dish .tname')).toHaveText(['Grande Isle Jewel Oysters', 'Tuna Crudo', 'Redfish Bouillabaisse', 'Roasted Rohan Duck Breast', 'Dark Chocolate Crémeux']);
+	await expect(d.locator('.titem.dish .tname')).toHaveText(['Bloody Bull Oysters', 'Tuna Crudo', 'Redfish Bouillabaisse', 'Roasted Rohan Duck Breast', 'Dark Chocolate Crémeux']);
 	await expect(d.locator('.titem.pour .tname')).toHaveText([
 		/* The pours as the tasting page of 29 November 2026 prints them, the year on the course line. */
 		'Charles Lafitte Brut Champagne FR NV',
@@ -173,7 +173,7 @@ test('the Tasting menus chip shows the block alone, another section hides it, an
 	await expect(page.locator('.study .row')).toHaveCount(0);
 	await expect(page.locator('.study [aria-live="polite"]')).toHaveText('Showing Tasting menus: 2 menus');
 
-	await page.getByRole('button', { name: 'Entrées 15' }).click();
+	await page.getByRole('button', { name: 'Entrées 16' }).click();
 	await expect(page.locator('.study .tastings')).toHaveCount(0);
 	await page.getByRole('button', { name: `All ${PACK.dishes.length}` }).click();
 
@@ -263,7 +263,7 @@ test('a dish and a pour open their study cards, walk the menu in printed order, 
 	const oysters = d.locator('.course[data-n="1"] .titem.dish');
 	await oysters.scrollIntoViewIfNeeded();
 	await oysters.click();
-	await expect(c.locator('#card-h')).toHaveText('Grande Isle Jewel Oysters');
+	await expect(c.locator('#card-h')).toHaveText('Bloody Bull Oysters');
 	await expect(c.locator('.tcourse .eyebrow')).toHaveText(`${DINNER} · $80`);
 	await tastingFirst(page, ['First Course. Suggested Pairing: Charles Lafitte Brut Champagne FR NV']);
 	await expect(c.locator('.tcourse')).toContainText('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
@@ -271,7 +271,7 @@ test('a dish and a pour open their study cards, walk the menu in printed order, 
 	await expect(card(page)).toHaveCount(0);
 
 	// From the list, the same dish is the list's: its pour line first, no tasting block.
-	await page.getByRole('button', { name: 'Entrées 15' }).click();
+	await page.getByRole('button', { name: 'Entrées 16' }).click();
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Eggs Hussarde' }) }).click();
 	await expect(c.locator('#card-h')).toHaveText('Eggs Hussarde');
 	await expect(c.locator('.tcourse')).toHaveCount(0);
