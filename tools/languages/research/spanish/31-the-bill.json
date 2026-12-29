@@ -63,7 +63,7 @@
   "en": "shall I bring you the bill?",
   "es": "¿les traigo la cuenta?",
   "esSpain": "",
-  "say": "les TREYE-goh lah KWEN-tah",
+  "say": "les TRY-goh lah KWEN-tah",
   "register": "usted",
   "group": "the-bill",
   "region": "",
@@ -561,21 +561,21 @@
  },
  {
   "en": "enter your PIN",
-  "es": "escriba su número secreto",
-  "esSpain": "",
-  "say": "es-KREE-bah soo NOO-meh-roh seh-KREH-toh",
+  "es": "escriba su NIP",
+  "esSpain": "escriba su PIN",
+  "say": "es-KREE-bah soo NEEP",
   "register": "usted",
   "group": "the-bill",
   "region": "",
-  "note": "",
+  "note": "NIP is the word for PIN in Mexico.",
   "sources": [
    {
-    "title": "SpanishDict: PIN",
-    "url": "https://www.spanishdict.com/translate/PIN?langFrom=es"
+    "title": "SpanishDict: NIP",
+    "url": "https://www.spanishdict.com/translate/NIP?langFrom=es"
    },
    {
-    "title": "Cambridge Dictionary: PIN",
-    "url": "https://dictionary.cambridge.org/dictionary/spanish-english/pin"
+    "title": "Wikipedia en español: Número de identificación personal",
+    "url": "https://es.wikipedia.org/wiki/N%C3%BAmero_de_identificaci%C3%B3n_personal"
    }
   ]
  },
