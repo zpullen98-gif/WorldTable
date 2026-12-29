@@ -30,7 +30,7 @@
   {
     "slug": "salted-water-and-the-float-test",
     "label": "Salted water & the float test",
-    "recipeCount": 188,
+    "recipeCount": 191,
     "marks": [
       {
         "id": "salted-water-and-the-float-test#water",
@@ -560,6 +560,34 @@
     "fault": "The ice bath was not ready, so the food sat draining in a colander while its own residual heat carried on cooking it. By the time it cooled it was a stage past where it was pulled, and exact arrest is the entire reason for blanching rather than simply boiling."
   },
   {
+    "slug": "skimming-foam-fat-and-a-clear-broth",
+    "label": "Skimming: foam, fat and a clear broth",
+    "recipeCount": 74,
+    "marks": [
+      {
+        "id": "skimming-foam-fat-and-a-clear-broth#below",
+        "text": "It is held below a rolling boil for the whole time. Agitation drives fat and fine protein into the liquid as an emulsion, and nothing skimmed afterwards will take them back out."
+      },
+      {
+        "id": "skimming-foam-fat-and-a-clear-broth#foam",
+        "text": "The grey foam that rises in the first minutes is lifted off and discarded rather than stirred back in."
+      },
+      {
+        "id": "skimming-foam-fat-and-a-clear-broth#edge",
+        "text": "Fat is taken from the surface where it gathers, the pot moved off the centre of the heat if that is what it takes to collect it in one place."
+      },
+      {
+        "id": "skimming-foam-fat-and-a-clear-broth#clearer",
+        "text": "The liquid is visibly clearer at the end than it was at the start: it is possible to see down into it."
+      },
+      {
+        "id": "skimming-foam-fat-and-a-clear-broth#out",
+        "text": "Nothing lifted off goes back in. What was skimmed is discarded, not tipped back once the ladle is full."
+      }
+    ],
+    "fault": "The pot was allowed to boil, usually while something else was being attended to. Fat and protein emulsify into the liquid under agitation and cannot be lifted off afterwards, so the finished broth stays cloudy and greasy however patiently it is skimmed from then on."
+  },
+  {
     "slug": "rendering-fat-and-cooking-in-what-runs-out",
     "label": "Rendering fat: and cooking in what runs out",
     "recipeCount": 73,
@@ -586,34 +614,6 @@
       }
     ],
     "fault": "The heat was raised to hurry it along, so the outside seized and browned before the interior fat could melt; very little runs out, and the solids come out burnt on the outside and rubbery within."
-  },
-  {
-    "slug": "skimming-foam-fat-and-a-clear-broth",
-    "label": "Skimming: foam, fat and a clear broth",
-    "recipeCount": 73,
-    "marks": [
-      {
-        "id": "skimming-foam-fat-and-a-clear-broth#below",
-        "text": "It is held below a rolling boil for the whole time. Agitation drives fat and fine protein into the liquid as an emulsion, and nothing skimmed afterwards will take them back out."
-      },
-      {
-        "id": "skimming-foam-fat-and-a-clear-broth#foam",
-        "text": "The grey foam that rises in the first minutes is lifted off and discarded rather than stirred back in."
-      },
-      {
-        "id": "skimming-foam-fat-and-a-clear-broth#edge",
-        "text": "Fat is taken from the surface where it gathers, the pot moved off the centre of the heat if that is what it takes to collect it in one place."
-      },
-      {
-        "id": "skimming-foam-fat-and-a-clear-broth#clearer",
-        "text": "The liquid is visibly clearer at the end than it was at the start: it is possible to see down into it."
-      },
-      {
-        "id": "skimming-foam-fat-and-a-clear-broth#out",
-        "text": "Nothing lifted off goes back in. What was skimmed is discarded, not tipped back once the ladle is full."
-      }
-    ],
-    "fault": "The pot was allowed to boil, usually while something else was being attended to. Fat and protein emulsify into the liquid under agitation and cannot be lifted off afterwards, so the finished broth stays cloudy and greasy however patiently it is skimmed from then on."
   },
   {
     "slug": "resting-dough-the-pause-that-does-the-work",

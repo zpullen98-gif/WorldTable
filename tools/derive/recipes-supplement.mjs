@@ -7966,11 +7966,11 @@ export const RECIPE_SUPPLEMENT = [
 		m: [
 			'Fry the onions in 45 ml of the oil until deep gold, add the turmeric and the lamb and brown the meat on all faces.',
 			'Chop the parsley, coriander and chives very fine and fry them in the remaining oil over medium heat, stirring, until the volume collapses by two thirds and the smell turns dark and nutty, 15 to 20 minutes; stir the fenugreek in only for the final 2 minutes.',
-			'Tip the herbs onto the meat, add the drained beans and the water, and pierce each dried lime twice with a skewer before dropping it in.',
+			'Boil the drained beans hard in fresh water for 30 minutes and drain; tip the herbs onto the meat, add the beans and the 1.2 L water, and pierce each dried lime twice with a skewer before dropping it in.',
 			'Simmer with the lid ajar until the lamb yields to a spoon, the beans are creamy and a slick of dark green oil stands on the surface, about 2.5 hours.',
 			'Press the limes against the side of the pot to release their juice, then taste and correct salt and sourness.',
 		],
-		p: 'Frying the herbs down is what makes the stew dark and oily rather than grassy; raw herbs give a soup the colour of pond water. Fenugreek is the exception and about a tenth of the herb weight, added at the very end: the dry leaf has no moisture to protect it, scorches in seconds, and scorched fenugreek turns the whole pot bitter. Pierce the dried limes rather than splitting them, since the harshest bitterness sits in the seeds.'
+		p: 'Frying the herbs down is what makes the stew dark and oily rather than grassy; raw herbs give a soup the colour of pond water. Fenugreek is the exception and about a tenth of the herb weight, added at the very end: the dry leaf has no moisture to protect it, scorches in seconds, and scorched fenugreek turns the whole pot bitter. Pierce the dried limes rather than splitting them, since the harshest bitterness sits in the seeds. Raw red kidney beans carry a lectin, phytohaemagglutinin, that causes sharp stomach upset and that only a real boil destroys, so soak them, throw the soak water away and boil them hard in fresh water for at least 30 minutes (the FDA\'s advice) before the simmer. In a slow cooker, do that boil on the stove first: a low setting never gets the beans hot enough.'
 	},
 	{
 		n: 'Khoresh-e Fesenjan',
@@ -8053,14 +8053,14 @@ export const RECIPE_SUPPLEMENT = [
 			'12 g salt',
 		],
 		m: [
-			'Simmer the drained chickpeas and kidney beans in the water until they crush easily between finger and thumb, adding the lentils for the last 25 minutes.',
+			'Boil the drained kidney beans hard in fresh water for 30 minutes and drain, then simmer them with the drained chickpeas in the 2.5 L water until they crush easily between finger and thumb, adding the lentils for the last 25 minutes.',
 			'Fry the onions in half the oil until deep brown and reserve half of them; soften the garlic in the same pan, stir in the turmeric and tip pan and all into the pot.',
 			'Add the parsley, spinach, coriander and chives by the bowlful, salt, and simmer until the ash is dark green and a spoon dragged across leaves a track that closes slowly.',
 			'Break in the reshteh and cook until soft, stirring often so it cannot settle and catch; its starch is what gives the soup its body.',
 			'Lift the remaining oil off the heat, wait fifteen seconds, then stir in the dried mint until it darkens and smells of mint toffee, no longer.',
 			'Take the pot off the boil, stir in three quarters of the kashk, then swirl the rest over each bowl with the mint oil and the reserved fried onions.',
 		],
-		p: 'Two things go in off the boil. Kashk is soured, dried whey whose proteins already sit near the point where acid drops them out of suspension, so a rolling boil curdles it into chalky grains and greys the soup. Dried mint has no water in it to buy you time and blackens to something acrid in about five seconds over direct heat, so pull the oil off the flame and let residual heat do the work.'
+		p: 'Two things go in off the boil. Kashk is soured, dried whey whose proteins already sit near the point where acid drops them out of suspension, so a rolling boil curdles it into chalky grains and greys the soup. Dried mint has no water in it to buy you time and blackens to something acrid in about five seconds over direct heat, so pull the oil off the flame and let residual heat do the work. The kidney beans get their own hard boil first, at least 30 minutes by the FDA\'s advice, because raw they carry a lectin that a gentle simmer or a slow cooker on low does not destroy.'
 	},
 	{
 		n: 'Mirza Ghasemi',
@@ -15153,7 +15153,7 @@ export const RECIPE_SUPPLEMENT = [
 		c: 'The French Basque & Gascony',
 		k: 'Main',
 		d: 2,
-		t: 30,
+		t: 45,
 		v: 0,
 		i: [
 			'1.2 kg veal shoulder, trimmed and cut by knife into 1 cm dice',
@@ -17162,13 +17162,13 @@ export const RECIPE_SUPPLEMENT = [
 			'1.2 L water',
 		],
 		m: [
-			'Simmer the drained beans in the water with the auyama until a bean crushes to cream between finger and thumb and the pumpkin has fallen apart, about an hour.',
+			'Boil the drained beans hard in fresh water for 30 minutes and drain, then simmer them in the 1.2 L water with the auyama until a bean crushes to cream between finger and thumb and the pumpkin has fallen apart, about an hour.',
 			'Scoop out most of the pumpkin and mash it smooth with a ladle of the cooking liquid.',
 			'In a second pot fry the sazón and tomato paste in the oil until the paste turns brick coloured and the oil separates and runs orange at the edges.',
 			'Add the beans with 700 ml of their liquid, the pumpkin puree, the oregano and the cilantro ancho, and simmer until the sauce is opaque and falls from the spoon in a thick ribbon.',
 			'Salt, then slacken with more bean liquid until it pours easily; it will tighten again in the bowl.',
 		],
-		p: 'Auyama is the thickener, not flour. Its pectin and starch disperse as the flesh collapses and carry the sauce as a glossy, pourable suspension. Judge it one notch looser than you want, because the beans keep drinking as they stand; a sauce that ribbons in the pot is paste by the time it reaches the rice. Loosen with bean liquid only, since water dilutes the seasoning with it.'
+		p: 'Auyama is the thickener, not flour. Its pectin and starch disperse as the flesh collapses and carry the sauce as a glossy, pourable suspension. Judge it one notch looser than you want, because the beans keep drinking as they stand; a sauce that ribbons in the pot is paste by the time it reaches the rice. Loosen with bean liquid only, since water dilutes the seasoning with it. Small red beans are kidney bean kin and carry the same raw lectin, so the soak water goes and they boil hard before anything gentle; in a slow cooker, boil them on the stove first.'
 	},
 	{
 		n: 'Moro de Guandules con Coco',
@@ -21871,7 +21871,7 @@ export const RECIPE_SUPPLEMENT = [
 		t: 75,
 		v: 0,
 		i: ['700 g dried lingot or cannellini beans', '200 g fresh pork rind, in wide strips', '1 ham hock, about 800 g', '500 g pork shoulder, in 5 cm pieces', '150 g unsmoked pork belly, diced', '4 Toulouse sausages, about 400 g', '2 confit duck legs', '40 g duck fat', '1 onion, stuck with 2 cloves', '4 garlic cloves', 'a bouquet of thyme, bay and parsley', '1 litre light pork or chicken stock', '12 g fine salt', '3 g black pepper'],
-		m: ['Soak the beans overnight in cold water, drain, then simmer them 15 minutes in fresh water with the rind, hock and clouted onion. Keep that liquid.', 'Brown the shoulder, sausages and diced belly in the duck fat in unhurried batches, taking each piece out at the colour of a chestnut. The confit legs stay pale. Refrigerate the browned sausages and the confit legs while the pot bakes: they do not go in until the last stage, and warm browned mince left on the bench for two hours is the worst hold in the dish.', 'Layer the beans, rind, hock, shoulder and belly in a wide earthenware pot with the garlic, bouquet, salt and pepper, pour in the reserved bean liquid and enough stock to cover by 2 cm, cover, and cook at 150C (300F) for 2 hours.', 'Press the sausages and duck legs down into the beans, wipe the rim clean, and cook uncovered for 90 minutes more, pushing the skin under the surface each time it firms and topping up with the reserved bean liquid, then with hot stock once that is gone, whenever the beans look dry.'],
+		m: ['Soak the beans overnight in cold water, drain, then cover with fresh water and boil hard for 30 minutes with the rind, hock and clouted onion, skimming. Keep that liquid.', 'Brown the shoulder and diced belly in the duck fat in unhurried batches, taking each piece out at the colour of a chestnut. The confit legs stay pale. Keep the sausages raw and the confit legs together in the fridge while the pot bakes: they do not go in until the last stage, and a part-cooked sausage held for two hours is a breeding ground.', 'Layer the beans, rind, hock, shoulder and belly in a wide earthenware pot with the garlic, bouquet, salt and pepper, pour in the reserved bean liquid and enough stock to cover by 2 cm, cover, and cook at 150C (300F) for 2 hours.', 'Brown the sausages in a little duck fat until chestnut all over and at once press them and the duck legs down into the beans, so they finish cooking without a pause; wipe the rim clean, and cook uncovered for 90 minutes more, pushing the skin under the surface each time it firms and topping up with the reserved bean liquid, then with hot stock once that is gone, whenever the beans look dry.'],
 		p: 'The rind is why this eats like cream and not like soup. Its collagen dissolves into the bean liquid as gelatine and holds the starch the beans shed in suspension, so the pot thickens itself. Keep acid out until the beans are tender, because wine or tomato early on locks the pectin in the skins while the insides blow to mush. Break the crust as it sets: each time it goes under it carries fat and gelatine back down.'
 	},
 	{
@@ -22036,8 +22036,8 @@ export const RECIPE_SUPPLEMENT = [
 		t: 35,
 		v: 0,
 		i: ['1 rabbit, about 1.4 kg, jointed into 6 with the saddle cut in 2', '90 g Dijon mustard', '40 g butter', '15 ml sunflower oil', '120 g smoked bacon lardons', '100 g shallots, sliced', '200 ml dry white wine', '250 ml chicken stock', '150 ml double cream', '20 g wholegrain mustard', '3 sprigs thyme', '1 bay leaf', '6 g fine salt', '10 g tarragon leaves, chopped'],
-		m: ['Salt the joints and smear 50 g of the Dijon over every surface.', 'Colour them gently in the butter and oil with the lardons and shallots over medium heat, turning often, because mustard scorches in a fierce pan, then lift the two saddle pieces out onto a plate and leave the legs in the pan.', 'Pour in the wine and stock, add the thyme and bay, cover and hold at a bare simmer for 35 minutes.', 'Return the saddle pieces and simmer 12 minutes more, until the loin reads 65C (149F) and the leg meat yields at the bone, then lift everything out.', 'Reduce the liquid by a third, take the pan off the heat, whisk in the cream, the remaining Dijon and the wholegrain mustard, then return the rabbit and scatter the tarragon.'],
-		p: 'A rabbit is two different meats on one carcass. The hind legs are collagen rich and want 45 minutes at a bare simmer; the saddle is a fast lean muscle that is wrung out by 71C (160F), so it leaves the pan at 65C (149F), clear of the 63C (145F) whole cut standard and short of the ruin. Cook them together throughout and one of them is always wrong. Mustard\'s pungency is a volatile oil that boils off and leaves bitterness, so half goes in early for body and half off the heat for the edge.'
+		m: ['Salt the joints and smear 50 g of the Dijon over every surface.', 'Colour them gently in the butter and oil with the lardons and shallots over medium heat, turning often, because mustard scorches in a fierce pan, then lift the two saddle pieces out, put them in the fridge and leave the legs in the pan.', 'Pour in the wine and stock, add the thyme and bay, cover and hold at a bare simmer for 35 minutes.', 'Return the saddle pieces and simmer 12 minutes more, until the loin reads 65C (149F) and the leg meat yields at the bone, then lift everything out.', 'Reduce the liquid by a third, take the pan off the heat, whisk in the cream, the remaining Dijon and the wholegrain mustard, then return the rabbit and scatter the tarragon.'],
+		p: 'A rabbit is two different meats on one carcass. The hind legs are collagen rich and want 45 minutes at a bare simmer; the saddle is a fast lean muscle that is wrung out by 71C (160F), so it leaves the pan at 65C (149F), clear of the 63C (145F) for 15 seconds that the FDA Food Code asks of a whole cut of farmed rabbit in a restaurant, and short of the ruin. The USDA tells home cooks 71C (160F): cook to that at home, and for anyone frail, pregnant or very young. Cook them together throughout and one of them is always wrong. Mustard\'s pungency is a volatile oil that boils off and leaves bitterness, so half goes in early for body and half off the heat for the edge.'
 	},
 	{
 		n: 'Faisan aux Choux',

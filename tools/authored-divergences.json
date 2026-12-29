@@ -10,5 +10,106 @@
       "authoredHash": "b0107aad2085a009",
       "contentCharDelta": 57
     }
+  ],
+  "R": [
+    {
+      "index": 11,
+      "term": 110,
+      "reason": "Coq au Vin: the archive note asked for the wine to be reduced by half before the stock, but the step did not, gave no salt and no doneness cue. Step 3 now reduces the wine, salts and reads the thigh at 74C (165F).",
+      "commit": "Edition 2",
+      "archiveHash": "89fd1951539b2d51",
+      "authoredHash": "4f6c5b4e69423bb8",
+      "contentCharDelta": 102
+    },
+    {
+      "index": 101,
+      "term": 180,
+      "reason": "Red Beans & Rice: the archive simmered soaked kidney beans with no soak water discarded, no hard boil and no salt. Raw kidney beans carry phytohaemagglutinin; soak at least 5 hours, discard, boil at least 30 minutes (FDA Bad Bug Book; Ohio State and Kansas State extension).",
+      "commit": "Edition 2",
+      "archiveHash": "e77e1f59c4d75ad6",
+      "authoredHash": "d3b6997189c479e3",
+      "contentCharDelta": 153
+    },
+    {
+      "index": 108,
+      "term": 40,
+      "reason": "Beignets: active time was 120 minutes, which counted the unattended rise; mixing, rolling and frying is about 40.",
+      "commit": "Edition 2",
+      "archiveHash": "925feaa6e85ed701",
+      "authoredHash": "974409f6262240e0",
+      "contentCharDelta": -1
+    },
+    {
+      "index": 161,
+      "term": 60,
+      "reason": "Rice and Peas: dried kidney beans went into the coconut milk with no hard boil. Soak water discarded and boiled 30 minutes first (FDA Bad Bug Book; Ohio State and Kansas State extension).",
+      "commit": "Edition 2",
+      "archiveHash": "873222c6311c31b5",
+      "authoredHash": "741013f5d479a691",
+      "contentCharDelta": 90
+    },
+    {
+      "index": 316,
+      "term": 120,
+      "reason": "Lobio: dried red kidney beans were simmered with no soak water discarded and no hard boil (FDA Bad Bug Book; Ohio State and Kansas State extension); salt added where it was missing.",
+      "commit": "Edition 2",
+      "archiveHash": "643f1aeb70dd9807",
+      "authoredHash": "e918eae5d5b5f9e6",
+      "contentCharDelta": 88
+    },
+    {
+      "index": 373,
+      "term": 90,
+      "reason": "Backyard Crawfish Boil: nothing said to discard dead crawfish before the pot.",
+      "commit": "Edition 2",
+      "archiveHash": "ea1a0020cbb06d8e",
+      "authoredHash": "306d9735d4dfe78f",
+      "contentCharDelta": 38
+    },
+    {
+      "index": 378,
+      "term": 240,
+      "reason": "King Cake: Rex took the colours in 1872 but gave them their meanings with its 1892 parade, The Symbolism of Colors (Rex Organization, rexorganization.com/Tradition; New Orleans Magazine).",
+      "commit": "Edition 2",
+      "archiveHash": "73f4e77c8f46d9a7",
+      "authoredHash": "311e9096f1b10069",
+      "contentCharDelta": 55
+    },
+    {
+      "index": 622,
+      "term": 180,
+      "reason": "Pinto Beans and Cornbread: salt does not toughen bean skins, it softens them (America's Test Kitchen; Serious Eats).",
+      "commit": "Edition 2",
+      "archiveHash": "1ad59a8154441c12",
+      "authoredHash": "e5ad0304cf8ca25c",
+      "contentCharDelta": 43
+    },
+    {
+      "index": 837,
+      "term": 180,
+      "reason": "Oklahoma Cornbread and Beans: salt does not toughen bean skins, it softens them (America's Test Kitchen; Serious Eats).",
+      "commit": "Edition 2",
+      "archiveHash": "0fa8f4f72bfaebc1",
+      "authoredHash": "08691ef82beaa7ca",
+      "contentCharDelta": 39
+    },
+    {
+      "index": 872,
+      "term": 150,
+      "reason": "Nevada Basque Chorizo and Beans: red or pinto beans now soak, lose the soak water and boil hard for 30 minutes (FDA; Ohio State extension); the note's early salt myth replaced (America's Test Kitchen; Serious Eats).",
+      "commit": "Edition 2",
+      "archiveHash": "1bece748123aa385",
+      "authoredHash": "6241bb2100c0ad5c",
+      "contentCharDelta": 381
+    },
+    {
+      "index": 910,
+      "term": 210,
+      "reason": "Wyoming Chuckwagon Beans: salt does not toughen bean skins, it softens them (America's Test Kitchen; Serious Eats).",
+      "commit": "Edition 2",
+      "archiveHash": "8b5e49c9f2c3c762",
+      "authoredHash": "81bbdd3dca0d34d7",
+      "contentCharDelta": 38
+    }
   ]
 }

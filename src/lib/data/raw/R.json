@@ -266,12 +266,12 @@
       "2 tbsp flour",
       "1 bottle red wine",
       "2 cups stock",
-      "Thyme, bay, garlic"
+      "Thyme, bay, garlic, salt"
     ],
     "m": [
       "Render lardons; brown chicken hard in the fat; set both aside.",
       "Brown onions and mushrooms; add garlic and flour, cook 2 min.",
-      "Deglaze with wine, add stock and herbs; return chicken, simmer 45–60 min.",
+      "Deglaze with wine and boil until reduced by half, then add stock, herbs and salt; return chicken, simmer 45–60 min, until the thickest part of a thigh reads at least 74C (165F) and the meat gives at the bone.",
       "Reduce the sauce until it coats a spoon; finish with a knob of butter."
     ],
     "p": "Reduce the wine by half before adding stock if you want a deeper, less boozy sauce."
@@ -2259,15 +2259,15 @@
     "t": 180,
     "v": 0,
     "i": [
-      "500g dried red kidney beans, soaked",
+      "500g dried red kidney beans, soaked at least 5 hours or overnight",
       "1 smoked ham hock or 300g pickled pork/smoked sausage",
       "The trinity + 4 garlic cloves",
-      "Bay, thyme, cayenne, black + white pepper",
+      "Bay, thyme, cayenne, black + white pepper, salt",
       "Louisiana hot sauce; long-grain rice"
     ],
     "m": [
-      "Sweat the trinity; add garlic, seasoning, beans, hock, water to cover well.",
-      "Simmer 2–3 hours until beans surrender.",
+      "Pour off the soak water, cover the beans with fresh water, boil hard for 30 minutes and drain; meanwhile sweat the trinity, then add garlic and seasoning.",
+      "Add the beans, hock and water to cover well; simmer 2–3 hours until beans surrender, then taste and salt, as the hock gives up its own.",
       "Mash a cupful against the pot wall to cream the gravy.",
       "Serve over rice with sliced sausage seared crisp and hot sauce on the table."
     ],
@@ -2411,7 +2411,7 @@
     "c": "Cajun & Creole",
     "k": "Dessert",
     "d": 2,
-    "t": 120,
+    "t": 40,
     "v": 1,
     "i": [
       "500g flour",
@@ -3579,14 +3579,14 @@
     "t": 60,
     "v": 1,
     "i": [
-      "250g dried kidney beans (the 'peas'), soaked, or 2 cans",
+      "250g dried kidney beans (the 'peas'), soaked at least 5 hours, or 2 cans",
       "400ml coconut milk + 400ml water",
       "4 spring onions, 2 garlic cloves, big sprig thyme",
       "1 whole scotch bonnet, UNBROKEN",
       "400g long-grain rice, salt, allspice"
     ],
     "m": [
-      "Simmer beans in coconut milk and water with aromatics until tender.",
+      "Pour off the soak water, boil dried beans hard in fresh water for 30 minutes and drain (tins skip this); simmer them in coconut milk and water with aromatics until tender.",
       "Add rice, salt, and float the whole scotch bonnet on top.",
       "Cover tight, lowest heat, 20 min; do not stir, do not peek.",
       "Fish out the bonnet whole; fluff. If it burst, well, say a prayer and taste carefully."
@@ -6990,15 +6990,15 @@
     "v": 1,
     "i": [
       "400g dark red kidney beans, soaked overnight",
-      "1 onion; 3 garlic cloves",
+      "1 onion; 3 garlic cloves; salt",
       "100g walnuts, ground, Georgia's cream",
       "1 tsp blue fenugreek (utskho suneli) + 1 tsp coriander + hint of marigold (or khmeli suneli blend)",
       "Cilantro storm, pomegranate seeds; mchadi (corn cakes) or crusty bread; pickles alongside"
     ],
     "m": [
-      "Simmer beans until fully soft, 1.5 h; drain, keeping a cup of the liquor.",
+      "Pour off the soak water, cover the beans with fresh water, boil hard for 30 minutes, then simmer until fully soft, about 1 h more; drain, keeping a cup of the liquor.",
       "Fry onion; pound garlic with salt; grind walnuts with the spices.",
-      "Crush half the beans roughly in the pot; leave half whole; fold in onion, walnut paste, garlic, and liquor to a thick rumble.",
+      "Crush half the beans roughly in the pot; leave half whole; fold in onion, walnut paste, garlic, liquor and salt to taste to a thick rumble.",
       "Rest 20 min off heat; cilantro and pomegranate over. Serve warm or room temperature in clay if you have it."
     ],
     "p": "Georgia cooks with walnuts the way France cooks with cream: lobio is beans elevated to a national dish by that one idea plus blue fenugreek, the spice nowhere else uses. Half-crushed, half-whole is the texture law; and lobio with pickles and corn bread is a supra (feast) table in miniature."
@@ -8252,7 +8252,7 @@
     "m": [
       "Boil the seasoned water: it should taste aggressively over-salted and spicy; the crawfish only borrow from it.",
       "Potatoes and aromatics first, 10 min; sausage and corn, 5 more.",
-      "Crawfish in; return to a boil for 3 minutes ONLY, then kill the fire.",
+      "Pick over the crawfish and throw away any that are dead; live ones in; return to a boil for 3 minutes ONLY, then kill the fire.",
       "THE SOAK is the recipe: 20–30 min off heat; they sink as they drink the spice. Taste one at 15 min. Dump the basket down the table; no plates; pinch the tail, suck the head."
     ],
     "p": "The boil is not cooked, it is soaked: three minutes of fire and half an hour of patience, and the spice lives in the soak, not the boil. Crawfish season runs roughly January to June, peaking around Easter, and the table etiquette is fixed: newspaper, no plates, and the person who says they don't suck heads gets exactly one season of grace."
@@ -8365,7 +8365,7 @@
       "Tuck the baby into the underside. Ice generously while the icing still flows.",
       "Band the three sugars in bold stripes around the ring. Serve from Twelfth Night (January 6) to Mardi Gras and NOT ONE DAY OUTSIDE that window, per local law."
     ],
-    "p": "The king cake calendar is real: it appears on Epiphany and vanishes at midnight when Lent begins, and eating one in July marks you as a tourist or a rebel. The baby (baby Jesus, by way of a mid-century plastics vendor) assigns the next cake's buyer, an engine of perpetual cake. Purple, green and gold have meant justice, faith and power since Rex declared it in 1872; the cake is a parade you can eat."
+    "p": "The king cake calendar is real: it appears on Epiphany and vanishes at midnight when Lent begins, and eating one in July marks you as a tourist or a rebel. The baby (baby Jesus, by way of a mid-century plastics vendor) assigns the next cake's buyer, an engine of perpetual cake. Rex took purple, green and gold as Carnival colours in 1872 and gave them their meanings, justice, faith and power, with its 1892 parade, The Symbolism of Colors; the cake is a parade you can eat."
   },
   {
     "n": "Sazerac",
@@ -14232,7 +14232,7 @@
     "m": [
       "Drain the beans, cover with fresh water by 5cm, and add the salt pork, onion, bay, and pepper.",
       "Simmer 2-3 hours, uncovered, adding water as needed, until the beans are creamy and the liquid has turned into a thick pot liquor.",
-      "Salt only at the end: salting early keeps the skins tough.",
+      "Taste and salt at the end, once the pork has given up its own; early salt does not toughen bean skins, it softens them.",
       "For the cornbread, heat the bacon fat in a cast-iron skillet at 220C until smoking. Mix the batter quickly, pour it into the hot fat, and bake 20-25 min.",
       "Serve the beans in bowls with cornbread, raw onion, and chow chow alongside."
     ],
@@ -19850,7 +19850,7 @@
       "Serve the beans in bowls with cornbread and raw onion.",
       "Crumble the cornbread into the pot liquor to eat."
     ],
-    "p": "Beans and cornbread fed the Dust Bowl and never left the Oklahoma table. Salt the beans only at the end, early salt keeps the skins tough, and cook uncovered enough that the pot liquor thickens."
+    "p": "Beans and cornbread fed the Dust Bowl and never left the Oklahoma table. Early salt softens bean skins rather than toughening them, so the reason to taste late is the salt the hock gives up; cook uncovered enough that the pot liquor thickens."
   },
   {
     "n": "Oklahoma Pecan Pie",
@@ -20736,7 +20736,7 @@
     "v": 0,
     "i": [
       "400g Basque-style chorizo, sliced",
-      "500g dried pinto or red beans, soaked",
+      "500g dried pinto or red beans, soaked at least 5 hours, soak water thrown away",
       "1 onion, diced",
       "4 garlic cloves",
       "1 red pepper, diced",
@@ -20746,13 +20746,13 @@
       "Salt and pepper"
     ],
     "m": [
-      "Brown the chorizo in a heavy pot until it renders; lift out and reserve.",
+      "Boil the soaked beans hard in fresh water for 30 minutes and drain; meanwhile brown the chorizo in a heavy pot until it renders, then lift out and reserve.",
       "Sweat the onion, garlic, and pepper in the fat until soft.",
       "Add the paprika, tomatoes, drained beans, and stock.",
       "Simmer 90 min until the beans are creamy, then return the chorizo and cook 20 min more.",
       "Mash a few beans to thicken and season well."
     ],
-    "p": "Beans and chorizo are the everyday side of the Basque boarding-house table in Nevada. Salt the beans only near the end, as early salt keeps the skins tough, and let the chorizo fat flavor the whole pot from the start."
+    "p": "Beans and chorizo are the everyday side of the Basque boarding-house table in Nevada. Salt early if you like, since salt softens bean skins (it is acid, as in the tomatoes, that keeps them firm), and let the chorizo fat flavor the whole pot from the start. Raw red kidney beans carry a lectin, phytohaemagglutinin, that causes sharp stomach upset and that only a real boil destroys, so soak them, throw the soak water away and boil them hard in fresh water for at least 30 minutes (the FDA's advice) before the simmer. In a slow cooker, do that boil on the stove first: a low setting never gets the beans hot enough."
   },
   {
     "n": "Nevada Picon Punch",
@@ -21729,7 +21729,7 @@
       "Uncover for the last 30 min so the liquid reduces to a thick sauce.",
       "Salt only at the end and season with pepper."
     ],
-    "p": "The chuckwagon fed cattle drives out of Cheyenne and Casper, and beans were the daily bread of the trail. Salt them at the end, early salt keeps the skins tough, and finish uncovered so the pot liquor thickens to a glaze."
+    "p": "The chuckwagon fed cattle drives out of Cheyenne and Casper, and beans were the daily bread of the trail. Early salt softens the skins rather than toughening them (molasses and sugar are what keep beans firm); finish uncovered so the pot liquor thickens to a glaze."
   },
   {
     "n": "Rocky Mountain Oysters",

@@ -1508,7 +1508,7 @@
       },
       {
         "kind": "item",
-        "text": "Thyme, bay, garlic"
+        "text": "Thyme, bay, garlic, salt"
       }
     ],
     "steps": [
@@ -1527,7 +1527,7 @@
         "estimated": true
       },
       {
-        "text": "Deglaze with wine, add stock and herbs; return chicken, simmer 45–60 min.",
+        "text": "Deglaze with wine and boil until reduced by half, then add stock, herbs and salt; return chicken, simmer 45–60 min, until the thickest part of a thigh reads at least 74C (165F) and the meat gives at the bone.",
         "durationSec": 3600,
         "handsOnSec": 240,
         "unattendedSec": 3600,
@@ -11962,7 +11962,7 @@
     "ingredients": [
       {
         "kind": "item",
-        "text": "500g dried red kidney beans, soaked"
+        "text": "500g dried red kidney beans, soaked at least 5 hours or overnight"
       },
       {
         "kind": "item",
@@ -11974,7 +11974,7 @@
       },
       {
         "kind": "item",
-        "text": "Bay, thyme, cayenne, black + white pepper"
+        "text": "Bay, thyme, cayenne, black + white pepper, salt"
       },
       {
         "kind": "item",
@@ -11983,18 +11983,18 @@
     ],
     "steps": [
       {
-        "text": "Sweat the trinity; add garlic, seasoning, beans, hock, water to cover well.",
-        "durationSec": null,
+        "text": "Pour off the soak water, cover the beans with fresh water, boil hard for 30 minutes and drain; meanwhile sweat the trinity, then add garlic and seasoning.",
+        "durationSec": 1800,
         "handsOnSec": 240,
-        "unattendedSec": 0,
+        "unattendedSec": 1800,
         "estimated": true
       },
       {
-        "text": "Simmer 2–3 hours until beans surrender.",
+        "text": "Add the beans, hock and water to cover well; simmer 2–3 hours until beans surrender, then taste and salt, as the hock gives up its own.",
         "durationSec": 10800,
-        "handsOnSec": 0,
+        "handsOnSec": 240,
         "unattendedSec": 10800,
-        "estimated": false
+        "estimated": true
       },
       {
         "text": "Mash a cupful against the pot wall to cream the gravy.",
@@ -12011,11 +12011,12 @@
         "estimated": true
       }
     ],
-    "note": "Monday food: it simmers while you live your life; the dish exists because Monday was wash day in New Orleans and the beans minded themselves while the laundry didn't. Creaminess comes from the mash, not from cream: a cupful of beans crushed against the pot wall thickens the gravy from inside. The smoked hock is the seasoning engine; give it the full simmer. Louis Armstrong signed his letters 'Red beans and ricely yours', which is all the endorsement a recipe ever needs.",
+    "note": "Monday food: it simmers while you live your life; the dish exists because Monday was wash day in New Orleans and the beans minded themselves while the laundry didn't. Creaminess comes from the mash, not from cream: a cupful of beans crushed against the pot wall thickens the gravy from inside. The smoked hock is the seasoning engine; give it the full simmer. Louis Armstrong signed his letters 'Red beans and ricely yours', which is all the endorsement a recipe ever needs. Raw red kidney beans carry a lectin, phytohaemagglutinin, that causes sharp stomach upset and that only a real boil destroys, so soak them, throw the soak water away and boil them hard in fresh water for at least 30 minutes (the FDA's advice) before the simmer. In a slow cooker, do that boil on the stove first: a low setting never gets the beans hot enough.",
     "equipment": [],
     "techniques": [
       "Searing: the hard crust",
       "Sweating aromatics: soft, never browned",
+      "Salted water & the float test",
       "Mashing & puréeing"
     ],
     "flavor": {
@@ -12847,7 +12848,7 @@
         "estimated": true
       }
     ],
-    "note": "Born at Brennan's in 1951, when New Orleans was the port where the bananas landed and the restaurant needed a dessert for a customs official named Foster. If you flambé: long lighter, pan off the burner, nothing you love above the pan, and know that skipping the flame entirely still leaves caramel, rum and butter doing all the real work; the fire burns off showmanship, not flavor. One minute per side keeps the bananas intact. Cold ice cream is non-negotiable: the dish IS the temperature clash.",
+    "note": "Born at Brennan's in 1951, when New Orleans was the port where the bananas landed and Owen Brennan asked for a new dessert for a dinner honouring his friend Richard Foster, chairman of the New Orleans Crime Commission, for whom it is named. If you flambé: long lighter, pan off the burner, nothing you love above the pan, and know that skipping the flame entirely still leaves caramel, rum and butter doing all the real work; the fire burns off showmanship, not flavor. One minute per side keeps the bananas intact. Cold ice cream is non-negotiable: the dish IS the temperature clash.",
     "equipment": [],
     "techniques": [
       "Flambé",
@@ -13075,7 +13076,7 @@
         "estimated": true
       }
     ],
-    "note": "Grated pear is Korea's ancient meat tenderizer: enzymes plus sweetness in one ingredient; the calpains in Asian pear soften the shaved beef while its sugar feeds the caramelization. Freeze the beef an hour first: firm meat shaves into the paper-thin slices the marinade needs. Then the crucial pan discipline: thin batches in a blazing pan, because crowded bulgogi boils in its own marinade and arrives gray. 'Fire meat' is the name; earn it.",
+    "note": "Grated pear is Korea's ancient meat tenderizer: enzymes plus sweetness in one ingredient; a protein-cutting enzyme in Asian pear, a cysteine protease, softens the shaved beef while its sugar feeds the caramelization. Freeze the beef an hour first: firm meat shaves into the paper-thin slices the marinade needs. Then the crucial pan discipline: thin batches in a blazing pan, because crowded bulgogi boils in its own marinade and arrives gray. 'Fire meat' is the name; earn it.",
     "equipment": [
       "Grater / zester"
     ],
@@ -18514,7 +18515,7 @@
     "ingredients": [
       {
         "kind": "item",
-        "text": "250g dried kidney beans (the 'peas'), soaked, or 2 cans"
+        "text": "250g dried kidney beans (the 'peas'), soaked at least 5 hours, or 2 cans"
       },
       {
         "kind": "item",
@@ -18535,10 +18536,10 @@
     ],
     "steps": [
       {
-        "text": "Simmer beans in coconut milk and water with aromatics until tender.",
-        "durationSec": null,
+        "text": "Pour off the soak water, boil dried beans hard in fresh water for 30 minutes and drain (tins skip this); simmer them in coconut milk and water with aromatics until tender.",
+        "durationSec": 1800,
         "handsOnSec": 240,
-        "unattendedSec": 0,
+        "unattendedSec": 1800,
         "estimated": true
       },
       {
@@ -18563,17 +18564,17 @@
         "estimated": true
       }
     ],
-    "note": "The unbroken scotch bonnet perfumes without punishing: floated whole on the pot, it gives its fruit-forward aroma and keeps its violence to itself, provided nobody bursts it; Sunday dinner across Jamaica is measured against this pot. The 'peas' are kidney beans, and the coconut milk they simmer in becomes the rice's cooking liquid, which is the whole flavor scheme. Lid on, lowest heat, no stirring, no peeking, pilaf discipline with an island accent.",
+    "note": "The unbroken scotch bonnet perfumes without punishing: floated whole on the pot, it gives its fruit-forward aroma and keeps its violence to itself, provided nobody bursts it; Sunday dinner across Jamaica is measured against this pot. The 'peas' are kidney beans, and the coconut milk they simmer in becomes the rice's cooking liquid, which is the whole flavor scheme. Lid on, lowest heat, no stirring, no peeking, pilaf discipline with an island accent. Dried beans need their soak water thrown away and a hard 30 minute boil in fresh water before they meet the coconut milk: raw kidney beans carry a lectin that only a real boil destroys.",
     "equipment": [],
     "techniques": [],
     "flavor": {
       "tags": [
-        "fiery",
         "rich",
+        "fiery",
         "warm-spiced",
         "aromatic"
       ],
-      "sentence": "Leads with real fire that builds and stays, richness that coats and comforts, opening aromatic and staying there."
+      "sentence": "Leads with richness that coats and comforts, real fire that builds and stays, opening aromatic and staying there."
     },
     "pairingId": 18,
     "films": {
@@ -35141,7 +35142,7 @@
       },
       {
         "kind": "item",
-        "text": "1 onion; 3 garlic cloves"
+        "text": "1 onion; 3 garlic cloves; salt"
       },
       {
         "kind": "item",
@@ -35158,8 +35159,8 @@
     ],
     "steps": [
       {
-        "text": "Simmer beans until fully soft, 1.5 h; drain, keeping a cup of the liquor.",
-        "durationSec": 18000,
+        "text": "Pour off the soak water, cover the beans with fresh water, boil hard for 30 minutes, then simmer until fully soft, about 1 h more; drain, keeping a cup of the liquor.",
+        "durationSec": 1800,
         "handsOnSec": 240,
         "unattendedSec": 5400,
         "estimated": true
@@ -35172,7 +35173,7 @@
         "estimated": true
       },
       {
-        "text": "Crush half the beans roughly in the pot; leave half whole; fold in onion, walnut paste, garlic, and liquor to a thick rumble.",
+        "text": "Crush half the beans roughly in the pot; leave half whole; fold in onion, walnut paste, garlic, liquor and salt to taste to a thick rumble.",
         "durationSec": null,
         "handsOnSec": 240,
         "unattendedSec": 0,
@@ -35186,9 +35187,10 @@
         "estimated": true
       }
     ],
-    "note": "Georgia cooks with walnuts the way France cooks with cream: lobio is beans elevated to a national dish by that one idea plus blue fenugreek, the spice nowhere else uses. Half-crushed, half-whole is the texture law; and lobio with pickles and corn bread is a supra (feast) table in miniature.",
+    "note": "Georgia cooks with walnuts the way France cooks with cream: lobio is beans elevated to a national dish by that one idea plus blue fenugreek, the spice nowhere else uses. Half-crushed, half-whole is the texture law; and lobio with pickles and corn bread is a supra (feast) table in miniature. Raw red kidney beans carry a lectin, phytohaemagglutinin, that causes sharp stomach upset and that only a real boil destroys, so soak them, throw the soak water away and boil them hard in fresh water for at least 30 minutes (the FDA's advice) before the simmer. In a slow cooker, do that boil on the stove first: a low setting never gets the beans hot enough.",
     "equipment": [],
     "techniques": [
+      "Salted water & the float test",
       "Keeping the cooking liquid",
       "Soaking dried goods back to life"
     ],
@@ -41353,11 +41355,11 @@
         "estimated": true
       },
       {
-        "text": "Crawfish in; return to a boil for 3 minutes ONLY, then kill the fire.",
+        "text": "Pick over the crawfish and throw away any that are dead; live ones in; return to a boil for 3 minutes ONLY, then kill the fire.",
         "durationSec": 180,
-        "handsOnSec": 180,
+        "handsOnSec": 420,
         "unattendedSec": 0,
-        "estimated": false
+        "estimated": true
       },
       {
         "text": "THE SOAK is the recipe: 20–30 min off heat; they sink as they drink the spice. Taste one at 15 min. Dump the basket down the table; no plates; pinch the tail, suck the head.",
@@ -41932,7 +41934,7 @@
         "estimated": true
       }
     ],
-    "note": "The king cake calendar is real: it appears on Epiphany and vanishes at midnight when Lent begins, and eating one in July marks you as a tourist or a rebel. The baby (baby Jesus, by way of a mid-century plastics vendor) assigns the next cake's buyer, an engine of perpetual cake. Purple, green and gold have meant justice, faith and power since Rex declared it in 1872; the cake is a parade you can eat.",
+    "note": "The king cake calendar is real: it appears on Epiphany and vanishes at midnight when Lent begins, and eating one in July marks you as a tourist or a rebel. The baby (baby Jesus, by way of a mid-century plastics vendor) assigns the next cake's buyer, an engine of perpetual cake. Rex took purple, green and gold as Carnival colours in 1872 and gave them their meanings, justice, faith and power, with its 1892 parade, The Symbolism of Colors; the cake is a parade you can eat.",
     "equipment": [
       "Grater / zester"
     ],
@@ -59682,7 +59684,7 @@
         "estimated": true
       }
     ],
-    "note": "These beans named the city (Boston, the Bean Town) and molasses came up from the Caribbean trade that Boston's ships ran, its slight bitterness keeping six hours of sugar from cloying. Navy beans, salt pork, an onion, and an oven you're not in a hurry to reclaim. Never salt early; salt toughens bean skins and adds an hour. Saturday beans with brown bread was the Puritan rhythm (cooked before the Sabbath, eaten without labor), and the pot still keeps that schedule happily.",
+    "note": "These beans named the city (Boston, the Bean Town) and molasses came up from the Caribbean trade that Boston's ships ran, its slight bitterness keeping six hours of sugar from cloying. Navy beans, salt pork, an onion, and an oven you're not in a hurry to reclaim. Salt early if you like, because salt softens bean skins; it is the molasses and sugar that keep these beans whole and firm through the long bake. Saturday beans with brown bread was the Puritan rhythm (cooked before the Sabbath, eaten without labor), and the pot still keeps that schedule happily.",
     "equipment": [],
     "techniques": [
       "Soaking dried goods back to life"
@@ -70486,7 +70488,7 @@
         "estimated": true
       },
       {
-        "text": "Salt only at the end: salting early keeps the skins tough.",
+        "text": "Taste and salt at the end, once the pork has given up its own; early salt does not toughen bean skins, it softens them.",
         "durationSec": null,
         "handsOnSec": 240,
         "unattendedSec": 0,
@@ -77070,7 +77072,7 @@
         "estimated": true
       }
     ],
-    "note": "Conecuh County sausage is Alabama's smoky pride, hickory-smoked in the same small town since 1947, and a pot of white beans is its natural home; the sausage seasons the whole pot the way a hock would, with more snap. Salt only near the end: early salt keeps the bean skins tough for hours, the oldest bean law there is. Sear a few slices to lay on top of the finished bowl. Cornbread alongside, because Alabama and West Virginia agree on at least that much.",
+    "note": "Conecuh County sausage is Alabama's smoky pride, hickory-smoked in the same small town since 1947, and a pot of white beans is its natural home; the sausage seasons the whole pot the way a hock would, with more snap. The old law says to salt only near the end, but it is wrong: salt softens bean skins, so season early and check again once the sausage has given up its own. Sear a few slices to lay on top of the finished bowl. Cornbread alongside, because Alabama and West Virginia agree on at least that much.",
     "equipment": [],
     "techniques": [
       "Sweating aromatics: soft, never browned",
@@ -96502,7 +96504,7 @@
         "estimated": true
       }
     ],
-    "note": "Beans and cornbread fed the Dust Bowl and never left the Oklahoma table. Salt the beans only at the end, early salt keeps the skins tough, and cook uncovered enough that the pot liquor thickens.",
+    "note": "Beans and cornbread fed the Dust Bowl and never left the Oklahoma table. Early salt softens bean skins rather than toughening them, so the reason to taste late is the salt the hock gives up; cook uncovered enough that the pot liquor thickens.",
     "equipment": [
       "Skillet"
     ],
@@ -100695,7 +100697,7 @@
       },
       {
         "kind": "item",
-        "text": "500g dried pinto or red beans, soaked"
+        "text": "500g dried pinto or red beans, soaked at least 5 hours, soak water thrown away"
       },
       {
         "kind": "item",
@@ -100728,10 +100730,10 @@
     ],
     "steps": [
       {
-        "text": "Brown the chorizo in a heavy pot until it renders; lift out and reserve.",
-        "durationSec": null,
+        "text": "Boil the soaked beans hard in fresh water for 30 minutes and drain; meanwhile brown the chorizo in a heavy pot until it renders, then lift out and reserve.",
+        "durationSec": 1800,
         "handsOnSec": 240,
-        "unattendedSec": 0,
+        "unattendedSec": 1800,
         "estimated": true
       },
       {
@@ -100763,7 +100765,7 @@
         "estimated": true
       }
     ],
-    "note": "Beans and chorizo are the everyday side of the Basque boarding-house table in Nevada. Salt the beans only near the end, as early salt keeps the skins tough, and let the chorizo fat flavor the whole pot from the start.",
+    "note": "Beans and chorizo are the everyday side of the Basque boarding-house table in Nevada. Salt early if you like, since salt softens bean skins (it is acid, as in the tomatoes, that keeps them firm), and let the chorizo fat flavor the whole pot from the start. Raw red kidney beans carry a lectin, phytohaemagglutinin, that causes sharp stomach upset and that only a real boil destroys, so soak them, throw the soak water away and boil them hard in fresh water for at least 30 minutes (the FDA's advice) before the simmer. In a slow cooker, do that boil on the stove first: a low setting never gets the beans hot enough.",
     "equipment": [],
     "techniques": [
       "Sweating aromatics: soft, never browned",
@@ -105262,7 +105264,7 @@
         "estimated": true
       }
     ],
-    "note": "The chuckwagon fed cattle drives out of Cheyenne and Casper, and beans were the daily bread of the trail. Salt them at the end, early salt keeps the skins tough, and finish uncovered so the pot liquor thickens to a glaze.",
+    "note": "The chuckwagon fed cattle drives out of Cheyenne and Casper, and beans were the daily bread of the trail. Early salt softens the skins rather than toughening them (molasses and sugar are what keep beans firm); finish uncovered so the pot liquor thickens to a glaze.",
     "equipment": [
       "Dutch oven"
     ],
@@ -150098,10 +150100,10 @@
         "estimated": true
       },
       {
-        "text": "Tip the herbs onto the meat, add the drained beans and the water, and pierce each dried lime twice with a skewer before dropping it in.",
-        "durationSec": null,
+        "text": "Boil the drained beans hard in fresh water for 30 minutes and drain; tip the herbs onto the meat, add the beans and the 1.2 L water, and pierce each dried lime twice with a skewer before dropping it in.",
+        "durationSec": 1800,
         "handsOnSec": 240,
-        "unattendedSec": 0,
+        "unattendedSec": 1800,
         "estimated": true
       },
       {
@@ -150119,7 +150121,7 @@
         "estimated": true
       }
     ],
-    "note": "Frying the herbs down is what makes the stew dark and oily rather than grassy; raw herbs give a soup the colour of pond water. Fenugreek is the exception and about a tenth of the herb weight, added at the very end: the dry leaf has no moisture to protect it, scorches in seconds, and scorched fenugreek turns the whole pot bitter. Pierce the dried limes rather than splitting them, since the harshest bitterness sits in the seeds.",
+    "note": "Frying the herbs down is what makes the stew dark and oily rather than grassy; raw herbs give a soup the colour of pond water. Fenugreek is the exception and about a tenth of the herb weight, added at the very end: the dry leaf has no moisture to protect it, scorches in seconds, and scorched fenugreek turns the whole pot bitter. Pierce the dried limes rather than splitting them, since the harshest bitterness sits in the seeds. Raw red kidney beans carry a lectin, phytohaemagglutinin, that causes sharp stomach upset and that only a real boil destroys, so soak them, throw the soak water away and boil them hard in fresh water for at least 30 minutes (the FDA's advice) before the simmer. In a slow cooker, do that boil on the stove first: a low setting never gets the beans hot enough.",
     "equipment": [],
     "techniques": [
       "Searing: the hard crust",
@@ -150489,10 +150491,10 @@
     ],
     "steps": [
       {
-        "text": "Simmer the drained chickpeas and kidney beans in the water until they crush easily between finger and thumb, adding the lentils for the last 25 minutes.",
-        "durationSec": 1500,
+        "text": "Boil the drained kidney beans hard in fresh water for 30 minutes and drain, then simmer them with the drained chickpeas in the 2.5 L water until they crush easily between finger and thumb, adding the lentils for the last 25 minutes.",
+        "durationSec": 1800,
         "handsOnSec": 1500,
-        "unattendedSec": 0,
+        "unattendedSec": 1800,
         "estimated": false
       },
       {
@@ -150531,7 +150533,7 @@
         "estimated": true
       }
     ],
-    "note": "Two things go in off the boil. Kashk is soured, dried whey whose proteins already sit near the point where acid drops them out of suspension, so a rolling boil curdles it into chalky grains and greys the soup. Dried mint has no water in it to buy you time and blackens to something acrid in about five seconds over direct heat, so pull the oil off the flame and let residual heat do the work.",
+    "note": "Two things go in off the boil. Kashk is soured, dried whey whose proteins already sit near the point where acid drops them out of suspension, so a rolling boil curdles it into chalky grains and greys the soup. Dried mint has no water in it to buy you time and blackens to something acrid in about five seconds over direct heat, so pull the oil off the flame and let residual heat do the work. The kidney beans get their own hard boil first, at least 30 minutes by the FDA's advice, because raw they carry a lectin that a gentle simmer or a slow cooker on low does not destroy.",
     "equipment": [],
     "techniques": [
       "Reducing a sauce",
@@ -192803,10 +192805,10 @@
     ],
     "steps": [
       {
-        "text": "Simmer the drained beans in the water with the auyama until a bean crushes to cream between finger and thumb and the pumpkin has fallen apart, about an hour.",
-        "durationSec": null,
+        "text": "Boil the drained beans hard in fresh water for 30 minutes and drain, then simmer them in the 1.2 L water with the auyama until a bean crushes to cream between finger and thumb and the pumpkin has fallen apart, about an hour.",
+        "durationSec": 1800,
         "handsOnSec": 240,
-        "unattendedSec": 0,
+        "unattendedSec": 1800,
         "estimated": true
       },
       {
@@ -192838,7 +192840,7 @@
         "estimated": true
       }
     ],
-    "note": "Auyama is the thickener, not flour. Its pectin and starch disperse as the flesh collapses and carry the sauce as a glossy, pourable suspension. Judge it one notch looser than you want, because the beans keep drinking as they stand; a sauce that ribbons in the pot is paste by the time it reaches the rice. Loosen with bean liquid only, since water dilutes the seasoning with it.",
+    "note": "Auyama is the thickener, not flour. Its pectin and starch disperse as the flesh collapses and carry the sauce as a glossy, pourable suspension. Judge it one notch looser than you want, because the beans keep drinking as they stand; a sauce that ribbons in the pot is paste by the time it reaches the rice. Loosen with bean liquid only, since water dilutes the seasoning with it. Small red beans are kidney bean kin and carry the same raw lectin, so the soak water goes and they boil hard before anything gentle; in a slow cooker, boil them on the stove first.",
     "equipment": [],
     "techniques": [
       "Frying the paste until the oil splits",
@@ -220211,14 +220213,14 @@
     ],
     "steps": [
       {
-        "text": "Soak the beans overnight in cold water, drain, then simmer them 15 minutes in fresh water with the rind, hock and clouted onion. Keep that liquid.",
-        "durationSec": 900,
+        "text": "Soak the beans overnight in cold water, drain, then cover with fresh water and boil hard for 30 minutes with the rind, hock and clouted onion, skimming. Keep that liquid.",
+        "durationSec": 1800,
         "handsOnSec": 240,
-        "unattendedSec": 900,
+        "unattendedSec": 1800,
         "estimated": true
       },
       {
-        "text": "Brown the shoulder, sausages and diced belly in the duck fat in unhurried batches, taking each piece out at the colour of a chestnut. The confit legs stay pale. Refrigerate the browned sausages and the confit legs while the pot bakes: they do not go in until the last stage, and warm browned mince left on the bench for two hours is the worst hold in the dish.",
+        "text": "Brown the shoulder and diced belly in the duck fat in unhurried batches, taking each piece out at the colour of a chestnut. The confit legs stay pale. Keep the sausages raw and the confit legs together in the fridge while the pot bakes: they do not go in until the last stage, and a part-cooked sausage held for two hours is a breeding ground.",
         "durationSec": null,
         "handsOnSec": 240,
         "unattendedSec": 0,
@@ -220232,7 +220234,7 @@
         "estimated": true
       },
       {
-        "text": "Press the sausages and duck legs down into the beans, wipe the rim clean, and cook uncovered for 90 minutes more, pushing the skin under the surface each time it firms and topping up with the reserved bean liquid, then with hot stock once that is gone, whenever the beans look dry.",
+        "text": "Brown the sausages in a little duck fat until chestnut all over and at once press them and the duck legs down into the beans, so they finish cooking without a pause; wipe the rim clean, and cook uncovered for 90 minutes more, pushing the skin under the surface each time it firms and topping up with the reserved bean liquid, then with hot stock once that is gone, whenever the beans look dry.",
         "durationSec": 5400,
         "handsOnSec": 240,
         "unattendedSec": 5400,
@@ -220243,6 +220245,8 @@
     "equipment": [],
     "techniques": [
       "Confit",
+      "Salted water & the float test",
+      "Skimming: foam, fat and a clear broth",
       "Soaking dried goods back to life"
     ],
     "flavor": {
@@ -220299,7 +220303,8 @@
       "Clove"
     ],
     "judgedBy": [
-      "soaking-dried-goods-back-to-life"
+      "soaking-dried-goods-back-to-life",
+      "skimming-foam-fat-and-a-clear-broth"
     ]
   },
   {
@@ -222418,7 +222423,7 @@
         "estimated": true
       },
       {
-        "text": "Colour them gently in the butter and oil with the lardons and shallots over medium heat, turning often, because mustard scorches in a fierce pan, then lift the two saddle pieces out onto a plate and leave the legs in the pan.",
+        "text": "Colour them gently in the butter and oil with the lardons and shallots over medium heat, turning often, because mustard scorches in a fierce pan, then lift the two saddle pieces out, put them in the fridge and leave the legs in the pan.",
         "durationSec": null,
         "handsOnSec": 240,
         "unattendedSec": 0,
@@ -222446,7 +222451,7 @@
         "estimated": true
       }
     ],
-    "note": "A rabbit is two different meats on one carcass. The hind legs are collagen rich and want 45 minutes at a bare simmer; the saddle is a fast lean muscle that is wrung out by 71C (160F), so it leaves the pan at 65C (149F), clear of the 63C (145F) whole cut standard and short of the ruin. Cook them together throughout and one of them is always wrong. Mustard's pungency is a volatile oil that boils off and leaves bitterness, so half goes in early for body and half off the heat for the edge.",
+    "note": "A rabbit is two different meats on one carcass. The hind legs are collagen rich and want 45 minutes at a bare simmer; the saddle is a fast lean muscle that is wrung out by 71C (160F), so it leaves the pan at 65C (149F), clear of the 63C (145F) for 15 seconds that the FDA Food Code asks of a whole cut of farmed rabbit in a restaurant, and short of the ruin. The USDA tells home cooks 71C (160F): cook to that at home, and for anyone frail, pregnant or very young. Cook them together throughout and one of them is always wrong. Mustard's pungency is a volatile oil that boils off and leaves bitterness, so half goes in early for body and half off the heat for the edge.",
     "equipment": [],
     "techniques": [
       "The bare simmer: holding liquid below the boil"
