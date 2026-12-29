@@ -4012,7 +4012,7 @@
 			"fr": "andouille",
 			"say": "ahn-DOO-yuh",
 			"gender": "f",
-			"usage": "Louisiana andouille is a smoked pork sausage, coarser than the French chitterling sausage",
+			"usage": "Louisiana andouille is a smoked pork sausage, spicier than the French chitterling sausage",
 			"lexicon": "tasso-and-cajun-andouille"
 		},
 		{
@@ -6613,7 +6613,7 @@
 		{
 			"id": "french-meat-cuts-laraignee",
 			"group": "meat-cuts",
-			"en": "prized small cut beside the rump",
+			"en": "small cut beside the rump",
 			"fr": "l'araignée",
 			"say": "a-ray-NYAY",
 			"gender": "f"
@@ -6916,8 +6916,7 @@
 			"en": "duck breast from a fattened duck",
 			"fr": "le magret",
 			"say": "ma-GRAY",
-			"gender": "m",
-			"lexicon": "duck-prosciutto-magret-seche"
+			"gender": "m"
 		},
 		{
 			"id": "french-poultry-game-loie",
