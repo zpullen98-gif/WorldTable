@@ -25,7 +25,7 @@
 					"paras": [
 						"Kitchens teach five mother sauces: espagnole, velouté, béchamel, tomate and hollandaise. Escoffier's Le Guide Culinaire (1903) named four grandes sauces de base, the first four, and set hollandaise among the warm emulsified sauces, fat and liquid held as one smooth sauce. Carême, earlier, counted espagnole, velouté, allemande and béchamel.",
 						"The French classics. Hollandaise is egg yolk and butter, sharpened with lemon or a vinegar reduction. Built on a vinegar, shallot and tarragon reduction it becomes béarnaise; with tomato paste folded in, béarnaise becomes Choron; with glace de viande, a syrupy meat glaze, it becomes Foyot. The brown family gives marchand de vin, the wine merchant's sauce: red wine and brown stock, in New Orleans often bound with a roux, flour cooked in fat. The butter sauces give beurre blanc, cold butter whisked into a sharp wine and shallot reduction, with no yolk.",
-						"The Creole side. Creole sauce is the city's tomato sauce on the holy trinity of onion, celery and green pepper, carrying tasso on the shrimp and grits. New Orleans barbecue sauce is a buttery, peppery pan sauce in the barbecue shrimp style, not smoky and not tomato, on the Louisiana Oysters. The past BBQ Lobster carried one in the same style, and a chive rémoulade, a cold spiced sauce, came with the past Crawfish Meat Pies; see their past plates.",
+						"The Creole side. Creole sauce is the city's tomato sauce on the holy trinity of onion, celery and green pepper, carrying tasso on the shrimp and grits. New Orleans barbecue sauce is a buttery, peppery pan sauce in the barbecue shrimp style, not smoky and not tomato, on the Louisiana Oysters. The past BBQ Lobster had one too. A cold chive rémoulade comes with the Crawfish Meat Pies.",
 						"The bistro and the bar. A mustard cream sauce, shallot, wine and cream with mustard stirred in off the heat, on the Poussin; brown butter, cooked until its milk solids toast nutty, as a warm vinaigrette on the Crab Claws; a gastrique, caramel loosened with vinegar, made with Crystal hot sauce for the Popcorn Shrimp; and the Creole Caesar's dressing, an emulsion in the Caesar way with smoked oysters taking anchovy's usual briny role. Mignonette, shallot in vinegar with cracked pepper, was once on the past Grand Isle Jewel Oysters.",
 						"The sweet sauces. A crème anglaise, the stirred pouring custard, made with sweetened condensed milk for the Pineapple Tarte Tatin; a whiskey caramel on the bread pudding; and the Foster's blond caramel of butter and brown sugar, lit with rum at the table."
 					]
@@ -39,7 +39,7 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"The pecan bordelaise on the Pecan Gulf Fish needs a question first, because bordelaise names two sauces: in the French kitchen a red wine sauce with shallot, demi-glace, a glossy reduced brown sauce, and bone marrow; in New Orleans usually a garlic butter with parsley. Confirm which with the kitchen before you pair a wine: a red wine sauce changes the bottle.",
+						"The pecan bordelaise of the earlier fish plate needed a question, because bordelaise names two sauces: in the French kitchen a red wine sauce with shallot, demi-glace, a glossy reduced brown sauce, and bone marrow; in New Orleans usually a garlic butter with parsley. It left on 13 December 2026; the Pecan Redfish has a chermoula, a North African herb sauce.",
 						"The Brennan's sauces folio sets six of the menu's sauces side by side, classic studies, not photographs of our plates: hollandaise pale yellow; béarnaise flecked with tarragon; Choron soft coral; Foyot tan from its glaze; marchand de vin glossy red-brown; beurre blanc ivory. Learn them by colour."
 					]
 				},
@@ -94,9 +94,9 @@
 					"fix": "Call it a buttery, peppery New Orleans BBQ sauce, a pan sauce in the barbecue shrimp style."
 				},
 				{
-					"fault": "Promising which bordelaise the Pecan Gulf Fish carries",
-					"cause": "Bordelaise names a French red wine sauce and a New Orleans garlic butter.",
-					"fix": "Confirm with the kitchen before describing it or pairing a wine."
+					"fault": "Promising a bordelaise on the Pecan Redfish",
+					"cause": "The pecan bordelaise was on the earlier plate; the sauce now is a pecan chermoula.",
+					"fix": "Name the chermoula, and ask the kitchen what goes into it."
 				},
 				{
 					"fault": "Pairing the wine to the protein",
@@ -151,7 +151,7 @@
 					"components": [
 						"Pecan bordelaise"
 					],
-					"how": "The pecan bordelaise is most likely the New Orleans garlic butter with toasted pecans rather than the French red wine sauce; confirm with the kitchen before pairing a wine."
+					"how": "The earlier plate’s pecan bordelaise, served until 13 December 2026, was most likely the New Orleans garlic butter with toasted pecans rather than the French red wine sauce."
 				},
 				{
 					"dish": "d-bqznncn6",
@@ -186,7 +186,7 @@
 					"components": [
 						"Chive rémoulade"
 					],
-					"how": "The Crawfish Meat Pies at the Roost, past since November 2026, came with a chive rémoulade, cool, tangy and herby against hot pastry; which rémoulade style it followed, the kitchen could say."
+					"how": "The Crawfish Meat Pies at the Roost come with a chive rémoulade, cool, tangy and herby against hot pastry; which rémoulade style it follows, the kitchen can say."
 				},
 				{
 					"dish": "d-5f1lj940",
@@ -333,8 +333,8 @@
 				},
 				{
 					"stem": "bordelaise",
-					"front": "Why is the pecan bordelaise the sauce to confirm?",
-					"back": "Bordelaise names two sauces, the French red wine sauce and the New Orleans garlic butter. Ask the kitchen which it is before pairing a wine."
+					"front": "Which pecan sauce is on the Pecan Redfish now?",
+					"back": "A pecan chermoula, a North African herb and spice sauce; the pecan bordelaise was on the earlier plate, until 13 December 2026."
 				},
 				{
 					"stem": "sauce-first",
@@ -425,14 +425,14 @@
 				},
 				{
 					"stem": "q-bordelaise",
-					"q": "Before pairing a wine with the Pecan Gulf Fish, what should a server confirm with the kitchen?",
-					"answer": "Which bordelaise it carries",
+					"q": "A guest asks what sauce comes with the Pecan Redfish. What do you name?",
+					"answer": "A pecan chermoula",
 					"distractors": [
-						"How long the fish was aged",
-						"Which farm grew the pecans",
-						"Whether the crab is local"
+						"A pecan bordelaise",
+						"A sauce Choron",
+						"A marchand de vin"
 					],
-					"why": "Bordelaise can mean a French red wine sauce or a New Orleans garlic butter, and a red wine sauce changes the bottle.",
+					"why": "The Pecan Redfish carries a carrot emulsion and a pecan chermoula; the bordelaise belonged to the earlier plate, until 13 December 2026.",
 					"teaches": "bordelaise"
 				},
 				{
@@ -2525,50 +2525,50 @@
 		{
 			"stem": "pecan-gulf-fish",
 			"slug": "pecan-gulf-fish",
-			"title": "Pecan Gulf Fish",
-			"say": "pih-KAHN GULF FISH",
+			"title": "Pecan Redfish",
+			"say": "pih-KAHN RED-fish",
 			"level": 2,
 			"kind": "dish",
-			"summary": "A breakfast and lunch main course: the Gulf fish of the day topped with Louisiana lump crab, with a pecan bordelaise, cauliflower purée and wilted collard greens. Today's fish, which bordelaise, and every nut or shellfish question are settled with the kitchen.",
-			"guest": "Our Pecan Gulf Fish is today's local catch, topped with Louisiana lump crab, with a nutty pecan bordelaise, a silky cauliflower purée and wilted collard greens.",
+			"summary": "A breakfast and lunch main course at $41: the day’s Gulf catch with a carrot emulsion, braised chicory and a pecan chermoula. Today’s fish, the herbs, and every nut or dairy question are settled with the kitchen.",
+			"guest": "Our Pecan Redfish is today’s Gulf catch with a sweet carrot emulsion, braised chicory and a nutty, herby pecan chermoula.",
 			"sections": [
 				{
 					"key": "what",
 					"paras": [
-						"The Pecan Gulf Fish is the Gulf fish plate of the breakfast and lunch menu: the day's catch topped with Louisiana lump crab, sauced with a pecan bordelaise and set over a cauliflower purée and wilted collard greens. It eats lighter than the egg dishes but still satisfies: nutty, buttery and sweet from the crab, with earthy greens.",
-						"Two things make it a Chef de Partie dish. The fish changes with what the boats bring, so it is learned at lineup, never guessed. And bordelaise means two different sauces: in a French kitchen a red wine sauce, in a New Orleans dining room usually a garlic butter. Which one the kitchen means changes the wine you pour."
+						"The Pecan Redfish is the fish plate of the breakfast and lunch menu, at $41: the day’s Gulf catch with a carrot emulsion, braised chicory and a pecan chermoula. It eats lighter than the egg dishes but still satisfies: sweet carrot, a gentle bitterness from the chicory, and a bright, nutty herb sauce.",
+						"Two things make it a Chef de Partie dish. The fish changes with what the boats bring, so it is learned at lineup, never guessed. And the plate’s three parts are three techniques: an emulsion, a braise and a chermoula, a sauce most guests have not met, so you must be able to say it in one breath."
 					]
 				},
 				{
 					"key": "how",
 					"paras": [
-						"Gulf fish means the day's catch, drum, sheepshead, snapper, grouper, triggerfish, speckled trout and others, from flaky to firm. A fillet is usually sautéed: a wide pan and a little fat hot before it goes in, the presentation side down first, left alone to colour, turned once and finished gently. Many kitchens dust it with flour first, the meunière way, for a golden crust. Thin fillets take 2 to 3 minutes in all, most of it on the first side; thick ones finish in the oven. FDA guidance cooks fish to 63°C (145°F), opaque and flaking. Our kitchen's preparation is learned at lineup.",
-						"Lump crab is the large, sweet body meat of the blue crab, sold already cooked, so it is only warmed, in a little butter or under the salamander, the kitchen's overhead grill; cooked again it turns stringy and loses its sweetness. Pecans toast quickly: spread on a tray in an oven at about 175°C (347°F) for 6 to 10 minutes, stirred once, until fragrant and a shade darker. A minute more and they turn bitter.",
-						"A New Orleans bordelaise is garlic and parsley in butter, often with olive oil, spooned hot over fish or bread; a pecan version works toasted pecans into it. The French bordelaise is another sauce entirely: red wine and shallot reduced with demi-glace, brown sauce reduced until glossy, and finished with bone marrow. A cauliflower purée is usually simmered in milk and cream and blended until velvety, lighter than potato, and collards wilted quickly keep a little chew."
+						"Gulf fish means the day’s catch, drum, sheepshead, snapper, grouper, triggerfish, speckled trout and others, from flaky to firm. A fillet is usually sautéed: a wide pan and a little fat hot before it goes in, the presentation side down first, left alone to colour, turned once and finished gently. Many kitchens dust it with flour first, the meunière way, for a golden crust. Thin fillets take 2 to 3 minutes in all, most of it on the first side; thick ones finish in the oven. FDA guidance cooks fish to 63°C (145°F), opaque and flaking. Our kitchen’s preparation is learned at lineup.",
+						"An emulsion is a smooth sauce in which fat and a watery liquid hold together; here the carrot gives it body, colour and sweetness. A carrot emulsion can be bound with butter, cream, oil or egg, and the menu does not say which, so ask. Chicory is the broad name for a family of bitter leaves, endive and radicchio among them; braising softens the leaf and mellows the bitterness. It is the leaf, not the roasted root in New Orleans coffee.",
+						"Chermoula is a North African herb and spice marinade and relish, traditionally served with fish. A common version is coriander, parsley, garlic, cumin, paprika, lemon juice and olive oil. Ours is printed as a pecan chermoula; which herbs, which spices and how much heat are the kitchen’s to say. Pecans toast quickly, at about 175°C (347°F) for 6 to 10 minutes, and a minute more turns them bitter."
 					]
 				},
 				{
 					"key": "family",
 					"paras": [
-						"New Orleans cooks have long put the pecan where French recipes put the almond. The praline became a pecan sweet, and fish à la meunière with almonds, amandine, found Louisiana cousins in pecan butter sauces and pecan-crusted fillets on menus across the city. The pecan is native to Louisiana and the Mississippi valley, rich, buttery and softer than an almond, which is why it melts so readily into a butter sauce."
+						"New Orleans cooks have long put the pecan where French recipes put the almond. The praline became a pecan sweet, and fish à la meunière with almonds, amandine, found Louisiana cousins in pecan butter sauces and pecan-crusted fillets on menus across the city. The pecan is native to Louisiana and the Mississippi valley, rich, buttery and softer than an almond. Here it takes a North African road, into a chermoula."
 					]
 				},
 				{
 					"key": "faults",
 					"paras": [
-						"This plate fails on timing. A pan not hot enough sticks and steams instead of colouring the fish, and a fillet left too long dries and falls apart. Lump crab cooked twice turns stringy, pecans a minute too long turn bitter, and garlic browned in butter held too hot turns acrid. A loose purée weeps water across the plate: cook it down."
+						"This plate fails on timing and balance. A pan not hot enough sticks and steams instead of colouring the fish, and a fillet left too long dries and falls apart. A carrot emulsion held too hot can split, under-braised chicory stays harshly bitter, and pecans a minute too long turn the chermoula bitter."
 					]
 				},
 				{
 					"key": "brennans",
 					"paras": [
-						"On our plate the fish is the Gulf fish of the day, likely sautéed or pan-roasted to order, so know it and its preparation before service: every table will ask. The crab is Louisiana lump crab, warmed gently. The pecan bordelaise most likely belongs to the New Orleans garlic butter family, with toasted pecans worked into the butter, but that is a reading, not a recipe: confirm with the kitchen which bordelaise it is before pairing wine. Beneath sit the cauliflower purée and wilted collards, not the long-simmered Southern pot."
+						"On our plate the fish is the Gulf catch of the day, likely sautéed or pan-roasted to order, so know it and its preparation before service: every table will ask. With it come the carrot emulsion, the braised chicory and the pecan chermoula. The earlier plate, the Pecan Gulf Fish with lump crab, a pecan bordelaise, cauliflower purée and collard greens at $38, was served until 13 December 2026 and has its own past entry. No shellfish is printed now; the service note and the kitchen settle any allergy question."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"Offer it to a guest who wants fish at midday, something lighter than eggs, or the local catch: name today's fish first, then the crab. Do not confuse it with the Gulf Fish en Papillote at dinner, steamed in a banana leaf. This one plate carries fish, crab, pecans and very likely butter, so every allergen question, tree nuts and shellfish above all, goes to the service note and the kitchen before the order is placed. With a garlic butter bordelaise, a creamy, fresh Chardonnay suits; if today's sauce is red wine based, a light red Burgundy takes its place."
+						"Offer it to a guest who wants fish at midday, something lighter than eggs, or the local catch: name today’s fish first, then the carrot and the pecan chermoula. Do not confuse it with the Redfish en Papillote at dinner, steamed in a banana leaf. This plate carries fish and tree nuts, and an emulsion may hold butter, cream or egg, so every allergen question goes to the service note and the kitchen before the order is placed. Pour the Albariño first; the Gainey Chardonnay is the richer white."
 					]
 				}
 			],
@@ -2601,19 +2601,19 @@
 					"fix": "Heat the pan first, lay the fillet away from you and wait until it releases before turning."
 				},
 				{
-					"fault": "Stringy, dull crab",
-					"cause": "Lump crab cooked again instead of warmed.",
-					"fix": "Warm it gently in a little butter or under the salamander, just to heat."
+					"fault": "Split carrot emulsion",
+					"cause": "Held too hot, or the fat added faster than it could be taken in.",
+					"fix": "Hold it warm, never boiling, and whisk it back with a spoonful of warm liquid."
+				},
+				{
+					"fault": "Harsh, bitter chicory",
+					"cause": "Braised too briefly to mellow the leaf.",
+					"fix": "Braise gently until tender through, and season with a little acid and salt."
 				},
 				{
 					"fault": "Bitter pecans",
 					"cause": "Toasted a minute too long.",
 					"fix": "Toast a fresh batch, watching closely; pull them at fragrant and a shade darker."
-				},
-				{
-					"fault": "Acrid garlic butter",
-					"cause": "The garlic browned in butter held too hot.",
-					"fix": "Keep the butter warm, not frying; make a fresh batch if the garlic has coloured."
 				}
 			],
 			"brennans": [
@@ -2623,22 +2623,20 @@
 						"Gulf fish of the day",
 						"Sautéing fish"
 					],
-					"how": "The fish is the day's Gulf catch, likely sautéed or pan-roasted to order; learn today's fish and its preparation at lineup, because every table will ask."
+					"how": "The fish is the day’s Gulf catch, likely sautéed or pan-roasted to order; learn today’s fish and its preparation at lineup, because every table will ask."
 				},
 				{
 					"dish": "d-1bvercoh",
 					"components": [
-						"Pecan bordelaise",
 						"Pecans"
 					],
-					"how": "Most likely the New Orleans garlic butter family with toasted pecans, not the French red wine sauce; confirm with the kitchen which bordelaise it is before pairing wine."
+					"how": "The pecans go into the chermoula, a North African herb and spice sauce; the herbs, spices and heat are the kitchen’s to say, and every nut question goes to the kitchen."
 				}
 			],
 			"seeAlso": {
 				"entries": [
-					"bordelaise",
+					"past-pecan-gulf-fish",
 					"pecans",
-					"blue-crab",
 					"gulf-fish",
 					"amandine",
 					"meuniere",
@@ -2652,13 +2650,9 @@
 				],
 				"lexicon": [
 					"pecan",
-					"collard-greens",
-					"cauliflower",
-					"crab-vocabulary",
 					"toasting-nuts-seeds-grains-and-coconut"
 				],
 				"recipes": [
-					"braised-collard-greens",
 					"sole-meuniere"
 				],
 				"plates": [
@@ -2673,22 +2667,18 @@
 					"fd_0038"
 				],
 				"components": [
-					"Pecan bordelaise",
 					"Gulf fish of the day",
-					"Pecans",
-					"Louisiana blue crab and lump crabmeat"
+					"Pecans"
 				],
 				"terms": [
-					"methods-pureed",
-					"vegetables-collardgreens",
 					"methods-wilted"
 				]
 			},
 			"sources": [
 				{
-					"title": "Brennan’s, Breakfast & Lunch menu",
+					"title": "Brennan’s, Breakfast & Lunch menu (read 29 December 2026)",
 					"url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
-					"asOf": "2026-10-12"
+					"asOf": "2026-12-29"
 				},
 				{
 					"title": "Selecting and Serving Fresh and Frozen Seafood Safely, US Food and Drug Administration",
@@ -2696,36 +2686,36 @@
 					"asOf": "2026-10-12"
 				},
 				{
-					"title": "Blue Crab, NOAA Fisheries",
-					"url": "https://www.fisheries.noaa.gov/species/blue-crab",
-					"asOf": "2026-10-12"
+					"title": "Chermoula, Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Chermoula",
+					"asOf": "2026-12-13"
 				}
 			],
 			"cards": [
 				{
 					"stem": "plate",
-					"front": "What is on the Pecan Gulf Fish plate?",
-					"back": "The Gulf fish of the day topped with Louisiana lump crab, a pecan bordelaise, cauliflower purée and wilted collard greens."
+					"front": "What is on the Pecan Redfish plate?",
+					"back": "The day’s Gulf catch with a carrot emulsion, braised chicory and a pecan chermoula, $41 at breakfast and lunch."
 				},
 				{
 					"stem": "fish-of-day",
 					"front": "What does Gulf fish mean on our menu?",
-					"back": "The day's catch, not one species: drum, sheepshead, snapper, trout and others. Learn today's fish and preparation at lineup."
+					"back": "The day’s catch, not one species: drum, sheepshead, snapper, trout and others. Learn today’s fish and preparation at lineup."
 				},
 				{
 					"stem": "two-bordelaises",
-					"front": "What are the two sauces called bordelaise?",
-					"back": "The French one is red wine and shallot reduced with demi-glace and bone marrow; in New Orleans it usually means garlic butter."
+					"front": "What is a chermoula?",
+					"back": "A North African marinade and relish of herbs and spices, traditionally served with fish; ours is printed as a pecan chermoula."
 				},
 				{
 					"stem": "confirm",
-					"front": "Why confirm the bordelaise with the kitchen before pairing wine?",
-					"back": "A garlic butter calls for a creamy white such as Chardonnay; a red wine sauce calls for a light red, so the sauce decides the bottle."
+					"front": "Why ask the kitchen about the carrot emulsion before answering a diet question?",
+					"back": "The page prints no more than its name, and an emulsion can be bound with butter, cream, oil or egg."
 				},
 				{
 					"stem": "lump",
-					"front": "How is lump crab handled on the plate?",
-					"back": "It is already cooked, so it is only warmed gently; cooked again, it turns stringy and loses its sweetness."
+					"front": "What is the chicory on the Pecan Redfish?",
+					"back": "A bitter leaf of the endive and radicchio family, braised until soft; not the roasted root in New Orleans coffee."
 				},
 				{
 					"stem": "saute",
@@ -2744,18 +2734,18 @@
 				},
 				{
 					"stem": "ingredients-line",
-					"front": "Which ingredients on this one plate must every guest hear about?",
-					"back": "Fish, crab, pecans and very likely butter: tree nut and shellfish questions go to the service note and the kitchen before ordering."
+					"front": "Which things on the Pecan Redfish does a server name before asking the kitchen about an allergy?",
+					"back": "Fish and pecans, and an emulsion that may hold butter, cream or egg: send it to the service note and the kitchen before ordering."
 				},
 				{
 					"stem": "not-papillote",
-					"front": "How is the Pecan Gulf Fish told apart from the Gulf Fish en Papillote?",
-					"back": "The pecan fish is the breakfast and lunch plate, with a pecan bordelaise; the papillote is the dinner fish steamed in a banana leaf with olives and sorghum. Both carry crab and nuts, so send every allergen question to the kitchen."
+					"front": "How is the Pecan Redfish told apart from the Redfish en Papillote?",
+					"back": "The pecan plate is breakfast and lunch, with a chermoula and carrot emulsion; the papillote is the dinner fish in a banana leaf with crab and olives."
 				},
 				{
 					"stem": "collards",
-					"front": "How do our collard greens differ from the Southern pot?",
-					"back": "They are wilted quickly and keep a little chew, not the long-simmered Southern pot; how they are seasoned is a question for the kitchen."
+					"front": "What has left the plate since the earlier Pecan Gulf Fish?",
+					"back": "Since 13 December 2026 the lump crab, pecan bordelaise, cauliflower purée and collards are gone; no shellfish is printed, and allergy questions go to the kitchen."
 				},
 				{
 					"stem": "fish-temp",
@@ -2766,38 +2756,38 @@
 			"questions": [
 				{
 					"stem": "q-bordelaise",
-					"q": "In a New Orleans dining room, what does bordelaise usually mean?",
-					"answer": "A garlic butter, often with parsley",
+					"q": "What kind of sauce is a chermoula?",
+					"answer": "A North African herb and spice relish",
 					"distractors": [
-						"A red wine sauce with bone marrow",
-						"A tomato sauce with the trinity",
-						"A cream sauce with mushrooms"
+						"A French red wine sauce with marrow",
+						"A New Orleans garlic butter sauce",
+						"A cream sauce thickened with a roux"
 					],
-					"why": "The French bordelaise is red wine, shallot, demi-glace and marrow; in New Orleans the word usually names a garlic butter spooned over fish or bread.",
+					"why": "Chermoula comes from North Africa: herbs and spices, often with garlic, lemon and oil, traditionally for fish. Ours is made with pecans.",
 					"teaches": "two-bordelaises"
 				},
 				{
 					"stem": "q-confirm",
-					"q": "The kitchen says today's pecan bordelaise is the New Orleans garlic butter. Which wine style suits it?",
-					"answer": "A creamy, fresh Chardonnay",
+					"q": "Which wine does the house pour first with the Pecan Redfish?",
+					"answer": "The Albariño, a dry white",
 					"distractors": [
-						"A big, tannic Cabernet Sauvignon",
+						"A big Cabernet Sauvignon",
 						"A sweet Mosel Auslese",
 						"A fortified Banyuls"
 					],
-					"why": "A garlic and pecan butter wants a white with texture and acidity, such as Chardonnay; were it the French red wine bordelaise, a light red Burgundy would take its place.",
+					"why": "The dry, salty-bright Albariño suits the herbs of the chermoula and the bitter chicory; the Gainey Chardonnay is the richer white.",
 					"teaches": "confirm"
 				},
 				{
 					"stem": "q-lump",
-					"q": "Lump crab goes on the fish at the pass. How should it be handled?",
-					"answer": "Warmed gently, never recooked",
+					"q": "A guest asks what the chicory on the plate is. What do you say?",
+					"answer": "A braised bitter leaf, like endive",
 					"distractors": [
-						"Boiled for 10 minutes to cook it",
-						"Fried until crisp and golden",
-						"Served straight from the fridge"
+						"Roasted root ground for coffee",
+						"A sweet green pea purée",
+						"A pickled Louisiana pepper"
 					],
-					"why": "Picked lump crab is sold cooked; warming keeps it sweet and whole, while cooking it again turns it stringy.",
+					"why": "Chicory here is the leaf, braised until soft; the roasted root of the same family is what goes into New Orleans coffee.",
 					"teaches": "lump"
 				},
 				{
@@ -2850,27 +2840,144 @@
 				},
 				{
 					"stem": "q-ingredients-line",
-					"q": "The dish's name says pecan and Gulf fish. Which ingredient on the plate does the name leave out, though every guest must hear about it?",
-					"answer": "The Louisiana lump crab",
+					"q": "Which printed item on the Pecan Redfish is the tree nut to name, before asking the kitchen?",
+					"answer": "The pecans in the chermoula",
 					"distractors": [
-						"The cauliflower purée",
-						"The wilted collard greens",
-						"The toasted pecans"
+						"The carrot in the emulsion",
+						"The braised chicory leaves",
+						"The day’s Gulf catch"
 					],
-					"why": "The name says pecan and fish, but lump crab crowns the plate; name the crab, the pecans and the fish, and send every allergen question to the service note and the kitchen.",
+					"why": "Pecans are tree nuts; name them, name the fish, and send every allergen question to the service note and the kitchen.",
 					"teaches": "ingredients-line"
 				},
 				{
 					"stem": "q-not-papillote",
-					"q": "How is the Pecan Gulf Fish told apart from the Gulf Fish en Papillote?",
-					"answer": "The daytime plate, with a pecan bordelaise",
+					"q": "How is the Pecan Redfish told apart from the Redfish en Papillote?",
+					"answer": "The daytime plate, with a chermoula",
 					"distractors": [
-						"The dinner plate, steamed in a banana leaf",
+						"The dinner plate, in a banana leaf",
 						"The dinner plate, with olives and sorghum",
 						"A breakfast fish under hollandaise"
 					],
-					"why": "The pecan fish is the breakfast and lunch plate with a pecan bordelaise; the papillote is the dinner fish steamed in a banana leaf with olives and sorghum. Both carry crab.",
+					"why": "The pecan plate is breakfast and lunch, with carrot emulsion, chicory and chermoula; the papillote is the dinner fish with crab, olives and sorghum.",
 					"teaches": "not-papillote"
+				}
+			]
+		},
+		{
+			"stem": "past-pecan-gulf-fish",
+			"slug": "past-pecan-gulf-fish",
+			"title": "Past plate: Pecan Gulf Fish",
+			"say": "pih-KAHN GULF FISH",
+			"level": 2,
+			"kind": "dish",
+			"summary": "The earlier breakfast and lunch fish plate, served until 13 December 2026 at $38: the day’s Gulf catch with Louisiana lump crab, a pecan bordelaise, cauliflower purée and wilted collard greens.",
+			"guest": "The earlier Pecan Gulf Fish was the day’s catch with lump crab, a nutty pecan bordelaise, cauliflower purée and wilted collard greens.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"The Pecan Gulf Fish was the Gulf fish plate of the breakfast and lunch menu until 13 December 2026, at $38: the day’s catch topped with Louisiana lump crab, sauced with a pecan bordelaise and set over a cauliflower purée and wilted collard greens. The Pecan Redfish replaced it. It ate nutty, buttery and sweet from the crab, with earthy greens."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"Lump crab was warmed gently, never cooked again. A New Orleans bordelaise is garlic and parsley in butter, and a pecan version works toasted pecans into it; the French bordelaise is another sauce, red wine and shallot reduced with demi-glace and finished with marrow. A cauliflower purée was usually simmered in milk and cream and blended smooth, and wilted collards kept a little chew. The house read its bordelaise as the New Orleans butter kind; that was a reading, not a recipe."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"The plate is past: offer the Pecan Redfish, which prints no crab. A creamy, fresh Chardonnay was the pour with a garlic butter bordelaise, and a light red Burgundy was the alternative for a red wine one."
+					]
+				}
+			],
+			"brennans": [
+				{
+					"dish": "d-1bvercoh",
+					"components": [
+						"Pecan bordelaise",
+						"Pecans"
+					],
+					"how": "The earlier plate, served until 13 December 2026, carried a pecan bordelaise; the Pecan Redfish on the menu now has a pecan chermoula instead."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"pecan-gulf-fish",
+					"bordelaise",
+					"blue-crab"
+				],
+				"components": [
+					"Pecan bordelaise"
+				]
+			},
+			"sources": [
+				{
+					"title": "Brennan’s, Breakfast & Lunch menu",
+					"url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
+					"asOf": "2026-10-12"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what-it-was",
+					"front": "What was on the earlier Pecan Gulf Fish plate?",
+					"back": "Until 13 December 2026: the day’s catch with lump crab, a pecan bordelaise, cauliflower purée and wilted collard greens, at $38."
+				},
+				{
+					"stem": "replaced",
+					"front": "What replaced the earlier Pecan Gulf Fish?",
+					"back": "The Pecan Redfish, with a carrot emulsion, braised chicory and a pecan chermoula; no crab is printed on it."
+				},
+				{
+					"stem": "bordelaise",
+					"front": "Which bordelaise did the earlier plate most likely carry?",
+					"back": "The New Orleans kind, garlic butter with toasted pecans, not the French red wine sauce; it was a reading, never a printed recipe."
+				},
+				{
+					"stem": "crab",
+					"front": "How was the lump crab handled on the earlier plate?",
+					"back": "It was already cooked, so it was only warmed gently; cooked again, it turns stringy and loses its sweetness."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-crab",
+					"q": "What topped the earlier Pecan Gulf Fish, a question for the kitchen if a guest has an allergy?",
+					"answer": "Louisiana lump crab",
+					"distractors": [
+						"Gulf brown shrimp",
+						"Crawfish tails",
+						"Fried oysters"
+					],
+					"why": "Lump crab crowned the plate until 13 December 2026; the Pecan Redfish on the menu now prints none.",
+					"teaches": "what-it-was"
+				},
+				{
+					"stem": "q-now",
+					"q": "A guest remembers crab on our pecan fish. What do you say?",
+					"answer": "The plate changed; it has no crab now",
+					"distractors": [
+						"It still comes with lump crab",
+						"Crab is served on request only",
+						"It never carried any crab at all"
+					],
+					"why": "The earlier plate carried lump crab until 13 December 2026; the Pecan Redfish has a carrot emulsion, chicory and chermoula.",
+					"teaches": "replaced"
+				},
+				{
+					"stem": "q-sauce",
+					"q": "What sauce did the earlier plate carry?",
+					"answer": "A pecan bordelaise",
+					"distractors": [
+						"A pecan chermoula",
+						"A Choron sauce",
+						"A marchand de vin"
+					],
+					"why": "The earlier plate’s sauce was a pecan bordelaise; the chermoula belongs to the Pecan Redfish that replaced it.",
+					"teaches": "bordelaise"
 				}
 			]
 		},
@@ -3257,7 +3364,7 @@
 				{
 					"key": "service",
 					"paras": [
-						"Say it as shah-toh-bree-AHN, ess-pan-YOL and frah-skah-REL-lee. Describe it simply: the tender centre cut of the tenderloin for two, under a deep, savoury French brown sauce, with small rustic pasta pieces finished in butter. The fall training sheet called the plate the Chateau Espagnole and printed a 340 g (12 oz) cut; the menu prints no weight. The pairing is the Moulin d'Issan Bordeaux Supérieur 2021, polished and cedary, at $16 the glass; without alcohol, ask the bar. Questions about the stock, the roux, the egg in the pasta or anything else in the pan go to the kitchen."
+						"Say it as shah-toh-bree-AHN, ess-pan-YOL and frah-skah-REL-lee. Describe it simply: the tender centre cut of the tenderloin for two, under a deep, savoury French brown sauce, with small rustic pasta pieces finished in butter. The fall training sheet earlier called the plate the Chateau Espagnole and printed a 340 g (12 oz) cut; the menu prints no weight. The pairing is the Moulin d'Issan Bordeaux Supérieur 2021, polished and cedary, at $16 the glass; without alcohol, ask the bar. Questions about the stock, the roux, the egg in the pasta or anything else in the pan go to the kitchen."
 					]
 				}
 			],
@@ -5140,9 +5247,9 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"Steam and fierce heat. The Gulf Fish en Papillote is the classical parcel in banana leaf instead of paper, sealed and baked, classically in a hot oven around 205°C (400°F) for 10 to 15 minutes, so the fish steams in its own juices, here with crab, sorghum, olives, tomato and Marcona almonds. The Blackened Tofu takes Paul Prudhomme's method from K-Paul's, around 1980, onto local tofu: a spice crust charred dark in a minute or two a side in a dry cast-iron pan heated past smoking. Prudhomme dipped his fish in butter first, so ask the kitchen before anyone says vegan.",
+						"Steam and fierce heat. The Redfish en Papillote is the classical parcel in banana leaf instead of paper, sealed and baked, classically in a hot oven around 205°C (400°F) for 10 to 15 minutes, so the fish steams in its own juices, here with crab, sorghum, olives, tomato and Marcona almonds. The Blackened Tofu takes Paul Prudhomme's method from K-Paul's, around 1980, onto local tofu: a spice crust charred dark in a minute or two a side in a dry cast-iron pan heated past smoking. Prudhomme dipped his fish in butter first, so ask the kitchen before anyone says vegan.",
 						"Fat, fast and slow. The Poussin à la Moutarde is a Cornish hen soaked in a sweet tea brine of strong black tea, sugar and salt, coated and fried until the skin is crisp and the thickest part of the thigh reads 74°C (165°F), then sauced with a Burgundian mustard cream, the mustard stirred in off the heat so it keeps its bite; how long it brines and how it is fried are chef questions. The Rohan (ROH-han) duck leg is confit, cooked slowly under fat and crisped for the Duck Confit Waffle: describe the method, and promise no house times.",
-						"The roasting pan and the spice shelf. The Rohan breast is scored and started skin down in a cold or moderate pan so its fat renders slowly and the skin crisps, then finished in the oven, rested and sliced pink, with cane syrup-glazed peaches. The Creole Hanger Steak carries the housemade Creole spice, a pepita persillade of parsley, garlic and toasted pumpkin seeds, and Madeira-glazed broccolini. South Louisiana Rice Dressing folds rice into seasoned minced meat browned with the trinity, often bound with a little roux or gravy, cousin to dirty rice.",
+						"The roasting pan and the spice shelf. The Rohan breast is scored and started skin down in a cold or moderate pan so its fat renders slowly and the skin crisps, then finished in the oven, rested and sliced pink, with cane syrup-glazed brûléed satsuma. The Creole Hanger Steak carries the housemade Creole spice, a pepita persillade of parsley, garlic and toasted pumpkin seeds, and Madeira-glazed broccolini. South Louisiana Rice Dressing folds rice into seasoned minced meat browned with the trinity, often bound with a little roux or gravy, cousin to dirty rice.",
 						"The pastry kitchen. The New Orleans Bread Pudding is bread baked in custard, under a whiskey caramel. The Snickers is a milk chocolate Bavarian cream, crème anglaise usually set with gelatine and lightened with whipped cream, with a caramel custard; for a guest who avoids gelatine, the kitchen confirms. The Lemon Tart wears a cooked meringue, Italian or Swiss, toasted with a torch. The Pineapple Tarte Tatin is the upside-down tart: classically the fruit is caramelised in butter and sugar in the pan, covered with puff pastry, baked and turned out so the pastry sits beneath. The puff pastry is laminated, raised by steam from its butter; the sweetened condensed anglaise is a pouring custard, never boiled.",
 						"Smaller touches carry methods too: the children's Gulf fish, simply sautéed and turned once. The past tartare cannoli, Blackberry Trifle and Creole Tomato Tostada are told whole in their own entries."
 					]
@@ -5270,7 +5377,7 @@
 						"Roasting a duck breast",
 						"Louisiana cane syrup"
 					],
-					"how": "On the dinner tasting the Rohan breast is roasted with its fat rendered and its skin crisp, served pink, with cane syrup-glazed peaches and candied hazelnuts; confirm the kitchen's doneness at lineup."
+					"how": "On the dinner tasting the Rohan breast is roasted with its fat rendered and its skin crisp, served pink, with cane syrup-glazed brûléed satsuma and candied hazelnuts; confirm the kitchen's doneness at lineup."
 				},
 				{
 					"dish": "d-vbtv3rru",
@@ -5442,7 +5549,7 @@
 				},
 				{
 					"stem": "papillote",
-					"front": "How is the Gulf Fish en Papillote cooked?",
+					"front": "How is the Redfish en Papillote cooked?",
 					"back": "Sealed in a banana leaf rather than paper and baked, so the fish steams in its own juices with crab, olives, tomato and almonds."
 				},
 				{
@@ -5499,7 +5606,7 @@
 			"questions": [
 				{
 					"stem": "q-papillote",
-					"q": "What wraps the Gulf Fish en Papillote at Brennan's?",
+					"q": "What wraps the Redfish en Papillote at Brennan's?",
 					"answer": "A banana leaf",
 					"distractors": [
 						"Parchment paper",
@@ -5610,30 +5717,30 @@
 		{
 			"stem": "past-crawfish-meat-pies",
 			"slug": "past-crawfish-meat-pies",
-			"title": "Past plate: Crawfish Meat Pies",
+			"title": "Crawfish Meat Pies",
 			"say": "As it reads: Crawfish Meat Pies.",
 			"level": 1,
 			"kind": "dish",
-			"summary": "A past snack, off the Bubbles at Brennan's list since the menu of 29 November 2026: savoury meat pies filled with crawfish, served in the Roost Bar with a chive rémoulade for dipping, at $16, a Louisiana bar snack made for bubbles.",
-			"guest": "The Crawfish Meat Pies, now past, were savoury crawfish in pastry with a cool, tangy chive rémoulade for dipping, a Louisiana snack made for bubbles.",
+			"summary": "A Roost Bar snack on the Bubbles at Brennan’s list at $16: savoury meat pies filled with crawfish, served with a chive rémoulade for dipping. They were off the menu for a few weeks and are back.",
+			"guest": "Our Crawfish Meat Pies are savoury crawfish in pastry with a cool, tangy chive rémoulade for dipping, a Louisiana snack made for bubbles.",
 			"sections": [
 				{
 					"key": "what",
 					"paras": [
-						"The past Crawfish Meat Pies were the most Louisiana snack on the Bubbles at Brennan's list: savoury meat pies filled with crawfish, served with a chive rémoulade for dipping, in the Roost Bar and the courtyard, at $16. They were off the menu from 29 November 2026. They were the house's crawfish dish, since the menu carried no étouffée, and no crawfish plate is on the menu now.",
-						"They followed Louisiana's meat pie tradition, best known from Natchitoches, said NAK-uh-tish, where a fried half-moon of pastry holds seasoned meat, and crawfish pie is the one Hank Williams sang about in Jambalaya in 1952. The menu never printed Louisiana for the crawfish, nor the pastry, the filling or the number in an order, so each was a question for the kitchen; whether they were fried or baked was a lineup question."
+						"The Crawfish Meat Pies are the most Louisiana snack on the Bubbles at Brennan’s list: savoury meat pies filled with crawfish, served with a chive rémoulade for dipping, in the Roost Bar and the courtyard, at $16. They were off the menu printed on 29 November 2026 and were back by 29 December 2026. They are served at the Bubbles meal only, and they are the house’s crawfish dish, since the menu carries no étouffée.",
+						"They follow Louisiana’s meat pie tradition, best known from Natchitoches, said NAK-uh-tish, where a fried half-moon of pastry holds seasoned meat, and crawfish pie is the one Hank Williams sang about in Jambalaya in 1952. The menu does not print Louisiana for the crawfish, nor the pastry, the filling or the number in an order, so each is a question for the kitchen; whether they are fried or baked is a lineup question."
 					]
 				},
 				{
 					"key": "family",
 					"paras": [
-						"The past dip was a chive rémoulade, cool, tangy and herby against the hot pastry. The menu never printed the recipe, so whether it leaned French, white and herby, or New Orleans, pink with paprika and hot, was the kitchen's to say, as was anything about egg, mustard, shellfish or heat in it. Rémoulade is also one of the five New Orleans sauces the courtyard turtles are named for, beside Ravigote, Bordelaise, Mignonette and Cocktail."
+						"The dip is a chive rémoulade, cool, tangy and herby against the hot pastry. The menu does not print the recipe, so whether it leans French, white and herby, or New Orleans, pink with paprika and hot, is the kitchen’s to say, as is anything about egg, mustard, shellfish or heat in it. Rémoulade is also one of the five New Orleans sauces the courtyard turtles are named for, beside Ravigote, Bordelaise, Mignonette and Cocktail."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"While they were on, the server said cool, tangy and herby for the dip, and sent every question about the filling, the crawfish or the sauce to the kitchen, because how the filling was made was never printed and the menu did not say Louisiana. The pairing was the Pierre Sparr rosé or the house Champagne, bubbles and acid for pastry and rémoulade. If a guest asks for the pies now, say they have left the menu, and ask the kitchen before describing any crawfish dish."
+						"Say cool, tangy and herby for the dip, and send every question about the filling, the crawfish or the sauce to the kitchen, because how the filling is made is not printed and the menu does not say Louisiana. Pour the Pierre Sparr rosé or the house Champagne: bubbles and acid for pastry and rémoulade. Remember the meal: they are on the Bubbles list, not at breakfast, lunch or dinner. A guest who wants crawfish at another meal has no plate to order, so say when the pies are served."
 					]
 				}
 			],
@@ -5645,7 +5752,7 @@
 						"Chive rémoulade",
 						"Crawfish"
 					],
-					"how": "Crawfish filled the Roost's Crawfish Meat Pies, savoury pies in Louisiana's meat pie tradition, served with a chive rémoulade until the snack left the menu in November 2026; whether the tail meat was Louisiana crawfish was a question for the kitchen."
+					"how": "Crawfish fill the Roost’s Crawfish Meat Pies, savoury pies in Louisiana’s meat pie tradition, served with a chive rémoulade on the Bubbles list; whether the tail meat is Louisiana crawfish is a question for the kitchen."
 				}
 			],
 			"seeAlso": {
@@ -5658,49 +5765,69 @@
 			},
 			"sources": [
 				{
-					"title": "Brennan's, Bubbles at Brennan's menu",
+					"title": "Brennan’s, Bubbles at Brennan’s menu (read 29 December 2026)",
 					"url": "https://www.brennansneworleans.com/menus/bubbles-at-brennans/",
-					"asOf": "2026-10-23"
+					"asOf": "2026-12-29"
 				}
 			],
 			"cards": [
 				{
 					"stem": "what-it-was",
-					"front": "What were the past Crawfish Meat Pies at Brennan's?",
-					"back": "A past Roost Bar snack: savoury crawfish pies with a chive rémoulade for dipping, $16 on the Bubbles at Brennan's list until 29 November 2026."
+					"front": "What are the Crawfish Meat Pies at Brennan’s?",
+					"back": "A Roost Bar snack on the Bubbles at Brennan’s list: savoury crawfish pies with a chive rémoulade for dipping, $16."
 				},
 				{
 					"stem": "remoulade",
-					"front": "What dip came with the past Crawfish Meat Pies?",
-					"back": "Once, a chive rémoulade, cool, tangy and herby against the hot pastry; the recipe was never printed, so the kitchen said which style it was."
+					"front": "What dip comes with the Crawfish Meat Pies?",
+					"back": "A chive rémoulade, cool, tangy and herby against the hot pastry; the recipe is not printed, so the kitchen says which style it is."
 				},
 				{
 					"stem": "tradition",
-					"front": "Which tradition did the past meat pies follow?",
-					"back": "Louisiana's meat pies, best known from Natchitoches, where a fried half-moon of pastry holds seasoned meat."
+					"front": "Which tradition do our meat pies follow?",
+					"back": "Louisiana’s meat pies, best known from Natchitoches, where a fried half-moon of pastry holds seasoned meat."
 				},
 				{
 					"stem": "kitchen",
-					"front": "What did the menu never print about the past Crawfish Meat Pies?",
-					"back": "Louisiana for the crawfish, the pastry, the filling and the number in an order, so each was a question for the kitchen."
+					"front": "What does the menu not print about the Crawfish Meat Pies?",
+					"back": "Louisiana for the crawfish, the pastry, the filling and the number in an order, so each is a question for the kitchen."
+				},
+				{
+					"stem": "when",
+					"front": "At which meal are the Crawfish Meat Pies served?",
+					"back": "At Bubbles at Brennan’s only, in the Roost Bar and the courtyard, not at breakfast, lunch or dinner."
+				},
+				{
+					"stem": "gap",
+					"front": "Have the Crawfish Meat Pies always been on the list this winter?",
+					"back": "No: they were off the menu printed on 29 November 2026 and were back by 29 December 2026."
+				},
+				{
+					"stem": "pour",
+					"front": "What do you pour with the Crawfish Meat Pies?",
+					"back": "The Pierre Sparr rosé or the house Champagne: bubbles and acid cut the pastry and the rémoulade."
+				},
+				{
+					"stem": "jambalaya",
+					"front": "Which song made crawfish pie famous?",
+					"back": "Hank Williams’s Jambalaya of 1952, which sings of crawfish pie."
 				}
 			],
 			"questions": [
 				{
 					"stem": "q-dip",
-					"q": "Which sauce once came with the Crawfish Meat Pies at Brennan's?",
-					"answer": "Once, a chive rémoulade",
+					"q": "Which sauce comes with the Crawfish Meat Pies at Brennan’s?",
+					"answer": "A chive rémoulade",
 					"distractors": [
 						"A Crystal gastrique",
 						"A tarragon béarnaise",
 						"A smoked oyster dressing"
 					],
-					"why": "The pies, past since November 2026, were served with a chive rémoulade for dipping; the gastrique belongs to the Popcorn Shrimp.",
+					"why": "The pies are served with a chive rémoulade for dipping; the gastrique belongs to the Popcorn Shrimp.",
 					"teaches": "remoulade"
 				},
 				{
 					"stem": "q-tradition",
-					"q": "Which town's fried half-moon pies is Louisiana's meat pie tradition best known from?",
+					"q": "Which town’s fried half-moon pies is Louisiana’s meat pie tradition best known from?",
 					"answer": "Natchitoches",
 					"distractors": [
 						"Lafayette",
@@ -5712,15 +5839,51 @@
 				},
 				{
 					"stem": "q-kitchen",
-					"q": "A guest asks where the crawfish in the past pies came from. What was the honest answer?",
-					"answer": "The menu did not say; ask the kitchen",
+					"q": "A guest asks where the crawfish in the pies come from. What is the honest answer?",
+					"answer": "The menu does not say; ask the kitchen",
 					"distractors": [
 						"Always Louisiana tails",
 						"Imported tails only",
-						"Farmed in Texas"
+						"Farmed tails from Texas"
 					],
-					"why": "The menu never printed Louisiana for the crawfish, so the origin was a question for the kitchen.",
+					"why": "The menu does not print Louisiana for the crawfish, so the origin is a question for the kitchen.",
 					"teaches": "kitchen"
+				},
+				{
+					"stem": "q-when",
+					"q": "A guest at dinner asks for the Crawfish Meat Pies. What do you say?",
+					"answer": "They are on the Bubbles list only",
+					"distractors": [
+						"They come with every dinner main",
+						"They are a breakfast starter",
+						"They have left every menu for good"
+					],
+					"why": "The pies are printed on the Bubbles at Brennan’s list, in the Roost Bar and the courtyard, and on no other menu.",
+					"teaches": "when"
+				},
+				{
+					"stem": "q-pour",
+					"q": "Which pour does the house suggest with the Crawfish Meat Pies?",
+					"answer": "Sparkling rosé or Champagne",
+					"distractors": [
+						"A heavy Cabernet Sauvignon",
+						"A sweet tawny Port",
+						"A creamy milk punch"
+					],
+					"why": "Bubbles and acid cut fried or baked pastry and a rich dip: the Pierre Sparr rosé or the house Champagne.",
+					"teaches": "pour"
+				},
+				{
+					"stem": "q-jambalaya",
+					"q": "Which 1952 song sings of crawfish pie?",
+					"answer": "Jambalaya",
+					"distractors": [
+						"Blueberry Hill",
+						"Jolie Blonde",
+						"Big Mamou"
+					],
+					"why": "Hank Williams’s song Jambalaya, of 1952, names crawfish pie, the pie Louisiana knows best.",
+					"teaches": "jambalaya"
 				}
 			]
 		},
@@ -6213,7 +6376,7 @@
 			"stem": "past-grand-isle-jewel-oysters",
 			"slug": "past-grand-isle-jewel-oysters",
 			"title": "Past plate: Grand Isle Jewel Oysters",
-			"say": "As it reads: Grand Isle Jewel Oysters.",
+			"say": "As it reads: Grande Isle Jewel Oysters.",
 			"level": 1,
 			"kind": "dish",
 			"summary": "A past plate, a $22 dinner starter and first course of the dinner tasting until the dinner menu of 13 December 2026: Grand Isle Jewel oysters served raw on the half shell with a preserved Fresno chilli mignonette and parsley.",
@@ -6655,8 +6818,8 @@
 					"shrimp-and-grits"
 				],
 				[
-					"Pecan Gulf Fish",
-					"Louisiana lump crab, cauliflower purée and wilted collard greens",
+					"Pecan Redfish",
+					"Carrot emulsion, braised chicory and pecan chermoula",
 					"pecan-gulf-fish"
 				],
 				[
@@ -6674,7 +6837,7 @@
 			"right": "Method",
 			"pairs": [
 				[
-					"Gulf Fish en Papillote",
+					"Redfish en Papillote",
 					"Sealed in a banana leaf and baked, so the fish steams in its own juices",
 					"en-papillote"
 				],

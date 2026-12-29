@@ -988,7 +988,7 @@
 					"q": "On which Brennan's dish does brown butter become a warm vinaigrette?",
 					"answer": "Louisiana Crab Claws",
 					"distractors": [
-						"Gulf Fish en Papillote",
+						"Redfish en Papillote",
 						"Eggs Hussarde",
 						"Bananas Foster"
 					],
@@ -1360,7 +1360,7 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"No amandine appears on the menus the house guide covers. The nearest cousin is the Pecan Gulf Fish: today's Gulf fish with lump crab and a pecan bordelaise. In New Orleans bordelaise usually means garlic butter rather than the French red wine sauce, and the guide reads this one as garlic butter with toasted pecans worked in: nuts and butter over fish, the Louisiana swap. That is a reading, not a recipe, so confirm at lineup which bordelaise it is."
+						"No amandine appears on the menus the house guide covers. The nearest cousin is the Pecan Redfish: today’s Gulf catch with a pecan chermoula, a herb and spice sauce made with pecans, so nuts meet fish in the Louisiana way. The earlier plate, with lump crab and a pecan bordelaise, was served until 13 December 2026. The chermoula is not a butter sauce, so do not call the plate an amandine."
 					]
 				},
 				{
@@ -1431,9 +1431,9 @@
 				{
 					"dish": "d-1bvercoh",
 					"components": [
-						"Pecan bordelaise"
+						"Pecans"
 					],
-					"how": "Today's Gulf fish with lump crab and a pecan bordelaise, which the guide reads as New Orleans garlic butter with toasted pecans: nuts and butter over fish, as in an amandine. Confirm at lineup whether it is garlic butter or red wine. Nut and shellfish questions go to the kitchen."
+					"how": "Today’s Gulf catch with a pecan chermoula: nuts over fish, as in an amandine, but in a herb and spice sauce, not brown butter. Nut questions go to the kitchen."
 				}
 			],
 			"seeAlso": {
@@ -1465,7 +1465,7 @@
 					"fd_0161"
 				],
 				"components": [
-					"Pecan bordelaise"
+					"Pecans"
 				],
 				"terms": [
 					"methods-sauteed",
@@ -1548,7 +1548,7 @@
 				{
 					"stem": "brennans",
 					"front": "Which Brennan's dish puts nuts in the sauce over fish, amandine's nearest cousin on the menu?",
-					"back": "The Pecan Gulf Fish: today's Gulf fish with lump crab and a pecan bordelaise, which the guide reads as garlic butter with pecans. Confirm at lineup which bordelaise it is."
+					"back": "The Pecan Redfish: today’s Gulf catch with a pecan chermoula, nuts over fish in a herb sauce rather than brown butter."
 				}
 			],
 			"questions": [
@@ -1651,13 +1651,13 @@
 				{
 					"stem": "q-brennans",
 					"q": "Which Brennan's dish puts nuts in the sauce over its fish, the nearest cousin on the menu to an amandine?",
-					"answer": "Pecan Gulf Fish",
+					"answer": "Pecan Redfish",
 					"distractors": [
-						"Gulf Fish en Papillote",
+						"Redfish en Papillote",
 						"Crab & Corn Omelette",
 						"Turtle Soup"
 					],
-					"why": "The Pecan Gulf Fish carries a pecan bordelaise, which the guide reads as garlic butter with toasted pecans; whether it is garlic butter or red wine is confirmed at lineup.",
+					"why": "The Pecan Redfish puts pecans over fish, in a chermoula; the bordelaise of the earlier plate left on 13 December 2026.",
 					"teaches": "brennans"
 				},
 				{
@@ -2383,7 +2383,7 @@
 				{
 					"key": "service",
 					"paras": [
-						"At the table, say what it is: egg yolk and oil whisked into a cool, thick sauce. What goes into any house sauce is the kitchen's answer, never a guess: any question about egg in a sauce is the kitchen's to say, including the style of the chive rémoulade of the Crawfish Meat Pies, which left the menu in November 2026."
+						"At the table, say what it is: egg yolk and oil whisked into a cool, thick sauce. What goes into any house sauce is the kitchen's answer, never a guess: any question about egg in a sauce is the kitchen's to say, including the style of the chive rémoulade with the Crawfish Meat Pies."
 					]
 				}
 			],
@@ -2679,7 +2679,7 @@
 			"level": 3,
 			"kind": "emulsion",
 			"summary": "Aïoli is the garlic sauce of Provence: garlic pounded with salt, olive oil worked in, usually with a yolk. The French rémoulade is mayonnaise with mustard, gherkins, capers, herbs and anchovy. Rouille, tartare and gribiche complete the family.",
-			"guest": "Aïoli is the garlic and olive oil sauce of Provence. A chive rémoulade, cool, tangy and herby against hot pastry, came with the Crawfish Meat Pies, a snack past since November 2026.",
+			"guest": "Aïoli is the garlic and olive oil sauce of Provence. A chive rémoulade, cool, tangy and herby against hot pastry, comes with the Crawfish Meat Pies on the Bubbles list.",
 			"sections": [
 				{
 					"key": "what",
@@ -2712,7 +2712,7 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"At Brennan's a chive rémoulade came with the Crawfish Meat Pies, a snack on the Bubbles at Brennan's list in the Roost Bar until November 2026; no served dish carries it now. The house guide called it cool, tangy and herby against the hot pastry. The menu never printed the recipe, so whether it leaned French, white and herby, or New Orleans, pink and hot, was the kitchen's to say."
+						"At Brennan’s a chive rémoulade comes with the Crawfish Meat Pies, a snack on the Bubbles at Brennan’s list in the Roost Bar. The house guide calls it cool, tangy and herby against the hot pastry. The menu does not print the recipe, so whether it leans French, white and herby, or New Orleans, pink and hot, is the kitchen’s to say."
 					]
 				},
 				{
@@ -2881,7 +2881,7 @@
 				{
 					"stem": "brennans",
 					"front": "Which past Brennan's snack came with a rémoulade, and which style was it?",
-					"back": "The Crawfish Meat Pies, a snack past since November 2026, came with a chive rémoulade for dipping; the recipe was never printed, so the kitchen said which style it was."
+					"back": "The Crawfish Meat Pies on the Bubbles list come with a chive rémoulade for dipping; the recipe is not printed, so the kitchen says which style it is."
 				}
 			],
 			"questions": [
@@ -2984,13 +2984,13 @@
 				{
 					"stem": "q-brennans",
 					"q": "Which Brennan's snack, now off the menu, came with a chive rémoulade?",
-					"answer": "The Crawfish Meat Pies, a past snack",
+					"answer": "The Crawfish Meat Pies",
 					"distractors": [
 						"Louisiana Crab Claws",
 						"Fried Pickles",
 						"Popcorn Shrimp"
 					],
-					"why": "The chive rémoulade was the dip for the Crawfish Meat Pies on the Bubbles list until November 2026; the crab claws carry a brown butter vinaigrette.",
+					"why": "The chive rémoulade is the dip for the Crawfish Meat Pies on the Bubbles list; the crab claws carry a brown butter vinaigrette.",
 					"teaches": "brennans"
 				}
 			]

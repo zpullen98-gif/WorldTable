@@ -682,7 +682,7 @@
 					"key": "service",
 					"paras": [
 						"Describing the sauce is the server's job: tangy and peppery, coloured with paprika, sharp with Creole mustard, with the nose-tingling heat of horseradish and the crunch of finely chopped celery and green onion. Warn a guest who expects a mild, tartar-like sauce that this one has heat. Say the name REM-uh-lahd; RUM-uh-lahd is heard in New Orleans too.",
-						"Questions about egg in a pink rémoulade, about mustard or about shellfish go to the kitchen, never answered from memory. At Brennan's, a guest met rémoulade as the chive rémoulade with the Crawfish Meat Pies, a snack on the Bubbles at Brennan's list in the Roost Bar and the courtyard until November 2026; the menu never printed its recipe, so its style was a question for the kitchen too."
+						"Questions about egg in a pink rémoulade, about mustard or about shellfish go to the kitchen, never answered from memory. At Brennan's, a guest meets rémoulade as the chive rémoulade with the Crawfish Meat Pies, a snack on the Bubbles at Brennan’s list in the Roost Bar and the courtyard; the menu does not print its recipe, so its style is a question for the kitchen too."
 					]
 				}
 			],
@@ -826,7 +826,7 @@
 				{
 					"stem": "brennans",
 					"front": "Where does a Brennan's guest meet rémoulade?",
-					"back": "As the chive rémoulade with the Crawfish Meat Pies until November 2026, on the Bubbles at Brennan's list in the Roost Bar and courtyard; which style it was, and what was in it, were questions for the kitchen."
+					"back": "As the chive rémoulade with the Crawfish Meat Pies, on the Bubbles at Brennan’s list in the Roost Bar and courtyard; which style it is, and what is in it, are questions for the kitchen."
 				}
 			],
 			"questions": [
@@ -973,7 +973,7 @@
 					"key": "service",
 					"paras": [
 						"Ordering at Galatoire's has its own customs. For most of its history the downstairs dining room took no reservations, and on Fridays the line on Bourbon Street formed long before a lunch that runs well into the afternoon. The upstairs rooms now take reservations; how the downstairs room books today, Friday lunch included, is worth checking on the house's own site before you tell a guest. Regulars keep their own waiter for years and often order by asking what is good today.",
-						"Describe it as a delicate Gulf fish, floured and fried golden, under a dark, nutty brown butter with lemon and toasted almonds. Every nut or allergy question goes to the kitchen. At Brennan's, the nearest plate is the Pecan Gulf Fish at breakfast and lunch: the Gulf fish of the day topped with lump crab, with a pecan bordelaise; learn the day's fish, how it is cooked and which bordelaise it is at lineup."
+						"Describe it as a delicate Gulf fish, floured and fried golden, under a dark, nutty brown butter with lemon and toasted almonds. Every nut or allergy question goes to the kitchen. At Brennan's, the nearest plate is the Pecan Redfish at breakfast and lunch: the day’s Gulf catch with a carrot emulsion, braised chicory and a pecan chermoula; learn the day’s fish and how it is cooked at lineup."
 					]
 				}
 			],
@@ -1065,7 +1065,7 @@
 				],
 				"components": [
 					"Sautéing fish",
-					"Pecan bordelaise"
+					"Pecans"
 				],
 				"terms": [
 					"fish-trout"
@@ -1267,7 +1267,7 @@
 			"level": 4,
 			"kind": "dish",
 			"summary": "Antoine's dish of pompano baked in a sealed paper parcel over a sauce of shrimp and crabmeat in a white wine velouté. The parcel puffs with steam in the oven and is cut open at the table.",
-			"guest": "Pompano en papillote is Antoine's classic: a rich Gulf fish baked in a paper parcel with shrimp and crab in a white wine sauce. Ours, the Gulf Fish en Papillote, uses banana leaf.",
+			"guest": "Pompano en papillote is Antoine's classic: a rich Gulf fish baked in a paper parcel with shrimp and crab in a white wine sauce. Ours, the Redfish en Papillote, uses banana leaf.",
 			"sections": [
 				{
 					"key": "what",
@@ -1306,7 +1306,7 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"Our Gulf Fish en Papillote carries the idea forward: the day's Gulf fish wrapped in banana leaf rather than paper, with Louisiana crab, tomato, Castelvetrano olives, sorghum and Marcona almonds, so it steams in its own juices. The entry on en papillote teaches our dish in full. Learn the fish at lineup, and ask there whether the parcel is opened at the table."
+						"Our Redfish en Papillote carries the idea forward: the day's Gulf fish wrapped in banana leaf rather than paper, with Louisiana crab, tomato, Castelvetrano olives, sorghum and Marcona almonds, so it steams in its own juices. The entry on en papillote teaches our dish in full. Learn the fish at lineup, and ask there whether the parcel is opened at the table."
 					]
 				},
 				{
@@ -1495,12 +1495,12 @@
 				},
 				{
 					"stem": "brennans",
-					"front": "How does our Gulf Fish en Papillote echo Antoine's dish?",
+					"front": "How does our Redfish en Papillote echo Antoine's dish?",
 					"back": "The same sealed parcel, but the day's Gulf fish is wrapped in banana leaf with Louisiana crab, tomato, olives, sorghum and Marcona almonds."
 				},
 				{
 					"stem": "not-pompano",
-					"front": "A guest asks whether our Gulf Fish en Papillote is pompano. What do you say?",
+					"front": "A guest asks whether our Redfish en Papillote is pompano. What do you say?",
 					"back": "Only if lineup names pompano as the day's fish; otherwise name the day's Gulf fish, wrapped in banana leaf, and send shellfish and almond questions to the kitchen."
 				}
 			],
@@ -1579,7 +1579,7 @@
 				},
 				{
 					"stem": "q-brennans",
-					"q": "What wraps the fish in the Brennan's Gulf Fish en Papillote?",
+					"q": "What wraps the fish in the Brennan's Redfish en Papillote?",
 					"answer": "A banana leaf",
 					"distractors": [
 						"Baking parchment",

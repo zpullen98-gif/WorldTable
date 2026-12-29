@@ -2335,7 +2335,7 @@
 				{
 					"key": "service",
 					"paras": [
-						"Describe it plainly: crawfish tails, or shrimp, smothered in a thick butter sauce with onion, celery and pepper, over rice, with a gentle heat. Our menu carries no étouffée, and the Crawfish Meat Pies at the Roost, the house's crawfish dish until November 2026, are past; how their filling was made was never printed, so ask the kitchen before describing any crawfish dish. Questions about shellfish, butter or flour in any dish go to the kitchen."
+						"Describe it plainly: crawfish tails, or shrimp, smothered in a thick butter sauce with onion, celery and pepper, over rice, with a gentle heat. Our menu carries no étouffée, and its crawfish dish is the Crawfish Meat Pies at the Roost; how their filling is made is not printed, so ask the kitchen before describing it. Questions about shellfish, butter or flour in any dish go to the kitchen."
 					]
 				}
 			],
@@ -3885,7 +3885,7 @@
 			"level": 1,
 			"kind": "sauce",
 			"summary": "The New Orleans rémoulade is a cold, spiced sauce led by Creole mustard, with paprika, cayenne, horseradish, lemon, garlic, celery, green onion and parsley. Pinker and hotter than the French one, it is the sauce of shrimp rémoulade.",
-			"guest": "Creole rémoulade is a cool, tangy New Orleans sauce, often pink with paprika and sharp with Creole mustard. Brennan's chive rémoulade, cool and herby, went with the Crawfish Meat Pies, a snack now past.",
+			"guest": "Creole rémoulade is a cool, tangy New Orleans sauce, often pink with paprika and sharp with Creole mustard. Brennan's chive rémoulade, cool and herby, goes with the Crawfish Meat Pies at the Roost.",
 			"sections": [
 				{
 					"key": "what",
@@ -3917,13 +3917,13 @@
 				{
 					"key": "brennans",
 					"paras": [
-						"At Brennan's the sauce was a chive rémoulade with the Crawfish Meat Pies, a snack on the Bubbles at Brennan's list in the Roost Bar and the courtyard until November 2026: cool, tangy and herby against the hot pastry. The menu never printed the recipe, so whether it was the pink or the red style, and what went into it, were questions for the kitchen. Rémoulade is also one of the five New Orleans sauces the courtyard turtles are named for, beside Ravigote, Bordelaise, Mignonette and Cocktail."
+						"At Brennan’s the sauce is a chive rémoulade with the Crawfish Meat Pies, a snack on the Bubbles at Brennan’s list in the Roost Bar and the courtyard: cool, tangy and herby against the hot pastry. The menu does not print the recipe, so whether it is the pink or the red style, and what goes into it, are questions for the kitchen. Rémoulade is also one of the five New Orleans sauces the courtyard turtles are named for, beside Ravigote, Bordelaise, Mignonette and Cocktail."
 					]
 				},
 				{
 					"key": "service",
 					"paras": [
-						"Describe the New Orleans sauce plainly: cool and tangy, pink with paprika, sharp with Creole mustard and horseradish. Warn a guest who expects the mild French or tartar-style sauce that the Creole one usually has heat. If a guest asks about the chive rémoulade of the past meat pies, say it was cool, tangy and herby, and send questions about egg, mustard, heat or anything else in a rémoulade to the kitchen, because no house recipe is printed."
+						"Describe the New Orleans sauce plainly: cool and tangy, pink with paprika, sharp with Creole mustard and horseradish. Warn a guest who expects the mild French or tartar-style sauce that the Creole one usually has heat. If a guest asks about the chive rémoulade with the meat pies, say it is cool, tangy and herby, and send questions about egg, mustard, heat or anything else in a rémoulade to the kitchen, because no house recipe is printed."
 					]
 				}
 			],
@@ -3980,7 +3980,7 @@
 					"components": [
 						"Chive rémoulade"
 					],
-					"how": "A chive rémoulade came with the Crawfish Meat Pies on the Bubbles at Brennan's list, cool, tangy and herby against hot pastry, until the snack left the menu in November 2026. The recipe was not printed, so which style it was, the kitchen answered."
+					"how": "A chive rémoulade comes with the Crawfish Meat Pies on the Bubbles at Brennan’s list, cool, tangy and herby against hot pastry. The recipe is not printed, so which style it is, the kitchen answers."
 				}
 			],
 			"seeAlso": {
@@ -4073,7 +4073,7 @@
 				{
 					"stem": "brennans",
 					"front": "Where was rémoulade on the Brennan's menu?",
-					"back": "A chive rémoulade came with the Crawfish Meat Pies on the Bubbles at Brennan's list until November 2026; the style was a question for the kitchen."
+					"back": "A chive rémoulade comes with the Crawfish Meat Pies on the Bubbles at Brennan’s list; the style is a question for the kitchen."
 				}
 			],
 			"questions": [
@@ -4164,13 +4164,13 @@
 				{
 					"stem": "q-brennans",
 					"q": "Which Brennan's snack, past since November 2026, came with a chive rémoulade?",
-					"answer": "Crawfish Meat Pies (past)",
+					"answer": "Crawfish Meat Pies",
 					"distractors": [
 						"Louisiana Oysters",
 						"Turtle Soup",
 						"Eggs Sardou"
 					],
-					"why": "The chive rémoulade was the dipping sauce for the Crawfish Meat Pies on the Bubbles at Brennan's list until the snack left the menu.",
+					"why": "The chive rémoulade is the dipping sauce for the Crawfish Meat Pies on the Bubbles at Brennan’s list.",
 					"teaches": "brennans"
 				}
 			]

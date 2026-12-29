@@ -35,7 +35,8 @@ import {
 	type Refs,
 	PAST_PLATE_PREFIX,
 	PAST_PLATES_OWED,
-	pastPlateEntryProblems
+	pastPlateEntryProblems,
+	renamedDishProblems
 } from '../../tools/derive/cuisine-contract.mjs';
 import {
 	ID_RE,
@@ -65,7 +66,7 @@ import { foundationEntryById } from './foundations';
  */
 
 const ROOT = join(__dirname, '..', '..');
-const TODAY = '2026-10-27';
+const TODAY = '2026-12-29';
 const seed = loadSet();
 const refs: Refs = loadRefs({ roster: false });
 
@@ -623,8 +624,11 @@ describe('a past plate keeps its entry', () => {
 	it('every owed past plate has its entry, and the shipped set has no finding', () => {
 		expect(problems(seed)).toEqual([]);
 		for (const name of PAST_PLATES_OWED) {
-			const ids = (refs.house.dishes as Loose[]).filter((r) => r.name === name && refs.past.has(r.id)).map((r) => r.id);
-			expect(ids.length, name).toBeGreaterThan(0);
+			const rows = (refs.house.dishes as Loose[]).filter((r) => r.name === name);
+			expect(rows.length, name).toBeGreaterThan(0);
+			const ids = rows.filter((r) => refs.past.has(r.id)).map((r) => r.id);
+			/* A plate the house serves again (the Crawfish Meat Pies, December 2026) owes no past entry. */
+			if (!ids.length) continue;
 			const held = (brennans().entries as Loose[]).some((e) => String(e.title).startsWith(PAST_PLATE_PREFIX) && (e.brennans ?? []).some((b: Loose) => ids.includes(b.dish)));
 			expect(held, name).toBe(true);
 		}
@@ -645,8 +649,8 @@ describe('a past plate keeps its entry', () => {
 	it('a past plate that loses its entry is a finding', () => {
 		const set = clone(seed);
 		const file = set.files.get('brennans') as Loose;
-		file.entries = file.entries.filter((e: Loose) => e.stem !== 'past-crawfish-meat-pies');
-		expect(text(problems(set))).toMatch(/past-plate: no entry titled "Past plate: \.\.\." links the past plate Crawfish Meat Pies/);
+		file.entries = file.entries.filter((e: Loose) => e.stem !== 'past-blackberry-trifle');
+		expect(text(problems(set))).toMatch(/past-plate: no entry titled "Past plate: \.\.\." links the past plate Blackberry Trifle/);
 	});
 
 	it('a past plate entry may be short, and a served entry may not', () => {
@@ -659,6 +663,45 @@ describe('a past plate keeps its entry', () => {
 		};
 		expect(shortBody('Past plate: Petite Filet Mignon')).not.toMatch(/the body is \d+ words/);
 		expect(shortBody('Petite Filet Mignon, a served plate')).toMatch(/the body is \d+ words; the limits are 300 to 750/);
+	});
+});
+
+/**
+ * A renamed dish keeps its id, so the past-plate rule never sees its old name: the renames are read from the
+ * pack's staged name changes, and a lesson that says an old name in the present fails the build.
+ */
+describe('a renamed dish told by its old name', () => {
+	const lesson = (guest: string) => {
+		const set = clone(seed);
+		const e = ((set.files.get('brennans') as Loose).entries as Loose[]).find((x) => x.stem === 'pecan-gulf-fish') as Loose;
+		e.guest = guest;
+		return set;
+	};
+
+	it('reads the renames, and the shipped lessons say no old name', () => {
+		expect(refs.renames).toContainEqual(['Pecan Gulf Fish', 'Pecan Redfish']);
+		expect(renamedDishProblems(seed, refs)).toEqual([]);
+	});
+
+	it('an old name in the present fails the build', () => {
+		const set = lesson('Our Pecan Gulf Fish is the catch of the day.');
+		expect(text(renamedDishProblems(set, refs))).toMatch(/renamed-dish: "Pecan Gulf Fish" is now Pecan Redfish/);
+		expect(text(run(set))).toMatch(/renamed-dish: "Pecan Gulf Fish"/);
+	});
+
+	it('the new name, a dated past telling and a longer served name pass', () => {
+		for (const guest of ['Our Pecan Redfish is the catch of the day.', 'The earlier Pecan Gulf Fish carried lump crab.', 'The Pecan Gulf Fish carried lump crab until 13 December 2026.', 'The Roost Burger is served in the Roost Bar.']) {
+			expect(renamedDishProblems(lesson(guest), refs), guest).toEqual([]);
+		}
+	});
+
+	it('the mark must stand in the same clause as the old name', () => {
+		const set = lesson('The crab plate is past; our Pecan Gulf Fish is the catch of the day.');
+		expect(text(renamedDishProblems(set, refs))).toMatch(/renamed-dish/);
+	});
+
+	it('mutation: with no renames handed in, nothing is caught', () => {
+		expect(renamedDishProblems(lesson('Our Pecan Gulf Fish is the catch.'), { ...refs, renames: [] })).toEqual([]);
 	});
 });
 

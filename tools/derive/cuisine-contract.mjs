@@ -69,6 +69,7 @@ import { pastNameProblems, pastClauses, PAST_NAME_MARK } from '../house/engine.m
  *   components: Map<string, PackComponent>,
  *   terms: Map<string, { term: string, say: string }>,
  *   foundations: Map<string, string>,
+ *   renames: Array<[string, string]>,
  *   names: string[],
  *   roster: RosterRow[] | null
  * }} Refs
@@ -501,6 +502,7 @@ export function makeRefs(data) {
 		folios: new Map(data.folios.map((f) => [f.id, f.title])),
 		deck: map(data.deck?.cards ?? [], 'id', 'term'),
 		dishes,
+		renames: data.renames ?? [],
 		past: new Set((house.dishes ?? []).filter(isPastRecord).map((/** @type {Loose} */ d) => String(d.id))),
 		house: { dishes: house.dishes ?? [], tastings: house.tastings ?? [] },
 		components,
@@ -1480,6 +1482,8 @@ export function checkSet(set, refs, options = {}) {
 
 	// a past plate told as served
 	for (const p of pastToldProblems(set, refs)) problems.push(p);
+	// a renamed dish told by its old name
+	for (const p of renamedDishProblems(set, refs)) problems.push(p);
 	// a past plate cannot vanish: each one the chapters taught keeps its own entry
 	for (const p of pastPlateEntryProblems(set, refs)) problems.push(p);
 
@@ -1503,6 +1507,57 @@ export function checkSet(set, refs, options = {}) {
 	}
 	return { problems, generated };
 }
+
+/**
+ * A RENAMED DISH TOLD BY ITS OLD NAME (Edition 1, 29 December 2026). A dish the
+ * house renames keeps its record and its id, so the past-plate rule, which
+ * reads past records, never sees the old name. The renames are the pack's own
+ * staged ones (tools/house/brennans/overrides.json, a dish's name set), handed
+ * in by the caller; a clause that names an old name, in any entry, card,
+ * question, steps set, match, tree node or rung, without a past mark in the
+ * same clause, is a problem. The match is by the name as printed, capitals
+ * and accents, so a plain "a chocolate crémeux" in a pastry lesson is left
+ * alone, and every served dish's own name is lifted out first, so "The Roost
+ * Burger" is not read as the old "Roost Burger". With the past-plate rule
+ * this is the whole guard: no lesson names in the present a dish the pack
+ * does not serve, or a name the menu no longer prints.
+ *
+ * @param {CuisineSet} set
+ * @param {Refs} refs
+ * @returns {Problem[]}
+ */
+export function renamedDishProblems(set, refs) {
+	/** @type {Problem[]} */
+	const out = [];
+	const served = [...refs.dishes].filter(([id]) => !refs.past.has(id)).map(([, name]) => name).sort((a, b) => b.length - a.length);
+	const old = (refs.renames ?? []).filter(([from]) => !served.includes(from));
+	if (!old.length) return out;
+	const word = (/** @type {string} */ n) => new RegExp(`(?<![\\p{L}\\p{N}])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'u');
+	const rules = old.map(([from, to]) => ({ from, to, re: word(from) }));
+	/** @param {string} at @param {unknown} v */
+	const walk = (at, v) => {
+		if (typeof v === 'string') {
+			if (!rules.some((r) => v.includes(r.from))) return;
+			for (const sentence of v.split(/(?<=[.!?])\s+|\n+/)) {
+				for (const clause of pastClauses(sentence)) {
+					if (PAST_NAME_MARK.test(clause) || UNTIL_DATE.test(clause)) continue;
+					let rest = clause;
+					for (const name of served) rest = rest.split(name).join(' ');
+					for (const r of rules) {
+						if (r.re.test(rest)) out.push({ path: at, message: `renamed-dish: "${r.from}" is now ${r.to}; teach the new name, or date the old one as past in the same clause` });
+					}
+				}
+			}
+		} else if (Array.isArray(v)) v.forEach((x, i) => walk(`${at}[${i}]`, x));
+		else if (isObj(v)) for (const [k, x] of Object.entries(v)) if (!['sources', 'stem', 'slug', 'entry'].includes(k)) walk(`${at}.${k}`, x);
+	};
+	for (const [chapter, file] of set.files) if (isObj(file)) for (const part of ['entries', 'steps', 'match']) walk(`${chapter}.${part}`, file[part] ?? []);
+	walk('tree', set.tree);
+	walk('ladder', set.ladder);
+	return out;
+}
+/** "until 13 December 2026": a dated past, as the lessons write it. */
+const UNTIL_DATE = /\buntil (?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b/;
 
 /**
  * A PAST PLATE CANNOT VANISH. For each plate in PAST_PLATES_OWED that the pack carries as past, the brennans chapter

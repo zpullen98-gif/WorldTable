@@ -77,6 +77,7 @@ export const ROSTER_FILE = path.join(ROOT, 'tools', 'cuisine', 'roster.json');
 export const PARTS_DIR = path.join(ROOT, 'tools', 'cuisine', 'out');
 const DATA = path.join(ROOT, 'src', 'lib', 'data');
 const PACK = path.join(ROOT, 'static', 'shared', 'packs', 'brennans-new-orleans.v1.oothouse.json');
+const RENAMES_FILE = path.join(ROOT, 'tools', 'house', 'brennans', 'overrides.json');
 const FOLIO_FILES = [
 	path.join(ROOT, 'src', 'lib', 'teaching-folios.ts'),
 	path.join(ROOT, 'src', 'lib', 'teaching-folios-first-collection.ts'),
@@ -139,6 +140,13 @@ export function readFolios() {
 	return out;
 }
 
+/** The dishes the house has renamed, [old, new]: the pack's own staged name changes. @returns {Array<[string, string]>} */
+export function readRenames() {
+	return arr(readJson(RENAMES_FILE)?.entries)
+		.filter((/** @type {Loose} */ e) => e.op === 'set' && e.field === 'name' && String(e.target).startsWith('dish:'))
+		.map((/** @type {Loose} */ e) => [String(e.target).slice(5), String(e.value)]);
+}
+
 /**
  * The reference sets, read from the data files the app ships. The labels
  * the screens print beside each cross reference come from these maps too
@@ -156,6 +164,7 @@ export function loadRefs(opts = {}) {
 		deck: readJson(path.join(DATA, 'floor-deck.index.json')),
 		folios: readFolios(),
 		pack: readJson(PACK),
+		renames: readRenames(),
 		foundations: readJson(path.join(DATA, 'culinary-foundations.json')),
 		roster: opts.roster === false ? null : readRoster()
 	});

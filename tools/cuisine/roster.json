@@ -6543,31 +6543,26 @@
 				{
 					"stem": "pecan-gulf-fish",
 					"slug": "pecan-gulf-fish",
-					"title": "Pecan Gulf Fish",
+					"title": "Pecan Redfish",
 					"kind": "dish",
 					"level": 2,
 					"covers": [
-						"The Gulf fish of the day topped with Louisiana lump crab, with a pecan bordelaise, cauliflower purée and wilted collard greens",
-						"Today's fish and its preparation are learned at lineup",
-						"Which bordelaise: most likely the New Orleans garlic butter with toasted pecans, not the French red wine sauce; confirm with the kitchen before pairing wine",
-						"The pecan tradition of New Orleans fish: pecan-crusted and pecan butter dishes",
-						"Tree nuts and shellfish on one plate: allergen care"
+						"The day’s Gulf catch with a carrot emulsion, braised chicory and a pecan chermoula",
+						"Today’s fish and its preparation are learned at lineup",
+						"What a chermoula is, and which herbs and spices are the kitchen’s to say",
+						"The pecan tradition of New Orleans fish",
+						"Tree nuts, and an emulsion that may hold dairy or egg: allergen care"
 					],
 					"leaves": [
-						"bordelaise belongs to bordelaise",
-						"pecans belong to pecans",
-						"blue crab belongs to blue-crab"
+						"the earlier crab plate belongs to past-pecan-gulf-fish",
+						"pecans belong to pecans"
 					],
 					"brennans": [
 						{
 							"dish": "d-1bvercoh",
 							"components": [
-								"Pecan bordelaise",
 								"Gulf fish of the day",
-								"Louisiana blue crab and lump crabmeat",
 								"Pecans",
-								"Cauliflower, puréed and smoked",
-								"Collard greens",
 								"Sautéing fish"
 							]
 						}
@@ -6583,6 +6578,39 @@
 						"folios": [
 							"brennans-seafood"
 						],
+						"deck": []
+					}
+				},
+				{
+					"stem": "past-pecan-gulf-fish",
+					"slug": "past-pecan-gulf-fish",
+					"title": "Past plate: Pecan Gulf Fish",
+					"kind": "dish",
+					"level": 2,
+					"covers": [
+						"The earlier plate, served until 13 December 2026: lump crab, a pecan bordelaise, cauliflower purée and collard greens",
+						"What replaced it"
+					],
+					"leaves": [
+						"the served plate belongs to pecan-gulf-fish",
+						"bordelaise belongs to bordelaise"
+					],
+					"brennans": [
+						{
+							"dish": "d-1bvercoh",
+							"components": [
+								"Pecan bordelaise",
+								"Pecans"
+							]
+						}
+					],
+					"seeAlso": {
+						"techniques": [],
+						"lexicon": [],
+						"recipes": [],
+						"kitchen": [],
+						"plates": [],
+						"folios": [],
 						"deck": []
 					}
 				},
@@ -7146,12 +7174,14 @@
 				{
 					"stem": "past-crawfish-meat-pies",
 					"slug": "past-crawfish-meat-pies",
-					"title": "Past plate: Crawfish Meat Pies",
+					"title": "Crawfish Meat Pies",
 					"kind": "dish",
 					"level": 1,
 					"covers": [
-						"The past Crawfish Meat Pies and their chive rémoulade",
-						"Every fact, step and note the chapters once taught about it, told in the past tense"
+						"Savoury crawfish pies with a chive rémoulade on the Bubbles at Brennan’s list, $16",
+						"Off the list from late November to late December 2026, and served again",
+						"Louisiana’s meat pie tradition",
+						"What the menu does not print"
 					],
 					"leaves": [
 						"classical technique belongs to its own chapter"
