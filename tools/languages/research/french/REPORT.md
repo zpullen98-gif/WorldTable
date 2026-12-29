@@ -43,3 +43,18 @@ The group keys of parts one and two need adding to tools/languages/build-languag
 * no second publisher found: le pignon de pin; les œufs de poisson; la poitrine de bœuf; la côte de veau; le rognon de veau; la poitrine de porc; l'épaule de porc; le filet mignon de porc; le carré d'agneau; la selle d'agneau; le collier d'agneau; la noisette d'agneau; la mousse de foie; le haricot blanc; la poudre d'amande; le concentré de tomates; le sirop de canne
 * not attempted or unsupported: le poisson rouge (redfish, Louisiana), le poisson armé (alligator gar)
 * Louisiana forms dropped for want of two publishers (the standard word is kept): barbue (catfish), cocodrie (alligator)
+
+# French research, part three: the table and the wine
+
+Files 17 to 22, 354 entries: greeting-seating 43, goodbye 13, menu-ordering 58, allergies-diets 47, checking-back 16, problems-apologies 27, the-bill 22, numbers-time 62, wine 55, toasts 11. Words to a guest use vous.
+
+The group keys of all three parts need adding to tools/languages/build-languages.mjs before the build.
+
+## How the sources were checked
+
+A script read each cited page. About 205 entries have two publishers carrying the whole word or phrase. About 60 have one page carrying the phrase and a second publisher carrying a key word. About 90 are composed phrases, where the two sources carry key words only, as in Spanish; these, and the respellings, still need a native speaker.
+
+## Left out
+
+* no support found: installez-vous; asseyez-vous; signez ici, s'il vous plaît
+* Louisiana: le déjeuner for breakfast (the other two meal names carry their regional uses in the note)
