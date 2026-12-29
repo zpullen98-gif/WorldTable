@@ -83,6 +83,7 @@
 	<h2 class="group" id="m-languages">Languages</h2>
 	<nav class="quiet" aria-labelledby="m-languages">
 		<a class="door" href="{base}/words/spanish"><span class="door-name">Spanish for the table</span><span class="door-line">Ingredients, kitchen calls and floor phrases, with how to say each and a drill both ways.</span></a>
+		<a class="door" href="{base}/words/french"><span class="door-name">French for the table</span><span class="door-line">The brigade, sauces, cuts and the menu’s own French, with the table and the wine, how to say each and a drill both ways.</span></a>
 	</nav>
 
 	<h2 class="group" id="m-backup">Backup and data</h2>

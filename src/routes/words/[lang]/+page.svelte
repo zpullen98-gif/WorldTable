@@ -8,11 +8,18 @@
   draws and keeps the record.
 
   The speaker button appears only once the phone offers a voice for the
-  language (es-MX first, then any Spanish voice). Without speechSynthesis or
-  without such a voice it is never drawn, and nothing here throws.
+  language (its data's voice order: es-MX first for Spanish, fr-FR for French,
+  then any voice of the language). Without speechSynthesis or without such a
+  voice it is never drawn, and nothing here throws.
+
+  The word is in the entry's own field (es, fr), read through wordOf. What
+  French adds is drawn only where an entry carries it: the gender after a noun,
+  a Louisiana use told in a sentence, and a door to the matching term in the
+  Chef's Lexicon. Spanish carries none of these, so its page is as it was.
 -->
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { base } from '$app/paths';
 	import {
 		dealRound,
 		optionsFor,
@@ -23,6 +30,7 @@
 		promptOf,
 		answerOf,
 		isDue,
+		wordOf,
 		ROUND_LENGTH,
 		type Direction,
 		type LanguageEntry,
@@ -53,7 +61,7 @@
 	   "pina" puts piña ahead of propina. */
 	function rank(e: LanguageEntry): number {
 		let best = 3;
-		for (const t of [e.en, e.es, e.alt]) {
+		for (const t of [e.en, wordOf(e), e.alt]) {
 			if (!t) continue;
 			const f = fold(t);
 			if (f === needle) return 0;
@@ -169,7 +177,11 @@
 		round = [];
 	}
 
-	const regLabel = (r?: string) => (r === 'tu' ? 'tú' : r === 'usted' ? 'usted' : '');
+	/* Spanish's file names no registers, and its tu is written tú. */
+	const regLabel = (r?: string) =>
+		!r ? '' : L.registers ? (L.registers.includes(r) ? r : '') : r === 'tu' ? 'tú' : r === 'usted' ? 'usted' : '';
+	const genLabel = (g?: string) => (g === 'm' ? 'm.' : g === 'f' ? 'f.' : '');
+	const genTitle = (g?: string) => (g === 'm' ? 'Masculine noun' : 'Feminine noun');
 	const regTitle = (r?: string) =>
 		r === 'tu' ? 'Familiar: to a colleague or a friend' : 'Polite: to a guest or someone you do not know';
 
@@ -192,9 +204,10 @@
 {#snippet word(e: LanguageEntry)}
 	<li class="word">
 		<div class="line">
-			<span class="es" lang={L.code}>{e.es}</span>
+			<span class="es" lang={L.code}>{wordOf(e)}</span>
+			{#if e.gender}<abbr class="gen" title={genTitle(e.gender)}>{genLabel(e.gender)}</abbr>{/if}
 			{#if voice}
-				<button type="button" class="speak" aria-label="Say {e.es}" title="Say it" onclick={() => say(e.es)}>
+				<button type="button" class="speak" aria-label="Say {wordOf(e)}" title="Say it" onclick={() => say(wordOf(e))}>
 					<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"
 						><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" /><path
 							d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"
@@ -211,8 +224,10 @@
 		<div class="say" aria-label="Say it: {e.say}">{e.say}</div>
 		<div class="en">{e.en}</div>
 		{#if e.alt}<div class="alt">{L.regional}: <span lang={L.code}>{e.alt}</span></div>{/if}
+		{#if e.usage}<div class="alt">{e.usage}</div>{/if}
 		{#if e.region}<div class="alt">Used in {e.region}</div>{/if}
 		{#if e.note}<div class="note">{e.note}</div>{/if}
+		{#if e.lexicon}<div class="lex"><a href="{base}/lexicon#{e.lexicon}">In the Chef’s Lexicon<span class="sr-only">: {wordOf(e)}</span></a></div>{/if}
 	</li>
 {/snippet}
 
@@ -227,7 +242,7 @@
 		<input
 			bind:value={q}
 			type="search"
-			placeholder="Search English or {L.name}: try “pina” or “shrimp”"
+			placeholder="Search English or {L.name}: {L.hint ?? 'try “pina” or “shrimp”'}"
 			aria-label="Search the words"
 			autocomplete="off"
 			spellcheck="false"
@@ -281,9 +296,9 @@
 			{#if chosen}
 				<div class="verdict" role="status">
 					{chosen === question.target.id ? 'Right.' : 'Not quite.'}
-					<span lang={L.code} class="es">{question.target.es}</span>, {question.target.en}.
+					<span lang={L.code} class="es">{wordOf(question.target)}</span>, {question.target.en}.
 					<span class="say">{question.target.say}</span>
-					{#if voice}<button type="button" class="speak" aria-label="Say {question.target.es}" onclick={() => question && say(question.target.es)}
+					{#if voice}<button type="button" class="speak" aria-label="Say {wordOf(question.target)}" onclick={() => question && say(wordOf(question.target))}
 							><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"
 								><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" /></svg
 							></button
@@ -428,6 +443,31 @@
 	.empty {
 		font-size: var(--t-small);
 		color: var(--muted);
+	}
+	.gen {
+		font-size: var(--t-small);
+		font-style: italic;
+		color: var(--muted);
+		text-decoration: none;
+	}
+	.lex {
+		font-size: var(--t-small);
+	}
+	.sr-only {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+		border: 0;
+	}
+	.lex a {
+		color: var(--turmeric-deep);
+		display: inline-block;
+		padding: 6px 0;
 	}
 	.reg {
 		font-size: var(--t-micro);

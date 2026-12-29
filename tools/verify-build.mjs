@@ -650,7 +650,8 @@ check('cuisine.html exists with an h1', () => {
 /* The language tabs (tools/languages/build-languages.mjs, /words/[lang]): each
    data file has its prerendered page with its h1, its words reach a built chunk
    the worker installs, found by the last entry's id (an id only that file
-   carries), and More opens it. The chunk's weight is printed because the cap
+   carries), and More opens it; a language that links words to the Chef's
+   Lexicon (French) links only to terms that exist. The chunk's weight is printed because the cap
    above is argued from what each room adds. */
 check('every language tab is prerendered, installs its words and has its door in More', () => {
 	const dir = join(ROOT, 'src', 'lib', 'data', 'languages');
@@ -677,8 +678,15 @@ check('every language tab is prerendered, installs its words and has its door in
 			moreHtml.includes(`href="${BASE}/words/${lang}"`),
 			`build/more.html has no door to ${BASE}/words/${lang}`
 		);
+		const linked = data.entries.filter((e) => e.lexicon);
+		if (linked.length) {
+			const slugs = new Set(JSON.parse(readFileSync(join(ROOT, 'src', 'lib', 'data', 'lexicon.json'), 'utf8')).map((t) => t.slug));
+			const lost = [...new Set(linked.map((e) => e.lexicon).filter((s) => !slugs.has(s)))];
+			assert(!lost.length, `${lang} links to Lexicon terms that do not exist: ${lost.join(', ')}`);
+			assert(existsSync(join(BUILD, 'lexicon.html')), `build/lexicon.html missing: the ${lang} Lexicon links would open nothing`);
+		}
 		const kb = chunks.reduce((n, f) => n + gzipSync(readFileSync(f)).length, 0) / 1024;
-		out.push(`${lang}: ${data.entries.length} entries, ${kb.toFixed(1)} KB gzipped`);
+		out.push(`${lang}: ${data.entries.length} entries${linked.length ? `, ${linked.length} to the Lexicon` : ''}, ${kb.toFixed(1)} KB gzipped`);
 	}
 	return out.join('; ');
 });
