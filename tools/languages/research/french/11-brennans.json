@@ -1,6 +1,6 @@
 [
  {
-  "en": "oatmeal and crumble sweet cream, thickened",
+  "en": "thickened cultured cream",
   "fr": "crème fraîche",
   "frRegional": "",
   "say": "krem FRESH",
@@ -22,7 +22,7 @@
   ]
  },
  {
-  "en": "burnt coffee with spirit and spice",
+  "en": "flamed coffee with spirit and spice",
   "fr": "café brûlot",
   "frRegional": "A New Orleans flamed coffee with brandy, citrus peel and spice",
   "say": "ka-FAY brew-LOH",
@@ -82,12 +82,16 @@
   "lexicon": "",
   "sources": [
    {
-    "title": "Wikipedia: Café au lait",
-    "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_au_lait"
-   },
-   {
     "title": "Brennan's: breakfast and lunch menu",
     "url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/"
+   },
+   {
+    "title": "Larousse: chicorée",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chicor%C3%A9e"
+   },
+   {
+    "title": "Le Robert: chicorée",
+    "url": "https://dictionnaire.lerobert.com/definition/chicoree"
    }
   ]
  },
@@ -334,7 +338,7 @@
   ]
  },
  {
-  "en": "crisp bread flour crumbs",
+  "en": "a crisp element",
   "fr": "croustillant",
   "frRegional": "",
   "say": "kroos-tee-YAHN",
@@ -359,7 +363,7 @@
   "en": "pistachios",
   "fr": "pistache",
   "frRegional": "",
-  "say": "peesh-TASH",
+  "say": "pees-TASH",
   "gender": "f",
   "register": "",
   "group": "brennans",
@@ -640,7 +644,7 @@
   "register": "",
   "group": "brennans",
   "region": "",
-  "note": "In the duck waffle butter and the gougères mousse.",
+  "note": "In the duck waffle butter.",
   "lexicon": "foie-gras-torchon-mi-cuit-and-ethics-of-service",
   "sources": [
    {
@@ -654,9 +658,9 @@
   ]
  },
  {
-  "en": "cabbage and pork fat ham seasoning",
+  "en": "spiced smoked pork used for seasoning",
   "fr": "tasso",
-  "frRegional": "A Louisiana spiced smoked pork used to season",
+  "frRegional": "A Louisiana spiced smoked pork used for seasoning",
   "say": "TA-soh",
   "gender": "m",
   "register": "",
@@ -728,7 +732,7 @@
   ]
  },
  {
-  "en": "almond and lemon topping",
+  "en": "almond",
   "fr": "amande",
   "frRegional": "",
   "say": "a-MAHND",
@@ -838,7 +842,7 @@
   ]
  },
  {
-  "en": "mushroom and caper garnish with lemon, from Grenoble",
+  "en": "garnish of capers, lemon and browned butter",
   "fr": "grenobloise",
   "frRegional": "",
   "say": "gruh-noh-BLWAHZ",
@@ -1044,7 +1048,7 @@
   ]
  },
  {
-  "en": "black cherries",
+  "en": "cherry",
   "fr": "cerise",
   "frRegional": "",
   "say": "suh-REEZ",
@@ -1184,7 +1188,7 @@
   ]
  },
  {
-  "en": "meringue, toasted",
+  "en": "meringue",
   "fr": "meringue",
   "frRegional": "",
   "say": "muh-REHNG",
@@ -1228,7 +1232,7 @@
   ]
  },
  {
-  "en": "whipped mousse",
+  "en": "mousse",
   "fr": "mousse",
   "frRegional": "",
   "say": "MOOS",
@@ -1346,7 +1350,7 @@
   "register": "",
   "group": "brennans",
   "region": "",
-  "note": "Citrus beurre blanc with the halibut.",
+  "note": "",
   "lexicon": "",
   "sources": [
    {
@@ -1368,7 +1372,7 @@
   "register": "",
   "group": "brennans",
   "region": "",
-  "note": "Tomato nage with the Seven Fishes.",
+  "note": "",
   "lexicon": "",
   "sources": [
    {
@@ -1382,7 +1386,7 @@
   ]
  },
  {
-  "en": "mixed vegetable stew",
+  "en": "stew",
   "fr": "ragoût",
   "frRegional": "",
   "say": "ra-GOO",
@@ -1457,7 +1461,7 @@
   "group": "brennans",
   "region": "",
   "note": "Lamb Shank en Croûte.",
-  "lexicon": "pate-en-croute",
+  "lexicon": "",
   "sources": [
    {
     "title": "Larousse: en croûte",
@@ -1632,7 +1636,7 @@
   ]
  },
  {
-  "en": "Sazerac rinse of anise liqueur",
+  "en": "New Orleans anise liqueur",
   "fr": "Herbsaint",
   "frRegional": "Herbsaint is a New Orleans anise liqueur",
   "say": "urb-SAHNT",
@@ -1648,8 +1652,8 @@
     "url": "https://www.herbsaint.com/"
    },
    {
-    "title": "Merriam-Webster: herbsaint",
-    "url": "https://www.merriam-webster.com/dictionary/herbsaint"
+    "title": "Wikipedia: Herbsaint",
+    "url": "https://en.wikipedia.org/wiki/Herbsaint"
    }
   ]
  },
