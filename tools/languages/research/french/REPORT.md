@@ -31,3 +31,15 @@ A script fetched each cited page and kept a source only when the page carries th
 * line-calls: on y va, faites marcher, fais gaffe, donne-moi, apporte-moi, c'est prêt, il n'y en a plus, pas comme ça
 * kitchen-talk: repas du personnel, trop cuit, pas assez cuit
 * brennans: sauce marchand de vin (the word marchand de vin is in), pouding au pain, biscuit aux amandes, banane au chocolat, vieilles vignes, premier cru, grand cru, agnolotti (Italian)
+
+# French research, part two: ingredients
+
+Files 12 to 16, 375 entries: produce 104, herbs 25, spices 28, seafood 58, meat-cuts 41, poultry-game 30, charcuterie 24, cheese-dairy 31, pantry 34. 213 link to the Chef's Lexicon. Sources were checked as in part one: each cited page carries the word; meanings, genders and respellings were not checked line by line. The French and American meat cuts do not match exactly, so the cut names are nearest equivalents.
+
+The group keys of parts one and two need adding to tools/languages/build-languages.mjs before the build.
+
+## Left out
+
+* no second publisher found: le pignon de pin; les œufs de poisson; la poitrine de bœuf; la côte de veau; le rognon de veau; la poitrine de porc; l'épaule de porc; le filet mignon de porc; le carré d'agneau; la selle d'agneau; le collier d'agneau; la noisette d'agneau; la mousse de foie; le haricot blanc; la poudre d'amande; le concentré de tomates; le sirop de canne
+* not attempted or unsupported: le poisson rouge (redfish, Louisiana), le poisson armé (alligator gar)
+* Louisiana forms dropped for want of two publishers (the standard word is kept): barbue (catfish), cocodrie (alligator)
