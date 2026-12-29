@@ -551,7 +551,8 @@ describe('the dish side of the spoken line lint', () => {
 	it('finds none on any served dish, cocktail or wine sale line in the shipped pack (lines-7, December 2026)', () => {
 		const h = JSON.parse(readFileSync(PACK, 'utf8')).house as { dishes: { section: string }[]; cocktails: { section: string }[] };
 		const served = (r: { section: string }) => !String(r.section || '').startsWith('Past ');
-		expect(h.dishes.filter(served).length).toBeGreaterThan(70);
+		/* 66 since the Christmas Eve dishes were filed as past (the edition of 29 December 2026). */
+		expect(h.dishes.filter(served).length).toBeGreaterThan(60);
 		expect(h.cocktails.filter(served).length).toBeGreaterThan(30);
 		expect(engine.dishLineProblems(h)).toEqual([]);
 		expect(engine.spokenLineProblems(h)).toEqual([]);
