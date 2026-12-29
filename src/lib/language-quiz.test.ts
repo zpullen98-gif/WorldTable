@@ -8,6 +8,7 @@ import {
 	saveRecord,
 	recordKey,
 	fold,
+	sensesOf,
 	answerOf,
 	promptOf,
 	BOX_DAYS,
@@ -98,6 +99,30 @@ describe('optionsFor', () => {
 		}
 	});
 
+	it('reads senses: brackets dropped, split on " or " only, a leading the, a, an or to taken off', () => {
+		expect(sensesOf('lime or lemon')).toEqual(['lime', 'lemon']);
+		expect(sensesOf('the menu')).toEqual(['menu']);
+		expect(sensesOf('to boil (water)')).toEqual(['boil']);
+		expect(sensesOf('salt, fine')).toEqual(['salt fine']);
+	});
+
+	it('never offers two entries that share a sense, either way (lime and lime or lemon, menu and the menu)', () => {
+		const field = [
+			W(1, 'f', 'lime', 'lima'), W(2, 'f', 'lime or lemon', 'limón'), W(3, 'f', 'lemon', 'limón amarillo'),
+			W(4, 'f', 'boil', 'hervir'), W(5, 'f', 'boil or cook', 'cocer'), W(6, 'f', 'menu', 'el menú'),
+			W(7, 'f', 'the menu', 'la carta'), W(8, 'f', 'pear', 'pera'), W(9, 'f', 'plum', 'ciruela'), W(10, 'f', 'fig', 'higo')
+		];
+		for (let seed = 1; seed < 60; seed++) {
+			for (const dir of ['en-es', 'es-en'] as const) {
+				for (const t of field) {
+					const q = optionsFor(t, field, dir, seeded(seed));
+					const all = q.options.flatMap((o) => sensesOf(o.en));
+					expect(new Set(all).size).toBe(all.length);
+				}
+			}
+		}
+	});
+
 	it('holds on the shipped Spanish: every word, both ways, one right answer from its section', () => {
 		const rand = seeded(5);
 		for (const dir of ['en-es', 'es-en'] as const) {
@@ -106,6 +131,8 @@ describe('optionsFor', () => {
 				expect(q.options).toHaveLength(4);
 				const right = q.options.filter((o) => fold(promptOf(o, dir)) === fold(promptOf(e, dir)));
 				expect(right.map((o) => o.id)).toEqual([e.id]);
+				const all = q.options.flatMap((o) => sensesOf(o.en));
+				expect(new Set(all).size).toBe(all.length);
 				expect(q.options.every((o) => o.group === e.group)).toBe(true);
 			}
 		}

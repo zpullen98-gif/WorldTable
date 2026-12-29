@@ -79,6 +79,18 @@ export const answerOf = (e: WordEntry, d: Direction) => (d === 'en-es' ? e.es : 
  * (it would be right too) or its answer reads as one already offered (two
  * buttons the same). A section too thin after that is topped up from `field`.
  */
+/**
+ * The English senses of an entry: brackets dropped, split on " or " only (never on commas), and a leading the, a, an
+ * or to taken off, so "the menu" and "menu" are one sense and "lime or lemon" holds both. Two entries that share a
+ * sense are never offered side by side, whichever way the drill runs, so no question has two right answers.
+ */
+export function sensesOf(en: string): string[] {
+	return fold(String(en).replace(/\([^)]*\)/g, ' '))
+		.split(/\s+or\s+/)
+		.map((x) => x.trim().replace(/^(the|a|an|to)\s+/, '').trim())
+		.filter(Boolean);
+}
+
 export function optionsFor<T extends WordEntry>(
 	target: T,
 	field: readonly T[],
@@ -88,6 +100,7 @@ export function optionsFor<T extends WordEntry>(
 	const prompt = fold(promptOf(target, direction));
 	const answers = new Set([fold(answerOf(target, direction))]);
 	const picked: T[] = [];
+	const senses = new Set(sensesOf(target.en));
 	const take = (from: readonly T[]) => {
 		for (const e of shuffle(from, rand)) {
 			if (picked.length >= OPTION_COUNT - 1) return;
@@ -95,7 +108,10 @@ export function optionsFor<T extends WordEntry>(
 			if (fold(promptOf(e, direction)) === prompt) continue;
 			const a = fold(answerOf(e, direction));
 			if (answers.has(a)) continue;
+			const own = sensesOf(e.en);
+			if (own.some((x) => senses.has(x))) continue;
 			answers.add(a);
+			own.forEach((x) => senses.add(x));
 			picked.push(e);
 		}
 	};
