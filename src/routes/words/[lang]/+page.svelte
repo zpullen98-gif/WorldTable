@@ -49,14 +49,26 @@
 	/* ---- search: accents optional, case ignored ---- */
 	let q = $state('');
 	const needle = $derived(fold(q));
+	/* 0 the whole word, 1 a word that starts with it, 2 anywhere inside, so
+	   "pina" puts piña ahead of propina. */
+	function rank(e: LanguageEntry): number {
+		let best = 3;
+		for (const t of [e.en, e.es, e.alt]) {
+			if (!t) continue;
+			const f = fold(t);
+			if (f === needle) return 0;
+			if (f.startsWith(needle) || f.includes(' ' + needle)) best = Math.min(best, 1);
+			else if (f.includes(needle)) best = Math.min(best, 2);
+		}
+		return best;
+	}
 	const hits = $derived.by(() => {
 		if (!needle) return [];
-		const found = L.entries.filter(
-			(e) => fold(e.en).includes(needle) || fold(e.es).includes(needle) || (e.alt ? fold(e.alt).includes(needle) : false)
-		);
-		return L.groups
-			.map((g) => ({ ...g, list: found.filter((e) => e.group === g.key) }))
-			.filter((g) => g.list.length);
+		const ranked = L.entries.map((e, i) => ({ e, i, r: rank(e) })).filter((x) => x.r < 3);
+		ranked.sort((a, b) => a.r - b.r || a.i - b.i);
+		const groups = new Map<string, LanguageEntry[]>();
+		for (const { e } of ranked) groups.set(e.group, [...(groups.get(e.group) ?? []), e]);
+		return [...groups].map(([key, list]) => ({ key, label: groupLabel.get(key) ?? key, list }));
 	});
 	const hitCount = $derived(hits.reduce((n, g) => n + g.list.length, 0));
 
@@ -86,7 +98,7 @@
 			synth.cancel();
 			const u = new SpeechSynthesisUtterance(text.replace(/[¿¡]/g, ''));
 			u.voice = voice;
-			u.lang = voice.lang;
+			u.lang = (voice.lang ?? '').replace('_', '-');
 			u.rate = 0.85;
 			synth.speak(u);
 		} catch {
@@ -207,7 +219,8 @@
 <div class="shell view words">
 	<header class="head">
 		<h1>{L.title}</h1>
-		<p class="lede">{L.entries.length} {L.lede}</p>
+		<p class="lede">{L.entries.length.toLocaleString('en-GB')} {L.lede}</p>
+		<p class="jump"><a href="#w-drill">Drill these words, both ways</a></p>
 	</header>
 
 	<div class="search">
@@ -248,7 +261,7 @@
 	{/if}
 
 	<section class="drill" aria-labelledby="w-drill">
-		<h2 id="w-drill" class="side">Drill</h2>
+		<h2 id="w-drill" class="side" tabindex="-1">Drill</h2>
 		{#if question}
 			<p class="progress">{at + 1} of {round.length} · {direction === 'en-es' ? `English to ${L.name}` : `${L.name} to English`}</p>
 			<p class="prompt" lang={direction === 'es-en' ? L.code : 'en'}>{promptOf(question.target, direction)}</p>
@@ -322,6 +335,15 @@
 	.head h1 {
 		font-size: var(--t-h2);
 		margin-bottom: 8px;
+	}
+	.jump {
+		font-size: var(--t-small);
+		margin: 6px 0 0;
+	}
+	.jump a {
+		color: var(--turmeric-deep);
+		display: inline-block;
+		padding: 10px 0;
 	}
 	.search {
 		display: flex;
