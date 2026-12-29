@@ -647,6 +647,42 @@ check('cuisine.html exists with an h1', () => {
 	return 'prerendered, with its h1';
 });
 
+/* The language tabs (tools/languages/build-languages.mjs, /words/[lang]): each
+   data file has its prerendered page with its h1, its words reach a built chunk
+   the worker installs, found by the last entry's id (an id only that file
+   carries), and More opens it. The chunk's weight is printed because the cap
+   above is argued from what each room adds. */
+check('every language tab is prerendered, installs its words and has its door in More', () => {
+	const dir = join(ROOT, 'src', 'lib', 'data', 'languages');
+	const langs = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : [];
+	assert(langs.length, 'src/lib/data/languages holds no language: run node tools/languages/build-languages.mjs');
+	const more = join(BUILD, 'more.html');
+	assert(existsSync(more), 'build/more.html missing');
+	const moreHtml = readFileSync(more, 'utf8');
+	const js = files.filter((f) => extname(f) === '.js');
+	const out = [];
+	for (const lang of langs) {
+		const data = JSON.parse(readFileSync(join(dir, `${lang}.json`), 'utf8'));
+		const page = join(BUILD, 'words', `${lang}.html`);
+		assert(existsSync(page), `build/words/${lang}.html missing: /words/${lang} was not prerendered`);
+		const html = readFileSync(page, 'utf8');
+		assert(/<h1[ >]/.test(html), `build/words/${lang}.html has no h1`);
+		assert(html.includes(data.title), `build/words/${lang}.html does not name "${data.title}"`);
+		const needle = data.entries[data.entries.length - 1].id;
+		const chunks = js.filter((f) => readFileSync(f, 'utf8').includes(needle));
+		assert(chunks.length, `no built chunk carries ${needle}: the ${lang} words never reached the bundle`);
+		const missing = chunks.map(rel).filter((r) => !precached.some((u) => u === '/' + r || u === r));
+		assert(!missing.length, `these hold the ${lang} words and are NOT in the precache: ${missing.join(', ')}`);
+		assert(
+			moreHtml.includes(`href="${BASE}/words/${lang}"`),
+			`build/more.html has no door to ${BASE}/words/${lang}`
+		);
+		const kb = chunks.reduce((n, f) => n + gzipSync(readFileSync(f)).length, 0) / 1024;
+		out.push(`${lang}: ${data.entries.length} entries, ${kb.toFixed(1)} KB gzipped`);
+	}
+	return out.join('; ');
+});
+
 // ── offline integrity ────────────────────────────────────────────────────────
 /*
  * api.anthropic.com is the one host a shipped file may name, and exactly one
