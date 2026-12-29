@@ -33,7 +33,7 @@ const goneWords = [...new Set(gone.map(last))].filter((w) => w.length > 3 && !BR
 const servedWords = [...new Set(served.map(last))].filter((w) => w.length > 3 && !goneWords.includes(w));
 /* Served at the house beyond its dishes' names: the soup, the bananas, the courtyard, the table itself. */
 const HOUSE_SERVED = ['soup', 'bananas', 'courtyard', 'your table'];
-const PAST = /\b(was|were|came|went|sat|had|served|used|carried|took|glazed|dressed|did|baked|gave|added|brought|set|cut|rounded|soaked|brightened|balanced|stayed)\b/i;
+const PAST = /\b(was|were|came|went|sat|had|served|used|carried|took|glazed|dressed|did|baked|gave|added|brought|set|cut|rounded|soaked|brightened|balanced|stayed|met|tasted|printed|listed|put|became)\b/i;
 const has = (text: string, words: string[]) => words.some((w) => new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(text));
 
 /** The clauses of a guest line that tell of a past dish in the present. metAt says
