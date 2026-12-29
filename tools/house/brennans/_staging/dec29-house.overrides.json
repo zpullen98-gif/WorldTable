@@ -1,0 +1,1038 @@
+{
+ "entries": [
+  {
+   "target": "dish:Crawfish Meat Pies",
+   "field": "section",
+   "op": "set",
+   "value": "Roost Bar & Bubbles snacks",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "dish:Crawfish Meat Pies",
+   "field": "why",
+   "op": "set",
+   "value": "The most Louisiana snack on the Bubbles list, $16; offer it to visitors who want a local taste in the courtyard.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "dish:Crawfish Meat Pies",
+   "field": "kept.4.a",
+   "op": "replace",
+   "value": {
+    "from": "The Bar Snacks of 29 November 2026 print six, and the Crawfish Meat Pies are not among them. They are kept here to be read, not sold.",
+    "to": "It was off the Bubbles menu in November and early December 2026, and returned by 29 December. The Bar Snacks of 29 November printed six without it."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "dish:Crawfish Meat Pies",
+   "field": "lines.s45",
+   "op": "replace",
+   "value": {
+    "from": ", and a crawfish pie is the one",
+    "to": ". A crawfish pie is the one"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "section",
+   "op": "set",
+   "value": "Coffee",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "why",
+   "op": "set",
+   "value": "The guide's zero-proof pick for the baked apple, the turtle soup and the duck confit waffle, and the cold choice with the coffee cake; offer it to anyone skipping the milk punch.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "upsells",
+   "op": "set",
+   "value": [
+    "New Orleans Style Coffee",
+    "Little Harry Bailey"
+   ],
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "kept.1.a",
+   "op": "replace",
+   "value": {
+    "from": "the Personality at $16.00, our spirit-free sparkling rosé drink.",
+    "to": "the Little Harry Bailey at $16.00, our spirit-free rum and butterscotch drink."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "kept.5.a",
+   "op": "replace",
+   "value": {
+    "from": "The Coffee list of 29 November 2026 prints two coffees, the New Orleans Style Coffee and the Single Origin ~ Peru, and not the Café Glacé. It is kept here to be read, not sold.",
+    "to": "It was off the breakfast and lunch menu in November and early December 2026, and returned by 29 December. The Coffee list of 29 November printed two coffees without it."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "lines.s20",
+   "op": "replace",
+   "value": {
+    "from": "Café Glacé de la Maison is our house iced coffee, spirit-free: Congregation’s chicory cold brew, sweetened with a housemade cardamom-clove syrup, under an orange flower cold foam.",
+    "to": "Café Glacé de la Maison is our spirit-free house iced coffee. It’s Congregation’s chicory cold brew with a housemade cardamom-clove syrup, under an orange flower cold foam."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "lines.s45",
+   "op": "replace",
+   "value": {
+    "from": "coffee steeped cold rather than brewed hot, so it’s smooth and round, then a housemade syrup of cardamom and clove, the clove a nod to the city’s flamed café brûlot, under an orange flower cold foam.",
+    "to": "coffee steeped cold rather than brewed hot, so it’s smooth and round. Then comes a housemade syrup of cardamom and clove, under an orange flower cold foam. The clove is a nod to the city’s flamed café brûlot."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Café Glacé de la Maison",
+   "field": "lines.s45",
+   "op": "replace",
+   "value": {
+    "from": "It’s our spirit-free pick with the Baked Apple, the Turtle Soup and the Duck Confit Waffle, and at breakfast it stands in for the eye opener when a guest skips the milk punch, so nobody misses the ritual.",
+    "to": "It’s our spirit-free pick with the Baked Apple, the Turtle Soup and the Duck Confit Waffle. At breakfast it stands in for the eye opener when a guest skips the milk punch."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Single Origin ~ Peru",
+   "field": "section",
+   "op": "set",
+   "value": "Past menu items",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Single Origin ~ Peru",
+   "field": "why",
+   "op": "set",
+   "value": "No longer on the breakfast and lunch menu, from the menu read on 29 December 2026; kept here to be read.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:Single Origin ~ Peru",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "Why did it leave the menu?",
+    "a": "The Coffee list read on 29 December 2026 prints a Single Origin ~ Uganda, Rwenzori Silverback Farm, where the Peru, Rutas del Inca stood until mid December. The single origin rotates. It is kept here to be read, not sold."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "cocktail:+",
+   "op": "add",
+   "value": {
+    "name": "Single Origin ~ Uganda",
+    "section": "Coffee",
+    "meals": [
+     "Breakfast & lunch",
+     "Dinner"
+    ],
+    "price": "$13",
+    "prices": [
+     {
+      "meal": "Breakfast & lunch",
+      "printed": "$13"
+     }
+    ],
+    "spec": [
+     "single-origin Uganda",
+     "Rwenzori Silverback Farm"
+    ],
+    "garnish": "",
+    "family": "Coffee",
+    "spirit": "",
+    "zeroProof": true,
+    "note": "The breakfast and lunch menu read on 29 December 2026 prints it at $13.00 as Single Origin ~ Uganda, Rwenzori Silverback Farm, in place of the Peru. The page does not name the roaster or the process. The origin rotates, so read the current one from the coffee card on shift.",
+    "say": "Rwenzori: roo-en-ZOR-ee.",
+    "guest": "Our single origin is from Uganda, Rwenzori Silverback Farm: one place in the cup, no chicory.",
+    "why": "For the coffee lover who wants no chicory; read the origin off the card on shift rather than naming it from memory.",
+    "parts": {
+     "main": "a single-origin coffee from Uganda",
+     "technique": "served hot; the brew method and the roast are not printed",
+     "sauce": "one place's character, with no chicory",
+     "sides": "served hot",
+     "taste": "not printed; read today's tasting notes on the coffee card"
+    },
+    "lines": {
+     "s10": "Our single origin right now is from Uganda: Rwenzori Silverback Farm, with no chicory.",
+     "s20": "If you'd like coffee without chicory, I'd bring you our single origin. Today's card reads Uganda, Rwenzori Silverback Farm, from the mountain country in the west of Uganda. It's thirteen dollars.",
+     "s45": "I'd bring you our single origin if you want a coffee with no chicory. It's from Uganda, and the menu names Rwenzori Silverback Farm. The Rwenzori Mountains run along Uganda's western border, and they're high enough to grow Arabica coffee, mostly on small family farms. Single origin means the beans come from one place, so the cup tastes of that place rather than a blend. It's thirteen dollars, and the origin changes, so I check the card before I name it."
+    },
+    "upsells": [
+     "New Orleans Style Coffee",
+     "Little Harry Bailey"
+    ],
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "The Single Origin ~ Uganda is $13.00 on the breakfast and lunch menu, beside the chicory coffee; the page names the farm, Rwenzori Silverback Farm. No dinner price is printed.\n\nThe Rwenzori Mountains, roo-en-ZOR-ee, stand in western Uganda, on the country’s western border. Their height suits Arabica coffee, grown there largely by smallholders, many on a few acres or less. Single origin means the beans come from one place, so the cup tastes of that place rather than a blend, and there is no chicory. The origin rotates: this one took the place of a Peru on the menu.\n\nWho roasts this lot, how the cherry was processed and what it tastes like are not printed, so read the coffee card and ask at lineup."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to a coffee lover and to a guest who wants coffee without chicory. Check the card first, and name the country and the mountains, which is the story to tell. For a guest who likes a darker, roastier cup, steer to our New Orleans coffee with chicory instead. Say: “If you’d like coffee without chicory, our single origin today is from the Rwenzori Mountains in Uganda.”"
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: Where is it from?\n\nAnswer: Uganda; the menu names Rwenzori Silverback Farm, in the mountain country in the west.\n\nAsked: Does it have chicory?\n\nAnswer: No. It is a single origin, so the cup is from one place with nothing blended in. The New Orleans style coffee is the one with chicory.\n\nAsked: What does it taste like?\n\nAnswer: I read today’s tasting notes from the coffee card rather than guess."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "The origin rotates: read the current one from the coffee card before you name it. Do not promise a tasting note, a roaster or a process the card does not give, and ask the dinner price at lineup. Allergens: read the service note and confirm at lineup."
+     },
+     {
+      "q": "How do I pour it?",
+      "a": "Pour the single origin at the table from the right, the cup on its saucer and the handle toward the guest, and name today’s origin as you pour. Fill to about a finger below the rim, offer cream and sugar, and suggest tasting it black first. Say: “This is today’s single origin, from Uganda. Try a sip black first.”"
+     }
+    ],
+    "serviceNote": "",
+    "compare": [
+     {
+      "app": "classic",
+      "ref": "",
+      "label": "A café pour-over single origin",
+      "same": "Beans from one place, shown with no blend and no chicory.",
+      "different": "Ours is the house's rotating coffee; read today's origin from the card."
+     }
+    ]
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt (Single Origin ~ Uganda, Rwenzori Silverback Farm $13.00); https://cornercoffee.substack.com/p/rwenzori-uganda-natural and https://sucafina.com/na/origins/uganda (Rwenzori: western Uganda, DRC border, altitude for Arabica, smallholders under 2.5 hectares)"
+  },
+  {
+   "target": "cocktail:New Orleans Style Coffee",
+   "field": "upsells",
+   "op": "set",
+   "value": [
+    "Single Origin ~ Uganda",
+    "Little Mary"
+   ],
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "mixup:+",
+   "op": "add",
+   "value": {
+    "a": "New Orleans Style Coffee",
+    "b": "Single Origin ~ Uganda",
+    "difference": "The New Orleans-style coffee is blended with chicory, dark, roasty and gently bitter, $11. The single origin has no chicory: one origin, Rwenzori Silverback Farm in Uganda, $13.",
+    "ask": "With chicory, the New Orleans way, or a single origin without it?"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "wine:+",
+   "op": "add",
+   "value": {
+    "name": "Louis Jadot Meursault-Genevrières Premier Cru 2007 (Coravin)",
+    "section": "Chardonnay & fuller whites",
+    "group": "Chardonnay & fuller whites By the glass",
+    "meals": [
+     "Breakfast & lunch",
+     "Dinner"
+    ],
+    "price": "$45",
+    "prices": [
+     {
+      "meal": "By the glass",
+      "printed": "$45"
+     }
+    ],
+    "glass": "$45",
+    "bottle": "",
+    "pours": [],
+    "producer": "Louis Jadot",
+    "wine": "Meursault-Genevrières Premier Cru",
+    "vintage": "2007",
+    "region": "Meursault, Côte de Beaune, Burgundy, France",
+    "grapes": [
+     "Chardonnay"
+    ],
+    "style": "Mature premier cru white Burgundy, poured by Coravin",
+    "keys": {
+     "oak": "some",
+     "fizz": "still"
+    },
+    "say": "Jadot: zhah-DOH; Meursault: muhr-SOH; Genevrières: zhuh-nuh-vree-AIR.",
+    "profile": "Premier cru white Burgundy from Genevrières in Meursault, on the Côte de Beaune, made by Maison Louis Jadot of Beaune: oak aged Chardonnay, rich and full bodied. Jadot’s importer names white flowers, apple and hazelnut in its youth. A 2007, an early harvest year of bright acidity, so it is a mature wine now. Poured by Coravin.",
+    "guest": "For a white Burgundy lover we pour Jadot’s Meursault Genevrières 2007 by Coravin, a mature premier cru Chardonnay with real richness.",
+    "why": "First pick for the Louisiana Crab Claws; on the drinks page read 29 December 2026 in place of Les Pucelles.",
+    "origin": "Genevrières is a premier cru vineyard at the southern end of Meursault, on stony limestone; its name comes from genévrier, French for juniper. Maison Louis Jadot of Beaune, founded in 1859, ages it in oak barrels.",
+    "goesWith": "With brown butter, crab and cream: the Louisiana Crab Claws first, then the step up for the Louisiana Oysters, the Pecan Redfish, the Poussin à la Moutarde and the Swordfish Grenobloise.",
+    "pairs": "With brown butter, crab and cream: the Louisiana Crab Claws first, then the step up for the Louisiana Oysters, the Pecan Redfish, the Poussin à la Moutarde and the Swordfish Grenobloise.",
+    "serve": "Serve 50 to 54°F in a white Burgundy bowl. Poured by Coravin: needle through the cork, pour, and return the bottle to the cooler. Present the label first: the vineyard and the vintage matter to Burgundy lovers.",
+    "lines": {
+     "s10": "With your crab claws, Jadot’s Meursault Genevrières 2007: a mature premier cru white Burgundy, rich enough for brown butter.",
+     "s20": "With your crab claws in brown butter, I’d pour Jadot’s Meursault Genevrières 2007, a premier cru white Burgundy by Coravin. It’s oak aged Chardonnay, rich and full, and its richness mirrors the butter.",
+     "s45": "You have the crab claws in warm brown butter, and that calls for something rich. So I’d pour Jadot’s Meursault Genevrières 2007, a premier cru white Burgundy. Meursault is on the Côte de Beaune, and the Genevrières vineyard takes its name from the juniper bushes. The wine is Chardonnay aged in oak barrels, rich and full bodied. 2007 was an early harvest with bright acidity, so after all these years it still has a clean edge for the vinaigrette. We pour it by Coravin, so the cork stays in.",
+     "sale": "Jadot’s Meursault Genevrières 2007 is a mature premier cru white Burgundy, rich and full, at $45 a glass by Coravin. It’s our first pick with the Louisiana Crab Claws."
+    },
+    "parts": {
+     "main": "Chardonnay from Genevrières, a premier cru of Meursault",
+     "technique": "Maison Louis Jadot, aged in oak, poured by Coravin",
+     "sauce": "mature white Burgundy, rich and full bodied",
+     "sides": "crab in brown butter, fish and poultry in cream",
+     "taste": "rich and full; taste the open bottle"
+    },
+    "kept": [
+     {
+      "q": "Tell me about it.",
+      "a": "Louis Jadot Meursault-Genevrières 2007 is our white Burgundy by Coravin, on the drinks page read 29 December 2026 at $45 a glass, in place of Les Pucelles 2008.\n\nGenevrières, zhuh-nuh-vree-AIR, is a premier cru vineyard at the southern end of Meursault, muhr-SOH, on the Côte de Beaune, next to Perrières and Charmes. Its name comes from the French for juniper. Maison Louis Jadot, zhah-DOH, founded in Beaune in 1859, makes it from Chardonnay and ages it in oak barrels.\n\n2007 was an early harvest in Burgundy, and the whites are known for high acidity. At this age it is a mature wine, so taste the open bottle before you describe it.\n\nIt is the first pick with the Louisiana Crab Claws, and the step up from the Gainey with the oysters, the Pecan Redfish, the poussin and the swordfish."
+     },
+     {
+      "q": "How do I sell it?",
+      "a": "Offer it to a white Burgundy lover, with the Louisiana Crab Claws, and as the step up from the Gainey when a table is celebrating. Name the village, the premier cru and the 2007, and quote $45 a glass. Say: “For white Burgundy we pour Jadot’s Meursault Genevrières 2007 by Coravin: a premier cru, mature and rich.”"
+     },
+     {
+      "q": "What do guests ask?",
+      "a": "Asked: What does premier cru mean?\n\nAnswer: It is the second rank of vineyard in Burgundy, just under grand cru.\n\nAsked: Is a 2007 white still fresh?\n\nAnswer: 2007 gave whites with bright acidity. It is a mature wine, so I taste the open bottle and say how it is showing.\n\nAsked: How do you pour it by the glass?\n\nAnswer: By Coravin: a needle through the cork, so the cork is never pulled."
+     },
+     {
+      "q": "What should I watch for?",
+      "a": "It is poured by Coravin, needle through the cork: never pull the cork, and return the bottle to the cooler after each pour. Ring the glass, never a bottle. A mature white can vary from bottle to bottle, so taste the open one before you promise freshness. Allergens: read the service note and confirm at lineup."
+     },
+     {
+      "q": "How do I pour it?",
+      "a": "Present the label first: the vineyard and the vintage matter to Burgundy lovers. Say zhah-DOH, muhr-SOH, zhuh-nuh-vree-AIR. Serve it at 50 to 54°F in a white Burgundy bowl. Pour through the Coravin needle, cork left in, and return the bottle to the cooler. Guests first and the host last. Say: “Jadot’s Meursault Genevrières 2007, poured by Coravin.”"
+     }
+    ],
+    "serviceNote": "On the restaurant’s Cocktails and Wine by the Glass page read 29 December 2026 at $45, in place of Les Pucelles 2008. Confirm at lineup that it is poured and how the open 2007 is showing.",
+    "compare": [
+     {
+      "app": "codex",
+      "ref": "Raymond Dupont-Fahn ‘Les Tillets’ Meursault 2022",
+      "label": "The Les Tillets Meursault on the bottle list",
+      "same": "Chardonnay from the village of Meursault, on the Côte de Beaune.",
+      "different": "Genevrières is a premier cru vineyard and a 2007, mature; Les Tillets is a young village level wine."
+     }
+    ]
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00); https://www.kobrandwineandspirits.com/product/louis_jadot_cote_d_or_burgundies_meursault_genevrieres_premier_cru/ (oak, fermentation, white flowers, apple, hazelnut, cream sauces); https://olivier-leflaive.com/ja/vin/meursault-1er-cru-genevrieres-2016 and https://www.louislatour.com/pdf/fr/meursault-1er-cru-genevrieres-2007-679.pdf (juniper name, stony limestone); https://lbv.kork.ca/en/our-wineries/maison-louis-jadot/meursault-1er-les-genevrieres/2020 (oak barrels, fine lees); https://www.decanter.com/wine/wine-regions/burgundy-wine/2007-vintage-guide-for-white-burgundy-114877/ and https://insideburgundy.com/?p=133825 (2007 early harvest, high acidity)"
+  },
+  {
+   "target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+   "field": "section",
+   "op": "set",
+   "value": "Past wines by the glass",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+   "field": "keys",
+   "op": "set",
+   "value": "",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+   "field": "why",
+   "op": "set",
+   "value": "No longer on the glass list, from the drinks page read on 29 December 2026; kept here to be read.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+   "field": "serviceNote",
+   "op": "set",
+   "value": "Off the glass list by 29 December 2026, when the drinks page printed the Jadot Meursault-Genevrières 2007 by Coravin in its place. Its last printed glass price was $50. Do not offer it by the glass.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
+   "field": "kept",
+   "op": "add",
+   "value": {
+    "q": "Why did it leave the menu?",
+    "a": "The drinks page read on 29 December 2026 prints Louis Jadot Meursault-Genevrières 2007 by Coravin at $45 where Les Pucelles 2008 stood at $50 until December 2026. This card stays here to be read."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "pairing.wine",
+   "op": "set",
+   "value": "Louis Jadot Meursault-Genevrières Premier Cru 2007 (Coravin)",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "pairing.sayIt",
+   "op": "set",
+   "value": "Brown butter and white Burgundy are a dream: we pour Jadot’s Meursault Genevrières 2007 by Coravin, a mature premier cru with real richness.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "pairing.whyThisWine",
+   "op": "set",
+   "value": "Brown butter and white Burgundy are a dream. Genevrières is a premier cru of Meursault, and this 2007 is rich like the butter, with the acidity of its year for the vinaigrette, so the crab tastes sweeter.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "pairing.palate",
+   "op": "set",
+   "value": "Brown butter’s nutty richness finds its echo in a mature Meursault’s full texture. The vinaigrette’s acid would flatten a soft wine, and a 2007 comes from a year of bright acidity, so taste the open bottle and confirm it is still lively. The fines herbes lift the finish.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "lines.s45",
+   "op": "replace",
+   "value": {
+    "from": "the Jadot Les Pucelles beside the claws.",
+    "to": "the Jadot Meursault Genevrières beside the claws."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "kept.0.a",
+   "op": "replace",
+   "value": {
+    "from": "the Jadot Les Pucelles by Coravin takes its place",
+    "to": "the Jadot Les Pucelles by Coravin took its place until December 2026, when the Jadot Meursault-Genevrières 2007 followed it"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "kept.2.a",
+   "op": "replace",
+   "value": {
+    "from": "We pour the Louis Jadot Les Pucelles 2008, a premier cru Puligny-Montrachet, by Coravin with it",
+    "to": "We pour the Louis Jadot Meursault-Genevrières 2007, a premier cru Meursault, by Coravin with it"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "kept.3.a",
+   "op": "replace",
+   "value": {
+    "from": "Pour the Jadot Les Pucelles by Coravin with it, at $50 a glass",
+    "to": "Pour the Jadot Meursault-Genevrières 2007 by Coravin with it, at $45 a glass"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Crab Claws",
+   "field": "kept.5.a",
+   "op": "replace",
+   "value": {
+    "from": "Pour the Jadot Les Pucelles by Coravin",
+    "to": "Pour the Jadot Meursault-Genevrières by Coravin"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Oysters",
+   "field": "pairing.stepUp",
+   "op": "set",
+   "value": "Louis Jadot Meursault-Genevrières 2007 by Coravin: premier cru Meursault, with Chardonnay richness against the pickle.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Pecan Redfish",
+   "field": "pairing.stepUp",
+   "op": "set",
+   "value": "Louis Jadot Meursault-Genevrières 2007 by Coravin: mature premier cru white Burgundy, rich and full, for guests who want more depth with the pecans.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Poussin à la Moutarde",
+   "field": "pairing.stepUp",
+   "op": "set",
+   "value": "Louis Jadot Meursault-Genevrières 2007 by Coravin: premier cru Chardonnay from Burgundy, Dijon mustard’s home region, rich enough for the cream.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Swordfish Grenobloise",
+   "field": "pairing.stepUp",
+   "op": "set",
+   "value": "Louis Jadot Meursault-Genevrières 2007 by Coravin: mature premier cru white Burgundy, with the richness for brown butter and the acidity of 2007 for the lemon.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Oysters",
+   "field": "kept.0.a",
+   "op": "replace",
+   "value": {
+    "from": "the Jadot Les Pucelles 2008 by Coravin is the step up",
+    "to": "the Jadot Meursault-Genevrières 2007 by Coravin is the step up"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Louisiana Oysters",
+   "field": "kept.2.a",
+   "op": "replace",
+   "value": {
+    "from": "now the Jadot Les Pucelles",
+    "to": "then the Jadot Les Pucelles and now the Jadot Meursault-Genevrières"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Poussin à la Moutarde",
+   "field": "kept.2.a",
+   "op": "replace",
+   "value": {
+    "from": "the Jadot Les Pucelles 2008 by Coravin is the step up",
+    "to": "the Jadot Meursault-Genevrières 2007 by Coravin is the step up"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "dish:Swordfish Grenobloise",
+   "field": "kept.1.a",
+   "op": "replace",
+   "value": {
+    "from": "the Jadot Les Pucelles 2008 by Coravin is the step up, at $50 a glass",
+    "to": "the Jadot Meursault-Genevrières 2007 by Coravin is the step up, at $45 a glass"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+   "field": "kept.1.a",
+   "op": "replace",
+   "value": {
+    "from": "Jadot Les Pucelles by Coravin",
+    "to": "Jadot Meursault-Genevrières by Coravin"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Gainey Estate Vineyards Chardonnay 2023",
+   "field": "kept.2.a",
+   "op": "replace",
+   "value": {
+    "from": "Jadot Les Pucelles by Coravin",
+    "to": "Jadot Meursault-Genevrières by Coravin"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "scenario:A buttery Chardonnay",
+   "field": "you",
+   "op": "replace",
+   "value": {
+    "from": "Jadot's Les Pucelles 2008, at $50 a glass.",
+    "to": "Jadot's Meursault Genevrières 2007, at $45 a glass."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "scenario:A buttery Chardonnay",
+   "field": "items",
+   "op": "set",
+   "value": [
+    "Gainey Estate Vineyards Chardonnay 2023",
+    "Louis Jadot Meursault-Genevrières Premier Cru 2007 (Coravin)"
+   ],
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "mustknow:Wine program",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "and the Domaine de Courcel Pommard 2007.",
+    "to": "and the Domaine de Courcel Pommard 2007. The drinks page read on 29 December 2026 prints the Louis Jadot Meursault-Genevrières 2007 by Coravin at $45 where Les Pucelles stood."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "mustknow:Wine class, the aroma wheel: Citrus",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "and the Jadot Les Pucelles for lemon cream pie",
+    "to": "and the past Jadot Les Pucelles for lemon cream pie"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "mustknow:Wine class, the aroma wheel: Wood",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "vanilla in the Jadot Les Pucelles and the Kokomo Cabernet Sauvignon.",
+    "to": "vanilla in the Kokomo Cabernet Sauvignon and in the past Jadot Les Pucelles."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "mustknow:Wine class, Burgundy: the Cote d'Or, Cote de Nuits and Cote de Beaune",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "the Jadot Puligny-Montrachet Les Pucelles and the Courcel Pommard.",
+    "to": "the Jadot Meursault-Genevrières and the Courcel Pommard."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "mustknow:Wine class, Burgundy: the four levels on a label",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "Les Pucelles and the Courcel Pommard are premier cru.",
+    "to": "the Jadot Meursault-Genevrières and the Courcel Pommard are premier cru."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "mustknow:Wine class, Burgundy: premier cru and grand cru",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "Les Pucelles, on our glass sheet, is a premier cru of Puligny-Montrachet that lies right beside the grand crus.",
+    "to": "Genevrières, on our glass list, is a premier cru of Meursault; the past glass, Les Pucelles, is a premier cru of Puligny-Montrachet that lies right beside the grand crus."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "mustknow:Eye openers & coffee",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "(the menu prints Peru, Rutas del Inca)",
+    "to": "(the menu read on 29 December 2026 prints Uganda, Rwenzori Silverback Farm), and the spirit-free Café Glacé de la Maison iced coffee, $11"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "mustknow:Bubbles at Brennan’s",
+   "field": "body",
+   "op": "replace",
+   "value": {
+    "from": "bar snacks (the crawfish meat pies with chive rémoulade, $16, are a past snack): Creole spiced nuts $6",
+    "to": "bar snacks: crawfish meat pies with chive rémoulade $16, Creole spiced nuts $6"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "mustknow:Holidays",
+   "field": "body",
+   "op": "set",
+   "value": "New Year, as the holiday hours page printed on 29 December 2026: New Year’s Eve, Thursday, December 31, 2026, and New Year’s Day, Friday, January 1, 2027, are open for breakfast and lunch à la carte and dinner 6 to 10 pm à la carte, with no holiday menu. Christmas 2026, now past: on Thursday, December 24, the house served breakfast and lunch à la carte and dinner 5:30 to 9 with a three course $85 menu, and on Friday, December 25, it was closed. Re-read the page each season. Réveillon proper is advertised at the sister house Ralph’s on the Park.",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "term:Rémoulade",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "came with the crawfish meat pies, now a past dish.",
+    "to": "comes with the crawfish meat pies."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "scenario:Shellfish allergy",
+   "field": "you",
+   "op": "replace",
+   "value": {
+    "from": "and the Popcorn Shrimp.",
+    "to": "the Popcorn Shrimp and the Crawfish Meat Pies."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "scenario:Shellfish allergy",
+   "field": "principle",
+   "op": "replace",
+   "value": {
+    "from": "the past Louisiana BBQ Lobster on the dinner tasting and the past Crawfish Meat Pies on the Bubbles list, so a guest who remembers them is told they have left the menus.",
+    "to": "the past Louisiana BBQ Lobster on the dinner tasting, so a guest who remembers it is told it has left the menus."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 it also went with the past Steak Tartare Cannoli and the past Crawfish Meat Pies.",
+    "to": "It goes with the Crawfish Meat Pies at the bar too; until November 2026 it also went with the past Steak Tartare Cannoli."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Paul Bara Grand Cru Reserve Rosé Brut NV (375 ml)",
+   "field": "kept.5.a",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 the Paul Bara was offered to a table starting with the past Steak Tartare Cannoli. It went with the past Steak Tartare Cannoli, the Rohan duck, the past Crawfish Meat Pies at the bar and the cheese board.",
+    "to": "Until November 2026 the Paul Bara was offered to a table starting with the past Steak Tartare Cannoli. It went with the past Steak Tartare Cannoli, the Rohan duck, the Crawfish Meat Pies at the bar and the cheese board. The Crawfish Meat Pies were off the Bubbles menu in November and early December 2026 and returned by 29 December."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "wine:Chapel Down Rosé Brut Kent NV",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 it also went first with the past Steak Tartare Cannoli, then the past meat pies and the cheese board.",
+    "to": "It goes with the Crawfish Meat Pies too; until November 2026 it went first with the past Steak Tartare Cannoli."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Ferrari Rosé Brut NV",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 it also went with fried pastry and rémoulade: the past Crawfish Meat Pies first, then the popcorn shrimp and the tartare.",
+    "to": "It goes with fried pastry and rémoulade too: the Crawfish Meat Pies."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Ferrari Rosé Brut NV",
+   "field": "kept.5.a",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 the Ferrari rosé was offered at the Roost Bar when the past Crawfish Meat Pies went down, or to a guest who wanted pink bubbles with a little more weight. Its body stood beside the sweet crawfish while its bubbles and acidity cleared the fried pastry and the chive rémoulade of those past pies. The step up to Champagne with the past pies was the Billecart-Salmon Réserve, and a Ferrari Brut half-bottle suited two. The line to say was wild strawberry and creamy bubbles, lovely with the past meat pies. Its sides on the card until November 2026 were fried pastry, rémoulade and crawfish, and its sale line was to open it by the bottle with fried pastry and a sharp rémoulade.",
+    "to": "Until November 2026 the Ferrari rosé was offered at the Roost Bar when the Crawfish Meat Pies went down, or to a guest who wanted pink bubbles with a little more weight. Its body stood beside the sweet crawfish while its bubbles and acidity cleared the fried pastry and the chive rémoulade of those pies. The step up to Champagne with the pies was the Billecart-Salmon Réserve, and a Ferrari Brut half-bottle suited two. The line to say was wild strawberry and creamy bubbles, lovely with the meat pies. Its sides on the card until November 2026 were fried pastry, rémoulade and crawfish, and its sale line was to open it by the bottle with fried pastry and a sharp rémoulade. The Crawfish Meat Pies were off the Bubbles menu in November and early December 2026 and returned by 29 December."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 it also went first with the past Crawfish Meat Pies, then the Eggs Hussarde, the crab claws and the turtle soup.",
+    "to": "It goes with the Crawfish Meat Pies at the bar too."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Billecart-Salmon ‘Réserve’ Brut NV",
+   "field": "kept.5.a",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 the Billecart Réserve was offered with the past meat pies at the Roost Bar, and its freshness cut the fried pastry and the creamy rémoulade of the past Crawfish Meat Pies. The step up to a vintage bottle with those past pies was Bollinger La Grande Année. The line to say was that Billecart-Salmon is a family house from 1818, and the Réserve is fresh and elegant, lovely with the past meat pies. Its sides on the card until November 2026 were meat pies, hollandaise, crab and soup.",
+    "to": "Until November 2026 the Billecart Réserve was offered with the meat pies at the Roost Bar, and its freshness cut the fried pastry and the creamy rémoulade of the Crawfish Meat Pies. The step up to a vintage bottle with those pies was Bollinger La Grande Année. The line to say was that Billecart-Salmon is a family house from 1818, and the Réserve is fresh and elegant, lovely with the meat pies. Its sides on the card until November 2026 were meat pies, hollandaise, crab and soup. The Crawfish Meat Pies were off the Bubbles menu in November and early December 2026 and returned by 29 December."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 it also went first with the past Crawfish Meat Pies and with the past Louisiana BBQ Lobster.",
+    "to": "It goes with the Crawfish Meat Pies too; until November 2026 it also went first with the past Louisiana BBQ Lobster."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Bollinger ‘La Grande Année’ Brut 2015",
+   "field": "kept.5.a",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 La Grande Année was offered to a table celebrating at the Roost Bar with the past Crawfish Meat Pies, or with the turtle soup and the past lobster at dinner. The line to say was that it was fermented in oak, rich and nutty, and lovely with the past meat pies. Its depth stood beside the sweet crawfish of those past pies while its acidity cut the pastry and the chive rémoulade. Its pairing until November 2026 read crawfish and rich pastry: the past Crawfish Meat Pies first, then the turtle soup, the past BBQ lobster and the duck. Its sale line was to offer it by the bottle with crawfish, rich pastry and grand plates.",
+    "to": "Until November 2026 La Grande Année was offered to a table celebrating at the Roost Bar with the Crawfish Meat Pies, or with the turtle soup and the past lobster at dinner. The line to say was that it was fermented in oak, rich and nutty, and lovely with the meat pies. Its depth stood beside the sweet crawfish of those pies while its acidity cut the pastry and the chive rémoulade. Its pairing until November 2026 read crawfish and rich pastry: the Crawfish Meat Pies first, then the turtle soup, the past BBQ lobster and the duck. Its sale line was to offer it by the bottle with crawfish, rich pastry and grand plates. The Crawfish Meat Pies were off the Bubbles menu in November and early December 2026 and returned by 29 December."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "wine:Ferrari Brut Trento NV (375 ml)",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 it also went first with the past Crawfish Meat Pies.",
+    "to": "It goes with the Crawfish Meat Pies too."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00)"
+  },
+  {
+   "target": "wine:Ferrari Brut Trento NV (375 ml)",
+   "field": "kept.5.a",
+   "op": "replace",
+   "value": {
+    "from": "Until November 2026 the Ferrari half was a half-bottle to suggest with the past Crawfish Meat Pies. It was offered to two guests at the Roost Bar sharing the past meat pies or the popcorn shrimp who wanted bubbles but not a full bottle, and for pink bubbles in a full bottle with those past pies the Ferrari Rosé was the value pick. The line to say was crisp Italian sparkling, all Chardonnay from the Alps, great with the past pies. Its bubbles and acidity cut the fried pastry and creamy rémoulade of the past pies. Its pairing until November 2026 read fried pastry for two: the past crawfish meat pies first, then the popcorn shrimp, the fried pickles and the spiced nuts.",
+    "to": "Until November 2026 the Ferrari half was a half-bottle to suggest with the Crawfish Meat Pies. It was offered to two guests at the Roost Bar sharing the meat pies or the popcorn shrimp who wanted bubbles but not a full bottle, and for pink bubbles in a full bottle with those pies the Ferrari Rosé was the value pick. The line to say was crisp Italian sparkling, all Chardonnay from the Alps, great with the pies. Its bubbles and acidity cut the fried pastry and creamy rémoulade of the pies. Its pairing until November 2026 read fried pastry for two: the crawfish meat pies first, then the popcorn shrimp, the fried pickles and the spiced nuts. The Crawfish Meat Pies were off the Bubbles menu in November and early December 2026 and returned by 29 December."
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+  },
+  {
+   "target": "house",
+   "op": "answer",
+   "value": {
+    "id": "a-k20ecc7i",
+    "was": "The Café Glacé de la Maison is off every printed menu of 29 November 2026: is it still made on request, or gone?",
+    "tombstone": "2026-12-27T20:00:00.001Z"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt; page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "house",
+   "op": "answer",
+   "value": {
+    "id": "a-i43vp849",
+    "was": "Ruled, confirm only: the Crawfish Meat Pies are a past Bubbles snack, so confirm that no server still offers them.",
+    "tombstone": "2026-12-27T20:00:00.001Z"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt; page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "house",
+   "op": "answer",
+   "value": {
+    "id": "a-899rw402",
+    "was": "Which single origin is on the coffee card today? The menu of 29 November 2026 prints Peru, Rutas del Inca: is it still roasted by Congregation?",
+    "tombstone": "2026-12-27T20:00:00.001Z"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt; page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "house",
+   "op": "answer",
+   "value": {
+    "id": "a-crgi5cz1",
+    "was": "The card prints Single Origin ~ Peru, Rutas del Inca, at $13 at breakfast and lunch: what does it cost at dinner, where no page of 29 November 2026 prints it?",
+    "tombstone": "2026-12-27T20:00:00.001Z"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt; page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "house",
+   "op": "answer",
+   "value": {
+    "id": "a-23qrqik7",
+    "was": "Does the Gainey Chardonnay 2023 read fresh rather than oaky? If it does, it leads on both crab dishes and the Jadot Les Pucelles by Coravin stays the step up.",
+    "tombstone": "2026-12-27T20:00:00.001Z"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt; page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "house",
+   "op": "answer",
+   "value": {
+    "id": "a-modut5dv",
+    "was": "Holiday services: is New Year’s Eve breakfast and lunch a la carte and dinner 6 to 10 a la carte, as the house site printed, and for which year? Re read the page each season.",
+    "tombstone": "2026-12-27T20:00:00.001Z"
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt; page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "The Crawfish Meat Pies are back on the Bubbles list: are they fried or baked, how many come to an order, and is the crawfish Louisiana, farmed or wild?",
+    "askWhom": "chef",
+    "items": [
+     "Crawfish Meat Pies"
+    ]
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Who roasts the Single Origin ~ Uganda, Rwenzori Silverback Farm, how was the coffee processed, and what are the tasting notes on the card?",
+    "askWhom": "bar",
+    "items": [
+     "Single Origin ~ Uganda"
+    ]
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "What does the Single Origin ~ Uganda cost at dinner? The page prints $13 at breakfast and lunch only.",
+    "askWhom": "bar",
+    "items": [
+     "Single Origin ~ Uganda"
+    ]
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "Is the Meursault-Genevrières 2007 open under Coravin, how is it showing, and what do guests get told if it has run out?",
+    "askWhom": "sommelier",
+    "items": [
+     "Louis Jadot Meursault-Genevrières Premier Cru 2007 (Coravin)"
+    ]
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "ask:+",
+   "op": "add",
+   "value": {
+    "question": "With the new Coravin white in: does the Gainey Chardonnay 2023 read fresh rather than oaky? If it does, it leads on both crab dishes and the Jadot Meursault-Genevrières by Coravin stays the step up.",
+    "askWhom": "sommelier",
+    "items": [
+     "Gainey Estate Vineyards Chardonnay 2023",
+     "Louisiana Crab Claws"
+    ]
+   },
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "house",
+   "field": "menusReadOn",
+   "op": "set",
+   "value": "2026-12-29",
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-holidayhours-2026-12-29.txt"
+  },
+  {
+   "target": "house",
+   "field": "cocktailOrder",
+   "op": "set",
+   "value": [
+    "It’s A Wonderful Life",
+    "Mrs. Martini",
+    "George Bailey",
+    "Cousin Eddie",
+    "Clarence Odbody",
+    "Sweet Potato 75",
+    "Little Mary",
+    "Little Harry Bailey",
+    "Classic Sazerac",
+    "Thompson’s Dream",
+    "Origin Story",
+    "Bloody Bull",
+    "Brandy Milk Punch",
+    "Brennan’s Bloody Mary",
+    "Brennan’s Irish Coffee",
+    "New Orleans Style Coffee",
+    "Single Origin ~ Uganda",
+    "Café Glacé de la Maison",
+    "Morning Glow",
+    "Sunrise",
+    "Riviera",
+    "Everything’s Peachy",
+    "Brennan’s Champagne Cocktail",
+    "Chandon Garden Spritz",
+    "Floating in South Africa",
+    "Apple Crumble",
+    "Banane au Chocolat",
+    "Espresso Martini",
+    "Ralph’s Coffee",
+    "Flamingo",
+    "Birdcage",
+    "Spoonbill",
+    "Single Origin ~ Peru",
+    "Revive Cold-Pressed Juice",
+    "Bodrum",
+    "OBX",
+    "For Sentimental Reasons",
+    "Prisoner of Love",
+    "Rumors are Flying",
+    "To Each His Own",
+    "Ole Buttermilk Sky",
+    "Five Minutes More",
+    "Personality",
+    "Oh! What It Seemed to Be"
+   ],
+   "reason": "Menus read on 29 December 2026",
+   "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  }
+ ]
+}

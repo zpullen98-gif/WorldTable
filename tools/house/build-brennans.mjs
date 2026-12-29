@@ -1611,6 +1611,9 @@ for (const a of clean.asks) {
 	const r = { id: idFor('askAtLineup', slug(a.question).slice(0, 60)), question: a.question, askWhom: a.askWhom, itemIds: a.items.map((n) => itemId(n, 'askAtLineup')) };
 	if (a.blocksField) r.blocksField = a.blocksField;
 	r.ts = BUILD_TS;
+	/* A route for an ask that leaves below (answered, or moot with its menu) has nothing to route and is no miss. */
+	const gone = routed.find((x) => x.id === r.id);
+	if (gone) gone.found = true;
 	/* An ask a later entry answers (op answer) is left out, under its tombstone. */
 	const done = answered.find((x) => x.id === r.id);
 	if (done) { done.found = true; house.removed[r.id] = done.at; continue; }
