@@ -24,7 +24,8 @@
 		"preview:vite": "vite preview",
 		"report:notes": "node tools/report-notes.mjs",
 		"report:tech": "node tools/report-techniques.mjs",
-		"build:pages": "node tools/build-pages.mjs"
+		"build:pages": "node tools/build-pages.mjs",
+		"build:languages": "node tools/languages/build-languages.mjs"
 	},
 	"devDependencies": {
 		"@axe-core/playwright": "^4.12.1",
