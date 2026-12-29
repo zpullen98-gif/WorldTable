@@ -1,0 +1,2306 @@
+[
+ {
+  "en": "vegetable",
+  "fr": "le légume",
+  "frRegional": "",
+  "say": "lay-GEWM",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: légume",
+    "url": "https://dictionnaire.lerobert.com/definition/l%C3%A9gume"
+   },
+   {
+    "title": "Larousse: légume",
+    "url": "https://www.larousse.fr/dictionnaires/francais/l%c3%a9gume/46603"
+   }
+  ]
+ },
+ {
+  "en": "fruit",
+  "fr": "le fruit",
+  "frRegional": "",
+  "say": "FRWEE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: fruit",
+    "url": "https://dictionnaire.lerobert.com/definition/fruit"
+   },
+   {
+    "title": "Larousse: fruit",
+    "url": "https://www.larousse.fr/dictionnaires/francais/fruit/35455"
+   }
+  ]
+ },
+ {
+  "en": "carrot",
+  "fr": "la carotte",
+  "frRegional": "",
+  "say": "ka-ROT",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "carrot",
+  "sources": [
+   {
+    "title": "Le Robert: carotte",
+    "url": "https://dictionnaire.lerobert.com/definition/carotte"
+   },
+   {
+    "title": "Larousse: carotte",
+    "url": "https://www.larousse.fr/dictionnaires/francais/carotte/13381"
+   }
+  ]
+ },
+ {
+  "en": "onion",
+  "fr": "l'oignon",
+  "frRegional": "",
+  "say": "oh-NYOHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "yellow-onion",
+  "sources": [
+   {
+    "title": "Le Robert: oignon",
+    "url": "https://dictionnaire.lerobert.com/definition/oignon"
+   },
+   {
+    "title": "Larousse: oignon",
+    "url": "https://www.larousse.fr/dictionnaires/francais/oignon/55788"
+   }
+  ]
+ },
+ {
+  "en": "shallot",
+  "fr": "l'échalote",
+  "frRegional": "",
+  "say": "ay-sha-LOT",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "shallot",
+  "sources": [
+   {
+    "title": "Le Robert: échalote",
+    "url": "https://dictionnaire.lerobert.com/definition/%C3%A9chalote"
+   },
+   {
+    "title": "Larousse: échalote",
+    "url": "https://www.larousse.fr/dictionnaires/francais/%c3%a9chalote/27378"
+   }
+  ]
+ },
+ {
+  "en": "garlic",
+  "fr": "l'ail",
+  "frRegional": "",
+  "say": "EYE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "garlic",
+  "sources": [
+   {
+    "title": "Le Robert: ail",
+    "url": "https://dictionnaire.lerobert.com/definition/ail"
+   },
+   {
+    "title": "Larousse: ail",
+    "url": "https://www.larousse.fr/dictionnaires/francais/ail/1902"
+   }
+  ]
+ },
+ {
+  "en": "leek",
+  "fr": "le poireau",
+  "frRegional": "",
+  "say": "pwa-ROH",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "leek",
+  "sources": [
+   {
+    "title": "Le Robert: poireau",
+    "url": "https://dictionnaire.lerobert.com/definition/poireau"
+   },
+   {
+    "title": "Larousse: poireau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/poireau/62049"
+   }
+  ]
+ },
+ {
+  "en": "celery",
+  "fr": "le céleri",
+  "frRegional": "",
+  "say": "sayl-REE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "celery",
+  "sources": [
+   {
+    "title": "Le Robert: céleri",
+    "url": "https://dictionnaire.lerobert.com/definition/c%C3%A9leri"
+   },
+   {
+    "title": "Larousse: céleri",
+    "url": "https://www.larousse.fr/dictionnaires/francais/c%c3%a9leri/14002"
+   }
+  ]
+ },
+ {
+  "en": "celeriac",
+  "fr": "le céleri-rave",
+  "frRegional": "",
+  "say": "sayl-ree-RAHV",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "celeriac",
+  "sources": [
+   {
+    "title": "Larousse: céleri-rave",
+    "url": "https://www.larousse.fr/dictionnaires/francais/c%c3%a9leri-rave/14004"
+   },
+   {
+    "title": "Wiktionnaire: céleri-rave",
+    "url": "https://fr.wiktionary.org/wiki/c%C3%A9leri-rave"
+   }
+  ]
+ },
+ {
+  "en": "potato",
+  "fr": "la pomme de terre",
+  "frRegional": "",
+  "say": "pom-duh-TEHR",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: pomme de terre",
+    "url": "https://dictionnaire.lerobert.com/definition/pomme-de-terre"
+   },
+   {
+    "title": "Larousse: pomme de terre",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pomme_de_terre/62479"
+   }
+  ]
+ },
+ {
+  "en": "sweet potato",
+  "fr": "la patate douce",
+  "frRegional": "",
+  "say": "pa-tat-DOOS",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "sweet-potato",
+  "sources": [
+   {
+    "title": "Wiktionnaire: patate douce",
+    "url": "https://fr.wiktionary.org/wiki/patate_douce"
+   },
+   {
+    "title": "L'Internaute: patate douce",
+    "url": "https://www.linternaute.fr/dictionnaire/fr/definition/patate-douce/"
+   }
+  ]
+ },
+ {
+  "en": "tomato",
+  "fr": "la tomate",
+  "frRegional": "",
+  "say": "toh-MAT",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: tomate",
+    "url": "https://dictionnaire.lerobert.com/definition/tomate"
+   },
+   {
+    "title": "Larousse: tomate",
+    "url": "https://www.larousse.fr/dictionnaires/francais/tomate/78332"
+   }
+  ]
+ },
+ {
+  "en": "aubergine",
+  "fr": "l'aubergine",
+  "frRegional": "",
+  "say": "oh-behr-ZHEEN",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "globe-eggplant",
+  "sources": [
+   {
+    "title": "Le Robert: aubergine",
+    "url": "https://dictionnaire.lerobert.com/definition/aubergine"
+   },
+   {
+    "title": "Larousse: aubergine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/aubergine/6351"
+   }
+  ]
+ },
+ {
+  "en": "courgette",
+  "fr": "la courgette",
+  "frRegional": "",
+  "say": "koor-ZHET",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "zucchini",
+  "sources": [
+   {
+    "title": "Le Robert: courgette",
+    "url": "https://dictionnaire.lerobert.com/definition/courgette"
+   },
+   {
+    "title": "Larousse: courgette",
+    "url": "https://www.larousse.fr/dictionnaires/francais/courgette/19914"
+   }
+  ]
+ },
+ {
+  "en": "cucumber",
+  "fr": "le concombre",
+  "frRegional": "",
+  "say": "kohn-KOHMBR",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "cucumber",
+  "sources": [
+   {
+    "title": "Le Robert: concombre",
+    "url": "https://dictionnaire.lerobert.com/definition/concombre"
+   },
+   {
+    "title": "Larousse: concombre",
+    "url": "https://www.larousse.fr/dictionnaires/francais/concombre/17950"
+   }
+  ]
+ },
+ {
+  "en": "sweet pepper",
+  "fr": "le poivron",
+  "frRegional": "",
+  "say": "pwa-VROHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "bell-pepper",
+  "sources": [
+   {
+    "title": "Le Robert: poivron",
+    "url": "https://dictionnaire.lerobert.com/definition/poivron"
+   },
+   {
+    "title": "Larousse: poivron",
+    "url": "https://www.larousse.fr/dictionnaires/francais/poivron/62099"
+   }
+  ]
+ },
+ {
+  "en": "chilli",
+  "fr": "le piment",
+  "frRegional": "",
+  "say": "pee-MAHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: piment",
+    "url": "https://dictionnaire.lerobert.com/definition/piment"
+   },
+   {
+    "title": "Larousse: piment",
+    "url": "https://www.larousse.fr/dictionnaires/francais/piment/60959"
+   }
+  ]
+ },
+ {
+  "en": "cabbage",
+  "fr": "le chou",
+  "frRegional": "",
+  "say": "SHOO",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "green-cabbage",
+  "sources": [
+   {
+    "title": "Le Robert: chou",
+    "url": "https://dictionnaire.lerobert.com/definition/chou"
+   },
+   {
+    "title": "Larousse: chou",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chou/15721"
+   }
+  ]
+ },
+ {
+  "en": "cauliflower",
+  "fr": "le chou-fleur",
+  "frRegional": "",
+  "say": "shoo-FLUR",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "cauliflower",
+  "sources": [
+   {
+    "title": "Le Robert: chou-fleur",
+    "url": "https://dictionnaire.lerobert.com/definition/chou-fleur"
+   },
+   {
+    "title": "Larousse: chou-fleur",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chou-fleur/15737"
+   }
+  ]
+ },
+ {
+  "en": "Brussels sprouts",
+  "fr": "le chou de Bruxelles",
+  "frRegional": "",
+  "say": "shoo-duh-brew-SEL",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "brussels-sprouts",
+  "sources": [
+   {
+    "title": "Larousse: chou de bruxelles",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chou/15721#152960"
+   },
+   {
+    "title": "L'Internaute: chou de bruxelles",
+    "url": "https://www.linternaute.fr/dictionnaire/fr/definition/chou-de-bruxelles/"
+   }
+  ]
+ },
+ {
+  "en": "broccoli",
+  "fr": "le brocoli",
+  "frRegional": "",
+  "say": "bro-ko-LEE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "broccoli",
+  "sources": [
+   {
+    "title": "Le Robert: brocoli",
+    "url": "https://dictionnaire.lerobert.com/definition/brocoli"
+   },
+   {
+    "title": "Larousse: brocoli",
+    "url": "https://www.larousse.fr/dictionnaires/francais/brocoli/11300"
+   }
+  ]
+ },
+ {
+  "en": "kohlrabi",
+  "fr": "le chou-rave",
+  "frRegional": "",
+  "say": "shoo-RAHV",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "kohlrabi",
+  "sources": [
+   {
+    "title": "Le Robert: chou-rave",
+    "url": "https://dictionnaire.lerobert.com/definition/chou-rave"
+   },
+   {
+    "title": "Larousse: chou-rave",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chou-rave/15745"
+   }
+  ]
+ },
+ {
+  "en": "spinach",
+  "fr": "les épinards",
+  "frRegional": "",
+  "say": "ay-pee-NAR",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "spinach",
+  "sources": [
+   {
+    "title": "Le Robert: épinards",
+    "url": "https://dictionnaire.lerobert.com/definition/%C3%A9pinards"
+   },
+   {
+    "title": "Larousse: épinards",
+    "url": "https://www.larousse.fr/dictionnaires/francais/%c3%a9pinard/30444#30360"
+   }
+  ]
+ },
+ {
+  "en": "lettuce",
+  "fr": "la laitue",
+  "frRegional": "",
+  "say": "lay-TEW",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "butter-lettuce",
+  "sources": [
+   {
+    "title": "Le Robert: laitue",
+    "url": "https://dictionnaire.lerobert.com/definition/laitue"
+   },
+   {
+    "title": "Larousse: laitue",
+    "url": "https://www.larousse.fr/dictionnaires/francais/laitue/45990"
+   }
+  ]
+ },
+ {
+  "en": "salad greens",
+  "fr": "la mâche",
+  "frRegional": "",
+  "say": "MAHSH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "Lamb's lettuce.",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: mâche",
+    "url": "https://dictionnaire.lerobert.com/definition/m%C3%A2che"
+   },
+   {
+    "title": "Larousse: mâche",
+    "url": "https://www.larousse.fr/dictionnaires/francais/m%c3%a2che/48313"
+   }
+  ]
+ },
+ {
+  "en": "endive or chicory heads",
+  "fr": "l'endive",
+  "frRegional": "",
+  "say": "ahn-DEEV",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "belgian-endive",
+  "sources": [
+   {
+    "title": "Le Robert: endive",
+    "url": "https://dictionnaire.lerobert.com/definition/endive"
+   },
+   {
+    "title": "Larousse: endive",
+    "url": "https://www.larousse.fr/dictionnaires/francais/endive/29314"
+   }
+  ]
+ },
+ {
+  "en": "curly endive",
+  "fr": "la frisée",
+  "frRegional": "",
+  "say": "free-ZAY",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "frisee",
+  "sources": [
+   {
+    "title": "Le Robert: frisée",
+    "url": "https://dictionnaire.lerobert.com/definition/fris%C3%A9e"
+   },
+   {
+    "title": "Larousse: frisée",
+    "url": "https://www.larousse.fr/dictionnaires/francais/fris%c3%a9e/35307"
+   }
+  ]
+ },
+ {
+  "en": "watercress",
+  "fr": "le cresson",
+  "frRegional": "",
+  "say": "kray-SOHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "watercress",
+  "sources": [
+   {
+    "title": "Le Robert: cresson",
+    "url": "https://dictionnaire.lerobert.com/definition/cresson"
+   },
+   {
+    "title": "Larousse: cresson",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cresson/20408"
+   }
+  ]
+ },
+ {
+  "en": "sorrel",
+  "fr": "l'oseille",
+  "frRegional": "",
+  "say": "oh-ZAY",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "sorrel",
+  "sources": [
+   {
+    "title": "Le Robert: oseille",
+    "url": "https://dictionnaire.lerobert.com/definition/oseille"
+   },
+   {
+    "title": "Larousse: oseille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/oseille/56678"
+   }
+  ]
+ },
+ {
+  "en": "chard",
+  "fr": "la blette",
+  "frRegional": "",
+  "say": "BLET",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "swiss-chard",
+  "sources": [
+   {
+    "title": "Le Robert: blette",
+    "url": "https://dictionnaire.lerobert.com/definition/blette"
+   },
+   {
+    "title": "Larousse: blette",
+    "url": "https://www.larousse.fr/dictionnaires/francais/blette/9833"
+   }
+  ]
+ },
+ {
+  "en": "asparagus",
+  "fr": "l'asperge",
+  "frRegional": "",
+  "say": "as-PEHRZH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "asparagus",
+  "sources": [
+   {
+    "title": "Le Robert: asperge",
+    "url": "https://dictionnaire.lerobert.com/definition/asperge"
+   },
+   {
+    "title": "Larousse: asperge",
+    "url": "https://www.larousse.fr/dictionnaires/francais/asperge/5707"
+   }
+  ]
+ },
+ {
+  "en": "artichoke",
+  "fr": "l'artichaut",
+  "frRegional": "",
+  "say": "ar-tee-SHOH",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "globe-artichoke",
+  "sources": [
+   {
+    "title": "Le Robert: artichaut",
+    "url": "https://dictionnaire.lerobert.com/definition/artichaut"
+   },
+   {
+    "title": "Larousse: artichaut",
+    "url": "https://www.larousse.fr/dictionnaires/francais/artichaut/5554"
+   }
+  ]
+ },
+ {
+  "en": "cardoon",
+  "fr": "le cardon",
+  "frRegional": "",
+  "say": "kar-DOHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "cardoon",
+  "sources": [
+   {
+    "title": "Le Robert: cardon",
+    "url": "https://dictionnaire.lerobert.com/definition/cardon"
+   },
+   {
+    "title": "Larousse: cardon",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cardon/13264"
+   }
+  ]
+ },
+ {
+  "en": "fennel bulb",
+  "fr": "le fenouil",
+  "frRegional": "",
+  "say": "fuh-NOOY",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "fennel-bulb",
+  "sources": [
+   {
+    "title": "Le Robert: fenouil",
+    "url": "https://dictionnaire.lerobert.com/definition/fenouil"
+   },
+   {
+    "title": "Larousse: fenouil",
+    "url": "https://www.larousse.fr/dictionnaires/francais/fenouil/33259"
+   }
+  ]
+ },
+ {
+  "en": "peas",
+  "fr": "les petits pois",
+  "frRegional": "",
+  "say": "puh-tee-PWAH",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "english-pea",
+  "sources": [
+   {
+    "title": "Le Robert: petits pois",
+    "url": "https://dictionnaire.lerobert.com/definition/petits-pois"
+   },
+   {
+    "title": "Larousse: petits pois",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pois/62054#164994"
+   }
+  ]
+ },
+ {
+  "en": "green beans",
+  "fr": "les haricots verts",
+  "frRegional": "",
+  "say": "a-ree-koh-VEHR",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "green-bean",
+  "sources": [
+   {
+    "title": "Wiktionnaire: haricots verts",
+    "url": "https://fr.wiktionary.org/wiki/haricots_verts"
+   },
+   {
+    "title": "CNRTL TLFi: haricots",
+    "url": "https://www.cnrtl.fr/definition/haricots"
+   }
+  ]
+ },
+ {
+  "en": "broad bean",
+  "fr": "la fève",
+  "frRegional": "",
+  "say": "FEHV",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "fava-bean",
+  "sources": [
+   {
+    "title": "Le Robert: fève",
+    "url": "https://dictionnaire.lerobert.com/definition/f%C3%A8ve"
+   },
+   {
+    "title": "Larousse: fève",
+    "url": "https://www.larousse.fr/dictionnaires/francais/f%c3%a8ve/33504"
+   }
+  ]
+ },
+ {
+  "en": "lentil",
+  "fr": "la lentille",
+  "frRegional": "",
+  "say": "lahn-TEEY",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: lentille",
+    "url": "https://dictionnaire.lerobert.com/definition/lentille"
+   },
+   {
+    "title": "Larousse: lentille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/lentille/46661"
+   }
+  ]
+ },
+ {
+  "en": "chickpea",
+  "fr": "le pois chiche",
+  "frRegional": "",
+  "say": "pwah-SHEESH",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "chickpea",
+  "sources": [
+   {
+    "title": "Larousse: pois chiche",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chiche/15275#152771"
+   },
+   {
+    "title": "Wiktionnaire: pois chiche",
+    "url": "https://fr.wiktionary.org/wiki/pois_chiche"
+   }
+  ]
+ },
+ {
+  "en": "turnip",
+  "fr": "le navet",
+  "frRegional": "",
+  "say": "na-VAY",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "turnip",
+  "sources": [
+   {
+    "title": "Le Robert: navet",
+    "url": "https://dictionnaire.lerobert.com/definition/navet"
+   },
+   {
+    "title": "Larousse: navet",
+    "url": "https://www.larousse.fr/dictionnaires/francais/navet/53933"
+   }
+  ]
+ },
+ {
+  "en": "radish",
+  "fr": "le radis",
+  "frRegional": "",
+  "say": "ra-DEE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "radish",
+  "sources": [
+   {
+    "title": "Le Robert: radis",
+    "url": "https://dictionnaire.lerobert.com/definition/radis"
+   },
+   {
+    "title": "Larousse: radis",
+    "url": "https://www.larousse.fr/dictionnaires/francais/radis/66149"
+   }
+  ]
+ },
+ {
+  "en": "beetroot",
+  "fr": "la betterave",
+  "frRegional": "",
+  "say": "bet-RAHV",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "beet",
+  "sources": [
+   {
+    "title": "Le Robert: betterave",
+    "url": "https://dictionnaire.lerobert.com/definition/betterave"
+   },
+   {
+    "title": "Larousse: betterave",
+    "url": "https://www.larousse.fr/dictionnaires/francais/betterave/8970"
+   }
+  ]
+ },
+ {
+  "en": "parsnip",
+  "fr": "le panais",
+  "frRegional": "",
+  "say": "pa-NAY",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "parsnip",
+  "sources": [
+   {
+    "title": "Le Robert: panais",
+    "url": "https://dictionnaire.lerobert.com/definition/panais"
+   },
+   {
+    "title": "Larousse: panais",
+    "url": "https://www.larousse.fr/dictionnaires/francais/panais/57549"
+   }
+  ]
+ },
+ {
+  "en": "salsify",
+  "fr": "le salsifis",
+  "frRegional": "",
+  "say": "sal-see-FEE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "salsify",
+  "sources": [
+   {
+    "title": "Le Robert: salsifis",
+    "url": "https://dictionnaire.lerobert.com/definition/salsifis"
+   },
+   {
+    "title": "Larousse: salsifis",
+    "url": "https://www.larousse.fr/dictionnaires/francais/salsifis/70744"
+   }
+  ]
+ },
+ {
+  "en": "Jerusalem artichoke",
+  "fr": "le topinambour",
+  "frRegional": "",
+  "say": "toh-pee-nahm-BOOR",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "sunchoke",
+  "sources": [
+   {
+    "title": "Le Robert: topinambour",
+    "url": "https://dictionnaire.lerobert.com/definition/topinambour"
+   },
+   {
+    "title": "Larousse: topinambour",
+    "url": "https://www.larousse.fr/dictionnaires/francais/topinambour/78445"
+   }
+  ]
+ },
+ {
+  "en": "squash",
+  "fr": "la courge",
+  "frRegional": "",
+  "say": "KOORZH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: courge",
+    "url": "https://dictionnaire.lerobert.com/definition/courge"
+   },
+   {
+    "title": "Larousse: courge",
+    "url": "https://www.larousse.fr/dictionnaires/francais/courge/19912"
+   }
+  ]
+ },
+ {
+  "en": "pumpkin",
+  "fr": "la citrouille",
+  "frRegional": "",
+  "say": "see-TROOY",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "pumpkin",
+  "sources": [
+   {
+    "title": "Le Robert: citrouille",
+    "url": "https://dictionnaire.lerobert.com/definition/citrouille"
+   },
+   {
+    "title": "Larousse: citrouille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/citrouille/16257"
+   }
+  ]
+ },
+ {
+  "en": "red kuri squash",
+  "fr": "le potimarron",
+  "frRegional": "",
+  "say": "po-tee-ma-ROHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: potimarron",
+    "url": "https://dictionnaire.lerobert.com/definition/potimarron"
+   },
+   {
+    "title": "Larousse: potimarron",
+    "url": "https://www.larousse.fr/dictionnaires/francais/potimarron/63012"
+   }
+  ]
+ },
+ {
+  "en": "sweetcorn",
+  "fr": "le maïs",
+  "frRegional": "",
+  "say": "ma-EESS",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "sweet-corn",
+  "sources": [
+   {
+    "title": "Le Robert: maïs",
+    "url": "https://dictionnaire.lerobert.com/definition/ma%C3%AFs"
+   },
+   {
+    "title": "Larousse: maïs",
+    "url": "https://www.larousse.fr/dictionnaires/francais/ma%c3%afs/48719"
+   }
+  ]
+ },
+ {
+  "en": "chayote",
+  "fr": "la chayote",
+  "frRegional": "mirliton",
+  "say": "sha-YOT",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "chayote",
+  "sources": [
+   {
+    "title": "Le Robert: chayote",
+    "url": "https://dictionnaire.lerobert.com/definition/chayote"
+   },
+   {
+    "title": "Larousse: chayote",
+    "url": "https://www.larousse.fr/dictionnaires/francais/chayote/15031"
+   },
+   {
+    "title": "Merriam-Webster: mirliton",
+    "url": "https://www.merriam-webster.com/dictionary/mirliton"
+   },
+   {
+    "title": "Wikipedia: Chayote",
+    "url": "https://en.wikipedia.org/wiki/Chayote"
+   }
+  ]
+ },
+ {
+  "en": "okra",
+  "fr": "le gombo",
+  "frRegional": "",
+  "say": "gohm-BOH",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "okra",
+  "sources": [
+   {
+    "title": "Le Robert: gombo",
+    "url": "https://dictionnaire.lerobert.com/definition/gombo"
+   },
+   {
+    "title": "Larousse: gombo",
+    "url": "https://www.larousse.fr/dictionnaires/francais/gombo/37448"
+   }
+  ]
+ },
+ {
+  "en": "spring onion",
+  "fr": "la ciboule",
+  "frRegional": "",
+  "say": "see-BOOL",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "scallion",
+  "sources": [
+   {
+    "title": "Le Robert: ciboule",
+    "url": "https://dictionnaire.lerobert.com/definition/ciboule"
+   },
+   {
+    "title": "Larousse: ciboule",
+    "url": "https://www.larousse.fr/dictionnaires/francais/ciboule/15955"
+   }
+  ]
+ },
+ {
+  "en": "mushroom",
+  "fr": "le champignon",
+  "frRegional": "",
+  "say": "shahm-pee-NYOHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: champignon",
+    "url": "https://dictionnaire.lerobert.com/definition/champignon"
+   },
+   {
+    "title": "Larousse: champignon",
+    "url": "https://www.larousse.fr/dictionnaires/francais/champignon/14572"
+   }
+  ]
+ },
+ {
+  "en": "button mushroom",
+  "fr": "le champignon de Paris",
+  "frRegional": "",
+  "say": "shahm-pee-NYOHN-duh-pa-REE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "white-button-mushroom",
+  "sources": [
+   {
+    "title": "Larousse: champignon de paris",
+    "url": "https://www.larousse.fr/dictionnaires/francais/champignon/14572#11041229"
+   },
+   {
+    "title": "Cambridge: champignon de paris",
+    "url": "https://dictionary.cambridge.org/dictionary/french-english/champignon-de-paris"
+   }
+  ]
+ },
+ {
+  "en": "porcini",
+  "fr": "le cèpe",
+  "frRegional": "",
+  "say": "SEHP",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "porcini",
+  "sources": [
+   {
+    "title": "Le Robert: cèpe",
+    "url": "https://dictionnaire.lerobert.com/definition/c%C3%A8pe"
+   },
+   {
+    "title": "Larousse: cèpe",
+    "url": "https://www.larousse.fr/dictionnaires/francais/c%c3%a8pe/14174"
+   }
+  ]
+ },
+ {
+  "en": "chanterelle",
+  "fr": "la girolle",
+  "frRegional": "",
+  "say": "zhee-ROL",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "chanterelle",
+  "sources": [
+   {
+    "title": "Le Robert: girolle",
+    "url": "https://dictionnaire.lerobert.com/definition/girolle"
+   },
+   {
+    "title": "Larousse: girolle",
+    "url": "https://www.larousse.fr/dictionnaires/francais/girolle/36985"
+   }
+  ]
+ },
+ {
+  "en": "morel",
+  "fr": "la morille",
+  "frRegional": "",
+  "say": "mo-REEY",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "morel",
+  "sources": [
+   {
+    "title": "Le Robert: morille",
+    "url": "https://dictionnaire.lerobert.com/definition/morille"
+   },
+   {
+    "title": "Larousse: morille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/morille/52646"
+   }
+  ]
+ },
+ {
+  "en": "black trumpet",
+  "fr": "la trompette de la mort",
+  "frRegional": "",
+  "say": "trohm-PET-duh-la-MOR",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "black-trumpet",
+  "sources": [
+   {
+    "title": "Wiktionnaire: trompette de la mort",
+    "url": "https://fr.wiktionary.org/wiki/trompette_de_la_mort"
+   },
+   {
+    "title": "CNRTL TLFi: trompette",
+    "url": "https://www.cnrtl.fr/definition/trompette"
+   }
+  ]
+ },
+ {
+  "en": "oyster mushroom",
+  "fr": "le pleurote",
+  "frRegional": "",
+  "say": "plur-OT",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "oyster-mushroom",
+  "sources": [
+   {
+    "title": "Le Robert: pleurote",
+    "url": "https://dictionnaire.lerobert.com/definition/pleurote"
+   },
+   {
+    "title": "Larousse: pleurote",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pleurote/61664"
+   }
+  ]
+ },
+ {
+  "en": "truffle",
+  "fr": "la truffe",
+  "frRegional": "",
+  "say": "TREWF",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "black-truffle",
+  "sources": [
+   {
+    "title": "Le Robert: truffe",
+    "url": "https://dictionnaire.lerobert.com/definition/truffe"
+   },
+   {
+    "title": "Larousse: truffe",
+    "url": "https://www.larousse.fr/dictionnaires/francais/truffe/80060"
+   }
+  ]
+ },
+ {
+  "en": "apple",
+  "fr": "la pomme",
+  "frRegional": "",
+  "say": "POM",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "apple",
+  "sources": [
+   {
+    "title": "Le Robert: pomme",
+    "url": "https://dictionnaire.lerobert.com/definition/pomme"
+   },
+   {
+    "title": "Larousse: pomme",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pomme/62473"
+   }
+  ]
+ },
+ {
+  "en": "pear",
+  "fr": "la poire",
+  "frRegional": "",
+  "say": "PWAR",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "pear",
+  "sources": [
+   {
+    "title": "Le Robert: poire",
+    "url": "https://dictionnaire.lerobert.com/definition/poire"
+   },
+   {
+    "title": "Larousse: poire",
+    "url": "https://www.larousse.fr/dictionnaires/francais/poire/62046"
+   }
+  ]
+ },
+ {
+  "en": "quince",
+  "fr": "le coing",
+  "frRegional": "",
+  "say": "KWEHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "quince",
+  "sources": [
+   {
+    "title": "Le Robert: coing",
+    "url": "https://dictionnaire.lerobert.com/definition/coing"
+   },
+   {
+    "title": "Larousse: coing",
+    "url": "https://www.larousse.fr/dictionnaires/francais/coing/17053"
+   }
+  ]
+ },
+ {
+  "en": "peach",
+  "fr": "la pêche",
+  "frRegional": "",
+  "say": "PESH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "peach",
+  "sources": [
+   {
+    "title": "Le Robert: pêche",
+    "url": "https://dictionnaire.lerobert.com/definition/p%C3%AAche"
+   },
+   {
+    "title": "Larousse: pêche",
+    "url": "https://www.larousse.fr/dictionnaires/francais/p%c3%aache/58873"
+   }
+  ]
+ },
+ {
+  "en": "nectarine",
+  "fr": "la nectarine",
+  "frRegional": "",
+  "say": "nek-ta-REEN",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "nectarine",
+  "sources": [
+   {
+    "title": "Le Robert: nectarine",
+    "url": "https://dictionnaire.lerobert.com/definition/nectarine"
+   },
+   {
+    "title": "Larousse: nectarine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/nectarine/54040"
+   }
+  ]
+ },
+ {
+  "en": "apricot",
+  "fr": "l'abricot",
+  "frRegional": "",
+  "say": "a-bree-KOH",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "apricot",
+  "sources": [
+   {
+    "title": "Le Robert: abricot",
+    "url": "https://dictionnaire.lerobert.com/definition/abricot"
+   },
+   {
+    "title": "Larousse: abricot",
+    "url": "https://www.larousse.fr/dictionnaires/francais/abricot/224"
+   }
+  ]
+ },
+ {
+  "en": "plum",
+  "fr": "la prune",
+  "frRegional": "",
+  "say": "PREWN",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "plum",
+  "sources": [
+   {
+    "title": "Le Robert: prune",
+    "url": "https://dictionnaire.lerobert.com/definition/prune"
+   },
+   {
+    "title": "Larousse: prune",
+    "url": "https://www.larousse.fr/dictionnaires/francais/prune/64699"
+   }
+  ]
+ },
+ {
+  "en": "prune, dried plum",
+  "fr": "le pruneau",
+  "frRegional": "",
+  "say": "prew-NOH",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: pruneau",
+    "url": "https://dictionnaire.lerobert.com/definition/pruneau"
+   },
+   {
+    "title": "Larousse: pruneau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pruneau/64701"
+   }
+  ]
+ },
+ {
+  "en": "greengage",
+  "fr": "la reine-claude",
+  "frRegional": "",
+  "say": "rehn-KLOHD",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: reine-claude",
+    "url": "https://dictionnaire.lerobert.com/definition/reine-claude"
+   },
+   {
+    "title": "Larousse: reine-claude",
+    "url": "https://www.larousse.fr/dictionnaires/francais/reine-claude/67764"
+   }
+  ]
+ },
+ {
+  "en": "mirabelle plum",
+  "fr": "la mirabelle",
+  "frRegional": "",
+  "say": "mee-ra-BEL",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: mirabelle",
+    "url": "https://dictionnaire.lerobert.com/definition/mirabelle"
+   },
+   {
+    "title": "Larousse: mirabelle",
+    "url": "https://www.larousse.fr/dictionnaires/francais/mirabelle/51699"
+   }
+  ]
+ },
+ {
+  "en": "cherry",
+  "fr": "la cerise",
+  "frRegional": "",
+  "say": "suh-REEZ",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "sweet-cherry",
+  "sources": [
+   {
+    "title": "Le Robert: cerise",
+    "url": "https://dictionnaire.lerobert.com/definition/cerise"
+   },
+   {
+    "title": "Larousse: cerise",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cerise/14272"
+   }
+  ]
+ },
+ {
+  "en": "sour cherry",
+  "fr": "la griotte",
+  "frRegional": "",
+  "say": "gree-OT",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "sour-cherry",
+  "sources": [
+   {
+    "title": "Le Robert: griotte",
+    "url": "https://dictionnaire.lerobert.com/definition/griotte"
+   },
+   {
+    "title": "Larousse: griotte",
+    "url": "https://www.larousse.fr/dictionnaires/francais/griotte/38287"
+   }
+  ]
+ },
+ {
+  "en": "strawberry",
+  "fr": "la fraise",
+  "frRegional": "",
+  "say": "FREHZ",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "strawberry",
+  "sources": [
+   {
+    "title": "Le Robert: fraise",
+    "url": "https://dictionnaire.lerobert.com/definition/fraise"
+   },
+   {
+    "title": "Larousse: fraise",
+    "url": "https://www.larousse.fr/dictionnaires/francais/fraise/34975"
+   }
+  ]
+ },
+ {
+  "en": "wild strawberry",
+  "fr": "la fraise des bois",
+  "frRegional": "",
+  "say": "frehz-day-BWAH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: fraise des bois",
+    "url": "https://fr.wiktionary.org/wiki/fraise_des_bois"
+   },
+   {
+    "title": "CNRTL TLFi: fraise",
+    "url": "https://www.cnrtl.fr/definition/fraise"
+   }
+  ]
+ },
+ {
+  "en": "raspberry",
+  "fr": "la framboise",
+  "frRegional": "",
+  "say": "frahm-BWAHZ",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "raspberry",
+  "sources": [
+   {
+    "title": "Le Robert: framboise",
+    "url": "https://dictionnaire.lerobert.com/definition/framboise"
+   },
+   {
+    "title": "Larousse: framboise",
+    "url": "https://www.larousse.fr/dictionnaires/francais/framboise/34993"
+   }
+  ]
+ },
+ {
+  "en": "blackberry",
+  "fr": "la mûre",
+  "frRegional": "",
+  "say": "MEWR",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "blackberry",
+  "sources": [
+   {
+    "title": "Le Robert: mûre",
+    "url": "https://dictionnaire.lerobert.com/definition/m%C3%BBre"
+   },
+   {
+    "title": "Larousse: mûre",
+    "url": "https://www.larousse.fr/dictionnaires/francais/m%c3%bbre/53302"
+   }
+  ]
+ },
+ {
+  "en": "bilberry",
+  "fr": "la myrtille",
+  "frRegional": "",
+  "say": "meer-TEEY",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Le Robert: myrtille",
+    "url": "https://dictionnaire.lerobert.com/definition/myrtille"
+   },
+   {
+    "title": "Larousse: myrtille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/myrtille/53608"
+   }
+  ]
+ },
+ {
+  "en": "blackcurrant",
+  "fr": "le cassis",
+  "frRegional": "",
+  "say": "ka-SEESS",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "blackcurrant",
+  "sources": [
+   {
+    "title": "Le Robert: cassis",
+    "url": "https://dictionnaire.lerobert.com/definition/cassis"
+   },
+   {
+    "title": "Larousse: cassis",
+    "url": "https://www.larousse.fr/dictionnaires/francais/cassis/13642"
+   }
+  ]
+ },
+ {
+  "en": "redcurrant",
+  "fr": "la groseille",
+  "frRegional": "",
+  "say": "groh-ZAY",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "redcurrant",
+  "sources": [
+   {
+    "title": "Le Robert: groseille",
+    "url": "https://dictionnaire.lerobert.com/definition/groseille"
+   },
+   {
+    "title": "Larousse: groseille",
+    "url": "https://www.larousse.fr/dictionnaires/francais/groseille/38387"
+   }
+  ]
+ },
+ {
+  "en": "gooseberry",
+  "fr": "la groseille à maquereau",
+  "frRegional": "",
+  "say": "groh-zay-a-mak-ROH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "gooseberry",
+  "sources": [
+   {
+    "title": "Larousse: groseille à maquereau",
+    "url": "https://www.larousse.fr/dictionnaires/francais/groseille/38387#179827"
+   },
+   {
+    "title": "Wiktionnaire: groseille à maquereau",
+    "url": "https://fr.wiktionary.org/wiki/groseille_%C3%A0_maquereau"
+   }
+  ]
+ },
+ {
+  "en": "grape",
+  "fr": "le raisin",
+  "frRegional": "",
+  "say": "ray-ZEHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "table-grape",
+  "sources": [
+   {
+    "title": "Le Robert: raisin",
+    "url": "https://dictionnaire.lerobert.com/definition/raisin"
+   },
+   {
+    "title": "Larousse: raisin",
+    "url": "https://www.larousse.fr/dictionnaires/francais/raisin/66266"
+   }
+  ]
+ },
+ {
+  "en": "raisin",
+  "fr": "le raisin sec",
+  "frRegional": "",
+  "say": "ray-zehn-SEK",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "",
+  "sources": [
+   {
+    "title": "Wiktionnaire: raisin sec",
+    "url": "https://fr.wiktionary.org/wiki/raisin_sec"
+   },
+   {
+    "title": "Cambridge: raisin sec",
+    "url": "https://dictionary.cambridge.org/dictionary/french-english/raisin-sec"
+   }
+  ]
+ },
+ {
+  "en": "fig",
+  "fr": "la figue",
+  "frRegional": "",
+  "say": "FEEG",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "fresh-fig",
+  "sources": [
+   {
+    "title": "Le Robert: figue",
+    "url": "https://dictionnaire.lerobert.com/definition/figue"
+   },
+   {
+    "title": "Larousse: figue",
+    "url": "https://www.larousse.fr/dictionnaires/francais/figue/33647"
+   }
+  ]
+ },
+ {
+  "en": "melon",
+  "fr": "le melon",
+  "frRegional": "",
+  "say": "muh-LOHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "charentais-melon",
+  "sources": [
+   {
+    "title": "Le Robert: melon",
+    "url": "https://dictionnaire.lerobert.com/definition/melon"
+   },
+   {
+    "title": "Larousse: melon",
+    "url": "https://www.larousse.fr/dictionnaires/francais/melon/50366"
+   }
+  ]
+ },
+ {
+  "en": "watermelon",
+  "fr": "la pastèque",
+  "frRegional": "",
+  "say": "pas-TEK",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "watermelon",
+  "sources": [
+   {
+    "title": "Le Robert: pastèque",
+    "url": "https://dictionnaire.lerobert.com/definition/past%C3%A8que"
+   },
+   {
+    "title": "Larousse: pastèque",
+    "url": "https://www.larousse.fr/dictionnaires/francais/past%c3%a8que/58546"
+   }
+  ]
+ },
+ {
+  "en": "lemon",
+  "fr": "le citron",
+  "frRegional": "",
+  "say": "see-TROHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "lemon",
+  "sources": [
+   {
+    "title": "Le Robert: citron",
+    "url": "https://dictionnaire.lerobert.com/definition/citron"
+   },
+   {
+    "title": "Larousse: citron",
+    "url": "https://www.larousse.fr/dictionnaires/francais/citron/16249"
+   }
+  ]
+ },
+ {
+  "en": "lime",
+  "fr": "le citron vert",
+  "frRegional": "",
+  "say": "see-trohn-VEHR",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "lime",
+  "sources": [
+   {
+    "title": "Larousse: citron vert",
+    "url": "https://www.larousse.fr/dictionnaires/francais/citron/16249#153138"
+   },
+   {
+    "title": "Wiktionnaire: citron vert",
+    "url": "https://fr.wiktionary.org/wiki/citron_vert"
+   }
+  ]
+ },
+ {
+  "en": "orange",
+  "fr": "l'orange",
+  "frRegional": "",
+  "say": "oh-RAHNZH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "orange",
+  "sources": [
+   {
+    "title": "Le Robert: orange",
+    "url": "https://dictionnaire.lerobert.com/definition/orange"
+   },
+   {
+    "title": "Larousse: orange",
+    "url": "https://www.larousse.fr/dictionnaires/francais/orange/56295"
+   }
+  ]
+ },
+ {
+  "en": "grapefruit",
+  "fr": "le pamplemousse",
+  "frRegional": "",
+  "say": "pahm-pluh-MOOS",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "grapefruit",
+  "sources": [
+   {
+    "title": "Le Robert: pamplemousse",
+    "url": "https://dictionnaire.lerobert.com/definition/pamplemousse"
+   },
+   {
+    "title": "Larousse: pamplemousse",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pamplemousse/57530"
+   }
+  ]
+ },
+ {
+  "en": "mandarin",
+  "fr": "la mandarine",
+  "frRegional": "",
+  "say": "mahn-da-REEN",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "mandarin",
+  "sources": [
+   {
+    "title": "Le Robert: mandarine",
+    "url": "https://dictionnaire.lerobert.com/definition/mandarine"
+   },
+   {
+    "title": "Larousse: mandarine",
+    "url": "https://www.larousse.fr/dictionnaires/francais/mandarine/49055"
+   }
+  ]
+ },
+ {
+  "en": "pineapple",
+  "fr": "l'ananas",
+  "frRegional": "",
+  "say": "a-na-NA",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "pineapple",
+  "sources": [
+   {
+    "title": "Le Robert: ananas",
+    "url": "https://dictionnaire.lerobert.com/definition/ananas"
+   },
+   {
+    "title": "Larousse: ananas",
+    "url": "https://www.larousse.fr/dictionnaires/francais/ananas/3254"
+   }
+  ]
+ },
+ {
+  "en": "banana",
+  "fr": "la banane",
+  "frRegional": "",
+  "say": "ba-NAN",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "banana",
+  "sources": [
+   {
+    "title": "Le Robert: banane",
+    "url": "https://dictionnaire.lerobert.com/definition/banane"
+   },
+   {
+    "title": "Larousse: banane",
+    "url": "https://www.larousse.fr/dictionnaires/francais/banane/7775"
+   }
+  ]
+ },
+ {
+  "en": "mango",
+  "fr": "la mangue",
+  "frRegional": "",
+  "say": "MAHNG",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "mango",
+  "sources": [
+   {
+    "title": "Le Robert: mangue",
+    "url": "https://dictionnaire.lerobert.com/definition/mangue"
+   },
+   {
+    "title": "Larousse: mangue",
+    "url": "https://www.larousse.fr/dictionnaires/francais/mangue/49133"
+   }
+  ]
+ },
+ {
+  "en": "pomegranate",
+  "fr": "la grenade",
+  "frRegional": "",
+  "say": "gruh-NAD",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "pomegranate",
+  "sources": [
+   {
+    "title": "Le Robert: grenade",
+    "url": "https://dictionnaire.lerobert.com/definition/grenade"
+   },
+   {
+    "title": "Larousse: grenade",
+    "url": "https://www.larousse.fr/dictionnaires/francais/grenade/38122"
+   }
+  ]
+ },
+ {
+  "en": "rhubarb",
+  "fr": "la rhubarbe",
+  "frRegional": "",
+  "say": "rew-BARB",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "rhubarb",
+  "sources": [
+   {
+    "title": "Le Robert: rhubarbe",
+    "url": "https://dictionnaire.lerobert.com/definition/rhubarbe"
+   },
+   {
+    "title": "Larousse: rhubarbe",
+    "url": "https://www.larousse.fr/dictionnaires/francais/rhubarbe/69327"
+   }
+  ]
+ },
+ {
+  "en": "persimmon",
+  "fr": "le kaki",
+  "frRegional": "",
+  "say": "ka-KEE",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "fuyu-persimmon",
+  "sources": [
+   {
+    "title": "Le Robert: kaki",
+    "url": "https://dictionnaire.lerobert.com/definition/kaki"
+   },
+   {
+    "title": "Larousse: kaki",
+    "url": "https://www.larousse.fr/dictionnaires/francais/kaki/45298"
+   }
+  ]
+ },
+ {
+  "en": "medlar",
+  "fr": "la nèfle",
+  "frRegional": "",
+  "say": "NEHFL",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "medlar",
+  "sources": [
+   {
+    "title": "Le Robert: nèfle",
+    "url": "https://dictionnaire.lerobert.com/definition/n%C3%A8fle"
+   },
+   {
+    "title": "Larousse: nèfle",
+    "url": "https://www.larousse.fr/dictionnaires/francais/n%c3%a8fle/54053"
+   }
+  ]
+ },
+ {
+  "en": "walnut",
+  "fr": "la noix",
+  "frRegional": "",
+  "say": "NWAH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "walnut",
+  "sources": [
+   {
+    "title": "Le Robert: noix",
+    "url": "https://dictionnaire.lerobert.com/definition/noix"
+   },
+   {
+    "title": "Larousse: noix",
+    "url": "https://www.larousse.fr/dictionnaires/francais/noix/54785"
+   }
+  ]
+ },
+ {
+  "en": "hazelnut",
+  "fr": "la noisette",
+  "frRegional": "",
+  "say": "nwa-ZET",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "hazelnut",
+  "sources": [
+   {
+    "title": "Le Robert: noisette",
+    "url": "https://dictionnaire.lerobert.com/definition/noisette"
+   },
+   {
+    "title": "Larousse: noisette",
+    "url": "https://www.larousse.fr/dictionnaires/francais/noisette/54783"
+   }
+  ]
+ },
+ {
+  "en": "almond",
+  "fr": "l'amande",
+  "frRegional": "",
+  "say": "a-MAHND",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "almond",
+  "sources": [
+   {
+    "title": "Le Robert: amande",
+    "url": "https://dictionnaire.lerobert.com/definition/amande"
+   },
+   {
+    "title": "Larousse: amande",
+    "url": "https://www.larousse.fr/dictionnaires/francais/amande/2664"
+   }
+  ]
+ },
+ {
+  "en": "chestnut",
+  "fr": "la châtaigne",
+  "frRegional": "",
+  "say": "sha-TEHN",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "Marron is the kitchen's word for the large cultivated kind.",
+  "lexicon": "chestnut",
+  "sources": [
+   {
+    "title": "Le Robert: châtaigne",
+    "url": "https://dictionnaire.lerobert.com/definition/ch%C3%A2taigne"
+   },
+   {
+    "title": "Larousse: châtaigne",
+    "url": "https://www.larousse.fr/dictionnaires/francais/ch%c3%a2taigne/14896"
+   }
+  ]
+ },
+ {
+  "en": "candied or puréed chestnut",
+  "fr": "le marron",
+  "frRegional": "",
+  "say": "ma-ROHN",
+  "gender": "m",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "chestnut",
+  "sources": [
+   {
+    "title": "Le Robert: marron",
+    "url": "https://dictionnaire.lerobert.com/definition/marron"
+   },
+   {
+    "title": "Larousse: marron",
+    "url": "https://www.larousse.fr/dictionnaires/francais/marron/49608"
+   }
+  ]
+ },
+ {
+  "en": "pistachio",
+  "fr": "la pistache",
+  "frRegional": "",
+  "say": "pees-TASH",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "pistachio",
+  "sources": [
+   {
+    "title": "Le Robert: pistache",
+    "url": "https://dictionnaire.lerobert.com/definition/pistache"
+   },
+   {
+    "title": "Larousse: pistache",
+    "url": "https://www.larousse.fr/dictionnaires/francais/pistache/61180"
+   }
+  ]
+ },
+ {
+  "en": "pecan",
+  "fr": "la noix de pécan",
+  "frRegional": "pacane",
+  "say": "nwah-duh-pay-KAHN",
+  "gender": "f",
+  "register": "",
+  "group": "produce",
+  "region": "",
+  "note": "",
+  "lexicon": "pecan",
+  "sources": [
+   {
+    "title": "Wiktionnaire: noix de pécan",
+    "url": "https://fr.wiktionary.org/wiki/noix_de_p%C3%A9can"
+   },
+   {
+    "title": "L'Internaute: noix de pécan",
+    "url": "https://www.linternaute.fr/dictionnaire/fr/definition/noix-de-p%C3%A9can/"
+   },
+   {
+    "title": "Le Robert: pacane",
+    "url": "https://dictionnaire.lerobert.com/definition/pacane"
+   },
+   {
+    "title": "Wikipedia: Pecan",
+    "url": "https://en.wikipedia.org/wiki/Pecan"
+   }
+  ]
+ }
+]
