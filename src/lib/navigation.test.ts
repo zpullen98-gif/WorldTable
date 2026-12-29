@@ -103,6 +103,12 @@ describe('the owner of a path', () => {
 		expect(body).toMatch(/\['\/menu', \['\/menu', '\/cuisine', '\/foundations'\]\]/);
 		expect(body).toMatch(/\['', \['\/level', '\/kitchen'\]\]/);
 	});
+
+	it('lights More on the language pages, which More opens', () => {
+		const body = layout.slice(layout.indexOf('const OWNS'), layout.indexOf('];', layout.indexOf('const OWNS')));
+		const more = body.slice(body.indexOf("['/more'"), body.indexOf(']]', body.indexOf("['/more'")));
+		expect(more).toContain("'/words/'");
+	});
 });
 
 /**

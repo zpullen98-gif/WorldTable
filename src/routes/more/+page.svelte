@@ -3,7 +3,7 @@
   so every item is one tap, Back from an item returns here, Back from here
   returns to where you were, and a screen reader and the phone's gesture meet
   no dialog to trap them. The groups, in order: Record and progress, Tools,
-  Backup and data, The Maître d', Settings, About, each drawn as the app's
+  Languages, Backup and data, The Maître d', Settings, About, each drawn as the app's
   quiet doors.
 
   The service toggle lives here now (Settings): the same prefs.toggleService()
@@ -78,6 +78,11 @@
 		<a class="door" href="{base}/menu/producers"><span class="door-name">Producers</span><span class="door-line">The house's suppliers and the story a server can tell.</span></a>
 		<a class="door" href="{base}/menu/guest"><span class="door-name">The guest menu</span><span class="door-line">The menu as a guest reads it, ready to print.</span></a>
 		<a class="door" href="{base}/menu#plan"><span class="door-name">Plan a menu from the Library</span><span class="door-line">Pin recipes, balance the courses, build the shopping list.</span></a>
+	</nav>
+
+	<h2 class="group" id="m-languages">Languages</h2>
+	<nav class="quiet" aria-labelledby="m-languages">
+		<a class="door" href="{base}/words/spanish"><span class="door-name">Spanish for the table</span><span class="door-line">Ingredients, kitchen calls and floor phrases, with how to say each and a drill both ways.</span></a>
 	</nav>
 
 	<h2 class="group" id="m-backup">Backup and data</h2>

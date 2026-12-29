@@ -203,7 +203,7 @@
 		[/^\/level\/[1-4]\/read$/, '/library']
 	];
 	const OWNS: Array<[string, string[]]> = [
-		['/more', ['/more', '/repertoire', '/coverage', '/menu/costing', '/menu/preps', '/menu/prep-board', '/menu/waste', '/menu/producers', '/menu/guest']],
+		['/more', ['/more', '/repertoire', '/coverage', '/menu/costing', '/menu/preps', '/menu/prep-board', '/menu/waste', '/menu/producers', '/menu/guest', '/words/']],
 		['/flashcards', ['/flashcards', '/quizzes', '/menu/quiz', '/service/deck', '/service/drill', '/practise']],
 		['/library', ['/library', '/recipes', '/recipe/', '/chapter/', '/family', '/lexicon', '/pantry', '/technique', '/plates', '/service', '/safety', '/palate', '/study']],
 		['/menu', ['/menu', '/cuisine', '/foundations']],
