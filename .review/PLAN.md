@@ -62,7 +62,7 @@ Written 29 December 2026 from reviews 01 to 04, after checking what this plan le
 - **Moved, not lost:** old plates into the past tense, dated "until 13 December 2026"; the crab, bordelaise and purée facts into a "Past plate" entry (the contract already has the form). The slug `pecan-gulf-fish` stays, only its title and body change.
 - **Files:** `_staging/xmas-past.overrides.json` into `overrides.json`, `build-brennans.mjs`; `tools/derive/cuisine/{brennans,larder,mother-sauces,butter-emulsions,methods,old-houses,kitchen-french,foundations,safety}.json`; the Fieldbook staging. Routes `/menu`, `/level`, `/cuisine`.
 - **Tests:** `brennans-holiday-past`, `brennans-pack`, `study-tastings`, `study-fixed-price`, `thanksgiving.spec`, `cuisine.spec`. **Add:** a guard that no lesson says in the present tense a dish or main component the pack no longer serves, names included.
-- **Effort** medium. **Risk** medium: pinned counts move. A grade already given on a rewritten card stays; its next showing teaches the new plate. Do this first: the old lesson teaches shellfish and nuts wrongly on a live plate.
+- **Effort** medium. **Risk** medium: pinned counts move. A grade already given on a rewritten card stays; its next showing teaches the new plate. Do this first: the old lesson puts shellfish on a live plate that no longer prints any.
 
 ### Edition 2. Safe and true recipes
 - **Changes:** hard boil, fresh water and salt in `red-beans-and-rice`, `rice-and-peas`, `lobio`, `ghormeh-sabzi`, `ash-e-reshteh`; decide `habichuelas-guisadas-con-auyama` and `nevada-basque-chorizo-and-beans`. `cassoulet-de-toulouse` (sausages raw and cold until they go in; remove the stray mince), `coq-au-vin` (reduction in the step, doneness cue), `backyard-crawfish-boil` (discard the dead), `lapin-a-la-moutarde` (one rabbit rule, one home), `bananas-foster`, `king-cake`, `boston-baked-beans`, `bulgogi` (find a second source or leave), the clarified butter row (200 to 250°C, as its own prose says). Raw-egg line on about 7 recipes, hot-oil line on about 40, written once and shown by rule.
@@ -134,7 +134,7 @@ Two weeks' use has not been watched; ladder dates were not walked with a moved c
 
 ## 6. Four questions for the owner
 
-1. **What menu follows Christmas Eve?** The Table holds nothing for New Year's Eve or the new year. *Recommendation:* retire Christmas Eve now, and send any New Year page, which would take the freed tab.
+1. **What menu follows Christmas Eve?** The Table holds only one line, its year unconfirmed: New Year's Eve à la carte, dinner 6 to 10. *Recommendation:* retire Christmas Eve now, and send any New Year page, which would take the freed tab.
 2. **Where should the 38 new dishes live, since Cook at home is full at 25?** *Recommendation:* the library, in full, with a "Louisiana and French" cook list on the level pages. Keep the 400 as they are.
 3. **Does "no living person named" cover the film credits and the yakamein cook's trade name?** *Recommendation:* keep credits on film links, since they say whose film it is, and take the name out of the yakamein note.
 4. **British or American spelling throughout?** *Recommendation:* British in every sentence the house writes, printed menu words as printed; chilli for the pepper, except in names of dishes.
