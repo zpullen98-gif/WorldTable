@@ -13,10 +13,12 @@ import {
 	promptOf,
 	BOX_DAYS,
 	ROUND_LENGTH,
+	wordOf,
 	type WordEntry,
 	type WordRecord
 } from './language-quiz';
 import spanish from './data/languages/spanish.json';
+import french from './data/languages/french.json';
 
 /** A deterministic RNG, as lexicon-quiz.test.ts uses. */
 function seeded(seed: number) {
@@ -31,6 +33,10 @@ const DAY = 86_400_000;
 const NOW = Date.UTC(2026, 11, 29);
 const W = (n: number, group = 'a', en = `word ${n}`, es = `palabra ${n}`): WordEntry => ({ id: `w${n}`, group, en, es });
 const ENTRIES = (spanish as { entries: WordEntry[] }).entries;
+const SHIPPED = [
+	['Spanish', ENTRIES],
+	['French', (french as { entries: WordEntry[] }).entries]
+] as const;
 
 describe('optionsFor', () => {
 	it('offers four options, the target once among them', () => {
@@ -123,19 +129,37 @@ describe('optionsFor', () => {
 		}
 	});
 
-	it('holds on the shipped Spanish: every word, both ways, one right answer from its section', () => {
-		const rand = seeded(5);
-		for (const dir of ['en-es', 'es-en'] as const) {
-			for (const e of ENTRIES) {
-				const q = optionsFor(e, ENTRIES, dir, rand);
-				expect(q.options).toHaveLength(4);
-				const right = q.options.filter((o) => fold(promptOf(o, dir)) === fold(promptOf(e, dir)));
-				expect(right.map((o) => o.id)).toEqual([e.id]);
-				const all = q.options.flatMap((o) => sensesOf(o.en));
-				expect(new Set(all).size).toBe(all.length);
-				expect(q.options.every((o) => o.group === e.group)).toBe(true);
+	for (const [name, entries] of SHIPPED) {
+		it(`holds on the shipped ${name}: every word, both ways, one right answer from its section`, () => {
+			const rand = seeded(5);
+			for (const dir of ['en-es', 'es-en'] as const) {
+				for (const e of entries) {
+					const q = optionsFor(e, entries, dir, rand);
+					expect(q.options).toHaveLength(4);
+					const right = q.options.filter((o) => fold(promptOf(o, dir)) === fold(promptOf(e, dir)));
+					expect(right.map((o) => o.id)).toEqual([e.id]);
+					const shown = q.options.map((o) => fold(answerOf(o, dir)));
+					expect(new Set(shown).size).toBe(shown.length);
+					const all = q.options.flatMap((o) => sensesOf(o.en));
+					expect(new Set(all).size).toBe(all.length);
+					expect(q.options.every((o) => o.group === e.group)).toBe(true);
+				}
 			}
-		}
+		});
+	}
+
+	it('reads the word from whichever field holds it, es or fr', () => {
+		const fr: WordEntry = { id: 'f1', group: 'g', en: 'cream', fr: 'crème' };
+		expect(wordOf(fr)).toBe('crème');
+		expect(promptOf(fr, 'es-en')).toBe('crème');
+		expect(answerOf(fr, 'en-es')).toBe('crème');
+		expect(wordOf(W(1, 'a', 'shrimp', 'camarón'))).toBe('camarón');
+	});
+
+	it('folds French for search: accents off, œ spelt out', () => {
+		expect(fold('Crème brûlée')).toBe('creme brulee');
+		expect(fold('le bœuf')).toBe('le boeuf');
+		expect(fold('l’œuf')).toBe('loeuf');
 	});
 });
 
@@ -227,8 +251,15 @@ describe('the device record', () => {
 	});
 });
 
-describe('the shipped Spanish', () => {
-	it('gives every word a unique id', () => {
-		expect(new Set(ENTRIES.map((e) => e.id)).size).toBe(ENTRIES.length);
+describe('the shipped languages', () => {
+	for (const [name, entries] of SHIPPED) {
+		it(`gives every ${name} word a unique id and a word`, () => {
+			expect(new Set(entries.map((e) => e.id)).size).toBe(entries.length);
+			expect(entries.every((e) => wordOf(e).trim().length > 0)).toBe(true);
+		});
+	}
+	it('keeps the two languages’ ids apart', () => {
+		const es = new Set(ENTRIES.map((e) => e.id));
+		expect(SHIPPED[1][1].some((e) => es.has(e.id))).toBe(false);
 	});
 });

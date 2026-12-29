@@ -6,14 +6,16 @@
  * lints every entry, gives each a stable id and writes
  * src/lib/data/languages/<lang>.json, which /words/<lang> reads.
  *
- * Ids are minted once from the language, the group and the Spanish (or the
- * French, later), and frozen in tools/languages/<lang>.ids.json. A later edit
+ * Ids are minted once from the language, the group and the word in the
+ * language (its `field`: es for Spanish, fr for French), and frozen in
+ * tools/languages/<lang>.ids.json. A later edit
  * to the English keeps the id, so a drill record on a device still finds its
  * word. A retired word keeps its line in the ids file, so its id is never
  * handed to another word.
  *
  * The sources stay in the research files and are not shipped: the page shows
- * the word, how to say it, the Spain form, the register and the note.
+ * the word, how to say it, the regional form (Spain's word, Louisiana's), the
+ * register, the note and, for French, the gender and the Lexicon term.
  *
  *   node tools/languages/build-languages.mjs            write every language
  *   node tools/languages/build-languages.mjs spanish    write one
@@ -30,9 +32,8 @@ const RESEARCH = join(HERE, 'research');
 const OUT = join(ROOT, 'src', 'lib', 'data', 'languages');
 
 /**
- * The sections, in the order the page shows them: the table first, then the
- * kitchen, then ingredients and dishes. One list for every language, so a
- * French file uses the same keys.
+ * Spanish's sections, in the order the page shows them: the table first, then
+ * the kitchen, then ingredients and dishes.
  */
 export const GROUPS = [
 	['greeting-seating', 'Greeting and seating', 'table'],
@@ -74,16 +75,72 @@ export const SIDES = [
 ];
 
 /**
- * Each language the tool knows. `voice` is the order the page tries the
- * phone's voices in; `regional` names the second form a word may carry.
- * `impersonal` lists the phrases that ask or say something to nobody in
- * particular, so they carry no tu or usted: every other phrase must.
+ * French's sections: the kitchen, the menu, ingredients, then the table and
+ * the wine, as the owner asked for kitchen French first.
+ */
+export const FRENCH_GROUPS = [
+	['brigade-stations', 'The brigade and its stations', 'kitchen'],
+	['mise-en-place', 'Mise en place and the tools', 'kitchen'],
+	['methods', 'Methods', 'kitchen'],
+	['knife-cuts', 'Knife cuts', 'kitchen'],
+	['sauces', 'Sauces', 'kitchen'],
+	['stocks-garnishes', 'Stocks and garnishes', 'kitchen'],
+	['pastry', 'Pastry', 'kitchen'],
+	['line-calls', 'Calls on the line', 'kitchen'],
+	['kitchen-talk', 'Kitchen talk', 'kitchen'],
+	['menu-french', 'The menu’s French', 'menu'],
+	['brennans', 'Words from the Brennan’s menu', 'menu'],
+	['produce', 'Produce', 'ingredients'],
+	['herbs', 'Herbs', 'ingredients'],
+	['spices', 'Spices', 'ingredients'],
+	['seafood', 'Fish and shellfish', 'ingredients'],
+	['meat-cuts', 'Meat and its cuts', 'ingredients'],
+	['poultry-game', 'Poultry and game', 'ingredients'],
+	['charcuterie', 'Charcuterie', 'ingredients'],
+	['cheese-dairy', 'Cheese and dairy', 'ingredients'],
+	['pantry', 'The pantry', 'ingredients'],
+	['greeting-seating', 'Greeting and seating', 'table'],
+	['menu-ordering', 'The menu and the order', 'table'],
+	['allergies-diets', 'Allergies and diets', 'table'],
+	['checking-back', 'Checking back', 'table'],
+	['problems-apologies', 'Problems and apologies', 'table'],
+	['the-bill', 'The bill', 'table'],
+	['goodbye', 'Goodbyes', 'table'],
+	['numbers-time', 'Numbers and time', 'table'],
+	['wine', 'Wine', 'table'],
+	['toasts', 'Toasts', 'table']
+].map(([key, label, side]) => ({ key, label, side }));
+
+export const FRENCH_SIDES = [
+	{ key: 'kitchen', label: 'In the kitchen' },
+	{ key: 'menu', label: 'The menu' },
+	{ key: 'ingredients', label: 'Ingredients' },
+	{ key: 'table', label: 'The table and the wine' }
+];
+
+/**
+ * Each language the tool knows. `field` is the key that holds the word, in the
+ * research and in the shipped file; `regionalField` the research key of the
+ * second form, shipped as `alt`. `voice` is the order the page tries the
+ * phone's voices in; `regional` introduces the second form. `registers` are
+ * the two the language's phrases may carry, and `impersonal` lists the phrases
+ * that ask or say something to nobody in particular, so they carry neither:
+ * every other phrase must. `extra` names the optional research fields a
+ * language adds (gender, lexicon). A language other than Spanish also ships
+ * its field and registers at the top of its file; Spanish's file stays as it
+ * was, and the page reads its absence as Spanish.
  */
 export const LANGS = {
 	spanish: {
 		code: 'es',
 		name: 'Spanish',
 		title: 'Spanish for the table',
+		field: 'es',
+		regionalField: 'esSpain',
+		registers: ['tu', 'usted'],
+		groups: GROUPS,
+		sides: SIDES,
+		extra: [],
 		voice: ['es-MX', 'es-US', 'es-419', 'es'],
 		regional: 'in Spain',
 		lede:
@@ -103,13 +160,55 @@ export const LANGS = {
 			'¿qué significa?',
 			'¿cuánto es?'
 		]
+	},
+	french: {
+		code: 'fr',
+		name: 'French',
+		title: 'French for the table',
+		field: 'fr',
+		regionalField: 'frRegional',
+		registers: ['tu', 'vous'],
+		groups: FRENCH_GROUPS,
+		sides: FRENCH_SIDES,
+		extra: ['gender', 'lexicon'],
+		/* frRegional holds a Louisiana form (mirliton) or, in a sentence, a New
+		   Orleans use (beignet): a sentence ships as usage, a form as alt. */
+		usage: true,
+		voice: ['fr-FR', 'fr-CA', 'fr'],
+		regional: 'in Louisiana',
+		lede:
+			'words and phrases for the kitchen, the menu, the market and the table, in the French of France, with the Louisiana or New Orleans word or use where it differs. Each carries a say it respelling: the capitals are the stressed syllable, and French stresses the last one sounded. A noun carries its gender, m. or f.',
+		hint: 'try “creme” or “shrimp”',
+		impersonal: [
+			'est-ce que c’est grave ?',
+			'est-ce que ça contient des noix ?',
+			'ensemble ou séparément ?',
+			'est-ce que le service est compris ?',
+			'c’est combien ?',
+			'quelle heure est-il ?',
+			'à quelle heure ?',
+			'santé !'
+		]
 	}
 };
 
-const REGISTERS = new Set(['', 'tu', 'usted']);
-const KNOWN_GROUPS = new Set(GROUPS.map((g) => g.key));
-const GROUP_ORDER = new Map(GROUPS.map((g, i) => [g.key, i]));
-const FIELDS = ['en', 'es', 'esSpain', 'say', 'register', 'group', 'region', 'note', 'sources'];
+const GENDERS = new Set(['', 'm', 'f']);
+
+/** The research fields a language's entries carry, in their file order. */
+const fieldsOf = (meta) => ['en', meta.field, meta.regionalField, 'say', ...meta.extra, 'register', 'group', 'region', 'note', 'sources'];
+
+/** The Chef's Lexicon's slugs, read once, for the lexicon field. */
+let lexiconSlugs = null;
+function lexicon() {
+	if (!lexiconSlugs) {
+		const terms = JSON.parse(readFileSync(join(ROOT, 'src', 'lib', 'data', 'lexicon.json'), 'utf8'));
+		lexiconSlugs = new Set(terms.map((t) => t.slug));
+	}
+	return lexiconSlugs;
+}
+
+/** A regional entry of more than three words is a use described in English, not a form. */
+export const isUsage = (s) => s.trim().split(/\s+/).length > 3;
 
 /* Every dash the house rule bars from prose: the em dash and its relatives,
    their entities, a spaced hyphen, a double hyphen, a hyphen at either end. */
@@ -127,9 +226,13 @@ export function publisher(url) {
 	return two;
 }
 
-/** Lower case, accents off, the Spanish marks and punctuation off. */
+/** Lower case, accents off, œ and æ spelt out, the Spanish marks and punctuation off. */
 export function fold(s) {
 	return s
+		.replace(/œ/g, 'oe')
+		.replace(/Œ/g, 'OE')
+		.replace(/æ/g, 'ae')
+		.replace(/Æ/g, 'AE')
 		.normalize('NFD')
 		.replace(/[\u0300-\u036f]/g, '')
 		.toLowerCase()
@@ -141,9 +244,13 @@ export function fold(s) {
 const slug = (s) => fold(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /** A phrase: anything asked or exclaimed. */
-const isPhrase = (es) => /[¿¡?!]/.test(es);
+const isPhrase = (w) => /[¿¡?!]/.test(w);
 
 function lintEntry(e, where, lang, problems) {
+	const meta = LANGS[lang];
+	const FIELDS = fieldsOf(meta);
+	const W = meta.field;
+	const R = meta.regionalField;
 	const bad = (msg) => problems.push(`${where}: ${msg}`);
 	if (!e || typeof e !== 'object' || Array.isArray(e)) return bad('not an object');
 	for (const k of Object.keys(e)) if (!FIELDS.includes(k)) bad(`unknown field ${k}`);
@@ -152,15 +259,17 @@ function lintEntry(e, where, lang, problems) {
 	}
 	if (FIELDS.some((k) => k !== 'sources' && typeof e[k] !== 'string')) return;
 	if (!e.en.trim()) bad('no English');
-	if (!e.es.trim()) bad('no Spanish');
+	if (!e[W].trim()) bad(`no ${meta.name}`);
 	if (!e.say?.trim()) bad('no respelling');
 	else if (!/^[A-Za-z' ,]+(-[A-Za-z' ,]+)*$/.test(e.say) || /\s-|-\s/.test(e.say)) bad(`respelling "${e.say}" is not syllables joined by hyphens`);
-	if (!REGISTERS.has(e.register)) bad(`register "${e.register}" is not tu, usted or empty`);
-	if (!KNOWN_GROUPS.has(e.group)) bad(`unknown group "${e.group}"`);
-	if (e.esSpain && fold(e.esSpain) === fold(e.es)) bad('the Spain form is the same word');
-	const impersonal = new Set(LANGS[lang].impersonal);
-	if (isPhrase(e.es) && !e.register && !impersonal.has(e.es)) bad(`the phrase "${e.es}" carries no register`);
-	for (const k of ['en', 'es', 'esSpain', 'region', 'note']) {
+	if (e.register && !meta.registers.includes(e.register)) bad(`register "${e.register}" is not ${meta.registers.join(', ')} or empty`);
+	if (!meta.groups.some((g) => g.key === e.group)) bad(`unknown group "${e.group}"`);
+	if (e[R] && fold(e[R]) === fold(e[W])) bad('the regional form is the same word');
+	const impersonal = new Set(meta.impersonal.map((p) => p.replace(/’/g, "'")));
+	if (isPhrase(e[W]) && !e.register && !impersonal.has(e[W].replace(/’/g, "'"))) bad(`the phrase "${e[W]}" carries no register`);
+	if (meta.extra.includes('gender') && !GENDERS.has(e.gender)) bad(`gender "${e.gender}" is not m, f or empty`);
+	if (meta.extra.includes('lexicon') && e.lexicon && !lexicon().has(e.lexicon)) bad(`lexicon "${e.lexicon}" is no term in src/lib/data/lexicon.json`);
+	for (const k of ['en', W, R, 'region', 'note']) {
 		if (typeof e[k] === 'string' && DASH.test(e[k])) bad(`a dash in ${k}: "${e[k]}"`);
 	}
 	if (!Array.isArray(e.sources) || e.sources.length < 2) return bad('fewer than two sources');
@@ -187,20 +296,22 @@ function readIds(lang) {
 }
 
 /**
- * Give every entry its id. An exact match on group, Spanish and English keeps
- * its id; an entry whose English changed is matched by group and Spanish when
+ * Give every entry its id. An exact match on group, word and English keeps
+ * its id; an entry whose English changed is matched by group and word when
  * exactly one frozen record of that pair is unclaimed; anything else is minted
- * from lang, group and Spanish, with the English added only when that is taken.
+ * from lang, group and word, with the English added only when that is taken.
+ * The word is the language's `field` (es, fr), which also names it in the
+ * frozen records.
  */
-export function assignIds(lang, entries, frozen) {
+export function assignIds(lang, entries, frozen, W = LANGS[lang]?.field ?? 'es') {
 	const records = frozen.map((r) => ({ ...r }));
 	const taken = new Set(records.map((r) => r.id));
 	const claimed = new Set();
 	const ids = new Array(entries.length);
 	const key = (g, es, en) => `${g}\u0000${es}\u0000${en}`;
-	const exact = new Map(records.map((r) => [key(r.group, r.es, r.en), r]));
+	const exact = new Map(records.map((r) => [key(r.group, r[W], r.en), r]));
 	entries.forEach((e, i) => {
-		const r = exact.get(key(e.group, e.es, e.en));
+		const r = exact.get(key(e.group, e[W], e.en));
 		if (r && !claimed.has(r.id)) {
 			ids[i] = r.id;
 			claimed.add(r.id);
@@ -208,19 +319,19 @@ export function assignIds(lang, entries, frozen) {
 	});
 	entries.forEach((e, i) => {
 		if (ids[i]) return;
-		const open = records.filter((r) => r.group === e.group && r.es === e.es && !claimed.has(r.id));
+		const open = records.filter((r) => r.group === e.group && r[W] === e[W] && !claimed.has(r.id));
 		if (open.length === 1) {
 			ids[i] = open[0].id;
 			claimed.add(open[0].id);
 			open[0].en = e.en;
 			return;
 		}
-		let id = `${lang}-${e.group}-${slug(e.es)}`;
+		let id = `${lang}-${e.group}-${slug(e[W])}`;
 		if (taken.has(id)) id = `${id}-${slug(e.en)}`;
 		for (let n = 2; taken.has(id); n++) id = id.replace(/-\d+$/, '') + `-${n}`;
 		taken.add(id);
 		claimed.add(id);
-		records.push({ id, group: e.group, es: e.es, en: e.en });
+		records.push({ id, group: e.group, [W]: e[W], en: e.en });
 		ids[i] = id;
 	});
 	records.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
@@ -247,24 +358,26 @@ export function buildLanguage(lang) {
 			continue;
 		}
 		arr.forEach((e, i) => {
-			const where = `${lang}/${f} #${i + 1}${e?.es ? ` (${e.es})` : ''}`;
+			const where = `${lang}/${f} #${i + 1}${e?.[meta.field] ? ` (${e[meta.field]})` : ''}`;
 			const before = problems.length;
 			lintEntry(e, where, lang, problems);
 			if (problems.length === before) entries.push(e);
 		});
 	}
+	const W = meta.field;
 	const seen = new Map();
 	for (const e of entries) {
-		const k = `${e.group}|${e.es}|${e.en}`;
-		if (seen.has(k)) problems.push(`${lang}: "${e.es}" (${e.en}) appears twice in ${e.group}`);
+		const k = `${e.group}|${e[W]}|${e.en}`;
+		if (seen.has(k)) problems.push(`${lang}: "${e[W]}" (${e.en}) appears twice in ${e.group}`);
 		seen.set(k, true);
 	}
+	const GROUP_ORDER = new Map(meta.groups.map((g, i) => [g.key, i]));
 	/* Stable order: the section order, then the order the research gives. */
 	const ordered = entries
 		.map((e, i) => ({ e, i }))
 		.sort((a, b) => GROUP_ORDER.get(a.e.group) - GROUP_ORDER.get(b.e.group) || a.i - b.i)
 		.map(({ e }) => e);
-	const { ids, records } = assignIds(lang, ordered, readIds(lang));
+	const { ids, records } = assignIds(lang, ordered, readIds(lang), W);
 	if (new Set(ids).size !== ids.length) problems.push(`${lang}: two entries share an id`);
 	const used = new Set(ordered.map((e) => e.group));
 	const data = {
@@ -275,17 +388,24 @@ export function buildLanguage(lang) {
 		voice: meta.voice,
 		regional: meta.regional,
 		lede: meta.lede,
-		sides: SIDES.filter((s) => GROUPS.some((g) => g.side === s.key && used.has(g.key))),
-		groups: GROUPS.filter((g) => used.has(g.key)).map((g) => ({
+		/* Only what Spanish lacks is added, so Spanish's file keeps its bytes. */
+		...(W === 'es' ? {} : { field: W, registers: meta.registers }),
+		...(meta.hint ? { hint: meta.hint } : {}),
+		sides: meta.sides.filter((s) => meta.groups.some((g) => g.side === s.key && used.has(g.key))),
+		groups: meta.groups.filter((g) => used.has(g.key)).map((g) => ({
 			...g,
 			count: ordered.filter((e) => e.group === g.key).length
 		})),
 		entries: ordered.map((e, i) => {
-			const out = { id: ids[i], group: e.group, en: e.en, es: e.es, say: e.say };
-			if (e.esSpain) out.alt = e.esSpain;
+			const out = { id: ids[i], group: e.group, en: e.en, [W]: e[W], say: e.say };
+			if (e.gender) out.gender = e.gender;
+			const second = e[meta.regionalField];
+			if (second && meta.usage && isUsage(second)) out.usage = second;
+			else if (second) out.alt = second;
 			if (e.register) out.register = e.register;
 			if (e.region) out.region = e.region;
 			if (e.note) out.note = e.note;
+			if (e.lexicon) out.lexicon = e.lexicon;
 			return out;
 		})
 	};

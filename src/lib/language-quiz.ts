@@ -15,7 +15,10 @@
  *   offered. A round never deals two targets with the same prompt.
  *
  *   English to Spanish asks the English and offers Spanish; Spanish to English
- *   the reverse.
+ *   the reverse. The word lives in the language's own field, es or fr, and
+ *   wordOf reads whichever is there, so French drills with the same rules
+ *   (the direction names en-es and es-en stand for English to the language
+ *   and back, whatever the language).
  *
  *   Each word has a box on a short ladder (BOX_DAYS). A right answer climbs one
  *   box and sets the next date; a wrong one sends it to the bottom, due now. A
@@ -31,8 +34,13 @@ export interface WordEntry {
 	id: string;
 	group: string;
 	en: string;
-	es: string;
+	/** The word: es for Spanish, fr for French; one of the two is set. */
+	es?: string;
+	fr?: string;
 }
+
+/** The word in the language, whichever field holds it. */
+export const wordOf = (e: WordEntry): string => e.es ?? e.fr ?? '';
 
 export type Direction = 'en-es' | 'es-en';
 
@@ -59,9 +67,13 @@ export const OPTION_COUNT = 4;
 export const BOX_DAYS = [0, 1, 3, 7, 14, 30, 60];
 const DAY = 86_400_000;
 
-/** Lower case, accents off, the Spanish marks and punctuation off. */
+/** Lower case, accents off, œ and æ spelt out, the Spanish marks and punctuation off. */
 export function fold(s: string): string {
 	return s
+		.replace(/œ/g, 'oe')
+		.replace(/Œ/g, 'OE')
+		.replace(/æ/g, 'ae')
+		.replace(/Æ/g, 'AE')
 		.normalize('NFD')
 		.replace(/[\u0300-\u036f]/g, '')
 		.toLowerCase()
@@ -70,8 +82,8 @@ export function fold(s: string): string {
 		.trim();
 }
 
-export const promptOf = (e: WordEntry, d: Direction) => (d === 'en-es' ? e.en : e.es);
-export const answerOf = (e: WordEntry, d: Direction) => (d === 'en-es' ? e.es : e.en);
+export const promptOf = (e: WordEntry, d: Direction) => (d === 'en-es' ? e.en : wordOf(e));
+export const answerOf = (e: WordEntry, d: Direction) => (d === 'en-es' ? wordOf(e) : e.en);
 
 /**
  * Four options for a target, from its own section. Shuffle and take, never a
@@ -215,11 +227,17 @@ export function saveRecord(storage: Pick<Storage, 'setItem'> | undefined, lang: 
 /** What tools/languages/build-languages.mjs writes for a language. */
 export interface LanguageEntry extends WordEntry {
 	say: string;
-	/** The Spain form, where it differs. */
+	/** The regional form, where it differs: Spain's word, Louisiana's. */
 	alt?: string;
-	register?: 'tu' | 'usted';
+	/** A regional use told in an English sentence (French: a New Orleans dish). */
+	usage?: string;
+	/** A noun's gender (French). */
+	gender?: 'm' | 'f';
+	register?: 'tu' | 'usted' | 'vous';
 	region?: string;
 	note?: string;
+	/** The slug of the matching Chef's Lexicon term (French). */
+	lexicon?: string;
 }
 
 export interface LanguageData {
@@ -229,10 +247,16 @@ export interface LanguageData {
 	title: string;
 	/** The phone's voices to try, in order. */
 	voice: string[];
-	/** How the second form is introduced, "in Spain". */
+	/** How the second form is introduced, "in Spain", "in Louisiana". */
 	regional: string;
 	/** The line under the title, after the count. */
 	lede: string;
+	/** The entries' word field; absent for Spanish, whose field is es. */
+	field?: 'es' | 'fr';
+	/** The two registers; absent for Spanish, which has tu and usted. */
+	registers?: string[];
+	/** The search box's example; absent for Spanish. */
+	hint?: string;
 	sides: { key: string; label: string }[];
 	groups: { key: string; label: string; side: string; count: number }[];
 	entries: LanguageEntry[];
