@@ -305,6 +305,127 @@
    },
    "reason": "Christmas Eve 2026 has passed: a served record tells its dishes as past",
    "source": "page:brennansneworleans-christmas-eve-menu-2026-11-29.txt (the menu, served Thursday, December 24, 2026)"
+  },
+  {
+   "target": "term:Gougère",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "Ours on Christmas Eve are made with white cheddar.",
+    "to": "Ours, on the past Christmas Eve menu, were made with white cheddar."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "term:Gribiche",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "It comes with our Christmas Eve crab salad.",
+    "to": "It came with our past Christmas Eve crab salad."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "term:Frisée",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "which I like against a rich plate like our Christmas Eve crab salad.",
+    "to": "which suited a rich plate like our past Christmas Eve crab salad."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "term:Waldorf salad",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "Ours on Christmas Eve adds endive.",
+    "to": "Ours, on the past Christmas Eve menu, added endive."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "term:Endive",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "I can check which one our kitchen uses tonight.",
+    "to": "Our past Christmas Eve menu didn’t say which one it used."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "term:Sunchoke",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "and it’s in our Christmas Eve risotto.",
+    "to": "and it was in our past Christmas Eve risotto."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "term:King trumpet mushroom",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "as on our Christmas Eve risotto,",
+    "to": "as on our past Christmas Eve risotto,"
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "term:Magret",
+   "field": "toGuest",
+   "op": "replace",
+   "value": {
+    "from": "The menu says roasted duck breast, so I’d check with the kitchen whether ours is one.",
+    "to": "Our past Christmas Eve menu said only roasted duck breast, so I wouldn’t call that one a magret."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+   "field": "goesWith",
+   "op": "replace",
+   "value": {
+    "from": "then the crab claws, the Caesar and the halibut.",
+    "to": "then the crab claws and the Caesar; until December 2026 also the past Butter Poached Halibut."
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+   "field": "parts.sides",
+   "op": "replace",
+   "value": {
+    "from": "oysters, pickles, halibut",
+    "to": "oysters, pickles, crab"
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
+  },
+  {
+   "target": "wine:Veuve Fourny et Fils Premier Cru Blanc de Blancs Extra Brut NV (375 ml)",
+   "field": "kept.2.a",
+   "op": "replace",
+   "value": {
+    "from": "the half bottle for the Butter Poached Halibut and the Seven Fishes and a pick for the fried pickles",
+    "to": "a pick for the fried pickles and, until December 2026, the half bottle for the past Butter Poached Halibut and the past Seven Fishes"
+   },
+   "reason": "Christmas Eve 2026 filed as past: no served line speaks of that menu as current",
+   "source": "the holiday hours page printed on 29 December 2026 (December 24 past)"
   }
  ]
 }

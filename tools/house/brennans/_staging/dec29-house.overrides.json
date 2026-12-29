@@ -339,7 +339,7 @@
     ]
    },
    "reason": "Menus read on 29 December 2026",
-   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00); https://www.kobrandwineandspirits.com/product/louis_jadot_cote_d_or_burgundies_meursault_genevrieres_premier_cru/ (oak, fermentation, white flowers, apple, hazelnut, cream sauces); https://olivier-leflaive.com/ja/vin/meursault-1er-cru-genevrieres-2016 and https://www.louislatour.com/pdf/fr/meursault-1er-cru-genevrieres-2007-679.pdf (juniper name, stony limestone); https://lbv.kork.ca/en/our-wineries/maison-louis-jadot/meursault-1er-les-genevrieres/2020 (oak barrels, fine lees); https://www.decanter.com/wine/wine-regions/burgundy-wine/2007-vintage-guide-for-white-burgundy-114877/ and https://insideburgundy.com/?p=133825 (2007 early harvest, high acidity)"
+   "source": "page:brennansneworleans-cocktails-2026-12-29.txt (Chardonnay - Louis Jadot 1er Cru Meursault-Genevrieres Burgundy FR 2007 (Coravin) $45.00); https://www.kobrandwineandspirits.com/product/louis_jadot_cote_d_or_burgundies_meursault_genevrieres_premier_cru/ (oak, fermentation, white flowers, apple, hazelnut, cream sauces); https://www.drouhin.com/en_US/wine/meursault-premier-cru-genevrieres/2020 and https://www.louislatour.com/pdf/fr/meursault-1er-cru-genevrieres-2007-679.pdf (juniper name, stony limestone); https://lbv.kork.ca/en/our-wineries/maison-louis-jadot/meursault-1er-les-genevrieres/2020 (oak barrels, fine lees); https://www.decanter.com/wine/wine-regions/burgundy-wine/2007-vintage-guide-for-white-burgundy-114877/ and https://insideburgundy.com/?p=133825 (2007 early harvest, high acidity)"
   },
   {
    "target": "wine:Louis Jadot ‘Les Pucelles’ Puligny-Montrachet Premier Cru 2008 (Coravin)",
@@ -1033,6 +1033,14 @@
    ],
    "reason": "Menus read on 29 December 2026",
    "source": "page:brennansneworleans-breakfast-and-lunch-2026-12-29.txt"
+  },
+  {
+   "target": "dish:Crawfish Meat Pies",
+   "field": "serviceNote",
+   "op": "set",
+   "value": "Shellfish (crawfish). A meat pie is pastry, so expect gluten, and egg or dairy may be in it or in the rémoulade: the page prints no allergen marks, so confirm each at lineup before answering.",
+   "reason": "A served shellfish plate names its allergen",
+   "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
   }
  ]
 }
