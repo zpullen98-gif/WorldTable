@@ -236,13 +236,25 @@
 		</section>
 	{/if}
 
+	<section class="part rehearsal">
+		<h2 class="mini">At the pass</h2>
+		{#if entry.kind === 'dish'}
+			<p>Describe the dish in one breath. Name the main ingredient, explain the preparation and give one detail you would confirm at lineup.</p>
+		{:else if entry.faults.length}
+			<p>Choose one fault above. Without looking, name the first sign, the likely cause and the change you would make.</p>
+		{:else if entry.temps.length || entry.ratios.length}
+			<p>Recall one figure and its unit. Explain when it applies and how you would check it in the kitchen.</p>
+		{:else}
+			<p>Give a guest a one-sentence explanation from memory. What extra detail would you give a new colleague?</p>
+		{/if}
+	</section>
 	<div class="chips drills" role="group" aria-label="This entry">
 		{#if entry.cards.length}<a class="chip go" href={flashHref}>Flash this entry</a>{/if}
 		{#if entry.questions.length}<a class="chip" href={quizHref}>Quiz this entry</a>{/if}
 		<button type="button" class="chip readmark" aria-pressed={read} onclick={() => onRead(!read)}>I have read this</button>
 	</div>
 	{#if next}
-		<p class="next"><span class="xlabel">Next entry</span> <a href={next.href}>{next.title}</a></p>
+		<p class="next"><span class="xlabel">{read ? "Next unread lesson" : "Mark read and continue"}</span> <a href={next.href} onclick={() => onRead(true)}>{next.title}</a></p>
 	{/if}
 </article>
 

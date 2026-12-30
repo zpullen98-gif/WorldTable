@@ -129,7 +129,7 @@
 					"slug": "white-stock",
 					"title": "White stock",
 					"kind": "stock",
-					"level": 2,
+					"level": 1,
 					"covers": [
 						"Fond blanc: bones blanched or rinsed, never roasted, so the stock stays pale and clean",
 						"Chicken or veal bones in cold water, a white mirepoix of onion, celery and leek, a bouquet garni and peppercorns",
@@ -1551,6 +1551,47 @@
 			"intro": "The butter sauces and cold emulsions that sit outside the five mothers yet carry half the menu: beurre blanc, brown butter, meunière, compound butters, mayonnaise and its daughters, vinaigrette and mignonette. A Brennan's cook mounts beurre blanc for the Redfish Véronique, browns butter for the crab claws and the turtle soup's spinach, and knows how to save an emulsion that breaks in the rush.",
 			"entries": [
 				{
+					"stem": "breaking-and-rescuing",
+					"slug": "breaking-and-rescuing",
+					"title": "How emulsions hold, break and come back",
+					"kind": "emulsion",
+					"level": 1,
+					"covers": [
+						"An emulsion is fat dispersed in water, or water in fat, held by an emulsifier: lecithin in yolk, milk proteins in butter, mustard",
+						"Why warm emulsions break: too hot (yolks scramble, butter oils out), too cool (the butter sets), too much fat too fast",
+						"Why cold emulsions break: oil too fast, too much oil for the yolk, a cold or greasy bowl",
+						"Rescues: a spoonful of warm water whisked in; a fresh yolk with the broken sauce added slowly; cold butter to cool an overheated beurre blanc",
+						"When to start again: a scrambled hollandaise does not come back",
+						"The broken sauce as a calm teaching moment on the line"
+					],
+					"leaves": [
+						"hollandaise belongs to hollandaise",
+						"holding through service belongs to holding-warm-emulsions"
+					],
+					"brennans": [],
+					"seeAlso": {
+						"techniques": [
+							"building-an-emulsion",
+							"hollandaise"
+						],
+						"lexicon": [
+							"emulsions"
+						],
+						"recipes": [
+							"the-broken-emulsion-three-rescues",
+							"hollandaise-and-the-two-ways-it-splits"
+						],
+						"kitchen": [],
+						"plates": [],
+						"folios": [
+							"hollandaise-standard"
+						],
+						"deck": [
+							"fd_0198"
+						]
+					}
+				},
+				{
 					"stem": "beurre-blanc",
 					"slug": "beurre-blanc",
 					"title": "Beurre blanc",
@@ -2042,50 +2083,14 @@
 							"fd_0201"
 						]
 					}
-				},
-				{
-					"stem": "breaking-and-rescuing",
-					"slug": "breaking-and-rescuing",
-					"title": "How emulsions hold, break and come back",
-					"kind": "emulsion",
-					"level": 2,
-					"covers": [
-						"An emulsion is fat dispersed in water, or water in fat, held by an emulsifier: lecithin in yolk, milk proteins in butter, mustard",
-						"Why warm emulsions break: too hot (yolks scramble, butter oils out), too cool (the butter sets), too much fat too fast",
-						"Why cold emulsions break: oil too fast, too much oil for the yolk, a cold or greasy bowl",
-						"Rescues: a spoonful of warm water whisked in; a fresh yolk with the broken sauce added slowly; cold butter to cool an overheated beurre blanc",
-						"When to start again: a scrambled hollandaise does not come back",
-						"The broken sauce as a calm teaching moment on the line"
-					],
-					"leaves": [
-						"hollandaise belongs to hollandaise",
-						"holding through service belongs to holding-warm-emulsions"
-					],
-					"brennans": [],
-					"seeAlso": {
-						"techniques": [
-							"building-an-emulsion",
-							"hollandaise"
-						],
-						"lexicon": [
-							"emulsions"
-						],
-						"recipes": [
-							"the-broken-emulsion-three-rescues",
-							"hollandaise-and-the-two-ways-it-splits"
-						],
-						"kitchen": [],
-						"plates": [],
-						"folios": [
-							"hollandaise-standard"
-						],
-						"deck": [
-							"fd_0198"
-						]
-					}
 				}
 			],
 			"steps": [
+				{
+					"stem": "rescue-a-split-hollandaise",
+					"entry": "breaking-and-rescuing",
+					"title": "Rescue a split hollandaise"
+				},
 				{
 					"stem": "mount-a-beurre-blanc",
 					"entry": "beurre-blanc",
@@ -2105,11 +2110,6 @@
 					"stem": "make-a-mayonnaise-by-hand",
 					"entry": "mayonnaise",
 					"title": "Make a mayonnaise by hand"
-				},
-				{
-					"stem": "rescue-a-split-hollandaise",
-					"entry": "breaking-and-rescuing",
-					"title": "Rescue a split hollandaise"
 				}
 			],
 			"match": [

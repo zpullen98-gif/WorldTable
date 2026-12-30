@@ -332,8 +332,8 @@ describe('Family matching', () => {
 
 describe('reading and the results', () => {
 	it('finds the next unread entry at a level, and the next entry in order', () => {
-		expect(nextUnread(heads, new Set(), 1)?.slug).toBe('hollandaise');
-		expect(nextUnread(heads, new Set(['cz-aaaaaaa1']), 1)?.slug).toBe('the-holy-trinity');
+		expect(nextUnread(heads, new Set(), 1)?.slug).toBe('the-holy-trinity');
+		expect(nextUnread(heads, new Set(['cz-aaaaaaa3']), 1)?.slug).toBe('hollandaise');
 		expect(nextUnread(heads, new Set(['cz-aaaaaaa1', 'cz-aaaaaaa3']), 1)).toBeNull();
 		expect(nextUnread(heads, new Set(), 3)).toBeNull();
 		expect(nextEntry(heads, 'cz-aaaaaaa1')?.slug).toBe('bearnaise');

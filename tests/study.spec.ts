@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -302,8 +303,10 @@ test('flash cards for a section deal only that section, turn before they grade, 
 	// Got it and Again are not there until the card is turned; then both are on screen.
 	await expect(page.getByRole('button', { name: 'Got it', exact: true })).toHaveCount(0);
 	await expect(page.getByRole('button', { name: 'Again', exact: true })).toHaveCount(0);
+	await recall(page);
 	const face = deck.locator('button.hface');
 	expect((await face.boundingBox())!.height).toBeGreaterThanOrEqual(240);
+	await recall(page);
 	expect(entrees.has((await deck.locator('.facename').textContent())!.trim())).toBe(true);
 	await face.click();
 	await expect(deck.locator('.side')).toHaveText('Answer');
@@ -323,6 +326,7 @@ test('flash cards for a section deal only that section, turn before they grade, 
 	// Every card of the deck is an entrée.
 	for (let i = 2; i <= 16; i++) {
 		await expect(deck.locator('.where')).toHaveText(new RegExp(`^Card ${i} of 16 · Entrées$`));
+		await recall(page);
 		expect(entrees.has((await deck.locator('.facename').textContent())!.trim())).toBe(true);
 		await deck.locator('button.hface').click();
 		await page.getByRole('button', { name: 'Got it', exact: true }).click();
@@ -343,6 +347,7 @@ test('flash cards for a section deal only that section, turn before they grade, 
 	await expect(page.locator('.study .progress')).toContainText('1 again');
 	await page.getByRole('button', { name: 'My weak ones (1)' }).click();
 	await expect(page.locator('.deckframe .where')).toHaveText(/^Card 1 of 1 · My weak ones$/);
+	await recall(page);
 	await expect(page.locator('.deckframe .facename')).toHaveText(first);
 });
 
@@ -393,6 +398,7 @@ test('offline with the worker installed, the study view, a card and its links al
 test('verifier: Got it on a turned flash card is readable, its text not the colour of its own background', async ({ page }) => {
 	await openStudy(page);
 	await page.locator('.study .studyhead').getByRole('button', { name: 'Menu flashcards' }).click();
+	await recall(page);
 	await page.locator('.deckframe button.hface').click();
 	const got = page.getByRole('button', { name: 'Got it', exact: true });
 	await expect(got).toBeVisible();
@@ -419,6 +425,7 @@ test('verifier: the shift filter narrows the decks the header deals, not only th
 	const seen = new Set<string>();
 	for (let i = 1; i <= n; i++) {
 		await expect(deck.locator('.where')).toHaveText(new RegExp(`^Card ${i} of ${n} · `));
+		await recall(page);
 		const name = (await deck.locator('.facename').textContent())!.trim();
 		expect(dinner.has(name), `${name} must be served at Dinner`).toBe(true);
 		seen.add(name);
@@ -432,6 +439,7 @@ test('verifier: the shift filter narrows the decks the header deals, not only th
 test('verifier: the five parts on a flash card’s back say they open, and read at arm’s length', async ({ page }) => {
 	await openStudy(page);
 	await page.locator('.study .studyhead').getByRole('button', { name: 'Menu flashcards' }).click();
+	await recall(page);
 	await page.locator('.deckframe button.hface').click();
 	const summary = page.locator('.backparts summary');
 	await expect(summary).toHaveText('Show the five parts');
@@ -442,6 +450,7 @@ test('verifier: the five parts on a flash card’s back say they open, and read 
 	await page.screenshot({ path: SHOTS + 'new-t3-flash-back.png', fullPage: false });
 	// The next card starts closed again.
 	await page.getByRole('button', { name: 'Got it', exact: true }).click();
+	await recall(page);
 	await page.locator('.deckframe button.hface').click();
 	await expect(page.locator('.backparts summary')).toHaveText('Show the five parts');
 });

@@ -16,6 +16,7 @@
 	let {
 		position,
 		flipped,
+		preview = false,
 		onFlip,
 		onGrade,
 		face
@@ -23,6 +24,7 @@
 		/** "Card 3 of 12 · The whole menu" */
 		position: string;
 		flipped: boolean;
+		preview?: boolean;
 		onFlip: () => void;
 		onGrade: (got: boolean) => void;
 		face: Snippet;
@@ -36,12 +38,14 @@
 
 <div class="deckframe" data-flipped={flipped ? 'yes' : 'no'}>
 	<p class="where" tabindex="-1" bind:this={pos} aria-live="polite">{position}</p>
-	<p class="side">{flipped ? 'Answer' : 'Front'}</p>
+	<p class="side">{preview ? 'New · Read once, then close the answer' : flipped ? 'Answer' : 'Front'}</p>
 	<div class="face">
 		{@render face()}
 	</div>
 	<div class="controls" role="group" aria-label="This card">
-		{#if !flipped}
+		{#if preview}
+			<button type="button" class="chip go flip" onclick={onFlip}>Test yourself</button>
+		{:else if !flipped}
 			<button type="button" class="chip go flip" onclick={onFlip}>Flip</button>
 		{:else}
 			<button type="button" class="chip go got" onclick={() => onGrade(true)}>Got it</button>

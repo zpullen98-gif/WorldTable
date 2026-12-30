@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { goto } from './helpers';
@@ -39,7 +40,7 @@ const countAt = (section: string, level: number) => {
  * and then Got it (recorded `close`, what Had it and Shaky both recorded) or
  * Again (`missed`, and the card comes round once more).
  */
-const flip = (page: Page) => page.getByRole('button', { name: 'Flip', exact: true }).click();
+const flip = async (page: Page) => { await recall(page); await page.getByRole('button', { name: 'Flip', exact: true }).click(); };
 const gotIt = (page: Page) => page.getByRole('button', { name: 'Got it', exact: true }).click();
 const againBtn = (page: Page) => page.getByRole('button', { name: 'Again', exact: true }).click();
 
@@ -239,6 +240,7 @@ test('every answer sits where the paywall looks, and the caution never does', as
 test('the keyboard turns a card and judges it', async ({ page }) => {
 	await goto(page, '/service/deck/study');
 	await expect(page.locator('.flash .term')).toHaveText(FIRST.term);
+	await recall(page);
 	await page.locator('body').press('Space');
 	await expect(page.locator('.flash .def').first()).toBeVisible();
 	await page.locator('body').press('1');

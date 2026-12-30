@@ -1,3 +1,4 @@
+import { distinctFacts, fact } from './study-flow';
 /**
  * Cuisine, the World Table's cooking page under Brennan's (its own tab from 12 to 17 Oct 2026): the engines.
  *
@@ -369,7 +370,7 @@ export function dealCards(cards: readonly CzTuple[], log: readonly CookEntry[], 
 		.map((e) => idOf(e.slug));
 	const length = opts.length === undefined ? CZ_RUN_CAP : opts.length;
 	const freshTaken = opts.newCap === undefined ? fresh : fresh.slice(0, opts.newCap);
-	const all = [...due, ...freshTaken, ...rest];
+	const all = distinctFacts([...due, ...freshTaken, ...rest]);
 	return { due, fresh, rest, refs: length > 0 ? all.slice(0, length) : all };
 }
 
@@ -391,11 +392,11 @@ export function cuisineToday(cards: readonly CzTuple[], log: readonly CookEntry[
 	const at = cards.filter((c) => c[2] === level);
 	const rep = cardRepertoire(log, owedFrom.map((c) => c[0]), now);
 	const seen = new Set(rep.map((e) => idOf(e.slug)));
-	const due = dueIds(rep, now).slice(0, CZ_RUN_CAP);
+	const due = distinctFacts(dueIds(rep, now)).slice(0, CZ_RUN_CAP);
 	const room = Math.min(CZ_NEW_CAP, CZ_RUN_CAP - due.length);
-	const fresh = teachingOrder(at)
+	const fresh = distinctFacts(teachingOrder(at)
 		.map((c) => c[0])
-		.filter((id) => !seen.has(id))
+		.filter((id) => !seen.has(id)), new Set(due.map(fact)))
 		.slice(0, Math.max(0, room));
 	const refs = [...due, ...fresh];
 	return { refs, due: due.length, fresh: fresh.length, total: refs.length };
@@ -574,7 +575,7 @@ export function askOrder(ids: readonly string[], log: readonly CookEntry[], rand
 		rand
 	);
 	const rest = ids.filter((id) => last.has(id) && last.get(id)?.grade !== 'missed').sort((a, b) => at(a) - at(b));
-	return [...new Set([...missed, ...never, ...rest])];
+	return distinctFacts([...missed, ...never, ...rest]);
 }
 
 /** A question's four options, shuffled: the answer and its three distractors. */
@@ -667,9 +668,24 @@ export function gradeMatch(set: Pick<CzMatchSet, 'pairs'>, links: readonly CzLin
 
 /* Reading */
 
-/** The first entry at a level not yet read, in the index's order, or null. */
-export function nextUnread(entries: readonly CzHead[], read: ReadonlySet<string>, level: CzLevel): CzHead | null {
-	return entries.find((h) => h.level === level && !read.has(h.id)) ?? null;
+/** Build foundations before applications. Unlisted lessons retain editorial order. */
+const openings: Record<CzLevel, string> = {
+	1: 'mise-en-place knife-cuts heat-and-the-pan seasoning-and-tasting white-stock roux the-holy-trinity roux-ladder the-mother-sauces bechamel breaking-and-rescuing hollandaise bearnaise mayonnaise beurre-blanc clarified-butter beurre-noisette-and-noir marchand-de-vin gumbo creole-sauce gulf-shrimp crawfish blue-crab gulf-oysters gulf-fish eggs-and-yolks poaching eggs-to-order eggs-hussarde',
+	2: 'brown-stock fumet veloute espagnole demi-glace bordelaise finishing-a-sauce deglaze-and-pan-sauce monter-au-beurre beurre-monte',
+	3: 'glaces bechamel-family veloute-family brown-sauce-family warm-emulsion-family compound-butters aioli-and-french-remoulade',
+	4: 'clarifying sauce-tree-logic guide-culinaire-sauces fortified-wine-sauces pan-roast-and-poele courtbouillon'
+};
+
+export function readingPath(entries: readonly CzHead[], level: CzLevel): CzHead[] {
+	const ranks = new Map(openings[level].split(' ').map((slug, i) => [slug, i]));
+	const rank = (h: CzHead) => ranks.get(h.slug) ?? (h.slug.startsWith('past-') ? ranks.size + 1 : ranks.size);
+	return entries.filter(h => h.level === level).sort((a,b) => rank(a) - rank(b));
+}
+
+export function nextUnread(entries: readonly CzHead[], read: ReadonlySet<string>, level: CzLevel, after?: string): CzHead | null {
+	const path = readingPath(entries, level);
+	const start = after ? path.findIndex(h => h.id === after) + 1 : 0;
+	return [...path.slice(start), ...path.slice(0, start)].find(h => h.id !== after && !read.has(h.id)) ?? null;
 }
 
 /** The entry after this one in the index's order (chapter by chapter), or null at the end. */

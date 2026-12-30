@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -581,9 +582,11 @@ test('?mode=cards lands on the one card screen: a card flips and Got it moves th
 	await goto(page, '/menu/quiz?mode=cards&deck=parts');
 	await expect(page).toHaveURL(/\/flashcards\?deck=menu-parts&run=1$/);
 	const frame = page.locator('.deckframe');
-	await expect(frame).toHaveAttribute('data-flipped', 'no');
+	await recall(page);
+await expect(frame).toHaveAttribute('data-flipped', 'no');
 	await expect(frame.locator('.where')).toHaveText(/^Card 1 of \d+ · Part by part$/);
 	await expect(frame.locator('.side')).toHaveText('Front');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await expect(frame).toHaveAttribute('data-flipped', 'yes');
 	await expect(frame.locator('.side')).toHaveText('Answer');
@@ -928,6 +931,7 @@ test('the drill deals with the worker on and the network off: nothing it needs i
 	// The cards, offline, on the one card screen (each mode is its own address now).
 	await goto(page, '/flashcards?deck=menu-parts');
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await expect(page.locator('.deckframe')).toHaveAttribute('data-flipped', 'yes');
 

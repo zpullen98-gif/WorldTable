@@ -2,7 +2,7 @@
 	import { base } from '$app/paths';
 	import type { RecipeSummary } from '$lib/types';
 	import { formatTime, recipeHref } from '$lib/data';
-	import { DIFFICULTY_LABEL, ADVANCE_MIN } from '$lib/types';
+	import { DIFFICULTY_LABEL } from '$lib/types';
 
 	/**
 	 * h3 by default, one level below RecipeBrowser's own h2 - which is
@@ -34,13 +34,13 @@
 	<p class="sub">{recipe.flavorTags.slice(0, 3).join(' · ')}</p>
 	<div class="badges">
 		<span class="badge d{recipe.difficulty}">{DIFFICULTY_LABEL[recipe.difficulty]}</span>
-		<span class="badge">{formatTime(recipe.minutes)}</span>
+		<span class="badge">{recipe.source === 'guide' ? 'Active ' : ''}{formatTime(recipe.minutes)}</span>
 		<!-- The time badge is ACTIVE minutes, so on its own it reads as a promise
 		     the dish cannot keep: Guanciale is thirty minutes of work and five
 		     weeks of hanging. Quote the method's own words rather than rounding
 		     them into a number the recipe never says. -->
-		{#if (recipe.advanceMin ?? 0) >= ADVANCE_MIN && recipe.advancePhrase}
-			<span class="badge plan">plus {recipe.advancePhrase}</span>
+		{#if (recipe.advanceMin ?? 0) >= 60 && recipe.advancePhrase}
+			<span class="badge plan">allow for {recipe.advancePhrase}</span>
 		{/if}
 		{#if recipe.diet.vegetarian}<span class="badge veg">Vegetarian</span>{/if}
 		{#if recipe.source === 'family'}<span class="badge fam">Family</span>{/if}

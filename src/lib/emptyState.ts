@@ -48,7 +48,7 @@ export const DROP_ORDER: Droppable[] = ['quick', 'season', 'difficulty', 'course
 const PHRASE_ORDER: Droppable[] = ['vegetarian', 'quick', 'season', 'difficulty', 'course', 'q'];
 
 /** The chip's own text in Toolbar.svelte, so the sentence and the button agree. */
-export const QUICK_LABEL = 'Under 40 min';
+export const QUICK_LABEL = 'Up to 40 min active';
 
 export interface EmptyInput {
 	/** The chapter's name, or 'the library' on /recipes. */

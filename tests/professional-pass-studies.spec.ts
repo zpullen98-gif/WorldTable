@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect } from '@playwright/test';
 import { PROFESSIONAL_PASS_TEACHING_FOLIOS } from '../src/lib/teaching-folios-professional-pass';
 import { goto } from './helpers';
@@ -56,6 +57,7 @@ for (const [chapter, entry, study] of [
 		const frame = page.locator('.deckframe');
 		await expect(frame.locator('.folio-links')).toHaveCount(0);
 		const position = await frame.locator('.where').textContent();
+		await recall(page);
 		await page.getByRole('button', { name: 'Flip', exact: true }).click();
 		await frame.locator('a[href$="#folio-' + study + '"]').click();
 		await expect(page.locator('#folio-' + study)).toHaveAttribute('open');

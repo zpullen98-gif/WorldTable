@@ -9,6 +9,8 @@
 
 	let {
 		name,
+		timing,
+		cues,
 		slug,
 		steps,
 		standard,
@@ -22,6 +24,8 @@
 		prepDone = $bindable([])
 	}: {
 		name: string;
+		timing?: string;
+		cues?: string[];
 		slug: string;
 		steps: Step[];
 		/** When the dish has one, the last screen is a check against it. */
@@ -518,6 +522,7 @@
 	{:else}
 	<div class="live">
 		<p class="eyebrow">{name} · step {i + 1} of {steps.length}</p>
+		{#if i === 0 && timing}<p>{timing}</p>{#each cues ?? [] as cue}<p class="look">{cue}</p>{/each}{/if}
 		<p class="step" class:alarm={elapsed} class:long={longStep}>{step?.text}</p>
 		{#if guide}
 			<p class="look"><b>Look for</b> {guide.look}</p>

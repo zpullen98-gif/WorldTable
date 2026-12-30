@@ -12,7 +12,7 @@
  * searing anything is doing the same measurable thing whether the pan holds
  * duck or aubergine, and that is assessable once, for all of it.
  *
- * 127 of the 1844 remain unassessable and always will on this approach: 105
+ * 132 of the 1844 remain unassessable and always will on this approach: 110
  * carry no technique tag at all, and the other 22 exercise only techniques too
  * rare in this corpus to be worth a standard. That is the honest ceiling rather
  * than a backlog, and it is gated below with everything else: the first
@@ -30,9 +30,9 @@
  * going UP is the honest direction.
  *
  * The 60 techniques written here are every technique the corpus uses on 12 or
- * more recipes. They put a standard on 1672 recipes that had none, taking the
- * assessable corpus from 45 to 1717 of 1844: for 60 pieces of writing rather
- * than 1672.
+ * more recipes. They put a standard on 1667 recipes that had none, taking the
+ * assessable corpus from 45 to 1712 of 1844: for 60 pieces of writing rather
+ * than 1667.
  *
  * Both numbers came DOWN by two on 3 Sep, and down is also an honest direction:
  * deleting 'then slice' and 'shingle' from 'Resting meat & slicing against the

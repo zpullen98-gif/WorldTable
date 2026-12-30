@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { goto, seedHouses } from './helpers';
@@ -101,6 +102,7 @@ test('house flashcards and fall cards expose fuller reading after Flip without g
 		await goto(page, '/flashcards?deck=' + encodeURIComponent(deck));
 		await page.getByRole('button', { name: 'Start', exact: true }).click();
 		await expect(page.locator('.answer-reading')).toHaveCount(0);
+		await recall(page);
 		await page.getByRole('button', { name: 'Flip', exact: true }).click();
 		await openReading(page);
 		await expect(page.locator('.tally')).toHaveText('0 got it, 0 to see again.');

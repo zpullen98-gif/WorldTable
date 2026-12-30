@@ -30,7 +30,7 @@
   {
     "slug": "salted-water-and-the-float-test",
     "label": "Salted water & the float test",
-    "recipeCount": 191,
+    "recipeCount": 194,
     "marks": [
       {
         "id": "salted-water-and-the-float-test#water",
@@ -590,7 +590,7 @@
   {
     "slug": "rendering-fat-and-cooking-in-what-runs-out",
     "label": "Rendering fat: and cooking in what runs out",
-    "recipeCount": 73,
+    "recipeCount": 72,
     "marks": [
       {
         "id": "rendering-fat-and-cooking-in-what-runs-out#started",
@@ -614,6 +614,34 @@
       }
     ],
     "fault": "The heat was raised to hurry it along, so the outside seized and browned before the interior fat could melt; very little runs out, and the solids come out burnt on the outside and rubbery within."
+  },
+  {
+    "slug": "soaking-dried-goods-back-to-life",
+    "label": "Soaking dried goods back to life",
+    "recipeCount": 71,
+    "marks": [
+      {
+        "id": "soaking-dried-goods-back-to-life#submerged",
+        "text": "Fully submerged with room to swell: the level is well above everything at the start and still above it at the end."
+      },
+      {
+        "id": "soaking-dried-goods-back-to-life#time",
+        "text": "Given the full time, and judged by what is in the bowl rather than by the hours on the clock."
+      },
+      {
+        "id": "soaking-dried-goods-back-to-life#centre",
+        "text": "Tested at the CENTRE of the largest piece, cut or pressed. Anything with a hard dry core will still have one after cooking, because the outside softens first and stops the water getting further in."
+      },
+      {
+        "id": "soaking-dried-goods-back-to-life#water",
+        "text": "The soaking water was dealt with on purpose: kept because it holds flavour, or thrown away because it holds what should not be eaten, but never simply left undecided."
+      },
+      {
+        "id": "soaking-dried-goods-back-to-life#drained",
+        "text": "Drained before it is used, so the dish does not silently gain all the water that came with it."
+      }
+    ],
+    "fault": "Too little water, or too little time. The pieces swell until they are packed tight against each other and the ones in the middle never fully take up water; they will not soften later in the dish either, so the finished plate has hard pieces scattered through it."
   },
   {
     "slug": "resting-dough-the-pause-that-does-the-work",
@@ -700,34 +728,6 @@
     "fault": "It was left well beyond the stated time on the assumption that more is better, so acid and salt worked through the thin edges: those cook to cotton and read grainy while the thick centre tastes of nothing at all."
   },
   {
-    "slug": "soaking-dried-goods-back-to-life",
-    "label": "Soaking dried goods back to life",
-    "recipeCount": 69,
-    "marks": [
-      {
-        "id": "soaking-dried-goods-back-to-life#submerged",
-        "text": "Fully submerged with room to swell: the level is well above everything at the start and still above it at the end."
-      },
-      {
-        "id": "soaking-dried-goods-back-to-life#time",
-        "text": "Given the full time, and judged by what is in the bowl rather than by the hours on the clock."
-      },
-      {
-        "id": "soaking-dried-goods-back-to-life#centre",
-        "text": "Tested at the CENTRE of the largest piece, cut or pressed. Anything with a hard dry core will still have one after cooking, because the outside softens first and stops the water getting further in."
-      },
-      {
-        "id": "soaking-dried-goods-back-to-life#water",
-        "text": "The soaking water was dealt with on purpose: kept because it holds flavour, or thrown away because it holds what should not be eaten, but never simply left undecided."
-      },
-      {
-        "id": "soaking-dried-goods-back-to-life#drained",
-        "text": "Drained before it is used, so the dish does not silently gain all the water that came with it."
-      }
-    ],
-    "fault": "Too little water, or too little time. The pieces swell until they are packed tight against each other and the ones in the middle never fully take up water; they will not soften later in the dish either, so the finished plate has hard pieces scattered through it."
-  },
-  {
     "slug": "keeping-the-cooking-liquid",
     "label": "Keeping the cooking liquid",
     "recipeCount": 60,
@@ -754,34 +754,6 @@
       }
     ],
     "fault": "The pot was left to cool slowly on the stove and only strained the next day, so it soured overnight: what should have been the best ingredient in the dish goes in the bin, and the recipe gets water instead."
-  },
-  {
-    "slug": "tempering-a-custard",
-    "label": "Tempering a custard",
-    "recipeCount": 59,
-    "marks": [
-      {
-        "id": "tempering-a-custard#gradual",
-        "text": "The hot liquid went into the eggs a little at a time with constant whisking, and only then did everything go back to the pot."
-      },
-      {
-        "id": "tempering-a-custard#gentle",
-        "text": "The heating method matches the formula: a starch-free stirred custard stays below boiling, while a starch-thickened custard follows its specified bubbling and cooking stage."
-      },
-      {
-        "id": "tempering-a-custard#corners",
-        "text": "Stirred continuously and right into the corners of the pan, where it thickens first and sets unnoticed."
-      },
-      {
-        "id": "tempering-a-custard#coats",
-        "text": "The consistency matches the intended custard: a pouring sauce coats a spoon; a starch-thickened filling becomes thicker. Appearance is checked alongside the recipe, not used as an exact thermometer."
-      },
-      {
-        "id": "tempering-a-custard#early",
-        "text": "It leaves the heat at the recipe’s endpoint and is transferred, strained or cooled as specified, without prolonged cooking in the hot pan."
-      }
-    ],
-    "fault": "Threads or grains appear instead of the intended smooth texture. Check mixing, formula and heat control; straining may remove small lumps but does not undo badly overcooked eggs. A starch-thickened custard that needs bubbling must not be stopped at a pouring sauce’s endpoint."
   },
   {
     "slug": "kneading-dough",
@@ -1622,6 +1594,34 @@
       }
     ],
     "fault": "Too little moisture worked in, and no rest to let what there is reach the centre of the ground grain: it handles well while it is being mixed, then tightens as it stands, so the pieces come off the press with cracked scalloped rims, sit flat and pale on the heat and never lift, and go stiff within a minute of coming off, breaking along the crease instead of folding."
+  },
+  {
+    "slug": "tempering-a-custard",
+    "label": "Tempering a custard",
+    "recipeCount": 13,
+    "marks": [
+      {
+        "id": "tempering-a-custard#gradual",
+        "text": "The hot liquid went into the eggs a little at a time with constant whisking, and only then did everything go back to the pot."
+      },
+      {
+        "id": "tempering-a-custard#gentle",
+        "text": "The heating method matches the formula: a starch-free stirred custard stays below boiling, while a starch-thickened custard follows its specified bubbling and cooking stage."
+      },
+      {
+        "id": "tempering-a-custard#corners",
+        "text": "Stirred continuously and right into the corners of the pan, where it thickens first and sets unnoticed."
+      },
+      {
+        "id": "tempering-a-custard#coats",
+        "text": "The consistency matches the intended custard: a pouring sauce coats a spoon; a starch-thickened filling becomes thicker. Appearance is checked alongside the recipe, not used as an exact thermometer."
+      },
+      {
+        "id": "tempering-a-custard#early",
+        "text": "It leaves the heat at the recipe’s endpoint and is transferred, strained or cooled as specified, without prolonged cooking in the hot pan."
+      }
+    ],
+    "fault": "Threads or grains appear instead of the intended smooth texture. Check mixing, formula and heat control; straining may remove small lumps but does not undo badly overcooked eggs. A starch-thickened custard that needs bubbling must not be stopped at a pouring sauce’s endpoint."
   },
   {
     "slug": "low-and-slow-smoking",

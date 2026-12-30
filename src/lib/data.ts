@@ -312,3 +312,8 @@ export function formatTime(minutes: number): string {
 	if (minutes % 60 === 0) return `${minutes / 60} h`;
 	return `${Math.floor(minutes / 60)} h ${minutes % 60} m`;
 }
+
+/** The longest written wait is planning guidance, never an elapsed total. */
+export function recipeTime(r: RecipeSummary): string {
+	return (r.source === 'family' ? '' : 'Active ') + formatTime(r.minutes) + ((r.advanceMin ?? 0) >= 60 && r.advancePhrase ? ' · allow for ' + r.advancePhrase : '');
+}

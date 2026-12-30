@@ -52,6 +52,7 @@ import { buildPlates } from './derive/plates.mjs';
 import { buildPrimers } from './derive/primers.mjs';
 import { LADDERS, CUPS, TRIALS, PASS_AT } from './derive/calibration.mjs';
 import { stepService, recipeService, ADVANCE_MIN } from './derive/service.mjs';
+import { checkBeans, coaching, tempersCustard } from './derive/recipe-coaching.mjs';
 import { advanceWait, QUICK_MINUTES } from './derive/advance.mjs';
 import { derivePantryMap, narrowBlob } from './derive/pantry.mjs';
 import MiniSearch from 'minisearch';
@@ -651,14 +652,19 @@ R.forEach((r, i) => {
 	 * sense should remove that one label and leave the rest of the derivation
 	 * live. Both are honoured; new rulings should use the drop.
 	 */
-	const derivedTech = deriveTechniques(linkBlobs[i], TECH_ALL);
+	checkBeans(r.i, r.m);
+	const relevant = (/** @type {{l:string}} */ x) => x.l !== 'Tempering a custard' || tempersCustard(r.i, r.m);
+	const derivedTech = deriveTechniques(linkBlobs[i], TECH_ALL.filter(relevant));
 	const dropTech = ov.techniquesDrop ?? [];
 	const techniques = ov.techniques ?? derivedTech.filter((t) => !dropTech.includes(t));
 
 	/* Read from the raw method, not from the split steps: the split caps a
 	   duration at 600 minutes and never learned the word "weeks". Absent rather
 	   than zero, the way judgedBy is, so a card can test for the key. */
-	const adv = advanceWait(r.m);
+	const adv = advanceWait([...r.m, ...r.i.filter((/** @type {string} */ line) => /soak|marinat|overnight|rested|chilled/i.test(line))]);
+	if (slug === 'beignets') adv.advancePhrase = '1–2 hours to rise or overnight cold';
+	if (slug === 'red-beans-and-rice') adv.advancePhrase = 'an overnight soak, a 30 minute boil and 2–3 hours to simmer';
+	const cues = coaching(slug, r.m, techniques);
 
 	index.push({
 		slug,
@@ -705,6 +711,7 @@ R.forEach((r, i) => {
 
 	full.push({
 		slug,
+		...(cues.length ? { cues } : {}),
 		ingredients: r.i.map(toIngredient),
 		// durationSec is the timer's number and is left exactly as it was; the
 		// service split is additive. See tools/derive/service.mjs.
@@ -723,7 +730,7 @@ R.forEach((r, i) => {
 		films: deriveFilms(
 			r,
 			{ blob: blobs[i], linkBlob: linkBlobs[i], note: effNotes[i] },
-			{ F, TEACHERS, DISH_FILMS, TECH },
+			{ F, TEACHERS, DISH_FILMS, TECH: TECH.filter(relevant) },
 			isAmerican
 		),
 		lexiconTerms: crosslinks.recipeToTerms.get(slug) ?? [],

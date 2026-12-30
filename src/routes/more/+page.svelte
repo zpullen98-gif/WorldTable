@@ -13,6 +13,7 @@
   whole device's backup only.
 -->
 <script lang="ts">
+	import HouseBar from "$lib/components/HouseBar.svelte";
 	import { base } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { TOTALS } from '$lib/data';
@@ -86,6 +87,8 @@
 		<a class="door" href="{base}/words/french"><span class="door-name">French for the table</span><span class="door-line">The brigade, sauces, cuts and the menu’s own French, with the table and the wine, how to say each and a drill both ways.</span></a>
 	</nav>
 
+	<h2 class="group" id="m-house">Manage restaurants</h2>
+	<HouseBar />
 	<h2 class="group" id="m-backup">Backup and data</h2>
 	<nav class="quiet" aria-labelledby="m-backup">
 		<a class="door" href="{base}/menu#tools"><span class="door-name">Back up, restore and print</span><span class="door-line">Your menu, notes and pantry, to a file and back.</span></a>

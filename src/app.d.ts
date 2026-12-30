@@ -30,6 +30,7 @@ declare global {
 				run?: boolean;
 				refs?: string[];
 				i?: number;
+				previewRefs?: string[];
 				flipped?: boolean;
 				got?: number;
 				again?: number;
@@ -77,6 +78,7 @@ declare global {
 				refs?: string[];
 				/** run and round: the place, from 0. */
 				i: number;
+				previewRefs?: string[];
 				flipped?: boolean;
 				got?: number;
 				again?: number;

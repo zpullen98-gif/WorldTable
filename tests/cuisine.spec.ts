@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -218,7 +219,7 @@ test("the bar holds five words in one row at 375 and 390, every tab 44 by 44, an
 		// Measured with the due pill drawn, the widest the bar gets: a fresh device has new cards to start.
 		await expect(page.locator('nav.modebar .modetab .pill')).toBeVisible({ timeout: 15_000 });
 		const tabs = page.locator('nav.modebar .modetab');
-		const words = (await tabs.allTextContents()).map((t) => t.replace(/\d+\s*due$/, '').trim());
+		const words = (await tabs.allTextContents()).map((t) => t.replace(/\d+\s*cards$/, '').trim());
 		expect(words, `the words at ${width}`).toEqual(WORDS);
 		const boxes = await tabs.evaluateAll((els) => els.map((e) => e.getBoundingClientRect()).map((r) => ({ top: Math.round(r.top), w: r.width, h: r.height, right: r.right })));
 		expect(Math.max(...boxes.map((b) => b.top)) - Math.min(...boxes.map((b) => b.top)), `one row at ${width}`).toBeLessThan(8);
@@ -373,6 +374,7 @@ test('a Cuisine card flips and grades, Again sends it round once, and the learnt
 	await expect(page.locator('.czcard .term')).toHaveText(first.card.front);
 	await expect(page.locator('.czcard .kkind')).toHaveText(first.entry.title);
 	await shot(page, '390-card-front');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await expect(page.locator('.czcard .back')).toHaveText(first.card.back);
 	await expect(page.locator('.czcard .read a')).toHaveText('Read about it');
@@ -382,6 +384,7 @@ test('a Cuisine card flips and grades, Again sends it round once, and the learnt
 	await expect(page.locator('.tally')).toHaveText('1 got it, 0 to see again.');
 
 	// Again: the card goes round once more, so the run is one longer.
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await page.getByRole('button', { name: 'Again', exact: true }).click();
 	await expect(page.locator('.deckframe .where')).toHaveText(`Card 3 of ${n + 1} · ${deck}`);
@@ -640,6 +643,7 @@ test('a Cuisine card due three days ago is counted in the Practise pill and deal
 	expect((await fcState(page))!.refs![0]).toBe(`z:${cardId}`);
 	await expect(page.locator('.czcard .kkind')).toHaveText(`Cuisine · ${card.entry.title}`);
 	await expect(page.locator('.czcard .term')).toHaveText(card.card.front);
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await expect(page.locator('.czcard .back')).toHaveText(card.card.back);
 	await page.getByRole('button', { name: 'Got it', exact: true }).click();
@@ -795,6 +799,7 @@ test('every Cuisine screen at 375 and 390: no sideways scroll, every control 44 
 		await page.locator('article.czentry a.chip', { hasText: 'Flash this entry' }).click();
 		await expect(page.locator('.deckframe .where')).toHaveText(/^Card 1 of /, { timeout: 15_000 });
 		await check('card');
+		await recall(page);
 		await page.getByRole('button', { name: 'Flip', exact: true }).click();
 		await check('card-back');
 
@@ -855,7 +860,7 @@ test("ChatGPT's Today's study and Your culinary terms beside the Brennan's tab a
 		const today = page.locator('nav.quiet[aria-labelledby="today"] .door');
 		await expect(today.locator('.door-name')).toHaveText(['Your culinary terms', 'Due today', 'Quick quiz', 'Next reading', 'Fall menu practice']);
 		await expect(page.locator('[data-door="due"] .door-line')).not.toHaveText(/Reading/, { timeout: 15_000 });
-		expect((await page.locator('nav.modebar .modetab').allTextContents()).map((t) => t.replace(/\d+\s*due$/, '').trim())).toEqual(WORDS);
+		expect((await page.locator('nav.modebar .modetab').allTextContents()).map((t) => t.replace(/\d+\s*cards$/, '').trim())).toEqual(WORDS);
 		await check('todays-study', 'nav.quiet[aria-labelledby="today"]');
 
 		// Your culinary terms, the index and one term's page.

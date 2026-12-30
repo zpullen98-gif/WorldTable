@@ -67,7 +67,7 @@
 	{#if t.definition}
 		<section class="definition">
 			<p class="eyebrow">From the Lexicon, {t.lexiconTerm}</p>
-			<p class="body">{t.definition}</p>
+			<p class="body">{t.definition.split(/(?<=[.!?])\s+(?=[A-Z])/).slice(0, 2).join(" ")}</p>
 			<a class="more" href="{base}/lexicon#{t.lexiconSlug}">Read it in the Lexicon →</a>
 		</section>
 	{/if}

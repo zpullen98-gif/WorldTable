@@ -23,12 +23,12 @@
     },
     {
       "index": 101,
-      "term": 180,
-      "reason": "Red Beans & Rice: the archive simmered soaked kidney beans with no soak water discarded, no hard boil and no salt. Raw kidney beans carry phytohaemagglutinin; soak at least 5 hours, discard, boil at least 30 minutes (FDA Bad Bug Book; Ohio State and Kansas State extension).",
+      "term": 35,
+      "reason": "Red Beans & Rice: the archive simmered soaked kidney beans with no soak water discarded, no hard boil and no salt. Raw kidney beans carry phytohaemagglutinin; soak at least 5 hours, discard, boil at least 30 minutes (FDA Bad Bug Book; Ohio State and Kansas State extension). Estimate 35 minutes of active preparation apart from soaking and simmering.",
       "commit": "Edition 2",
       "archiveHash": "e77e1f59c4d75ad6",
-      "authoredHash": "d3b6997189c479e3",
-      "contentCharDelta": 153
+      "authoredHash": "bba9b9c1199419cc",
+      "contentCharDelta": 152
     },
     {
       "index": 108,
@@ -58,6 +58,15 @@
       "contentCharDelta": 88
     },
     {
+      "index": 354,
+      "term": 180,
+      "reason": "Locro requires a hard boil before simmering soaked white beans in case the cook uses white kidneys.",
+      "commit": "Edition 2",
+      "archiveHash": "cb9a00f744d64f1c",
+      "authoredHash": "91af4cb0485ae79a",
+      "contentCharDelta": 84
+    },
+    {
       "index": 373,
       "term": 90,
       "reason": "Backyard Crawfish Boil: nothing said to discard dead crawfish before the pot.",
@@ -85,6 +94,33 @@
       "contentCharDelta": 43
     },
     {
+      "index": 710,
+      "term": 120,
+      "reason": "Cincinnati Chili specifies cooked or tinned kidneys as the method assumes beans ready to eat.",
+      "commit": "Edition 2",
+      "archiveHash": "638c2a53648ecaa0",
+      "authoredHash": "946e8bc1b3dd9910",
+      "contentCharDelta": 14
+    },
+    {
+      "index": 805,
+      "term": 120,
+      "reason": "South Dakota Bison Chili specifies cooked or tinned kidneys as the method assumes beans ready to eat.",
+      "commit": "Edition 2",
+      "archiveHash": "3f86c231cf8a7e7b",
+      "authoredHash": "70cbbf5c05901e35",
+      "contentCharDelta": 14
+    },
+    {
+      "index": 819,
+      "term": 60,
+      "reason": "Nebraska Cinnamon Rolls with Chili specifies cooked or tinned kidneys as the method assumes beans ready to eat.",
+      "commit": "Edition 2",
+      "archiveHash": "b395e57a33fd37c6",
+      "authoredHash": "d84238b314d8d4bd",
+      "contentCharDelta": 14
+    },
+    {
       "index": 837,
       "term": 180,
       "reason": "Oklahoma Cornbread and Beans: salt does not toughen bean skins, it softens them (America's Test Kitchen; Serious Eats).",
@@ -96,11 +132,29 @@
     {
       "index": 872,
       "term": 150,
-      "reason": "Nevada Basque Chorizo and Beans: red or pinto beans now soak, lose the soak water and boil hard for 30 minutes (FDA; Ohio State extension); the note's early salt myth replaced (America's Test Kitchen; Serious Eats).",
+      "reason": "Nevada Basque Chorizo and Beans: red or pinto beans now soak, lose the soak water and boil hard for 30 minutes (FDA; Ohio State extension); the note's early salt myth replaced (America's Test Kitchen; Serious Eats). Fully cook pork sausage before chilling.",
       "commit": "Edition 2",
       "archiveHash": "1bece748123aa385",
-      "authoredHash": "6241bb2100c0ad5c",
-      "contentCharDelta": 381
+      "authoredHash": "9f7b5b4e811a2377",
+      "contentCharDelta": 440
+    },
+    {
+      "index": 877,
+      "term": 120,
+      "reason": "Nevada Beans and Linguica requires a hard boil before simmering soaked white beans in case the cook uses white kidneys.",
+      "commit": "Edition 2",
+      "archiveHash": "ff5ce7c158f748fa",
+      "authoredHash": "d5e382749c5a2f58",
+      "contentCharDelta": 84
+    },
+    {
+      "index": 898,
+      "term": 150,
+      "reason": "Colorado Elk Chili specifies cooked or tinned kidneys as the method assumes beans ready to eat.",
+      "commit": "Edition 2",
+      "archiveHash": "2294b6591d6a3d18",
+      "authoredHash": "9f4bf3b9e820364a",
+      "contentCharDelta": 14
     },
     {
       "index": 910,

@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -106,10 +107,12 @@ test('Flash these components deals the dish\'s components, Ingredients then Tech
 	const frame = page.locator('.kcard');
 	await expect(frame.locator('.term')).toHaveText('What does the salt crust do?', { timeout: 15_000 });
 	await expect(frame.locator('.kkind')).toHaveText('Techniques');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await expect(frame.locator('.def.back')).toContainText('own steam');
 	await page.getByRole('button', { name: 'Got it' }).click();
 	await expect(frame.locator('.term')).toHaveText('What was the room before it was a restaurant?');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await page.getByRole('button', { name: 'Again' }).click();
 	await expect(page.locator('.summaryline')).toHaveText('1 got it, 1 to see again.');

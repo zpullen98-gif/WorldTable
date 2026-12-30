@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -79,9 +80,11 @@ for (const [kind, route] of [
 		// A cold run URL intentionally lands on the deck's Start screen.
 		await page.getByRole('button', { name: 'Start', exact: true }).click();
 		const frame = page.locator('.deckframe');
-		await expect(frame).toHaveAttribute('data-flipped', 'no');
+		await recall(page);
+await expect(frame).toHaveAttribute('data-flipped', 'no');
 		await expect(frame.locator('.folio-links')).toHaveCount(0);
 		const position = await frame.locator('.where').textContent();
+		await recall(page);
 		await frame.getByRole('button', { name: 'Flip', exact: true }).click();
 		const before = await learningRecords(page);
 		await frame.locator('a[href$="#folio-eggs-hussarde-components"]').click();

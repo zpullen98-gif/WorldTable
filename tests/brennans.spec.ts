@@ -150,7 +150,7 @@ test('the bar at 390 and 375: five words in one row, every tab 44 by 44, inside 
 		// With the due pill drawn, the widest the bar gets: a fresh device has new cards to start.
 		await expect(page.locator('nav.modebar .modetab .pill')).toBeVisible({ timeout: 15_000 });
 		const tabs = page.locator('nav.modebar .modetab');
-		const words = (await tabs.allTextContents()).map((t) => t.replace(/\d+\s*due$/, '').trim());
+		const words = (await tabs.allTextContents()).map((t) => t.replace(/\d+\s*cards$/, '').trim());
 		expect(words, `the words at ${width}`).toEqual(WORDS);
 		const boxes = await tabs.evaluateAll((els) =>
 			els.map((e) => {

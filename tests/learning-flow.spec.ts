@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { existsSync, readFileSync } from 'node:fs';
 import { goto } from './helpers';
@@ -58,6 +59,7 @@ test('large collections default to twenty cards and a lesson visit resumes the s
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
 	await expect(page.locator('.deckframe .where')).toHaveText('Card 1 of 20 · The whole menu');
 	await expect(page.getByRole('link', { name: 'Read this dish', exact: true })).toHaveCount(0);
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	const name = await page.locator('.backname').innerText();
 	await page.getByRole('link', { name: 'Read this dish', exact: true }).click();
@@ -79,6 +81,7 @@ test('whole-deck choice remains available and component answers link to dish les
 	await expect(page.locator('.deckframe .where')).toHaveText(`Card 1 of ${(JSON.parse(pack) as { house: { dishes: unknown[] } }).house.dishes.length} · The whole menu`);
 	await goto(page, '/flashcards?deck=item-components%3Ad-1q0xk7jv');
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await expect(page.getByRole('navigation', { name: 'Read the lesson' }).getByRole('link').first()).toHaveAttribute('href', /\/menu#d-/);
 });

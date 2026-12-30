@@ -54,7 +54,8 @@
 	import { drillAnswerReading } from '$lib/house-answer-reading';
 	import { itemCards } from '$lib/study';
 	import { deckLog, mcFor, owedIds } from '$lib/floor-deck';
-	import { nextTarget, optionsForTerm } from '$lib/lexicon-quiz';
+	import { distinctFacts, fact, rotate, rememberAnswer } from '$lib/study-flow';
+	import { optionsForTerm } from '$lib/lexicon-quiz';
 	import { gradeLevelAnswer, LEVEL_KEYS } from '$lib/levels';
 	import { dueList, repertoire, scopeToSlugs, TERM_LADDER_DAYS } from '$lib/repertoire';
 	import { cuisine } from '$lib/stores/cuisine.svelte';
@@ -127,7 +128,7 @@
 		if (!kinds.length) return [];
 		/* The Table's menu is its dishes: a house question about a wine or a
 		   drink is the Codex's or the Ledger's to ask, and its card is there. */
-		return dealRound(h, kinds, null, Math.random)
+		return rotate(dealRound(h, kinds, null, Math.random), q => "house:" + h.id + ":" + q.itemId)
 			.filter((q) => q.itemId.startsWith('d-'))
 			.slice(0, n)
 			.map((q) => ({
@@ -155,7 +156,7 @@
 			const order = [
 				...owed.map((id) => byId.get(id)).filter((c) => !!c),
 				...atLevel.filter((c) => !seen.has(c.id)),
-				...shuffleWith(atLevel.filter((c) => seen.has(c.id)), Math.random)
+				...rotate(shuffleWith(atLevel.filter((c) => seen.has(c.id)), Math.random), c => "deck:" + c.id)
 			];
 			const used = new Set<string>();
 			for (const c of order) {
@@ -180,11 +181,10 @@
 			const terms = new Set(levels.data.items.lexicon[String(level)] ?? []);
 			const pool = lexicon.filter((e) => terms.has(e.slug));
 			const due = dueList(repertoire(scopeToSlugs(session.drillLog, terms), now, TERM_LADDER_DAYS), now).map((e) => e.slug);
-			const asked = new Set<string>();
-			for (let i = 0; i < Math.min(n, pool.length); i++) {
-				const t = nextTarget(pool, due, asked, Math.random);
-				if (!t || asked.has(t.slug)) break;
-				asked.add(t.slug);
+			const dueRank = new Map(due.map((id, i) => [id, i]));
+			const termsByPriority = rotate(shuffleWith(pool, Math.random), t => 'lexicon:' + t.slug)
+				.sort((a,b) => (dueRank.get(a.slug) ?? Infinity) - (dueRank.get(b.slug) ?? Infinity));
+			for (const t of termsByPriority.slice(0,n)) {
 				const q = optionsForTerm(t, lexicon, Math.random);
 				const def = t.definition ?? '';
 				lexQs.push({
@@ -221,7 +221,9 @@
 			const r = rank(l);
 			bands.set(r, [...(bands.get(r) ?? []), id]);
 		}
-		return [...bands.keys()].sort((a, b) => a - b).flatMap((r) => askOrder(bands.get(r) ?? [], session.drillLog, Math.random));
+		return distinctFacts([...bands.keys()].sort((a, b) => a - b).flatMap(r =>
+			rotate(askOrder(bands.get(r) ?? [], session.drillLog, Math.random), id => 'cuisine:' + fact(id))
+		));
 	}
 
 	/** The first `want` of Cuisine's questions for the level, with only their chapters loaded. An unread index is none. */
@@ -323,6 +325,7 @@
 		const q = qq.qs[qq.i];
 		if (!q) return;
 		const ok = o === q.answer;
+		rememberAnswer(q.kind === 'house' ? 'house:' + current?.id + ':' + q.ref : q.kind + ':' + fact(q.ref), ok);
 		if (q.kind === 'house' && current && q.drill) {
 			markDrilled(drilledKey(current.id, q.ref, q.drill), ok ? 'met' : 'missed');
 			today.refresh();

@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -226,13 +227,16 @@ test('the Producers deck deals the producers behind a dish under the house\'s gr
 	const frame = page.locator('.rcard');
 	await expect(frame.locator('.term')).toHaveText('Quay Salt Works: where, and since when?', { timeout: 15_000 });
 	await expect(frame.locator('.kkind')).toHaveText('Producers');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await expect(frame.locator('.def.back')).toHaveText('Quay Lane, Harbourside. Founded 1896.');
 	await page.getByRole('button', { name: 'Got it' }).click();
 	await expect(frame.locator('.term')).toHaveText('Quay Salt Works: one thing to know');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await page.getByRole('button', { name: 'Got it' }).click();
 	await expect(frame.locator('.term')).toHaveText('Quay Salt Works: which dishes?');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await expect(frame.locator('.def.back')).toHaveText('Lantern Roast Chicken.');
 	await page.getByRole('button', { name: 'Again' }).click();
@@ -250,6 +254,7 @@ test('the Producers deck deals the producers behind a dish under the house\'s gr
 	await page.getByRole('button', { name: 'Start' }).click();
 	for (let i = 0; i < 3; i++) {
 		await expect(page.locator('.rcard .term')).toHaveText(/^Quay Salt Works: /);
+		await recall(page);
 		await page.getByRole('button', { name: 'Flip' }).click();
 		await expect(page.locator('.rcard .def.back')).not.toContainText(/Verjus|vineyard|Harbour White/i);
 		await page.getByRole('button', { name: 'Got it' }).click();

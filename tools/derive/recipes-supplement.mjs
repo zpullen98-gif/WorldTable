@@ -982,9 +982,9 @@ export const RECIPE_SUPPLEMENT = [
 			'Melt the butter and hold it at 55C (131F). Warm the livers, eggs, reduction, salt and pepper in a blender jug standing in hot water until the mix reads 50C (122F).',
 			'Blend smooth, then pour in the warm butter in a slow steady stream until the mixture is glossy and thick, like pouring custard.',
 			'Pass through a fine chinois, pressing hard on the solids, and pour into a lined 1 litre terrine. Tap the mould to bring up the bubbles.',
-			'Bake in a bain-marie at 100C (212F) until the centre reads 63C (145F), about 45 minutes, then chill overnight and seal under a 5 mm layer of clarified butter.',
+			'Bake in a bain-marie at 100C (212F) until a clean probe reads at least 74C (165F) in the centre and several other spots, then cool promptly and refrigerate overnight and seal under a 5 mm layer of clarified butter.',
 		],
-		p: 'A parfait is butter emulsified into liver puree and held together by egg protein, so temperature is the whole recipe. Blend the livers at 50C (122F) and stream in butter at 55C (131F): below 40C the fat seizes into grains, above 70C the emulsion splits and weeps yellow. Bake only until the core reads 63C (145F), which is also the point at which the livers are safe to eat.'
+		p: 'A parfait is butter emulsified into liver puree and held together by egg protein, so temperature is the whole recipe. Blend the livers at 50C (122F) and stream in butter at 55C (131F): add the butter gradually so the emulsion stays smooth. The water bath moderates the heat. Check the centre with a thermometer as colour cannot establish doneness.'
 	},
 	{
 		n: 'Grilled Veal Sweetbreads',
@@ -4691,12 +4691,12 @@ export const RECIPE_SUPPLEMENT = [
 		],
 		m: [
 			'Rinse the urad and rajma until the water runs clear, then soak both in 2 litres of cold water for at least 8 hours: the urad is ready when a bean crushes to a smooth paste between finger and thumb.',
-			'Drain, cover with the fresh water, add the ginger paste, garlic, chillies and 8 g of the salt, boil hard for 10 minutes, then drop the flame until the surface only trembles and hold it there 4 to 5 hours, topping up, until the skins have collapsed and the liquid turns glossy and clings to the spoon.',
+			'Drain, cover with the fresh water, add the ginger paste, garlic, chillies and 8 g of the salt, boil hard for 30 minutes, then drop the flame until the surface only trembles and hold it there 4 to 5 hours, topping up, until the skins have collapsed and the liquid turns glossy and clings to the spoon.',
 			'Stir in the sieved tomato and the deghi mirch and cook uncovered another 45 minutes, dragging a spoon across the base every few minutes, until the raw tomato smell is gone and the colour has dulled from orange to a deep maroon.',
 			'Take the pot off the heat and beat in the cold butter one cube at a time, waiting until each disappears before the next goes in so it never pools, then the cream: the dal should be the colour of milky coffee and fall from the spoon in one thick sheet.',
 			'Crush the kasoori methi over the surface, add the garam masala, the ginger julienne and the remaining salt to taste, and rest it 20 minutes off the heat before serving.',
 		],
-		p: 'Urad starch has to leach out and gelatinise before the dal will body up, and that only happens under a simmer, over hours. Boil it hard and the beans burst before the starch disperses, leaving grit suspended in thin water. The butter goes in cold and off the heat: dropped into a boiling dal it melts faster than it can emulsify and the fat floats off as a slick.'
+		p: 'After the initial hard boil for the kidney beans, keep a gentle simmer. The urad gradually breaks down and gives the dal its body. The butter goes in cold and off the heat: dropped into a boiling dal it melts faster than it can emulsify and the fat floats off as a slick.'
 	},
 	{
 		n: 'Rajma Chawal',
@@ -4724,7 +4724,7 @@ export const RECIPE_SUPPLEMENT = [
 			'15 g coriander leaves, chopped with their stems',
 		],
 		m: [
-			'Soak the rajma 8 hours in cold water, then pressure cook them in the fresh water with the black cardamom and 5 g salt for 25 minutes, until a bean smears against the pan side rather than splitting.',
+			'Soak the rajma 8 hours in cold water, discard the soak water, cover with fresh water and boil hard for 30 minutes. Add the black cardamom and 5 g salt and simmer, topping up as needed, until a bean smears against the pan side rather than splitting.',
 			'Heat the mustard oil until it smokes and its sharpness burns off, drop the flame, and fry the cumin until the seeds darken one shade and stop sputtering.',
 			'Add the onions and cook 18 minutes over medium heat, stirring only when they catch, until they collapse, release the pan and go the colour of an old penny.',
 			'Stir in the ginger garlic paste until the raw smell turns sweet, then pull the pan off the flame, add the coriander, deghi mirch and turmeric with a spoonful of water, and set it back on.',
@@ -8275,7 +8275,7 @@ export const RECIPE_SUPPLEMENT = [
 			'5 g salt',
 		],
 		m: [
-			'Boil the choclo in unsalted water until a kernel is chalky tender but still snaps between the teeth, about 25 minutes; salt in the water toughens the skins. Cool, then cut the kernels off.',
+			'Boil the choclo in unsalted water until a kernel is chalky tender but still snaps between the teeth, about 25 minutes. Cool, then cut the kernels off.',
 			'Blanch the habas 3 minutes, chill them in ice water and pinch each one out of its grey second skin; they should come out bright green and yield with no chalk.',
 			'Soak the onion feathers in ice water for 10 minutes, then drain and dry them hard.',
 			'Toss everything except the cheese with the vinegar, oil, oregano and salt, then fold the queso fresco through last so the dice stay square.',
@@ -9151,10 +9151,10 @@ export const RECIPE_SUPPLEMENT = [
 			'Reduce the port, madeira, shallot, garlic and thyme to 60 g, a loose syrup that leaves a clear trail on the pan base, then strain and cool.',
 			'Blend the livers, eggs, reduction and salts to a smooth liquid, pass through a fine chinois pressing with a ladle, and warm the puree over a bain-marie to 50C (122F).',
 			'With the blender running, pour in butter melted to 55C (131F) in a steady thread, until the mix is glossy and pours like double cream; stay inside 45C (113F) to 65C (149F) throughout.',
-			'Pour into a terrine, cover, and bake at 100C (212F) in a bain-marie of 80C (176F) water to a core of 63C (145F), about 45 minutes, when a tap on the mould no longer sends a ripple across the surface.',
+			'Pour into a terrine, cover, and bake at 100C (212F) in a bain-marie of 80C (176F) water until a clean probe reads at least 74C (165F) in the centre and several other spots. Cool promptly.',
 			'Chill overnight, then flood the top with clarified butter at 40C (104F) to a depth of 4 mm and set.',
 		],
-		p: 'This is a butterfat in water emulsion and it lives in a narrow band. Below 45C (113F) the butterfat crystallises and the mix goes grainy; above 65C (149F) the egg sets in the blender jug and the emulsion splits. Bake to a core of 63C (145F): past 70C (158F) the egg proteins contract and squeeze out water, and the parfait weeps in the tray. The butter seal is not decoration; without it the surface oxidises grey inside a day.'
+		p: 'This is a butterfat in water emulsion and it lives in a narrow band. Below 45C (113F) the butterfat crystallises and the mix goes grainy; above 65C (149F) the egg sets in the blender jug and the emulsion splits. That window applies to blending only. During baking, probe the centre for doneness even if the edges look set. The butter seal is not decoration; without it the surface oxidises grey inside a day.'
 	},
 	{
 		n: 'Gravlax, the Cure by Weight',
@@ -14908,7 +14908,7 @@ export const RECIPE_SUPPLEMENT = [
 		t: 40,
 		v: 1,
 		i: [
-			'250 g fresh white coco beans, shelled, or soaked dried white beans',
+			'250 g fresh white coco beans, shelled, or dried white beans soaked overnight',
 			'150 g fresh red borlotti beans, shelled',
 			'2 courgettes, in 1 cm dice',
 			'250 g green beans, in 2 cm lengths',
@@ -14926,7 +14926,7 @@ export const RECIPE_SUPPLEMENT = [
 			'1 ripe tomato, peeled and seeded, Nice style (optional)',
 		],
 		m: [
-			'Simmer the shelled beans in the salted water until their skins are tender and the insides no longer chalky, 30 to 40 minutes depending on how freshly they were picked.',
+			'If using dried beans, discard the soak water, cover them with fresh water, boil hard for 30 minutes and drain. Simmer the beans in the salted water until their skins are tender and the insides no longer chalky, 30 to 40 minutes depending on how freshly they were picked.',
 			'Add potato, carrot and leek, then ten minutes later the green beans, courgette and tomato, so that everything arrives at tender together instead of the soft ones dissolving.',
 			'Cook the pasta in the soup itself; the starch it sheds is what gives the broth its cling.',
 			'Pound the garlic to a paste with a pinch of salt, add the basil a handful at a time and work it to a dark green cream, then the cheese, then the oil in a thread.',
@@ -15222,7 +15222,7 @@ export const RECIPE_SUPPLEMENT = [
 			'Score the fat in a 1 cm lattice, cutting down to the meat but not into it, salt the skin, leave it fifteen minutes and blot away the beads of moisture that rise.',
 			'Lay the magrets skin down in a cold dry heavy pan and set it over low heat; listen for a whisper, not a sizzle, and press the breasts flat with a spatula for the first minute.',
 			'Spoon or pour the rendered fat into a bowl every few minutes, keeping it, and continue for 12 to 15 minutes until the skin is thin, amber and stiff and only a few millimetres of fat remain under it.',
-			'Raise the heat, turn the breasts and give the flesh two to three minutes, to 52C to 54C (126F to 129F) at the core for rosé.',
+			'Raise the heat, turn the breasts and brown the flesh for two to three minutes, then lower the heat and finish gently until the thickest part reads at least 74C (165F). The traditional rosé finish at 52C to 54C (126F to 129F) falls below this poultry safety target.',
 			'Rest them skin up on a rack for eight minutes, then carve across the grain in 5 mm slices and finish with flaky salt and Espelette.',
 		],
 		p: 'A magret carries a centimetre of fat under thick skin, and that fat has to melt from around 35C (95F) and then escape through the skin before the skin can dry out and brown. A hot pan browns and sets the outer skin first, trapping the fat so it steams the meat grey. Cold and slow renders in stages: melt, drain, dehydrate, brown. Pour the liquid fat off as it comes, or the breast begins to confit itself and the skin stays flabby.'
@@ -21871,7 +21871,7 @@ export const RECIPE_SUPPLEMENT = [
 		t: 75,
 		v: 0,
 		i: ['700 g dried lingot or cannellini beans', '200 g fresh pork rind, in wide strips', '1 ham hock, about 800 g', '500 g pork shoulder, in 5 cm pieces', '150 g unsmoked pork belly, diced', '4 Toulouse sausages, about 400 g', '2 confit duck legs', '40 g duck fat', '1 onion, stuck with 2 cloves', '4 garlic cloves', 'a bouquet of thyme, bay and parsley', '1 litre light pork or chicken stock', '12 g fine salt', '3 g black pepper'],
-		m: ['Soak the beans overnight in cold water, drain, then cover with fresh water and boil hard for 30 minutes with the rind, hock and clouted onion, skimming. Keep that liquid.', 'Brown the shoulder and diced belly in the duck fat in unhurried batches, taking each piece out at the colour of a chestnut. The confit legs stay pale. Keep the sausages raw and the confit legs together in the fridge while the pot bakes: they do not go in until the last stage, and a part-cooked sausage held for two hours is a breeding ground.', 'Layer the beans, rind, hock, shoulder and belly in a wide earthenware pot with the garlic, bouquet, salt and pepper, pour in the reserved bean liquid and enough stock to cover by 2 cm, cover, and cook at 150C (300F) for 2 hours.', 'Brown the sausages in a little duck fat until chestnut all over and at once press them and the duck legs down into the beans, so they finish cooking without a pause; wipe the rim clean, and cook uncovered for 90 minutes more, pushing the skin under the surface each time it firms and topping up with the reserved bean liquid, then with hot stock once that is gone, whenever the beans look dry.'],
+		m: ['Soak the beans overnight in cold water, drain, then cover with fresh water and boil hard for 30 minutes with the rind, hock and clouted onion, skimming. Keep that liquid.', 'Brown the shoulder and diced belly in the duck fat in unhurried batches, taking each piece out at the colour of a chestnut. Refrigerate the raw sausages and cooked confit in separate covered containers until the last stage.', 'Layer the beans, rind, hock, shoulder and belly in a wide earthenware pot with the garlic, bouquet, salt and pepper, pour in the reserved bean liquid and enough stock to cover by 2 cm, cover, and cook at 150C (300F) for 2 hours.', 'Brown the sausages in a little duck fat until chestnut all over and at once press them and the duck legs down into the beans, so they finish cooking without a pause; wipe the rim clean, and cook uncovered for 90 minutes more, pushing the skin under the surface each time it firms and topping up with the reserved bean liquid, then with hot stock once that is gone, whenever the beans look dry. Check the pork sausages reach at least 71C (160F) and the reheated confit reaches 74C (165F).'],
 		p: 'The rind is why this eats like cream and not like soup. Its collagen dissolves into the bean liquid as gelatine and holds the starch the beans shed in suspension, so the pot thickens itself. Keep acid out until the beans are tender, because wine or tomato early on locks the pectin in the skins while the insides blow to mush. Break the crust as it sets: each time it goes under it carries fat and gelatine back down.'
 	},
 	{
@@ -22036,8 +22036,8 @@ export const RECIPE_SUPPLEMENT = [
 		t: 35,
 		v: 0,
 		i: ['1 rabbit, about 1.4 kg, jointed into 6 with the saddle cut in 2', '90 g Dijon mustard', '40 g butter', '15 ml sunflower oil', '120 g smoked bacon lardons', '100 g shallots, sliced', '200 ml dry white wine', '250 ml chicken stock', '150 ml double cream', '20 g wholegrain mustard', '3 sprigs thyme', '1 bay leaf', '6 g fine salt', '10 g tarragon leaves, chopped'],
-		m: ['Salt the joints and smear 50 g of the Dijon over every surface.', 'Colour them gently in the butter and oil with the lardons and shallots over medium heat, turning often, because mustard scorches in a fierce pan, then lift the two saddle pieces out, put them in the fridge and leave the legs in the pan.', 'Pour in the wine and stock, add the thyme and bay, cover and hold at a bare simmer for 35 minutes.', 'Return the saddle pieces and simmer 12 minutes more, until the loin reads 65C (149F) and the leg meat yields at the bone, then lift everything out.', 'Reduce the liquid by a third, take the pan off the heat, whisk in the cream, the remaining Dijon and the wholegrain mustard, then return the rabbit and scatter the tarragon.'],
-		p: 'A rabbit is two different meats on one carcass. The hind legs are collagen rich and want 45 minutes at a bare simmer; the saddle is a fast lean muscle that is wrung out by 71C (160F), so it leaves the pan at 65C (149F), clear of the 63C (145F) for 15 seconds that the FDA Food Code asks of a whole cut of farmed rabbit in a restaurant, and short of the ruin. The USDA tells home cooks 71C (160F): cook to that at home, and for anyone frail, pregnant or very young. Cook them together throughout and one of them is always wrong. Mustard\'s pungency is a volatile oil that boils off and leaves bitterness, so half goes in early for body and half off the heat for the edge.'
+		m: ['Salt the joints and smear 50 g of the Dijon over every surface.', 'Keep the raw saddle pieces covered in the fridge. Colour the legs gently in butter and oil with the lardons and shallots, turning often so the mustard does not scorch.', 'Pour in the wine and stock, add the thyme and bay, cover and hold at a bare simmer for 35 minutes.', 'Add the raw saddle pieces and simmer gently. Start checking after 12 minutes. Probe the thickest part of each cut clear of bone. Cook every piece to at least 71C (160F) and let the legs become tender before lifting them out.', 'Reduce the liquid by a third, take the pan off the heat, whisk in the cream, the remaining Dijon and the wholegrain mustard, then return the rabbit and scatter the tarragon.'],
+		p: 'The legs need time to soften their connective tissue. The lean saddle cooks faster, so start it later and check both cuts separately. Mustard\'s pungency is a volatile oil that boils off and leaves bitterness, so half goes in early for body and half off the heat for the edge.'
 	},
 	{
 		n: 'Faisan aux Choux',

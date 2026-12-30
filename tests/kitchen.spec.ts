@@ -48,6 +48,8 @@ test('the level page carries My restaurant, then Cook at home, under Today’s s
 
 	const panel = page.getByRole('tabpanel');
 	await expect(panel.locator('a[data-door="kitchen-next"] .door-line')).toHaveText(B1.title);
+	await expect(panel.locator('ol.kdishes li')).toHaveCount(2);
+	await panel.getByRole('button',{name:'Show all 25 dishes'}).click();
 	await expect(panel.locator('ol.kdishes li')).toHaveCount(25);
 	await expect(panel.locator('ol.kdishes li').first()).toContainText(B1.title);
 
@@ -144,6 +146,7 @@ test('cook mode coaches each step, asks in words, and the cook counts and comes 
 	await expect(page).toHaveURL(/\/level\/1$/);
 	await expect(page.getByRole('tab', { name: /Breakfast/ })).toContainText('1 of 25');
 	await expect(page.getByRole('tabpanel').locator('a[data-door="kitchen-next"] .door-line')).toHaveText(B2.title);
+	await page.getByRole('button',{name:'Show all 25 dishes'}).click();
 	await expect(page.getByRole('tabpanel').locator('ol.kdishes li').first().locator('.met')).toHaveText('Cooked');
 	// Words, never glyphs, and nothing under 15 px in the section (design 2.9).
 	const small = await page.evaluate(() => {
@@ -189,7 +192,7 @@ test('Back on every new screen: dish to dish to level page, and a cold dish to i
 
 	// Pushed: level page, a dish, the next dish, then Back twice by the button and the gesture.
 	await goto(page, '/level/1');
-	await page.getByRole('tabpanel').locator('ol.kdishes li a').first().click();
+	await page.locator('[data-door=kitchen-next]').click();
 	await expect(page.locator('article.dish h1')).toHaveText(B1.title);
 	await page.locator('.nextdish a.door').click();
 	await expect(page.locator('article.dish h1')).toHaveText(B2.title);
@@ -223,6 +226,7 @@ test('a dish past its re-cook date reads Due again, and a door names the most ov
 	await expect(door.locator('.door-line')).toHaveText(rows[4].title);
 	await expect(door.locator('.door-name')).toHaveText('Cook again · the most overdue of 2 due');
 	await expect(door).toHaveClass(/lead/);
+	await panel.getByRole('button',{name:'Show all 25 dishes'}).click();
 	const marks = panel.locator('ol.kdishes li .met');
 	await expect(marks.nth(4)).toHaveText('Due again');
 	await expect(marks.nth(8)).toHaveText('Due again');
@@ -302,6 +306,7 @@ test('a level opened once cooks offline', async ({ page, context }) => {
 	await expect(page.locator('article.dish')).toHaveCount(0);
 	// The level page's lists come from the precached index.
 	await goto(page, '/level/1');
+	await page.getByRole('button',{name:'Show all 25 dishes'}).click();
 	await expect(page.getByRole('tabpanel').locator('ol.kdishes li')).toHaveCount(25);
 	await context.unroute('**/kitchen-data/**');
 });

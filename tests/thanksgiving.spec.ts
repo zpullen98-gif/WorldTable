@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
@@ -288,6 +289,7 @@ test('the deck, the drill and the course cards deal the holiday’s dishes alone
 	await expect(page).toHaveURL(url => url.pathname === '/flashcards' && url.searchParams.get('deck') === 'menu' && url.searchParams.get('meal') === MENU.meal);
 	await expect(page.locator('.deckframe .where')).toHaveText(`Card 1 of ${Math.min(MENU.served, 20)} · The whole menu`, { timeout: 15_000 });
 	const names = new Set(HOUSE.dishes.filter(d => d.meals.includes(MENU.meal)).map(d => d.name));
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	expect(names.has(await page.locator('.backname').innerText())).toBe(true);
 	await page.goBack();

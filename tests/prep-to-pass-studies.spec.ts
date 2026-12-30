@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect } from '@playwright/test';
 import { PREP_TO_PASS_TEACHING_FOLIOS } from '../src/lib/teaching-folios-prep-to-pass';
 import { goto } from './helpers';
@@ -47,6 +48,7 @@ test('the frying Fieldbook study stays behind card reveal and never grades visua
 	await page.getByRole('link', { name: 'Practise this term', exact: true }).click();
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
 	await expect(page.locator('.deckframe .foundation-visuals')).toHaveCount(0);
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	const folio = page.locator('.deckframe #folio-coating-frying');
 	await expect(folio).toBeVisible();
@@ -67,6 +69,7 @@ test('the choux lesson and its revealed card share the new study and restore the
 	const frame = page.locator('.deckframe');
 	await expect(frame.locator('.folio-links')).toHaveCount(0);
 	const position = await frame.locator('.where').textContent();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await frame.locator('a[href$="#folio-choux-structure"]').click();
 	await expect(page.locator('#folio-choux-structure')).toHaveAttribute('open');

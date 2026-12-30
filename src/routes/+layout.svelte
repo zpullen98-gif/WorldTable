@@ -419,7 +419,7 @@
 				onclick={(e) => onTab(e, m.href)}
 			>
 				{m.label}{#if m.href === '/flashcards' && dueToday}<span class="pill"
-						>{dueToday}<span class="vh"> due</span></span
+						>{dueToday}<span class="vh"> cards</span></span
 					>{/if}
 			</a>
 		{/each}

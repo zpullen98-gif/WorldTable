@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import { recipes, formatTime, recipeHref } from '$lib/data';
+	import { recipes, recipeTime, recipeHref } from '$lib/data';
 	import { fold, effectiveMonth } from '$lib/filter';
 	import { prefs } from '$lib/stores/prefs.svelte';
 	import { session } from '$lib/stores/session.svelte';
@@ -187,7 +187,7 @@
 						<li>
 							<a href="{base}{recipeHref(m.r)}">
 								<span class="nm">{m.r.name}</span>
-								<span class="meta">{m.r.chapter} · {formatTime(m.r.minutes)}</span>
+								<span class="meta">{m.r.chapter} · {recipeTime(m.r)}</span>
 							</a>
 							<p class="have">Using {m.hits.join(', ')}</p>
 							{#if m.missing.length}

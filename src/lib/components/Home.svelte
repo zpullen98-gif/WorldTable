@@ -26,6 +26,7 @@
 <script lang="ts">
 	import { base } from '$app/paths';
 	import { onMount } from 'svelte';
+	import { today } from '$lib/stores/today.svelte';
 	import { levels } from '$lib/stores/levels.svelte';
 	import { LEVEL_KEYS } from '$lib/levels';
 	import type { DeckLevel, LevelInfo } from '$lib/types';
@@ -41,6 +42,7 @@
 	onMount(() => {
 		mounted = true;
 		void levels.load();
+		today.load();
 	});
 
 	const rows = $derived(levels.progress);
@@ -49,12 +51,17 @@
 
 	const nameOf = (n: DeckLevel) =>
 		levelInfo.find((l) => l.level === n)?.name ?? levels.data?.levels.find((l) => l.level === n)?.name ?? '';
+	const due = $derived(mounted ? today.at(chosen) : null);
 </script>
 
 <div class="home">
 	<div class="welcome">
-		<p>Choose a starting point, then read, practise and put it to work. Commis begins with the essentials; every level stays open to you.</p>
+		<p aria-live="polite">{due?.line ?? 'Choose a level or continue your study.'}</p>
 		<a class="chip go" href="{base}/level/{chosen}#today">Today's study · {nameOf(chosen)}</a>
+		<form action="{base}/level/{chosen}" method="get" role="search" data-sveltekit-reload>
+			<input name="q" type="search" required minlength="2" placeholder="Search lessons, dishes and terms" aria-label="Search lessons, dishes and terms" />
+			<button class="chip">Search</button>
+		</form>
 		<a class="guide" href="{base}/more#learning">How to use the Table</a>
 		{#if levels.failed}
 			<p class="note" role="status">The material used to show your progress could not load. Your saved record is unchanged.</p>
@@ -80,6 +87,8 @@
 </div>
 
 <style>
+	form {display:flex; gap:8px; margin-top:14px}
+	input {font:inherit; color:inherit; background:transparent; border:1px solid currentColor; border-radius:8px; min-width:0; flex:1; padding:10px}
 	.home {
 		max-width: 1200px;
 		margin: 0 auto;

@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { goto, seedHouses } from './helpers';
@@ -17,6 +18,7 @@ test('a Fieldbook reading opens its existing study in place and the drill keeps 
 	await page.getByRole('link', { name: 'Practise this term', exact: true }).click();
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
 	await expect(page.locator('.deckframe .foundation-visuals')).toHaveCount(0);
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await expect(page.locator('.deckframe .foundation-visuals')).toBeVisible();
 	await expect(page.locator('.deckframe .foundation-visuals img')).toHaveCount(0);
@@ -45,6 +47,7 @@ for (const engine of ['cuisine', 'flashcards']) test(`${engine} cards reveal exa
 	const frame = page.locator('.deckframe');
 	await expect(frame.locator('.folio-links')).toHaveCount(0);
 	const position = await frame.locator('.where').textContent();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await frame.locator('a[href$="#folio-hollandaise-standard"]').click();
 	await expect(page.locator('#folio-hollandaise-standard')).toHaveAttribute('open');

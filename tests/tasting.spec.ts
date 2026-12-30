@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -288,6 +289,7 @@ test('the Tasting courses deck deals one card per course in printed order, under
 	for (let i = 0; i < fronts.length; i++) {
 		await expect(deck.locator('.where')).toHaveText(`Card ${i + 1} of 5 · Dinner Tasting Menu: the courses`);
 		await expect(deck.locator('.scard .term')).toHaveText(fronts[i]);
+		await recall(page);
 		await page.getByRole('button', { name: 'Flip' }).click();
 		if (i === 2) await expect(deck.locator('.scard .back')).toHaveText('Redfish Bouillabaisse. Suggested Pairing: Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024');
 		await page.getByRole('button', { name: 'Got it', exact: true }).click();
@@ -316,12 +318,15 @@ test('the Tasting courses deck deals one card per course in printed order, under
 	await page.getByRole('button', { name: 'Start' }).click();
 	await expect(deck.locator('.where')).toHaveText('Card 1 of 11 · Tasting courses');
 	await expect(deck.locator('.scard .term')).toHaveText('Traditional Breakfast: Eye Opener Cocktail');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await expect(deck.locator('.scard .back')).toHaveText('Brandy Milk Punch');
 	await page.getByRole('button', { name: 'Got it', exact: true }).click();
 	await expect(deck.locator('.scard .term')).toHaveText('Traditional Breakfast: First Course');
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await page.getByRole('button', { name: 'Got it', exact: true }).click();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip' }).click();
 	await expect(deck.locator('.scard .back')).toHaveText('Choice of Turtle Soup or Seafood Gumbo. Paired with Bloody Bull Cocktail');
 });

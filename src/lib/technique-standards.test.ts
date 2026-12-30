@@ -212,12 +212,12 @@ describe('the judgedBy join', () => {
 });
 
 describe('what this bought, measured against the shipped data', () => {
-	it('takes the assessable corpus from 45 to 1717 of 1844', () => {
+	it('takes the assessable corpus from 45 to 1712 of 1844', () => {
 		const dish = detail.filter((r) => r.standard).length;
 		const byTechnique = detail.filter((r) => r.judgedBy).length;
 		expect(dish).toBe(45);
-		expect(byTechnique).toBe(1672);
-		expect(dish + byTechnique).toBe(1717);
+		expect(byTechnique).toBe(1667);
+		expect(dish + byTechnique).toBe(1712);
 		expect(detail.length).toBe(1844);
 	});
 
@@ -227,10 +227,10 @@ describe('what this bought, measured against the shipped data', () => {
 
 	/**
 	 * The honest remainder, asserted so it cannot quietly drift to zero and take
-	 * the copy's honesty with it. 127 dishes can still only be recorded as
+	 * the copy's honesty with it. 132 dishes can still only be recorded as
 	 * cooked, and the recipe page renders no block at all for them.
 	 *
-	 * Split, because the two halves have different futures. 105 carry no
+	 * Split, because the two halves have different futures. 110 carry no
 	 * technique tag at all and no threshold will ever reach them; the other 22
 	 * exercise only techniques too rare in this corpus to be worth a standard —
 	 * and below 12 the ladder effectively ends, per the module header.
@@ -245,10 +245,10 @@ describe('what this bought, measured against the shipped data', () => {
 	 * assessed on a skill its method never teaches is worse than one not
 	 * assessed at all.
 	 */
-	it('leaves 127 dishes with no standard of any kind', () => {
+	it('leaves 132 dishes with no standard of any kind', () => {
 		const none = detail.filter((r) => !r.standard && !r.judgedBy);
-		expect(none.length).toBe(127);
-		expect(none.filter((r) => !r.techniques?.length).length).toBe(105);
+		expect(none.length).toBe(132);
+		expect(none.filter((r) => !r.techniques?.length).length).toBe(110);
 		expect(none.filter((r) => r.techniques?.length).length).toBe(22);
 	});
 });

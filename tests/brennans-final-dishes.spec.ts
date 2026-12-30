@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { goto, seedHouses } from './helpers';
@@ -59,9 +60,11 @@ for (const [name, deck, itemId] of [
 		await goto(page, `/flashcards?deck=${encodeURIComponent(deck)}&run=1`);
 		await page.getByRole('button', { name: 'Start', exact: true }).click();
 		const frame = page.locator('.deckframe');
-		await expect(frame).toHaveAttribute('data-flipped', 'no');
+		await recall(page);
+await expect(frame).toHaveAttribute('data-flipped', 'no');
 		await expect(frame.locator('.final-dish')).toHaveCount(0);
 		expect(requests).toEqual([]);
+		await recall(page);
 		await frame.getByRole('button', { name: 'Flip', exact: true }).click();
 		const plate = frame.locator(`[data-final-dish="${itemId}"]`);
 		await expect(plate).toBeVisible();

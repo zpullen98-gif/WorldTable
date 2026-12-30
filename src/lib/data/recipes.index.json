@@ -5328,7 +5328,7 @@
     "chapterSlug": "cajun-and-creole",
     "course": "Main",
     "difficulty": 1,
-    "minutes": 180,
+    "minutes": 35,
     "diet": {
       "vegetarian": false,
       "vegetarianStrict": false,
@@ -5369,8 +5369,8 @@
     },
     "source": "guide",
     "noteChars": 834,
-    "advanceMin": 180,
-    "advancePhrase": "2–3 hours"
+    "advanceMin": 720,
+    "advancePhrase": "an overnight soak, a 30 minute boil and 2–3 hours to simmer"
   },
   {
     "slug": "chicken-and-sausage-jambalaya",
@@ -5687,7 +5687,9 @@
       "subgroup": "The South"
     },
     "source": "guide",
-    "noteChars": 462
+    "noteChars": 462,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "beignets",
@@ -5735,7 +5737,7 @@
     "source": "guide",
     "noteChars": 448,
     "advanceMin": 720,
-    "advancePhrase": "overnight"
+    "advancePhrase": "1–2 hours to rise or overnight cold"
   },
   {
     "slug": "bananas-foster",
@@ -8568,7 +8570,9 @@
       "subgroup": "The Caribbean"
     },
     "source": "guide",
-    "noteChars": 639
+    "noteChars": 639,
+    "advanceMin": 300,
+    "advancePhrase": "5 hours"
   },
   {
     "slug": "curry-goat",
@@ -8841,7 +8845,9 @@
       "subgroup": "The Caribbean"
     },
     "source": "guide",
-    "noteChars": 523
+    "noteChars": 523,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "trinidad-doubles",
@@ -9632,7 +9638,9 @@
       "subgroup": "South America"
     },
     "source": "guide",
-    "noteChars": 485
+    "noteChars": 485,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "pao-de-queijo",
@@ -10561,7 +10569,9 @@
       "subgroup": "Central & Eastern Europe"
     },
     "source": "guide",
-    "noteChars": 179
+    "noteChars": 179,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "bigos",
@@ -11585,7 +11595,9 @@
       "subgroup": "Ireland"
     },
     "source": "guide",
-    "noteChars": 442
+    "noteChars": 442,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "irish-coffee",
@@ -15599,8 +15611,8 @@
     },
     "source": "guide",
     "noteChars": 282,
-    "advanceMin": 360,
-    "advancePhrase": "6 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "hainanese-chicken-rice",
@@ -16791,7 +16803,9 @@
       "subgroup": "The Caucasus & Central Asia"
     },
     "source": "guide",
-    "noteChars": 651
+    "noteChars": 651,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "pkhali-trio",
@@ -17332,7 +17346,9 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 272
+    "noteChars": 272,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "paratha",
@@ -18116,7 +18132,9 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 321
+    "noteChars": 321,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "pavlova",
@@ -18750,7 +18768,9 @@
       "subgroup": "Argentina"
     },
     "source": "guide",
-    "noteChars": 340
+    "noteChars": 340,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "matambre-arrollado",
@@ -20880,8 +20900,8 @@
     },
     "source": "guide",
     "noteChars": 378,
-    "advanceMin": 720,
-    "advancePhrase": "overnight"
+    "advanceMin": 2880,
+    "advancePhrase": "2 days"
   },
   {
     "slug": "diner-buttermilk-pancakes",
@@ -21361,7 +21381,9 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 392
+    "noteChars": 392,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "tamales-rojos",
@@ -21472,7 +21494,9 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 383
+    "noteChars": 383,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "churros-con-chocolate",
@@ -22790,7 +22814,9 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 439
+    "noteChars": 439,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "fresh-egg-pasta-tagliatelle-master",
@@ -22941,7 +22967,9 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 362
+    "noteChars": 362,
+    "advanceMin": 120,
+    "advancePhrase": "2 hours"
   },
   {
     "slug": "taiwanese-beef-noodle-soup",
@@ -23425,8 +23453,8 @@
     },
     "source": "guide",
     "noteChars": 397,
-    "advanceMin": 360,
-    "advancePhrase": "6 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "dresdner-stollen",
@@ -24143,8 +24171,8 @@
     },
     "source": "guide",
     "noteChars": 508,
-    "advanceMin": 720,
-    "advancePhrase": "overnight"
+    "advanceMin": 1440,
+    "advancePhrase": "12–24 hours"
   },
   {
     "slug": "picanha-na-brasa",
@@ -26874,8 +26902,8 @@
     },
     "source": "guide",
     "noteChars": 186,
-    "advanceMin": 360,
-    "advancePhrase": "6 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "needhams",
@@ -27950,8 +27978,8 @@
     },
     "source": "guide",
     "noteChars": 454,
-    "advanceMin": 360,
-    "advancePhrase": "6 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "chicken-and-cheddar-pot-pie",
@@ -28151,8 +28179,8 @@
     },
     "source": "guide",
     "noteChars": 561,
-    "advanceMin": 420,
-    "advancePhrase": "6-7 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "boston-cream-pie",
@@ -32143,7 +32171,9 @@
       "subgroup": "Mid-Atlantic"
     },
     "source": "guide",
-    "noteChars": 483
+    "noteChars": 483,
+    "advanceMin": 1440,
+    "advancePhrase": "24 hours"
   },
   {
     "slug": "baltimore-snowball",
@@ -32701,7 +32731,9 @@
       "subgroup": "Mid-Atlantic"
     },
     "source": "guide",
-    "noteChars": 490
+    "noteChars": 490,
+    "advanceMin": 120,
+    "advancePhrase": "2 hours"
   },
   {
     "slug": "pepperoni-rolls",
@@ -32855,8 +32887,8 @@
     },
     "source": "guide",
     "noteChars": 470,
-    "advanceMin": 180,
-    "advancePhrase": "2-3 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "ramps-and-potatoes",
@@ -35016,7 +35048,9 @@
       "subgroup": "The South"
     },
     "source": "guide",
-    "noteChars": 208
+    "noteChars": 208,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "florida-orange-cake",
@@ -42934,11 +42968,11 @@
     "minutes": 60,
     "diet": {
       "vegetarian": false,
-      "vegetarianStrict": false,
+      "vegetarianStrict": true,
       "vegan": false,
-      "vegetarianOption": false,
+      "vegetarianOption": true,
       "veganOption": false,
-      "containsMeat": true,
+      "containsMeat": false,
       "containsPork": false,
       "containsFish": false,
       "containsShellfish": false,
@@ -45688,7 +45722,9 @@
       "subgroup": "The Southwest"
     },
     "source": "guide",
-    "noteChars": 616
+    "noteChars": 616,
+    "advanceMin": 300,
+    "advancePhrase": "5 hours"
   },
   {
     "slug": "nevada-picon-punch",
@@ -45948,7 +45984,9 @@
       "subgroup": "The Southwest"
     },
     "source": "guide",
-    "noteChars": 221
+    "noteChars": 221,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "nevada-chile-verde",
@@ -47656,8 +47694,8 @@
     },
     "source": "guide",
     "noteChars": 265,
-    "advanceMin": 180,
-    "advancePhrase": "2-3 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "rocky-mountain-oysters",
@@ -49565,7 +49603,9 @@
       "subgroup": "The Pacific"
     },
     "source": "guide",
-    "noteChars": 236
+    "noteChars": 236,
+    "advanceMin": 120,
+    "advancePhrase": "2 hours"
   },
   {
     "slug": "oregon-albacore-tuna-melt",
@@ -52419,7 +52459,7 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 374,
+    "noteChars": 347,
     "advanceMin": 720,
     "advancePhrase": "overnight"
   },
@@ -54650,8 +54690,8 @@
     },
     "source": "guide",
     "noteChars": 389,
-    "advanceMin": 60,
-    "advancePhrase": "an hour"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "dolsot-bibimbap",
@@ -56779,7 +56819,9 @@
       "subgroup": "Italy"
     },
     "source": "guide",
-    "noteChars": 362
+    "noteChars": 362,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "erbazzone-reggiano",
@@ -59138,7 +59180,7 @@
       "subgroup": "India"
     },
     "source": "guide",
-    "noteChars": 363,
+    "noteChars": 271,
     "advanceMin": 480,
     "advancePhrase": "8 hours"
   },
@@ -61387,7 +61429,9 @@
       "subgroup": "Mexico"
     },
     "source": "guide",
-    "noteChars": 389
+    "noteChars": 389,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "sopa-de-lima",
@@ -61884,7 +61928,9 @@
       "subgroup": "Brazil"
     },
     "source": "guide",
-    "noteChars": 421
+    "noteChars": 421,
+    "advanceMin": 480,
+    "advancePhrase": "8 hours"
   },
   {
     "slug": "bobo-de-camarao",
@@ -64513,7 +64559,9 @@
       "subgroup": "The Levant & the Gulf"
     },
     "source": "guide",
-    "noteChars": 425
+    "noteChars": 425,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "mujaddara-hamra",
@@ -65056,8 +65104,8 @@
     },
     "source": "guide",
     "noteChars": 790,
-    "advanceMin": 150,
-    "advancePhrase": "2.5 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "khoresh-e-fesenjan",
@@ -65222,7 +65270,9 @@
       "subgroup": "Iran"
     },
     "source": "guide",
-    "noteChars": 576
+    "noteChars": 576,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "mirza-ghasemi",
@@ -67302,7 +67352,7 @@
       "subgroup": null
     },
     "source": "guide",
-    "noteChars": 427,
+    "noteChars": 408,
     "advanceMin": 720,
     "advancePhrase": "overnight"
   },
@@ -70195,7 +70245,9 @@
       "subgroup": "Cuba"
     },
     "source": "guide",
-    "noteChars": 380
+    "noteChars": 380,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "lechon-asado",
@@ -70697,8 +70749,8 @@
     },
     "source": "guide",
     "noteChars": 348,
-    "advanceMin": 60,
-    "advancePhrase": "an hour"
+    "advanceMin": 720,
+    "advancePhrase": "12 hours"
   },
   {
     "slug": "besara",
@@ -70755,7 +70807,9 @@
       "subgroup": "Egypt"
     },
     "source": "guide",
-    "noteChars": 335
+    "noteChars": 335,
+    "advanceMin": 480,
+    "advancePhrase": "8 hours"
   },
   {
     "slug": "molokhia-bi-taqliya",
@@ -71281,7 +71335,9 @@
       "subgroup": "Ghana"
     },
     "source": "guide",
-    "noteChars": 398
+    "noteChars": 398,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "nkatenkwan-groundnut-soup",
@@ -71449,7 +71505,9 @@
       "subgroup": "Ghana"
     },
     "source": "guide",
-    "noteChars": 380
+    "noteChars": 380,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "chichinga",
@@ -72997,7 +73055,9 @@
       "subgroup": "Senegal"
     },
     "source": "guide",
-    "noteChars": 383
+    "noteChars": 383,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "ndambe",
@@ -73053,7 +73113,9 @@
       "subgroup": "Senegal"
     },
     "source": "guide",
-    "noteChars": 412
+    "noteChars": 412,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "nokoss",
@@ -77671,8 +77733,8 @@
     },
     "source": "guide",
     "noteChars": 443,
-    "advanceMin": 60,
-    "advancePhrase": "an hour"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "mimiga-no-pinatsu-miso-ae",
@@ -78109,7 +78171,9 @@
       "subgroup": "France"
     },
     "source": "guide",
-    "noteChars": 379
+    "noteChars": 379,
+    "advanceMin": 1440,
+    "advancePhrase": "24 hours"
   },
   {
     "slug": "daube-provencale",
@@ -78229,7 +78293,9 @@
       "subgroup": "France"
     },
     "source": "guide",
-    "noteChars": 393
+    "noteChars": 393,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "bohemienne-daubergines",
@@ -78977,8 +79043,8 @@
     },
     "source": "guide",
     "noteChars": 383,
-    "advanceMin": 60,
-    "advancePhrase": "an hour"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "talo",
@@ -82463,8 +82529,8 @@
     },
     "source": "guide",
     "noteChars": 559,
-    "advanceMin": 60,
-    "advancePhrase": "an hour"
+    "advanceMin": 720,
+    "advancePhrase": "12 hours"
   },
   {
     "slug": "moro-de-guandules-con-coco",
@@ -83745,7 +83811,9 @@
       "subgroup": "Iraq"
     },
     "source": "guide",
-    "noteChars": 368
+    "noteChars": 368,
+    "advanceMin": 60,
+    "advancePhrase": "1 hour"
   },
   {
     "slug": "margat-bamia",
@@ -84473,7 +84541,9 @@
       "subgroup": "Norway & Iceland"
     },
     "source": "guide",
-    "noteChars": 358
+    "noteChars": 358,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "farikal",
@@ -86270,7 +86340,9 @@
       "subgroup": "Puerto Rico"
     },
     "source": "guide",
-    "noteChars": 385
+    "noteChars": 385,
+    "advanceMin": 720,
+    "advancePhrase": "12 hours"
   },
   {
     "slug": "asopao-de-pollo",
@@ -88197,7 +88269,9 @@
       "subgroup": "Uzbekistan & the Silk Road"
     },
     "source": "guide",
-    "noteChars": 326
+    "noteChars": 326,
+    "advanceMin": 60,
+    "advancePhrase": "1 hour"
   },
   {
     "slug": "qaynatma-shurpa",
@@ -89543,8 +89617,8 @@
     },
     "source": "guide",
     "noteChars": 411,
-    "advanceMin": 180,
-    "advancePhrase": "3 hours"
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "shafout",
@@ -89961,8 +90035,8 @@
     },
     "source": "guide",
     "noteChars": 445,
-    "advanceMin": 240,
-    "advancePhrase": "4 hours"
+    "advanceMin": 360,
+    "advancePhrase": "6 hours"
   },
   {
     "slug": "melktert",
@@ -92248,7 +92322,9 @@
       "subgroup": "Vietnam"
     },
     "source": "guide",
-    "noteChars": 496
+    "noteChars": 496,
+    "advanceMin": 720,
+    "advancePhrase": "overnight"
   },
   {
     "slug": "arroz-con-pato-a-la-chiclayana",
@@ -94344,7 +94420,7 @@
       "subgroup": "France"
     },
     "source": "guide",
-    "noteChars": 669
+    "noteChars": 275
   },
   {
     "slug": "faisan-aux-choux",

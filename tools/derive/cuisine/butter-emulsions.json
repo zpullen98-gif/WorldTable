@@ -4,6 +4,332 @@
 	"intro": "How butter, yolk, acid and water are coaxed into one smooth sauce, and why they part again. From beurre blanc to mayonnaise, the same physics holds every one of them together.",
 	"entries": [
 		{
+			"stem": "breaking-and-rescuing",
+			"slug": "breaking-and-rescuing",
+			"title": "How emulsions hold, break and come back",
+			"say": "As it reads: how emulsions hold, break and come back.",
+			"level": 1,
+			"kind": "emulsion",
+			"summary": "An emulsion is fat held in tiny droplets through water, or water through fat, by an emulsifier such as yolk, butter’s milk proteins or mustard. Heat, cold and haste break it; warm water, a fresh yolk or cold butter usually brings it back.",
+			"guest": "Hollandaise, béarnaise and beurre blanc are warm butter sauces: butter whisked into warm egg yolk or a sharp wine reduction until silky. They are delicate, so each comes to the table just warm.",
+			"sections": [
+				{
+					"key": "what",
+					"paras": [
+						"An emulsion is two liquids that will not mix, fat and water, persuaded into one smooth sauce. One is broken into droplets far too small to see and scattered through the other. In mayonnaise, hollandaise and beurre blanc, fat is scattered through a little water, lemon juice or reduction: an oil-in-water emulsion. Butter itself is the other way round, droplets of water held in fat, a water-in-oil emulsion, which is why it feels greasy rather than wet.",
+						"Left alone, droplets of fat find each other and pool. What stops them is an emulsifier, a molecule with one end that likes water and one that likes fat, which coats each droplet like a skin. Egg yolk is the great one: its lecithin and proteins hold mayonnaise and hollandaise. In a butter sauce the milk proteins already in the butter do the work, which is why beurre blanc needs no yolk. Mustard helps too, which is why it steadies a vinaigrette."
+					]
+				},
+				{
+					"key": "faults",
+					"paras": [
+						"Warm emulsions break three ways. Too hot, and a yolk sauce scrambles: past about 70°C (158°F) the yolk proteins set into tiny curds, while a butter sauce pushed well past its working window loses its hold and the butterfat oils out in a clear, greasy layer. Too cool, sinking towards body heat, and the butterfat begins to set, so the sauce thickens, dulls and splits if it is rewarmed in a hurry. Too much fat too fast, and the emulsifier cannot coat droplets as quickly as they arrive, so they run together.",
+						"Cold emulsions break for mirror reasons. Oil added too fast, above all at the start, swamps the yolk before it has made any droplets. Too much oil for the yolk crowds the droplets until there is too little water to hold them: the sauce turns stiff and glassy, then suddenly greasy and thin. A cold bowl or cold oil makes the oil thick and slow to break into droplets, and a greasy bowl adds fat before the yolk is ready. Ingredients at room temperature and a clean, dry bowl prevent most breaks."
+					]
+				},
+				{
+					"key": "how",
+					"paras": [
+						"Most broken emulsions come back if you rebuild them a droplet at a time. Watch for the warning: a sauce that tightens, turns glassy or shows a sheen of fat at the edge is close to breaking, and a spoonful of warm water whisked straight in usually saves it. For a sauce split into a greasy pool, put a teaspoon of warm water or a fresh yolk in a clean bowl and whisk the broken sauce into it a few drops at a time, then in a thin stream once it takes. The fresh base gives the fat somewhere to go.",
+						"For hollandaise, first whisk the fresh yolk with a spoonful of water over barely simmering water to a light ribbon; a raw, cold yolk leaves the sauce thin.",
+						"For a beurre blanc starting to oil out from heat, take it off the stove and whisk in a cube or two of cold butter: the cold lowers the temperature and the new butter brings fresh milk proteins. If it has fully separated, warm a spoonful of reduction or cream in a clean pan and whisk the broken sauce back in slowly.",
+						"Know when to stop. A hollandaise or béarnaise that has truly scrambled, with visible curds of cooked egg, does not come back: heat has cooked the yolk, and no whisking will uncook it. Start a new batch."
+					]
+				},
+				{
+					"key": "service",
+					"paras": [
+						"Every cook breaks a sauce; the good ones say so at once. On the line a broken sauce is a calm moment, not a crisis: tell the chef, keep it off the plate, and rescue it or start again. A sauce that looks oily or grainy at the pass, the counter where plates leave the kitchen, goes back to the cook, never to the guest.",
+						"For servers, this explains the house's warm sauces: the hollandaise on the Eggs Hussarde, the béarnaise on the Creole-Spiced Hanger Steak and, until November 2026, the beurre blanc on the Redfish Véronique and the hollandaise on the Eggs Owen are all warm emulsions. The house guide's warning about hollandaise says it in a line: too hot and it scrambles, too cool and it splits."
+					]
+				}
+			],
+			"ratios": [
+				{
+					"label": "Fresh base to rebuild a split sauce",
+					"value": "1 tsp (5 ml) warm water, or 1 fresh yolk, for each 250 ml (1 cup) of broken sauce"
+				},
+				{
+					"label": "Cooling an overheated beurre blanc",
+					"value": "1 or 2 cubes of cold butter, 2 cm each, whisked in off the heat"
+				}
+			],
+			"temps": [
+				{
+					"label": "Above this yolk sauces begin to curdle",
+					"c": 70,
+					"f": 158
+				},
+				{
+					"label": "Much above this a beurre blanc risks oiling out",
+					"c": 60,
+					"f": 140
+				}
+			],
+			"faults": [
+				{
+					"fault": "Greasy, split mayonnaise or aïoli",
+					"cause": "Oil added too fast, too much oil for the yolk, or cold oil and a cold bowl.",
+					"fix": "Whisk the broken sauce drop by drop into a fresh yolk or a teaspoon of warm water in a clean bowl."
+				},
+				{
+					"fault": "Beurre blanc oiling out",
+					"cause": "Held too hot, so the emulsion loosened and the butterfat ran together.",
+					"fix": "Off the heat, whisk in a cube or two of cold butter; if fully split, whisk it slowly into warm reduction or cream."
+				},
+				{
+					"fault": "Butter sauce set thick and dull",
+					"cause": "Allowed to cool until the butterfat began to set.",
+					"fix": "Warm it very gently while whisking; never blast it with heat."
+				},
+				{
+					"fault": "Stiff, glassy sauce about to break",
+					"cause": "Too little water left for the fat it carries.",
+					"fix": "Whisk in a spoonful of warm water at once, before it splits."
+				},
+				{
+					"fault": "Grainy, curdled yolk sauce",
+					"cause": "The yolks overheated and set into curds.",
+					"fix": "If only just grainy, whisk in cold water off the heat and strain; if truly scrambled, start again."
+				}
+			],
+			"seeAlso": {
+				"entries": [
+					"hollandaise",
+					"beurre-blanc",
+					"mayonnaise",
+					"beurre-monte",
+					"holding-warm-emulsions",
+					"warm-emulsion-family"
+				],
+				"techniques": [
+					"building-an-emulsion",
+					"hollandaise"
+				],
+				"lexicon": [
+					"emulsions",
+					"butterfat-fluency-butter-cream-and-cultures"
+				],
+				"recipes": [
+					"the-broken-emulsion-three-rescues",
+					"hollandaise-and-the-two-ways-it-splits",
+					"mayonnaise-by-hand-and-the-rescue",
+					"beurre-blanc-the-cold-butter-mount"
+				],
+				"folios": [
+					"hollandaise-standard",
+					"brennans-sauces"
+				],
+				"deck": [
+					"fd_0198"
+				],
+				"components": [
+					"Hollandaise",
+					"Béarnaise",
+					"Beurre blanc"
+				]
+			},
+			"sources": [
+				{
+					"title": "Emulsion, Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Emulsion",
+					"asOf": "2026-10-12"
+				},
+				{
+					"title": "Egg yolk sauces, Webexhibits: Butter",
+					"url": "https://www.webexhibits.org/butter/sauces-egg.html",
+					"asOf": "2026-10-12"
+				},
+				{
+					"title": "A Guide to Modern Cookery, A. Escoffier (London: Heinemann, 1907)",
+					"url": "https://www.gutenberg.org/ebooks/71395",
+					"year": 1907
+				},
+				{
+					"title": "Brennan’s, Breakfast & Lunch menu",
+					"url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
+					"asOf": "2026-09-26"
+				},
+				{
+					"title": "Brennan’s, Dinner menu",
+					"url": "https://www.brennansneworleans.com/menus/dinner/",
+					"asOf": "2026-09-26"
+				}
+			],
+			"cards": [
+				{
+					"stem": "what",
+					"front": "What is an emulsion, in kitchen terms?",
+					"back": "Two liquids that will not mix, fat and water, with one broken into tiny droplets and held through the other by an emulsifier."
+				},
+				{
+					"stem": "two-kinds",
+					"front": "How do oil-in-water and water-in-oil emulsions differ? Give an example of each.",
+					"back": "Oil-in-water scatters fat through water, as in mayonnaise and hollandaise; water-in-oil scatters water through fat, as in butter itself."
+				},
+				{
+					"stem": "emulsifiers",
+					"front": "Name three emulsifiers a cook relies on.",
+					"back": "The lecithin and proteins in egg yolk, the milk proteins already in butter, and mustard, whose particles and gums coat the droplets."
+				},
+				{
+					"stem": "warm-hot",
+					"front": "What happens when a warm emulsion gets too hot?",
+					"back": "A yolk sauce scrambles into grainy curds past about 70°C (158°F); a butter sauce loses its hold and oils out in a clear, greasy layer."
+				},
+				{
+					"stem": "warm-cool",
+					"front": "What happens when a butter sauce gets too cool?",
+					"back": "The butterfat begins to set, so the sauce thickens and dulls, and it splits if it is rewarmed in a hurry rather than gently, while whisking."
+				},
+				{
+					"stem": "cold-break",
+					"front": "Why do cold emulsions such as mayonnaise break?",
+					"back": "Oil added too fast, too much oil for the yolk, or a cold bowl and cold oil that will not break into droplets."
+				},
+				{
+					"stem": "crowding",
+					"front": "Why does too much oil for one yolk break a mayonnaise?",
+					"back": "The droplets crowd until too little water is left to go round; the sauce turns stiff and glassy, then suddenly greasy."
+				},
+				{
+					"stem": "warning",
+					"front": "What warns you that an emulsion is about to break?",
+					"back": "It tightens and turns glassy, or a sheen of fat appears at the edge; a spoonful of warm water whisked in then usually saves it."
+				},
+				{
+					"stem": "rescue-yolk",
+					"front": "How do you rescue a split mayonnaise or hollandaise?",
+					"back": "Put a fresh yolk or a teaspoon of warm water in a clean bowl and whisk the broken sauce in drop by drop, then in a thin stream. For a hollandaise, first whisk the yolk with a spoonful of water over gentle heat to a ribbon."
+				},
+				{
+					"stem": "rescue-butter",
+					"front": "How do you save a beurre blanc that is starting to oil out from heat?",
+					"back": "Take it off the stove and whisk in a cube or two of cold butter: the cold lowers the heat and the butter adds fresh milk proteins."
+				},
+				{
+					"stem": "start-again",
+					"front": "When is a broken sauce beyond rescue?",
+					"back": "When a yolk sauce has truly scrambled into curds: heat has cooked the egg, and no whisking uncooks it. Start a new batch."
+				},
+				{
+					"stem": "calm",
+					"front": "What should a cook do the moment a sauce breaks on the line?",
+					"back": "Say so at once, keep it off the plate, set the broken batch aside and rescue it or start again; it is a lesson, not a crisis."
+				}
+			],
+			"questions": [
+				{
+					"stem": "q-butter-kind",
+					"q": "Butter itself is which kind of emulsion?",
+					"answer": "Water held in droplets through fat",
+					"distractors": [
+						"Fat held in droplets through water",
+						"Air held in bubbles through cream",
+						"Not an emulsion at all, but pure fat"
+					],
+					"why": "Butter is water held in fat, which is why it feels greasy rather than wet; mayonnaise and hollandaise are the other way round, fat held in water.",
+					"teaches": "two-kinds"
+				},
+				{
+					"stem": "q-emulsifier",
+					"q": "In a mayonnaise, what coats each oil droplet so the droplets cannot merge?",
+					"answer": "Lecithin and proteins from the yolk",
+					"distractors": [
+						"Salt dissolved in the vinegar",
+						"Fine particles of cracked black pepper",
+						"Gelatine from the egg white"
+					],
+					"why": "Yolk lecithin and proteins have one end that likes water and one that likes fat, so they skin each droplet and hold the sauce.",
+					"teaches": "emulsifiers"
+				},
+				{
+					"stem": "q-hot",
+					"q": "A hollandaise has turned grainy, with tiny specks through it. What has happened?",
+					"answer": "The yolk proteins have set into curds",
+					"distractors": [
+						"The butter went in too fast",
+						"The lemon juice has soured the butter",
+						"The salt has drawn the fat out"
+					],
+					"why": "Past about 70°C (158°F) yolk proteins cook and set, so the smooth sauce turns into tiny curds.",
+					"teaches": "warm-hot"
+				},
+				{
+					"stem": "q-cool",
+					"q": "A beurre blanc left at the side of the stove has thickened and turned dull. Why?",
+					"answer": "The butterfat has begun to set",
+					"distractors": [
+						"The shallot has soaked up the butter",
+						"The vinegar has evaporated away",
+						"The sauce has started to boil"
+					],
+					"why": "As a butter sauce cools towards body heat its fat starts to set, and it will split when warmed again unless warmed gently.",
+					"teaches": "warm-cool"
+				},
+				{
+					"stem": "q-cold",
+					"q": "Which mistake most often breaks a mayonnaise at the very start?",
+					"answer": "Adding the oil too fast",
+					"distractors": [
+						"Using a yolk at room temperature",
+						"Whisking in only one direction",
+						"Adding a little mustard first"
+					],
+					"why": "At the start the yolk has made no droplets yet, so a rush of oil swamps it; the first oil goes in a few drops at a time.",
+					"teaches": "cold-break"
+				},
+				{
+					"stem": "q-crowd",
+					"q": "Why does too much oil for one yolk break a mayonnaise?",
+					"answer": "The water runs out",
+					"distractors": [
+						"The yolk starts to cook in the oil",
+						"The oil turns bitter and sour",
+						"The salt can no longer dissolve"
+					],
+					"why": "The droplets crowd until the water runs out, so the sauce turns stiff and glassy, then suddenly greasy.",
+					"teaches": "crowding"
+				},
+				{
+					"stem": "q-rescue",
+					"q": "To rebuild a split hollandaise on a fresh yolk, what is done to that yolk first?",
+					"answer": "Whisked with water to a light ribbon",
+					"distractors": [
+						"Used raw and cold, straight from the fridge",
+						"Beaten with a spoonful of flour",
+						"Boiled until it sets firm"
+					],
+					"why": "A raw, cold yolk leaves the rebuilt sauce thin; whisked with a spoonful of water over barely simmering water to a ribbon, it is ready to take the broken sauce.",
+					"teaches": "rescue-yolk"
+				},
+				{
+					"stem": "q-butter",
+					"q": "A beurre blanc is starting to oil out from too much heat. What do you do first?",
+					"answer": "Off the heat, whisk in cold butter",
+					"distractors": [
+						"Turn the heat up to bind it",
+						"Add a yolk and bring it to a boil",
+						"Whisk in a spoonful of flour"
+					],
+					"why": "Cold butter lowers the temperature and brings fresh milk proteins, so the sauce can take hold again.",
+					"teaches": "rescue-butter"
+				},
+				{
+					"stem": "q-start",
+					"q": "Which broken sauce cannot be rescued and must be made again?",
+					"answer": "A hollandaise scrambled into curds",
+					"distractors": [
+						"A mayonnaise split from fast oil",
+						"A beurre blanc set from cold",
+						"A vinaigrette that has separated"
+					],
+					"why": "Scrambled yolk is cooked egg and cannot be uncooked; the other three come back with warm water, a fresh yolk, gentle heat or a whisk.",
+					"teaches": "start-again"
+				}
+			]
+		},
+		{
 			"stem": "beurre-blanc",
 			"slug": "beurre-blanc",
 			"title": "Beurre blanc",
@@ -3638,335 +3964,26 @@
 					"teaches": "advisory"
 				}
 			]
-		},
-		{
-			"stem": "breaking-and-rescuing",
-			"slug": "breaking-and-rescuing",
-			"title": "How emulsions hold, break and come back",
-			"say": "As it reads: how emulsions hold, break and come back.",
-			"level": 2,
-			"kind": "emulsion",
-			"summary": "An emulsion is fat held in tiny droplets through water, or water through fat, by an emulsifier such as yolk, butter’s milk proteins or mustard. Heat, cold and haste break it; warm water, a fresh yolk or cold butter usually brings it back.",
-			"guest": "Hollandaise, béarnaise and beurre blanc are warm butter sauces: butter whisked into warm egg yolk or a sharp wine reduction until silky. They are delicate, so each comes to the table just warm.",
-			"sections": [
-				{
-					"key": "what",
-					"paras": [
-						"An emulsion is two liquids that will not mix, fat and water, persuaded into one smooth sauce. One is broken into droplets far too small to see and scattered through the other. In mayonnaise, hollandaise and beurre blanc, fat is scattered through a little water, lemon juice or reduction: an oil-in-water emulsion. Butter itself is the other way round, droplets of water held in fat, a water-in-oil emulsion, which is why it feels greasy rather than wet.",
-						"Left alone, droplets of fat find each other and pool. What stops them is an emulsifier, a molecule with one end that likes water and one that likes fat, which coats each droplet like a skin. Egg yolk is the great one: its lecithin and proteins hold mayonnaise and hollandaise. In a butter sauce the milk proteins already in the butter do the work, which is why beurre blanc needs no yolk. Mustard helps too, which is why it steadies a vinaigrette."
-					]
-				},
-				{
-					"key": "faults",
-					"paras": [
-						"Warm emulsions break three ways. Too hot, and a yolk sauce scrambles: past about 70°C (158°F) the yolk proteins set into tiny curds, while a butter sauce pushed well past its working window loses its hold and the butterfat oils out in a clear, greasy layer. Too cool, sinking towards body heat, and the butterfat begins to set, so the sauce thickens, dulls and splits if it is rewarmed in a hurry. Too much fat too fast, and the emulsifier cannot coat droplets as quickly as they arrive, so they run together.",
-						"Cold emulsions break for mirror reasons. Oil added too fast, above all at the start, swamps the yolk before it has made any droplets. Too much oil for the yolk crowds the droplets until there is too little water to hold them: the sauce turns stiff and glassy, then suddenly greasy and thin. A cold bowl or cold oil makes the oil thick and slow to break into droplets, and a greasy bowl adds fat before the yolk is ready. Ingredients at room temperature and a clean, dry bowl prevent most breaks."
-					]
-				},
-				{
-					"key": "how",
-					"paras": [
-						"Most broken emulsions come back if you rebuild them a droplet at a time. Watch for the warning: a sauce that tightens, turns glassy or shows a sheen of fat at the edge is close to breaking, and a spoonful of warm water whisked straight in usually saves it. For a sauce split into a greasy pool, put a teaspoon of warm water or a fresh yolk in a clean bowl and whisk the broken sauce into it a few drops at a time, then in a thin stream once it takes. The fresh base gives the fat somewhere to go.",
-						"For hollandaise, first whisk the fresh yolk with a spoonful of water over barely simmering water to a light ribbon; a raw, cold yolk leaves the sauce thin.",
-						"For a beurre blanc starting to oil out from heat, take it off the stove and whisk in a cube or two of cold butter: the cold lowers the temperature and the new butter brings fresh milk proteins. If it has fully separated, warm a spoonful of reduction or cream in a clean pan and whisk the broken sauce back in slowly.",
-						"Know when to stop. A hollandaise or béarnaise that has truly scrambled, with visible curds of cooked egg, does not come back: heat has cooked the yolk, and no whisking will uncook it. Start a new batch."
-					]
-				},
-				{
-					"key": "service",
-					"paras": [
-						"Every cook breaks a sauce; the good ones say so at once. On the line a broken sauce is a calm moment, not a crisis: tell the chef, keep it off the plate, and rescue it or start again. A sauce that looks oily or grainy at the pass, the counter where plates leave the kitchen, goes back to the cook, never to the guest.",
-						"For servers, this explains the house's warm sauces: the hollandaise on the Eggs Hussarde, the béarnaise on the Creole-Spiced Hanger Steak and, until November 2026, the beurre blanc on the Redfish Véronique and the hollandaise on the Eggs Owen are all warm emulsions. The house guide's warning about hollandaise says it in a line: too hot and it scrambles, too cool and it splits."
-					]
-				}
-			],
-			"ratios": [
-				{
-					"label": "Fresh base to rebuild a split sauce",
-					"value": "1 tsp (5 ml) warm water, or 1 fresh yolk, for each 250 ml (1 cup) of broken sauce"
-				},
-				{
-					"label": "Cooling an overheated beurre blanc",
-					"value": "1 or 2 cubes of cold butter, 2 cm each, whisked in off the heat"
-				}
-			],
-			"temps": [
-				{
-					"label": "Above this yolk sauces begin to curdle",
-					"c": 70,
-					"f": 158
-				},
-				{
-					"label": "Much above this a beurre blanc risks oiling out",
-					"c": 60,
-					"f": 140
-				}
-			],
-			"faults": [
-				{
-					"fault": "Greasy, split mayonnaise or aïoli",
-					"cause": "Oil added too fast, too much oil for the yolk, or cold oil and a cold bowl.",
-					"fix": "Whisk the broken sauce drop by drop into a fresh yolk or a teaspoon of warm water in a clean bowl."
-				},
-				{
-					"fault": "Beurre blanc oiling out",
-					"cause": "Held too hot, so the emulsion loosened and the butterfat ran together.",
-					"fix": "Off the heat, whisk in a cube or two of cold butter; if fully split, whisk it slowly into warm reduction or cream."
-				},
-				{
-					"fault": "Butter sauce set thick and dull",
-					"cause": "Allowed to cool until the butterfat began to set.",
-					"fix": "Warm it very gently while whisking; never blast it with heat."
-				},
-				{
-					"fault": "Stiff, glassy sauce about to break",
-					"cause": "Too little water left for the fat it carries.",
-					"fix": "Whisk in a spoonful of warm water at once, before it splits."
-				},
-				{
-					"fault": "Grainy, curdled yolk sauce",
-					"cause": "The yolks overheated and set into curds.",
-					"fix": "If only just grainy, whisk in cold water off the heat and strain; if truly scrambled, start again."
-				}
-			],
-			"seeAlso": {
-				"entries": [
-					"hollandaise",
-					"beurre-blanc",
-					"mayonnaise",
-					"beurre-monte",
-					"holding-warm-emulsions",
-					"warm-emulsion-family"
-				],
-				"techniques": [
-					"building-an-emulsion",
-					"hollandaise"
-				],
-				"lexicon": [
-					"emulsions",
-					"butterfat-fluency-butter-cream-and-cultures"
-				],
-				"recipes": [
-					"the-broken-emulsion-three-rescues",
-					"hollandaise-and-the-two-ways-it-splits",
-					"mayonnaise-by-hand-and-the-rescue",
-					"beurre-blanc-the-cold-butter-mount"
-				],
-				"folios": [
-					"hollandaise-standard",
-					"brennans-sauces"
-				],
-				"deck": [
-					"fd_0198"
-				],
-				"components": [
-					"Hollandaise",
-					"Béarnaise",
-					"Beurre blanc"
-				]
-			},
-			"sources": [
-				{
-					"title": "Emulsion, Wikipedia",
-					"url": "https://en.wikipedia.org/wiki/Emulsion",
-					"asOf": "2026-10-12"
-				},
-				{
-					"title": "Egg yolk sauces, Webexhibits: Butter",
-					"url": "https://www.webexhibits.org/butter/sauces-egg.html",
-					"asOf": "2026-10-12"
-				},
-				{
-					"title": "A Guide to Modern Cookery, A. Escoffier (London: Heinemann, 1907)",
-					"url": "https://www.gutenberg.org/ebooks/71395",
-					"year": 1907
-				},
-				{
-					"title": "Brennan’s, Breakfast & Lunch menu",
-					"url": "https://www.brennansneworleans.com/menus/breakfast-and-lunch/",
-					"asOf": "2026-09-26"
-				},
-				{
-					"title": "Brennan’s, Dinner menu",
-					"url": "https://www.brennansneworleans.com/menus/dinner/",
-					"asOf": "2026-09-26"
-				}
-			],
-			"cards": [
-				{
-					"stem": "what",
-					"front": "What is an emulsion, in kitchen terms?",
-					"back": "Two liquids that will not mix, fat and water, with one broken into tiny droplets and held through the other by an emulsifier."
-				},
-				{
-					"stem": "two-kinds",
-					"front": "How do oil-in-water and water-in-oil emulsions differ? Give an example of each.",
-					"back": "Oil-in-water scatters fat through water, as in mayonnaise and hollandaise; water-in-oil scatters water through fat, as in butter itself."
-				},
-				{
-					"stem": "emulsifiers",
-					"front": "Name three emulsifiers a cook relies on.",
-					"back": "The lecithin and proteins in egg yolk, the milk proteins already in butter, and mustard, whose particles and gums coat the droplets."
-				},
-				{
-					"stem": "warm-hot",
-					"front": "What happens when a warm emulsion gets too hot?",
-					"back": "A yolk sauce scrambles into grainy curds past about 70°C (158°F); a butter sauce loses its hold and oils out in a clear, greasy layer."
-				},
-				{
-					"stem": "warm-cool",
-					"front": "What happens when a butter sauce gets too cool?",
-					"back": "The butterfat begins to set, so the sauce thickens and dulls, and it splits if it is rewarmed in a hurry rather than gently, while whisking."
-				},
-				{
-					"stem": "cold-break",
-					"front": "Why do cold emulsions such as mayonnaise break?",
-					"back": "Oil added too fast, too much oil for the yolk, or a cold bowl and cold oil that will not break into droplets."
-				},
-				{
-					"stem": "crowding",
-					"front": "Why does too much oil for one yolk break a mayonnaise?",
-					"back": "The droplets crowd until too little water is left to go round; the sauce turns stiff and glassy, then suddenly greasy."
-				},
-				{
-					"stem": "warning",
-					"front": "What warns you that an emulsion is about to break?",
-					"back": "It tightens and turns glassy, or a sheen of fat appears at the edge; a spoonful of warm water whisked in then usually saves it."
-				},
-				{
-					"stem": "rescue-yolk",
-					"front": "How do you rescue a split mayonnaise or hollandaise?",
-					"back": "Put a fresh yolk or a teaspoon of warm water in a clean bowl and whisk the broken sauce in drop by drop, then in a thin stream. For a hollandaise, first whisk the yolk with a spoonful of water over gentle heat to a ribbon."
-				},
-				{
-					"stem": "rescue-butter",
-					"front": "How do you save a beurre blanc that is starting to oil out from heat?",
-					"back": "Take it off the stove and whisk in a cube or two of cold butter: the cold lowers the heat and the butter adds fresh milk proteins."
-				},
-				{
-					"stem": "start-again",
-					"front": "When is a broken sauce beyond rescue?",
-					"back": "When a yolk sauce has truly scrambled into curds: heat has cooked the egg, and no whisking uncooks it. Start a new batch."
-				},
-				{
-					"stem": "calm",
-					"front": "What should a cook do the moment a sauce breaks on the line?",
-					"back": "Say so at once, keep it off the plate, set the broken batch aside and rescue it or start again; it is a lesson, not a crisis."
-				}
-			],
-			"questions": [
-				{
-					"stem": "q-butter-kind",
-					"q": "Butter itself is which kind of emulsion?",
-					"answer": "Water held in droplets through fat",
-					"distractors": [
-						"Fat held in droplets through water",
-						"Air held in bubbles through cream",
-						"Not an emulsion at all, but pure fat"
-					],
-					"why": "Butter is water held in fat, which is why it feels greasy rather than wet; mayonnaise and hollandaise are the other way round, fat held in water.",
-					"teaches": "two-kinds"
-				},
-				{
-					"stem": "q-emulsifier",
-					"q": "In a mayonnaise, what coats each oil droplet so the droplets cannot merge?",
-					"answer": "Lecithin and proteins from the yolk",
-					"distractors": [
-						"Salt dissolved in the vinegar",
-						"Fine particles of cracked black pepper",
-						"Gelatine from the egg white"
-					],
-					"why": "Yolk lecithin and proteins have one end that likes water and one that likes fat, so they skin each droplet and hold the sauce.",
-					"teaches": "emulsifiers"
-				},
-				{
-					"stem": "q-hot",
-					"q": "A hollandaise has turned grainy, with tiny specks through it. What has happened?",
-					"answer": "The yolk proteins have set into curds",
-					"distractors": [
-						"The butter went in too fast",
-						"The lemon juice has soured the butter",
-						"The salt has drawn the fat out"
-					],
-					"why": "Past about 70°C (158°F) yolk proteins cook and set, so the smooth sauce turns into tiny curds.",
-					"teaches": "warm-hot"
-				},
-				{
-					"stem": "q-cool",
-					"q": "A beurre blanc left at the side of the stove has thickened and turned dull. Why?",
-					"answer": "The butterfat has begun to set",
-					"distractors": [
-						"The shallot has soaked up the butter",
-						"The vinegar has evaporated away",
-						"The sauce has started to boil"
-					],
-					"why": "As a butter sauce cools towards body heat its fat starts to set, and it will split when warmed again unless warmed gently.",
-					"teaches": "warm-cool"
-				},
-				{
-					"stem": "q-cold",
-					"q": "Which mistake most often breaks a mayonnaise at the very start?",
-					"answer": "Adding the oil too fast",
-					"distractors": [
-						"Using a yolk at room temperature",
-						"Whisking in only one direction",
-						"Adding a little mustard first"
-					],
-					"why": "At the start the yolk has made no droplets yet, so a rush of oil swamps it; the first oil goes in a few drops at a time.",
-					"teaches": "cold-break"
-				},
-				{
-					"stem": "q-crowd",
-					"q": "Why does too much oil for one yolk break a mayonnaise?",
-					"answer": "The water runs out",
-					"distractors": [
-						"The yolk starts to cook in the oil",
-						"The oil turns bitter and sour",
-						"The salt can no longer dissolve"
-					],
-					"why": "The droplets crowd until the water runs out, so the sauce turns stiff and glassy, then suddenly greasy.",
-					"teaches": "crowding"
-				},
-				{
-					"stem": "q-rescue",
-					"q": "To rebuild a split hollandaise on a fresh yolk, what is done to that yolk first?",
-					"answer": "Whisked with water to a light ribbon",
-					"distractors": [
-						"Used raw and cold, straight from the fridge",
-						"Beaten with a spoonful of flour",
-						"Boiled until it sets firm"
-					],
-					"why": "A raw, cold yolk leaves the rebuilt sauce thin; whisked with a spoonful of water over barely simmering water to a ribbon, it is ready to take the broken sauce.",
-					"teaches": "rescue-yolk"
-				},
-				{
-					"stem": "q-butter",
-					"q": "A beurre blanc is starting to oil out from too much heat. What do you do first?",
-					"answer": "Off the heat, whisk in cold butter",
-					"distractors": [
-						"Turn the heat up to bind it",
-						"Add a yolk and bring it to a boil",
-						"Whisk in a spoonful of flour"
-					],
-					"why": "Cold butter lowers the temperature and brings fresh milk proteins, so the sauce can take hold again.",
-					"teaches": "rescue-butter"
-				},
-				{
-					"stem": "q-start",
-					"q": "Which broken sauce cannot be rescued and must be made again?",
-					"answer": "A hollandaise scrambled into curds",
-					"distractors": [
-						"A mayonnaise split from fast oil",
-						"A beurre blanc set from cold",
-						"A vinaigrette that has separated"
-					],
-					"why": "Scrambled yolk is cooked egg and cannot be uncooked; the other three come back with warm water, a fresh yolk, gentle heat or a whisk.",
-					"teaches": "start-again"
-				}
-			]
 		}
 	],
 	"steps": [
+		{
+			"stem": "rescue-a-split-hollandaise",
+			"entry": "breaking-and-rescuing",
+			"title": "Rescue a split hollandaise",
+			"prompt": "A hollandaise has split on the line. Put the stages of the rescue in order. One stage does not belong.",
+			"steps": [
+				"Take it off the heat and tell the chef at once",
+				"Look closely: a greasy split can be saved, but curds of cooked egg mean starting again",
+				"Put a teaspoon of warm water in a clean bowl, or whisk a fresh yolk with a spoonful of water over barely simmering water to a light ribbon",
+				"Whisk the broken sauce into it a few drops at a time",
+				"Once it takes and thickens, whisk in the rest in a thin stream",
+				"Check it coats a spoon and holds a line drawn through it, loosening it with warm water if needed",
+				"Hold it warm in a bain-marie, away from direct heat"
+			],
+			"distractor": "Turn up the heat and whisk hard until the sauce pulls back together",
+			"why": "The heat comes off first and the chef hears straight away. A greasy split comes back when it is rebuilt a droplet at a time on a fresh base, but a truly scrambled sauce does not: heat has cooked the yolk. Only once it takes does the stream speed up."
+		},
 		{
 			"stem": "mount-a-beurre-blanc",
 			"entry": "beurre-blanc",
@@ -4036,23 +4053,6 @@
 			],
 			"distractor": "Chill the bowl and the oil well first, so the sauce sets thicker",
 			"why": "The emulsion must take before the oil speeds up: drops first, until it turns pale and thick, then a stream. Water runs out before the yolk does, so a stiff sauce is loosened before more oil goes in. Cold ingredients slow the emulsion, so everything starts at room temperature."
-		},
-		{
-			"stem": "rescue-a-split-hollandaise",
-			"entry": "breaking-and-rescuing",
-			"title": "Rescue a split hollandaise",
-			"prompt": "A hollandaise has split on the line. Put the stages of the rescue in order. One stage does not belong.",
-			"steps": [
-				"Take it off the heat and tell the chef at once",
-				"Look closely: a greasy split can be saved, but curds of cooked egg mean starting again",
-				"Put a teaspoon of warm water in a clean bowl, or whisk a fresh yolk with a spoonful of water over barely simmering water to a light ribbon",
-				"Whisk the broken sauce into it a few drops at a time",
-				"Once it takes and thickens, whisk in the rest in a thin stream",
-				"Check it coats a spoon and holds a line drawn through it, loosening it with warm water if needed",
-				"Hold it warm in a bain-marie, away from direct heat"
-			],
-			"distractor": "Turn up the heat and whisk hard until the sauce pulls back together",
-			"why": "The heat comes off first and the chef hears straight away. A greasy split comes back when it is rebuilt a droplet at a time on a fresh base, but a truly scrambled sauce does not: heat has cooked the yolk. Only once it takes does the stream speed up."
 		}
 	],
 	"match": [

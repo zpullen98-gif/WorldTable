@@ -28,7 +28,7 @@
 
 	<details class="guide-panel" bind:open={open.panels.journeys}>
 		<summary>Six kitchen-to-tableside study journeys</summary>
-		<p class="intro">Choose one subject for a sitting. Follow the reading, connect it to the menu, then test what you can explain without looking.</p>
+		<p class="intro">Start with any cards due, then take one unread lesson. Say the guest line from memory and check it against the lesson. Mark it read to move on. A new card opens with its answer. Choose Test yourself, say it unaided, then flip to grade.</p>
 		<div class="journeys">
 			{#each learningJourneys as journey (journey.id)}
 				<details class="journey" bind:open={open.journeys[journey.id]}>

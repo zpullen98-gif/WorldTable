@@ -143,7 +143,7 @@ test('Back undoes a chip, and typing never fills history', async ({ page }) => {
 	const whole = await count(page);
 
 	// In-page clicks, so the harness does not scroll the sticky toolbar around.
-	await page.getByRole('button', { name: 'Under 40 min' }).evaluate((b) => (b as HTMLButtonElement).click());
+	await page.getByRole('button', { name: 'Up to 40 min active' }).evaluate((b) => (b as HTMLButtonElement).click());
 	await expect(page).toHaveURL(/\?quick=1$/);
 	const quick = await count(page);
 	await page.getByRole('button', { name: 'Vegetarian', exact: true }).evaluate((b) => (b as HTMLButtonElement).click());

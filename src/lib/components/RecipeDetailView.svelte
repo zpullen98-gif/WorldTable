@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import { formatTime } from '$lib/data';
+	import { recipeTime } from '$lib/data';
 	import { renderLine } from '$lib/scaling';
 	import { prefs } from '$lib/stores/prefs.svelte';
 	import { session } from '$lib/stores/session.svelte';
@@ -151,7 +151,7 @@
 
 		<ul class="stats">
 			<li>{DIFFICULTY_LABEL[r.difficulty]}</li>
-			<li>{formatTime(r.minutes)}</li>
+			<li>{recipeTime(r)}</li>
 			<!--
 				Only when a human said so. This printed "Serves 4" on all 1,844 guide
 				recipes from a constant: neither source states a yield, and inferring
@@ -195,6 +195,7 @@
 			<span class="sentence">{d.flavor.sentence}</span>
 		</p>
 	</header>
+	{#each d.cues ?? [] as cue}<p class="note cookcue"><strong>Before you start</strong> · {cue}</p>{/each}
 
 	<div class="tools" data-print="hide">
 		<div class="group" role="group" aria-label="Scale the recipe">
@@ -469,6 +470,8 @@
 			name={r.name}
 			slug={r.slug}
 			steps={cookSteps}
+			timing={recipeTime(r)}
+			cues={d.cues}
 			{...d.standard
 				? { standard: d.standard }
 				: judged.length

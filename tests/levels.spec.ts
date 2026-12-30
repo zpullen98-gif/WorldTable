@@ -106,12 +106,10 @@ test('a level page opens on Today\'s study and My restaurant, and keeps its eigh
 	await expect(page.locator('h1')).toHaveText(NAMES[0]);
 	await expect(page).toHaveTitle(`${NAMES[0]} · The World Table`);
 	await expect(page.locator('.stat')).toHaveText(/Untouched/);
-	// Today's study: five doors, each a name and a line (Your culinary terms
-	// and Fall menu practice joined the three with the fall menu, 2026)
-	const today = page.locator('nav.quiet[aria-labelledby="today"] .door');
-	await expect(today.locator('.door-name')).toHaveText(['Your culinary terms', 'Due today', 'Quick quiz', 'Next reading', 'Fall menu practice']);
+		const today = page.locator('nav.quiet[aria-labelledby="today"] .door');
+	await expect(today.locator('.door-name')).toHaveText([/^Next reading/, 'Learn new cards', 'Quick quiz']);
 	await expect(page.getByRole('heading', { level: 2, name: 'My restaurant' })).toBeVisible();
-	await expect(page.getByRole('heading', { level: 2, name: 'Search' })).toBeVisible();
+	await expect(page.locator('#lv-q')).toBeVisible();
 	// What the level holds: a closed disclosure, every subsection inside it
 	const holds = page.locator('details.holds');
 	await expect(holds.locator('> summary')).toHaveText(`Show what ${NAMES[0]} holds`);

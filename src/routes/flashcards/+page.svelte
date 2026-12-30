@@ -443,7 +443,25 @@
 	}
 
 	function runState(id: string, refs: string[], extra: Partial<Fc> = {}): Fc {
-		return { deck: id, run: true, refs, i: 0, flipped: false, got: 0, again: 0, missed: [], done: refs.length === 0, ...extra };
+		const logged = new Set(session.drillLog.map(e => e.slug));
+		const drilled = new Set(today.drilled.map(e => e.k));
+		const previewRefs = extra.flipped || id.includes('misses') ? [] : refs.filter(ref => {
+			const key = ref.slice(2);
+			const foundation = id.startsWith('foundations') && foundationEntryByRef.get(ref);
+			if (foundation) return !logged.has(foundationLogKey(foundation));
+			if (ref.startsWith('z:')) return !logged.has(czSlug(key));
+			if (ref.startsWith('c:') || ref.startsWith('t:')) return !logged.has(key);
+			if (ref.startsWith('f:')) return !fallLatest.has(key);
+			if (ref.startsWith('h:')) return !verdicts.has(key);
+			const r = resolveRef(ref);
+			if (!r || !current) return false;
+			if (r.kind === 'p' || r.kind === 'k' || r.kind === 's' || r.kind === 'r') {
+				const gradeKey = r.kind === 's' ? tasteGrade(r.card) : r.kind === 'r' ? prodGrade(r.card) : 'card-' + r.card.kind;
+				return !drilled.has(drilledKey(current.id, r.card.itemId, gradeKey));
+			}
+			return false;
+		});
+		return { deck: id, run: true, refs, previewRefs, i: 0, flipped: false, got: 0, again: 0, missed: [], done: refs.length === 0, ...extra };
 	}
 
 	function startRun(id: string, opts: { meal?: string; every?: boolean; full?: boolean } = {}) {
@@ -482,6 +500,11 @@
 		// The back's five parts start closed on every card; the summary says which way it goes.
 		partsOpen = false;
 		if (resolveRef(currentRef)?.kind === 'c') layers = { why: false, facts: false, context: false };
+		if (preview) {
+			setFc({ ...fc, previewRefs: fc.previewRefs?.filter(ref => ref !== currentRef) });
+			void focusFrame();
+			return;
+		}
 		setFc({ ...fc, flipped: true });
 		void tick().then(() => frameEl?.scrollIntoView({ block: 'start' }));
 	}
@@ -682,6 +705,7 @@
 	const runRefs = $derived(fc?.refs ?? []);
 	const currentRef = $derived(runRefs[fc?.i ?? 0]);
 	const shown = $derived(resolveRef(currentRef));
+	const preview = $derived(!!shown && !!fc?.previewRefs?.includes(currentRef));
 	const answerReading = $derived.by(() => {
 		if (!fc?.flipped || !shown) return null;
 		if (shown.kind === 'f') return fallAnswerReading(fallItemById.get(shown.card.itemId));
@@ -957,10 +981,10 @@
 			<p class="note">Opening the deck…</p>
 		{:else}
 			<div class="framewrap" bind:this={frameEl}>
-			<DeckFrame
+			<DeckFrame {preview}
 				bind:this={frame}
 				position="Card {(fc.i ?? 0) + 1} of {runRefs.length} · {deckName(fc.deck)}"
-				flipped={!!fc.flipped}
+				flipped={!!(fc.flipped || preview)}
 				onFlip={flip}
 				onGrade={grade}
 			>
@@ -969,7 +993,7 @@
 						<div class="flash foundation-card" data-foundation={shownFoundation.id}>
 							<p class="kkind">{foundationsCategories.find(category => category.id === shownFoundation.category)?.title}</p>
 							<h2 class="term">{shownFoundation.term}</h2>
-							{#if fc.flipped}
+							{#if (fc.flipped || preview)}
 								<FoundationReading reading={foundationReading} />
 								<a class="chip reading-door" href="{base}/foundations?term={encodeURIComponent(shownFoundation.id)}">Open this field note</a>
 							{:else}<p class="def">What does it mean? Describe it to a guest, then flip.</p>{/if}
@@ -980,7 +1004,7 @@
 						<div class="flash">
 							<p class="kkind">{shown.card.itemName} · {shown.card.topic}</p>
 							<p class="term">{shown.card.prompt}</p>
-							{#if fc.flipped}
+							{#if (fc.flipped || preview)}
 								<p class="def back">{shown.card.answer}</p>
 								<p class="note">{shown.card.sourceIds.length ? 'Background sources:' : 'Based on your Fall 2026 training sheet and the collection’s service notes.'}</p>
 								{#each shown.card.sourceIds as sid}{@const source = fallSourceById.get(sid)}{#if source}<p class="note"><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></p>{/if}{/each}
@@ -993,7 +1017,7 @@
 						</div>
 					{:else if shown.kind === 'h'}
 						{@const c = shown.card}
-						{#if !fc.flipped}
+						{#if !(fc.flipped || preview)}
 							<button type="button" class="hface" onclick={flip}>
 								<span class="facename">{c.name}</span>
 								<span class="facesay">{say('front')}</span>
@@ -1030,7 +1054,7 @@
 						<div class="flash kcard">
 							<p class="kkind">{COMPONENT_LABELS[compKind.get(shown.card.itemId) ?? 'ingredient']}</p>
 							<p class="term">{shown.card.front}</p>
-							{#if fc.flipped}
+							{#if (fc.flipped || preview)}
 								<p class="def back">{shown.card.back}</p>
 							{:else}
 								<p class="def">Say it out loud, then flip.</p>
@@ -1040,7 +1064,7 @@
 						<div class="flash scard">
 							<p class="kkind">{say('deckTastings')}</p>
 							<p class="term">{shown.card.front}</p>
-							{#if fc.flipped}
+							{#if (fc.flipped || preview)}
 								<p class="def back">{shown.card.back}</p>
 							{:else}
 								<p class="def">Say the course aloud, then flip.</p>
@@ -1050,7 +1074,7 @@
 						<div class="flash rcard">
 							<p class="kkind">{say('deckProducers')}</p>
 							<p class="term">{shown.card.front}</p>
-							{#if fc.flipped}
+							{#if (fc.flipped || preview)}
 								<p class="def back">{shown.card.back}</p>
 							{:else}
 								<p class="def">Say it out loud, then flip.</p>
@@ -1059,7 +1083,7 @@
 					{:else if shown.kind === 'p'}
 						<div class="flash pcard">
 							<p class="term">{shown.card.front}</p>
-							{#if fc.flipped}
+							{#if (fc.flipped || preview)}
 								<p class="def back">{shown.card.back}</p>
 							{:else}
 								<p class="def">Say it out loud, then flip.</p>
@@ -1071,7 +1095,7 @@
 							back={shown.card.back}
 							eyebrow="Cuisine · {shown.entry.title}"
 							folioIds={shown.entry.seeAlso.folios}
-							flipped={!!fc.flipped}
+							flipped={!!(fc.flipped || preview)}
 							readHref="{base}/cuisine?ch={encodeURIComponent(shown.chapter)}&e={encodeURIComponent(shown.entry.slug)}"
 						/>
 					{:else if shown.kind === 'c'}
@@ -1083,7 +1107,7 @@
 								sectionTitle={titles.get(shown.card.section) ?? ''}
 								names={termNames}
 								plate={plateOf.get(shown.card.id) ?? null}
-								revealed={!!fc.flipped}
+								revealed={!!(fc.flipped || preview)}
 								turnButton={false}
 								bind:open={layers}
 							/>
@@ -1092,7 +1116,7 @@
 						<div class="flash tcard">
 							{#if shown.entry}
 								<p class="term">{shown.entry.term}</p>
-								{#if fc.flipped}<p class="def">{shown.entry.definition}</p>{:else}<p class="def">Say what it means, then flip.</p>{/if}
+								{#if (fc.flipped || preview)}<p class="def">{shown.entry.definition}</p>{:else}<p class="def">Say what it means, then flip.</p>{/if}
 							{:else if lexiconFailed}
 								<p class="def" role="status">The Lexicon could not load. Your saved progress is unchanged.</p>
 								<button class="chip" onclick={() => { lexiconFailed = false; needLexicon(); }}>Try the Lexicon again</button>
@@ -1103,7 +1127,7 @@
 						</div>
 					{:else}<div class="flash"><p class="def">Open this term through <a href="{base}/foundations">The Kitchen Fieldbook</a>.</p></div>
 					{/if}
-					{#if fc.flipped}
+					{#if (fc.flipped || preview)}
 						{#key currentRef}<AnswerReading reading={answerReading} />{/key}
 						{#if lessonDoors.length}
 							<nav class="chips reading-doors" aria-label="Read the lesson">

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import { bySlug, formatTime, recipeHref, recipes, TOTALS } from '$lib/data';
+	import { bySlug, formatTime, recipeTime, recipeHref, recipes, TOTALS } from '$lib/data';
 	import { session } from '$lib/stores/session.svelte';
 	import { house } from '$lib/stores/house.svelte';
 	import type { MenuDish, MaitrePatch } from '$lib/persistence/state';
@@ -1287,7 +1287,7 @@
 	{:else}
 		<dl class="stats">
 			<div><dt>Dishes</dt><dd>{stats.dishes}</dd></div>
-			<div><dt>Total time</dt><dd>{formatTime(stats.minutes)}</dd></div>
+			<div><dt>Active time</dt><dd>{formatTime(stats.minutes)}</dd></div>
 			<div><dt>Vegetarian</dt><dd>{stats.vegetarian}</dd></div>
 			<div><dt>Chapters</dt><dd>{stats.chapters}</dd></div>
 		</dl>
@@ -1299,7 +1299,7 @@
 					{#each g.items as r (r!.slug)}
 						<li>
 							<a href="{base}{recipeHref(r!)}">{r!.name}</a>
-							<span class="meta">{r!.chapter} · {formatTime(r!.minutes)}</span>
+							<span class="meta">{r!.chapter} · {recipeTime(r!)}</span>
 							<button class="unpin" onclick={() => session.togglePin(r!.slug)} title="Remove">✕</button>
 						</li>
 					{/each}

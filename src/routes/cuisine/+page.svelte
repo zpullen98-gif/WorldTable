@@ -66,7 +66,6 @@
 		matchOrder,
 		matchesInScope,
 		mcOptions,
-		nextEntry,
 		nextUnread,
 		pairUp,
 		parseScope,
@@ -295,7 +294,7 @@
 	const entryLabels = $derived(cuisine.chapter(entryChapter)?.labels ?? {});
 	const entryNext = $derived.by(() => {
 		if (!index || !entryHead) return null;
-		const n = nextEntry(index.entries, entryHead.id);
+		const n = nextUnread(index.entries, read, entryHead.level, entryHead.id);
 		return n ? { href: entryHref(n.chapter, n.slug), title: n.title } : null;
 	});
 
@@ -339,7 +338,9 @@
 	}
 
 	function runState(deck: string, refs: string[]): Cz {
-		return { s: 'run', deck, refs, i: 0, flipped: false, got: 0, again: 0, missed: [], done: refs.length === 0 };
+		const seen = new Set(session.drillLog.map(e => e.slug));
+		const previewRefs = deck === 'misses' ? [] : refs.filter(id => !seen.has(czSlug(id)));
+		return { s: 'run', deck, refs, previewRefs, i: 0, flipped: false, got: 0, again: 0, missed: [], done: refs.length === 0 };
 	}
 
 	function setCz(next: Cz) {
@@ -371,8 +372,14 @@
 		void focusFrame();
 	}
 
+	const preview = $derived(!!cz?.previewRefs?.includes(cz.refs?.[cz.i ?? 0] ?? ''));
 	function flip() {
 		if (!cz || cz.s !== 'run' || cz.done) return;
+		if (preview) {
+			setCz({ ...cz, previewRefs: cz.previewRefs?.filter(id => id !== cz.refs?.[cz.i ?? 0]) });
+			void focusFrame();
+			return;
+		}
 		setCz({ ...cz, flipped: true });
 	}
 
@@ -868,14 +875,14 @@
 		{@const refs = cz.refs ?? []}
 		<h1 class="vh-h">{deckName(cz.deck ?? '')}</h1>
 		<div class="framewrap" bind:this={frameEl}>
-			<DeckFrame bind:this={frame} position="Card {cz.i + 1} of {refs.length} · {deckName(cz.deck ?? '')}" flipped={!!cz.flipped} onFlip={flip} onGrade={grade}>
+			<DeckFrame {preview} bind:this={frame} position="Card {cz.i + 1} of {refs.length} · {deckName(cz.deck ?? '')}" flipped={preview || !!cz.flipped} onFlip={flip} onGrade={grade}>
 				{#snippet face()}
 					<CzCardFace
 						front={runCard?.card.front ?? null}
 						back={runCard?.card.back ?? ''}
 						eyebrow={runCard?.entry.title ?? 'Cuisine'}
 						folioIds={runCard?.entry.seeAlso.folios}
-						flipped={!!cz.flipped}
+						flipped={preview || !!cz.flipped}
 						readHref={runCard ? entryHref(runCard.chapter, runCard.entry.slug) : null}
 					/>
 				{/snippet}

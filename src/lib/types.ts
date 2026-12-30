@@ -190,6 +190,7 @@ export interface RecipeSummary {
 
 /** The rest of a recipe, loaded lazily and precached for offline. */
 export interface RecipeDetail {
+	cues?: string[];
 	slug: string;
 	ingredients: IngredientEntry[];
 	steps: Step[];

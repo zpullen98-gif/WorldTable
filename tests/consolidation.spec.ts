@@ -1,3 +1,4 @@
+import { recall } from './card-preview';
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -175,6 +176,7 @@ test('1. the flashcard chain steps back one screen at a time, by the button and 
 		await expect(heading(page)).toHaveText('The whole menu');
 		await page.getByRole('button', { name: 'Start', exact: true }).click();
 		await expect(page.locator('.deckframe .where')).toHaveText(/^Card 1 of \d+ · The whole menu$/);
+		await recall(page);
 		await page.getByRole('button', { name: 'Flip', exact: true }).click();
 		await page.getByRole('button', { name: 'Got it', exact: true }).click();
 		await expect(page.locator('.deckframe .where')).toHaveText(/^Card 2 of /);
@@ -623,7 +625,7 @@ test('12. Home keeps four level cards with a direct daily-study door and guide',
 	const focusable = await page.locator('main .home').evaluate((el) =>
 		[...el.querySelectorAll('a, button, input, select, textarea, [tabindex]')].map((e) => e.className)
 	);
-	expect(focusable).toHaveLength(6);
+	expect(focusable).toHaveLength(8);
 	await expect(page.locator('main .home a.level')).toHaveCount(4);
 	await expect(page.locator('main .home a.level')).toHaveText(NAMES);
 	await expect(page.getByRole('link', { name: /Today's study/ })).toHaveAttribute('href', /\/level\/1#today$/);
@@ -691,6 +693,7 @@ test('14. offline: the flashcard and quiz chains still run', async ({ page, cont
 	await tab(page, 'Practise');
 	await page.locator('button.door', { hasText: 'The whole menu' }).click();
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await page.getByRole('button', { name: 'Got it', exact: true }).click();
 	await back(page);
@@ -750,6 +753,7 @@ test("17. the owner's morning, end to end", async ({ page }) => {
 	const y = await scrollY(page);
 	await page.locator('[data-door="due"]').click();
 	await expect(page.locator('.deckframe .where')).toHaveText(/^Card 1 of \d+ · Due today$/);
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await page.getByRole('button', { name: 'Again', exact: true }).click();
 	await back(page);
@@ -802,6 +806,7 @@ test('18. changes within a screen add no history; a round is one entry', async (
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
 	len = await histLen(page);
 	for (let i = 0; i < 3; i++) {
+		await recall(page);
 		await page.getByRole('button', { name: 'Flip', exact: true }).click();
 		await page.getByRole('button', { name: 'Got it', exact: true }).click();
 	}
@@ -838,12 +843,11 @@ test("21. Today's study's first row is on the first screen of every level page",
 	}
 });
 
-test('22. one count: the pill, the level row and the Practise root agree, before and after a grade', async ({ page }) => {
+test('22. Practise counts total cards, with new and due listed separately on the level', async ({ page }) => {
 	await home(page);
 	await openLevel(page, 0);
 	const read = async () => {
-		const pill = Number(((await page.locator('.modetab .pill').textContent()) ?? '0').replace(/\D+/g, ''));
-		return pill;
+		return Number(((await page.locator('.modetab .pill').textContent()) ?? '0').replace(/\D+/g, ''));
 	};
 	const figure = (s: string) => {
 		const m = /^(\d+) (?:due and (\d+) new|new cards? to start|cards? due)/.exec(s);
@@ -856,6 +860,7 @@ test('22. one count: the pill, the level row and the Practise root agree, before
 	await expect(page.locator('.dueline')).toBeVisible({ timeout: 15_000 });
 	expect(figure((await page.locator('.dueline').textContent()) ?? '')).toBe(row1);
 	await page.getByRole('button', { name: "Start today's cards" }).click();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await page.getByRole('button', { name: 'Got it', exact: true }).click();
 	await back(page);
@@ -877,6 +882,7 @@ test('23. the first morning is not empty: Due today deals new cards, the house f
 	expect(fc!.refs!.length).toBeGreaterThan(0);
 	expect(fc!.refs![0]).toMatch(/^h:d-/);
 	const first = PACK.dishes.find((d) => d.id === fc!.refs![0].slice(2))!;
+	await page.getByRole('button',{name:'Test yourself'}).click();
 	await expect(page.locator('.deckframe .facename')).toHaveText(first.name);
 });
 
@@ -901,6 +907,7 @@ test('24. one card style: the old card addresses land on the one card screen, an
 	await goto(page, `/menu#${HUSSARDE}`);
 	await page.locator('article.card').getByRole('button', { name: /Flash cards for this/ }).click();
 	await expect(page).toHaveURL(/\/flashcards\?deck=item%3Ad-1q0xk7jv&run=1$/);
+	await page.getByRole('button',{name:'Test yourself'}).click();
 	await expect(page.locator('.deckframe .facename')).toHaveText('Eggs Hussarde');
 	await back(page);
 	await expect(page.locator('article.card #card-h')).toHaveText('Eggs Hussarde');
@@ -916,6 +923,7 @@ test('screens for the owner, at 390 by 844', async ({ page }) => {
 	await page.locator('button.door', { hasText: 'The whole menu' }).click();
 	await shot(page, 'deck');
 	await page.getByRole('button', { name: 'Start', exact: true }).click();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await shot(page, 'card');
 	await tab(page, 'Practise');
@@ -935,6 +943,7 @@ test('screens for the owner, at 390 by 844', async ({ page }) => {
 	await openMenuSection(page);
 	await page.locator('.study .row', { has: page.locator('.nm', { hasText: 'Eggs Hussarde' }) }).click();
 	await page.locator('article.card').getByRole('button', { name: /Flash cards for this/ }).click();
+	await recall(page);
 	await page.getByRole('button', { name: 'Flip', exact: true }).click();
 	await shot(page, 'chain-5-card');
 	await back(page);

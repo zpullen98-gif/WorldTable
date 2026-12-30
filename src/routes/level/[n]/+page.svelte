@@ -63,6 +63,8 @@
 	import { foundationsEntries } from '$lib/foundations';
 	import { deskShare, readDeskInbox } from '$lib/desk/desk-inbox';
 	import { readInName, whenRead } from '$lib/desk/desk-share';
+	import { nextUnread } from '$lib/cuisine';
+	import { deviceStorage, readRead } from '$lib/cuisine-read';
 	import HouseBar from '$lib/components/HouseBar.svelte';
 	import type { DeckLevel, SubsectionKey } from '$lib/types';
 	import type { Snapshot } from './$types';
@@ -77,10 +79,16 @@
 	type Found = { name: string; href: string; what: string; search?: string };
 	let index = $state<Found[]>([]);
 	let deskWaiting = $state<{ dishes: number; readIn: string; when: string } | null>(null);
+	let read = $state(new Set<string>());
+	let allMeals = $state(false);
+	let extra = $state(false);
+	let admin = $state(false);
 	let mounted = $state(false);
 
 	onMount(async () => {
 		mounted = true;
+		read = readRead(deviceStorage());
+		q ||= new URLSearchParams(location.search).get('q') ?? '';
 		void loadKitchenIndex().then((ix) => (kitchenIndex = ix));
 		try {
 			const m = localStorage.getItem(MEAL_KEY);
@@ -148,7 +156,7 @@
 
 	/* ---- Today's study ---- */
 	const due = $derived(today.at(n));
-	const dueHref = $derived(due && due.total === 0 ? `${base}/quizzes?quick=1` : `${base}/flashcards?deck=due&run=1`);
+	const dueHref = base + "/flashcards?deck=due&run=1";
 	const current = $derived(house.current);
 	const rows = $derived(current ? studyRows(current, 'dish') : []);
 	/* The Quick quiz's own words (quick-quiz.ts), so the door says what the round deals: two of the ten from Cuisine while
@@ -159,8 +167,16 @@
 	const SAFETY_ID: Record<string, string> = { clause: 'disciplines', fact: 'entries', numeric: 'numbers', gap: 'gaps' };
 	const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
-	/** The next thing to read: the first primed subsection not yet met, else the first unmet technique, else the Library. */
+	const lessons = $derived(cuisine.index?.entries.filter(h => h.level === n) ?? []);
+	const completed = $derived(lessons.filter(h => read.has(h.id)).length);
+	const lessonHref = (h: {chapter: string; slug: string}) => base + '/cuisine?ch=' + h.chapter + '&e=' + h.slug;
+	/** Fall back to the level reader if Cuisine is unavailable. */
 	const nextReading = $derived.by(() => {
+		if (cuisine.index) {
+			const h = nextUnread(cuisine.index.entries, read, n);
+			return h ? { title: h.title, href: lessonHref(h) }
+				: { title: 'All lessons read · Choose a topic to practise', href: base + '/cuisine' };
+		}
 		if (!row) return null;
 		for (const s of data.subsections) {
 			const p = row.subsections.find((x) => x.key === s.key);
@@ -239,18 +255,22 @@
 			})
 			.filter((x): x is Found => !!x);
 	});
+	const fold = (v: string) => v.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+	const catalogue = $derived<Found[]>([
+		...(cuisine.index?.entries ?? []).map(h => ({name:h.title, href:lessonHref(h), what:'Cuisine lesson', search:h.summary})),
+		...(kitchenIndex?.dishes ?? []).map(d => ({name:d.title, href:dishHref(base,d), what:'Cook at home', search:d.cuisine})),
+		...index
+	]);
 	const inApp = $derived.by(() => {
-		const t = q.trim().toLowerCase();
-		if (t.length < 2) return [] as Found[];
-		const starts: Found[] = [];
-		const has: Found[] = [];
-		for (const f of index) {
-			const nm = (f.search ?? f.name).toLowerCase();
-			if (nm.startsWith(t)) starts.push(f);
-			else if (nm.includes(t)) has.push(f);
-			if (starts.length >= 8) break;
+		const t = fold(q.trim());
+		if (t.length < 2) return [];
+		const groups: Found[][] = [[], [], [], []];
+		for (const f of catalogue) {
+			const name = fold(f.name);
+			const rank = name === t ? 0 : name.startsWith(t) ? 1 : name.includes(t) ? 2 : f.search && fold(f.search).includes(t) ? 3 : -1;
+			if (rank >= 0) groups[rank].push(f);
 		}
-		return [...starts, ...has].slice(0, 8);
+		return groups.flat().slice(0, 10);
 	});
 
 	/* ---- What the level holds ---- */
@@ -342,11 +362,14 @@
 	}
 
 	/* Back to this page lands where it was left, once the record has drawn it. */
-	export const snapshot: Snapshot<{ y: number; q: string; open: boolean; meal?: Meal }> = {
-		capture: () => ({ y: typeof window === 'undefined' ? 0 : window.scrollY, q, open: holdsOpen, meal }),
+	export const snapshot: Snapshot<{ y: number; q: string; open: boolean; allMeals?: boolean; extra?: boolean; admin?: boolean; meal?: Meal }> = {
+		capture: () => ({ y: typeof window === 'undefined' ? 0 : window.scrollY, q, open: holdsOpen, allMeals, extra, admin, meal }),
 		restore: (v) => {
 			q = v.q ?? '';
 			holdsOpen = !!v.open;
+			allMeals = !!v.allMeals;
+			extra = !!v.extra;
+			admin = !!v.admin;
 			if (v.meal && v.meal in MEAL_LABEL) meal = v.meal;
 			restoreScroll(v.y ?? 0, () => levels.ready && today.ready);
 		}
@@ -364,38 +387,72 @@
 		{row ? row.label : levels.failed ? 'Level progress is temporarily unavailable.' : 'Reading your record…'}{chosenHere ? ' · ' : ''}{#if chosenHere}<span class="lv-here">Your level</span>{/if}
 	</p>
 
+
+	<div class="search">
+		<label class="searchlabel" for="lv-q">Search lessons, dishes and terms</label>
+		<input id="lv-q" type="search" placeholder="A dish, a word, a technique" autocomplete="off" bind:value={q} />
+		{#if q.trim()}
+			<div class="results" aria-live="polite">
+				{#if fromMenu.length || elsewhere.length}
+					<h3 class="rhead">From the menu</h3>
+					<ul class="found">
+						{#each fromMenu as r (r.id)}<li><a href="{base}/menu#{r.id}">{r.name}</a> <span class="what">{r.section}</span></li>{/each}
+						{#each elsewhere as f (f.href)}<li><a href={f.href}>{f.name}</a> <span class="what">{f.what}</span></li>{/each}
+					</ul>
+				{/if}
+				{#if inApp.length}
+					<h3 class="rhead">In the app</h3>
+					<ul class="found">
+						{#each inApp as f (f.href)}<li><a href={f.href}>{f.name}</a> <span class="what">{f.what}</span></li>{/each}
+					</ul>
+				{/if}
+				{#if !fromMenu.length && !elsewhere.length && !inApp.length}
+					<p class="note">Nothing found for "{q.trim()}".</p>
+				{/if}
+				<p class="quietlinks"><a href="{base}/recipes?q={encodeURIComponent(q.trim())}">Search all recipes for "{q.trim()}"</a></p>
+			</div>
+		{/if}
+	</div>
+
 	<h2 class="group" id="today">Today's study</h2>
 	{#if today.warning}
 		<p class="note" role="status">{today.warning} <button class="chip" onclick={() => today.retry()}>Try again</button> <button class="chip" onclick={() => window.location.reload()}>Reload study material</button></p>
 	{/if}
-	<p class="note">Start with Due today, read one explanation you missed, then say it aloud in your own words. <a href="{base}/more#learning">Open the learning guide</a>.</p>
+	{#snippet studyCards(line: string, owed: boolean)}
+		<a class="door" class:lead={owed} href={dueHref} data-door="due">
+			<span class="door-name">{owed ? 'Due today' : 'Learn new cards'}</span>
+			<span class="door-line">{line}</span>
+		</a>
+	{/snippet}
 	<nav class="quiet" aria-labelledby="today">
-		<a class="door" href="{base}/foundations" data-door="foundations">
-			<span class="door-name">Your culinary terms</span>
-			<span class="door-line">All {foundationsEntries.length} terms from your sheets: clear definitions, kitchen understanding, guest descriptions and daily practice.</span>
+		{#if due?.due}{@render studyCards(due.line, true)}{/if}
+		<a class="door" class:lead={!due?.due} href={nextReading?.href ?? `${base}/level/${n}/read`} data-door="next">
+			<span class="door-name">Next reading{#if lessons.length} · {completed}/{lessons.length} read{/if}</span>
+			<span class="door-line">{nextReading ? nextReading.title : levels.failed ? 'Open this level’s reading or retry above.' : 'Reading your record…'}</span>
 		</a>
-		<a class="door lead" href={dueHref} data-door="due">
-			<span class="door-name">Due today</span>
-			<span class="door-line">{due ? due.line : 'Reading your record…'}</span>
-		</a>
+		{#if due && !due.due && due.total}{@render studyCards(due.line, false)}{/if}
 		<a class="door" href="{base}/quizzes?quick=1" data-door="quick">
 			<span class="door-name">Quick quiz</span>
 			<span class="door-line">{quickLine}</span>
 		</a>
-		<a class="door" href={nextReading?.href ?? `${base}/level/${n}/read`} data-door="next">
-			<span class="door-name">Next reading</span>
-			<span class="door-line">{nextReading ? nextReading.title : levels.failed ? 'Open this level’s reading or retry above.' : 'Reading your record…'}</span>
+	</nav>
+	<details class="options" bind:open={extra}>
+		<summary>Your culinary terms & fall practice</summary>
+		<nav class="quiet" aria-label="Focused practice">
+		<a class="door" href="{base}/foundations" data-door="foundations">
+			<span class="door-name">Your culinary terms</span>
+			<span class="door-line">All {foundationsEntries.length} terms from your sheets: clear definitions, kitchen understanding, guest descriptions and daily practice.</span>
 		</a>
 		<a class="door" href="{base}/flashcards?deck=fall%3Atoday" data-door="fall-practice">
 			<span class="door-name">Fall menu practice</span>
 			<span class="door-line">Ten seasonal cards: ingredients, origins and tableside descriptions. Missed answers first.</span>
 		</a>
-	</nav>
+		</nav>
+		<a href="{base}/more#learning">Learning guide</a>
+	</details>
 
 	<h2 class="group" id="restaurant">My restaurant</h2>
-	<div class="house">
-		<HouseBar />
-	</div>
+	{#if !current || !rows.length}<HouseBar />{/if}
 	{#if deskWaiting}
 		<p class="deskline">
 			<b
@@ -408,15 +465,17 @@
 		</p>
 	{/if}
 	{#if current && rows.length}
-		<p class="note countline">{countLine}</p>
+
 		<!-- One door, named by the house, into its own page: everything the
 		     four doors and the fall door opened lives there now. -->
 		<nav class="quiet" aria-labelledby="restaurant">
 			<a class="door lead" href="{base}/menu" data-door="house">
 				<span class="door-name">{current.name}</span>
-				<span class="door-line">The menu and its lines, the fall menu, the cooking, your terms, the producers, the house's lists and the drills.</span>
+				<span class="door-line">{progress?.studied ?? 0} of {served.length} dishes studied{#if progress?.again} · {progress.again} to review{/if}</span>
 			</a>
 		</nav>
+		<details class="options" bind:open={admin}><summary>Menu sections & restaurant settings</summary><p class="note countline">{countLine}</p>
+		<HouseBar />
 		<nav class="chips sections" aria-label="The menu's sections">
 			{#each sections as s (s.section)}
 				<a class="chip" href="{base}/menu?section={encodeURIComponent(s.section)}">{s.section} {s.count}</a>
@@ -426,6 +485,7 @@
 			<a href="{base}/menu#desk">The Menu Desk</a>
 			<a href="{base}/menu#house">The house</a>
 		</p>
+		</details>
 	{:else}
 		<p class="note">No restaurant on this device yet. Start one or import a pack with the house doors above, or read a menu in on the Menu Desk.</p>
 		<p class="quietlinks">
@@ -484,7 +544,7 @@
 					</p>
 				{/if}
 				<ol class="kdishes">
-					{#each mealNow.rows as r (r.slug)}
+					{#each (allMeals ? mealNow.rows : mealNow.rows.filter(r => !session.cookedDishes.has(cookKey(r.slug)) && r.slug !== mealNow.next?.slug).slice(0, 2)) as r (r.slug)}
 						{@const done = session.cookedDishes.has(cookKey(r.slug))}
 						<li>
 							<a href={dishHref(base, r)}>
@@ -498,39 +558,13 @@
 						</li>
 					{/each}
 				</ol>
+				<button class="chip" aria-expanded={allMeals} onclick={() => allMeals = !allMeals}>{allMeals ? "Show fewer dishes" : "Show all " + mealNow.total + " dishes"}</button>
 				<p class="quietlinks"><a href="{base}/kitchen">The whole course, all four levels</a></p>
 			</div>
 		{/if}
 	{:else}
 		<p class="note">Reading the course…</p>
 	{/if}
-
-	<h2 class="group" id="search-h">Search</h2>
-	<div class="search">
-		<label class="searchlabel" for="lv-q">Search the menu and the app</label>
-		<input id="lv-q" type="search" placeholder="A dish, a word, a technique" autocomplete="off" bind:value={q} />
-		{#if q.trim()}
-			<div class="results" aria-live="polite">
-				{#if fromMenu.length || elsewhere.length}
-					<h3 class="rhead">From the menu</h3>
-					<ul class="found">
-						{#each fromMenu as r (r.id)}<li><a href="{base}/menu#{r.id}">{r.name}</a> <span class="what">{r.section}</span></li>{/each}
-						{#each elsewhere as f (f.href)}<li><a href={f.href}>{f.name}</a> <span class="what">{f.what}</span></li>{/each}
-					</ul>
-				{/if}
-				{#if inApp.length}
-					<h3 class="rhead">In the app</h3>
-					<ul class="found">
-						{#each inApp as f (f.href)}<li><a href={f.href}>{f.name}</a> <span class="what">{f.what}</span></li>{/each}
-					</ul>
-				{/if}
-				{#if !fromMenu.length && !elsewhere.length && !inApp.length}
-					<p class="note">Nothing found for "{q.trim()}".</p>
-				{/if}
-				<p class="quietlinks"><a href="{base}/recipes?q={encodeURIComponent(q.trim())}">Search all recipes for "{q.trim()}"</a></p>
-			</div>
-		{/if}
-	</div>
 
 	<details class="holds" bind:open={holdsOpen}>
 		<summary>{holdsOpen ? 'Hide' : 'Show'} what {data.info.name} holds</summary>
@@ -572,6 +606,8 @@
 </div>
 
 <style>
+	.options { margin: 12px 0 20px; }
+	.options summary { padding: 12px 0; cursor: pointer; font-weight: 600; }
 	.stat {
 		margin-top: 8px;
 		font-size: 1rem;
@@ -699,9 +735,6 @@
 	}
 	.kdishes .met.due {
 		color: var(--turmeric-deep);
-	}
-	.house :global(.housebar) {
-		margin: 0;
 	}
 	.deskline {
 		margin: 10px 0 0;

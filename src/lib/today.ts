@@ -1,3 +1,4 @@
+import { distinctFacts } from './study-flow';
 /**
  * Due today: one function, one count (docs/consolidation-design.md, 2.6, 3.6
  * and 6.2).
@@ -92,7 +93,7 @@ export function dueToday(input: TodayInput): Today {
 		? dueList(repertoire(scopeToSlugs(drillLog as CookEntry[], new Set(lexiconAt)), now, TERM_LADDER_DAYS), now).map((e) => `t:${e.slug}`)
 		: [];
 	const czDue = input.cuisineAt.length ? dueIds(cardRepertoire(drillLog, input.cuisineAt, now), now).map((id) => `z:${id}`) : [];
-	const due = [...houseDue, ...deckDue, ...lexDue, ...czDue].slice(0, RUN_CAP);
+	const due = [...houseDue, ...deckDue, ...lexDue, ...distinctFacts(czDue)].slice(0, RUN_CAP);
 
 	/* ---- new ---- */
 	const room = Math.min(NEW_CAP, RUN_CAP - due.length);

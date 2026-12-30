@@ -105,7 +105,7 @@
 			class="chip"
 			class:on={filters.quick}
 			aria-pressed={filters.quick}
-			onclick={() => (filters.quick = !filters.quick)}>Under 40 min</button
+			onclick={() => (filters.quick = !filters.quick)}>Up to 40 min active</button
 		>
 		<button
 			bind:this={vegEl}
