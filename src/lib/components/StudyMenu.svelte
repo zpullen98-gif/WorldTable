@@ -252,7 +252,7 @@
 			<input type="search" bind:value={query} placeholder={say('findDish')} autocomplete="off" />
 		</label>
 		<div class="chiprow" bind:this={chipRow} role="group" aria-label="Sections">
-			<button class="chip sec" aria-pressed={!section} onclick={() => pick('')}>{say('all', { n: mealRows.length })}{#if !meal && mealRows.length > servedCount} incl. past{/if}</button>
+			<button class="chip sec" aria-pressed={!section} onclick={() => pick('')}>{say('all', { n: mealRows.length })}{#if !meal && mealRows.length > servedCount}{' incl. past'}{/if}</button>
 			{#if menus.length && tastKey}
 				<button class="chip sec" aria-pressed={onTastings} onclick={() => pick(tastKey)}>{say('tastings')} {menus.length}</button>
 			{/if}
