@@ -530,14 +530,24 @@
 		   and never in load (the prerender rule), so Back and a reload keep it. */
 		const wantSection = new URLSearchParams(location.search).get('section');
 		if (wantSection) studySection = wantSection;
-		if (sharedOrigin(base)) {
-			const up = typeof navigator === 'undefined' || navigator.onLine !== false;
-			if (up) roomsOpen = { codex: true, ledger: true };
-			else
-				void Promise.all([wingInstalled('codex'), wingInstalled('ledger')]).then(([codex, ledger]) => {
-					roomsOpen = { codex, ledger };
-				});
-		}
+		if (!sharedOrigin(base)) return;
+		let version = 0;
+		const updateLinks = () => {
+			const request = ++version;
+			const up = navigator.onLine !== false;
+			roomsOpen = { codex: up, ledger: up };
+			if (!up) void Promise.all([wingInstalled('codex'), wingInstalled('ledger')]).then(([codex, ledger]) => {
+				if (request === version) roomsOpen = { codex, ledger };
+			});
+		};
+		updateLinks();
+		window.addEventListener('online', updateLinks);
+		window.addEventListener('offline', updateLinks);
+		return () => {
+			version++;
+			window.removeEventListener('online', updateLinks);
+			window.removeEventListener('offline', updateLinks);
+		};
 	});
 
 	/* A cold #d-... or #dish-... opens that card once the house is read; a miss is dropped. */
