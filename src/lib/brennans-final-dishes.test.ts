@@ -20,7 +20,7 @@ const plated: Array<{ id: string; name: string; section: string }> = house.dishe
 const unplated: Array<{ id: string; name: string; section: string }> = house.dishes.filter((dish: { section: string }) => isUnplated(dish));
 
 describe('Brennan final presentations', () => {
-	it('covers all 68 plated dishes and their eight legacy fall routes with 68 unique presentations', () => {
+	it('covers all 73 plated dishes and their eight legacy fall routes with 73 unique presentations', () => {
 		const expected = [
 			...plated.filter((dish: { id: string }) => !FINAL_DISH_HOUSE_TO_FALL[dish.id]).map((dish: { id: string }) => `house:${dish.id}`),
 			...fallMenu.items.filter(item => item.kind === 'dish').map(item => `fall:${item.id}`)
