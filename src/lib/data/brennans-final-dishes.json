@@ -471,22 +471,20 @@
       "collection": "house",
       "name": "Redfish en Papillote",
       "category": "Entrées",
-      "src": "house/brennans/final-plates/d-szzugxzi-v1.webp",
-      "thumbnailSrc": "house/brennans/final-plates/d-szzugxzi-v1.thumb.webp",
+      "src": "house/brennans/final-plates/d-szzugxzi-v2.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-szzugxzi-v2.thumb.webp",
       "width": 1200,
       "height": 800,
       "thumbnailWidth": 420,
       "thumbnailHeight": 280,
-      "alt": "Cooked Gulf fish and crab over round sorghum grains in an opened banana leaf, with green olives, almonds and tomatoes.",
-      "platingNote": "Chef-informed opened parcel for studying the finished components; fish species, grain size and arrangement are illustrative.",
+      "alt": "An opened banana leaf holds redfish, Louisiana crab, round sorghum grains, green olives and tomatoes.",
+      "platingNote": "Look for the crab above the fish and the sorghum beneath. Confirm any allergy request with the kitchen.",
       "ingredientCues": [
-        "Gulf fish",
+        "Banana leaf-wrapped Gulf fish",
         "Louisiana crab",
-        "Banana-leaf parcel",
-        "Sorghum",
-        "Marcona almonds",
+        "sorghum",
         "Castelvetrano olives",
-        "Tomato"
+        "tomato"
       ]
     },
     {
@@ -1158,6 +1156,110 @@
         "onions",
         "tomato jam",
         "special sauce"
+      ]
+    },
+    {
+      "itemId": "d-vkj3174r",
+      "collection": "house",
+      "name": "Lobster Louie",
+      "category": "Starters",
+      "src": "house/brennans/final-plates/d-vkj3174r-v1.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-vkj3174r-v1.thumb.webp",
+      "width": 615,
+      "height": 410,
+      "thumbnailWidth": 420,
+      "thumbnailHeight": 280,
+      "alt": "A lobster claw and pieces of knuckle meat over avocado and frisée, with boiled egg and rémoulade.",
+      "platingNote": "Use the shape of the claw to identify the lobster. The egg cut and dressing placement are illustrative.",
+      "ingredientCues": [
+        "Lobster knuckle",
+        "claw meat",
+        "avocado",
+        "rémoulade",
+        "boiled egg",
+        "frisée"
+      ]
+    },
+    {
+      "itemId": "d-px8l7owr",
+      "collection": "house",
+      "name": "Gulf Fish Amandine",
+      "category": "Entrées",
+      "src": "house/brennans/final-plates/d-px8l7owr-v1.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-px8l7owr-v1.thumb.webp",
+      "width": 615,
+      "height": 410,
+      "thumbnailWidth": 420,
+      "thumbnailHeight": 280,
+      "alt": "Golden fish fillet with almonds and crumble over green beans, potatoes and lemon butter dotted with parsley oil.",
+      "platingNote": "Find the Marconas twice, in the nuts and the crumble. Confirm the Gulf fish species at lineup.",
+      "ingredientCues": [
+        "6 oz Gulf fish fillet",
+        "blanched potatoes",
+        "green beans",
+        "preserved lemon butter sauce",
+        "Marcona almonds",
+        "Parsley oil",
+        "Marcona almond crumble"
+      ]
+    },
+    {
+      "itemId": "d-uvvfcgyf",
+      "collection": "house",
+      "name": "Scallop Vadouvan",
+      "category": "Entrées",
+      "src": "house/brennans/final-plates/d-uvvfcgyf-v1.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-uvvfcgyf-v1.thumb.webp",
+      "width": 615,
+      "height": 410,
+      "thumbnailWidth": 420,
+      "thumbnailHeight": 280,
+      "alt": "Three scallops with roasted cauliflower, purée and pecan granola in golden vadouvan butter with chili oil.",
+      "platingNote": "Count three scallops. U-10 is the size grade. The browning shown is illustrative, and the kitchen specifies curing and smoking.",
+      "ingredientCues": [
+        "Three cured and smoked U-10 scallops",
+        "vadouvan butter sauce",
+        "cauliflower purée",
+        "roasted cauliflower",
+        "pecan granola",
+        "brown butter",
+        "chili oil"
+      ]
+    },
+    {
+      "itemId": "d-e1tmhdoq",
+      "collection": "house",
+      "name": "Lamb and Celeriac",
+      "category": "Tasting menus",
+      "src": "house/brennans/final-plates/d-e1tmhdoq-v1.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-e1tmhdoq-v1.thumb.webp",
+      "width": 615,
+      "height": 410,
+      "thumbnailWidth": 420,
+      "thumbnailHeight": 280,
+      "alt": "A single bone rises from an herb-crusted lamb chop next to golden celeriac fondant in lamb jus.",
+      "platingNote": "Recognize the tasting course by its single bone and fondant. The shank entrée comes in puff pastry.",
+      "ingredientCues": [
+        "Herb-crusted single-bone lamb chop",
+        "celeriac fondant",
+        "lamb jus"
+      ]
+    },
+    {
+      "itemId": "d-hc5kkjlm",
+      "collection": "house",
+      "name": "Beef Fillet",
+      "category": "Entrées",
+      "src": "house/brennans/final-plates/d-hc5kkjlm-v1.webp",
+      "thumbnailSrc": "house/brennans/final-plates/d-hc5kkjlm-v1.thumb.webp",
+      "width": 615,
+      "height": 410,
+      "thumbnailWidth": 420,
+      "thumbnailHeight": 280,
+      "alt": "An unsliced round fillet of beef shown alone on an ivory plate to illustrate the cut.",
+      "platingNote": "Cut study only. Confirm portion, preparation, sauce and accompaniments at lineup.",
+      "ingredientCues": [
+        "Beef fillet"
       ]
     },
     {

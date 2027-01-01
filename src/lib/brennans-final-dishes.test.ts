@@ -14,7 +14,7 @@ const house = JSON.parse(readFileSync(OTHER && existsSync(OTHER) ? OTHER : resol
 
 /* The dishes that were plated: every dish of the pack but the holiday menus' own, the Thanksgiving Day
    menu's sixteen and the Christmas Eve Menu's twelve, which were filed from the printed page with no
-   plate (UNPLATED_SECTIONS). The 68 and the plate check hold for every plated dish, before either menu
+   plate (UNPLATED_SECTIONS). The 73 and the plate check hold for every plated dish, before either menu
    is in the pack, while it is served and once it is past. */
 const plated: Array<{ id: string; name: string; section: string }> = house.dishes.filter((dish: { section: string }) => !isUnplated(dish));
 const unplated: Array<{ id: string; name: string; section: string }> = house.dishes.filter((dish: { section: string }) => isUnplated(dish));
@@ -27,10 +27,10 @@ describe('Brennan final presentations', () => {
 		].sort();
 		expect(brennansFinalDishes.map(finalDishKey).sort()).toEqual(expected);
 		expect(new Set(brennansFinalDishes.map(finalDishKey)).size).toBe(expected.length);
-		expect(brennansFinalDishes).toHaveLength(68);
+		expect(brennansFinalDishes).toHaveLength(73);
 		expect(FINAL_DISH_CAPTION).toContain('AI-generated');
 		expect(FINAL_DISH_CAPTION).toContain('chef-informed examples');
-		expect(plated).toHaveLength(68);
+		expect(plated).toHaveLength(73);
 		expect(Object.keys(FINAL_DISH_HOUSE_TO_FALL)).toHaveLength(8);
 		expect(new Set(Object.values(FINAL_DISH_HOUSE_TO_FALL)).size).toBe(8);
 		for (const dish of plated) expect(finalDishFor(house.id, dish.id), dish.name).toBeDefined();
@@ -46,6 +46,14 @@ describe('Brennan final presentations', () => {
 			expect(art.platingNote.length, art.name).toBeGreaterThan(25);
 			expect(art.ingredientCues.length, art.name).toBeGreaterThan(0);
 		}
+	});
+
+	it('keeps the two fish preparations distinct after the dinner change', () => {
+		const parcel = finalDishFor(house.id, 'd-szzugxzi')!;
+		expect(parcel.src).toContain('-v2.webp');
+		expect(JSON.stringify(parcel)).not.toMatch(/almond/i);
+		expect(finalDishFor(house.id, 'd-px8l7owr')?.ingredientCues.join(' ')).toMatch(/almond/i);
+		expect(finalDishFor(house.id, 'd-hc5kkjlm')?.ingredientCues).toEqual(['Beef fillet']);
 	});
 
 	it('draws no plate for the holiday menus, filed from their pages alone: Thanksgiving Day’s sixteen dishes, then Christmas Eve’s twelve', () => {
@@ -91,7 +99,7 @@ describe('Brennan final presentations', () => {
 
 	it('ships one unique bounded WebP pair per presentation, admitted to the loaded-art cache', () => {
 		const paths = brennansFinalDishes.flatMap(art => [art.src, art.thumbnailSrc]);
-		expect(new Set(paths).size).toBe(136);
+		expect(new Set(paths).size).toBe(146);
 		for (const art of brennansFinalDishes) {
 			expect(art.width / art.height).toBe(1.5);
 			expect(art.thumbnailWidth / art.thumbnailHeight).toBe(1.5);
