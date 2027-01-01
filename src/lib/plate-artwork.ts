@@ -39,7 +39,7 @@ export function mastheadArtworkUrl(src: string, base: string, documentUrl: strin
 		const url = new URL(src, document);
 		const root = `${base}/house/`;
 		if (url.origin !== document.origin || url.search || !url.pathname.startsWith(root)) return null;
-		if (!/^world-table-library-v[1-9]\d*(?:\.phone)?\.webp$/.test(url.pathname.slice(root.length))) return null;
+		if (!/^world-table-(?:library|scene-(?:library|study|courtyard|observatory))-v[1-9]\d*(?:\.phone)?\.webp$/.test(url.pathname.slice(root.length))) return null;
 		url.hash = '';
 		return url.href;
 	} catch {

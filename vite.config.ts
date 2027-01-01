@@ -248,7 +248,7 @@ export default defineConfig({
                         options: {
                             cacheName: 'oot-table-art-v1',
                             cacheableResponse: { statuses: [200] },
-                            expiration: { maxEntries: 4 }
+                            expiration: { maxEntries: 8 }
                         }
                     },
 					/**

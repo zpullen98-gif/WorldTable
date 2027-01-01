@@ -60,7 +60,7 @@
 		meal = $bindable(''),
 		openGroups = $bindable({}),
 		is86 = () => false,
-		canLink = false,
+		canLink = { codex: false, ledger: false },
 		onOpen,
 		onEdit,
 		showEdit = true,
@@ -77,7 +77,7 @@
 		openGroups?: Record<string, boolean>;
 		is86?: (id: string) => boolean;
 		/** The network is up or the room is installed: cross-room links may be drawn (wing-links.ts, rule 3). */
-		canLink?: boolean;
+		canLink?: { codex: boolean; ledger: boolean };
 		/** Open a card: its id, the rows it walks, and, from a tasting, the selector that finds the button again. */
 		onOpen: (id: string, list: readonly StudyRow[], from?: string) => void;
 		onEdit: () => void;
@@ -200,8 +200,8 @@
 
 	const drinks = $derived(current.cocktails.length);
 	const wines = $derived(current.wines.length);
-	const ledgerList = $derived(canLink ? roomListHref('ledger', base) : '');
-	const codexList = $derived(canLink ? roomListHref('codex', base) : '');
+	const ledgerList = $derived(canLink.ledger ? roomListHref('ledger', base) : '');
+	const codexList = $derived(canLink.codex ? roomListHref('codex', base) : '');
 	const roomOf = (kind: string) => (kind === 'wine' ? 'codex' : 'ledger') as 'codex' | 'ledger';
 	/* The Videos entry: every video the house names, by topic, the house's own first. A disclosure at
 	   the foot of the list, so the first screen stays the menu's. */
@@ -214,13 +214,13 @@
 	<header class="studyhead">
 		<div class="titlerow">
 			<!-- tabindex="-1": the page's jump row brings the menu to the top and puts the focus here. -->
-			<h2 id="study-h" tabindex="-1">The menu</h2>
+			<h2 id="study-h" tabindex="-1">Dishes</h2>
 			{#if showEdit}<button class="quiet studyedit" onclick={onEdit}>{say('editOff')}</button>{/if}
 		</div>
 		<!-- One line of facts with the progress on it: the first screen at 390 by
 		     844 is for the menu, not for sentences about it. -->
 		<p class="facts">
-			{(readOn ? say('read', { date: readOn }) + ' · ' : '') + servedCount + (servedCount === 1 ? ' dish' : ' dishes') + ' · '}<span class="progress"
+			{(readOn ? say('read', { date: readOn }) + ' · ' : '') + servedCount + (servedCount === 1 ? ' dish' : ' dishes') + ' served · '}<span class="progress"
 				>{progress.studied ? say('progress', { studied: progress.studied, total: progress.total, got: progress.got, again: progress.again }) : say('progressNone')}</span
 			>
 		</p>
@@ -252,7 +252,7 @@
 			<input type="search" bind:value={query} placeholder={say('findDish')} autocomplete="off" />
 		</label>
 		<div class="chiprow" bind:this={chipRow} role="group" aria-label="Sections">
-			<button class="chip sec" aria-pressed={!section} onclick={() => pick('')}>{say('all', { n: mealRows.length })}</button>
+			<button class="chip sec" aria-pressed={!section} onclick={() => pick('')}>{say('all', { n: mealRows.length })}{#if !meal && mealRows.length > servedCount} incl. past{/if}</button>
 			{#if menus.length && tastKey}
 				<button class="chip sec" aria-pressed={onTastings} onclick={() => pick(tastKey)}>{say('tastings')} {menus.length}</button>
 			{/if}
@@ -314,7 +314,7 @@
 			<h3 class="eyebrow" id="sg-elsewhere">{say('elsewhere')}</h3>
 			<ul>
 				{#each elsewhere as e (e.id)}
-					{@const href = canLink ? roomHref(roomOf(e.kind), e.id, base, current) : ''}
+					{@const href = canLink[roomOf(e.kind)] ? roomHref(roomOf(e.kind), e.id, base, current) : ''}
 					<li>
 						{#if href}
 							<a href={href}>{say('inRoom', { name: e.name, room: ROOM_NAMES[roomOf(e.kind)] })}</a>

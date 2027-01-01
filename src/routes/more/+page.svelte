@@ -66,15 +66,15 @@
 		</a>
 		<a class="door" href="{base}/coverage">
 			<span class="door-name">The coverage board</span>
-			<span class="door-line">Which stations you have done the work of, on this device.</span>
+			<span class="door-line">See which stations you have practised on this device.</span>
 		</a>
 	</nav>
 
 	<h2 class="group" id="m-tools">Tools</h2>
 	<nav class="quiet" aria-labelledby="m-tools">
-		<a class="door" href="{base}/menu/costing"><span class="door-name">Cost this menu</span><span class="door-line">What each plate costs once the bin is paid for, and what it earns.</span></a>
+		<a class="door" href="{base}/menu/costing"><span class="door-name">Cost this menu</span><span class="door-line">Compare food cost, waste and margin for each plate.</span></a>
 		<a class="door" href="{base}/menu/preps"><span class="door-name">Preps</span><span class="door-line">What the menu is built from, costed once.</span></a>
-		<a class="door" href="{base}/menu/prep-board"><span class="door-name">The prep board</span><span class="door-line">Count the walk-in, and the day back-times itself.</span></a>
+		<a class="door" href="{base}/menu/prep-board"><span class="door-name">The prep board</span><span class="door-line">Use stock counts and service time to schedule prep.</span></a>
 		<a class="door" href="{base}/menu/waste"><span class="door-name">The waste log</span><span class="door-line">What went in the bin, and why. Venue-wide, never by person.</span></a>
 		<a class="door" href="{base}/menu/producers"><span class="door-name">Producers</span><span class="door-line">The house's suppliers and the story a server can tell.</span></a>
 		<a class="door" href="{base}/menu/guest"><span class="door-name">The guest menu</span><span class="door-line">The menu as a guest reads it, ready to print.</span></a>

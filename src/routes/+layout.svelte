@@ -288,6 +288,9 @@
 		return null;
 	});
 
+	const scene = $derived(owner === '/menu' ? 'courtyard' : owner === '/flashcards' ? 'study' :
+		owner === '/more' ? 'observatory' : 'library');
+
 	function isActive(href: string) {
 		return owner === href;
 	}
@@ -364,11 +367,17 @@
 
 <div id="oot-service-slot" data-print="hide"></div>
 
-<header class="house-masthead" class:house-home={path === '/'} class:house-working={path === '/menu'}>
+<header class="house-masthead" data-scene={scene} class:house-home={path === '/'} class:house-working={path === '/menu'}>
+    {#if path === '/'}
     <picture class="house-art" aria-hidden="true" data-print="hide">
         <source media="(max-width: 599px)" srcset="{base}/house/world-table-library-v1.phone.webp" type="image/webp" width="768" height="512" />
         <img src="{base}/house/world-table-library-v1.webp" width="1536" height="1024" alt="" fetchpriority="high" decoding="async" />
     </picture>
+    {:else}
+        <picture class="house-art" aria-hidden="true" data-print="hide">
+            <img src="{base}/house/world-table-scene-{scene}-v1.webp" width="1536" height="240" alt="" fetchpriority="high" decoding="async" />
+        </picture>
+    {/if}
 	<div class="shell head-inner">
 		<div class="brand">
 			<!-- The site name is the page's h1 only on the index. On a recipe or a
@@ -828,44 +837,28 @@
         .head-inner { min-height: 150px; padding: 32px 20px 22px; }
         .house-masthead { min-height: 150px; }
         .house-masthead .brandline { font-size: clamp(1.6rem, 6.4vw, 2.25rem); }
-        .house-home .brandline { font-size: clamp(2rem, 8.5vw, 3rem); }
-        .house-home .head-inner { min-height: 440px; padding-top: 36px; }
-        .house-home .house-art img { object-position: 49% 62%; }
-        /* The Brennan's page is a working surface: keep its illustrated nameplate, while
-           the service controls and the first two dishes share the first screen.
-           The full welcome remains on Home; every touch target stays 44px. */
-        .house-working { min-height: 64px; }
-        .house-working .head-inner { min-height: 64px; padding-block: 9px; }
-        .house-working .brandline { margin: 0; font-size: 1.65rem; }
-        .house-working .brandline a { display: inline-flex; align-items: center; gap: .22em; min-height: 44px; }
-        /* Five words in one row at 390 and 375 (Brennan's, 17 Oct 2026), each
-           word whole and centred in a box at least 44 by 44 px. The rules
-           are the six-word bar's of 12 Oct, kept as they were: the tabs pad
-           2 px a side with no tracking at .64rem, the gaps are 4 px and the
-           right gutter 6 px, and the due pill leaves the line, a corner
-           badge placed over the tab's top padding, so its 26 px do not widen
-           Practise. Under 400 px the words are .6rem and the gaps 3 px.
-           MEASURED in Chromium on the built copy (17 Oct 2026, the house's
-           page with the due pill drawn, tests/brennans.spec.ts), not
-           estimated: at 375 and 390 alike the boxes are Home 44, Brennan's
-           61, Practise 51, Library 44 and More 44 wide, 46 tall (More 47),
-           in one row with no overflow; the four tab words run from x 60 to
-           269 (209 px), More sits at the right end (325 to 369 at 375, 340
-           to 384 at 390) with the 6 px gutter, so 56 px stand open between
-           Library and More at 375 and 71 at 390; the pill is 19 by 14, its
-           right edge 2 px past Practise. The 12 Oct estimate (Brennan's 62,
-           Practise 55) was close; the open space is what lifting the phone
-           words back towards .72rem would spend, a choice to offer the
-           owner, not part of this change. Below 375 the bar could wrap More
-           to a second line, as it always could; none of the fallbacks was
-           needed. */
-        .modetab { position: relative; padding-inline: 2px; min-width: 44px; text-align: center; font-size: .64rem; letter-spacing: 0; }
-        .modebar-inner { gap: 4px; padding-right: 6px; }
-        .pill { position: absolute; top: 2px; right: -2px; margin-left: 0; padding: 0 5px; line-height: 14px; }
+
     }
-    @media screen and (max-width: 399px) {
-        .modetab { font-size: .6rem; }
-        .modebar-inner { gap: 3px; }
+    @media screen {
+        .house-masthead:not(.house-home), .house-masthead:not(.house-home) .head-inner { min-height:clamp(110px,15.6vw,182px); }
+        .house-masthead:not(.house-home) .head-inner { padding:30px 12px 16px; }
+        .house-masthead:not(.house-home) .brandline { margin:0; line-height:1.22; text-shadow:0 2px 5px #000,0 0 12px #000; }
+        .house-masthead:not(.house-home) .brandline a { display:inline-flex;align-items:center;gap:.23em;min-height:44px; }
+        .house-masthead:not(.house-home) .house-art img { opacity:1; object-position:50% 50%; }
+        .house-masthead:not(.house-home)::after { background: radial-gradient(ellipse 40% 80% at 50% 54%,#06150eeb,transparent), linear-gradient(#03100963, #06130d29 50%,#0310098c); }
+        .modetab.on {font-weight:700;background:color-mix(in srgb,var(--turmeric) 10%,transparent)}
+    }
+    @media screen and (max-width:640px) {
+        .house-home .head-inner { min-height:clamp(230px,64vw,320px); padding:58px 14px 18px; }
+        .house-home .brandline { font-size:clamp(1.45rem,7vw,2.1rem); }
+        .house-masthead:not(.house-home) .brandline { font-size:clamp(1.17rem,5.5vw,1.58rem); }
+        .house-masthead[data-scene="study"]:not(.house-home) .house-art img {object-position:16% 50%}
+        .house-masthead[data-scene="observatory"]:not(.house-home) .house-art img {object-position:15% 50%}
+        .house-masthead[data-scene="courtyard"]:not(.house-home) .house-art img {object-position:38% 50%}
+        .house-masthead:not(.house-home)::after {background:linear-gradient(90deg,#06150e33,#06150ebf 38%,#06150ebf 62%,#06150e33),linear-gradient(transparent 77%,#06150d94)}
+        .modebar-inner {padding-inline:58px 5px;gap:1px;justify-content:space-evenly}
+        .modetab,.modetab.quiet { margin:0; position:relative; padding:17px 2px 10px; min-width:44px; min-height:47px; text-align:center;font-size:clamp(.62rem,2.82vw,.82rem);letter-spacing:0;text-transform:none }
+        .pill { position:absolute; top:2px; right:0; margin-left:0; padding:0 4px; line-height:14px; }
     }
     @media screen and (forced-colors: active) {
         .house-masthead { background: Canvas; border-color: CanvasText; min-height: auto; }

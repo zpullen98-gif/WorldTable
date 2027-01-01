@@ -818,12 +818,16 @@
 		{ id: 'fc-cuisine', title: 'Cuisine', rows: [...deckDoors(cuisineRows), ...cuisineQuiz], note: !czIndex ? cuisine.failed ? 'Cuisine could not open. Try loading the study material again.' : 'Opening Cuisine…' : !cuisineRows.length && !cuisineQuiz.length ? 'No Cuisine cards are written yet.' : '' },
 		{ id: 'fc-level', title: all ? 'Every level' : levelName, rows: [...deckDoors(levelRows), ...deckDoors(wordRows), ...levelQuiz], note: !deck ? deckFailed ? 'The Floor Deck could not open. Try loading it again below.' : 'Opening the Floor Deck…' : '' },
 		{ id: 'fc-hands', title: 'Hands on', rows: handsOn },
-		{ id: 'fc-test', title: all ? 'The level tests' : `The ${levelName} test`, rows: testRows.map(r => ({ ...r, test: true })) },
+		{ id: 'fc-test', title: all ? 'The level tests' : 'Level assessment', rows: testRows.map(r => ({ ...r, test: true })) },
 		{ id: 'fc-ref', title: 'Reference cards', rows: deckDoors(referenceRows) }
 	]);
 	const filteredGroups = $derived(groups.map(g => ({ ...g, rows: g.rows.filter(r => practiceMatches(practiceQuery, g.title, r.name, r.line)) })).filter(g => !practiceQuery.trim() || g.rows.length));
 	const matchCount = $derived(filteredGroups.reduce((n, g) => n + g.rows.length, 0));
-	function jumpGroup(id: string) {
+	let focusGroup = $state('fc-house');
+	const visibleGroups = $derived(practiceQuery.trim() || !focusGroup ? filteredGroups : filteredGroups.filter(g => g.id === focusGroup));
+	async function jumpGroup(id: string) {
+		focusGroup = id;
+		await tick();
 		const heading = document.getElementById(id);
 		heading?.focus({ preventScroll: true });
 		heading?.scrollIntoView({ block: 'start', behavior: 'instant' });
@@ -835,9 +839,10 @@
 	const canNarrow = $derived(!!fc && !fc.run && ((fc.deck === 'menu' || fc.deck.startsWith('menu:')) ? meals.length > 1 : (fc.deck.startsWith('deck:') || fc.deck.startsWith('cz:ch:')) && !all));
 
 	/* Back to the root lands where it was left, once the decks have drawn. */
-	export const snapshot: Snapshot<{ y: number; query: string }> = {
-		capture: () => ({ y: typeof window === 'undefined' ? 0 : window.scrollY, query: practiceQuery }),
+	export const snapshot: Snapshot<{ y: number; query: string; group: string }> = {
+		capture: () => ({ y: typeof window === 'undefined' ? 0 : window.scrollY, query: practiceQuery, group: focusGroup }),
 		restore: (v) => {
+			focusGroup = v.group ?? 'fc-house';
 			practiceQuery = v.query ?? '';
 			if (!fc) restoreScroll(v.y ?? 0, () => today.ready && !!deck);
 		}
@@ -855,6 +860,7 @@
 		<h1 tabindex="-1">Practise</h1>
 		<ScopeChip names={nameOf} {chosen} {all} onAll={setAll} onChoose={(n) => levels.choose(n)} />
 
+		<div class="daily-rounds">
 		<section class="dueblock" aria-labelledby="due-h">
 			<h2 class="group" id="due-h">Due today</h2>
 			{#if !dueNow}
@@ -879,6 +885,7 @@
 			<a class="chip go start" href="{base}/quizzes?quick=1">Start the quick quiz</a>
 		</section>
 
+		</div>
 		<div class="practice-finder">
 			<label for="practice-search">Find a deck or round</label>
 			<div class="finder-row">
@@ -886,11 +893,14 @@
 				{#if practiceQuery}<button class="chip" onclick={() => { practiceQuery = ''; document.getElementById('practice-search')?.focus(); }}>Clear search</button>{/if}
 			</div>
 			{#if practiceQuery.trim()}<p class="note" role="status">{matchCount} {matchCount === 1 ? 'deck or round' : 'decks and rounds'} found.</p>{/if}
+			{#if !practiceQuery.trim()}
 			<nav class="chips practice-jumps" aria-label="Practice sections">
-				{#each filteredGroups as group (group.id)}<button class="chip" onclick={() => jumpGroup(group.id)}>{group.title}</button>{/each}
+				{#each filteredGroups as group (group.id)}<button class="chip" aria-pressed={focusGroup === group.id} onclick={() => jumpGroup(group.id)}>{group.title}</button>{/each}
+				<button class="chip" aria-pressed={!focusGroup} onclick={() => focusGroup = ''}>All sections</button>
 			</nav>
+			{/if}
 		</div>
-		{#each filteredGroups as group (group.id)}
+		{#each visibleGroups as group (group.id)}
 			<section class="practice-group" aria-labelledby={group.id}>
 				<h2 class="group" id={group.id} tabindex="-1">{group.title}</h2>
 				{#if group.note}<p class="note" role="status">{group.note}</p>{/if}
@@ -1146,6 +1156,13 @@
 </div>
 
 <style>
+	.daily-rounds { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:12px; margin-top:12px }
+	.daily-rounds section { padding:14px; border:1px solid var(--line); background:var(--card); border-radius:var(--radius) }
+	.daily-rounds .group { margin:0 0 6px }
+	.practice-jumps .chip[aria-pressed="true"] {background:var(--turmeric-deep);color:var(--paper);box-shadow:inset 0 0 0 2px currentColor}
+	.practice-group nav.quiet {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:4px 16px}
+	.practice-group nav.quiet .door {min-width:0;overflow-wrap:anywhere;padding-block:10px}
+
 	.practice-finder { margin-top: 24px; padding-block: 18px; border-block: 1px solid var(--line); }
 	.practice-finder label { display: block; font-weight: 600; margin-bottom: 8px; }
 	.finder-row { display: flex; flex-wrap: wrap; gap: 8px; }

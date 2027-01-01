@@ -55,20 +55,6 @@
 </script>
 
 <div class="home">
-	<div class="welcome">
-		<p aria-live="polite">{due?.line ?? 'Choose a level or continue your study.'}</p>
-		<a class="chip go" href="{base}/level/{chosen}#today">Today's study · {nameOf(chosen)}</a>
-		<form action="{base}/level/{chosen}" method="get" role="search" data-sveltekit-reload>
-			<input name="q" type="search" required minlength="2" placeholder="Search lessons, dishes and terms" aria-label="Search lessons, dishes and terms" />
-			<button class="chip">Search</button>
-		</form>
-		<a class="guide" href="{base}/more#learning">How to use the Table</a>
-		{#if levels.failed}
-			<p class="note" role="status">The material used to show your progress could not load. Your saved record is unchanged.</p>
-			<button class="chip" onclick={() => void levels.load()}>Try loading progress again</button>
-			<button class="chip" onclick={() => window.location.reload()}>Reload study material</button>
-		{/if}
-	</div>
 	<section class="levels" aria-label="Levels">
 		{#each LEVEL_KEYS as n (n)}
 			{@const on = ready && chosen === n}
@@ -84,6 +70,20 @@
 			</a>
 		{/each}
 	</section>
+	<div class="welcome">
+		<p aria-live="polite">{due?.line ?? 'Choose a level or continue your study.'}</p>
+		<a class="chip go" href="{base}/level/{chosen}#today">Today's study · {nameOf(chosen)}</a>
+		<form action="{base}/level/{chosen}" method="get" role="search" data-sveltekit-reload>
+			<input name="q" type="search" required minlength="2" placeholder="Search lessons, dishes and terms" aria-label="Search lessons, dishes and terms" />
+			<button class="chip">Search</button>
+		</form>
+		<a class="guide" href="{base}/more#learning">How to use the Table</a>
+		{#if levels.failed}
+			<p class="note" role="status">The material used to show your progress could not load. Your saved record is unchanged.</p>
+			<button class="chip" onclick={() => void levels.load()}>Try loading progress again</button>
+			<button class="chip" onclick={() => window.location.reload()}>Reload study material</button>
+		{/if}
+	</div>
 </div>
 
 <style>
@@ -94,7 +94,7 @@
 		margin: 0 auto;
 		padding-inline: 20px;
 	}
-	.welcome { margin-bottom: 22px; max-width: var(--measure); }
+	.welcome { margin: 20px auto 0; max-width: var(--measure); }
 	.welcome p { margin: 0 0 14px; font-size: var(--t-body); line-height: 1.6; color: var(--ink-soft); }
 	.guide { display: inline-flex; align-items: center; min-height: 44px; margin-inline-start: 12px; }
 
@@ -140,7 +140,7 @@
     @media screen {
         .home { padding-top: 28px; padding-bottom: 30px; }
         .levels { gap: 18px; }
-        .level { min-height: 88px; padding: 24px 22px; justify-content: center; border-color: var(--house-frame); background: var(--house-panel); box-shadow: var(--house-inset), var(--shadow-card); border-radius: 2px; }
+        .level { min-height: 88px; padding: 24px 22px; justify-content: center; text-align:center; border-color: var(--house-frame); background: var(--house-panel); box-shadow: var(--house-inset), var(--shadow-card); border-radius: 2px; }
         .level::after { content: ''; position: absolute; right: 12px; bottom: 12px; width: 16px; height: 16px; border-right: 1px solid var(--turmeric-deep); border-bottom: 1px solid var(--turmeric-deep); opacity: .7; pointer-events: none; }
         .level.on { border-color: var(--turmeric-deep); box-shadow: var(--house-inset), 0 8px 26px #0001; }
         .lv-name { font-family: var(--house-display); font-size: 1rem; line-height: 1.45; color: var(--turmeric-deep); }

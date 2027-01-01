@@ -22,7 +22,7 @@ describe('folio alternative text', () => {
 
 describe('responsive masthead artwork', () => {
 	const page = 'https://example.test/table/';
-	it.each(['world-table-library-v1.webp', 'world-table-library-v1.phone.webp'])(
+	it.each(['world-table-scene-courtyard-v1.webp', 'world-table-scene-study-v1.webp', 'world-table-library-v1.webp', 'world-table-library-v1.phone.webp'])(
 		'accepts the selected rendition %s without selecting the other', file => {
 			expect(mastheadArtworkUrl(`/table/house/${file}`, '/table', page)).toBe(`https://example.test/table/house/${file}`);
 		}

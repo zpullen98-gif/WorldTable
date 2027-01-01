@@ -103,14 +103,13 @@
 <div class="shell hub library">
 	<h1 tabindex="-1">Library</h1>
 	<ScopeChip names={nameOf} {chosen} {all} onAll={setAll} onChoose={(n) => levels.choose(n)} />
-	<p class="note libline">{all ? 'Reading for every level. Nothing here is graded.' : `Reading for ${levelName}. Nothing here is graded.`}</p>
-	<p class="note"><a href="{base}/more#learning">Find your next step in the learning guide</a>.</p>
+	<p class="note libline">Explore {all ? 'every level' : levelName} at your own pace. <a href="{base}/more#learning">Learning guide</a></p>
 
 	<nav class="quiet shelves" aria-label="The shelves">
 		<!-- The owner, 5 Oct 2026: the World Atlas of Recipes and the Lexicon are the first two shelves. -->
 		<a class="door" href={all ? `${base}/recipes` : `${base}/recipes?diff=${difficulty}`}>
 			<span class="door-name">The World Atlas of Recipes</span>
-			<span class="door-line">{recipeCount} recipes from every region of the world{all ? `, in ${TOTALS.chapters} chapters.` : `, the difficulty ${levelName} cooks at.`}</span>
+			<span class="door-line">{recipeCount} recipes {all ? `in ${TOTALS.chapters} chapters.` : `at ${levelName} level.`}</span>
 		</a>
 		<a class="door" href={all ? `${base}/lexicon` : `${base}/lexicon?level=${chosen}`}>
 			<span class="door-name">The Lexicon</span>
@@ -118,7 +117,7 @@
 		</a>
 		<!-- Cuisine and the Fieldbook live under Brennan's (17 October 2026) and are listed here as reading, their addresses unchanged. -->
 		<a class="door" href="{base}/cuisine" data-door="cuisine"><span class="door-name">Cuisine</span><span class="door-line">French and Creole cooking in depth: twelve chapters, the family tree and the roux ladder.</span></a>
-		<a class="door" href="{base}/foundations"><span class="door-name">The Kitchen Fieldbook</span><span class="door-line">Your culinary terms &amp; definitions, gathered from your training sheets. Every subject and level is open.</span></a>
+		<a class="door" href="{base}/foundations"><span class="door-name">The Kitchen Fieldbook</span><span class="door-line">Look up terms from your training sheets across all levels.</span></a>
 		{#if all}
 			{#each LEVEL_KEYS as n (n)}
 				<a class="door" href="{base}/level/{n}/read"><span class="door-name">What {nameOf(n)} asks</span><span class="door-line">The readers for {nameOf(n)}, one per subject.</span></a>
@@ -152,9 +151,9 @@
 			<span><span class="door-name">Illustrated kitchen studies</span><span class="door-line">{TEACHING_FOLIOS.length} companion studies · ingredients, cooking and the Brennan’s menu.</span></span>
 		</a>
 		<a class="door" href="{base}/menu?view=plates"><span class="door-name">Brennan’s Final Plates</span><span class="door-line">Study the finished dishes, recognise their ingredients and open the matching lesson or drill.</span></a>
-		<a class="door" href="{base}/service"><span class="door-name">Service</span><span class="door-line">The service track: the words of the floor, module by module.</span></a>
-		<a class="door" href="{base}/palate"><span class="door-name">The repair table</span><span class="door-line">Too flat, too salty, too sweet: the levers, gentlest first.</span></a>
-		<a class="door" href="{base}/safety"><span class="door-name">Food safety</span><span class="door-line">The numbers and the disciplines the guide states, and its gaps.</span></a>
+		<a class="door" href="{base}/service"><span class="door-name">Service</span><span class="door-line">Learn the language of dining room service, one module at a time.</span></a>
+		<a class="door" href="{base}/palate"><span class="door-name">The repair table</span><span class="door-line">Diagnose a seasoning problem and try the smallest adjustment first.</span></a>
+		<a class="door" href="{base}/safety"><span class="door-name">Food safety</span><span class="door-line">Review temperatures, handling and the limits of this guide.</span></a>
 	</nav>
 
 	<h2 class="group" id="videos-h">Videos</h2>

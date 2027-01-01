@@ -1585,10 +1585,10 @@
 				<section class="house-reference" aria-labelledby="reference-h"><h2 id="reference-h">The house, at your fingertips</h2><p class="workspace-intro">Look up the house's words, service principles and common questions. Open only the reference you need.</p>
 					{#if hasProducers}<a class="reference-door" href="{base}/menu?view=producers"><b>Producers</b><span>Who makes it, where it comes from and the dishes it belongs to.</span></a>{/if}
 					<HouseLists mode="study" />
-					<p class="next-step"><a href="{base}/menu?view=rehearse">Put it into practice with Service rehearsal</a></p>
+					<p class="next-step"><a href="{base}/menu?view=rehearse">Rehearse a guest conversation</a></p>
 				</section>
 			{:else}
-				<p class="menu-routine"><b>One dish at a time.</b> Choose a section, open a dish, learn its ingredients and describe it aloud. Then use its practice cards.</p>
+
 				<StudyMenu
 					{current}
 					{latest}
@@ -1598,7 +1598,7 @@
 					bind:openGroups
 					showResources={false}
 					is86={(id) => house.is86(id)}
-					canLink={roomsOpen.codex || roomsOpen.ledger}
+					canLink={roomsOpen}
 					onOpen={openCard}
 					onEdit={editAll}
 					showEdit={false}
@@ -1943,7 +1943,7 @@
 	.collections { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 8px; }
 	.collections .chip { min-height: 44px; font: inherit; color: var(--ink); }
 	.collections .chip[aria-current] { border-color: var(--turmeric-deep); font-weight: 600; }
-	.menu-routine, .workspace-intro { max-width: 68ch; line-height: 1.55; color: var(--ink-soft); margin: 12px 0 18px; }
+	.workspace-intro { max-width: 68ch; line-height: 1.55; color: var(--ink-soft); margin: 12px 0 18px; }
 	.house-reference h2 { font: 500 var(--t-h2)/1.2 var(--display); margin: 20px 0 10px; }
 	.reference-door { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; min-height: 48px; padding: 14px 18px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--card); color: var(--ink); text-decoration: none; }
 	.reference-door span { color: var(--ink-soft); }

@@ -19,16 +19,15 @@
 
 <section class="learning-guide" aria-labelledby="learning">
 	<h2 class="group" id="learning" tabindex="-1">How to use the Table</h2>
-	<p class="intro">A little recall, one clear explanation, then a practical application. You can choose any level and return whenever you need a refresher.</p>
 	<ol class="routine">
 		<li><b>Recall.</b> Open <a href="{base}/level/{chosen}#today">Today's study</a> and try a short round before looking at the answers.</li>
-		<li><b>Understand.</b> Open the lesson behind a missed card. Name the ingredient, method and result in plain English.</li>
+		<li><b>Understand.</b> Read the lesson behind a missed card. Name the ingredient, method and result in plain English.</li>
 		<li><b>Apply.</b> Describe one dish aloud as if speaking to a guest, or cook a suitable recipe and check its result.</li>
 	</ol>
 
 	<details class="guide-panel" bind:open={open.panels.journeys}>
 		<summary>Six kitchen-to-tableside study journeys</summary>
-		<p class="intro">Start with any cards due, then take one unread lesson. Say the guest line from memory and check it against the lesson. Mark it read to move on. A new card opens with its answer. Choose Test yourself, say it unaided, then flip to grade.</p>
+		<p class="intro">Choose a skill below. Each path takes you from a lesson to a guest conversation. On a new card, choose Test yourself before checking the answer.</p>
 		<div class="journeys">
 			{#each learningJourneys as journey (journey.id)}
 				<details class="journey" bind:open={open.journeys[journey.id]}>
