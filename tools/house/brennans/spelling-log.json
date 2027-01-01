@@ -1,6 +1,6 @@
 {
 	"about": "Every string the spelling map changed while building the Brennan's house: the research writes British English and the house is American, so each British form became its American spelling.",
-	"count": 937,
+	"count": 960,
 	"changes": [
 		{
 			"path": "model.dishes[1].lines.s45",
@@ -226,8 +226,8 @@
 		},
 		{
 			"path": "model.dishes[66].kept[0].a",
-			"before": "Lamb Shank en Croûte is the lamb on our Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nDaube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until a fork turns it. Lamb shank is a working cut from the lower leg, full of connective tissue, and hours of slow, moist heat melt that sinew into gelatin, so the meat turns tender and deeply flavoured. En croûte, ahn KROOT, means in a crust, and here it is puff pastry, which bakes up flaky and crisp around the lamb. With it comes the jus, ZHOO, a spiced lamb jus scented with star anise, orange and a touch of cinnamon.\n\nWhat the guest gets is soft, savoury lamb inside a crisp shell, and a sauce that smells of fall without heat. The sheet does not say whether the bone comes to the table inside the pastry or how the meat is arranged, so learn the build at lineup before you explain how to eat it. I'd pour the Durban Beaumes-de-Venise, a Southern Rhône red with ripe fruit and warm spice for the jus.",
-			"after": "Lamb Shank en Croûte is the lamb on our Fall 2026 dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nDaube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until a fork turns it. Lamb shank is a working cut from the lower leg, full of connective tissue, and hours of slow, moist heat melt that sinew into gelatin, so the meat turns tender and deeply flavored. En croûte, ahn KROOT, means in a crust, and here it is puff pastry, which bakes up flaky and crisp around the lamb. With it comes the jus, ZHOO, a spiced lamb jus scented with star anise, orange and a touch of cinnamon.\n\nWhat the guest gets is soft, savory lamb inside a crisp shell, and a sauce that smells of fall without heat. The sheet does not say whether the bone comes to the table inside the pastry or how the meat is arranged, so learn the build at lineup before you explain how to eat it. I'd pour the Durban Beaumes-de-Venise, a Southern Rhône red with ripe fruit and warm spice for the jus.",
+			"before": "Lamb Shank en Croûte is the braised lamb on our dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nDaube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until a fork turns it. Lamb shank is a working cut from the lower leg, full of connective tissue, and hours of slow, moist heat melt that sinew into gelatin, so the meat turns tender and deeply flavoured. En croûte, ahn KROOT, means in a crust, and here it is puff pastry, which bakes up flaky and crisp around the lamb. With it comes the jus, ZHOO, a spiced lamb jus scented with star anise, orange and a touch of cinnamon.\n\nWhat the guest gets is soft, savoury lamb inside a crisp shell, and a sauce that smells of fall without heat. The sheet does not say whether the bone comes to the table inside the pastry or how the meat is arranged, so learn the build at lineup before you explain how to eat it. I'd pour the Durban Beaumes-de-Venise, a Southern Rhône red with ripe fruit and warm spice for the jus.",
+			"after": "Lamb Shank en Croûte is the braised lamb on our dinner menu; the sheet prints no price, so ask a manager before you quote one.\n\nDaube, DOHB, is the slow braise of Provence: meat cooked gently in wine and aromatics until a fork turns it. Lamb shank is a working cut from the lower leg, full of connective tissue, and hours of slow, moist heat melt that sinew into gelatin, so the meat turns tender and deeply flavored. En croûte, ahn KROOT, means in a crust, and here it is puff pastry, which bakes up flaky and crisp around the lamb. With it comes the jus, ZHOO, a spiced lamb jus scented with star anise, orange and a touch of cinnamon.\n\nWhat the guest gets is soft, savory lamb inside a crisp shell, and a sauce that smells of fall without heat. The sheet does not say whether the bone comes to the table inside the pastry or how the meat is arranged, so learn the build at lineup before you explain how to eat it. I'd pour the Durban Beaumes-de-Venise, a Southern Rhône red with ripe fruit and warm spice for the jus.",
 			"words": [
 				"flavoured",
 				"savoury"
@@ -290,6 +290,162 @@
 			]
 		},
 		{
+			"path": "model.dishes[105].kept[1].a",
+			"before": "“Our Lobster Louie brings sweet claw and knuckle meat together with avocado, egg and frisée.” If you enjoy a seafood salad with a little richness, the avocado and egg make this a lovely way to start. For a still white, Albariño echoes the lobster with a salty finish and picks up the tang of the dressing. Willamette Valley sparkling wine gives a clean finish after avocado. A dry, fruity centre keeps the bitter frisée in proportion.",
+			"after": "“Our Lobster Louie brings sweet claw and knuckle meat together with avocado, egg and frisée.” If you enjoy a seafood salad with a little richness, the avocado and egg make this a lovely way to start. For a still white, Albariño echoes the lobster with a salty finish and picks up the tang of the dressing. Willamette Valley sparkling wine gives a clean finish after avocado. A dry, fruity center keeps the bitter frisée in proportion.",
+			"words": [
+				"centre"
+			]
+		},
+		{
+			"path": "model.dishes[105].pairing.whyThisWine",
+			"before": "Willamette Valley sparkling wine gives a clean finish after avocado. A dry, fruity centre keeps the bitter frisée in proportion.",
+			"after": "Willamette Valley sparkling wine gives a clean finish after avocado. A dry, fruity center keeps the bitter frisée in proportion.",
+			"words": [
+				"centre"
+			]
+		},
+		{
+			"path": "model.dishes[105].bottles.splurge.why",
+			"before": "Mature grand cru Chablis can give savoury depth for the knuckle and cut for the dressing. Check condition.",
+			"after": "Mature grand cru Chablis can give savory depth for the knuckle and cut for the dressing. Check condition.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[106].kept[0].a",
+			"before": "Classic trout amandine often has browned butter. This sheet specifies preserved lemon butter. In North African cookery salt cures the rind. Chef Kevin describes a salt and sugar cure. The blanched vegetables give a mild backdrop to two almond textures. Salt and a slight bitterness in the rind matter as much as acidity.\n\nMarconas are a Spanish almond variety prized for sweetness and a buttery bite. The crumble spreads that flavour across the fillet. Green beans and parsley oil give a fresh herbal accent while potatoes take up the sauce. Taste the rind separately if possible. A little brine can flatter ripe fruit in the wine, but a strongly toasted Chardonnay may emphasise bitterness. Chardonnay matches the butter while its citrus follows the preserved rind.",
+			"after": "Classic trout amandine often has browned butter. This sheet specifies preserved lemon butter. In North African cookery salt cures the rind. Chef Kevin describes a salt and sugar cure. The blanched vegetables give a mild backdrop to two almond textures. Salt and a slight bitterness in the rind matter as much as acidity.\n\nMarconas are a Spanish almond variety prized for sweetness and a buttery bite. The crumble spreads that flavor across the fillet. Green beans and parsley oil give a fresh herbal accent while potatoes take up the sauce. Taste the rind separately if possible. A little brine can flatter ripe fruit in the wine, but a strongly toasted Chardonnay may emphasize bitterness. Chardonnay matches the butter while its citrus follows the preserved rind.",
+			"words": [
+				"flavour",
+				"emphasise"
+			]
+		},
+		{
+			"path": "model.dishes[107].kept[0].a",
+			"before": "Vadouvan reflects exchange between southern India and French kitchens. U-10 is a size grade meaning fewer than ten scallops per pound. The portion here is three. Separate fragrance from heat. Vadouvan often includes alliums, cumin, mustard, turmeric and fenugreek. Chili oil can change the finish independently. Verify the actual blend.\n\nThink about the cauliflower twice. The purée carries the butter and makes a soft contrast with the granola. Roasting the second portion develops a sweeter flavour that echoes brown butter. Try a bite with the chili oil before talking about heat. Ask whether a guest who requests a gentle dish is sensitive to chili, smoke or the flavour of curry itself. A little sweetness softens the chili while Riesling acidity resets the palate after brown butter.",
+			"after": "Vadouvan reflects exchange between southern India and French kitchens. U-10 is a size grade meaning fewer than ten scallops per pound. The portion here is three. Separate fragrance from heat. Vadouvan often includes alliums, cumin, mustard, turmeric and fenugreek. Chili oil can change the finish independently. Verify the actual blend.\n\nThink about the cauliflower twice. The purée carries the butter and makes a soft contrast with the granola. Roasting the second portion develops a sweeter flavor that echoes brown butter. Try a bite with the chili oil before talking about heat. Ask whether a guest who requests a gentle dish is sensitive to chili, smoke or the flavor of curry itself. A little sweetness softens the chili while Riesling acidity resets the palate after brown butter.",
+			"words": [
+				"flavour",
+				"flavour"
+			]
+		},
+		{
+			"path": "model.dishes[107].pairing.palate",
+			"before": "Taste the scallop without chili, then with it. Heat can make alcohol more obvious and fruit harder to find. Check the balance in the glass before describing sweetness. Roasted cauliflower and pecan favour a wine with some breadth.",
+			"after": "Taste the scallop without chili, then with it. Heat can make alcohol more obvious and fruit harder to find. Check the balance in the glass before describing sweetness. Roasted cauliflower and pecan favor a wine with some breadth.",
+			"words": [
+				"favour"
+			]
+		},
+		{
+			"path": "model.dishes[108].parts.taste",
+			"before": "savoury lamb, fresh herbs and melting celery root",
+			"after": "savory lamb, fresh herbs and melting celery root",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[108].why",
+			"before": "Fondant here describes the vegetable technique. The browned face brings sweetness and the stock seasons the centre as it softens.",
+			"after": "Fondant here describes the vegetable technique. The browned face brings sweetness and the stock seasons the center as it softens.",
+			"words": [
+				"centre"
+			]
+		},
+		{
+			"path": "model.dishes[108].kept[0].a",
+			"before": "Course three on the dinner tasting. The à la carte lamb is a shank daube in puff pastry with spiced jus. Keep the cuts, sauces and service notes separate. Fondant here describes the vegetable technique. The browned face brings sweetness and the stock seasons the centre as it softens.\n\nWhen a guest asks about celeriac, start with celery root. The cooking liquid gives it savoury depth, while browning one side adds a sweet roasted note. In a four course sequence the single chop has a particular job. It introduces meat and jus after the cool tuna without making the next chocolate course feel too heavy. Keep the red in the same proportion. Pinot Noir gives the chop a savoury red partner with enough acidity for the fondant.",
+			"after": "Course three on the dinner tasting. The à la carte lamb is a shank daube in puff pastry with spiced jus. Keep the cuts, sauces and service notes separate. Fondant here describes the vegetable technique. The browned face brings sweetness and the stock seasons the center as it softens.\n\nWhen a guest asks about celeriac, start with celery root. The cooking liquid gives it savory depth, while browning one side adds a sweet roasted note. In a four course sequence the single chop has a particular job. It introduces meat and jus after the cool tuna without making the next chocolate course feel too heavy. Keep the red in the same proportion. Pinot Noir gives the chop a savory red partner with enough acidity for the fondant.",
+			"words": [
+				"centre",
+				"savoury",
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[108].kept[2].a",
+			"before": "Asked: What is the vegetable with the chop?\n\nAnswer: It’s celery root. We brown one side and cook it slowly in butter and stock until the centre is tender. That’s what fondant means here.\n\nAsked: Can I order the chop instead of the pastry dish?\n\nAnswer: The chop is on the dinner tasting. I’ll check with the kitchen before offering a separate order or a substitution.",
+			"after": "Asked: What is the vegetable with the chop?\n\nAnswer: It’s celery root. We brown one side and cook it slowly in butter and stock until the center is tender. That’s what fondant means here.\n\nAsked: Can I order the chop instead of the pastry dish?\n\nAnswer: The chop is on the dinner tasting. I’ll check with the kitchen before offering a separate order or a substitution.",
+			"words": [
+				"centre"
+			]
+		},
+		{
+			"path": "model.dishes[108].pairing.why",
+			"before": "Pinot Noir gives the chop a savoury red partner with enough acidity for the fondant.",
+			"after": "Pinot Noir gives the chop a savory red partner with enough acidity for the fondant.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[108].pairing.palate",
+			"before": "Try the jus first. Its savoury intensity can strip fruit from a severe red. The chop and butter soften the impression of grip. Fresh acidity also keeps the root vegetable distinctive.",
+			"after": "Try the jus first. Its savory intensity can strip fruit from a severe red. The chop and butter soften the impression of grip. Fresh acidity also keeps the root vegetable distinctive.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[108].pairing.stepUp",
+			"before": "Graillot Crozes-Hermitage adds a peppery, savoury accent to the herbs and enough depth for the jus.",
+			"after": "Graillot Crozes-Hermitage adds a peppery, savory accent to the herbs and enough depth for the jus.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[108].bottles.splurge.why",
+			"before": "Mature Syrah can bring savoury length to the jus. Check condition and sediment.",
+			"after": "Mature Syrah can bring savory length to the jus. Check condition and sediment.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[109].parts.taste",
+			"before": "a tender, relatively lean cut with mild beef flavour",
+			"after": "a tender, relatively lean cut with mild beef flavor",
+			"words": [
+				"flavour"
+			]
+		},
+		{
+			"path": "model.dishes[109].kept[1].a",
+			"before": "“Our dinner steak is beef filet, a tender cut from the tenderloin.” The filet is a tender, lean choice. I’ll check tonight’s preparation and accompaniments for you. Damien Martin Pinot Noir offers lighter tannin and fresh red fruit for a delicate preparation. Moulin d’Issan offers a savoury red profile without making a powerful young Cabernet the default for a lean cut. Confirm the sauce.",
+			"after": "“Our dinner steak is beef filet, a tender cut from the tenderloin.” The filet is a tender, lean choice. I’ll check tonight’s preparation and accompaniments for you. Damien Martin Pinot Noir offers lighter tannin and fresh red fruit for a delicate preparation. Moulin d’Issan offers a savory red profile without making a powerful young Cabernet the default for a lean cut. Confirm the sauce.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[109].pairing.whyThisWine",
+			"before": "Moulin d’Issan offers a savoury red profile without making a powerful young Cabernet the default for a lean cut. Confirm the sauce.",
+			"after": "Moulin d’Issan offers a savory red profile without making a powerful young Cabernet the default for a lean cut. Confirm the sauce.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[109].pairing.stepUp",
+			"before": "La Tour de Mons gives a Margaux option for a guest seeking more depth with a savoury sauce.",
+			"after": "La Tour de Mons gives a Margaux option for a guest seeking more depth with a savory sauce.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
+			"path": "model.dishes[109].bottles.classic.why",
+			"before": "Margaux offers fragrance and structure for a more savoury finish.",
+			"after": "Margaux offers fragrance and structure for a more savory finish.",
+			"words": [
+				"savoury"
+			]
+		},
+		{
 			"path": "model.wines[0].lines.sale",
 			"before": "Our house Champagne is an Extra Brut from Piper-Heidsieck labelled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Bloody Bull Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
 			"after": "Our house Champagne is an Extra Brut from Piper-Heidsieck labeled for Brennan's, very dry, with citrus, brioche and fine bubbles. It is our first pick with the Bloody Bull Oysters, the Turtle Soup and the Eggs Hussarde, so start the table by the glass.",
@@ -335,6 +491,22 @@
 			"after": "All Syrah from fifty year old vines on two parcels beside Châteauneuf-du-Pape, nine kilometers from Orange, farmed organically without certification; unusual in the south, where Grenache usually leads.",
 			"words": [
 				"kilometres"
+			]
+		},
+		{
+			"path": "model.wines[17].serviceNote",
+			"before": "Previous dinner pairing. Check the current wine programme at lineup. The record keeps the 2021 the menu of 3 October printed; the Dinner Pairing Wines sheet of 22 November 2026 prints no vintage, so confirm the year at lineup. For the 2021, two retailers print the same blend: 83 percent Cabernet Sauvignon, 7 percent Cabernet Franc, 6 percent Petit Verdot and 4 percent Merlot.",
+			"after": "Previous dinner pairing. Check the current wine program at lineup. The record keeps the 2021 the menu of 3 October printed; the Dinner Pairing Wines sheet of 22 November 2026 prints no vintage, so confirm the year at lineup. For the 2021, two retailers print the same blend: 83 percent Cabernet Sauvignon, 7 percent Cabernet Franc, 6 percent Petit Verdot and 4 percent Merlot.",
+			"words": [
+				"programme"
+			]
+		},
+		{
+			"path": "model.wines[19].serviceNote",
+			"before": "Previous dinner pairing. Check the current wine programme at lineup. The producer’s current nonvintage Reserva page lists 80 percent Grenache Noir, 15 percent Grenache Gris and 5 percent Carignan. These are current cuvée figures, not confirmation of the restaurant bottle’s lot. Confirm the release and tasting pour at lineup.",
+			"after": "Previous dinner pairing. Check the current wine program at lineup. The producer’s current nonvintage Reserva page lists 80 percent Grenache Noir, 15 percent Grenache Gris and 5 percent Carignan. These are current cuvée figures, not confirmation of the restaurant bottle’s lot. Confirm the release and tasting pour at lineup.",
+			"words": [
+				"programme"
 			]
 		},
 		{
@@ -406,8 +578,8 @@
 		},
 		{
 			"path": "model.wines[76].lines.sale",
-			"before": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savoury note of forest floor. It is the half bottle for the Blackened Tofu, its earthiness meeting the preserved shiitake.",
-			"after": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savory note of forest floor. It is the half bottle for the Blackened Tofu, its earthiness meeting the preserved shiitake.",
+			"before": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savoury note of forest floor. Consider it with Maggie’s Mushrooms and check the preparation before offering it.",
+			"after": "Bergstrom Reserve is Oregon Pinot Noir with more depth than its weight suggests: red cherry, cranberry and a savory note of forest floor. Consider it with Maggie’s Mushrooms and check the preparation before offering it.",
 			"words": [
 				"savoury"
 			]
@@ -522,6 +694,22 @@
 			"after": "Château Climens 2010 is the sweet spot bottle with the Lemon Tart: bin 192821, $200.\n\nBarsac is the village next to Sauternes in Bordeaux, on lower, limestone ground, and its sweet wines are known for a lifted freshness. Château Climens, klee-MAHNS, is a first growth of Barsac in the 1855 classification of sweet wines, farmed biodynamically. Unusually, it makes its wine from Sémillon alone. The grapes are picked by hand in several passes once noble rot has shriveled and concentrated them, and the wine is aged in oak.\n\nAt sixteen years it is deep gold. It tastes of candied lemon, apricot, pineapple, honey and saffron, sweet and rich, but with a freshness that keeps it lively.\n\nIt is on the list as a sweet wine of Bordeaux, and it suits the Lemon Tart because its citrus meets the yuzu and lemon jelly, and its honey loves the toasted meringue.",
 			"words": [
 				"shrivelled"
+			]
+		},
+		{
+			"path": "model.wines[275].serviceNote",
+			"before": "Previous dinner pairing. Check the current wine programme at lineup. Named on the Dinner Pairing Wines sheet of 22 November 2026, which prints no vintage and no price. Confirm the vintage and the label wording (Sylvaner or Sylvaner Réserve) at lineup. It is a pairing pour: ask the sommelier before offering a glass on its own.",
+			"after": "Previous dinner pairing. Check the current wine program at lineup. Named on the Dinner Pairing Wines sheet of 22 November 2026, which prints no vintage and no price. Confirm the vintage and the label wording (Sylvaner or Sylvaner Réserve) at lineup. It is a pairing pour: ask the sommelier before offering a glass on its own.",
+			"words": [
+				"programme"
+			]
+		},
+		{
+			"path": "model.wines[276].serviceNote",
+			"before": "Previous dinner pairing. Check the current wine programme at lineup. Named on the Dinner Pairing Wines sheet of 22 November 2026, which prints no vintage and no price and calls it a Grenache Blanc blend. The shares of the blend move a little by vintage, so confirm the year open at lineup. It is a pairing pour: ask the sommelier before offering a glass on its own.",
+			"after": "Previous dinner pairing. Check the current wine program at lineup. Named on the Dinner Pairing Wines sheet of 22 November 2026, which prints no vintage and no price and calls it a Grenache Blanc blend. The shares of the blend move a little by vintage, so confirm the year open at lineup. It is a pairing pour: ask the sommelier before offering a glass on its own.",
+			"words": [
+				"programme"
 			]
 		},
 		{

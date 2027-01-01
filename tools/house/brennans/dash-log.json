@@ -1,6 +1,6 @@
 {
 	"about": "Every string the dash pass changed while building the Brennan's house, before and after, for a person to read for a changed meaning; an entry with an override number is a string an overrides.json entry set, not the guide's.",
-	"count": 219,
+	"count": 212,
 	"changes": [
 		{
 			"path": "model.card.sources[0].title",
@@ -182,11 +182,6 @@
 			"before": "If you’d like a glass with it, Banyuls — a sweet red from the south of France — is a classic with chocolate and coffee. Otherwise, our chicory coffee is a natural match.",
 			"after": "If you’d like a glass with it, Banyuls, a sweet red from the south of France, is a classic with chocolate and coffee. Otherwise, our chicory coffee is a natural match.",
 			"override": 5372
-		},
-		{
-			"path": "model.dishes[6].pairing.serve",
-			"before": "Banyuls is the dinner tasting’s dessert pour — confirm it can be poured at breakfast before offering. 2–3 oz in a small dessert glass, slightly cool; offer coffee alongside.",
-			"after": "Banyuls is the dinner tasting’s dessert pour, confirm it can be poured at breakfast before offering. 2 to 3 oz in a small dessert glass, slightly cool; offer coffee alongside."
 		},
 		{
 			"path": "model.dishes[6].pairing.zeroProofText",
@@ -490,8 +485,8 @@
 		},
 		{
 			"path": "model.dishes[22].serviceNote",
-			"before": "Ask temperature — hanger is at its best medium-rare to medium. Eggs (runny yolk, béarnaise), dairy. Mild spice. Different plate from dinner’s Creole Hanger Steak — don’t mix them up.",
-			"after": "Ask temperature, hanger is at its best medium-rare to medium. Eggs (runny yolk, béarnaise), dairy. Mild spice. Different plate from dinner’s Creole Hanger Steak, don’t mix them up."
+			"before": "Ask temperature — hanger is at its best medium-rare to medium. Eggs (runny yolk, béarnaise), dairy. Mild spice. Different plate from dinner’s beef filet — don’t mix them up.",
+			"after": "Ask temperature, hanger is at its best medium-rare to medium. Eggs (runny yolk, béarnaise), dairy. Mild spice. Different plate from dinner’s beef filet, don’t mix them up."
 		},
 		{
 			"path": "model.dishes[22].pairing.sayIt",
@@ -577,13 +572,8 @@
 		},
 		{
 			"path": "model.dishes[25].description",
-			"before": "Banana leaf–wrapped Gulf fish, Louisiana crab, sorghum, Marcona almonds, Castelvetrano olives, tomato",
-			"after": "Banana leaf-wrapped Gulf fish, Louisiana crab, sorghum, Marcona almonds, Castelvetrano olives, tomato"
-		},
-		{
-			"path": "model.dishes[25].serviceNote",
-			"before": "Know today’s fish. Fish, shellfish (crab), tree nuts (Marcona almonds). Sorghum is gluten-free, but confirm the whole dish. Ask at lineup whether it’s opened at the table — if so, warn guests about the steam.",
-			"after": "Know today’s fish. Fish, shellfish (crab), tree nuts (Marcona almonds). Sorghum is gluten-free, but confirm the whole dish. Ask at lineup whether it’s opened at the table, if so, warn guests about the steam."
+			"before": "Banana leaf–wrapped Gulf fish, Louisiana crab, sorghum, Castelvetrano olives, tomato",
+			"after": "Banana leaf-wrapped Gulf fish, Louisiana crab, sorghum, Castelvetrano olives, tomato"
 		},
 		{
 			"path": "model.dishes[25].pairing.sayIt",
@@ -638,8 +628,8 @@
 		},
 		{
 			"path": "model.dishes[27].serviceNote",
-			"before": "Soy. Ask the kitchen whether it’s fully vegan — blackening is traditionally done with butter — and whether the rice grits use any stock. Rice is naturally gluten-free; confirm the spice blend and mushrooms. Moderate spice.",
-			"after": "Soy. Ask the kitchen whether it’s fully vegan, blackening is traditionally done with butter, and whether the rice grits use any stock. Rice is naturally gluten-free; confirm the spice blend and mushrooms. Moderate spice."
+			"before": "Past preparation. Offer a vegetarian option verbally after checking today’s dish and restrictions with the chef. Soy. Ask the kitchen whether it’s fully vegan — blackening is traditionally done with butter — and whether the rice grits use any stock. Rice is naturally gluten-free; confirm the spice blend and mushrooms. Moderate spice.",
+			"after": "Past preparation. Offer a vegetarian option verbally after checking today’s dish and restrictions with the chef. Soy. Ask the kitchen whether it’s fully vegan, blackening is traditionally done with butter, and whether the rice grits use any stock. Rice is naturally gluten-free; confirm the spice blend and mushrooms. Moderate spice."
 		},
 		{
 			"path": "model.dishes[27].pairing.sayIt",
@@ -740,11 +730,6 @@
 			"override": 128
 		},
 		{
-			"path": "model.dishes[42].pairing.serve",
-			"before": "Banyuls is the dinner tasting’s pour — confirm it’s available à la carte. Pour 2–3 oz in a small dessert glass, slightly cool, before the flambé begins.",
-			"after": "Banyuls is the dinner tasting’s pour, confirm it’s available à la carte. Pour 2 to 3 oz in a small dessert glass, slightly cool, before the flambé begins."
-		},
-		{
 			"path": "model.dishes[42].pairing.zeroProofText",
 			"before": "New Orleans–style coffee with chicory: roast and bitterness balance sweet cherries and ice cream.",
 			"after": "New Orleans-style coffee with chicory: roast and bitterness balance sweet cherries and ice cream."
@@ -774,12 +759,6 @@
 			"path": "model.dishes[46].parts.technique",
 			"before": "charred and caramelized, tarte Tatin–style",
 			"after": "charred and caramelized, tarte Tatin-style"
-		},
-		{
-			"path": "model.dishes[103].serviceNote",
-			"before": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question.  On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
-			"after": "The dinner page prints no allergen marks, and no asterisk, unlike the raw oysters this line replaces. Whether the oysters come raw or cooked is unconfirmed: if raw, give the consumer advisory (raw oysters carry risk, especially for guests who are pregnant, immunocompromised or have liver disease). Shellfish (oysters). Pork (the bacon). Togarashi is a chili blend; the seven spice blend carries sesame, seaweed and citrus peel, so confirm which it is. Whatever answers to the Bloody Bull is unconfirmed: if it is the house mix or beef bouillon, ask what is in them, since the pack does not say. Know the count per order. Confirm at lineup before answering any allergy or diet question. On the dinner tasting it is the first course, poured with Charles Lafitte Brut.",
-			"override": 11256
 		},
 		{
 			"path": "model.wines[0].sayIt",
@@ -1022,12 +1001,6 @@
 			"override": 10152
 		},
 		{
-			"path": "model.tastings[1].note",
-			"before": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged.  On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
-			"after": "Five courses. Wine pairing supplement $120, five 4 oz pours, as the menu of 29 November 2026 prints them: Charles Lafitte Brut Champagne NV with the oysters, Domaine Weinbach Sylvaner 2022 with the Tuna Crudo, Domaine du Vieux Lazaret Châteauneuf-du-Pape Grenache Blanc blend 2024 with the Redfish Bouillabaisse, Paul Hobbs Coombsville Napa Valley Cabernet Sauvignon 2021 with the duck and Domaine La Tour Vieille Reserva Banyuls NV with the Dark Chocolate Crémeux. The arc, said as the first pour lands: the pairing climbs from light to rich and ends sweet. Champagne wakes the table, a dry Sylvaner stays light with the tuna, and a full white Châteauneuf gives the fish its weight. A Napa Cabernet carries the duck, and the Banyuls closes with the chocolate. The Binwise list of 28 November carries none of these five as the menu prints them, so confirm each bottle and year at lineup before you name it. Open the Hobbs 30 to 60 minutes ahead; pour the Banyuls before the crémeux lands. The crémeux now prints pistachios. Read the printed card on shift. The pairing costs more than the food; do not apologize for it. The fourth course now prints Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts, as the menu of 13 December 2026 prints it; the Hobbs pour is unchanged. On 14 December 2026 the owner ruled that the raw oysters the tasting page of 13 December 2026 still prints as the first course (Served Raw, Preserved Fresno Chile Mignonette, Parsley) are gone: the first course is the Bloody Bull Oysters (Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi), and the Lafitte stays its pour, a dry Brut whose acidity and bubbles cut the bacon and whose small sweetness softens the togarashi.",
-			"override": 11254
-		},
-		{
 			"path": "model.terms[0].toGuest",
 			"before": "Eggs Hussarde is New Orleans’ answer to Eggs Benedict — with a red wine sauce as well as hollandaise.",
 			"after": "Eggs Hussarde is New Orleans’ answer to Eggs Benedict, with a red wine sauce as well as hollandaise."
@@ -1098,17 +1071,6 @@
 			"path": "model.mixUps[1].difference",
 			"before": "Turtle soup is 100% turtle meat with brown butter spinach, grated egg and aged Sherry — rich, dark and savory. The gumbo is seafood — shrimp, crab, oysters — with smoky andouille over popcorn rice. Both $13; the breakfast tasting offers either.",
 			"after": "Turtle soup is 100% turtle meat with brown butter spinach, grated egg and aged Sherry, rich, dark and savory. The gumbo is seafood, shrimp, crab, oysters, with smoky andouille over popcorn rice. Both $13; the breakfast tasting offers either."
-		},
-		{
-			"path": "model.mixUps[2].difference",
-			"before": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise — steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp — spicier, with no egg.",
-			"after": "The breakfast/lunch hanger ($41.00) is Creekstone Prime with smoked potato pavé, a sunny-side-up egg and béarnaise, steak and eggs. The dinner hanger ($45) has housemade Creole spice, Madeira-glazed broccolini, pepita persillade and chili crisp, spicier, with no egg.",
-			"override": 7237
-		},
-		{
-			"path": "model.mixUps[2].ask",
-			"before": "Mostly a matter of meal — at dinner, ask: “Do you enjoy a little heat? The chili crisp brings some.”",
-			"after": "Mostly a matter of meal, at dinner, ask: “Do you enjoy a little heat? The chili crisp brings some.”"
 		},
 		{
 			"path": "model.mustKnows[0].body",

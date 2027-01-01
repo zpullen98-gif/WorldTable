@@ -41,13 +41,13 @@ describe('the two tasting menus as printed', () => {
 	it('are two separate menus, breakfast then dinner, each with its price and its printed line', () => {
 		expect(tastingsShown(PACK).map((t) => t.name)).toEqual([BREAKFAST, DINNER]);
 		expect(breakfast.price).toBe('$80');
-		expect(dinner.price).toBe('$80');
+		expect(dinner.price).toBe('');
 		expect(breakfast.line).toBe('Celebrating 80 Years in 2026! Price includes tasting portions of each course and all drinks listed.');
-		expect(dinner.line).toBe('Celebrating 80 Years in 2026! Add Wine Pairing Supplement [4oz pours] $120');
+		expect(dinner.line).toContain('Four courses')
 		expect(breakfast.includesDrinks).toBe(true);
 		expect(breakfast.supplement).toBe('');
 		expect(dinner.includesDrinks).toBe(false);
-		expect(dinner.supplement).toBe('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
+		expect(dinner.supplement).toBe('');
 	});
 
 	it('print the breakfast courses in their exact order: the eye opener, then five courses, the second a choice of', () => {
@@ -84,32 +84,17 @@ describe('the two tasting menus as printed', () => {
 		for (const t of [breakfast, dinner]) for (const c of t.courses) if (c.pour) expect(c.pour.item, `${t.name} ${c.label}`).not.toBeNull();
 	});
 
-	it('print the dinner courses in their exact order, each with its printed line and a Suggested Pairing', () => {
-		expect(dinner.courses.map((c) => c.label)).toEqual(['First Course', 'Second Course', 'Third Course', 'Fourth Course', 'Fifth Course']);
+	it('shows the new four courses with study pairings on the dishes only', () => {
+		expect(dinner.courses.map((c) => c.label)).toEqual(['First Course', 'Second Course', 'Third Course', 'Fourth Course']);
 		expect(dinner.courses.map((c) => c.dishes.map((d) => d.name))).toEqual([
-			/* The owner's ruling of 14 December 2026: the raw oysters are past and the Bloody Bull Oysters open the dinner tasting. */
-			['Bloody Bull Oysters'],
-			['Tuna Crudo'],
-			['Redfish Bouillabaisse'],
-			['Roasted Rohan Duck Breast'],
-			['Dark Chocolate Crémeux']
+			['Bloody Bull Oysters'], ['Tuna Crudo'], ['Lamb and Celeriac'], ['Dark Chocolate Crémeux']
 		]);
-		expect(dinner.courses.every((c) => c.pourLabel === 'Suggested Pairing' && !c.choice && !c.drinkCourse)).toBe(true);
-		expect(dinner.courses.map((c) => c.pour!.item!.name)).toEqual([
-			/* The five pours of the Dinner Pairing Wines sheet of 22 November 2026: the second and third are new. */
-			'Charles Lafitte Brut Champagne NV',
-			'Domaine Weinbach Sylvaner',
-			'Domaine du Vieux Lazaret Châteauneuf-du-Pape Blanc',
-			'Paul Hobbs Coombsville Cabernet Sauvignon 2021',
-			'Domaine La Tour Vieille Banyuls Reserva NV'
-		]);
-		expect(dinner.courses.map((c) => c.printed)).toEqual([
-			['Grand Isle Jewels, Nueske’s Bacon Crumb, Togarashi'],
-			['Carrot-ginger Aguachile, Salsa Seca, Burnt Orange'],
-			['Fried Chickpea Panisse, Confit Fennel'],
-			['Cane Syrup-glazed Brûléed Satsuma, Candied Hazelnuts'],
-			['Lemon Olive Oil, Cocoa Nib Soil, Pistachios']
-		]);
+		expect(dinner.courses.every(c => !c.pour && c.printed.length === 1)).toBe(true);
+		for (const name of ['Bloody Bull Oysters','Tuna Crudo','Lamb and Celeriac','Dark Chocolate Crémeux','Gulf Fish Amandine','Lobster Louie','Scallop Vadouvan','Lamb Shank en Croûte','Beef Fillet','Redfish en Papillote']) {
+			const p = PACK.dishes.find(d => d.name === name)!.pairing!.value;
+			expect(PACK.wines.find(w => w.id === p.wineId)?.glass).toBeTruthy();
+			expect(Object.keys(p.bottles!).sort()).toEqual(['classic','half','splurge','value']);
+		}
 	});
 
 	it('write the printed slip correctly and carry no dash anywhere', () => {
@@ -128,9 +113,9 @@ describe('the meal filter, the section and the rows', () => {
 		expect(tastingsShown(PACK, 'Bubbles at Brennan’s')).toEqual([]);
 	});
 
-	it('leaves the five dishes only a tasting serves to their course, under the house\'s own section name', () => {
+	it('leaves the four dishes only a tasting serves to their course, under the house\'s own section name', () => {
 		const only = tastingOnlyIds(PACK);
-		expect(PACK.dishes.filter((d) => only.has(d.id)).map((d) => d.name).sort()).toEqual(['Dark Chocolate Crémeux', 'Gulf Shrimp & Grits', 'Redfish Bouillabaisse', 'Roasted Rohan Duck Breast', 'Tuna Crudo']);
+		expect(PACK.dishes.filter((d) => only.has(d.id)).map((d) => d.name).sort()).toEqual(['Dark Chocolate Crémeux', 'Gulf Shrimp & Grits', 'Lamb and Celeriac', 'Tuna Crudo']);
 		/* A dish a tasting serves that is also on the menu stays in the list. */
 		expect(only.has(idOf('Eggs Hussarde'))).toBe(false);
 		expect(tastingSection(PACK)).toBe('Tasting menus');
@@ -139,18 +124,18 @@ describe('the meal filter, the section and the rows', () => {
 
 	it('keeps on the list a course dish with no printed price that one of the house\'s own meals serves too', () => {
 		const h: House = JSON.parse(JSON.stringify(PACK));
-		const duck = h.dishes.find((d) => d.name === 'Roasted Rohan Duck Breast')!;
-		expect(tastingOnlyIds(h).has(duck.id)).toBe(true);
+		const chop = h.dishes.find((d) => d.name === 'Lamb and Celeriac')!;
+		expect(tastingOnlyIds(h).has(chop.id)).toBe(true);
 		/* Dinner beside Dinner tasting: the menu serves it, its price still to ask, so it is a row. */
-		duck.meals = ['Dinner', 'Dinner tasting'];
-		expect(tastingOnlyIds(h).has(duck.id)).toBe(false);
-		expect(studyRows(h, 'dish').some((r) => r.id === duck.id)).toBe(true);
+		chop.meals = ['Dinner', 'Dinner tasting'];
+		expect(tastingOnlyIds(h).has(chop.id)).toBe(false);
+		expect(studyRows(h, 'dish').some((r) => r.id === chop.id)).toBe(true);
 		/* A meal the house does not keep as its own (the tasting's name) changes nothing. */
-		duck.meals = ['Dinner tasting', 'Chef counter'];
-		expect(tastingOnlyIds(h).has(duck.id)).toBe(true);
+		chop.meals = ['Dinner tasting', 'Chef counter'];
+		expect(tastingOnlyIds(h).has(chop.id)).toBe(true);
 		/* Taken off its course it is no tasting dish at all, priced or not. */
-		for (const t of h.tastings) for (const c of t.courses) c.dishIds = c.dishIds.filter((id) => id !== duck.id);
-		expect(tastingOnlyIds(h).has(duck.id)).toBe(false);
+		for (const t of h.tastings) for (const c of t.courses) c.dishIds = c.dishIds.filter((id) => id !== chop.id);
+		expect(tastingOnlyIds(h).has(chop.id)).toBe(false);
 	});
 
 	it('walk a menu with Previous and Next in printed order, dishes and pours, every row filed under the menu', () => {
@@ -163,16 +148,16 @@ describe('the meal filter, the section and the rows', () => {
 		]);
 		expect(new Set(rows.map((r) => r.section))).toEqual(new Set([BREAKFAST]));
 		expect(rows.map((r) => r.kind)).toEqual(['cocktail', 'dish', 'dish', 'dish', 'cocktail', 'dish', 'wine', 'dish', 'wine', 'dish', 'cocktail']);
-		expect(tastingRows(PACK, dinner)).toHaveLength(10);
+		expect(tastingRows(PACK, dinner)).toHaveLength(4);
 		/* The list's own rows are unchanged: the dish's section, as before. */
 		expect(studyRows(PACK, 'dish').find((r) => r.name === 'Eggs Hussarde')!.section).toBe('Entrées');
 	});
 
 	it('say on a card where the tastings serve an item, the course as printed and the pour under its words', () => {
 		expect(tastingPlaces(PACK, idOf('Eggs Hussarde'))).toEqual([`On the ${BREAKFAST}: Third Course. Paired with Charles Lafitte Brut Champagne FR NV [4oz]`]);
-		expect(tastingPlaces(PACK, idOf('Bloody Bull Oysters'))).toEqual([`On the ${DINNER}: First Course. Suggested Pairing: Charles Lafitte Brut Champagne FR NV`]);
+		expect(tastingPlaces(PACK, idOf('Bloody Bull Oysters'))).toEqual([`On the ${DINNER}: First Course`]);
 		expect(tastingPlaces(PACK, idOf('Baked Apple'))).toEqual([`On the ${BREAKFAST}: First Course`]);
-		expect(tastingPlaces(PACK, idOf('Charles Lafitte Brut Champagne NV'))).toEqual([`Poured on the ${BREAKFAST}: Third Course`, `Poured on the ${DINNER}: First Course`]);
+		expect(tastingPlaces(PACK, idOf('Charles Lafitte Brut Champagne NV'))).toEqual([`Poured on the ${BREAKFAST}: Third Course`]);
 		expect(tastingPlaces(PACK, idOf('Brandy Milk Punch'))).toEqual([`Poured on the ${BREAKFAST}: Eye Opener Cocktail`]);
 		expect(pourPhrase('Paired with', 'X')).toBe('Paired with X');
 		expect(pourPhrase('Suggested Pairing', 'X')).toBe('Suggested Pairing: X');
@@ -193,14 +178,13 @@ describe('the meal filter, the section and the rows', () => {
 		expect(at(BREAKFAST, 'Turtle Soup')!.lines).toEqual(['Second Course, choice of Turtle Soup or Seafood Gumbo. Paired with Bloody Bull Cocktail']);
 		expect(at(BREAKFAST, 'World Famous Bananas Foster')!.lines).toEqual(['Fifth Course. Paired with Brennan’s Private Blend Congregation Coffee & Chicory']);
 		const oysters = at(DINNER, 'Bloody Bull Oysters')!;
-		/* The dinner pours read as the Dinner Pairing Wines sheet of 22 November 2026 names them. */
-		expect(oysters.lines).toEqual(['First Course. Suggested Pairing: Charles Lafitte Brut Champagne FR NV']);
-		expect(oysters.terms).toBe('Add Wine Pairing Supplement, 4 Ounce Wine Pours $120.00');
+		expect(oysters.lines).toEqual(['First Course']);
+		expect(oysters.terms).toBe('');
 		/* A pour: the drink a course is, or the course and the dishes it is poured with, on this menu only. */
 		expect(at(BREAKFAST, 'Brandy Milk Punch')!.lines).toEqual(['Eye Opener Cocktail']);
 		expect(at(BREAKFAST, 'Bloody Bull')!.lines).toEqual(['Second Course, poured with Turtle Soup or Seafood Gumbo']);
 		expect(at(BREAKFAST, 'Charles Lafitte Brut Champagne NV')!.lines).toEqual(['Third Course, poured with Eggs Hussarde']);
-		expect(at(DINNER, 'Charles Lafitte Brut Champagne NV')!.lines).toEqual(['First Course, poured with Bloody Bull Oysters']);
+		expect(at(DINNER, 'Charles Lafitte Brut Champagne NV')).toBeNull();
 		/* A list row's section names no tasting; a tasting that does not name the item gives nothing. */
 		expect(at('Entrées', 'Eggs Hussarde')).toBeNull();
 		expect(at('Tasting menus', 'Baked Apple')).toBeNull();
@@ -239,16 +223,15 @@ describe('the Tasting courses deck', () => {
 			'Dinner Tasting Menu: Second Course',
 			'Dinner Tasting Menu: Third Course',
 			'Dinner Tasting Menu: Fourth Course',
-			'Dinner Tasting Menu: Fifth Course',
 			...(xmas ? ['Christmas Eve Menu: Appetizers', 'Christmas Eve Menu: Entrées', 'Christmas Eve Menu: Desserts'] : [])
 		]);
-		expect(cards.map((c) => c.course)).toEqual([1, 2, 3, 4, 5, 6, 1, 2, 3, 4, 5, ...(xmas ? [1, 2, 3] : [])]);
+		expect(cards.map((c) => c.course)).toEqual([1, 2, 3, 4, 5, 6, 1, 2, 3, 4, ...(xmas ? [1, 2, 3] : [])]);
 		expect(cards[0].back).toBe('Brandy Milk Punch');
 		expect(cards[1].back).toBe('Baked Apple');
 		expect(cards[2].back).toBe('Choice of Turtle Soup or Seafood Gumbo. Paired with Bloody Bull Cocktail');
 		expect(cards[3].back).toBe('Eggs Hussarde. Paired with Charles Lafitte Brut Champagne FR NV [4oz]');
 		expect(cards[5].back).toBe('World Famous Bananas Foster. Paired with Brennan’s Private Blend Congregation Coffee & Chicory');
-		expect(cards[8].back).toBe('Redfish Bouillabaisse. Suggested Pairing: Domaine Du Vieux Lazaret Châteauneuf-du-Pape FR Grenache Blanc Blend 2024');
+		expect(cards[8].back).toBe('Lamb and Celeriac');
 		for (const c of cards) {
 			expect(c.front).not.toMatch(DASH);
 			expect(c.back).not.toMatch(DASH);

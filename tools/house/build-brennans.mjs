@@ -88,6 +88,7 @@
    Usage: node house/build-brennans.mjs [--mint] [--stamp <ms>]
    Runs from any directory. Exits 1 with the file and the rule on failure. */
 
+import { decemberDinner } from './brennans/december31.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -1176,6 +1177,8 @@ function newVideo(v, n) {
 	};
 }
 
+decemberDinner(model);
+
 /* The pairing principles outside the nine, mapped or dropped per overrides.principles. */
 const PMAP = overrides.principles.map;
 const principleChanges = [];
@@ -1602,7 +1605,7 @@ for (const m of clean.mixUps) {
 	house.mixUps.push({ id: idFor('mixUps', slug(m.a) + '-vs-' + slug(m.b)), aId: itemId(m.a, 'mix-up'), bId: itemId(m.b, 'mix-up'), difference: mark(m.difference), ask: mark(m.ask), ts: BUILD_TS });
 }
 for (const k of clean.mustKnows) {
-	const r = { id: idFor('mustKnows', slug(k.title).slice(0, 60)), title: k.title };
+	const r = { id: idFor('mustKnows', slug(k.title).slice(0, 60)), title: k.displayTitle || k.title };
 	put(r, 'body', k.body ? mark(k.body) : undefined);
 	r.ts = BUILD_TS;
 	house.mustKnows.push(r);
@@ -1653,7 +1656,7 @@ for (const f of fixedPriceDishes) {
 }
 for (const p of tastingPourNames) {
 	const w = clean.wines.find((x) => slug(x.name) === slug(p.name));
-	if (w && !house.tastings.some((t) => t.courses.some((c) => c.pourId === w.id))) fail(`${REL(OVERRIDES)} entry ${p.n}: the wine ${p.name} is filed with tastingPour and no course of a tasting pours it; give it its course (op pours on the tasting) or file it by its printed price`);
+	if (w && !isPast(w) && !house.tastings.some((t) => t.courses.some((c) => c.pourId === w.id))) fail(`${REL(OVERRIDES)} entry ${p.n}: the wine ${p.name} is filed with tastingPour and no course of a tasting pours it; give it its course (op pours on the tasting) or file it by its printed price`);
 }
 /* The rules no route can check for another's record (engine.mjs menuProblems): nothing served is left
    without a price, a menu that prices it or an ask for the price, and no wine without a vintage goes

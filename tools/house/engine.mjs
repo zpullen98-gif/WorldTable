@@ -433,7 +433,7 @@ export function stagingFragmentFiles(names) { return names.map((n) => path.join(
    Uganda single origin takes the place of the Peru; the Coravin white Burgundy is the Jadot Meursault-Genevrieres
    2007 in place of Les Pucelles 2008. Nothing is deleted: what left the pages is told as past. Staged chunks
    xmas-past and dec29-house fold into overrides.json, and the dec29-house base edits into the components. */
-export const EDITION_BUILT_AT = '2026-12-29T06:15:00.000Z';
+export const EDITION_BUILT_AT = '2026-12-31T22:45:00.000Z';
 export const EDITION_TS = Date.parse(EDITION_BUILT_AT);
 
 /* An edition stamped later than the clock that writes or checks it. Every mark in the pack is a
@@ -648,12 +648,12 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	const eq = (what, got, want) => { if (got !== want) out.push(`${what}: ${got}, expected ${want}`); };
 	const ge = (what, got, want) => { if (got < want) out.push(`${what}: ${got}, expected at least ${want}`); };
 	const inSection = (names) => (house.dishes || []).filter((d) => names.includes(d.section)).length;
-	eq('dishes', n('dishes'), 105);
+	eq('dishes', n('dishes'), 110);
 	eq("children's plates", inSection(CHILD_SECTIONS), 8);
 	eq('Bubbles snacks', inSection([SNACK_SECTION]), 7);
 	eq('cocktails', n('cocktails'), 44);
 	eq('spirit-free cocktails', zero, 11);
-	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 149);
+	eq('dishes and cocktails in all', n('dishes') + n('cocktails'), 154);
 	const bottles = (house.wines || []).filter((w) => w.list === 'bottle');
 	eq('wines on the menus (list glass)', n('wines') - bottles.length, MENU_WINES);
 	eq("the floor's bottles (list bottle, from the overrides' wine:+ adds)", bottles.length, expect.bottles);
@@ -669,7 +669,7 @@ export function countProblems(house, expect = overrideCounts(), frag = fragmentC
 	ge('must-knows', n('mustKnows'), 12);
 	ge('askAtLineup', n('askAtLineup'), 60);
 	const pairings = (house.dishes || []).filter((d) => d.pairing && d.pairing.value && d.pairing.value.wineId).length;
-	eq('pairings', pairings, 74);
+	eq('pairings', pairings, 79);
 	const disputeText = JSON.stringify(house.disputes || []).toLowerCase();
 	for (const [name, re] of [
 		['the Hussarde Champagne', /lafitte/],

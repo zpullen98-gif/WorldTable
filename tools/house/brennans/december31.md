@@ -1,0 +1,23 @@
+# Dinner service | 31 December 2026
+
+The change sheet (164233) and the kitchen sheets for Louie (164247), amandine (164259), scallops (164311), shank (164320) and chop (164331) control this edition. The [public dinner page](https://www.brennansneworleans.com/dinner) still showed older items at review. Retain previous cards in Past. Preserve breakfast and lunch.
+
+The [glass menu](https://www.brennansneworleans.com/menus/cocktails/), [dessert page](https://www.brennansneworleans.com/menus/dessert/) and [Brennan’s catalogue](https://hub.binwise.com/restaurant/brennans-new-orleans/list/wine-list.html) supply the training wines. Confirm the current bottle, vintage, price and availability before quoting. Moulin d’Issan was 2021 on the glass page and 2023 in the catalogue’s glass section. No dinner tasting price, official flight or pour size was supplied. These are practice selections.
+
+## À la carte
+
+* **Lobster Louie** · Taste knuckle alone, then with yolk and avocado. Offer Argyle 2022 for its fresh fruit and mousse. Choose the house Extra Brut for guests who want a drier finish. Avoid promising a particular dressing base. [Cascade PBS on competing origin accounts](https://www.cascadepbs.org/culture/2021/12/mossbacks-northwest-origins-crab-louis-nws-quintessential-salad/) and [Argyle’s vintage notes](https://argylewinery.com/product/2022-vintage-brut/).
+* **Gulf Fish Amandine** · The summary calls it trout. Confirm the catch. Separate the buttery Marcona crunch from the salt and slight bitterness of preserved rind. Gainey follows the butter. Droin Vaillons gives a leaner finish. Check both almond preparations for any requested modification. [Louisiana Cookin’ on the classic](https://louisianacookin.com/trout-amandine/), [Moroccan preserved lemons](https://tasteofmaroc.com/how-to-make-preserved-lemons/) and [Chablis Premier Cru](https://www.chablis-wines.com/gallery_files/site/27531/27605/36341.pdf).
+* **Scallop Vadouvan** · The count per pound and the serving of three answer different questions. Smoked scallop plus brown butter favours some body, while chili oil rewards a little sweetness and lower alcohol. Compare Berres with Prüm Kabinett. Check sweetness in the glass. Recipes differ, so verify the blend in use. [Épices Rœllinger](https://www.epices-roellinger.com/en/products/vadouvan), [Epicurious](https://www.epicurious.com/recipes/food/views/vadouvan-indian-spice-blend-243607) and [WSET on spice](https://www.wsetglobal.com/news-insights/insight-opinion/how-to-pair-drinks-with-spice/).
+* **Lamb Shank en Croûte** · Daube is the braised filling. En croûte describes how the pastry encloses it. Orange, star anise and cinnamon in the jus make the southern Rhône a useful bridge. Start with Durban rouge, then compare Pégau. [Provençal white wine lamb daube](https://perfectlyprovence.co/provencal-lamb-stew-daube/) and [Rhône regional reference](https://www.vins-rhone.com/fr/aoc-cru-des-cotes-du-rhone-gigondas).
+* **Beef Fillet** · Confirm the weight, method, sauce, sides, restrictions and price. No details from the previous dinner steak carry over. Compare Moulin d’Issan Bordeaux Supérieur with La Tour de Mons Margaux. [Tenderloin anatomy](https://www.beefitswhatsfordinner.com/cuts/cut/2773/tenderloin-boneless) and [producer sheet](https://www.chateau-issan.com/docs/en/MOULIN_ISSAN_2021.pdf).
+* **Redfish en Papillote** · The change removes Marconas from the parcel. Salinity and texture still justify Albariño or Assyrtiko with crab, sorghum, tomato and olives. Refer all restrictions to the kitchen. A removable garnish gives no assurance about [cross-contact](https://www.foodallergy.org/resources/avoiding-cross-contact).
+
+## Four-course rehearsal
+
+1. Bloody Bull Oysters · Essential Extra Brut for bacon and brine. Confirm the oyster preparation.
+2. Tuna Crudo · Berres Riesling for ginger and chili. A half of Huet Le Mont demi-sec is an alternative to another full bottle.
+3. Lamb and Celeriac · One herb-crusted chop, celery root seared and slowly cooked in butter and stock, lamb jus. Compare Damien Martin Pinot Noir with a mature Rostaing Côte-Rôtie. The latter emphasises aromatic spice. Check condition first. [Celeriac fondant technique](https://www.matthewsfriends.org/2024/05/30/celeriac-fondant/).
+4. Chocolate Crémeux · Chapoutier Banyuls by the glass or Broadbent Malvasia Madeira in 500 ml. Check the final garnish and match sweetness. [WSET on sweetness](https://www.wsetglobal.com/news-insights/insight-opinion/winter-wine-and-food-matching/).
+
+Existing oyster, tuna and chocolate cards supply the prior garnishes. Check them against the pass. Get the verbal vegetarian preparation directly from the kitchen.

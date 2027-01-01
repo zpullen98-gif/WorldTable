@@ -47119,10 +47119,15 @@
           "wine": "Domaine de Trévallon Blanc Alpilles 2016",
           "why": "Bridge and weight: Trévallon blanc has Provençal herbs and texture that echo olives, tomato and banana leaf.",
           "sayIt": "For a celebration, Domaine de Trévallon white from Provence: rare, herbal and rich, lovely with the papillote."
+        },
+        "half": {
+          "wine": "Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+          "why": "Fresh Chardonnay lifts the tomato and lets the crab stay sweet. A fine finish leaves the delicate leaf aroma intact.",
+          "sayIt": "With the redfish, a half of Louis Michel Montmains has a lovely fresh finish after the crab and olives."
         }
       },
       "reason": "The bottles offered with this dish by price: value under $100, sweet spot $100 to $250, celebration over $250, and a half-bottle where one fits, each with its reason and a line for the table",
-      "source": "research/bottle-selection-2026-10-04.json d-szzugxzi (Gulf Fish en Papillote)"
+      "source": "research/bottle-selection-2026-10-04.json d-szzugxzi (Gulf Fish en Papillote) Half added from 31 December change sheet and the Brennan’s bottle catalogue, bin 32852."
     },
     {
       "target": "dish:Poussin à la Moutarde",
@@ -152604,6 +152609,583 @@
       "value": "Shellfish (crawfish). A meat pie is pastry, so expect gluten, and egg or dairy may be in it or in the rémoulade: the page prints no allergen marks, so confirm each at lineup before answering.",
       "reason": "A served shellfish plate names its allergen",
       "source": "page:brennansneworleans-bubbles-at-brennans-2026-12-29.txt (Bar Snacks: Crawfish Meat Pies, Chive Remoulade $16.00)"
+    },
+    {
+      "target": "dish:+",
+      "op": "add",
+      "value": {
+        "name": "Lobster Louie",
+        "section": "Starters",
+        "meals": [
+          "Dinner"
+        ],
+        "priceUnknown": true,
+        "description": "Lobster knuckle and claw meat, avocado, rémoulade, boiled egg, frisée",
+        "parts": {
+          "main": "lobster knuckle and claw",
+          "technique": "composed seafood salad with boiled egg",
+          "sauce": "rémoulade",
+          "sides": "avocado, boiled egg and frisée",
+          "taste": "sweet lobster, silky avocado, tangy dressing and a bitter snap"
+        },
+        "lines": {
+          "s10": "Our Lobster Louie brings sweet claw and knuckle meat together with avocado, egg and frisée.",
+          "s20": "We use the claw and knuckle for their sweetness. Avocado and boiled egg give it a creamy texture, and the frisée adds a little bitterness that makes the lobster stand out.",
+          "s45": "The Louie belongs to a family of West Coast seafood salads. You may have seen it made with crab or shrimp. Here we use lobster claw and knuckle, with avocado, boiled egg and curly frisée. The contrast is lovely. The avocado is silky, the frisée has a crisp, slightly bitter bite and the rémoulade ties them together. I like a dry sparkling wine here. The bubbles lift the dressing and let you taste that sweetness in the lobster again."
+        },
+        "say": "Louie sounds like LOO-ee. Frisée is free-ZAY.",
+        "guest": "If you enjoy a seafood salad with a little richness, the avocado and egg make this a lovely way to start.",
+        "why": "The tender knuckle and meatier claw give two textures. Taste the dressing with the egg before choosing the wine.",
+        "origin": "Louie or Louis salads appear in early twentieth-century West Coast cooking. Several cities claim the original. The shrimp version Chef Kevin recalls explains the name, while this one features lobster.",
+        "serviceNote": "Shellfish (lobster) and egg. Check the rémoulade recipe and cross-contact with the chef before discussing changes. Confirm portion and price.",
+        "kept": [
+          {
+            "q": "Tell me about it.",
+            "a": "Louie or Louis salads appear in early twentieth-century West Coast cooking. Several cities claim the original. The shrimp version Chef Kevin recalls explains the name, while this one features lobster. The tender knuckle and meatier claw give two textures. Taste the dressing with the egg before choosing the wine.\n\nThe curly leaf is a useful clue at the table. Frisée adds a little bitterness, especially on a forkful with rich avocado. Try the claw on its own, then try it with yolk and rémoulade. A white that seems bright enough beside the meat alone can lose its edge after the dressing. This is why a sparkling wine earns its place here. The mousse lifts the egg and avocado while orchard fruit echoes sweet lobster."
+          },
+          {
+            "q": "How do I sell it?",
+            "a": "“Our Lobster Louie brings sweet claw and knuckle meat together with avocado, egg and frisée.” If you enjoy a seafood salad with a little richness, the avocado and egg make this a lovely way to start. For a still white, Albariño echoes the lobster with a salty finish and picks up the tang of the dressing. Willamette Valley sparkling wine gives a clean finish after avocado. A dry, fruity centre keeps the bitter frisée in proportion."
+          },
+          {
+            "q": "What do guests ask?",
+            "a": "Asked: What makes this a Louie?\n\nAnswer: Think of a composed seafood salad with a creamy dressing. This version has knuckle and claw, avocado, boiled egg and frisée. The rémoulade gives it a local accent.\n\nAsked: What wine would you choose without bubbles?\n\nAnswer: I’d try the Albariño. Its bright citrus and saline edge carry through the rich egg and bring back the sweetness of the lobster."
+          },
+          {
+            "q": "What should I watch for?",
+            "a": "Learn which cuts go into this salad. Never describe a tail or quote a whole lobster. Confirm how the dressing is made and whether the boiled egg can be omitted. Verify ingredients with the kitchen even when a garnish can be left off. Allergens: read the service note and confirm at lineup."
+          }
+        ]
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Lobster Louie",
+      "field": "pairing",
+      "value": {
+        "wine": "Argyle Brut Willamette Valley 2022",
+        "second": "Pazo das Brujas Albariño 2025",
+        "principles": [
+          "fat",
+          "bridge"
+        ],
+        "why": "The mousse lifts the egg and avocado while orchard fruit echoes sweet lobster.",
+        "sayIt": "I’d pour Argyle Brut. Its fine bubbles freshen the rémoulade and the apple brings out the sweetness of the claw.",
+        "whyThisWine": "Willamette Valley sparkling wine gives a clean finish after avocado. A dry, fruity centre keeps the bitter frisée in proportion.",
+        "palate": "Try lobster first and then a forkful with yolk. The second bite leaves a coating. Acidity restores freshness and bubbles break up the texture, so the next taste of lobster stays distinct.",
+        "secondWhy": "For a still white, Albariño echoes the lobster with a salty finish and picks up the tang of the dressing.",
+        "stepUp": "Brennan’s Essential Extra Brut Champagne gives a drier finish for someone drawn to the lobster itself.",
+        "serve": "Offer a tulip at 43 to 46°F before the starter. Check the open bottle for lively mousse.",
+        "avoid": "Heavy oak can hide the claw. Firm red tannin can leave the frisée tasting harsher.",
+        "zeroProofText": "Sparkling water with a twist of lemon lifts the avocado without sweetening the dressing."
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Lobster Louie",
+      "op": "bottles",
+      "value": {
+        "value": {
+          "wine": "Domaine de la Pépière ‘Monnières-Saint Fiacre’ Muscadet 2020",
+          "why": "Saline Muscadet and lees texture meet the claw and yolk.",
+          "sayIt": "Pépière has a sea breeze freshness and just enough roundness for the avocado."
+        },
+        "classic": {
+          "wine": "Piper-Heidsieck ‘Brennan’s Essential’ Extra Brut NV",
+          "why": "Extra Brut Champagne refreshes after rich dressing and carries the shellfish finish.",
+          "sayIt": "Our Essential Champagne keeps the lobster in focus as the bubbles lift the egg."
+        },
+        "splurge": {
+          "wine": "Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015",
+          "why": "Mature grand cru Chablis can give savoury depth for the knuckle and cut for the dressing. Check condition.",
+          "sayIt": "If you’d enjoy a mature white, I’d check the Dauvissat Les Preuses for its depth with the lobster."
+        },
+        "half": {
+          "wine": "Schramsberg ‘Blanc de Blancs’ North Coast 2021 (375 ml)",
+          "why": "Chardonnay bubbles bring citrus against avocado in a smaller format.",
+          "sayIt": "A half of Schramsberg Blanc de Blancs gives us a bright start with the Louie."
+        }
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "What is the dinner price for Lobster Louie on the new menu?",
+        "askWhom": "manager",
+        "items": [
+          "Lobster Louie"
+        ],
+        "blocksField": "price"
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:+",
+      "op": "add",
+      "value": {
+        "name": "Gulf Fish Amandine",
+        "section": "Entrées",
+        "meals": [
+          "Dinner"
+        ],
+        "priceUnknown": true,
+        "description": "6 oz Gulf fish fillet, blanched potatoes and green beans, preserved lemon butter sauce, Marcona almonds, parsley oil and Marcona almond crumble",
+        "parts": {
+          "main": "6 oz Gulf fish fillet",
+          "technique": "amandine with almonds and almond crumble",
+          "sauce": "preserved lemon butter sauce and parsley oil",
+          "sides": "blanched potatoes and green beans, Marcona almonds and crumble",
+          "taste": "briny citrus peel, buttery almonds and green herbs"
+        },
+        "lines": {
+          "s10": "The amandine pairs Gulf fish with preserved lemon butter and two textures of Marcona almond.",
+          "s20": "The six-ounce fillet comes with green beans and potatoes. Preserved lemon gives the butter a savory citrus note, and you get both Marcona almonds and an almond crumble.",
+          "s45": "Amandine tells you to expect almonds. Here we use Spanish Marconas, sweet and buttery, and a crumble made with the same almond. The sauce is what makes the dish distinctive for me. Preserving lemon softens the rind, so you get a salty, fragrant citrus note in the butter. We finish with parsley oil, green beans and potatoes. A Chardonnay with a little body follows the butter and still leaves that lemon clear on the finish."
+        },
+        "say": "Amandine sounds like ah-mahn-DEEN. Marcona is mar-KOH-nah.",
+        "guest": "For a fish dish with a little crunch, the Marcona almonds and preserved lemon butter are the draw.",
+        "why": "The blanched vegetables give a mild backdrop to two almond textures. Salt and a slight bitterness in the rind matter as much as acidity.",
+        "origin": "Classic trout amandine often has browned butter. This sheet specifies preserved lemon butter. In North African cookery salt cures the rind. Chef Kevin describes a salt and sugar cure.",
+        "serviceNote": "The change list says Trout Amandine. Confirm today’s species before naming it. Fish, dairy in the sauce and tree nuts. The sheet marks nuts removable. Check both almonds and crumble, preparation and cross-contact with the chef before offering a change.",
+        "kept": [
+          {
+            "q": "Tell me about it.",
+            "a": "Classic trout amandine often has browned butter. This sheet specifies preserved lemon butter. In North African cookery salt cures the rind. Chef Kevin describes a salt and sugar cure. The blanched vegetables give a mild backdrop to two almond textures. Salt and a slight bitterness in the rind matter as much as acidity.\n\nMarconas are a Spanish almond variety prized for sweetness and a buttery bite. The crumble spreads that flavour across the fillet. Green beans and parsley oil give a fresh herbal accent while potatoes take up the sauce. Taste the rind separately if possible. A little brine can flatter ripe fruit in the wine, but a strongly toasted Chardonnay may emphasise bitterness. Chardonnay matches the butter while its citrus follows the preserved rind."
+          },
+          {
+            "q": "How do I sell it?",
+            "a": "“The amandine pairs Gulf fish with preserved lemon butter and two textures of Marcona almond.” For a fish dish with a little crunch, the Marcona almonds and preserved lemon butter are the draw. Albariño gives a leaner, saline finish if the guest values the lemon and parsley over the butter. The dish calls for enough body to hold the butter and potato, plus freshness once the salty peel reaches the palate."
+          },
+          {
+            "q": "What do guests ask?",
+            "a": "Asked: Is it trout today?\n\nAnswer: Let me confirm the catch with the kitchen. The six ounce fillet comes with green beans and potatoes, parsley oil and preserved lemon butter.\n\nAsked: What does amandine mean?\n\nAnswer: Expect almonds in the preparation. Here we have sweet Spanish Marcona almonds and a separate almond crumble. I’ll check both with the kitchen for any restriction."
+          },
+          {
+            "q": "What should I watch for?",
+            "a": "Get the name of the fish from the pass before service. Explain the sauce precisely. Check both the almonds and the crumble with the kitchen. Confirm what can change and whether cross-contact can be addressed before the guest orders. Allergens: read the service note and confirm at lineup."
+          }
+        ]
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Gulf Fish Amandine",
+      "field": "pairing",
+      "value": {
+        "wine": "Gainey Estate Vineyards Chardonnay 2023",
+        "second": "Pazo das Brujas Albariño 2025",
+        "principles": [
+          "fat",
+          "acid",
+          "bridge"
+        ],
+        "why": "Chardonnay matches the butter while its citrus follows the preserved rind.",
+        "sayIt": "I’d choose Gainey Chardonnay for the creamy texture with the Marconas and a fresh lemon finish.",
+        "whyThisWine": "The dish calls for enough body to hold the butter and potato, plus freshness once the salty peel reaches the palate.",
+        "palate": "Taste the fillet with sauce, then add crumble. The almond makes the wine feel rounder. Check that the citrus still comes through after the parsley oil. Strong oak could make the rind seem bitter.",
+        "secondWhy": "Albariño gives a leaner, saline finish if the guest values the lemon and parsley over the butter.",
+        "stepUp": "Droin Vaillons brings more concentration through the middle while keeping the finish brisk.",
+        "serve": "Serve at 50 to 54°F in a white wine glass as the fish arrives. Let the Chardonnay open a little.",
+        "avoid": "Avoid a heavily toasted white with the bitter edge of the rind.",
+        "zeroProofText": "Still water with lemon peel gives aroma while leaving room for the parsley."
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Gulf Fish Amandine",
+      "op": "bottles",
+      "value": {
+        "value": {
+          "wine": "Louis Michel Chablis 2023",
+          "why": "Fresh Chablis gives contrast to the butter and blanched potatoes.",
+          "sayIt": "Louis Michel Chablis draws out the preserved lemon and keeps the fish delicate."
+        },
+        "classic": {
+          "wine": "Jean-Paul & Benoît Droin ‘Vaillons’ Chablis Premier Cru 2023",
+          "why": "Premier cru Chardonnay balances the weight of the crumble with a citrus finish.",
+          "sayIt": "I like Droin Vaillons for the almond texture and the lift it gives the butter."
+        },
+        "splurge": {
+          "wine": "Domaine René et Vincent Dauvissat ‘Les Preuses’ Chablis Grand Cru 2015",
+          "why": "A sound mature Chablis can echo the nuttiness and sustain the finish. Taste before serving.",
+          "sayIt": "I’d check the 2015 Les Preuses for a savory, nutty note to go with the Marconas."
+        },
+        "half": {
+          "wine": "Domaine Louis Michel ‘Montmains’ Chablis Premier Cru 2023 (375 ml)",
+          "why": "A half of Montmains delivers definition through the butter.",
+          "sayIt": "The Louis Michel Montmains half is lively with the lemon and delicate with the fish."
+        }
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "What is the dinner price for Gulf Fish Amandine on the new menu?",
+        "askWhom": "manager",
+        "items": [
+          "Gulf Fish Amandine"
+        ],
+        "blocksField": "price"
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:+",
+      "op": "add",
+      "value": {
+        "name": "Scallop Vadouvan",
+        "section": "Entrées",
+        "meals": [
+          "Dinner"
+        ],
+        "priceUnknown": true,
+        "description": "Three cured and smoked U-10 scallops, vadouvan butter sauce, cauliflower purée, roasted cauliflower, pecan granola, brown butter and chili oil",
+        "parts": {
+          "main": "three cured and smoked U-10 scallops",
+          "technique": "cure and smoke, roast and purée",
+          "sauce": "vadouvan butter sauce, brown butter and chili oil",
+          "sides": "cauliflower purée, roasted cauliflower and pecan granola",
+          "taste": "sweet shellfish and smoke, warm spice, toasted pecan and a chili finish"
+        },
+        "lines": {
+          "s10": "Three large smoked scallops come with spiced butter, cauliflower two ways and pecan crunch.",
+          "s20": "We cure and smoke three large scallops. The vadouvan butter brings warm curry spice, with roasted cauliflower, a smooth purée, pecan granola and a finish of chili oil.",
+          "s45": "The first thing you notice is the contrast of sweet scallop and smoke. Vadouvan is a fragrant curry blend with South Indian roots and French influence. We serve it in a butter sauce. Roasted cauliflower and brown butter bring out the toasted side of the pecans, while cauliflower purée makes a soft base. There’s chili oil as well. If you like a little fruit with spice, I’d suggest a Riesling to bring that scallop sweetness back on the finish."
+        },
+        "say": "Vadouvan sounds like vah-doo-VAHN. Say three large scallops at the table.",
+        "guest": "If you enjoy smoke and warm spices, the pecan crunch and silky cauliflower make this a particularly interesting plate.",
+        "why": "Separate fragrance from heat. Vadouvan often includes alliums, cumin, mustard, turmeric and fenugreek. Chili oil can change the finish independently. Verify the actual blend.",
+        "origin": "Vadouvan reflects exchange between southern India and French kitchens. U-10 is a size grade meaning fewer than ten scallops per pound. The portion here is three.",
+        "serviceNote": "Dairy and shellfish (scallops). Gluten and tree nuts marked removable. Check the pecan granola, spice blend, gluten sources and cross-contact with the chef. Confirm cooking and heat level before describing either.",
+        "kept": [
+          {
+            "q": "Tell me about it.",
+            "a": "Vadouvan reflects exchange between southern India and French kitchens. U-10 is a size grade meaning fewer than ten scallops per pound. The portion here is three. Separate fragrance from heat. Vadouvan often includes alliums, cumin, mustard, turmeric and fenugreek. Chili oil can change the finish independently. Verify the actual blend.\n\nThink about the cauliflower twice. The purée carries the butter and makes a soft contrast with the granola. Roasting the second portion develops a sweeter flavour that echoes brown butter. Try a bite with the chili oil before talking about heat. Ask whether a guest who requests a gentle dish is sensitive to chili, smoke or the flavour of curry itself. A little sweetness softens the chili while Riesling acidity resets the palate after brown butter."
+          },
+          {
+            "q": "How do I sell it?",
+            "a": "“Three large smoked scallops come with spiced butter, cauliflower two ways and pecan crunch.” If you enjoy smoke and warm spices, the pecan crunch and silky cauliflower make this a particularly interesting plate. When the guest wants dry and the chili is gentle, Gainey Chardonnay follows the brown butter and pecan. The smoke and spice would drown a very neutral white. Fragrant fruit keeps the scallop in view while acidity handles the purée and two butters."
+          },
+          {
+            "q": "What do guests ask?",
+            "a": "Asked: How many scallops come with the dish?\n\nAnswer: Three large scallops. The size grade means fewer than ten per pound. The kitchen cures and smokes them, and I’ll check the final cook for you.\n\nAsked: Is that curry sauce spicy?\n\nAnswer: The butter has the fragrance of a spice blend. There’s also chili oil on the plate. Let me ask about today’s heat and what can be adjusted."
+          },
+          {
+            "q": "What should I watch for?",
+            "a": "Confirm the blend, granola ingredients and final cook with the kitchen. The sheet marks two possible changes. Check each separately and ask about shared equipment. Never promise that leaving off one garnish takes care of every restriction. Allergens: read the service note and confirm at lineup."
+          }
+        ]
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Scallop Vadouvan",
+      "field": "pairing",
+      "value": {
+        "wine": "C.H. Berres ‘Old Vines’ Riesling 2022",
+        "second": "Gainey Estate Vineyards Chardonnay 2023",
+        "principles": [
+          "fat",
+          "bridge",
+          "sweet"
+        ],
+        "why": "A little sweetness softens the chili while Riesling acidity resets the palate after brown butter.",
+        "sayIt": "I’d pour Berres Old Vines Riesling. There’s a little sweetness for the chili oil and a bright finish after the butter.",
+        "whyThisWine": "The smoke and spice would drown a very neutral white. Fragrant fruit keeps the scallop in view while acidity handles the purée and two butters.",
+        "palate": "Taste the scallop without chili, then with it. Heat can make alcohol more obvious and fruit harder to find. Check the balance in the glass before describing sweetness. Roasted cauliflower and pecan favour a wine with some breadth.",
+        "secondWhy": "When the guest wants dry and the chili is gentle, Gainey Chardonnay follows the brown butter and pecan.",
+        "stepUp": "Prüm Wehlener Sonnenuhr Kabinett offers delicacy with smoke. Taste for sweetness before promising a style.",
+        "serve": "Serve cool at 45 to 48°F in a white wine glass. Check the finish against the chili oil.",
+        "avoid": "Avoid hot, tannic reds. Chili can magnify alcohol warmth and the scallops can disappear.",
+        "zeroProofText": "Chilled, lightly sweet apple juice lengthened with water gives fruit with the spice. Check availability."
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Scallop Vadouvan",
+      "op": "bottles",
+      "value": {
+        "value": {
+          "wine": "Stein ‘Weihwasser’ Riesling Feinherb 2023",
+          "why": "Feinherb Riesling can cushion spice while remaining lively. Check the open wine.",
+          "sayIt": "Stein Weihwasser gives us a fresh, fruity answer to that chili oil."
+        },
+        "classic": {
+          "wine": "J.J. Prüm ‘Wehlener Sonnenuhr’ Riesling Kabinett 2020",
+          "why": "Fine Mosel acidity lifts the butter and fragrant fruit follows the spices.",
+          "sayIt": "The Prüm Kabinett lets the smoke come through and keeps the finish light."
+        },
+        "splurge": {
+          "wine": "Egon Müller ‘Scharzhofberger’ Riesling Kabinett 2020",
+          "why": "A delicate Saar Riesling can sustain a long aromatic finish with minimal weight.",
+          "sayIt": "I’d choose Egon Müller for its fine citrus lift alongside the sweet scallop."
+        },
+        "half": {
+          "wine": "Domaine Huet ‘Le Mont’ Vouvray Demi-Sec 2023 (375 ml)",
+          "why": "Demi-sec Chenin has breadth for the purée and sweetness for chili.",
+          "sayIt": "A half of Huet Le Mont brings ripe orchard fruit to the toasted pecan and spice."
+        }
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "What is the dinner price for Scallop Vadouvan on the new menu?",
+        "askWhom": "manager",
+        "items": [
+          "Scallop Vadouvan"
+        ],
+        "blocksField": "price"
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:+",
+      "op": "add",
+      "value": {
+        "name": "Lamb and Celeriac",
+        "section": "Tasting menus",
+        "meals": [
+          "Dinner tasting"
+        ],
+        "priceUnknown": true,
+        "description": "Herb-crusted single-bone lamb chop, celeriac fondant and lamb jus",
+        "parts": {
+          "main": "one herb-crusted single-bone lamb chop",
+          "technique": "sear celeriac on one face, then cook slowly in butter and stock",
+          "sauce": "lamb jus",
+          "sides": "celeriac fondant",
+          "taste": "savoury lamb, fresh herbs and melting celery root"
+        },
+        "lines": {
+          "s10": "The third course is an herb-crusted lamb chop with tender celery root and lamb jus.",
+          "s20": "We serve a single-bone lamb chop with an herb crust. The celery root is browned on one side and cooked slowly in butter and stock until tender.",
+          "s45": "This is the third course of the dinner tasting. The herb crust gives the chop a fragrant edge and the lamb jus deepens the flavor. The vegetable is celeriac, also called celery root. We cook it fondant style, browning one face and letting it soften slowly in butter and stock. You get that golden surface and a melting center. I’d move to a fresh red now, with enough savory character for the jus and a gentle finish with the celery root."
+        },
+        "say": "Celeriac sounds like suh-LAIR-ee-ak. Fondant is fohn-DAHN.",
+        "guest": "The lamb chop has a fragrant herb crust. The celery root alongside it is soft inside with a golden face.",
+        "why": "Fondant here describes the vegetable technique. The browned face brings sweetness and the stock seasons the centre as it softens.",
+        "origin": "Course three on the dinner tasting. The à la carte lamb is a shank daube in puff pastry with spiced jus. Keep the cuts, sauces and service notes separate.",
+        "serviceNote": "Dairy. Trace gluten, trace shellfish and trace fish per the chef sheet. Celeriac is celery root. Flag every restriction with the kitchen, including the traces, crust and stock. Confirm doneness and tasting price.",
+        "kept": [
+          {
+            "q": "Tell me about it.",
+            "a": "Course three on the dinner tasting. The à la carte lamb is a shank daube in puff pastry with spiced jus. Keep the cuts, sauces and service notes separate. Fondant here describes the vegetable technique. The browned face brings sweetness and the stock seasons the centre as it softens.\n\nWhen a guest asks about celeriac, start with celery root. The cooking liquid gives it savoury depth, while browning one side adds a sweet roasted note. In a four course sequence the single chop has a particular job. It introduces meat and jus after the cool tuna without making the next chocolate course feel too heavy. Keep the red in the same proportion. Pinot Noir gives the chop a savoury red partner with enough acidity for the fondant."
+          },
+          {
+            "q": "How do I sell it?",
+            "a": "“The third course is an herb-crusted lamb chop with tender celery root and lamb jus.” The lamb chop has a fragrant herb crust. The celery root alongside it is soft inside with a golden face. Moulin d’Issan adds darker fruit and firmer tannin for a guest who concentrates on the chop and jus. After raw tuna, choose a measured increase in weight. Burgundy Pinot Noir offers gentler tannin than a young Cabernet and freshness for butter."
+          },
+          {
+            "q": "What do guests ask?",
+            "a": "Asked: What is the vegetable with the chop?\n\nAnswer: It’s celery root. We brown one side and cook it slowly in butter and stock until the centre is tender. That’s what fondant means here.\n\nAsked: Can I order the chop instead of the pastry dish?\n\nAnswer: The chop is on the dinner tasting. I’ll check with the kitchen before offering a separate order or a substitution."
+          },
+          {
+            "q": "What should I watch for?",
+            "a": "Confirm the course sequence and cooking temperature at lineup. Read all three trace warnings and pass the guest’s exact restriction to the kitchen. Ask about the stock and the herb crust separately. Keep the pastry dish on its own ticket. Allergens: read the service note and confirm at lineup."
+          }
+        ]
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Lamb and Celeriac",
+      "field": "pairing",
+      "value": {
+        "wine": "Damien Martin Bourgogne Pinot Noir 2023",
+        "second": "Moulin d’Issan Bordeaux Supérieur 2021",
+        "principles": [
+          "bridge",
+          "fat"
+        ],
+        "why": "Pinot Noir gives the chop a savoury red partner with enough acidity for the fondant.",
+        "sayIt": "I like Damien Martin Pinot Noir here. Its red fruit lifts the herbs and a silky finish leaves room for the celery root.",
+        "whyThisWine": "After raw tuna, choose a measured increase in weight. Burgundy Pinot Noir offers gentler tannin than a young Cabernet and freshness for butter.",
+        "palate": "Try the jus first. Its savoury intensity can strip fruit from a severe red. The chop and butter soften the impression of grip. Fresh acidity also keeps the root vegetable distinctive.",
+        "secondWhy": "Moulin d’Issan adds darker fruit and firmer tannin for a guest who concentrates on the chop and jus.",
+        "stepUp": "Graillot Crozes-Hermitage adds a peppery, savoury accent to the herbs and enough depth for the jus.",
+        "serve": "Use a Burgundy bowl around 56 to 60°F. Offer before course three and confirm the tasting wine arrangement first.",
+        "avoid": "Avoid a very extracted young red that masks the celeriac or tires the palate before dessert.",
+        "zeroProofText": "Unsweetened black tea lightly steeped and cooled offers gentle grip. Confirm availability."
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Lamb and Celeriac",
+      "op": "bottles",
+      "value": {
+        "value": {
+          "wine": "Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+          "why": "Supple Right Bank fruit meets the meat without dominating the fondant.",
+          "sayIt": "Les Cadrans brings dark plum to the lamb while keeping the finish soft."
+        },
+        "classic": {
+          "wine": "René Rostaing ‘Ampodium’ Côte-Rôtie 2012",
+          "why": "Northern Rhône Syrah can echo the herbs with pepper and carry the jus.",
+          "sayIt": "I’d check Rostaing’s Côte-Rôtie for a fragrant peppery note with the herb crust."
+        },
+        "splurge": {
+          "wine": "Domaine Jean-Louis Chave Hermitage 2013",
+          "why": "Mature Syrah can bring savoury length to the jus. Check condition and sediment.",
+          "sayIt": "Chave Hermitage is my choice for depth with the lamb and a long savory finish."
+        },
+        "half": {
+          "wine": "Bouchard Père & Fils ‘Clos de la Mousse’ Beaune Premier Cru 2022 (375 ml)",
+          "why": "Beaune Pinot Noir offers freshness and fine tannin for the single chop.",
+          "sayIt": "A half of Clos de la Mousse gives us Burgundy with the chop and leaves room for dessert."
+        }
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "What is the price of the four-course dinner tasting with Lamb and Celeriac, and is there a separate wine supplement?",
+        "askWhom": "manager",
+        "items": [
+          "Lamb and Celeriac"
+        ],
+        "blocksField": "price"
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:+",
+      "op": "add",
+      "value": {
+        "name": "Beef Fillet",
+        "section": "Entrées",
+        "meals": [
+          "Dinner"
+        ],
+        "priceUnknown": true,
+        "description": "Beef fillet. Confirm portion, preparation, sauce and accompaniments at lineup.",
+        "parts": {
+          "main": "beef fillet",
+          "technique": "tenderloin cut, check cooking method with the chef",
+          "sauce": "",
+          "sides": "",
+          "taste": "a tender, relatively lean cut with mild beef flavour"
+        },
+        "lines": {
+          "s10": "Our dinner steak is beef filet, a tender cut from the tenderloin.",
+          "s20": "The filet comes from the tenderloin. It has a fine grain and a more delicate beef flavor. Let me confirm how the chef is finishing it tonight.",
+          "s45": "If tenderness is what you enjoy most in a steak, I’d suggest the filet. It comes from the tenderloin, with a fine grain and a relatively lean texture. I’ll check tonight’s portion, sauce and sides before we decide on the wine. I’d start with a supple Bordeaux. If you prefer something lighter and the kitchen is serving a delicate sauce, a Pinot Noir could be a lovely choice too."
+        },
+        "say": "Say beef filet, fih-LAY. Confirm the menu wording at lineup.",
+        "guest": "The filet is a tender, lean choice. I’ll check tonight’s preparation and accompaniments for you.",
+        "why": "The cut gives an initial weight for pairing. Sauce, browning and accompaniments determine the final choice. Ask how the guest likes the steak cooked.",
+        "origin": "The change sheet replaces the dinner steak with fillet. Tenderloin does relatively little work and has a fine texture. The breakfast and lunch menu is separate.",
+        "serviceNote": "Only the dinner cut is specified. Confirm exact name, weight, price, seasoning, cooking method, sauce, sides, allergens and cross-contact before taking the order. Check the house advisory for requested doneness.",
+        "kept": [
+          {
+            "q": "Tell me about it.",
+            "a": "The change sheet replaces the dinner steak with fillet. Tenderloin does relatively little work and has a fine texture. The breakfast and lunch menu is separate. The cut gives an initial weight for pairing. Sauce, browning and accompaniments determine the final choice. Ask how the guest likes the steak cooked.\n\nBefore recommending a wine, establish whether the guest wants the soft texture of the fillet echoed in the glass or prefers some contrast. Try a medium bodied red with the meat, then with the finished sauce. If a firm red leaves the mouth dry after a bite, move towards softer tannin. A guest asking for Bordeaux may be describing a style or requesting a specific place. Clarify that before quoting a bottle. Moderate Bordeaux structure frames lean beef without demanding heavy marbling."
+          },
+          {
+            "q": "How do I sell it?",
+            "a": "“Our dinner steak is beef filet, a tender cut from the tenderloin.” The filet is a tender, lean choice. I’ll check tonight’s preparation and accompaniments for you. Damien Martin Pinot Noir offers lighter tannin and fresh red fruit for a delicate preparation. Moulin d’Issan offers a savoury red profile without making a powerful young Cabernet the default for a lean cut. Confirm the sauce."
+          },
+          {
+            "q": "What do guests ask?",
+            "a": "Asked: What comes with the filet?\n\nAnswer: I’ll confirm tonight’s sides, sauce and portion with the chef. The tenderloin has a particularly fine texture, so the finish makes a difference to the wine I suggest.\n\nAsked: Can I do a lighter red?\n\nAnswer: Yes. If the preparation is delicate I’d look at Pinot Noir. Once I know the sauce I can give you a more precise choice."
+          },
+          {
+            "q": "What should I watch for?",
+            "a": "The change sheet gives the cut alone. Verify the weight, name, preparation, price and accompaniments with the kitchen. Check the sauce base, seasoning and finishing fat for any restriction. Ask for the preferred cooking temperature and repeat it back. Allergens: read the service note and confirm at lineup."
+          }
+        ]
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Beef Fillet",
+      "field": "pairing",
+      "value": {
+        "wine": "Moulin d’Issan Bordeaux Supérieur 2021",
+        "second": "Damien Martin Bourgogne Pinot Noir 2023",
+        "principles": [
+          "bridge",
+          "fat"
+        ],
+        "why": "Moderate Bordeaux structure frames lean beef without demanding heavy marbling.",
+        "sayIt": "I’d start with Moulin d’Issan Bordeaux Supérieur. The dark fruit and gentle grip suit the tender filet.",
+        "whyThisWine": "Moulin d’Issan offers a savoury red profile without making a powerful young Cabernet the default for a lean cut. Confirm the sauce.",
+        "palate": "Lean meat gives less cushion to drying tannin than a richly marbled steak. Check whether the finish tastes supple after a bite. If the sauce is delicate, move lighter. If concentrated, look for more depth.",
+        "secondWhy": "Damien Martin Pinot Noir offers lighter tannin and fresh red fruit for a delicate preparation.",
+        "stepUp": "La Tour de Mons gives a Margaux option for a guest seeking more depth with a savoury sauce.",
+        "serve": "Offer a Bordeaux glass at 60 to 64°F once the preparation is confirmed. Quote the appellation accurately.",
+        "avoid": "Avoid automatically choosing the most tannic Cabernet. Check sauce, cut and guest preference first.",
+        "zeroProofText": "Lightly steeped black tea can give a little grip with the fillet. Check availability."
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "dish:Beef Fillet",
+      "op": "bottles",
+      "value": {
+        "value": {
+          "wine": "Les Cadrans de Lassègue Saint-Émilion Grand Cru 2021",
+          "why": "Rounded plum fruit and moderate grip suit the lean texture.",
+          "sayIt": "Les Cadrans from Saint-Émilion is my pick for a softer red with filet."
+        },
+        "classic": {
+          "wine": "Château La Tour de Mons Margaux 2020",
+          "why": "Margaux offers fragrance and structure for a more savoury finish.",
+          "sayIt": "La Tour de Mons brings a little more depth if you enjoy a structured Bordeaux."
+        },
+        "splurge": {
+          "wine": "Château Pichon-Longueville Comtesse de Lalande Pauillac 2ème Cru Classé 2004",
+          "why": "Mature Pauillac can give cedar and softened tannin. Check condition and sediment.",
+          "sayIt": "I’d check the 2004 Pichon Comtesse for mature complexity alongside the filet."
+        },
+        "half": {
+          "wine": "Château Troplong Mondot Saint-Émilion 2020 (375 ml)",
+          "why": "A concentrated Saint-Émilion for a richer sauce. Assess tannin and air before pouring.",
+          "sayIt": "With a richer finish I’d suggest a half of Troplong Mondot for dark fruit and depth."
+        }
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
+    },
+    {
+      "target": "ask:+",
+      "op": "add",
+      "value": {
+        "question": "What is the dinner price for Beef Fillet on the new menu?",
+        "askWhom": "manager",
+        "items": [
+          "Beef Fillet"
+        ],
+        "blocksField": "price"
+      },
+      "reason": "Dinner service and tasting menu, 31 December 2026. Wine choices are study recommendations.",
+      "source": "Brennan’s menu changes and Chef Kevin’s five sheets, 31 December 2026. See tools/house/brennans/december31.md for research and list checks."
     }
   ]
 }
