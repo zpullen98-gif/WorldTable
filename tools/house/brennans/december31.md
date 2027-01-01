@@ -2,7 +2,7 @@
 
 The change sheet (164233) and the kitchen sheets for Louie (164247), amandine (164259), scallops (164311), shank (164320) and chop (164331) control this edition. The [public dinner page](https://www.brennansneworleans.com/dinner) still showed older items at review. Retain previous cards in Past. Preserve breakfast and lunch.
 
-The [glass menu](https://www.brennansneworleans.com/menus/cocktails/), [dessert page](https://www.brennansneworleans.com/menus/dessert/) and [Brennan’s catalogue](https://hub.binwise.com/restaurant/brennans-new-orleans/list/wine-list.html) supply the training wines. Confirm the current bottle, vintage, price and availability before quoting. Moulin d’Issan was 2021 on the glass page and 2023 in the catalogue’s glass section. No dinner tasting price, official flight or pour size was supplied. These are practice selections.
+The [glass menu](https://www.brennansneworleans.com/menus/cocktails/), [dessert page](https://www.brennansneworleans.com/menus/dessert/) and [Brennan’s catalogue](https://hub.binwise.com/restaurant/brennans-new-orleans/list/wine-list.html) supply the training wines. Confirm the current bottle, vintage, price and availability before quoting. Moulin d’Issan was 2021 on the glass page and 2023 in the catalogue’s glass section. The glass page also lists Berres 2022 and Durban at $19, while the catalogue shows 2023 and $18 respectively. Keep the house spelling Brujas in the menu and recognize [Bruxas on the producer label](https://www.torres.es/vinos/torre-penelas/pazo-das-bruxas). No dinner tasting price, official flight or pour size was supplied. These are practice selections.
 
 ## À la carte
 
