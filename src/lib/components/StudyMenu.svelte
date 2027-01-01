@@ -348,7 +348,7 @@
 		</details>
 	{/if}
 
-	{#if drinks || wines}
+	{#if (drinks || wines) && !(current.id === BRENNANS_HOUSE_ID && roomListHref('ledger', base))}
 		<p class="also">
 			Also in the house:
 			{#if ledgerList}<a href={ledgerList}>{drinks} drinks in the Ledger</a>{:else}{drinks} drinks in the Ledger{/if},

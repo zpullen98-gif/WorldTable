@@ -50,7 +50,7 @@
 	import { readDrilled, type DrilledEntry } from '$lib/house-drilled';
 	import { isPast } from '$lib/house/house-schema';
 	import { findItem, holidayViews, latestVerdicts, producersLine, say, studyRows, studyProgress, type StudyRow } from '$lib/study';
-	import { ITEM_ID_RE, wingInstalled } from '$lib/wing-links';
+	import { ITEM_ID_RE, wingInstalled, roomListHref } from '$lib/wing-links';
 	import { BRENNANS_HOUSE_ID } from '$lib/teaching-folios';
 	import {
 		buildPass,
@@ -1517,6 +1517,13 @@
 	</header>
 
 	{#if !openDish && (studyOn || fallView || platesView)}
+		{#if current && hasStudies && roomListHref('ledger', base)}
+			<nav class="house-switch" aria-label="{houseName} menus">
+				<span aria-current="true">Food</span>
+				{#if roomsOpen.ledger}<a href={roomListHref('ledger', base)} title="{current.cocktails.length} drinks in the Ledger">Drinks</a>{:else}<span aria-disabled="true">Drinks · offline</span>{/if}
+				{#if roomsOpen.codex}<a href={roomListHref('codex', base)} title="{current.wines.length} wines in the Codex">Wine</a>{:else}<span aria-disabled="true">Wine · offline</span>{/if}
+			</nav>
+		{/if}
 		<nav class="house-sections" class:five={workspaces.length === 5} class:six={workspaces.length === 6} aria-label="{houseName} learning sections">
 			{#each workspaces as area (area.id)}
 				<a href="{base}{area.href}" aria-current={workspace === area.id ? 'page' : undefined}>{area.label}</a>
@@ -2155,4 +2162,9 @@
 	}
 	.herlines .eyebrow:focus-visible { outline: 2px solid var(--turmeric-deep); outline-offset: 3px; }
 	.herlines .hint { margin: 4px 0 8px; }
+ .house-switch {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; margin:4px 0 10px; color:inherit}
+ .house-switch > * {min-height:44px; display:flex; align-items:center; justify-content:center; padding:4px; box-sizing:border-box; font-size:1rem; line-height:1.3; color:inherit; text-align:center; border-bottom:1px solid currentColor; text-decoration:none}
+ .house-switch > [aria-current] {font-weight:700; border-bottom-width:3px}
+ .house-switch > [aria-disabled] {font-size:.875rem; border-bottom-style:dotted}
+ .house-switch a:is(:focus-visible,:hover) {text-decoration:underline; text-underline-offset:4px}
 </style>
